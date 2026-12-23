@@ -53,6 +53,7 @@ We welcome feedback on the website and its content. If you would like us to add 
 
 | Conference | Notes | Full Paper List |
 |------------|------:|:----------------|
+| [ICLR 2027](https://en.papernotes.org/ICLR2027/) | 665 | [ICLR2027-Papers.md →](https://github.com/zhaoyang97/papers-with-notes/blob/main/ICLR2027-Papers.md) |
 | [AAAI 2027](https://en.papernotes.org/AAAI2027/) | 271 | [AAAI2027-Papers.md →](https://github.com/zhaoyang97/papers-with-notes/blob/main/AAAI2027-Papers.md) |
 | [NeurIPS 2026](https://en.papernotes.org/NeurIPS2026/) | 948 | [NeurIPS2026-Papers.md →](https://github.com/zhaoyang97/papers-with-notes/blob/main/NeurIPS2026-Papers.md) |
 | [EMNLP 2026](https://en.papernotes.org/EMNLP2026/) | 257 | [EMNLP2026-Papers.md →](https://github.com/zhaoyang97/papers-with-notes/blob/main/EMNLP2026-Papers.md) |

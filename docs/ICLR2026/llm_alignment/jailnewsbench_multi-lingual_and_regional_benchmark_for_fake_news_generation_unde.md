@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9e80e69346a74236
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/jailnewsbench_multi-lingual_and_regional_benchmark_for_fake_news_generation_unde/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/jailnewsbench_multi-lingual_and_regional_benchmark_for_fake_news_generation_unde/) for clean math rendering, diagrams, and cross-venue search.
+
 # JailNewsBench: Multi-Lingual and Regional Benchmark for Fake News Generation under Jailbreak Attacks
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.01291](https://arxiv.org/abs/2603.01291)  
 **Code**: [https://github.com/kanekomasahiro/jail_news_bench](https://github.com/kanekomasahiro/jail_news_bench)  
 **Area**: Alignment RLHF  
-**Keywords**: Fake news generation, jailbreak attacks, multilingual safety, LLM safety evaluation, regional safety imbalance
+**Keywords**: Fake news generation, jailbreak attacks, multilingual safety, LLM safety evaluation, regional safety imbalance  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/jailnewsbench_multi-lingual_and_regional_benchmark_for_fake_news_generation_unde/](https://en.papernotes.org/ICLR2026/llm_alignment/jailnewsbench_multi-lingual_and_regional_benchmark_for_fake_news_generation_unde/)  
 
 ## TL;DR
 This paper proposes JailNewsBench, the first multilingual and multi-regional benchmark to evaluate the robustness of LLMs against fake news generation under jailbreak attacks. Covering 34 regions and 22 languages with approximately 300,000 instances, it reveals attack success rates up to 86.3% and uncovers a safety imbalance where defenses for English/US topics are significantly weaker than those for other regions.

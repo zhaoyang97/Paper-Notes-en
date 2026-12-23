@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e8935f61c652ee62
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/savax_egotoexo_imitation_error_detection_via_scene/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/savax_egotoexo_imitation_error_detection_via_scene/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAVA-X: Ego-to-Exo Imitation Error Detection via Scene-Adaptive View Alignment and Bidirectional Cross View Fusion
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.12764](https://arxiv.org/abs/2603.12764)  
 **Code**: [GitHub](https://github.com/jack1ee/SAVAX)  
 **Area**: Video Understanding  
-**Keywords**: Cross-view, Imitation Error Detection, Adaptive Sampling, View Embedding, Bidirectional Cross-attention
+**Keywords**: Cross-view, Imitation Error Detection, Adaptive Sampling, View Embedding, Bidirectional Cross-attention  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/savax_egotoexo_imitation_error_detection_via_scene/](https://en.papernotes.org/CVPR2026/video_understanding/savax_egotoexo_imitation_error_detection_via_scene/)  
 
 ## TL;DR
 

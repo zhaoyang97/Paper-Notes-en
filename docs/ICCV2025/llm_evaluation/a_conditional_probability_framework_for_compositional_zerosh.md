@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 434b8c690c26b6ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_evaluation/a_conditional_probability_framework_for_compositional_zerosh/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_evaluation/a_conditional_probability_framework_for_compositional_zerosh/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Conditional Probability Framework for Compositional Zero-shot Learning
 
 **Conference**: ICCV 2025
@@ -22,7 +25,8 @@ content_hash: 434b8c690c26b6ea
 **Code**: [GitHub](https://github.com/Pieux0/CPF) (publicly available)  
 **Authors**: Peng Wu, Qiuxia Lai, Hao Fang, Guo-Sen Xie, Yilong Yin, Xiankai Lu, Wenguan Wang (Shandong University, Communication University of China, Nanjing University of Science and Technology, Zhejiang University, Xi'an Jiaotong University)
 **Area**: Zero-Shot Learning / Compositional Zero-Shot Learning
-**Keywords**: conditional probability decomposition, compositional zero-shot learning, attribute-object dependency modeling, cross-attention mechanism, text-enhanced features
+**Keywords**: conditional probability decomposition, compositional zero-shot learning, attribute-object dependency modeling, cross-attention mechanism, text-enhanced features  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_evaluation/a_conditional_probability_framework_for_compositional_zerosh/](https://en.papernotes.org/ICCV2025/llm_evaluation/a_conditional_probability_framework_for_compositional_zerosh/)  
 
 ## TL;DR
 

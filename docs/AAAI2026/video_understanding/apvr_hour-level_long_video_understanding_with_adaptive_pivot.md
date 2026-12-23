@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: da20eba1d1714bca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/video_understanding/apvr_hour-level_long_video_understanding_with_adaptive_pivot/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/video_understanding/apvr_hour-level_long_video_understanding_with_adaptive_pivot/) for clean math rendering, diagrams, and cross-venue search.
+
 # APVR: Hour-Level Long Video Understanding with Adaptive Pivot Visual Information Retrieval
 
 **Conference**: AAAI 2026
 **arXiv**: [2506.04953v3](https://arxiv.org/abs/2506.04953v3)  
 **Code**: No public link  
 **Area**: Video Understanding / Multimodal LLM
-**Keywords**: long video understanding, training-free, keyframe retrieval, token compression, dual-granularity retrieval
+**Keywords**: long video understanding, training-free, keyframe retrieval, token compression, dual-granularity retrieval  
+**Web**: [https://en.papernotes.org/AAAI2026/video_understanding/apvr_hour-level_long_video_understanding_with_adaptive_pivot/](https://en.papernotes.org/AAAI2026/video_understanding/apvr_hour-level_long_video_understanding_with_adaptive_pivot/)  
 
 ## TL;DR
 This paper proposes APVR, a training-free dual-granularity visual information retrieval framework. At the frame level, it iteratively retrieves keyframes (up to 1024) via query expansion and spatiotemporal semantic confidence scoring; at the token level, it compresses visual tokens through query-aware attention-driven selection. APVR overcomes memory limitations to process hour-long videos, achieving improvements of up to 9.5%, 4.6%, and 9.7% on LongVideoBench, VideoMME, and MLVU, respectively.

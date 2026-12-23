@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3e0d08e4666b161b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/idempotent_unsupervised_representation_learning_for_skeleton-based_action_recogn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/idempotent_unsupervised_representation_learning_for_skeleton-based_action_recogn/) for clean math rendering, diagrams, and cross-venue search.
+
 # Idempotent Unsupervised Representation Learning for Skeleton-Based Action Recognition
 
 **Conference**: ECCV 2024  
 **arXiv**: [2410.20349](https://arxiv.org/abs/2410.20349)  
 **Code**: [GitHub](https://github.com/LanglandsLin/IGM)  
 **Area**: Image Generation  
-**Keywords**: Idempotent generative models, skeleton-based action recognition, self-supervised learning, contrastive learning, diffusion models
+**Keywords**: Idempotent generative models, skeleton-based action recognition, self-supervised learning, contrastive learning, diffusion models  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/idempotent_unsupervised_representation_learning_for_skeleton-based_action_recogn/](https://en.papernotes.org/ECCV2024/image_generation/idempotent_unsupervised_representation_learning_for_skeleton-based_action_recogn/)  
 
 ## TL;DR
 

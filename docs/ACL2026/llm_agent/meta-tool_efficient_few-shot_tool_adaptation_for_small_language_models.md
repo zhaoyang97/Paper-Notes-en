@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 29c09c7b8ec62573
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/meta-tool_efficient_few-shot_tool_adaptation_for_small_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/meta-tool_efficient_few-shot_tool_adaptation_for_small_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Meta-Tool: Efficient Few-Shot Tool Adaptation for Small Language Models
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.20148](https://arxiv.org/abs/2604.20148)  
 **Code**: [GitHub](https://github.com/techsachinkr/Meta-Tool)  
 **Area**: Model Compression  
-**Keywords**: Small language models, tool use, few-shot adaptation, hypernetwork, negative results
+**Keywords**: Small language models, tool use, few-shot adaptation, hypernetwork, negative results  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/meta-tool_efficient_few-shot_tool_adaptation_for_small_language_models/](https://en.papernotes.org/ACL2026/llm_agent/meta-tool_efficient_few-shot_tool_adaptation_for_small_language_models/)  
 
 ## TL;DR
 Through a systematic comparison of hypernetwork LoRA adaptation vs. carefully designed few-shot prompting across four benchmarks, it was found that a 228-million-parameter hypernetwork provides zero gain—few-shot examples contribute +21.5%, document encoding contributes +5.0%, and the hypernetwork contributes 0%. A 3B model with effective prompting achieves 79.7% of average GPT-5 performance with 10x lower latency.

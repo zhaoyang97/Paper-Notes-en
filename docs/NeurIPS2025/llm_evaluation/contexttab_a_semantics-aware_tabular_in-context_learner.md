@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ce8cb2f72df3d5cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_evaluation/contexttab_a_semantics-aware_tabular_in-context_learner/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_evaluation/contexttab_a_semantics-aware_tabular_in-context_learner/) for clean math rendering, diagrams, and cross-venue search.
+
 # ConTextTab: A Semantics-Aware Tabular In-Context Learner
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2506.10707](https://arxiv.org/abs/2506.10707)  
 **Code**: [SAP-samples/sap-rpt-1-oss](https://github.com/SAP-samples/sap-rpt-1-oss)  
 **Area**: Tabular Learning / In-Context Learning
-**Keywords**: Tabular Learning, In-Context Learning, Semantic Encoding, Foundation Models, Zero-Shot Prediction
+**Keywords**: Tabular Learning, In-Context Learning, Semantic Encoding, Foundation Models, Zero-Shot Prediction  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_evaluation/contexttab_a_semantics-aware_tabular_in-context_learner/](https://en.papernotes.org/NeurIPS2025/llm_evaluation/contexttab_a_semantics-aware_tabular_in-context_learner/)  
 
 ## TL;DR
 

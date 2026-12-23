@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1e90fe2c0bdc145e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/from_documents_to_segments_a_contextual_reformulation_for_topic_assignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/from_documents_to_segments_a_contextual_reformulation_for_topic_assignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Documents to Segments: A Contextual Reformulation for Topic Assignment
 
 **Conference**: ACL2026 Findings  
@@ -22,6 +25,7 @@ content_hash: 1e90fe2c0bdc145e
 **Code**: Dataset https://huggingface.co/datasets/LG-AI-Research/SemEval-STM; Code repository cache not provided  
 **Area**: Topic Modeling / Interpretable Text Analysis / NLP Understanding  
 **Keywords**: Topic Modeling, Text Segmentation, Topic Contamination, SemEval-STM, segment intrusion  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/from_documents_to_segments_a_contextual_reformulation_for_topic_assignment/](https://en.papernotes.org/ACL2026/interpretability/from_documents_to_segments_a_contextual_reformulation_for_topic_assignment/)  
 
 ## TL;DR
 This paper shifts the fundamental unit of topic assignment from documents to segments, proposing SBTA and the SemEval-STM dataset. It demonstrates that assigning topics based on semantic segments in multi-topic short texts significantly improves topic purity, interpretability, and downstream retrieval utility.

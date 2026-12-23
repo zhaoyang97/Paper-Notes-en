@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e290ae838e0c04eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/consensus_entropy_harnessing_multi-vlm_agreement_for_self-verifying_and_self-imp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/consensus_entropy_harnessing_multi-vlm_agreement_for_self-verifying_and_self-imp/) for clean math rendering, diagrams, and cross-venue search.
+
 # Consensus Entropy: Harnessing Multi-VLM Agreement for Self-Verifying and Self-Improving OCR
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Consensus_Entropy_Harnessing_Multi-VLM_Agreement_for_Self-Verifying_and_Self-Improving_OCR_CVPR_2026_paper.html)  
 **Code**: https://github.com/Aslanyulong/consensus-entropy  
 **Area**: Multimodal VLM  
-**Keywords**: OCR quality verification, multi-model consensus, entropy, unsupervised, adaptive routing
+**Keywords**: OCR quality verification, multi-model consensus, entropy, unsupervised, adaptive routing  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/consensus_entropy_harnessing_multi-vlm_agreement_for_self-verifying_and_self-imp/](https://en.papernotes.org/CVPR2026/vlm_reasoning/consensus_entropy_harnessing_multi-vlm_agreement_for_self-verifying_and_self-imp/)  
 
 ## TL;DR
 This paper proposes Consensus Entropy (CE), a training-free and model-agnostic metric that judges output reliability in an unsupervised manner by measuring whether OCR results from multiple VLMs converge. Based on this, the CE-OCR framework is built (consensus entropy-weighted ensemble + entropy threshold routing to a stronger model), improving quality verification F1 by 42.1% compared to VLM-as-Judge and increasing OCR accuracy by 8.2% on datasets like OCRBench, while routing only 7.3% of samples.

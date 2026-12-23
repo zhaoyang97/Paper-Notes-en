@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: befc78ef2cc39b5c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/uncertainty_quantification_for_reduced-order_surrogate_models_applied_to_cloud_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/uncertainty_quantification_for_reduced-order_surrogate_models_applied_to_cloud_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Uncertainty Quantification for Reduced-Order Surrogate Models Applied to Cloud Microphysics
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.04534](https://arxiv.org/abs/2511.04534)  
 **Code**: [GitHub](https://github.com/jonaskat87/UQ_AE-SINDy)  
 **Area**: Other
-**Keywords**: reduced-order models, conformal prediction, cloud microphysics, autoencoder-SINDy, surrogate models, prediction intervals
+**Keywords**: reduced-order models, conformal prediction, cloud microphysics, autoencoder-SINDy, surrogate models, prediction intervals  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/uncertainty_quantification_for_reduced-order_surrogate_models_applied_to_cloud_m/](https://en.papernotes.org/NeurIPS2025/optimization/uncertainty_quantification_for_reduced-order_surrogate_models_applied_to_cloud_m/)  
 
 ## TL;DR
 

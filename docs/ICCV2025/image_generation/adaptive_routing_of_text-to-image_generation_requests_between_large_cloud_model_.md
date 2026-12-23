@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: c487e189f6281dda
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/adaptive_routing_of_text-to-image_generation_requests_between_large_cloud_model_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/adaptive_routing_of_text-to-image_generation_requests_between_large_cloud_model_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Routing of Text-to-Image Generation Requests Between Large Cloud Models and Small Edge Models
 
 **Conference**: ICCV 2025
 **Code**: None  
 **Area**: Image Generation
-**Keywords**: Text-to-image generation, model routing, edge-cloud collaboration, mixture of experts, multi-metric quality assessment
+**Keywords**: Text-to-image generation, model routing, edge-cloud collaboration, mixture of experts, multi-metric quality assessment  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/adaptive_routing_of_text-to-image_generation_requests_between_large_cloud_model_/](https://en.papernotes.org/ICCV2025/image_generation/adaptive_routing_of_text-to-image_generation_requests_between_large_cloud_model_/)  
 
 ## TL;DR
 

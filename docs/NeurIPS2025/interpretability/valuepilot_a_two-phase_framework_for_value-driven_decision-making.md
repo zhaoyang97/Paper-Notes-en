@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e5383bc82c0f61c7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/valuepilot_a_two-phase_framework_for_value-driven_decision-making/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/valuepilot_a_two-phase_framework_for_value-driven_decision-making/) for clean math rendering, diagrams, and cross-venue search.
+
 # ValuePilot: A Two-Phase Framework for Value-Driven Decision-Making
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.13716](https://arxiv.org/abs/2512.13716)  
 **Code**: Not released  
 **Area**: Interpretability
-**Keywords**: value-driven decision-making, personalized AI, PROMETHEE, multi-criteria decision-making, human values
+**Keywords**: value-driven decision-making, personalized AI, PROMETHEE, multi-criteria decision-making, human values  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/valuepilot_a_two-phase_framework_for_value-driven_decision-making/](https://en.papernotes.org/NeurIPS2025/interpretability/valuepilot_a_two-phase_framework_for_value-driven_decision-making/)  
 
 ## TL;DR
 

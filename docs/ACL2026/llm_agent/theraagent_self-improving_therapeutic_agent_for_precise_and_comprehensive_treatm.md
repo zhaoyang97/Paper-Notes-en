@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3f213ee46febbd5f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/theraagent_self-improving_therapeutic_agent_for_precise_and_comprehensive_treatm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/theraagent_self-improving_therapeutic_agent_for_precise_and_comprehensive_treatm/) for clean math rendering, diagrams, and cross-venue search.
+
 # TheraAgent: Self-Improving Therapeutic Agent for Precise and Comprehensive Treatment Planning
 
 **Conference**: ACL 2026  
@@ -22,6 +25,7 @@ content_hash: 3f213ee46febbd5f
 **Code**: None  
 **Area**: LLM Agent / Medical AI / Treatment Plan Generation  
 **Keywords**: Self-improving agent, treatment planning, TheraJudge, clinical safety, test-time iteration  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/theraagent_self-improving_therapeutic_agent_for_precise_and_comprehensive_treatm/](https://en.papernotes.org/ACL2026/llm_agent/theraagent_self-improving_therapeutic_agent_for_precise_and_comprehensive_treatm/)  
 
 ## TL;DR
 TheraAgent transforms treatment plan generation from a one-shot response into a generate-reflect-refine self-improving agent workflow. By utilizing a clinical multidimensional evaluator, TheraJudge, and score-aware memory to continuously refine plans, it significantly outperforms strong baselines in the HealthBench treatment planning subset and blind physician evaluations.

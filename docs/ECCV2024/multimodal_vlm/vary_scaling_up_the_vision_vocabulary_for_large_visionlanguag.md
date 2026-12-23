@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: bb6aec7c3875a774
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/multimodal_vlm/vary_scaling_up_the_vision_vocabulary_for_large_visionlanguag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/multimodal_vlm/vary_scaling_up_the_vision_vocabulary_for_large_visionlanguag/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vary: Scaling up the Vision Vocabulary for Large Vision-Language Models
 
 **Conference**: ECCV 2024  
@@ -22,6 +25,7 @@ content_hash: bb6aec7c3875a774
 **Code**: [https://github.com/Ucas-HaoranWei/Vary](https://github.com/Ucas-HaoranWei/Vary)  
 **Area**: Multimodal/VLM  
 **Keywords**: vision vocabulary, LVLM, document OCR, chart understanding, fine-grained perception  
+**Web**: [https://en.papernotes.org/ECCV2024/multimodal_vlm/vary_scaling_up_the_vision_vocabulary_for_large_visionlanguag/](https://en.papernotes.org/ECCV2024/multimodal_vlm/vary_scaling_up_the_vision_vocabulary_for_large_visionlanguag/)  
 
 ## TL;DR
 This paper proposes the Vary method, which scales up the vision vocabulary of Large Vision-Language Models (LVLMs) by generating and integrating a new vision vocabulary. This empowers the model with new fine-grained visual perception capabilities, such as document-level OCR and chart understanding, while maintaining its original general capabilities.

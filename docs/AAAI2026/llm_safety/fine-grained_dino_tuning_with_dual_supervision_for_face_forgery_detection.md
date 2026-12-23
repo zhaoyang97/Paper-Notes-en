@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e3e848cf97e73e9c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/fine-grained_dino_tuning_with_dual_supervision_for_face_forgery_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/fine-grained_dino_tuning_with_dual_supervision_for_face_forgery_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fine-Grained DINO Tuning with Dual Supervision for Face Forgery Detection
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.12107](https://arxiv.org/abs/2511.12107)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Deepfake Detection, DINOv2, Parameter-Efficient Fine-Tuning, Fine-Grained Classification, LoRA
+**Keywords**: Deepfake Detection, DINOv2, Parameter-Efficient Fine-Tuning, Fine-Grained Classification, LoRA  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/fine-grained_dino_tuning_with_dual_supervision_for_face_forgery_detection/](https://en.papernotes.org/AAAI2026/llm_safety/fine-grained_dino_tuning_with_dual_supervision_for_face_forgery_detection/)  
 
 ## TL;DR
 

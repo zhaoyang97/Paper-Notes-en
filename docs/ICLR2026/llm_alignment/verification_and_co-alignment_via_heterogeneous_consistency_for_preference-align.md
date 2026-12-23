@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8bf0b17c4449b896
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/verification_and_co-alignment_via_heterogeneous_consistency_for_preference-align/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/verification_and_co-alignment_via_heterogeneous_consistency_for_preference-align/) for clean math rendering, diagrams, and cross-venue search.
+
 # Verification and Co-Alignment via Heterogeneous Consistency for Preference-Aligned LLM Annotations
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 8bf0b17c4449b896
 **Code**: https://github.com/858006908cc/VERIFICATION-AND-CO-ALIGNMENT-ICLR26  
 **Area**: LLM Alignment / Preference Annotation / Reference-Free Evaluation  
 **Keywords**: Heterogeneous Consistency, Preference Alignment Annotation, CAI Ratio, Semi-supervised NLU, Training-free Calibration  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/verification_and_co-alignment_via_heterogeneous_consistency_for_preference-align/](https://en.papernotes.org/ICLR2026/llm_alignment/verification_and_co-alignment_via_heterogeneous_consistency_for_preference-align/)  
 
 ## TL;DR
 This paper proposes Heterogeneous-Consistency Co-Alignment (HCC), which utilizes the consistency/inconsistency relationship between LLMs and task-specific embedding models to verify the reliability of LLM annotations in reference-free semi-supervised NLU scenarios. It further rectifies preference-inconsistent samples through two rounds of co-alignment based on nearest neighbor voting.

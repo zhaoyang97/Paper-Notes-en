@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0b049d90393155c8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_understanding/invert4tvg_a_temporal_video_grounding_framework_with_inversion_tasks_preserving_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_understanding/invert4tvg_a_temporal_video_grounding_framework_with_inversion_tasks_preserving_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Invert4TVG: A Temporal Video Grounding Framework with Inversion Tasks Preserving Action Understanding Ability
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QQCrZXWG9s](https://openreview.net/forum?id=QQCrZXWG9s)  
 **Code**: Included with supplementary materials (Open source to be confirmed)  
 **Area**: video_understanding  
-**Keywords**: Temporal Video Grounding, Reinforcement Learning, GRPO, Action Understanding, Self-supervised Auxiliary Tasks
+**Keywords**: Temporal Video Grounding, Reinforcement Learning, GRPO, Action Understanding, Self-supervised Auxiliary Tasks  
+**Web**: [https://en.papernotes.org/ICLR2026/video_understanding/invert4tvg_a_temporal_video_grounding_framework_with_inversion_tasks_preserving_/](https://en.papernotes.org/ICLR2026/video_understanding/invert4tvg_a_temporal_video_grounding_framework_with_inversion_tasks_preserving_/)  
 
 ## TL;DR
 To address the "action understanding degradation" caused by optimizing only for IoU in Temporal Video Grounding (TVG) models, this paper inverts the input and output of the TVG task to construct three Invert-TVG auxiliary tasks (Verb Completion / Action Recognition / Video Description) that share the same annotations. These tasks are trained alternately with low probability within the GRPO reinforcement learning framework, achieving SOTA localization accuracy while preserving action semantic understanding.

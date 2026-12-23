@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: d96c5c4eb0abc98f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/learning_theory/simple_algorithms_for_bad_triangle_transversals_with_applications_to_correlation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/learning_theory/simple_algorithms_for_bad_triangle_transversals_with_applications_to_correlation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Simple Algorithms for Bad Triangle Transversals with Applications to Correlation Clustering
 
 **Conference**: ICML 2026 Spotlight  
@@ -23,6 +26,7 @@ content_hash: d96c5c4eb0abc98f
 **Code**: None  
 **Area**: Algorithm Theory / Approximation Algorithms / Graph Clustering  
 **Keywords**: Bad Triangle Transversal, Correlation Clustering, Approximation Algorithms, LP rounding, Hardness proof  
+**Web**: [https://en.papernotes.org/ICML2026/learning_theory/simple_algorithms_for_bad_triangle_transversals_with_applications_to_correlation/](https://en.papernotes.org/ICML2026/learning_theory/simple_algorithms_for_bad_triangle_transversals_with_applications_to_correlation/)  
 
 ## TL;DR
 This paper provides two simple 2-approximation algorithms for the "Bad Triangle Transversal" (BTT) problem on signed graphs that require only a single LP solve. It proves a unified NP-hard inapproximability bound of $\tfrac{2137}{2136}$ for BTT, Correlation Clustering (CC), MinSTC, and Cluster Deletion on complete graphs. Additionally, it constructs a new pivot procedure to convert any feasible BTT cover into a clustering with at most $\tfrac{3}{2}|F|$ errors, tightening the gap between BTT and CC optima from 2 to $3/2$.

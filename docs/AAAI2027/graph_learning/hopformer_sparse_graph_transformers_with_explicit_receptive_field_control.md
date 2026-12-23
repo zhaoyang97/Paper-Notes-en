@@ -12,12 +12,16 @@ tags:
 content_hash: d5b05b775f62f9b4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/graph_learning/hopformer_sparse_graph_transformers_with_explicit_receptive_field_control/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/graph_learning/hopformer_sparse_graph_transformers_with_explicit_receptive_field_control/) for clean math rendering, diagrams, and cross-venue search.
+
 # HopFormer: Sparse Graph Transformers with Explicit Receptive Field Control
 
 **Conference**: AAAI 2027 (acceptance reported by the authors; not independently verified)  
 **arXiv**: [2602.02268](https://arxiv.org/abs/2602.02268)  
 **Area**: Graph Learning  
 **Keywords**: graph Transformer, sparse attention, receptive field, small-world property, incidence graph  
+**Web**: [https://en.papernotes.org/AAAI2027/graph_learning/hopformer_sparse_graph_transformers_with_explicit_receptive_field_control/](https://en.papernotes.org/AAAI2027/graph_learning/hopformer_sparse_graph_transformers_with_explicit_receptive_field_control/)  
 
 ## TL;DR
 

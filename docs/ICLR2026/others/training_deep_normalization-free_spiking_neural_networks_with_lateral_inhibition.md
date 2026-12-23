@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: d8bc4b7a932f3a6f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/training_deep_normalization-free_spiking_neural_networks_with_lateral_inhibition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/training_deep_normalization-free_spiking_neural_networks_with_lateral_inhibition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Training Deep Normalization-Free Spiking Neural Networks with Lateral Inhibition
 
 ## Paper Information
@@ -17,6 +20,7 @@ content_hash: d8bc4b7a932f3a6f
 - **Code**: [https://github.com/vwOvOwv/DeepEISNN](https://github.com/vwOvOwv/DeepEISNN)
 - **Area**: Spiking Neural Networks / Neuromorphic Computing / Bio-inspired Computing
 - **Keywords**: SNN, Lateral Inhibition, Excitatory-Inhibitory Circuit, Normalization-free Training, Biological Plausibility
+- **Web**: [https://en.papernotes.org/ICLR2026/others/training_deep_normalization-free_spiking_neural_networks_with_lateral_inhibition/](https://en.papernotes.org/ICLR2026/others/training_deep_normalization-free_spiking_neural_networks_with_lateral_inhibition/)
 
 ## TL;DR
 The paper proposes DeepEISNN, a normalization-free learning framework based on cortical excitatory-inhibitory (E-I) circuits. By implementing E-I Init and E-I Prop, it achieves stable end-to-end training of deep SNNs, balancing performance and biological plausibility.

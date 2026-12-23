@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 377ad50abfa6157a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/unveiling_the_key_factors_for_distilling_chain-of-thought_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/unveiling_the_key_factors_for_distilling_chain-of-thought_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unveiling the Key Factors for Distilling Chain-of-Thought Reasoning
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.18001](https://arxiv.org/abs/2502.18001)  
 **Code**: [https://github.com/EIT-NLP/Distilling-CoT-Reasoning](https://github.com/EIT-NLP/Distilling-CoT-Reasoning)  
 **Area**: LLM Reasoning / CoT Distillation  
-**Keywords**: Chain-of-Thought, knowledge distillation, Reasoning Granularity, Small Language Models, Teacher-Student
+**Keywords**: Chain-of-Thought, knowledge distillation, Reasoning Granularity, Small Language Models, Teacher-Student  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/unveiling_the_key_factors_for_distilling_chain-of-thought_reasoning/](https://en.papernotes.org/ACL2025/llm_reasoning/unveiling_the_key_factors_for_distilling_chain-of-thought_reasoning/)  
 
 ## TL;DR
 A systematic study of the three key factors influencing CoT distillation (granularity, format, and teacher models) reveals a non-monotonic relationship between SLM performance and granularity, demonstrates that format has minimal impact, and shows that stronger teachers do not always yield better students.

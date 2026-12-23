@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4336f91b145ca995
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/from_3d_pose_to_prose_biomechanics-grounded_vision-language_coaching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/from_3d_pose_to_prose_biomechanics-grounded_vision-language_coaching/) for clean math rendering, diagrams, and cross-venue search.
+
 # From 3D Pose to Prose: Biomechanics-Grounded Vision-Language Coaching
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 4336f91b145ca995
 **Code**: None (Project Page only)  
 **Area**: Multi-modal VLM  
 **Keywords**: Fitness Coaching, Streaming Video, 3D Skeletal Kinematics, Biomechanical Constraints, Cross-Attention Fusion  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/from_3d_pose_to_prose_biomechanics-grounded_vision-language_coaching/](https://en.papernotes.org/CVPR2026/multimodal_vlm/from_3d_pose_to_prose_biomechanics-grounded_vision-language_coaching/)  
 
 ## TL;DR
 BioCoach transforms 3D skeletal kinematics and body measurements from streaming fitness videos into explicit, readable intermediate representations that are fed into a frozen vision/language backbone. Through a three-stage pipeline—"Selecting joints → Computing cycles and constraints → Vision-biomechanical conditioned generation"—it produces precise corrective feedback with joint angles, range of motion (ROM), and phase alignment. On the newly constructed QEVD-bio-fit-coach dataset, it achieves a 262.8% improvement in METEOR compared to Stream-VLM.

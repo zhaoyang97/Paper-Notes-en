@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b484e68fd776b59f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/evaluation_of_attribution_bias_in_generator-aware_retrieval-augmented_large_lang/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/evaluation_of_attribution_bias_in_generator-aware_retrieval-augmented_large_lang/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluation of Attribution Bias in Generator-Aware Retrieval-Augmented Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.12380](https://arxiv.org/abs/2410.12380)  
 **Code**: [https://github.com/aminvenv/attrieval](https://github.com/aminvenv/attrieval)  
 **Area**: Information Retrieval  
-**Keywords**: attribution bias, RAG, counterfactual evaluation, authorship, citation generation
+**Keywords**: attribution bias, RAG, counterfactual evaluation, authorship, citation generation  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/evaluation_of_attribution_bias_in_generator-aware_retrieval-augmented_large_lang/](https://en.papernotes.org/ACL2025/information_retrieval/evaluation_of_attribution_bias_in_generator-aware_retrieval-augmented_large_lang/)  
 
 ## TL;DR
 Defines and investigates LLMs' attribution sensitivity and bias toward authorship information in RAG. Through counterfactual evaluation, this study reveals that informing LLMs of document authorship significantly alters attribution quality by 3-18%, and LLMs exhibit an attribution bias toward human authorship.

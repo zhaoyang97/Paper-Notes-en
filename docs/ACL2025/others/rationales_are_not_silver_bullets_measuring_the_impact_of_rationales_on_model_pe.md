@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ec63bf2ec3267756
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/rationales_are_not_silver_bullets_measuring_the_impact_of_rationales_on_model_pe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/rationales_are_not_silver_bullets_measuring_the_impact_of_rationales_on_model_pe/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rationales Are Not Silver Bullets: Measuring the Impact of Rationales on Model Performance and Reliability
 
 **Conference**: ACL 2025 Findings  
 **arXiv**: [2505.24147](https://arxiv.org/abs/2505.24147)  
 **Code**: [https://github.com/Ignoramus0817/rationales](https://github.com/Ignoramus0817/rationales)  
 **Area**: Others  
-**Keywords**: Rationale augmentation, model reliability, calibration, training data quality, task difficulty
+**Keywords**: Rationale augmentation, model reliability, calibration, training data quality, task difficulty  
+**Web**: [https://en.papernotes.org/ACL2025/others/rationales_are_not_silver_bullets_measuring_the_impact_of_rationales_on_model_pe/](https://en.papernotes.org/ACL2025/others/rationales_are_not_silver_bullets_measuring_the_impact_of_rationales_on_model_pe/)  
 
 ## TL;DR
 

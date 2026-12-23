@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 31ec3993759dada4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_understanding/go-n3rdet_geometry_optimized_nerf-enhanced_3d_object_detector/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_understanding/go-n3rdet_geometry_optimized_nerf-enhanced_3d_object_detector/) for clean math rendering, diagrams, and cross-venue search.
+
 # GO-N3RDet: Geometry Optimized NeRF-enhanced 3D Object Detector
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.15211](https://arxiv.org/abs/2503.15211)  
 **Code**: [https://github.com/ZechuanLi/GO-N3RDet](https://github.com/ZechuanLi/GO-N3RDet)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Multi-view 3D Object Detection, NeRF, Voxel Optimization, Opacity Estimation, Indoor Scene Understanding
+**Keywords**: Multi-view 3D Object Detection, NeRF, Voxel Optimization, Opacity Estimation, Indoor Scene Understanding  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_understanding/go-n3rdet_geometry_optimized_nerf-enhanced_3d_object_detector/](https://en.papernotes.org/CVPR2025/3d_understanding/go-n3rdet_geometry_optimized_nerf-enhanced_3d_object_detector/)  
 
 ## TL;DR
 GO-N3RDet is proposed to address the lack of 3D spatial positioning and insufficient scene geometry awareness in NeRF-based multi-view 3D detection. By introducing three collaborative modules—the Position-Embedded Voxel Optimization Module (PEOM), Dual Importance Sampling (DIS), and Opacity Optimization Module (OOM)—it establishes a new SOTA on ScanNet and ARKitScenes.

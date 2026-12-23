@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1662d7094142bc40
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/words_or_vision_do_vision-language_models_have_blind_faith_in_text/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/words_or_vision_do_vision-language_models_have_blind_faith_in_text/) for clean math rendering, diagrams, and cross-venue search.
+
 # Words or Vision: Do Vision-Language Models Have Blind Faith in Text?
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.02199](https://arxiv.org/abs/2503.02199)  
 **Code**: [https://github.com/d-ailin/blind-faith-in-text](https://github.com/d-ailin/blind-faith-in-text)  
 **Area**: Multimodal VLMs  
-**Keywords**: Modality Preference, Text Bias, VLM Robustness, Multimodal Inconsistency, Security Risks
+**Keywords**: Modality Preference, Text Bias, VLM Robustness, Multimodal Inconsistency, Security Risks  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/words_or_vision_do_vision-language_models_have_blind_faith_in_text/](https://en.papernotes.org/CVPR2025/multimodal_vlm/words_or_vision_do_vision-language_models_have_blind_faith_in_text/)  
 
 ## TL;DR
 

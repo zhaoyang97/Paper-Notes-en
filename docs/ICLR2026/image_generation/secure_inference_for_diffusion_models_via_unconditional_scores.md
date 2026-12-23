@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6968bfc54f3a7574
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/secure_inference_for_diffusion_models_via_unconditional_scores/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/secure_inference_for_diffusion_models_via_unconditional_scores/) for clean math rendering, diagrams, and cross-venue search.
+
 # Secure Inference for Diffusion Models via Unconditional Scores
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=6t9YPOZH0w](https://openreview.net/forum?id=6t9YPOZH0w)  
 **Code**: None  
 **Area**: Diffusion Models / Privacy-Preserving Inference  
-**Keywords**: Secure Inference, Diffusion Models, Polynomial Approximation, Score Guidance, Unconditional Generation
+**Keywords**: Secure Inference, Diffusion Models, Polynomial Approximation, Score Guidance, Unconditional Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/secure_inference_for_diffusion_models_via_unconditional_scores/](https://en.papernotes.org/ICLR2026/image_generation/secure_inference_for_diffusion_models_via_unconditional_scores/)  
 
 ## TL;DR
 To address the slow inference of diffusion models under Secure Multi-Party Computation (MPC), this paper employs aggressive low-degree polynomial approximations to accelerate non-linear operators. It then utilizes "unconditional scores," computed without error in plaintext, to correct the conditional scores polluted by approximation errors, significantly recovering image quality with almost no additional overhead.

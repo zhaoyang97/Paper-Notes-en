@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2b302088d54c6e8b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/implicit_concept_removal_of_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/implicit_concept_removal_of_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Implicit Concept Removal of Diffusion Models
 
 **Conference**: ECCV 2024  
 **arXiv**: [2310.05873](https://arxiv.org/abs/2310.05873)  
 **Code**: [https://kaichen1998.github.io/projects/geom-erasing/](https://kaichen1998.github.io/projects/geom-erasing/)  
 **Area**: Object Detection / Image Generation Safety  
-**Keywords**: Concept Erasure, Implicit Concepts, Diffusion Models, Geometry-driven Control, Negative Prompt
+**Keywords**: Concept Erasure, Implicit Concepts, Diffusion Models, Geometry-driven Control, Negative Prompt  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/implicit_concept_removal_of_diffusion_models/](https://en.papernotes.org/ECCV2024/image_generation/implicit_concept_removal_of_diffusion_models/)  
 
 ## TL;DR
 

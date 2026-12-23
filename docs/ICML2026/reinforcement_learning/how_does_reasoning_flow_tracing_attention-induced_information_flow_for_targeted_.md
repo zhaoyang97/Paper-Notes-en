@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 24738d567c1f1efe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/how_does_reasoning_flow_tracing_attention-induced_information_flow_for_targeted_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/how_does_reasoning_flow_tracing_attention-induced_information_flow_for_targeted_/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Does Reasoning Flow? Tracing Attention-Induced Information Flow for Targeted RL in LLMs
 
 **Conference**: ICML2026  
 **arXiv**: [2606.10646](https://arxiv.org/abs/2606.10646)  
 **Code**: To be confirmed  
 **Area**: LLM Reasoning / Reinforcement Learning  
-**Keywords**: Credit Assignment, Attention Information Flow, RLVR, GRPO, Reasoning Skeleton
+**Keywords**: Credit Assignment, Attention Information Flow, RLVR, GRPO, Reasoning Skeleton  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/how_does_reasoning_flow_tracing_attention-induced_information_flow_for_targeted_/](https://en.papernotes.org/ICML2026/reinforcement_learning/how_does_reasoning_flow_tracing_attention-induced_information_flow_for_targeted_/)  
 
 ## TL;DR
 A generated trajectory is viewed as an attention-induced Directed Acyclic Graph (DAG). A Doob-h-like reweighting is applied to filter information paths that "actually flow toward the answer," and the "flow throughput" of each token is used for non-uniform credit assignment in GRPO. This concentrates training signals on a few critical tokens supporting the answer, consistently outperforming GRPO and various point-wise heuristics in mathematical reasoning tasks.

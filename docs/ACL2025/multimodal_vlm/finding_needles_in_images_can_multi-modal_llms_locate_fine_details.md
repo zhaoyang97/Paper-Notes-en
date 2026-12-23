@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9c32b58fcb2cbb9a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/finding_needles_in_images_can_multi-modal_llms_locate_fine_details/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/finding_needles_in_images_can_multi-modal_llms_locate_fine_details/) for clean math rendering, diagrams, and cross-venue search.
+
 # Finding Needles in Images: Can Multi-modal LLMs Locate Fine Details?
 
 **Conference**: ACL 2025  
 **arXiv**: [2508.05053](https://arxiv.org/abs/2508.05053)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Fine-grained document understanding, Multimodal Large Language Models, Patch selection, Gaussian attention, Benchmark
+**Keywords**: Fine-grained document understanding, Multimodal Large Language Models, Patch selection, Gaussian attention, Benchmark  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/finding_needles_in_images_can_multi-modal_llms_locate_fine_details/](https://en.papernotes.org/ACL2025/multimodal_vlm/finding_needles_in_images_can_multi-modal_llms_locate_fine_details/)  
 
 ## TL;DR
 

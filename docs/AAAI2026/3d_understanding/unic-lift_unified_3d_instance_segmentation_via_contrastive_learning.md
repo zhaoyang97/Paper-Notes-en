@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2a0cbe69498aa2b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/3d_understanding/unic-lift_unified_3d_instance_segmentation_via_contrastive_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/3d_understanding/unic-lift_unified_3d_instance_segmentation_via_contrastive_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniC-Lift: Unified 3D Instance Segmentation via Contrastive Learning
 
 **Conference**: AAAI 2026  
 **arXiv**: [2512.24763](https://arxiv.org/abs/2512.24763)  
 **Code**: [github.com/val-iisc/UniC-Lift](https://github.com/val-iisc/UniC-Lift)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Instance Segmentation, 3D Gaussian Splatting, Contrastive Learning, Multi-view Consistency, Embedding-to-Label
+**Keywords**: 3D Instance Segmentation, 3D Gaussian Splatting, Contrastive Learning, Multi-view Consistency, Embedding-to-Label  
+**Web**: [https://en.papernotes.org/AAAI2026/3d_understanding/unic-lift_unified_3d_instance_segmentation_via_contrastive_learning/](https://en.papernotes.org/AAAI2026/3d_understanding/unic-lift_unified_3d_instance_segmentation_via_contrastive_learning/)  
 
 ## TL;DR
 

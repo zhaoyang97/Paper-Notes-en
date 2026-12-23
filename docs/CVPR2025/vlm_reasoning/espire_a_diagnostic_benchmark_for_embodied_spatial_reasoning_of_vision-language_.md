@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 007aa1b482ba474a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/vlm_reasoning/espire_a_diagnostic_benchmark_for_embodied_spatial_reasoning_of_vision-language_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/vlm_reasoning/espire_a_diagnostic_benchmark_for_embodied_spatial_reasoning_of_vision-language_/) for clean math rendering, diagrams, and cross-venue search.
+
 # ESPIRE: A Diagnostic Benchmark for Embodied Spatial Reasoning of Vision-Language Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.13033](https://arxiv.org/abs/2603.13033)  
 **Code**: [github.com/spatigen/espire](https://github.com/spatigen/espire)  
 **Area**: Multimodal VLM  
-**Keywords**: Spatial Reasoning, Embodied AI, VLM Benchmark, Robot Manipulation, 6-DoF
+**Keywords**: Spatial Reasoning, Embodied AI, VLM Benchmark, Robot Manipulation, 6-DoF  
+**Web**: [https://en.papernotes.org/CVPR2025/vlm_reasoning/espire_a_diagnostic_benchmark_for_embodied_spatial_reasoning_of_vision-language_/](https://en.papernotes.org/CVPR2025/vlm_reasoning/espire_a_diagnostic_benchmark_for_embodied_spatial_reasoning_of_vision-language_/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: a0e7a578e31ee98d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/vaquum_are_vague_quantifiers_grounded_in_visual_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/vaquum_are_vague_quantifiers_grounded_in_visual_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # VAQUUM: Are Vague Quantifiers Grounded in Visual Data?
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.11874](https://arxiv.org/abs/2502.11874)  
 **Code**: [https://github.com/hughmee/vaquum](https://github.com/hughmee/vaquum)  
 **Area**: Others  
-**Keywords**: vague quantifiers, visual grounding, VLM evaluation, human judgment, multimodal
+**Keywords**: vague quantifiers, visual grounding, VLM evaluation, human judgment, multimodal  
+**Web**: [https://en.papernotes.org/ACL2025/others/vaquum_are_vague_quantifiers_grounded_in_visual_data/](https://en.papernotes.org/ACL2025/others/vaquum_are_vague_quantifiers_grounded_in_visual_data/)  
 
 ## TL;DR
 

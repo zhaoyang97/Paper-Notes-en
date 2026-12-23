@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 21bc299559a9e08e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/discrete_bayesian_sample_inference_for_graph_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/discrete_bayesian_sample_inference_for_graph_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Discrete Bayesian Sample Inference for Graph Generation
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=py2NPbAdvH](https://openreview.net/forum?id=py2NPbAdvH)  
 **Code**: To be confirmed  
 **Area**: Graph Generation / Generative Models  
-**Keywords**: Graph Generation, Bayesian Sample Inference, Discrete Diffusion, Stochastic Differential Equations, Molecule Generation
+**Keywords**: Graph Generation, Bayesian Sample Inference, Discrete Diffusion, Stochastic Differential Equations, Molecule Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/discrete_bayesian_sample_inference_for_graph_generation/](https://en.papernotes.org/ICLR2026/graph_learning/discrete_bayesian_sample_inference_for_graph_generation/)  
 
 ## TL;DR
 This paper proposes GraphBSI, extending Bayesian Sample Inference (BSI) from continuous to discrete categorical data. This allows the model to iteratively refine beliefs about the graph in the "distribution parameter space on the probability simplex" rather than directly evolving discrete graphs. It formulates this process as a family of SDEs with adjustable noise $\gamma$, achieving SOTA in a one-shot manner on Moses and GuacaMol molecule generation benchmarks.

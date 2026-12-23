@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 30122edfa6d17198
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/decafnet_delegate_and_conquer_for_efficient_temporal_grounding_in_long_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/decafnet_delegate_and_conquer_for_efficient_temporal_grounding_in_long_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeCafNet: Delegate and Conquer for Efficient Temporal Grounding in Long Videos
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.16376](https://arxiv.org/abs/2505.16376)  
 **Code**: [https://github.com/ZijiaLewisLu/CVPR2025-DeCafNet](https://github.com/ZijiaLewisLu/CVPR2025-DeCafNet)  
 **Area**: Video Understanding  
-**Keywords**: Long Video Temporal Grounding, Efficient Inference, Dual Encoder, Saliency Selection, Multi-Scale Temporal Refinement
+**Keywords**: Long Video Temporal Grounding, Efficient Inference, Dual Encoder, Saliency Selection, Multi-Scale Temporal Refinement  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/decafnet_delegate_and_conquer_for_efficient_temporal_grounding_in_long_videos/](https://en.papernotes.org/CVPR2025/video_understanding/decafnet_delegate_and_conquer_for_efficient_temporal_grounding_in_long_videos/)  
 
 ## TL;DR
 

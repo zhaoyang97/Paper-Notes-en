@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 815763bd2a53bef5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/out_of_the_memory_barrier_a_highly_memory-efficient_training_system_for_llms_wit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/out_of_the_memory_barrier_a_highly_memory-efficient_training_system_for_llms_wit/) for clean math rendering, diagrams, and cross-venue search.
+
 # Out of the Memory Barrier: A Highly Memory-Efficient Training System for LLMs with Million-Token Contexts
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=dSa3ImCQr7](https://openreview.net/forum?id=dSa3ImCQr7)  
 **Code**: https://github.com/wenhaoli-xmu/OOMB  
 **Area**: LLM Efficiency  
-**Keywords**: Long-context training, memory optimization, KV Cache, sparse attention, CPU Offload
+**Keywords**: Long-context training, memory optimization, KV Cache, sparse attention, CPU Offload  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/out_of_the_memory_barrier_a_highly_memory-efficient_training_system_for_llms_wit/](https://en.papernotes.org/ICLR2026/llm_efficiency/out_of_the_memory_barrier_a_highly_memory-efficient_training_system_for_llms_wit/)  
 
 ## TL;DR
 OOMB transforms million-token context LLM training into a system that proceeds serially by chunks, discards activations immediately, and recomputes them during the backward pass. It utilizes paged KV cache, asynchronous CPU offloading, and page-level sparse attention to manage the states that truly grow with sequence length, enabling Qwen2.5-7B to be trained with 4M token contexts on a single H200.

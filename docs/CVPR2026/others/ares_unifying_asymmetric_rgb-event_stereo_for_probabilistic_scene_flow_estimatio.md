@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9bbfccef3ddd4772
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/ares_unifying_asymmetric_rgb-event_stereo_for_probabilistic_scene_flow_estimatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/ares_unifying_asymmetric_rgb-event_stereo_for_probabilistic_scene_flow_estimatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # ARES: Unifying Asymmetric RGB-Event Stereo for Probabilistic Scene Flow Estimation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 9bbfccef3ddd4772
 **Code**: https://github.com/leejielong/ARES  
 **Area**: Others  
 **Keywords**: Scene Flow, RGB-Event Stereo, Multi-modal Fusion, Disparity Posterior, Probabilistic Modeling  
+**Web**: [https://en.papernotes.org/CVPR2026/others/ares_unifying_asymmetric_rgb-event_stereo_for_probabilistic_scene_flow_estimatio/](https://en.papernotes.org/CVPR2026/others/ares_unifying_asymmetric_rgb-event_stereo_for_probabilistic_scene_flow_estimatio/)  
 
 ## TL;DR
 Utilizing an asymmetric stereo setup consisting of an "Event camera + RGB camera," the proposed method first integrates temporal clues from asynchronous events with spatial structures from RGB into a unified representation via Multimodal Contextual Attention for simultaneous optical flow and disparity estimation. Then, Temporal Disparity Posterior Fusion is employed to probabilistically model the evolution of disparity over time, recovering geometrically consistent and temporally stable dense scene flow. This approach achieves SOTA scene flow accuracy under the RGB-event stereo configuration.

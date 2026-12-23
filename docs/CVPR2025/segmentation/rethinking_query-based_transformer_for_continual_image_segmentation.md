@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a5ef1c29ea8e19bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/rethinking_query-based_transformer_for_continual_image_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/rethinking_query-based_transformer_for_continual_image_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Query-Based Transformer for Continual Image Segmentation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2507.07831](https://arxiv.org/abs/2507.07831)  
 **Code**: [https://github.com/SooLab/SimCIS](https://github.com/SooLab/SimCIS)  
 **Area**: Image Segmentation / Continual Learning  
-**Keywords**: Continual Image Segmentation, query-based Transformer, built-in objectness, virtual query, catastrophic forgetting
+**Keywords**: Continual Image Segmentation, query-based Transformer, built-in objectness, virtual query, catastrophic forgetting  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/rethinking_query-based_transformer_for_continual_image_segmentation/](https://en.papernotes.org/CVPR2025/segmentation/rethinking_query-based_transformer_for_continual_image_segmentation/)  
 
 ## TL;DR
 

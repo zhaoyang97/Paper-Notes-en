@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f54d910dccf1b82d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/semantic_causality-aware_vision-based_3d_occupancy_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/semantic_causality-aware_vision-based_3d_occupancy_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semantic Causality-Aware Vision-Based 3D Occupancy Prediction
 
 **Conference**: ICCV 2025
 **arXiv**: [2509.08388](https://arxiv.org/abs/2509.08388)  
 **Code**: [github.com/cdb342/CausalOcc](https://github.com/cdb342/CausalOcc)  
 **Area**: Autonomous Driving / 3D Occupancy Prediction
-**Keywords**: 3D Occupancy Prediction, Causal Loss, LSS, 2D-to-3D Transformation, Semantic Consistency, Camera Robustness
+**Keywords**: 3D Occupancy Prediction, Causal Loss, LSS, 2D-to-3D Transformation, Semantic Consistency, Camera Robustness  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/semantic_causality-aware_vision-based_3d_occupancy_prediction/](https://en.papernotes.org/ICCV2025/autonomous_driving/semantic_causality-aware_vision-based_3d_occupancy_prediction/)  
 
 ## TL;DR
 

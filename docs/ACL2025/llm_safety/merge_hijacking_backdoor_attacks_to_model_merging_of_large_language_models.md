@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6489c223dfcbc23c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/merge_hijacking_backdoor_attacks_to_model_merging_of_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/merge_hijacking_backdoor_attacks_to_model_merging_of_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Merge Hijacking: Backdoor Attacks to Model Merging of Large Language Models
 
 **Conference**: ACL 2025 (main)  
 **arXiv**: [2505.23561](https://arxiv.org/abs/2505.23561)  
 **Code**: None  
 **Area**: AI Security / Backdoor Attacks  
-**Keywords**: Model Merging, Backdoor Attacks, LLM Security, Parameter Fusion, Sparsification
+**Keywords**: Model Merging, Backdoor Attacks, LLM Security, Parameter Fusion, Sparsification  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/merge_hijacking_backdoor_attacks_to_model_merging_of_large_language_models/](https://en.papernotes.org/ACL2025/llm_safety/merge_hijacking_backdoor_attacks_to_model_merging_of_large_language_models/)  
 
 ## TL;DR
 

@@ -14,6 +14,9 @@ content_hash: 4048de4d36c19b71
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/robotics/beyond_the_remembered_world_predictive_4d_belief_for_persistent_navigation_in_ev/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/robotics/beyond_the_remembered_world_predictive_4d_belief_for_persistent_navigation_in_ev/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond the Remembered World: Predictive 4D Belief for Persistent Navigation in Evolving Worlds
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=6P6jv40NjZ](https://openreview.net/forum?id=6P6jv40NjZ)  
 **Code**: [https://github.com/ZJU4EmbodiedAI/EvolvingNav](https://github.com/ZJU4EmbodiedAI/EvolvingNav)  
 **Area**: Robotics  
-**Keywords**: embodied navigation, 4D spatio-temporal memory, predictive belief, evolving worlds, Bayesian filtering
+**Keywords**: embodied navigation, 4D spatio-temporal memory, predictive belief, evolving worlds, Bayesian filtering  
+**Web**: [https://en.papernotes.org/ICLR2027/robotics/beyond_the_remembered_world_predictive_4d_belief_for_persistent_navigation_in_ev/](https://en.papernotes.org/ICLR2027/robotics/beyond_the_remembered_world_predictive_4d_belief_for_persistent_navigation_in_ev/)  
 
 ## TL;DR
 This paper introduces EvolvingNav, an embodied navigation agent for evolving environments, together with EvoWorld-Bench, combining a persistence-relocation 4D belief with an event-driven arrival-time predict-observe-replan filter to raise EvoWorld-Bench First-Inspection SR from 45.33% to 61.32% and Search SR to 86.18%, while shortening paths and inspections on real wheel-legged and quadruped robots.

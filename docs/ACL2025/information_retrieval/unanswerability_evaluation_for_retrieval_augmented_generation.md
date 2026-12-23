@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8981e98c38b31dc5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/unanswerability_evaluation_for_retrieval_augmented_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/unanswerability_evaluation_for_retrieval_augmented_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unanswerability Evaluation for Retrieval Augmented Generation
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.12300](https://arxiv.org/abs/2412.12300)  
 **Code**: [https://github.com/SalesforceAIResearch/Unanswerability_RAGE](https://github.com/SalesforceAIResearch/Unanswerability_RAGE)  
 **Area**: Information Retrieval  
-**Keywords**: RAG Evaluation, Unanswerable Queries, Refusal Ability, Knowledge Base Customization, Evaluation Framework
+**Keywords**: RAG Evaluation, Unanswerable Queries, Refusal Ability, Knowledge Base Customization, Evaluation Framework  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/unanswerability_evaluation_for_retrieval_augmented_generation/](https://en.papernotes.org/ACL2025/information_retrieval/unanswerability_evaluation_for_retrieval_augmented_generation/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1bd5409e9e8c838e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/half-order_fine-tuning_for_diffusion_model_a_recursive_likelihood_ratio_optimize/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/half-order_fine-tuning_for_diffusion_model_a_recursive_likelihood_ratio_optimize/) for clean math rendering, diagrams, and cross-venue search.
+
 # Half-order Fine-Tuning for Diffusion Model: A Recursive Likelihood Ratio Optimizer
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 1bd5409e9e8c838e
 **Code**: [https://github.com/RTkenny/RLR-Optimizer](https://github.com/RTkenny/RLR-Optimizer)  
 **Area**: Image Generation / Diffusion Model Fine-Tuning / Gradient Estimation  
 **Keywords**: Diffusion Model Alignment, Likelihood Ratio Gradient Estimation, Half-order Optimization, Reward Fine-Tuning, Unbiased Low-variance  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/half-order_fine-tuning_for_diffusion_model_a_recursive_likelihood_ratio_optimize/](https://en.papernotes.org/ICLR2026/image_generation/half-order_fine-tuning_for_diffusion_model_a_recursive_likelihood_ratio_optimize/)  
 
 ## TL;DR
 This paper introduces the **Recursive Likelihood Ratio (RLR)** optimizer, which unifies gradient estimation for each step of the diffusion chain into a design space of "First-Order (FO) + Half-Order (HO) + Zero-Order (ZO)". By leveraging the inherent stochastic noise of diffusion models for likelihood ratio estimation, RLR achieves an **unbiased, low-variance, and memory-controllable** gradient estimator for fine-tuning, simultaneously addressing the structural bias of truncated BP and the high variance of Reinforcement Learning (RL).

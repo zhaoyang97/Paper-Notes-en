@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d9f93ea4fb120258
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/time_without_time_pseudo-temporal_representation_for_space-time_super-resolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/time_without_time_pseudo-temporal_representation_for_space-time_super-resolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Time Without Time: Pseudo-Temporal Representation for Space-Time Super-Resolution
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Choi_Time_Without_Time_Pseudo_Temporal_Representation_for_Space-Time_Super-Resolution_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: Image Restoration / Video Super-Resolution  
-**Keywords**: Space-Time Video Super-Resolution, Pre-training, Pseudo-time, Self-supervised, Difficulty-adaptive loss
+**Keywords**: Space-Time Video Super-Resolution, Pre-training, Pseudo-time, Self-supervised, Difficulty-adaptive loss  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/time_without_time_pseudo-temporal_representation_for_space-time_super-resolution/](https://en.papernotes.org/CVPR2026/image_restoration/time_without_time_pseudo-temporal_representation_for_space-time_super-resolution/)  
 
 ## TL;DR
 Addressing the lack of effective pre-training strategies for Space-Time Video Super-Resolution (STVSR), this paper proposes a method that "copies a single image into multiple frames + applies independent random zeroing per frame" to forge a video without real time. This allows the target STVSR network to undergo pre-training by reconstructing clean high-spatio-temporal resolution outputs from degraded pseudo-temporal inputs. A difficulty-adaptive pixel loss is used to focus on hard-to-generate regions. This architecture-agnostic, image-only pre-training improves the PSNR of various STVSR networks by up to +5dB under few-shot fine-tuning.

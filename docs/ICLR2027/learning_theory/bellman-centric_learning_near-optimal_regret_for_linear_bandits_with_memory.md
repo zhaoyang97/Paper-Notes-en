@@ -15,13 +15,17 @@ content_hash: 5e8e11fa0a9a8f71
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/learning_theory/bellman-centric_learning_near-optimal_regret_for_linear_bandits_with_memory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/learning_theory/bellman-centric_learning_near-optimal_regret_for_linear_bandits_with_memory/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bellman-Centric Learning: Near-Optimal Regret for Linear Bandits with Memory
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.05659](https://arxiv.org/abs/2610.05659)  
 **OpenReview**: [https://openreview.net/forum?id=dxNgY9vhAt](https://openreview.net/forum?id=dxNgY9vhAt)  
 **Area**: Learning Theory  
-**Keywords**: linear bandits with memory, endogenous nonstationarity, Bellman planning, rare switching, minimax regret bounds
+**Keywords**: linear bandits with memory, endogenous nonstationarity, Bellman planning, rare switching, minimax regret bounds  
+**Web**: [https://en.papernotes.org/ICLR2027/learning_theory/bellman-centric_learning_near-optimal_regret_for_linear_bandits_with_memory/](https://en.papernotes.org/ICLR2027/learning_theory/bellman-centric_learning_near-optimal_regret_for_linear_bandits_with_memory/)  
 
 ## TL;DR
 For linear and generalized linear bandits where recent actions reshape rewards via a known matrix-valued memory map, this paper proposes RSM-LinUCB and RSM-GLMUCB—combining optimistic reward estimation, discounted Bellman planning, and determinant-doubling rare switching—to decouple memory length $M$ from the $\sqrt{T}$ statistical term into an additive $\widetilde{O}(dRS(M+1)+\sigma d\sqrt{T})$ bound with a matching minimax lower bound.

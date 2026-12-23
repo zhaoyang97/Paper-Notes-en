@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 644843d0373a379c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/aigc_detection/enabling_supervised_learning_of_generative_signatures_for_generalized_ai-generat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/aigc_detection/enabling_supervised_learning_of_generative_signatures_for_generalized_ai-generat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enabling Supervised Learning of Generative Signatures for Generalized AI-Generated Images Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fei_Enabling_Supervised_Learning_of_Generative_Signatures_for_Generalized_AI-Generated_Images_CVPR_2026_paper.html)  
 **Code**: https://github.com/jumpycat/GenSign  
 **Area**: AI Security / AIGC Detection / Visual Forensics  
-**Keywords**: AIGC detection, generative traces, surrogate supervision, dynamic architecture reconstruction, cross-model generalization
+**Keywords**: AIGC detection, generative traces, surrogate supervision, dynamic architecture reconstruction, cross-model generalization  
+**Web**: [https://en.papernotes.org/CVPR2026/aigc_detection/enabling_supervised_learning_of_generative_signatures_for_generalized_ai-generat/](https://en.papernotes.org/CVPR2026/aigc_detection/enabling_supervised_learning_of_generative_signatures_for_generalized_ai-generat/)  
 
 ## TL;DR
 To address the deadlock where "generative traces in AI-generated images lack clean pairs and cannot be extracted via supervised learning," this paper uses a **randomly-structured image reconstructor** to artificially "create traces" on real images. The reconstruction residuals are treated as pseudo-labels to train a **generative signature (GenSign) extractor**, followed by a GenSign + RGB dual-stream classifier for detection, achieving SOTA cross-model generalization across four benchmarks.

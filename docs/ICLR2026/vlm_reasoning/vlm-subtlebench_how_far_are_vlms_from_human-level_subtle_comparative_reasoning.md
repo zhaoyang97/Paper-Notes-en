@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 85386d1689fb98e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/vlm-subtlebench_how_far_are_vlms_from_human-level_subtle_comparative_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/vlm-subtlebench_how_far_are_vlms_from_human-level_subtle_comparative_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # VLM-SubtleBench: How Far Are VLMs from Human-Level Subtle Comparative Reasoning?
 
 - **Conference**: ICLR 2026
@@ -16,6 +19,7 @@ content_hash: 85386d1689fb98e5
 - **Code**: [GitHub](https://github.com/krafton-ai/VLM-SubtleBench) / [Dataset](https://huggingface.co/datasets/KRAFTON/VLM-SubtleBench)
 - **Area**: Multimodal VLM
 - **Keywords**: VLM, Comparative Reasoning, Benchmark, Subtle Differences, Multi-Image
+- **Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/vlm-subtlebench_how_far_are_vlms_from_human-level_subtle_comparative_reasoning/](https://en.papernotes.org/ICLR2026/vlm_reasoning/vlm-subtlebench_how_far_are_vlms_from_human-level_subtle_comparative_reasoning/)
 
 ## TL;DR
 

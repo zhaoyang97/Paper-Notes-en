@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3b75bb5a1780b3b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/adaptive_dual_reasoner_large_reasoning_models_can_think_efficiently_by_hybrid_re/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/adaptive_dual_reasoner_large_reasoning_models_can_think_efficiently_by_hybrid_re/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Dual Reasoner: Large Reasoning Models Can Think Efficiently by Hybrid Reasoning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.10207](https://arxiv.org/abs/2510.10207)  
 **Code**: None (Tencent YouTu Lab)  
 **Area**: LLM Reasoning / LLM Efficiency
-**Keywords**: Reasoning Efficiency, Hybrid Reasoning, Fast-and-Slow Thinking, Entropy Guidance, Reinforcement Learning
+**Keywords**: Reasoning Efficiency, Hybrid Reasoning, Fast-and-Slow Thinking, Entropy Guidance, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/adaptive_dual_reasoner_large_reasoning_models_can_think_efficiently_by_hybrid_re/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/adaptive_dual_reasoner_large_reasoning_models_can_think_efficiently_by_hybrid_re/)  
 
 ## TL;DR
 This paper proposes the Adaptive Dual Reasoner (ADR), which enables reasoning models to dynamically switch between fast thinking (compressing simple reasoning steps) and slow thinking (preserving depth for complex steps). Through SFT cold-start combined with EHPO (Entropy-guided Hybrid Policy Optimization), ADR achieves up to 6.1% accuracy improvement on mathematical reasoning benchmarks while reducing reasoning tokens by 49.5%–59.3%.

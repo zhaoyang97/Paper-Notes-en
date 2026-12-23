@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bc459c25a70219fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/sparkle_a_robust_and_versatile_representation_for_point_cloud-based_human_motion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/sparkle_a_robust_and_versatile_representation_for_point_cloud-based_human_motion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sparkle: A Robust and Versatile Representation for Point Cloud-based Human Motion Capture
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0blfYtdJES](https://openreview.net/forum?id=0blfYtdJES)  
 **Code**: None  
 **Area**: 3D Vision / Human Understanding / Point Cloud Motion Capture  
-**Keywords**: Point cloud motion capture, human representation, skeleton-surface decoupling, SMPL solving, robust generalization
+**Keywords**: Point cloud motion capture, human representation, skeleton-surface decoupling, SMPL solving, robust generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/sparkle_a_robust_and_versatile_representation_for_point_cloud-based_human_motion/](https://en.papernotes.org/ICLR2026/human_understanding/sparkle_a_robust_and_versatile_representation_for_point_cloud-based_human_motion/)  
 
 ## TL;DR
 Addressing the dilemma in point cloud motion capture where "point-level methods are detail-rich but noise-sensitive, while skeletal methods are robust but lose detail," this paper proposes the Sparkle representation—explicitly decoupling and then unifying 24 skeletal joints (internal kinematics) and 32 surface anchors (external geometry). Coupled with the SparkleMotion framework (Point-aligned Skeleton Tracker + Skeleton-guided Anchor Estimator + Sparkle-based SMPL Solver), it sets new SOTAs across 11 datasets, sensors, and occlusion noise.

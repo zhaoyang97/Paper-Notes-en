@@ -16,6 +16,9 @@ tags:
 - Physics Simulation Data
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/3d_generation/articraft_an_agentic_system_for_scalable_articulated_3d_asset_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/3d_generation/articraft_an_agentic_system_for_scalable_articulated_3d_asset_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Articraft: An Agentic System for Scalable Articulated 3D Asset Generation
 
 **Conference**: NeurIPS 2026  
@@ -23,7 +26,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=5ygNle8IdK](https://openreview.net/forum?id=5ygNle8IdK)  
 **Code**: [https://articraft3d.github.io](https://articraft3d.github.io)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Articulated 3D Generation, Agentic System, Code as Geometry, Domain-Specific SDK, Physics Simulation Data
+**Keywords**: Articulated 3D Generation, Agentic System, Code as Geometry, Domain-Specific SDK, Physics Simulation Data  
+**Web**: [https://en.papernotes.org/NeurIPS2026/3d_generation/articraft_an_agentic_system_for_scalable_articulated_3d_asset_generation/](https://en.papernotes.org/NeurIPS2026/3d_generation/articraft_an_agentic_system_for_scalable_articulated_3d_asset_generation/)  
 
 ## TL;DR
 Articraft reframes articulated 3D asset generation into an agentic code-authoring and test-driven repair loop over a dedicated domain-specific SDK, bypassing heavy rendering-based visual inspection to scalably synthesize physics-ready articulated assets, producing Articraft-10K across 245 categories.

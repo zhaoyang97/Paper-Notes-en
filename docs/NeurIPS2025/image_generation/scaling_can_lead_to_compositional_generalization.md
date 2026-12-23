@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7fcce6df68bc5ac9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/scaling_can_lead_to_compositional_generalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/scaling_can_lead_to_compositional_generalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Can Lead to Compositional Generalization
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2507.07207](https://arxiv.org/abs/2507.07207)  
 **Code**: [GitHub](https://github.com/smonsays/scale-compositionality)  
 **Area**: Theoretical Machine Learning / Compositional Generalization
-**Keywords**: compositional generalization, scaling, linear decodability, hyperteacher, MLP
+**Keywords**: compositional generalization, scaling, linear decodability, hyperteacher, MLP  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/scaling_can_lead_to_compositional_generalization/](https://en.papernotes.org/NeurIPS2025/image_generation/scaling_can_lead_to_compositional_generalization/)  
 
 ## TL;DR
 

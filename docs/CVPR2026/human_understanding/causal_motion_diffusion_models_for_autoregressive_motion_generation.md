@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b512a6e695b1a617
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/causal_motion_diffusion_models_for_autoregressive_motion_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/causal_motion_diffusion_models_for_autoregressive_motion_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Causal Motion Diffusion Models for Autoregressive Motion Generation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.22594](https://arxiv.org/abs/2602.22594)  
 **Code**: None  
 **Area**: Human Motion Generation / Diffusion Models  
-**Keywords**: Causal Diffusion, Autoregressive Motion Generation, Text-to-Motion, Streaming Generation, Frame-wise Sampling Schedule
+**Keywords**: Causal Diffusion, Autoregressive Motion Generation, Text-to-Motion, Streaming Generation, Frame-wise Sampling Schedule  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/causal_motion_diffusion_models_for_autoregressive_motion_generation/](https://en.papernotes.org/CVPR2026/human_understanding/causal_motion_diffusion_models_for_autoregressive_motion_generation/)  
 
 ## TL;DR
 

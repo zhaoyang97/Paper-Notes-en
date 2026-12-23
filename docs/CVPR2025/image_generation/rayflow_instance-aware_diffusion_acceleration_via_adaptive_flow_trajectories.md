@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: acc5a0d695cb05a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/rayflow_instance-aware_diffusion_acceleration_via_adaptive_flow_trajectories/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/rayflow_instance-aware_diffusion_acceleration_via_adaptive_flow_trajectories/) for clean math rendering, diagrams, and cross-venue search.
+
 # RayFlow: Instance-Aware Diffusion Acceleration via Adaptive Flow Trajectories
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.07699](https://arxiv.org/abs/2503.07699)  
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: Diffusion acceleration, flow matching, instance-aware trajectories, importance sampling, sampling stability
+**Keywords**: Diffusion acceleration, flow matching, instance-aware trajectories, importance sampling, sampling stability  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/rayflow_instance-aware_diffusion_acceleration_via_adaptive_flow_trajectories/](https://en.papernotes.org/CVPR2025/image_generation/rayflow_instance-aware_diffusion_acceleration_via_adaptive_flow_trajectories/)  
 
 ## TL;DR
 

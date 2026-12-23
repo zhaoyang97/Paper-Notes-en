@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 4db6512743bb1bdd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/reinforcement_learning/attnpo_attention-guided_process_supervision_for_efficient_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/reinforcement_learning/attnpo_attention-guided_process_supervision_for_efficient_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # AttnPO: Attention-Guided Process Supervision for Efficient Reasoning
 
 **Conference**: ACL 2026  
 **arXiv**: [2602.09953](https://arxiv.org/abs/2602.09953)  
 **Code**: [GitHub](https://github.com/NieSYsc20/AttnPO)  
 **Area**: Reinforcement Learning / Efficient Reasoning  
-**Keywords**: Overthinking, Process Supervision, Attention Mechanism, Reinforcement Learning, Reasoning Efficiency
+**Keywords**: Overthinking, Process Supervision, Attention Mechanism, Reinforcement Learning, Reasoning Efficiency  
+**Web**: [https://en.papernotes.org/ACL2026/reinforcement_learning/attnpo_attention-guided_process_supervision_for_efficient_reasoning/](https://en.papernotes.org/ACL2026/reinforcement_learning/attnpo_attention-guided_process_supervision_for_efficient_reasoning/)  
 
 ## TL;DR
 

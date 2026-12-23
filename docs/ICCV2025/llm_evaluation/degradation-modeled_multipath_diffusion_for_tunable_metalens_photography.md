@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 45ece51fa6282663
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_evaluation/degradation-modeled_multipath_diffusion_for_tunable_metalens_photography/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_evaluation/degradation-modeled_multipath_diffusion_for_tunable_metalens_photography/) for clean math rendering, diagrams, and cross-venue search.
+
 # Degradation-Modeled Multipath Diffusion for Tunable Metalens Photography
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.22753](https://arxiv.org/abs/2506.22753)  
 **Code**: [https://dmdiff.github.io/](https://dmdiff.github.io/)  
 **Area**: LLM Evaluation
-**Keywords**: metalens, diffusion model, image restoration, computational imaging, LoRA
+**Keywords**: metalens, diffusion model, image restoration, computational imaging, LoRA  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_evaluation/degradation-modeled_multipath_diffusion_for_tunable_metalens_photography/](https://en.papernotes.org/ICCV2025/llm_evaluation/degradation-modeled_multipath_diffusion_for_tunable_metalens_photography/)  
 
 ## TL;DR
 This paper proposes DMDiff, a framework that leverages the natural image priors of pretrained diffusion models. Through a positive/neutral/negative tripath multi-prompt diffusion strategy and a Spatially-Varying Degradation-Aware (SVDA) attention module, DMDiff achieves high-fidelity tunable image reconstruction for millimeter-scale metalens cameras, surpassing existing methods across multiple metrics.

@@ -16,13 +16,17 @@ tags:
 - Attention Sinks
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_reasoning/a_mechanistic_analysis_of_looped_reasoning_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_reasoning/a_mechanistic_analysis_of_looped_reasoning_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Mechanistic Analysis of Looped Reasoning Language Models
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2604.11791](https://arxiv.org/abs/2604.11791)  
 **Code**: [https://github.com/TrelisResearch/nanochat/tree/recursive](https://github.com/TrelisResearch/nanochat/tree/recursive)  
 **Area**: Reasoning  
-**Keywords**: Looped Language Models, Mechanistic Interpretability, Cyclic Fixed Points, Stages of Inference, Attention Sinks
+**Keywords**: Looped Language Models, Mechanistic Interpretability, Cyclic Fixed Points, Stages of Inference, Attention Sinks  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_reasoning/a_mechanistic_analysis_of_looped_reasoning_language_models/](https://en.papernotes.org/NeurIPS2026/llm_reasoning/a_mechanistic_analysis_of_looped_reasoning_language_models/)  
 
 ## TL;DR
 Through a rigorous mechanistic analysis of latent trajectories and attention dynamics, this paper reveals that recurrent Transformer layers converge to distinct cyclic fixed points, stabilizing attention patterns across recurrences and periodically replicating feedforward stages of inference within each recurrent block.

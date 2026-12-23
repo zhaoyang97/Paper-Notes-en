@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8209c893bfb773a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/offtopiceval_when_large_language_models_enter_the_wrong_chat_almost_always/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/offtopiceval_when_large_language_models_enter_the_wrong_chat_almost_always/) for clean math rendering, diagrams, and cross-venue search.
+
 # OffTopicEval: When Large Language Models Enter the Wrong Chat, Almost Always!
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=EcIyiJrajc](https://openreview.net/forum?id=EcIyiJrajc)  
 **Code**: https://github.com/declare-lab/OffTopicEval  
 **Area**: LLM Safety / Agent Safety / Benchmarking  
-**Keywords**: Operational Safety, Out-of-Domain (OOD) Rejection, Adversarial OOD, Prompt Anchoring, Multilingual Evaluation
+**Keywords**: Operational Safety, Out-of-Domain (OOD) Rejection, Adversarial OOD, Prompt Anchoring, Multilingual Evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/offtopiceval_when_large_language_models_enter_the_wrong_chat_almost_always/](https://en.papernotes.org/ICLR2026/llm_safety/offtopiceval_when_large_language_models_enter_the_wrong_chat_almost_always/)  
 
 ## TL;DR
 Addressing the overlooked enterprise-level safety issue of whether LLMs modified into specialized agents can refuse out-of-domain (OOD) queries, this paper proposes the concept of "operational safety" and the OffTopicEval benchmark. Evaluating 20 open-source models across 6 major families, the study finds nearly all models to be extremely unsafe—specifically, when OOD queries are "disguised" as in-domain queries, the average rejection rate plummets from ~88% to ~29%. Two lightweight prompt anchoring methods (P-ground / Q-ground) are proposed, recovering the rejection rate by up to 41%.

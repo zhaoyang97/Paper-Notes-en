@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 32eacc6eae29f5a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/convergence_of_muon_with_newton-schulz/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/convergence_of_muon_with_newton-schulz/) for clean math rendering, diagrams, and cross-venue search.
+
 # Convergence of Muon with Newton-Schulz
 
 **Conference**: ICLR2026  
 **arXiv**: [2601.19156](https://arxiv.org/abs/2601.19156)  
 **Code**: To be confirmed  
 **Area**: Optimization/Theory  
-**Keywords**: Muon optimizer, Newton-Schulz, polar decomposition, matrix optimization, convergence analysis
+**Keywords**: Muon optimizer, Newton-Schulz, polar decomposition, matrix optimization, convergence analysis  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/convergence_of_muon_with_newton-schulz/](https://en.papernotes.org/ICLR2026/optimization/convergence_of_muon_with_newton-schulz/)  
 
 ## TL;DR
 This paper provides the first non-convex convergence guarantee for the practical Muon optimizer (which uses Newton-Schulz approximation instead of exact SVD polar decomposition). It proves that the convergence rate matches the idealized SVD version up to a constant factor that decays doubly exponentially with the number of Newton-Schulz steps $q$, and that Muon suffers $\sqrt{r}$ times less rank-dependent loss than its vector counterpart SGD-M.

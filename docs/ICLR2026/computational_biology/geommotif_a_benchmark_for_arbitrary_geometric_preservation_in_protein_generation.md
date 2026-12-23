@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 31d07ad91f7533ba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/geommotif_a_benchmark_for_arbitrary_geometric_preservation_in_protein_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/geommotif_a_benchmark_for_arbitrary_geometric_preservation_in_protein_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeomMotif: A Benchmark for Arbitrary Geometric Preservation in Protein Generation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 31d07ad91f7533ba
 **Code**: [GitHub + HuggingFace Dataset](https://openreview.net/forum?id=b4C3zAzRgH) (provided in the paper)  
 **Area**: Computational Biology / Protein Generation / Benchmark  
 **Keywords**: motif scaffolding, geometric preservation, protein generation, SUN score, modality-agnostic benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/geommotif_a_benchmark_for_arbitrary_geometric_preservation_in_protein_generation/](https://en.papernotes.org/ICLR2026/computational_biology/geommotif_a_benchmark_for_arbitrary_geometric_preservation_in_protein_generation/)  
 
 ## TL;DR
 GeomMotif decouples the protein motif scaffolding task from "functional sites," constructing 57 guaranteed solvable, modality-agnostic "pure geometric preservation" tasks. Through a unified SUN (Success × Unique × Novel) metric system, it reveals counterintuitive phenomena, such as structural models significantly outperforming sequence models and structural conditioning potentially interfering with generation.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a49e9105e8ff3701
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/time-evolving_dynamical_system_for_learning_latent_representations_of_mouse_visu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/time-evolving_dynamical_system_for_learning_latent_representations_of_mouse_visu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Time-Evolving Dynamical System for Learning Latent Representations of Mouse Visual Cortex
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2408.07908](https://arxiv.org/abs/2408.07908)  
 **Code**: [Available](https://github.com/Grasshlw/Time-Evolving-Visual-Dynamical-System)  
 **Area**: Interpretability
-**Keywords**: latent variable models, visual neural activity, time-evolving dynamical systems, contrastive learning, mouse visual cortex
+**Keywords**: latent variable models, visual neural activity, time-evolving dynamical systems, contrastive learning, mouse visual cortex  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/time-evolving_dynamical_system_for_learning_latent_representations_of_mouse_visu/](https://en.papernotes.org/NeurIPS2025/interpretability/time-evolving_dynamical_system_for_learning_latent_representations_of_mouse_visu/)  
 
 ## TL;DR
 

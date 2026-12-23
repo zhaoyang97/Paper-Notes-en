@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 883331045d0e7bc2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_pretraining/dipllm_fine-tuning_llm_for_strategic_decision-making_in_diplomacy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_pretraining/dipllm_fine-tuning_llm_for_strategic_decision-making_in_diplomacy/) for clean math rendering, diagrams, and cross-venue search.
+
 # DipLLM: Fine-Tuning LLM for Strategic Decision-Making in Diplomacy
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.09655](https://arxiv.org/abs/2506.09655)  
 **Code**: None  
 **Area**: LLM Pre-training  
-**Keywords**: Diplomacy, LLM agent, fine-tuning, autoregressive factorization, Nash equilibrium
+**Keywords**: Diplomacy, LLM agent, fine-tuning, autoregressive factorization, Nash equilibrium  
+**Web**: [https://en.papernotes.org/ICML2025/llm_pretraining/dipllm_fine-tuning_llm_for_strategic_decision-making_in_diplomacy/](https://en.papernotes.org/ICML2025/llm_pretraining/dipllm_fine-tuning_llm_for_strategic_decision-making_in_diplomacy/)  
 
 ## TL;DR
 This paper proposes DipLLM, which decomposes the exponential combinatorial action space of Board Game Diplomacy into unit-level decision sequences through an autoregressive factorization framework, and fine-tunes an LLM to learn equilibrium strategies, outperforming Cicero using only 1.5% of its training data.

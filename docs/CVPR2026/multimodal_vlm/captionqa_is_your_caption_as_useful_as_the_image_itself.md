@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 287a766dae6b6746
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/captionqa_is_your_caption_as_useful_as_the_image_itself/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/captionqa_is_your_caption_as_useful_as_the_image_itself/) for clean math rendering, diagrams, and cross-venue search.
+
 # CaptionQA: Is Your Caption as Useful as the Image Itself?
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 287a766dae6b6746
 **Code**: https://captionqa.github.io/website/ (Project page with open-source construction pipeline)  
 **Area**: Multimodal VLM  
 **Keywords**: Image Caption Evaluation, Downstream Utility, QA-on-caption, Multimodal Benchmark, Domain Taxonomy  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/captionqa_is_your_caption_as_useful_as_the_image_itself/](https://en.papernotes.org/CVPR2026/multimodal_vlm/captionqa_is_your_caption_as_useful_as_the_image_itself/)  
 
 ## TL;DR
 CaptionQA redefines "caption quality" as "whether the caption can substitute for the image in downstream tasks." By using a text-only LLM to answer 33,027 dense multiple-choice questions based solely on captions, it measures exactly how much usable information is lost relative to the original image. Results show even the strongest closed-source models suffer a 9–16% utility drop, while open-source models drop over 40% in Embodied AI scenarios.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a00fe366760ef991
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/occmamba_semantic_occupancy_prediction_with_state_space_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/occmamba_semantic_occupancy_prediction_with_state_space_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # OccMamba: Semantic Occupancy Prediction with State Space Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2408.09859](https://arxiv.org/abs/2408.09859)  
 **Code**: [https://github.com/USTCLH/OccMamba](https://github.com/USTCLH/OccMamba)  
 **Area**: Autonomous Driving / 3D Perception / Semantic Occupancy Prediction  
-**Keywords**: Semantic Occupancy, Mamba, Hilbert Curve, LiDAR-Camera Fusion, Long-range Modeling
+**Keywords**: Semantic Occupancy, Mamba, Hilbert Curve, LiDAR-Camera Fusion, Long-range Modeling  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/occmamba_semantic_occupancy_prediction_with_state_space_models/](https://en.papernotes.org/CVPR2025/autonomous_driving/occmamba_semantic_occupancy_prediction_with_state_space_models/)  
 
 ## TL;DR
 OccMamba introduces SSM/Mamba into outdoor semantic occupancy prediction. It serializes 3D voxels into 1D sequences via a height-prioritized 2D Hilbert flattening strategy, and uses a hierarchical Mamba structure coupled with a local context processor to model both global and local contexts. It achieves state-of-the-art (SOTA) results on OpenOccupancy, SemanticKITTI, and SemanticPOSS, with GPU memory consumption far lower than Transformer-based approaches.

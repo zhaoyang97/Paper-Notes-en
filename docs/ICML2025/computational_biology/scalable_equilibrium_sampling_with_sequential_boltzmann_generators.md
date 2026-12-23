@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ab4af2383e99c291
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/computational_biology/scalable_equilibrium_sampling_with_sequential_boltzmann_generators/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/computational_biology/scalable_equilibrium_sampling_with_sequential_boltzmann_generators/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scalable Equilibrium Sampling with Sequential Boltzmann Generators
 
 **Conference**: ICML2025  
 **arXiv**: [2502.18462](https://arxiv.org/abs/2502.18462)  
 **Code**: [GitHub](https://github.com/transferable-samplers/transferable-samplers)  
 **Area**: Computational Biology  
-**Keywords**: Boltzmann Generators, Normalizing Flows, Molecular Sampling, Annealed Langevin Dynamics, Protein Peptides
+**Keywords**: Boltzmann Generators, Normalizing Flows, Molecular Sampling, Annealed Langevin Dynamics, Protein Peptides  
+**Web**: [https://en.papernotes.org/ICML2025/computational_biology/scalable_equilibrium_sampling_with_sequential_boltzmann_generators/](https://en.papernotes.org/ICML2025/computational_biology/scalable_equilibrium_sampling_with_sequential_boltzmann_generators/)  
 
 ## TL;DR
 SBG achieves efficient equilibrium sampling of hexapeptide (66 atoms) systems in Cartesian coordinates for the first time by utilizing a Transformer-based normalizing flow (TarFlow) and sequential Monte Carlo with annealed Langevin dynamics.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 384b5688a82aa847
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/llmscape/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/llmscape/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLMscape
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.07161](https://arxiv.org/abs/2511.07161)  
 **Code**: None  
 **Area**: Human-Computer Interaction / LLM Agent / Interactive Art
-**Keywords**: Interactive Installation, LLM Agent, Embodied Cognition, Multimodal Perception, Collaborative Sensemaking
+**Keywords**: Interactive Installation, LLM Agent, Embodied Cognition, Multimodal Perception, Collaborative Sensemaking  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/llmscape/](https://en.papernotes.org/NeurIPS2025/robotics/llmscape/)  
 
 ## TL;DR
 

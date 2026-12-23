@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6d3fb250473e287d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/reasoning_scaffolding_distilling_the_flow_of_thought_from_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/reasoning_scaffolding_distilling_the_flow_of_thought_from_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reasoning Scaffolding: Distilling the Flow of Thought from LLMs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FcuJY1dK7s](https://openreview.net/forum?id=FcuJY1dK7s)  
 **Code**: https://github.com/xywen97/ReasoningScaffolding  
 **Area**: LLM Reasoning / Knowledge Distillation  
-**Keywords**: Reasoning Distillation, Semantic Signals, Flow of Thought, Multi-task Learning, Small Model Reasoning
+**Keywords**: Reasoning Distillation, Semantic Signals, Flow of Thought, Multi-task Learning, Small Model Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/reasoning_scaffolding_distilling_the_flow_of_thought_from_llms/](https://en.papernotes.org/ICLR2026/llm_reasoning/reasoning_scaffolding_distilling_the_flow_of_thought_from_llms/)  
 
 ## TL;DR
 This paper proposes **Reasoning Scaffolding**, which moves beyond verbatim cloning of teacher rationales. It abstracts the teacher's long chain-of-thought into a sequence of discrete, interpretable "semantic signals" (e.g., contrast, supplement, conclusion) acting as a scaffold. Small models are trained with a dual-task objective: "predict the next signal + generate the next step guided by the signal," transferring the **algorithmic structure** of reasoning rather than surface text. This method significantly outperforms existing distillation approaches in accuracy and logical consistency on benchmarks like GSM8K and StrategyQA.

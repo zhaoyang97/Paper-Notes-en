@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bcd82b2bb07f7db9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/learning_theory/generalizing_analogical_inference_from_boolean_to_continuous_domains/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/learning_theory/generalizing_analogical_inference_from_boolean_to_continuous_domains/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generalizing Analogical Inference from Boolean to Continuous Domains
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.10416](https://arxiv.org/abs/2511.10416)  
 **Code**: None  
 **Area**: AI Foundations / Analogical Reasoning
-**Keywords**: analogical reasoning, Boolean domain generalization, continuous domain regression, generalized mean, error bounds
+**Keywords**: analogical reasoning, Boolean domain generalization, continuous domain regression, generalized mean, error bounds  
+**Web**: [https://en.papernotes.org/AAAI2026/learning_theory/generalizing_analogical_inference_from_boolean_to_continuous_domains/](https://en.papernotes.org/AAAI2026/learning_theory/generalizing_analogical_inference_from_boolean_to_continuous_domains/)  
 
 ## TL;DR
 

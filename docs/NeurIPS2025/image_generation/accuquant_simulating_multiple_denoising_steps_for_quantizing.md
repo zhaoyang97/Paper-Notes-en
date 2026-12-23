@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 768f29eb378d0455
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/accuquant_simulating_multiple_denoising_steps_for_quantizing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/accuquant_simulating_multiple_denoising_steps_for_quantizing/) for clean math rendering, diagrams, and cross-venue search.
+
 # AccuQuant: Simulating Multiple Denoising Steps for Quantizing Diffusion Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.20348](https://arxiv.org/abs/2510.20348)  
 **Code**: None  
 **Area**: Image Generation
-**Keywords**: Post-training quantization, diffusion models, error accumulation, multi-step sampling simulation, O(1) memory optimization
+**Keywords**: Post-training quantization, diffusion models, error accumulation, multi-step sampling simulation, O(1) memory optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/accuquant_simulating_multiple_denoising_steps_for_quantizing/](https://en.papernotes.org/NeurIPS2025/image_generation/accuquant_simulating_multiple_denoising_steps_for_quantizing/)  
 
 ## TL;DR
 

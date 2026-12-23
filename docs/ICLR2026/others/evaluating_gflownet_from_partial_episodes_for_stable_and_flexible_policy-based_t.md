@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 43417dd63e24530a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/evaluating_gflownet_from_partial_episodes_for_stable_and_flexible_policy-based_t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/evaluating_gflownet_from_partial_episodes_for_stable_and_flexible_policy-based_t/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluating GFlowNet from Partial Episodes for Stable and Flexible Policy-Based Training
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.01047](https://arxiv.org/abs/2603.01047)  
 **Code**: [github.com/niupuhua1234/Sub-EB](https://github.com/niupuhua1234/Sub-EB)  
 **Area**: Others  
-**Keywords**: GFlowNet, Policy Gradient, Evaluation Function, Flow Balance, Combinatorial Optimization
+**Keywords**: GFlowNet, Policy Gradient, Evaluation Function, Flow Balance, Combinatorial Optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/others/evaluating_gflownet_from_partial_episodes_for_stable_and_flexible_policy-based_t/](https://en.papernotes.org/ICLR2026/others/evaluating_gflownet_from_partial_episodes_for_stable_and_flexible_policy-based_t/)  
 
 ## TL;DR
 

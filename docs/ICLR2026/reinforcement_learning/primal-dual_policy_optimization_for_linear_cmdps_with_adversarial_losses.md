@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e4ff83f6a99d7449
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/primal-dual_policy_optimization_for_linear_cmdps_with_adversarial_losses/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/primal-dual_policy_optimization_for_linear_cmdps_with_adversarial_losses/) for clean math rendering, diagrams, and cross-venue search.
+
 # Primal-Dual Policy Optimization for Linear CMDPs with Adversarial Losses
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=baP3Dw7bWO](https://openreview.net/forum?id=baP3Dw7bWO)  
 **Code**: Not released  
 **Area**: Reinforcement Learning / Safe RL / Constrained MDP Theory  
-**Keywords**: Linear CMDP, Adversarial Losses, Primal-Dual, Policy Optimization, Covering Number
+**Keywords**: Linear CMDP, Adversarial Losses, Primal-Dual, Policy Optimization, Covering Number  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/primal-dual_policy_optimization_for_linear_cmdps_with_adversarial_losses/](https://en.papernotes.org/ICLR2026/reinforcement_learning/primal-dual_policy_optimization_for_linear_cmdps_with_adversarial_losses/)  
 
 ## TL;DR
 This paper proposes the first primal-dual policy optimization algorithm for finite-horizon linear CMDPs with adversarial losses and stochastic costs. By employing a novel "weighted LogSumExp softmax policy" combined with periodic policy mixing and regularized dual updates, it achieves sublinear regret and constraint violation (both $\tilde{O}(K^{3/4})$) while controlling the covering number of the policy class and the dual variables.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a99bcebef5f48152
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/biobench_a_blueprint_to_move_beyond_imagenet_for_scientific_ml_benchmarks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/biobench_a_blueprint_to_move_beyond_imagenet_for_scientific_ml_benchmarks/) for clean math rendering, diagrams, and cross-venue search.
+
 # BioBench: A Blueprint to Move Beyond ImageNet for Scientific ML Benchmarks
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.16315](https://arxiv.org/abs/2511.16315)  
 **Code**: [github.com/samuelstevens/biobench](https://github.com/samuelstevens/biobench)  
 **Area**: Model Compression
-**Keywords**: Ecological Imagery, Visual Benchmark, ImageNet Limitations, Transfer Learning, AI for Science
+**Keywords**: Ecological Imagery, Visual Benchmark, ImageNet Limitations, Transfer Learning, AI for Science  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/biobench_a_blueprint_to_move_beyond_imagenet_for_scientific_ml_benchmarks/](https://en.papernotes.org/NeurIPS2025/model_compression/biobench_a_blueprint_to_move_beyond_imagenet_for_scientific_ml_benchmarks/)  
 
 ## TL;DR
 BioBench is proposed as a unified benchmark spanning 9 ecological vision tasks, 4 taxonomic kingdoms, 6 image modalities, and 3.1 million images. It demonstrates that ImageNet top-1 accuracy explains only 34% of the variance across ecological tasks, and that approximately 30% of model rankings are incorrect among frontier models exceeding 75% accuracy.

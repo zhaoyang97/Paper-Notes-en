@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 14c2352d1dc4626a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/agenthijack_benchmarking_computer_use_agent_robustness_to_common_environment_cor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/agenthijack_benchmarking_computer_use_agent_robustness_to_common_environment_cor/) for clean math rendering, diagrams, and cross-venue search.
+
 # AgentHijack: Benchmarking Computer Use Agent Robustness to Common Environment Corruptions
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 14c2352d1dc4626a
 **Code**: https://AgentHijack.github.io  
 **Area**: LLM Agent / Multimodal Robustness  
 **Keywords**: computer-use agent, GUI Agent, environment corruption, robustness evaluation, DA-GRPO  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/agenthijack_benchmarking_computer_use_agent_robustness_to_common_environment_cor/](https://en.papernotes.org/ICML2026/multimodal_vlm/agenthijack_benchmarking_computer_use_agent_robustness_to_common_environment_cor/)  
 
 ## TL;DR
 This paper proposes AgentHijack, a benchmark that evaluates the robustness of computer-use agents using 9 categories of configurable everyday environment corruptions. Furthermore, it introduces DA-GRPO to strengthen grounding and an onlooker for behavioral summarization and environment checking, improving the average success rate of UI-TARS-1.5-7B from 18.74% to 22.89%.

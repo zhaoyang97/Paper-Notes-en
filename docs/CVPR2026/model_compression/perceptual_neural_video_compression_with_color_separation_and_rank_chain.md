@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 57fcdce41b6257c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/perceptual_neural_video_compression_with_color_separation_and_rank_chain/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/perceptual_neural_video_compression_with_color_separation_and_rank_chain/) for clean math rendering, diagrams, and cross-venue search.
+
 # Perceptual Neural Video Compression with Color Separation and Rank Chain
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 57fcdce41b6257c4
 **Code**: https://github.com/lxz-nan/PNVC-CR  
 **Area**: Neural Video Compression / Image & Video Restoration  
 **Keywords**: Neural Video Compression, Perceptual Quality, Luma-Chroma Separation, Rank Chain Loss, Variable Bitrate  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/perceptual_neural_video_compression_with_color_separation_and_rank_chain/](https://en.papernotes.org/CVPR2026/model_compression/perceptual_neural_video_compression_with_color_separation_and_rank_chain/)  
 
 ## TL;DR
 To address the issues of existing neural video compression focusing solely on PSNR, neglecting the human eye's perceptual differences between luma and chroma, and inconsistent perceptual quality under variable bitrates, this paper proposes PNVC-CR. This framework combines a "luma-chroma separated dual-codec framework (PNVC-C)" with "rate-rank chain adversarial optimization (Rc-GAN)," achieving BD-rate savings of 77.71% / 53.94% / 54.44% / 42.27% on perceptual metrics like LPIPS / DISTS / KID / FID relative to VTM, while maintaining objective fidelity.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2ccd22ee2974a4c7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_pretraining/context-cir_learning_from_concepts_in_text_for_composed_image_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_pretraining/context-cir_learning_from_concepts_in_text_for_composed_image_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # ConText-CIR: Learning from Concepts in Text for Composed Image Retrieval
 
 **Conference**: CVPR 2025  
@@ -22,7 +25,8 @@ content_hash: 2ccd22ee2974a4c7
 **Code**: [mvrl/ConText-CIR](https://github.com/mvrl/ConText-CIR)  
 **Institution**: Washington University in St. Louis / Saint Louis University / George Washington University  
 **Area**: Image Retrieval / Vision-Language Models  
-**Keywords**: Composed Image Retrieval, Text Concept-Consistency, CLIP, zero-shot retrieval, synthetic data
+**Keywords**: Composed Image Retrieval, Text Concept-Consistency, CLIP, zero-shot retrieval, synthetic data  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_pretraining/context-cir_learning_from_concepts_in_text_for_composed_image_retrieval/](https://en.papernotes.org/CVPR2025/llm_pretraining/context-cir_learning_from_concepts_in_text_for_composed_image_retrieval/)  
 
 ## TL;DR
 The ConText-CIR framework is proposed, which utilizes a Text Concept-Consistency loss to align noun phrases in text modifications with corresponding regions in the query image. Combined with a synthetic data generation pipeline, it achieves SOTA performance on multiple CIR benchmarks.

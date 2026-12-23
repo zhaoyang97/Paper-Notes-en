@@ -11,12 +11,17 @@ tags:
   - Associative Memory
 content_hash: f70be46243d16111
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/video_understanding/active_adversarial_perturbation-driven_associative_memory_retrieval_for_rgb-even/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/video_understanding/active_adversarial_perturbation-driven_associative_memory_retrieval_for_rgb-even/) for clean math rendering, diagrams, and cross-venue search.
+
 # Active Adversarial Perturbation-driven Associative Memory Retrieval for RGB-Event Visual Object Tracking
 
 **Conference**: AAAI 2027 (acceptance reported by the authors)  
 **arXiv**: [2606.26455](https://arxiv.org/abs/2606.26455)  
 **Area**: Video Understanding  
 **Keywords**: single-object tracking, RGB-event vision, missing modalities, associative memory, Hopfield retrieval  
+**Web**: [https://en.papernotes.org/AAAI2027/video_understanding/active_adversarial_perturbation-driven_associative_memory_retrieval_for_rgb-even/](https://en.papernotes.org/AAAI2027/video_understanding/active_adversarial_perturbation-driven_associative_memory_retrieval_for_rgb-even/)  
 
 ## TL;DR
 

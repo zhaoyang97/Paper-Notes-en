@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 7600dd0f033ffe9b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/certified_but_fooled_breaking_certified_defences_with_ghost_certificates/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/certified_but_fooled_breaking_certified_defences_with_ghost_certificates/) for clean math rendering, diagrams, and cross-venue search.
+
 # Certified but Fooled! Breaking Certified Defences with Ghost Certificates
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.14003](https://arxiv.org/abs/2511.14003)  
 **Code**: [github.com/ghostcert](https://github.com/ghostcert)  
 **Area**: Other
-**Keywords**: adversarial attack, certified defence, randomized smoothing, certificate spoofing, region-based perturbation
+**Keywords**: adversarial attack, certified defence, randomized smoothing, certificate spoofing, region-based perturbation  
+**Web**: [https://en.papernotes.org/AAAI2026/others/certified_but_fooled_breaking_certified_defences_with_ghost_certificates/](https://en.papernotes.org/AAAI2026/others/certified_but_fooled_breaking_certified_defences_with_ghost_certificates/)  
 
 ## TL;DR
 

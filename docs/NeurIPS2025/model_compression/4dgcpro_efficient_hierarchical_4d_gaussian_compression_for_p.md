@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cb6c0d3b5a67fdf2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/4dgcpro_efficient_hierarchical_4d_gaussian_compression_for_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/4dgcpro_efficient_hierarchical_4d_gaussian_compression_for_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # 4DGCPro: Efficient Hierarchical 4D Gaussian Compression for Progressive Volumetric Video Streaming
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.17513](https://arxiv.org/abs/2509.17513)  
 **Code**: [Project Page](https://mediax-sjtu.github.io/4DGCPro) (code to be released)  
 **Area**: Model Compression
-**Keywords**: 4D Gaussian Splatting, Progressive Streaming, Volumetric Video Compression, Hierarchical Representation, Entropy Coding
+**Keywords**: 4D Gaussian Splatting, Progressive Streaming, Volumetric Video Compression, Hierarchical Representation, Entropy Coding  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/4dgcpro_efficient_hierarchical_4d_gaussian_compression_for_p/](https://en.papernotes.org/NeurIPS2025/model_compression/4dgcpro_efficient_hierarchical_4d_gaussian_compression_for_p/)  
 
 ## TL;DR
 

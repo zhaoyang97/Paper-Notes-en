@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b31d04bb385c1f7e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/geovis_geospatially_rewarded_visual_search_for_remote_sensing_visual_grounding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/geovis_geospatially_rewarded_visual_search_for_remote_sensing_visual_grounding/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeoViS: Geospatially Rewarded Visual Search for Remote Sensing Visual Grounding
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: b31d04bb385c1f7e
 **Code**: https://github.com/Zhang-Peirong/GeoVis  
 **Area**: Remote Sensing Visual Grounding / Multimodal VLM  
 **Keywords**: Remote Sensing Visual Grounding, Visual Search, MCTS, Geospatial Reward, MLLM  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/geovis_geospatially_rewarded_visual_search_for_remote_sensing_visual_grounding/](https://en.papernotes.org/CVPR2026/remote_sensing/geovis_geospatially_rewarded_visual_search_for_remote_sensing_visual_grounding/)  
 
 ## TL;DR
 GeoViS reformulates remote sensing visual grounding from a "one-step box regression" into a two-stage process: first, a reward-guided tree-based visual search locates the sub-region most likely to contain the target, and then this sub-region serves as a visual cue for conditional grounding. A unified VisualRAG model simultaneously provides reward evaluation, action guidance, and grounding inference, achieving SOTA performance on metrics like Pr@0.5 across five benchmarks.

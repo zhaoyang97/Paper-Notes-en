@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: 337ca32153770662
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_pretraining/linmix_data_mixing_as_linear_domain_attribution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_pretraining/linmix_data_mixing_as_linear_domain_attribution/) for clean math rendering, diagrams, and cross-venue search.
+
 # LinMix: Data Mixing as Linear Domain Attribution
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.37390](https://arxiv.org/abs/2610.37390)  
 **OpenReview**: [https://openreview.net/forum?id=VO8iMqGA6p](https://openreview.net/forum?id=VO8iMqGA6p)  
 **Area**: Pretraining  
-**Keywords**: Data Mixing, Pretraining, Domain Attribution, Optimal Experimental Design, Vertex Sampling
+**Keywords**: Data Mixing, Pretraining, Domain Attribution, Optimal Experimental Design, Vertex Sampling  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_pretraining/linmix_data_mixing_as_linear_domain_attribution/](https://en.papernotes.org/ICLR2027/llm_pretraining/linmix_data_mixing_as_linear_domain_attribution/)  
 
 ## TL;DR
 This paper reframes regression-based LLM pretraining data mixing as a linear domain attribution problem and introduces LinMix, a hyperparameter-free paired vertex sampling design on the capped simplex that enables an interpretable OLS linear fit without candidate search, beating RegMix and Olmix on 1B OLMo2 (+11% average accuracy across 288 domains) and 4B Qwen3.5 (+46.1% relative on MBPP, +14.4% on GSM8K).

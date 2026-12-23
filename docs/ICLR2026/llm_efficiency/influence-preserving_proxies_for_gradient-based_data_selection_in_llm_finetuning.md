@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 536ea993a2873a11
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/influence-preserving_proxies_for_gradient-based_data_selection_in_llm_finetuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/influence-preserving_proxies_for_gradient-based_data_selection_in_llm_finetuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Influence-Preserving Proxies for Gradient-Based Data Selection in LLM Fine-Tuning
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 536ea993a2873a11
 **Code**: [https://github.com/csr16/IProX](https://github.com/csr16/IProX)  
 **Area**: LLM Efficiency / Data Selection  
 **Keywords**: Gradient Data Selection, Influence Function, TracIn, Proxy Models, Low-Rank Compression, SVD, Supervised Fine-Tuning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/influence-preserving_proxies_for_gradient-based_data_selection_in_llm_finetuning/](https://en.papernotes.org/ICLR2026/llm_efficiency/influence-preserving_proxies_for_gradient-based_data_selection_in_llm_finetuning/)  
 
 ## TL;DR
 IPROX abandons off-the-shelf small models as proxies for gradient-based influence data selection. Instead, it "distills" a low-rank proxy that preserves influence information directly from the target LLM—combining influence-weighted SVD compression with gradient-alignment fine-tuning. This allows a smaller proxy to outperform larger off-the-shelf models in data selection tasks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4119489d22912095
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/meshsplatting_differentiable_rendering_with_opaque_meshes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/meshsplatting_differentiable_rendering_with_opaque_meshes/) for clean math rendering, diagrams, and cross-venue search.
+
 # MeshSplatting: Differentiable Rendering with Opaque Meshes
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Held_MeshSplatting_Differentiable_Rendering_with_Opaque_Meshes_CVPR_2026_paper.html)  
 **Code**: None (Project page only: https://meshsplatting.github.io/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Novel View Synthesis, Differentiable Rendering, Triangle Mesh, Constrained Delaunay Triangulation, Opaque Primitives
+**Keywords**: Novel View Synthesis, Differentiable Rendering, Triangle Mesh, Constrained Delaunay Triangulation, Opaque Primitives  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/meshsplatting_differentiable_rendering_with_opaque_meshes/](https://en.papernotes.org/CVPR2026/3d_reconstruction/meshsplatting_differentiable_rendering_with_opaque_meshes/)  
 
 ## TL;DR
 MeshSplatting reformulates the "point cloud/triangle soup" paradigm of 3DGS/triangle splatting into the end-to-end optimization of a connected, opaque, vertex-colored triangle mesh. By utilizing shared vertices, constrained Delaunay triangulation, and opacity/smoothness scheduling, it directly produces meshes compatible with game engines like Unity without post-processing. It improves PSNR on MipNeRF360/T&T by +0.69 dB while achieving 2× faster training and 2× lower GPU memory consumption.

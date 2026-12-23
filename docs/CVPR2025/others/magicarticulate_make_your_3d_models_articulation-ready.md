@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bfaf266b5589c940
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/magicarticulate_make_your_3d_models_articulation-ready/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/magicarticulate_make_your_3d_models_articulation-ready/) for clean math rendering, diagrams, and cross-venue search.
+
 # MagicArticulate: Make Your 3D Models Articulation-Ready
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.12135](https://arxiv.org/abs/2502.12135)  
 **Code**: [GitHub](https://chaoyuesong.github.io/MagicArticulate)  
 **Area**: LLM Evaluation  
-**Keywords**: 3D articulation, skeleton generation, skinning weight prediction, auto-regressive transformer, functional diffusion, Articulation-XL
+**Keywords**: 3D articulation, skeleton generation, skinning weight prediction, auto-regressive transformer, functional diffusion, Articulation-XL  
+**Web**: [https://en.papernotes.org/CVPR2025/others/magicarticulate_make_your_3d_models_articulation-ready/](https://en.papernotes.org/CVPR2025/others/magicarticulate_make_your_3d_models_articulation-ready/)  
 
 ## TL;DR
 

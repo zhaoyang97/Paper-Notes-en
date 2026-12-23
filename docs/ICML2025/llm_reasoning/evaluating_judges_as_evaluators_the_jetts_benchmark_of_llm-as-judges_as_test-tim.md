@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: fcd8482c6a1efeb4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_reasoning/evaluating_judges_as_evaluators_the_jetts_benchmark_of_llm-as-judges_as_test-tim/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_reasoning/evaluating_judges_as_evaluators_the_jetts_benchmark_of_llm-as-judges_as_test-tim/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluating Judges as Evaluators: The JETTS Benchmark of LLM-as-Judges as Test-Time Scaling Evaluators
 
 **Conference**: ICML 2025  
@@ -24,6 +27,7 @@ content_hash: fcd8482c6a1efeb4
 **Code**: Yes (see paper)  
 **Area**: LLM Inference / Evaluation Systems / Test-Time Scaling  
 **Keywords**: LLM-as-Judge, Test-Time Scaling, Reward Model, Reranking, Beam Search, Critique, JETTS  
+**Web**: [https://en.papernotes.org/ICML2025/llm_reasoning/evaluating_judges_as_evaluators_the_jetts_benchmark_of_llm-as-judges_as_test-tim/](https://en.papernotes.org/ICML2025/llm_reasoning/evaluating_judges_as_evaluators_the_jetts_benchmark_of_llm-as-judges_as_test-tim/)  
 
 ## TL;DR
 

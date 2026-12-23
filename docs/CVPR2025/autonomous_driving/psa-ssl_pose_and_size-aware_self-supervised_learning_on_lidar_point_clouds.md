@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 242a0a0d2df1adcb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/psa-ssl_pose_and_size-aware_self-supervised_learning_on_lidar_point_clouds/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/psa-ssl_pose_and_size-aware_self-supervised_learning_on_lidar_point_clouds/) for clean math rendering, diagrams, and cross-venue search.
+
 # PSA-SSL: Pose and Size-aware Self-Supervised Learning on LiDAR Point Clouds
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.13914](https://arxiv.org/abs/2503.13914)  
 **Code**: [GitHub](https://github.com/TRAILab/PSA-SSL)  
 **Area**: Autonomous Driving  
-**Keywords**: Self-Supervised Learning, Point Cloud Representation, LiDAR Cross-Sensor, Bounding Box Regression, Contrastive Learning
+**Keywords**: Self-Supervised Learning, Point Cloud Representation, LiDAR Cross-Sensor, Bounding Box Regression, Contrastive Learning  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/psa-ssl_pose_and_size-aware_self-supervised_learning_on_lidar_point_clouds/](https://en.papernotes.org/CVPR2025/autonomous_driving/psa-ssl_pose_and_size-aware_self-supervised_learning_on_lidar_point_clouds/)  
 
 ## TL;DR
 

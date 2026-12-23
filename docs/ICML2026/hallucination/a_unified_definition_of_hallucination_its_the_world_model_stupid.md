@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bd95c5af62e44e8f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/hallucination/a_unified_definition_of_hallucination_its_the_world_model_stupid/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/hallucination/a_unified_definition_of_hallucination_its_the_world_model_stupid/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Unified Definition of Hallucination: It's The World Model, Stupid!
 
 **Conference**: ICML2026  
 **arXiv**: [2512.21577](https://arxiv.org/abs/2512.21577)  
 **Code**: To be confirmed (Supporting benchmark is HalluWorld, Liu et al. 2026)  
 **Area**: Hallucination / LLM Evaluation Theory  
-**Keywords**: Hallucination definition, reference world model, conflict policy, evaluation benchmark, position paper
+**Keywords**: Hallucination definition, reference world model, conflict policy, evaluation benchmark, position paper  
+**Web**: [https://en.papernotes.org/ICML2026/hallucination/a_unified_definition_of_hallucination_its_the_world_model_stupid/](https://en.papernotes.org/ICML2026/hallucination/a_unified_definition_of_hallucination_its_the_world_model_stupid/)  
 
 ## TL;DR
 This is a position paper advocating that "hallucinations" across various tasks—translation, summarization, open-domain QA, RAG, multimodal, and agents—be unified as one phenomenon: **user-observable, inaccurate world modeling relative to a "reference world model."** Every scenario is simply a different configuration of the "$(W, V, P)$" triplet (Reference World $W$, View Function $V$, Conflict Policy $P$), converging fragmented definitions into a universal template for generating large-scale, comparable benchmarks.

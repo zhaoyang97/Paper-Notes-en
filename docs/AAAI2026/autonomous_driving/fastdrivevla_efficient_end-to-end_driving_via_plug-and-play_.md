@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: dbaa462116e712d8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/fastdrivevla_efficient_end-to-end_driving_via_plug-and-play_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/fastdrivevla_efficient_end-to-end_driving_via_plug-and-play_/) for clean math rendering, diagrams, and cross-venue search.
+
 # FastDriveVLA: Efficient End-to-End Driving via Plug-and-Play Reconstruction-based Token Pruning
 
 **Conference**: AAAI 2026
 **arXiv**: [2507.23318](https://arxiv.org/abs/2507.23318)  
 **Code**: Not released  
 **Area**: Multimodal VLM / Autonomous Driving
-**Keywords**: VLA model acceleration, visual token pruning, foreground reconstruction, autonomous driving, plug-and-play
+**Keywords**: VLA model acceleration, visual token pruning, foreground reconstruction, autonomous driving, plug-and-play  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/fastdrivevla_efficient_end-to-end_driving_via_plug-and-play_/](https://en.papernotes.org/AAAI2026/autonomous_driving/fastdrivevla_efficient_end-to-end_driving_via_plug-and-play_/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 480fd0feb593d372
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/position_beyond_sensitive_attributes_ml_fairness_should_quantify_structural_inju/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/position_beyond_sensitive_attributes_ml_fairness_should_quantify_structural_inju/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position: Beyond Sensitive Attributes, ML Fairness Should Quantify Structural Injustice via Social Determinants
 
 **Conference**: ICML 2026  
 **arXiv**: [2508.08337](https://arxiv.org/abs/2508.08337)  
 **Code**: None (Position Paper)  
 **Area**: Safety  
-**Keywords**: Algorithmic Fairness, Structural Injustice, Social Determinants, Sensitive Attributes, Causal Fairness
+**Keywords**: Algorithmic Fairness, Structural Injustice, Social Determinants, Sensitive Attributes, Causal Fairness  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/position_beyond_sensitive_attributes_ml_fairness_should_quantify_structural_inju/](https://en.papernotes.org/ICML2026/llm_safety/position_beyond_sensitive_attributes_ml_fairness_should_quantify_structural_inju/)  
 
 ## TL;DR
 This is an ICML position paper: the authors argue that ML fairness research must move beyond focusing solely on "sensitive attributes" like race/sex and must include "social determinants" (contextual variables such as neighborhood, ADI, school funding, and healthcare accessibility) in audits. Using a theoretical model of university admissions, US Census data, and semi-synthetic experiments on breast cancer screening, they demonstrate that mitigation strategies centered only on sensitive attributes may inadvertently create new forms of structural injustice.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eab21dbe08e68211
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/graph_learning/s-dag_a_subject-based_directed_acyclic_graph_for_multi-agent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/graph_learning/s-dag_a_subject-based_directed_acyclic_graph_for_multi-agent/) for clean math rendering, diagrams, and cross-venue search.
+
 # S-DAG: A Subject-Based Directed Acyclic Graph for Multi-Agent Heterogeneous Reasoning
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.06727](https://arxiv.org/abs/2511.06727)  
 **Code**: [https://github.com/WanyuGroup/AAAI2026_S-DAG](https://github.com/WanyuGroup/AAAI2026_S-DAG)  
 **Area**: Graph Learning
-**Keywords**: Subject-level analysis, directed acyclic graph, GNN reasoning, expert model composition, heterogeneous reasoning
+**Keywords**: Subject-level analysis, directed acyclic graph, GNN reasoning, expert model composition, heterogeneous reasoning  
+**Web**: [https://en.papernotes.org/AAAI2026/graph_learning/s-dag_a_subject-based_directed_acyclic_graph_for_multi-agent/](https://en.papernotes.org/AAAI2026/graph_learning/s-dag_a_subject-based_directed_acyclic_graph_for_multi-agent/)  
 
 ## TL;DR
 This paper proposes S-DAG, which uses a GNN to identify relevant subjects and their dependencies from a given question, constructing a directed acyclic graph. Subject nodes are matched to the most capable expert LLMs (14 domain-specific models of 7–13B parameters), and collaborative reasoning proceeds in DAG topological order (supporting subjects → dominant subject). The resulting small-model pool surpasses GPT-4o-mini (59.73 vs. 58.52) and approaches the performance of a 72B model.

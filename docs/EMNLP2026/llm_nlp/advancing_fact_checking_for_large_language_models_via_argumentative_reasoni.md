@@ -13,6 +13,9 @@ date: 2026-11-10
 content_hash: 60fb550a408e129f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_nlp/advancing_fact_checking_for_large_language_models_via_argumentative_reasoni/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_nlp/advancing_fact_checking_for_large_language_models_via_argumentative_reasoni/) for clean math rendering, diagrams, and cross-venue search.
+
 # Advancing Fact-Checking for Large Language Models via Argumentative Reasoning
 
 **Conference**: EMNLP 2026  
@@ -20,6 +23,7 @@ content_hash: 60fb550a408e129f
 **Code**: [https://github.com/ZyraChen/ArgCheck](https://github.com/ZyraChen/ArgCheck)  
 **Area**: LLM (Other)  
 **Keywords**: LLM Fact-Checking, Argumentative Reasoning, Abstract Argumentation Framework, Adversarial Retrieval, MAVEN Benchmark  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_nlp/advancing_fact_checking_for_large_language_models_via_argumentative_reasoni/](https://en.papernotes.org/EMNLP2026/llm_nlp/advancing_fact_checking_for_large_language_models_via_argumentative_reasoni/)  
 
 ## TL;DR
 Addressing confirmation bias in retrieval and multi-source evidence conflict in real-world claim verification, this paper introduces ArgCheck, a neuro-symbolic framework coupling multi-round adversarial Pro-Con evidence collection with formal Dung abstract argumentation under grounded semantics, improving Macro-F1 by 5.39 and 11.10 points on MAVEN and AVeriTeC, respectively.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 817c10f248784cdf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/detecting_adversarial_data_using_perturbation_forgery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/detecting_adversarial_data_using_perturbation_forgery/) for clean math rendering, diagrams, and cross-venue search.
+
 # Detecting Adversarial Data Using Perturbation Forgery
 
 **Conference**: CVPR 2025  
 **arXiv**: [2405.16226](https://arxiv.org/abs/2405.16226)  
 **Code**: [https://github.com/cc13qq/PFD](https://github.com/cc13qq/PFD)  
 **Area**: Image Generation  
-**Keywords**: Adversarial Detection, Perturbation Forgery, Noise Distribution, Open Cover, Generalization Detection
+**Keywords**: Adversarial Detection, Perturbation Forgery, Noise Distribution, Open Cover, Generalization Detection  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/detecting_adversarial_data_using_perturbation_forgery/](https://en.papernotes.org/CVPR2025/image_generation/detecting_adversarial_data_using_perturbation_forgery/)  
 
 ## TL;DR
 By modeling the Gaussian distribution of adversarial noise and proving its proximity relation, the Perturbation Forgery method is proposed to continuously perturb the noise distribution during training to form an open cover. Combined with sparse masks to generate pseudo-adversarial data to train a binary classifier, using only the noise distribution from a single attack (FGSM) can generalize to detect various unseen attacks, including gradient-based, GAN-based, diffusion-based, and physical attacks, achieving an AUROC of 0.99+ with extremely low inference overhead.

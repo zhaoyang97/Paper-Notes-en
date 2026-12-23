@@ -14,12 +14,16 @@ date: 2026-11-10
 content_hash: a46f5846e4643609
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/identify_classify_act_per-instruction_controlled_compliance_for_llms_over_extern/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/identify_classify_act_per-instruction_controlled_compliance_for_llms_over_extern/) for clean math rendering, diagrams, and cross-venue search.
+
 # Identify, Classify, Act: Per-Instruction Controlled Compliance for LLMs over External Data
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1092/)  
 **Area**: LLM Reasoning  
-**Keywords**: External-Data Instruction Classification, Indirect Prompt Injection Defense, Controlled Compliance, Generative Judge, Reinforcement Learning
+**Keywords**: External-Data Instruction Classification, Indirect Prompt Injection Defense, Controlled Compliance, Generative Judge, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/identify_classify_act_per-instruction_controlled_compliance_for_llms_over_extern/](https://en.papernotes.org/EMNLP2026/llm_reasoning/identify_classify_act_per-instruction_controlled_compliance_for_llms_over_extern/)  
 
 ## TL;DR
 To break the fundamental safety-utility tradeoff where models either over-refuse or over-comply when parsing untrusted external inputs, this paper formalizes the External-Data Instruction Classification (EDIC) task, introduces a scene-grounded counterfactual data synthesis pipeline, and develops a generative judge that delivers decomposed rewards to guide CoT policy models via GRPO to selectively follow beneficial instructions while rejecting adversarial prompt injections.

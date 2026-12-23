@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 0c725f20809807b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/weak_correlations_as_the_underlying_principle_for_linearization_of_gradient-base/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/weak_correlations_as_the_underlying_principle_for_linearization_of_gradient-base/) for clean math rendering, diagrams, and cross-venue search.
+
 # Weak Correlations as the Underlying Principle for Linearization of Gradient-Based Learning Systems
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=vokk8t1gnp](https://openreview.net/forum?id=vokk8t1gnp)  
 **Code**: Available (The paper states that the experimental code has been open-sourced)  
 **Area**: Learning Theory / Training Dynamics  
-**Keywords**: Weak Derivative Correlation, NTK Linearization, Random Tensor Asymptotics, Wide Neural Networks, SGD Dynamics
+**Keywords**: Weak Derivative Correlation, NTK Linearization, Random Tensor Asymptotics, Wide Neural Networks, SGD Dynamics  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/weak_correlations_as_the_underlying_principle_for_linearization_of_gradient-base/](https://en.papernotes.org/ICLR2026/learning_theory/weak_correlations_as_the_underlying_principle_for_linearization_of_gradient-base/)  
 
 ## TL;DR
 This paper proposes that "weak derivative correlations" are the fundamental criterion for parameter-space linearization in gradient-based learning systems. As long as the correlation between first-order and higher-order derivatives at initialization decays with width, the training dynamics will approach the Neural Tangent Kernel (NTK) linear model. Furthermore, this deviation can be bounded by a width-dependent upper limit during SGD training.

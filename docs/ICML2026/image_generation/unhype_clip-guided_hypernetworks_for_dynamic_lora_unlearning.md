@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2f792fdda0a565c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/unhype_clip-guided_hypernetworks_for_dynamic_lora_unlearning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/unhype_clip-guided_hypernetworks_for_dynamic_lora_unlearning/) for clean math rendering, diagrams, and cross-venue search.
+
 # UnHype: CLIP-Guided Hypernetworks for Dynamic LoRA Unlearning
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.03410](https://arxiv.org/abs/2602.03410)  
 **Code**: Yes (Note: See the code on GitHub, specific address TBD)  
 **Area**: Image Generation / Diffusion Model Concept Unlearning  
-**Keywords**: Machine Unlearning, Diffusion Models, Hypernetworks, LoRA, CLIP Conditioning
+**Keywords**: Machine Unlearning, Diffusion Models, Hypernetworks, LoRA, CLIP Conditioning  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/unhype_clip-guided_hypernetworks_for_dynamic_lora_unlearning/](https://en.papernotes.org/ICML2026/image_generation/unhype_clip-guided_hypernetworks_for_dynamic_lora_unlearning/)  
 
 ## TL;DR
 UnHype utilizes a hypernetwork with CLIP text embeddings as input to dynamically generate LoRA weights at inference time—generating LoRAs that suppress a concept when encountered while generating near-zero LoRAs for normal concepts. This transforms static unlearning (training one LoRA per concept) into amortized unlearning (on-the-fly adapter generation), supporting both Stable Diffusion and Flux.

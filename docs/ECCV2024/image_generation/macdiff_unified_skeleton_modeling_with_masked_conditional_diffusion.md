@@ -10,11 +10,15 @@ date: 2026-05-08
 content_hash: c190f8a173fc4dfc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/macdiff_unified_skeleton_modeling_with_masked_conditional_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/macdiff_unified_skeleton_modeling_with_masked_conditional_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # MacDiff: Unified Skeleton Modeling with Masked Conditional Diffusion
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.10473](https://arxiv.org/abs/2409.10473)  
-**Area**: Image Generation
+**Area**: Image Generation  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/macdiff_unified_skeleton_modeling_with_masked_conditional_diffusion/](https://en.papernotes.org/ECCV2024/image_generation/macdiff_unified_skeleton_modeling_with_masked_conditional_diffusion/)  
 
 ## TL;DR
 

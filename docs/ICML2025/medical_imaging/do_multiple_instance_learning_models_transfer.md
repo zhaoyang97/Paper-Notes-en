@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 54c036a67f5d320b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/medical_imaging/do_multiple_instance_learning_models_transfer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/medical_imaging/do_multiple_instance_learning_models_transfer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do Multiple Instance Learning Models Transfer?
 
 **Conference**: ICML2025 Spotlight  
 **arXiv**: [2506.09022](https://arxiv.org/abs/2506.09022)  
 **Code**: [mahmoodlab/MIL-Lab](https://github.com/mahmoodlab/MIL-Lab)  
 **Area**: Medical Image  
-**Keywords**: Multiple Instance Learning, Transfer Learning, Computational Pathology, Slide Foundation Model, Pancancer Pretraining
+**Keywords**: Multiple Instance Learning, Transfer Learning, Computational Pathology, Slide Foundation Model, Pancancer Pretraining  
+**Web**: [https://en.papernotes.org/ICML2025/medical_imaging/do_multiple_instance_learning_models_transfer/](https://en.papernotes.org/ICML2025/medical_imaging/do_multiple_instance_learning_models_transfer/)  
 
 ## TL;DR
 

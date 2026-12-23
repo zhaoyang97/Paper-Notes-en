@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b149b0820069cffc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/qvla_not_all_channels_are_equal_in_vision-language-action_models_quantization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/qvla_not_all_channels_are_equal_in_vision-language-action_models_quantization/) for clean math rendering, diagrams, and cross-venue search.
+
 # QVLA: Not All Channels Are Equal in Vision-Language-Action Model's Quantization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TpL2nXanru](https://openreview.net/forum?id=TpL2nXanru)  
 **Code**: https://github.com/AutoLab-SAI-SJTU/QVLA  
 **Area**: Model Compression / VLA / Robotics  
-**Keywords**: VLA Quantization, Channel-level Mixed Precision, Action Space Sensitivity, Unified Quantization + Pruning, Greedy Bit-reduction
+**Keywords**: VLA Quantization, Channel-level Mixed Precision, Action Space Sensitivity, Unified Quantization + Pruning, Greedy Bit-reduction  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/qvla_not_all_channels_are_equal_in_vision-language-action_models_quantization/](https://en.papernotes.org/ICLR2026/model_compression/qvla_not_all_channels_are_equal_in_vision-language-action_models_quantization/)  
 
 ## TL;DR
 QVLA identifies that directly applying "uniform bit-width quantization" from LLMs to VLA models causes collapse due to action error accumulation. It proposes a fine-grained quantization framework governed by **action space sensitivity**, assigning $\{0,2,4,8,16\}$ bits (where 0 indicates pruning) to individual weight channels. On LIBERO, it allows OpenVLA-OFT to maintain a 98.9% success rate while using only 29.2% of VRAM and achieving a 1.49× speedup.

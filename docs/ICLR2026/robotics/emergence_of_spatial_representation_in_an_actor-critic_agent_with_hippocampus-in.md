@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f9bba21e4b0467d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/emergence_of_spatial_representation_in_an_actor-critic_agent_with_hippocampus-in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/emergence_of_spatial_representation_in_an_actor-critic_agent_with_hippocampus-in/) for clean math rendering, diagrams, and cross-venue search.
+
 # Emergence of Spatial Representation in an Actor-Critic Agent with Hippocampus-Inspired Sequence Generator
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.09951](https://arxiv.org/abs/2510.09951)  
 **Code**: [Available](https://github.com/xiaoxionglin/SF_hipposlam)  
 **Area**: Reinforcement Learning  
-**Keywords**: Hippocampal Sequence Generator, Spatial Representation, Actor-Critic, Sparse Coding, Place Cells
+**Keywords**: Hippocampal Sequence Generator, Spatial Representation, Actor-Critic, Sparse Coding, Place Cells  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/emergence_of_spatial_representation_in_an_actor-critic_agent_with_hippocampus-in/](https://en.papernotes.org/ICLR2026/robotics/emergence_of_spatial_representation_in_an_actor-critic_agent_with_hippocampus-in/)  
 
 ## TL;DR
 Inspired by the intrinsic recurrent loops in the hippocampal CA3 region, this paper proposes a minimal sequence generator (shift register) integrated with an actor-critic agent. This approach achieves maze navigation using sparse visual inputs while facilitating the emergence of neurobiological phenomena such as place fields, DG orthogonalization, distance-dependent spatial kernels, and task-dependent remapping.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 2ce489f4798141b4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/intermediate_n-gramming_deterministic_and_fast_n-grams_for_large_n_and_large_dat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/intermediate_n-gramming_deterministic_and_fast_n-grams_for_large_n_and_large_dat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Intermediate N-Gramming: Deterministic and Fast N-Grams For Large N and Large Datasets
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.14955](https://arxiv.org/abs/2511.14955)  
 **Code**: [GitHub](https://github.com/rcurtin/Intergrams)  
 **Area**: High-Performance Computing / Data Mining
-**Keywords**: n-gram computation, hardware-aware algorithms, cache-friendly, Zipf distribution, multi-pass scanning
+**Keywords**: n-gram computation, hardware-aware algorithms, cache-friendly, Zipf distribution, multi-pass scanning  
+**Web**: [https://en.papernotes.org/AAAI2026/others/intermediate_n-gramming_deterministic_and_fast_n-grams_for_large_n_and_large_dat/](https://en.papernotes.org/AAAI2026/others/intermediate_n-gramming_deterministic_and_fast_n-grams_for_large_n_and_large_dat/)  
 
 ## TL;DR
 

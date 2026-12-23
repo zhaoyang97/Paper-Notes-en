@@ -15,11 +15,15 @@ date: 2026-05-08
 content_hash: 1fb6d90ad081abf5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/towards_robust_multi-modal_semantic_segmentation_with_teacher-student_framework_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/towards_robust_multi-modal_semantic_segmentation_with_teacher-student_framework_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Robust Multi-Modal Semantic Segmentation with Teacher-Student Framework and Hybrid Prototype Distillation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tan_Towards_Robust_Multi-Modal_Semantic_Segmentation_with_Teacher-Student_Framework_and_Hybrid_CVPR_2026_paper.html)  
-**Keywords**: Multi-modal semantic segmentation, missing modality robustness, self-distillation, prototype distillation, teacher-student feedback
+**Keywords**: Multi-modal semantic segmentation, missing modality robustness, self-distillation, prototype distillation, teacher-student feedback  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/towards_robust_multi-modal_semantic_segmentation_with_teacher-student_framework_/](https://en.papernotes.org/CVPR2026/segmentation/towards_robust_multi-modal_semantic_segmentation_with_teacher-student_framework_/)  
 
 ## TL;DR
 RobustSeg is proposed—a teacher-student self-distillation framework with a feedback loop. Using a "cross-modal prototype distillation + primary modality IFV distillation" hybrid strategy (HPD), the model maintains robustness during sensor loss or degradation while incurring almost no loss in full-modality accuracy (+2.40% mIoU on DeLiVER for missing modalities, and only -0.1% for full modalities).

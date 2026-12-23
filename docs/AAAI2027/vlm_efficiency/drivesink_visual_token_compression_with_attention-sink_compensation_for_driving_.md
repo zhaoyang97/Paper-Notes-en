@@ -12,6 +12,9 @@ tags:
 content_hash: 2d65fc69df5af54e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/vlm_efficiency/drivesink_visual_token_compression_with_attention-sink_compensation_for_driving_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/vlm_efficiency/drivesink_visual_token_compression_with_attention-sink_compensation_for_driving_/) for clean math rendering, diagrams, and cross-venue search.
+
 # DriveSink: Visual Token Compression with Attention-Sink Compensation for Driving MLLMs
 
 **Conference**: AAAI 2027 (acceptance is author-reported only)  
@@ -19,6 +22,7 @@ content_hash: 2d65fc69df5af54e
 **Code**: [https://github.com/msls38/DriveSink](https://github.com/msls38/DriveSink)  
 **Area**: Multimodal Efficiency  
 **Keywords**: visual token compression, attention sink, multi-view video, inference acceleration  
+**Web**: [https://en.papernotes.org/AAAI2027/vlm_efficiency/drivesink_visual_token_compression_with_attention-sink_compensation_for_driving_/](https://en.papernotes.org/AAAI2027/vlm_efficiency/drivesink_visual_token_compression_with_attention-sink_compensation_for_driving_/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dc88739cf49deea0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/code_intelligence/utboost_rigorous_evaluation_of_coding_agents_on_swe-bench/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/code_intelligence/utboost_rigorous_evaluation_of_coding_agents_on_swe-bench/) for clean math rendering, diagrams, and cross-venue search.
+
 # UTBoost: Rigorous Evaluation of Coding Agents on SWE-Bench
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.09289](https://arxiv.org/abs/2506.09289)  
 **Code**: [github.com/CUHK-Shenzhen-SE/UTBoost](https://github.com/CUHK-Shenzhen-SE/UTBoost)  
 **Area**: Other (Software Engineering/Code Generation Evaluation)  
-**Keywords**: SWE-Bench, Test Case Augmentation, Code Generation Evaluation, Metamorphic Testing, LLM Coding Agents
+**Keywords**: SWE-Bench, Test Case Augmentation, Code Generation Evaluation, Metamorphic Testing, LLM Coding Agents  
+**Web**: [https://en.papernotes.org/ACL2025/code_intelligence/utboost_rigorous_evaluation_of_coding_agents_on_swe-bench/](https://en.papernotes.org/ACL2025/code_intelligence/utboost_rigorous_evaluation_of_coding_agents_on_swe-bench/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 55a27d651b605506
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/learning_differentiable_hierarchies_in_3d_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/learning_differentiable_hierarchies_in_3d_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Differentiable Hierarchies in 3D Gaussian Splatting
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Pan_Learning_Differentiable_Hierarchies_in_3D_Gaussian_Splatting_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Level-of-Detail, Differentiable Hierarchy, Model Pruning, Continuous Hierarchy Learning
+**Keywords**: 3D Gaussian Splatting, Level-of-Detail, Differentiable Hierarchy, Model Pruning, Continuous Hierarchy Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/learning_differentiable_hierarchies_in_3d_gaussian_splatting/](https://en.papernotes.org/CVPR2026/3d_reconstruction/learning_differentiable_hierarchies_in_3d_gaussian_splatting/)  
 
 ## TL;DR
 The authors append a learnable "level scalar" to each Gaussian and utilize a differentiable decreasing step function (DDSF) to simultaneously optimize full-model rendering and hierarchy ordering in a single-stage training. This allows 3DGS to perform LoD rendering and pruning for any number of Gaussians without multi-stage training, with a training overhead of only ~10% compared to standard 3DGS.

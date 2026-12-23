@@ -13,13 +13,17 @@ date: 2026-12-18
 content_hash: 784794a71aedbd7e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/multimodal_vlm/where_mllms_fail_and_why_causal_task_decomposition_for_capability_failure_diagno/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/multimodal_vlm/where_mllms_fail_and_why_causal_task_decomposition_for_capability_failure_diagno/) for clean math rendering, diagrams, and cross-venue search.
+
 # Where MLLMs Fail and Why: Causal Task Decomposition for Capability Failure Diagnosis
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.38851](https://arxiv.org/abs/2609.38851)  
 **OpenReview**: [https://openreview.net/forum?id=al2VWDI7lR](https://openreview.net/forum?id=al2VWDI7lR)  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Large Language Models, Causal Task Decomposition, Capability Failure Diagnosis, Structural Causal Model, Diagnostic Benchmark
+**Keywords**: Multimodal Large Language Models, Causal Task Decomposition, Capability Failure Diagnosis, Structural Causal Model, Diagnostic Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2027/multimodal_vlm/where_mllms_fail_and_why_causal_task_decomposition_for_capability_failure_diagno/](https://en.papernotes.org/ICLR2027/multimodal_vlm/where_mllms_fail_and_why_causal_task_decomposition_for_capability_failure_diagno/)  
 
 ## TL;DR
 This paper introduces a structural causal model (SCM) framework with ternary input interventions and the 33,000+-question CADET benchmark to separate intrinsic MLLM capability deficits from cascading upstream errors, showing that correct prerequisites eliminate 54% of cognitive errors and a single high-leverage prerequisite recovers 84% of full-prerequisite gains.

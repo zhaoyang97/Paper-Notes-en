@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 09113dbc8fce6c58
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/segmentation/segment_and_matte_anything_in_a_unified_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/segmentation/segment_and_matte_anything_in_a_unified_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Segment and Matte Anything in a Unified Model (SAMA)
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.12147](https://arxiv.org/abs/2601.12147)  
 **Authors**: Zezhong Fan, Xiaohan Li, Topojoy Biswas, Kaushiki Nag, Kannan Achan
 **Area**: Image Segmentation / Image Matting
-**Keywords**: SAM Extension, Unified Segmentation and Matting, Multi-View Local Encoder, Local-Adapter, Interactive Segmentation, Alpha Matting
+**Keywords**: SAM Extension, Unified Segmentation and Matting, Multi-View Local Encoder, Local-Adapter, Interactive Segmentation, Alpha Matting  
+**Web**: [https://en.papernotes.org/AAAI2026/segmentation/segment_and_matte_anything_in_a_unified_model/](https://en.papernotes.org/AAAI2026/segmentation/segment_and_matte_anything_in_a_unified_model/)  
 
 ## TL;DR
 This paper proposes SAMA — a lightweight extension of SAM that introduces a Multi-View Local Encoder (MVLE) to capture fine-grained local features, a Local-Adapter to inject local details into the decoding process, and dual task-specific prediction heads. With only a 1.8% parameter increase, SAMA achieves high-quality interactive segmentation and alpha matting simultaneously within a unified model, reaching state-of-the-art performance on DIS-5K and multiple matting benchmarks.

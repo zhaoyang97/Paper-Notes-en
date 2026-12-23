@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: 2604184500000000
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/learning_theory/random_matrix_theory_of_early-stopped_gradient_flow_a_transient_bbp_scenario/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/learning_theory/random_matrix_theory_of_early-stopped_gradient_flow_a_transient_bbp_scenario/) for clean math rendering, diagrams, and cross-venue search.
+
 # Random Matrix Theory of Early-Stopped Gradient Flow: A Transient BBP Scenario
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2604.18450](https://arxiv.org/abs/2604.18450)  
 **OpenReview**: [https://openreview.net/forum?id=lycAOHlEXy](https://openreview.net/forum?id=lycAOHlEXy)  
 **Area**: Learning Theory  
-**Keywords**: Random Matrix Theory, Early Stopping, BBP Transition, Gradient Flow, Covariance Anisotropy
+**Keywords**: Random Matrix Theory, Early Stopping, BBP Transition, Gradient Flow, Covariance Anisotropy  
+**Web**: [https://en.papernotes.org/NeurIPS2026/learning_theory/random_matrix_theory_of_early-stopped_gradient_flow_a_transient_bbp_scenario/](https://en.papernotes.org/NeurIPS2026/learning_theory/random_matrix_theory_of_early-stopped_gradient_flow_a_transient_bbp_scenario/)  
 
 ## TL;DR
 This paper analyzes gradient flow dynamics in a linear teacher-student setting with two-block input covariance anisotropy, establishing an exact $2\times 2$ Dyson equation and rank-two determinant condition to analytically characterize a transient BBP transition that acts as a solvable spectral mechanism for early stopping.

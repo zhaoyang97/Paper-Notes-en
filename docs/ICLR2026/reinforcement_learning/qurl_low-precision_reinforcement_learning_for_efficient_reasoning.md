@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bcce2e7f9bf8bf0e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/qurl_low-precision_reinforcement_learning_for_efficient_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/qurl_low-precision_reinforcement_learning_for_efficient_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # QuRL: Low-Precision Reinforcement Learning for Efficient Reasoning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eG0bpCwdKn](https://openreview.net/forum?id=eG0bpCwdKn)  
 **Code**: To be confirmed  
 **Area**: LLM Reasoning / Reinforcement Learning / Model Compression  
-**Keywords**: RLVR, Quantized rollout, Decoupled PPO, Adaptive Clipping, Reasoning LLMs
+**Keywords**: RLVR, Quantized rollout, Decoupled PPO, Adaptive Clipping, Reasoning LLMs  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/qurl_low-precision_reinforcement_learning_for_efficient_reasoning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/qurl_low-precision_reinforcement_learning_for_efficient_reasoning/)  
 
 ## TL;DR
 QuRL eliminates the 70% training time bottleneck in RLVR by using a **quantized actor for rollout decoding**. By introducing Adaptive Clipping Range (ACR) and Update-Aware Quantization (UAQ), it stabilizes the off-policy bias introduced by quantization, achieving 20%–80% speedup in INT8/FP8 rollout with almost no performance degradation.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 6fe9a4f80279962b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/code_intelligence/algoveri_an_aligned_benchmark_for_verified_code_generation_on_classical_algorith/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/code_intelligence/algoveri_an_aligned_benchmark_for_verified_code_generation_on_classical_algorith/) for clean math rendering, diagrams, and cross-venue search.
+
 # AlgoVeri: An Aligned Benchmark for Verified Code Generation on Classical Algorithms
 
 **Conference**: ICML 2026  
@@ -23,6 +26,7 @@ content_hash: 6fe9a4f80279962b
 **Code**: https://github.com/haoyuzhao123/algoveri  
 **Area**: Code Intelligence / Formal Verification / Verified Code Generation  
 **Keywords**: verified code generation, formal verification, Dafny, Verus, Lean, algorithm benchmark  
+**Web**: [https://en.papernotes.org/ICML2026/code_intelligence/algoveri_an_aligned_benchmark_for_verified_code_generation_on_classical_algorith/](https://en.papernotes.org/ICML2026/code_intelligence/algoveri_an_aligned_benchmark_for_verified_code_generation_on_classical_algorith/)  
 
 ## TL;DR
 AlgoVeri constructs a strictly aligned benchmark for verified code generation of classical algorithms across Dafny, Verus, and Lean. It demonstrates that current LLMs still face significant gaps in handling complex global invariants, system-level constraints, and explicit proof search, with success rates in Lean and Verus being substantially lower than those in Dafny.

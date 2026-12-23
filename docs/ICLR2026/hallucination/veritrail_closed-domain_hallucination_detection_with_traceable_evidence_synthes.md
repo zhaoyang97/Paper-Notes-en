@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: a8565a1f47e889df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/hallucination/veritrail_closed-domain_hallucination_detection_with_traceable_evidence_synthes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/hallucination/veritrail_closed-domain_hallucination_detection_with_traceable_evidence_synthes/) for clean math rendering, diagrams, and cross-venue search.
+
 # VeriTrail: Closed-Domain Hallucination Detection with Traceability
 
 **Conference**: ICLR2026  
 **arXiv**: [2505.21786](https://arxiv.org/abs/2505.21786)  
 **Code**: [Datasets](https://aka.ms/veritrail-datasets)  
 **Area**: Hallucination Detection  
-**Keywords**: hallucination detection, faithfulness evaluation, traceability, multi-generative-step, DAG
+**Keywords**: hallucination detection, faithfulness evaluation, traceability, multi-generative-step, DAG  
+**Web**: [https://en.papernotes.org/ICLR2026/hallucination/veritrail_closed-domain_hallucination_detection_with_traceable_evidence_synthes/](https://en.papernotes.org/ICLR2026/hallucination/veritrail_closed-domain_hallucination_detection_with_traceable_evidence_synthes/)  
 
 ## TL;DR
 VeriTrail is proposed—the first closed-domain hallucination detection method providing traceability for multi-generative-step (MGS) processes. It models the generation process as a Directed Acyclic Graph (DAG) and verifies facts layer-by-layer along paths while establishing the first MGS datasets containing all intermediate outputs and human annotations.

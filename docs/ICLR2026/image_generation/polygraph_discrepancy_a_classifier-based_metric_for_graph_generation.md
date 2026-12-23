@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5217d6d71c2f509f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/polygraph_discrepancy_a_classifier-based_metric_for_graph_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/polygraph_discrepancy_a_classifier-based_metric_for_graph_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # PolyGraph Discrepancy: a classifier-based metric for graph generation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.06122](https://arxiv.org/abs/2510.06122)  
 **Code**: PolyGraph Open Source Library (mentioned in text, to be publicly released)  
 **Area**: Graph Generative Model Evaluation  
-**Keywords**: Graph Generation, Jensen-Shannon Distance, Classifier-based Evaluation, MMD, TabPFN
+**Keywords**: Graph Generation, Jensen-Shannon Distance, Classifier-based Evaluation, MMD, TabPFN  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/polygraph_discrepancy_a_classifier-based_metric_for_graph_generation/](https://en.papernotes.org/ICLR2026/image_generation/polygraph_discrepancy_a_classifier-based_metric_for_graph_generation/)  
 
 ## TL;DR
 

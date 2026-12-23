@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8c83fa28e97387f4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/loc-decomp_llm_autoformalization_via_logical_concept_decomposition_and_iterative/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/loc-decomp_llm_autoformalization_via_logical_concept_decomposition_and_iterative/) for clean math rendering, diagrams, and cross-venue search.
+
 # LoC-Decomp: LLM Autoformalization via Logical Concept Decomposition and Iterative Feedback Correction
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 8c83fa28e97387f4
 **Code**: [https://github.com/jzshischolar/auto-Formalization](https://github.com/jzshischolar/auto-Formalization)  
 **Area**: LLM Reasoning / Autoformalization / Neuro-symbolic Systems  
 **Keywords**: Autoformalization, Lean 4, Semantic Consistency Check, Logical Concept Decomposition, Iterative Feedback Correction  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/loc-decomp_llm_autoformalization_via_logical_concept_decomposition_and_iterative/](https://en.papernotes.org/ICLR2026/llm_reasoning/loc-decomp_llm_autoformalization_via_logical_concept_decomposition_and_iterative/)  
 
 ## TL;DR
 LoC-Decomp utilizes a CoT-like "Logical Concept Decomposition" template to decompose natural language mathematical propositions into modular Lean 4 components. It then employs a "divide-and-conquer back-translation" approach for fine-grained semantic consistency self-checking. By integrating semantic errors and compiler syntax errors into an alternating iterative rectification loop, it elevates the formalization success rate on PutnamBench from the previous SOTA of 75% to 93.09%.

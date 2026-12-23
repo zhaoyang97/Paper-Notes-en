@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 667798bafc4e992a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/self_supervised/mitigating_label_shift_in_tabular_in-context_learning_via_test-time_posterior_ad/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/self_supervised/mitigating_label_shift_in_tabular_in-context_learning_via_test-time_posterior_ad/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mitigating Label Shift in Tabular In-Context Learning via Test-Time Posterior Adjustment
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.04363](https://arxiv.org/abs/2605.04363)  
 **Code**: https://github.com/seunghan96/DistPFN (Available)  
 **Area**: Tabular Foundation Models / In-Context Learning / Test-Time Adaptation / Label Shift  
-**Keywords**: TabPFN, label shift, posterior adjustment, temperature scaling, plug-in correction
+**Keywords**: TabPFN, label shift, posterior adjustment, temperature scaling, plug-in correction  
+**Web**: [https://en.papernotes.org/ICML2026/self_supervised/mitigating_label_shift_in_tabular_in-context_learning_via_test-time_posterior_ad/](https://en.papernotes.org/ICML2026/self_supervised/mitigating_label_shift_in_tabular_in-context_learning_via_test-time_posterior_ad/)  
 
 ## TL;DR
 This work proposes posterior correction for "Tabular Foundation Models" such as TabPFN, which feed training sets directly into attention mechanisms as context. It identifies severe overfitting to the training set's majority class and introduces DistPFN: a posterior reweighting method using $\tilde{p}(y) \propto \hat{p}(y)^2 / p_{train}(y)$. Across 253 OpenML datasets, it improves the accuracy of TabPFN-v2 from 72.7% to 76.9% under strong label shift ($\beta=5$) without retraining, test-prior estimation, or architectural modifications.

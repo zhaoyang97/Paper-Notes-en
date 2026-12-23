@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b6d58067ef20a48b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/hallucination/seca_semantically_equivalent_and_coherent_attacks_for_eliciting_llm_hallucinatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/hallucination/seca_semantically_equivalent_and_coherent_attacks_for_eliciting_llm_hallucinatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # SECA: Semantically Equivalent and Coherent Attacks for Eliciting LLM Hallucinations
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.04398](https://arxiv.org/abs/2510.04398)  
 **Code**: [GitHub](https://github.com/Buyun-Liang/SECA)  
 **Area**: Hallucination Detection
-**Keywords**: LLM hallucination, adversarial attack, semantic equivalence, zeroth-order optimization, prompt robustness
+**Keywords**: LLM hallucination, adversarial attack, semantic equivalence, zeroth-order optimization, prompt robustness  
+**Web**: [https://en.papernotes.org/NeurIPS2025/hallucination/seca_semantically_equivalent_and_coherent_attacks_for_eliciting_llm_hallucinatio/](https://en.papernotes.org/NeurIPS2025/hallucination/seca_semantically_equivalent_and_coherent_attacks_for_eliciting_llm_hallucinatio/)  
 
 ## TL;DR
 This paper proposes SECA (Semantically Equivalent and Coherent Attacks), a realistic prompt perturbation framework that elicits LLM hallucinations while preserving semantic equivalence and coherence, achieving higher attack success rates on multiple-choice QA tasks with near-zero semantic errors.

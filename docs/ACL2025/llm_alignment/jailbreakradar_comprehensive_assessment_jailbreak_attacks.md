@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9a1209a2cac45afe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/jailbreakradar_comprehensive_assessment_jailbreak_attacks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/jailbreakradar_comprehensive_assessment_jailbreak_attacks/) for clean math rendering, diagrams, and cross-venue search.
+
 # JailbreakRadar: Comprehensive Assessment of Jailbreak Attacks Against LLMs
 
 **Conference**: ACL 2025  
 **arXiv**: [2402.05668](https://arxiv.org/abs/2402.05668)  
 **Code**: None  
 **Area**: LLM Alignment  
-**Keywords**: Jailbreak Attacks, LLM Safety, Attack Classification, Defense Evaluation, Benchmark
+**Keywords**: Jailbreak Attacks, LLM Safety, Attack Classification, Defense Evaluation, Benchmark  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/jailbreakradar_comprehensive_assessment_jailbreak_attacks/](https://en.papernotes.org/ACL2025/llm_alignment/jailbreakradar_comprehensive_assessment_jailbreak_attacks/)  
 
 ## TL;DR
 

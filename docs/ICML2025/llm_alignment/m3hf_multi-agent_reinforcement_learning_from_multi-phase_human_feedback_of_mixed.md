@@ -16,9 +16,13 @@ date: 2026-05-08
 content_hash: e9d14b17c3b3b324
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_alignment/m3hf_multi-agent_reinforcement_learning_from_multi-phase_human_feedback_of_mixed/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_alignment/m3hf_multi-agent_reinforcement_learning_from_multi-phase_human_feedback_of_mixed/) for clean math rendering, diagrams, and cross-venue search.
+
 # M³HF: Multi-agent Reinforcement Learning from Multi-phase Human Feedback of Mixed Quality
 
-**Conference**: ICML 2025
+**Conference**: ICML 2025  
+**Web**: [https://en.papernotes.org/ICML2025/llm_alignment/m3hf_multi-agent_reinforcement_learning_from_multi-phase_human_feedback_of_mixed/](https://en.papernotes.org/ICML2025/llm_alignment/m3hf_multi-agent_reinforcement_learning_from_multi-phase_human_feedback_of_mixed/)  
 
 **arXiv**: [2503.02077](https://arxiv.org/abs/2503.02077)
 

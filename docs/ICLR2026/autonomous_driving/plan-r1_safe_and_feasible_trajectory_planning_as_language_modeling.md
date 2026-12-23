@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: fbb088850b0599b3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/autonomous_driving/plan-r1_safe_and_feasible_trajectory_planning_as_language_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/autonomous_driving/plan-r1_safe_and_feasible_trajectory_planning_as_language_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Plan-R1: Safe and Feasible Trajectory Planning as Language Modeling
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uusTA1rBhR](https://openreview.net/forum?id=uusTA1rBhR)  
 **Code**: https://github.com/XiaolongTang23/Plan-R1 (Available)  
 **Area**: Autonomous Driving / Trajectory Planning  
-**Keywords**: Trajectory Planning, Autonomous Driving, Reinforcement Learning Fine-tuning, GRPO, Safety Alignment
+**Keywords**: Trajectory Planning, Autonomous Driving, Reinforcement Learning Fine-tuning, GRPO, Safety Alignment  
+**Web**: [https://en.papernotes.org/ICLR2026/autonomous_driving/plan-r1_safe_and_feasible_trajectory_planning_as_language_modeling/](https://en.papernotes.org/ICLR2026/autonomous_driving/plan-r1_safe_and_feasible_trajectory_planning_as_language_modeling/)  
 
 ## TL;DR
 The paper treats autonomous driving trajectory planning as "language modeling"—first pre-training a motion token predictor autoregressively on expert data to learn "driving like a human," and then applying reinforcement learning fine-tuning with rule-based rewards and an improved GRPO (VD-GRPO). This explicitly aligns the model with driving principles such as safety, comfort, and compliance, achieving SOTA on nuPlan, especially under interactive reactive settings.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 92127bfd19622988
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/dual_ascent_diffusion_for_inverse_problems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/dual_ascent_diffusion_for_inverse_problems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dual Ascent Diffusion for Inverse Problems
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kim_Dual_Ascent_Diffusion_for_Inverse_Problems_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Image Restoration / Diffusion Models  
-**Keywords**: Inverse Problems, Diffusion Priors, MAP, ADMM, Dual Ascent
+**Keywords**: Inverse Problems, Diffusion Priors, MAP, ADMM, Dual Ascent  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/dual_ascent_diffusion_for_inverse_problems/](https://en.papernotes.org/CVPR2026/image_restoration/dual_ascent_diffusion_for_inverse_problems/)  
 
 ## TL;DR
 DDiff reformulates MAP optimization for solving inverse problems into an ADMM-style dual ascent framework. It replaces naive plug-and-play off-manifold denoising with a denoising step that "stays on the diffusion manifold." This allows the pre-trained diffusion prior to preserve data consistency without introducing hallucinations, making it more accurate, more noise-robust, and faster than SOTA approaches across 8 tasks including super-resolution, deblurring, and phase retrieval.

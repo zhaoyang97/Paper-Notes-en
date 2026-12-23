@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: efe7d2d01b24b6e0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/phyt2v_llm-guided_iterative_self-refinement_for_physics-grounded_text-to-video_g/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/phyt2v_llm-guided_iterative_self-refinement_for_physics-grounded_text-to-video_g/) for clean math rendering, diagrams, and cross-venue search.
+
 # PhyT2V: LLM-Guided Iterative Self-Refinement for Physics-Grounded Text-to-Video Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.00596](https://arxiv.org/abs/2412.00596)  
 **Code**: None  
 **Area**: Diffusion Models / Video Generation  
-**Keywords**: Text-to-Video Generation, Physical Rules, LLM Inference, Iterative Self-Refinement, Prompt Enhancement
+**Keywords**: Text-to-Video Generation, Physical Rules, LLM Inference, Iterative Self-Refinement, Prompt Enhancement  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/phyt2v_llm-guided_iterative_self-refinement_for_physics-grounded_text-to-video_g/](https://en.papernotes.org/CVPR2025/video_generation/phyt2v_llm-guided_iterative_self-refinement_for_physics-grounded_text-to-video_g/)  
 
 ## TL;DR
 

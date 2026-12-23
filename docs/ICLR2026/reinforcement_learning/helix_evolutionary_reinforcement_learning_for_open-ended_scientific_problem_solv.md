@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b4f77d04eec8c80f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/helix_evolutionary_reinforcement_learning_for_open-ended_scientific_problem_solv/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/helix_evolutionary_reinforcement_learning_for_open-ended_scientific_problem_solv/) for clean math rendering, diagrams, and cross-venue search.
+
 # Helix: Evolutionary Reinforcement Learning for Open-Ended Scientific Problem Solving
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.07642](https://arxiv.org/abs/2603.07642)  
 **Code**: None (not provided in the paper)  
 **Area**: Reinforcement Learning / Scientific Discovery  
-**Keywords**: Evolutionary Algorithms, GRPO, Scientific Optimization, NSGA-II, In-context Learning
+**Keywords**: Evolutionary Algorithms, GRPO, Scientific Optimization, NSGA-II, In-context Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/helix_evolutionary_reinforcement_learning_for_open-ended_scientific_problem_solv/](https://en.papernotes.org/ICLR2026/reinforcement_learning/helix_evolutionary_reinforcement_learning_for_open-ended_scientific_problem_solv/)  
 
 ## TL;DR
 

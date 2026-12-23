@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c224c19cd5dad976
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/onebench_to_test_them_all_sample-level_benchmarking_over_open-ended_capabilities/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/onebench_to_test_them_all_sample-level_benchmarking_over_open-ended_capabilities/) for clean math rendering, diagrams, and cross-venue search.
+
 # ONEBench to Test Them All: Sample-Level Benchmarking Over Open-Ended Capabilities
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.06745](https://arxiv.org/abs/2412.06745)  
 **Code**: [GitHub](https://github.com/open-psi/ONEBench)  
 **Area**: LLM Evaluation  
-**Keywords**: Benchmark Evaluation, Model Ranking, Plackett-Luce, Sample-level Evaluation, Personalized Evaluation
+**Keywords**: Benchmark Evaluation, Model Ranking, Plackett-Luce, Sample-level Evaluation, Personalized Evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/onebench_to_test_them_all_sample-level_benchmarking_over_open-ended_capabilities/](https://en.papernotes.org/ACL2025/llm_evaluation/onebench_to_test_them_all_sample-level_benchmarking_over_open-ended_capabilities/)  
 
 ## TL;DR
 

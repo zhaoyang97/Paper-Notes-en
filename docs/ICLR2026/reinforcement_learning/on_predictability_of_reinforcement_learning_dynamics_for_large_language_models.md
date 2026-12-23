@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8f7cde449d204d42
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/on_predictability_of_reinforcement_learning_dynamics_for_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/on_predictability_of_reinforcement_learning_dynamics_for_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # On Predictability of Reinforcement Learning Dynamics for Large Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=SdHmA6BYVJ](https://openreview.net/forum?id=SdHmA6BYVJ)  
 **Code**: https://github.com/caiyuchenustc/Alpha-RL  
 **Area**: LLM Reasoning / Reinforcement Learning / Interpretability  
-**Keywords**: RL Training Dynamics, Parameter Updates, Low-rank Structure, SVD, Training Acceleration
+**Keywords**: RL Training Dynamics, Parameter Updates, Low-rank Structure, SVD, Training Acceleration  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/on_predictability_of_reinforcement_learning_dynamics_for_large_language_models/](https://en.papernotes.org/ICLR2026/reinforcement_learning/on_predictability_of_reinforcement_learning_dynamics_for_large_language_models/)  
 
 ## TL;DR
 This paper discovers that the parameter update matrix $\Delta W$ of LLMs during RL training is almost entirely dominated by its Rank-1 subspace (a single direction can recover over 99% of reasoning gains). Furthermore, this subspace evolves approximately linearly during training and can be extrapolated from early checkpoints. Based on these findings, the authors propose AlphaRL, a parameter-free acceleration framework that extrapolates final updates using the first 40% of training steps, achieving up to 2.5× acceleration while preserving $>96\%$ of reasoning performance.

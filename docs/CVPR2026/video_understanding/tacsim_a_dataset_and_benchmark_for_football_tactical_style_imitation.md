@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 48bdca8d5ea4bd81
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/tacsim_a_dataset_and_benchmark_for_football_tactical_style_imitation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/tacsim_a_dataset_and_benchmark_for_football_tactical_style_imitation/) for clean math rendering, diagrams, and cross-venue search.
+
 # TacSIm: A Dataset and Benchmark for Football Tactical Style Imitation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.25199](https://arxiv.org/abs/2603.25199)  
 **Code**: TacSIm (Publicly Available)  
 **Area**: Video Understanding  
-**Keywords**: Football Tactical Imitation, Multi-Agent Learning, Trajectory Reconstruction, Tactical Evaluation, Virtual Simulation
+**Keywords**: Football Tactical Imitation, Multi-Agent Learning, Trajectory Reconstruction, Tactical Evaluation, Virtual Simulation  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/tacsim_a_dataset_and_benchmark_for_football_tactical_style_imitation/](https://en.papernotes.org/CVPR2026/video_understanding/tacsim_a_dataset_and_benchmark_for_football_tactical_style_imitation/)  
 
 ## TL;DR
 

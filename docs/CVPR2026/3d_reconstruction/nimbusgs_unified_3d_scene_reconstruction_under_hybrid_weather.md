@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5f0434154728f004
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/nimbusgs_unified_3d_scene_reconstruction_under_hybrid_weather/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/nimbusgs_unified_3d_scene_reconstruction_under_hybrid_weather/) for clean math rendering, diagrams, and cross-venue search.
+
 # NimbusGS: Unified 3D Scene Reconstruction under Hybrid Weather
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.27228](https://arxiv.org/abs/2603.27228)  
 **Code**: [https://github.com/lyy-ovo/NimbusGS](https://github.com/lyy-ovo/NimbusGS)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Adverse Weather, Scene Reconstruction, Physical Modeling, Weather Decomposition
+**Keywords**: 3D Gaussian Splatting, Adverse Weather, Scene Reconstruction, Physical Modeling, Weather Decomposition  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/nimbusgs_unified_3d_scene_reconstruction_under_hybrid_weather/](https://en.papernotes.org/CVPR2026/3d_reconstruction/nimbusgs_unified_3d_scene_reconstruction_under_hybrid_weather/)  
 
 ## TL;DR
 

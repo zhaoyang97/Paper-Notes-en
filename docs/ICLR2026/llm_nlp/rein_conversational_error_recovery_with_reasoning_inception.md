@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: d8760ccb4b72366d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/rein_conversational_error_recovery_with_reasoning_inception/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/rein_conversational_error_recovery_with_reasoning_inception/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReIn: Conversational Error Recovery with Reasoning Inception
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.17022](https://arxiv.org/abs/2602.17022)  
 **Code**: [youngerous/rein](https://github.com/youngerous/rein)  
 **Area**: LLM (Other)  
-**Keywords**: conversational agents, error recovery, test-time intervention, reasoning injection, tool-augmented dialogue, instruction hierarchy
+**Keywords**: conversational agents, error recovery, test-time intervention, reasoning injection, tool-augmented dialogue, instruction hierarchy  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/rein_conversational_error_recovery_with_reasoning_inception/](https://en.papernotes.org/ICLR2026/llm_nlp/rein_conversational_error_recovery_with_reasoning_inception/)  
 
 ## TL;DR
 

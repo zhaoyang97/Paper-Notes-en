@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e8d10ee25b2648ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/visa_retrieval_augmented_generation_with_visual_source_attribution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/visa_retrieval_augmented_generation_with_visual_source_attribution/) for clean math rendering, diagrams, and cross-venue search.
+
 # VISA: Retrieval Augmented Generation with Visual Source Attribution
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.14457](https://arxiv.org/abs/2412.14457)  
 **Code**: Yes (the paper mentions that code, data, and model checkpoints will be released)  
 **Area**: Information Retrieval  
-**Keywords**: Visual Source Attribution, Retrieval-Augmented Generation, Vision-Language Models, Document Screenshots, Bounding Box Localization
+**Keywords**: Visual Source Attribution, Retrieval-Augmented Generation, Vision-Language Models, Document Screenshots, Bounding Box Localization  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/visa_retrieval_augmented_generation_with_visual_source_attribution/](https://en.papernotes.org/ACL2025/information_retrieval/visa_retrieval_augmented_generation_with_visual_source_attribution/)  
 
 ## TL;DR
 

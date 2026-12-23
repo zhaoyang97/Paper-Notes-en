@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 81f8856e4ac8c005
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/splats_in_splats_robust_and_effective_3d_steganography_towards_gaussian_splattin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/splats_in_splats_robust_and_effective_3d_steganography_towards_gaussian_splattin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Splats in Splats: Robust and Effective 3D Steganography towards Gaussian Splatting
 
 **Conference**: AAAI 2026  
 **arXiv**: [2412.03121](https://arxiv.org/abs/2412.03121)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: 3D Steganography, Gaussian Splatting, Spherical Harmonics, Copyright Protection, Information Hiding
+**Keywords**: 3D Steganography, Gaussian Splatting, Spherical Harmonics, Copyright Protection, Information Hiding  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/splats_in_splats_robust_and_effective_3d_steganography_towards_gaussian_splattin/](https://en.papernotes.org/AAAI2026/llm_safety/splats_in_splats_robust_and_effective_3d_steganography_towards_gaussian_splattin/)  
 
 ## TL;DR
 

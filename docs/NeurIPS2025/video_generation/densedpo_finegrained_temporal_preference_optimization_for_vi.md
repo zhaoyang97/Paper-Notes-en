@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fed6af8751a2eb4b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_generation/densedpo_finegrained_temporal_preference_optimization_for_vi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_generation/densedpo_finegrained_temporal_preference_optimization_for_vi/) for clean math rendering, diagrams, and cross-venue search.
+
 # DenseDPO: Fine-Grained Temporal Preference Optimization for Video Diffusion Models
 
 **Conference**: NeurIPS 2025 (Spotlight)
 **arXiv**: [2506.03517](https://arxiv.org/abs/2506.03517)  
 **Code**: [https://snap-research.github.io/DenseDPO/](https://snap-research.github.io/DenseDPO/)  
 **Area**: Video Generation / Preference Optimization
-**Keywords**: video diffusion, DPO, motion bias, segment-level preference, guided generation
+**Keywords**: video diffusion, DPO, motion bias, segment-level preference, guided generation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_generation/densedpo_finegrained_temporal_preference_optimization_for_vi/](https://en.papernotes.org/NeurIPS2025/video_generation/densedpo_finegrained_temporal_preference_optimization_for_vi/)  
 
 ## TL;DR
 

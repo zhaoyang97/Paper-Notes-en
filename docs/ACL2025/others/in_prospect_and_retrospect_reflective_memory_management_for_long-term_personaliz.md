@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 9b0251a83ef880ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/in_prospect_and_retrospect_reflective_memory_management_for_long-term_personaliz/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/in_prospect_and_retrospect_reflective_memory_management_for_long-term_personaliz/) for clean math rendering, diagrams, and cross-venue search.
+
 # In Prospect and Retrospect: Reflective Memory Management for Long-term Personalized Dialogue Agents
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.08026](https://arxiv.org/abs/2503.08026)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Long-term memory management, personalized dialogue, prospective reflection, retrospective reflection, reinforcement learning retrieval
+**Keywords**: Long-term memory management, personalized dialogue, prospective reflection, retrospective reflection, reinforcement learning retrieval  
+**Web**: [https://en.papernotes.org/ACL2025/others/in_prospect_and_retrospect_reflective_memory_management_for_long-term_personaliz/](https://en.papernotes.org/ACL2025/others/in_prospect_and_retrospect_reflective_memory_management_for_long-term_personaliz/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bab44dabfacae01a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_alignment/aligntree_efficient_defense_against_llm_jailbreak_attacks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_alignment/aligntree_efficient_defense_against_llm_jailbreak_attacks/) for clean math rendering, diagrams, and cross-venue search.
+
 # AlignTree: Efficient Defense Against LLM Jailbreak Attacks
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.12217v1](https://arxiv.org/abs/2511.12217v1)  
 **Code**: [https://github.com/Gilgo2/AlignTree](https://github.com/Gilgo2/AlignTree)  
 **Area**: LLM Alignment
-**Keywords**: LLM Safety, Jailbreak Attack Defense, Random Forest Classifier, Refusal Direction, SVM
+**Keywords**: LLM Safety, Jailbreak Attack Defense, Random Forest Classifier, Refusal Direction, SVM  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_alignment/aligntree_efficient_defense_against_llm_jailbreak_attacks/](https://en.papernotes.org/AAAI2026/llm_alignment/aligntree_efficient_defense_against_llm_jailbreak_attacks/)  
 
 ## TL;DR
 

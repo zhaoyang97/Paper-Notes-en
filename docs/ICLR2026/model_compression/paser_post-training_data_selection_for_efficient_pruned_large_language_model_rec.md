@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b45ab362a4aff43b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/paser_post-training_data_selection_for_efficient_pruned_large_language_model_rec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/paser_post-training_data_selection_for_efficient_pruned_large_language_model_rec/) for clean math rendering, diagrams, and cross-venue search.
+
 # PASER: Post-Training Data Selection for Efficient Pruned Large Language Model Recovery
 
 **Conference**: ICLR 2026  
 **arXiv**: [2502.12594](https://arxiv.org/abs/2502.12594)  
 **Code**: Available  
 **Area**: Model Compression / LLM Efficiency  
-**Keywords**: LLM Pruning, Data Selection, Post-Training Recovery, Manifold Learning, Capability Degradation-Awareness
+**Keywords**: LLM Pruning, Data Selection, Post-Training Recovery, Manifold Learning, Capability Degradation-Awareness  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/paser_post-training_data_selection_for_efficient_pruned_large_language_model_rec/](https://en.papernotes.org/ICLR2026/model_compression/paser_post-training_data_selection_for_efficient_pruned_large_language_model_rec/)  
 
 ## TL;DR
 This paper proposes PASER, a post-training data selection method for recovering pruned LLMs. By utilizing manifold learning and spectral clustering to identify capability-related instruction sets and adaptively allocating data budgets based on capability degradation, PASER significantly outperforms full-data recovery using only 4%-20% of the original data.

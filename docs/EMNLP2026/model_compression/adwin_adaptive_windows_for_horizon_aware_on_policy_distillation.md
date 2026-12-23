@@ -13,12 +13,16 @@ date: 2026-11-08
 content_hash: placeholder000000
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/model_compression/adwin_adaptive_windows_for_horizon_aware_on_policy_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/model_compression/adwin_adaptive_windows_for_horizon_aware_on_policy_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ADWIN: Adaptive Windows for Horizon-Aware On-Policy Distillation
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.451/)  
 **Area**: Model Compression  
-**Keywords**: on-policy distillation, adaptive window, rollout truncation, gradient consensus, reasoning distillation
+**Keywords**: on-policy distillation, adaptive window, rollout truncation, gradient consensus, reasoning distillation  
+**Web**: [https://en.papernotes.org/EMNLP2026/model_compression/adwin_adaptive_windows_for_horizon_aware_on_policy_distillation/](https://en.papernotes.org/EMNLP2026/model_compression/adwin_adaptive_windows_for_horizon_aware_on_policy_distillation/)  
 
 ## TL;DR
 ADWIN recasts rollout length in on-policy distillation (OPD) as an online prefix-admissibility problem, performing synchronous updates on short teacher-anchored prefixes while calibrating the horizon via asynchronous full-rollout gradient probes, reducing end-to-end training FLOPs by up to 4.1× with equal or superior reasoning accuracy.

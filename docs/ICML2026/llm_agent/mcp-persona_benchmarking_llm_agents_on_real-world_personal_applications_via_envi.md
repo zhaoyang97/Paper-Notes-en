@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 40d5dca1a6f2a00e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/mcp-persona_benchmarking_llm_agents_on_real-world_personal_applications_via_envi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/mcp-persona_benchmarking_llm_agents_on_real-world_personal_applications_via_envi/) for clean math rendering, diagrams, and cross-venue search.
+
 # MCP-Persona: Evaluating LLM Agent Capabilities in Real-World Personal Applications via Environment Simulation
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.02470](https://arxiv.org/abs/2606.02470)  
 **Code**: https://github.com/wwh0411/MCP-Persona  
 **Area**: LLM Agent / Benchmark / Tool Use  
-**Keywords**: MCP, Personalization, agent benchmark, environment simulation, tool calling
+**Keywords**: MCP, Personalization, agent benchmark, environment simulation, tool calling  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/mcp-persona_benchmarking_llm_agents_on_real-world_personal_applications_via_envi/](https://en.papernotes.org/ICML2026/llm_agent/mcp-persona_benchmarking_llm_agents_on_real-world_personal_applications_via_envi/)  
 
 ## TL;DR
 MCP-Persona is the first LLM agent benchmark targeting real-world personalized MCP tools (12 servers including Slack/Rednote/Instagram/Lark, etc.). It proposes three methods—Tool-Traverse, Context-Tree, and Persona-Gen—to automatically synthesize Python simulator code using LLMs, avoiding real-account issues. Testing 10+ SOTA agents reveals that even Claude-Sonnet-4.5 achieves only 38.66% Acc, proving that personalized tool use is a severely underestimated capability gap.

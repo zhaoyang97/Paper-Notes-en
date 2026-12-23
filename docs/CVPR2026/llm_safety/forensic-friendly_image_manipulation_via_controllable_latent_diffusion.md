@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6d6f97a74f2bc149
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/forensic-friendly_image_manipulation_via_controllable_latent_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/forensic-friendly_image_manipulation_via_controllable_latent_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Forensic-Friendly Image Manipulation via Controllable Latent Diffusion
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Forensic-Friendly_Image_Manipulation_via_Controllable_Latent_Diffusion_CVPR_2026_paper.html)  
 **Code**: https://github.com/chloeadrian12/FFIM  
 **Area**: Safety  
-**Keywords**: Forensic-friendly editing, controllable denoising, orthogonal projection, adversarial gradient guidance, third-party forensics
+**Keywords**: Forensic-friendly editing, controllable denoising, orthogonal projection, adversarial gradient guidance, third-party forensics  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/forensic-friendly_image_manipulation_via_controllable_latent_diffusion/](https://en.papernotes.org/CVPR2026/llm_safety/forensic-friendly_image_manipulation_via_controllable_latent_diffusion/)  
 
 ## TL;DR
 FFIM is a plug-and-play controllable denoising framework that "conveniently" amplifies endogenous feature differences between edited and unedited regions during the sampling process of diffusion-based editing. This allows third-party forensic models, without any prior keys, to locate and detect tampering with high precision while preserving editing quality (Pixel-level localization F1 up to +6.6%, image-level detection AUC up to +27.3%).

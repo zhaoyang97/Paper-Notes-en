@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8f3b6fcff4c0fdb2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/flowing_backwards_improving_normalizing_flows_via_reverse_representation_alignme/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/flowing_backwards_improving_normalizing_flows_via_reverse_representation_alignme/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flowing Backwards: Improving Normalizing Flows via Reverse Representation Alignment
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.22345](https://arxiv.org/abs/2511.22345)  
 **Code**: None  
 **Area**: Generative Models / Normalizing Flows / Representation Alignment
-**Keywords**: Normalizing Flows, TARFlow, Representation Alignment, Reverse Alignment, Image Generation, ImageNet
+**Keywords**: Normalizing Flows, TARFlow, Representation Alignment, Reverse Alignment, Image Generation, ImageNet  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/flowing_backwards_improving_normalizing_flows_via_reverse_representation_alignme/](https://en.papernotes.org/AAAI2026/image_generation/flowing_backwards_improving_normalizing_flows_via_reverse_representation_alignme/)  
 
 ## TL;DR
 

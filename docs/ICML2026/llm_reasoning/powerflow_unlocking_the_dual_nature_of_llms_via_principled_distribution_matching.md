@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c3ed8fca259eb54b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/powerflow_unlocking_the_dual_nature_of_llms_via_principled_distribution_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/powerflow_unlocking_the_dual_nature_of_llms_via_principled_distribution_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # PowerFlow: Unlocking the Dual Nature of LLMs via Principled Distribution Matching
 
 **Conference**: ICML 2026  
 **arXiv**: [2603.18363](https://arxiv.org/abs/2603.18363)  
 **Code**: https://github.com/Chenruishuo/PowerFlow (Available)  
 **Area**: LLM Inference / Unsupervised Fine-tuning / Distribution Matching  
-**Keywords**: RLIF, GFlowNet, $\alpha$-power distribution, length bias, creativity
+**Keywords**: RLIF, GFlowNet, $\alpha$-power distribution, length bias, creativity  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/powerflow_unlocking_the_dual_nature_of_llms_via_principled_distribution_matching/](https://en.papernotes.org/ICML2026/llm_reasoning/powerflow_unlocking_the_dual_nature_of_llms_via_principled_distribution_matching/)  
 
 ## TL;DR
 This paper reformulates unsupervised LLM fine-tuning as a problem of "matching the $\alpha$-power distribution of a base model," employing the Trajectory-Balance objective of GFlowNet as an amortized sampler. By introducing a length-aware LA-TB reparameterization, it eliminates structural length bias inherent in autoregressive generation. A single knob $\alpha$ controls the direction—$\alpha>1$ sharpens the distribution to stimulate reasoning (matching or exceeding supervised GRPO), while $\alpha<1$ flattens the distribution to release the suppressed creativity of aligned models, simultaneously improving both quality and diversity on the Pareto frontier.

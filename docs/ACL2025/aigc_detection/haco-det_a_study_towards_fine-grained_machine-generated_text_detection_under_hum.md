@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d511cad62f96e5bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/aigc_detection/haco-det_a_study_towards_fine-grained_machine-generated_text_detection_under_hum/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/aigc_detection/haco-det_a_study_towards_fine-grained_machine-generated_text_detection_under_hum/) for clean math rendering, diagrams, and cross-venue search.
+
 # HACo-Det: A Study Towards Fine-Grained Machine-Generated Text Detection under Human-AI Coauthoring
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: d511cad62f96e5bf
 **Code**: -  
 **Area**: AIGC Detection / Human-AI Coauthored Text Detection  
 **Keywords**: machine-generated text detection, fine-grained detection, human-AI coauthoring, word-level attribution, sequence labeling  
+**Web**: [https://en.papernotes.org/ACL2025/aigc_detection/haco-det_a_study_towards_fine-grained_machine-generated_text_detection_under_hum/](https://en.papernotes.org/ACL2025/aigc_detection/haco-det_a_study_towards_fine-grained_machine-generated_text_detection_under_hum/)  
 
 ## TL;DR
 

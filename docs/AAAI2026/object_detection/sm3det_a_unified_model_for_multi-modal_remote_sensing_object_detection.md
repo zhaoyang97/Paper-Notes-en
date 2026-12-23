@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: fd13fd1e045e3619
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/object_detection/sm3det_a_unified_model_for_multi-modal_remote_sensing_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/object_detection/sm3det_a_unified_model_for_multi-modal_remote_sensing_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # SM3Det: A Unified Model for Multi-Modal Remote Sensing Object Detection
 
 **Conference**: AAAI2026 Oral  
@@ -21,6 +24,7 @@ content_hash: fd13fd1e045e3619
 **Code**: [github.com/zcablii/SM3Det](https://github.com/zcablii/SM3Det)  
 **Area**: Object Detection  
 **Keywords**: Multi-modal remote sensing, object detection, sparse MoE, dynamic learning rate optimization, unified model  
+**Web**: [https://en.papernotes.org/AAAI2026/object_detection/sm3det_a_unified_model_for_multi-modal_remote_sensing_object_detection/](https://en.papernotes.org/AAAI2026/object_detection/sm3det_a_unified_model_for_multi-modal_remote_sensing_object_detection/)  
 
 ## TL;DR
 

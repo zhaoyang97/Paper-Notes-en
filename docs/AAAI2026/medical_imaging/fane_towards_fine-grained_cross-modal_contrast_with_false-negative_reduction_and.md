@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 6d5d451ddd20c4ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/fane_towards_fine-grained_cross-modal_contrast_with_false-negative_reduction_and/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/fane_towards_fine-grained_cross-modal_contrast_with_false-negative_reduction_and/) for clean math rendering, diagrams, and cross-venue search.
+
 # FaNe: Towards Fine-Grained Cross-Modal Contrast with False-Negative Reduction and Text-Conditioned Sparse Attention
 
 ## Paper Information
@@ -18,6 +21,7 @@ content_hash: 6d5d451ddd20c4ab
 - **Code**: [https://github.com/Aventador8/FaNe](https://github.com/Aventador8/FaNe)
 - **Area**: Medical Imaging
 - **Keywords**: Vision-language pre-training, false-negative reduction, sparse attention, fine-grained alignment, contrastive learning, medical imaging
+- **Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/fane_towards_fine-grained_cross-modal_contrast_with_false-negative_reduction_and/](https://en.papernotes.org/AAAI2026/medical_imaging/fane_towards_fine-grained_cross-modal_contrast_with_false-negative_reduction_and/)
 
 ## TL;DR
 

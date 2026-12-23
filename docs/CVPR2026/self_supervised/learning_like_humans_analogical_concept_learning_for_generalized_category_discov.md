@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 813d7b6a3c0b1019
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/learning_like_humans_analogical_concept_learning_for_generalized_category_discov/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/learning_like_humans_analogical_concept_learning_for_generalized_category_discov/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Like Humans: Analogical Concept Learning for Generalized Category Discovery
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.19918](https://arxiv.org/abs/2603.19918)  
 **Code**: [GitHub](https://github.com/zhou-9527/AnaLogical-GCD)  
 **Area**: Self-supervised  
-**Keywords**: Generalized Category Discovery, Analogical Learning, Vision-Language Models, Cross-modal Reasoning, CLIP
+**Keywords**: Generalized Category Discovery, Analogical Learning, Vision-Language Models, Cross-modal Reasoning, CLIP  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/learning_like_humans_analogical_concept_learning_for_generalized_category_discov/](https://en.papernotes.org/CVPR2026/self_supervised/learning_like_humans_analogical_concept_learning_for_generalized_category_discov/)  
 
 ## TL;DR
 

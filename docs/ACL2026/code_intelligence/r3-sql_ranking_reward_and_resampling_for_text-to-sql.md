@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d93bcf84f6ab78ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/code_intelligence/r3-sql_ranking_reward_and_resampling_for_text-to-sql/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/code_intelligence/r3-sql_ranking_reward_and_resampling_for_text-to-sql/) for clean math rendering, diagrams, and cross-venue search.
+
 # R$^3$-SQL: Ranking Reward and Resampling for Text-to-SQL
 
 **Conference**: ACL2026 Findings  
 **arXiv**: [2604.25325](https://arxiv.org/abs/2502.01525)  
 **Code**: Not open-sourced  
 **Area**: LLM Agent / Text-to-SQL  
-**Keywords**: Text-to-SQL, Candidate Ranking, Execution Result Grouping, agentic resampling, Position Bias
+**Keywords**: Text-to-SQL, Candidate Ranking, Execution Result Grouping, agentic resampling, Position Bias  
+**Web**: [https://en.papernotes.org/ACL2026/code_intelligence/r3-sql_ranking_reward_and_resampling_for_text-to-sql/](https://en.papernotes.org/ACL2026/code_intelligence/r3-sql_ranking_reward_and_resampling_for_text-to-sql/)  
 
 ## TL;DR
 R3-SQL targets generate-then-rank Text-to-SQL by grouping equivalent SQLs according to execution results and ranking them through a combination of pairwise/listwise and pointwise rewards. It further employs an LLM agent to determine if the candidate pool lacks correct SQLs for selective resampling, achieving 75.03 EX on BIRD-dev.

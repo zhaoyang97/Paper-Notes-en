@@ -13,13 +13,17 @@ date: 2026-10-29
 content_hash: 2775cfcab7c4e029
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/causalspatial_a_benchmark_for_object_centric_causal_spatial_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/causalspatial_a_benchmark_for_object_centric_causal_spatial_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # CausalSpatial: A Benchmark for Object-Centric Causal Spatial Reasoning
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2601.13304](https://arxiv.org/abs/2601.13304)  
 **Code**: [https://github.com/CausalSpatial/CausalSpatial](https://github.com/CausalSpatial/CausalSpatial)  
 **Area**: VLM Reasoning  
-**Keywords**: causal spatial reasoning, multimodal benchmark, causal world model, 4D trajectory control, object-centric
+**Keywords**: causal spatial reasoning, multimodal benchmark, causal world model, 4D trajectory control, object-centric  
+**Web**: [https://en.papernotes.org/NeurIPS2026/vlm_reasoning/causalspatial_a_benchmark_for_object_centric_causal_spatial_reasoning/](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/causalspatial_a_benchmark_for_object_centric_causal_spatial_reasoning/)  
 
 ## TL;DR
 This paper introduces CausalSpatial, the first object-centric benchmark diagnosing causal spatial reasoning in MLLMs, revealing severe hallucinations in textual chain-of-thought, and proposes COW, a 4D trajectory-controlled world model that externalizes physical dynamics simulation into video frames.

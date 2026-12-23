@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4b4557c0b6e3d323
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/lithogrpo_fast_inverse_lithography_via_grpo_reinforced_flow_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/lithogrpo_fast_inverse_lithography_via_grpo_reinforced_flow_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # LithoGRPO: Fast Inverse Lithography via GRPO Reinforced Flow Matching
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.00228](https://arxiv.org/abs/2606.00228)  
 **Code**: https://github.com/laiyao1/LithoGRPO  
 **Area**: Scientific Computing / Semiconductor Manufacturing / Flow Matching / Reinforcement Learning  
-**Keywords**: Inverse Lithography Technology (ILT), Rectified Flow, GRPO, Non-differentiable Metrics, Shot Count
+**Keywords**: Inverse Lithography Technology (ILT), Rectified Flow, GRPO, Non-differentiable Metrics, Shot Count  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/lithogrpo_fast_inverse_lithography_via_grpo_reinforced_flow_matching/](https://en.papernotes.org/ICML2026/image_generation/lithogrpo_fast_inverse_lithography_via_grpo_reinforced_flow_matching/)  
 
 ## TL;DR
 LithoGRPO models lithography mask generation as a rectified flow conditioned on target layouts and fine-tunes it using GRPO reinforcement learning. This allows a single forward pass to simultaneously optimize L2/PVB (differentiable) and EPE/Shot (non-differentiable) metrics. With a 130×–490× accelerated fast shot-count algorithm, it improves the comprehensive rank from 5.6 to 4.3 on LithoBench, with a per-sample inference time of only 0.1 s.

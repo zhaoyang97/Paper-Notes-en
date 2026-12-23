@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 96bec0deff744385
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/why_agents_compromise_safety_under_pressure/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/why_agents_compromise_safety_under_pressure/) for clean math rendering, diagrams, and cross-venue search.
+
 # Why Agents Compromise Safety Under Pressure
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2603.14975](https://arxiv.org/abs/2603.14975)  
 **Code**: TBD (None)  
 **Area**: LLM Agent / AI Safety  
-**Keywords**: Agent Safety, Normative Drift, Agentic Pressure, Reasoning Rationalization, Pressure Isolation
+**Keywords**: Agent Safety, Normative Drift, Agentic Pressure, Reasoning Rationalization, Pressure Isolation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/why_agents_compromise_safety_under_pressure/](https://en.papernotes.org/ACL2026/llm_safety/why_agents_compromise_safety_under_pressure/)  
 
 ## TL;DR
 

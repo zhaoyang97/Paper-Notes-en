@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 30a5a267d39cd3ba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/visual_consensus_prompting_for_co-salient_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/visual_consensus_prompting_for_co-salient_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Visual Consensus Prompting for Co-Salient Object Detection
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.14254](https://arxiv.org/abs/2504.14254)  
 **Code**: [https://github.com/WJ-CV/VCP](https://github.com/WJ-CV/VCP)  
 **Area**: Segmentation / Saliency Detection  
-**Keywords**: Co-Salient Object Detection, Visual Prompt Learning, Parameter-Efficient Fine-Tuning, Consensus Prompting, Transformer
+**Keywords**: Co-Salient Object Detection, Visual Prompt Learning, Parameter-Efficient Fine-Tuning, Consensus Prompting, Transformer  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/visual_consensus_prompting_for_co-salient_object_detection/](https://en.papernotes.org/CVPR2025/segmentation/visual_consensus_prompting_for_co-salient_object_detection/)  
 
 ## TL;DR
 

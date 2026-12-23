@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d12259af0c4c3217
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/k-metbench_a_multi-dimensional_benchmark_for_fine-grained_evaluation_of_expert_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/k-metbench_a_multi-dimensional_benchmark_for_fine-grained_evaluation_of_expert_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # K-MetBench: A Multi-Dimensional Benchmark for Fine-Grained Evaluation of Expert Reasoning, Locality, and Multimodality in Meteorology
 
 **Conference**: ACL 2026 Findings  
@@ -22,6 +25,7 @@ content_hash: d12259af0c4c3217
 **Code**: https://github.com/kmetbench/kmetbench-release  
 **Area**: Meteorological LLM Evaluation / Multimodal Benchmark / Cultural Localization  
 **Keywords**: K-MetBench, Skew-T Diagram, Meteorological Reasoning, Geo-cultural Alignment, LLM-as-Judge  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/k-metbench_a_multi-dimensional_benchmark_for_fine-grained_evaluation_of_expert_r/](https://en.papernotes.org/ACL2026/llm_evaluation/k-metbench_a_multi-dimensional_benchmark_for_fine-grained_evaluation_of_expert_r/)  
 
 ## TL;DR
 The authors constructed K-MetBench, containing 1,774 questions based on 25 editions of the South Korean National Meteorological Engineer certification exams. Evaluating 55 LLMs/MLLMs across four orthogonal dimensions—"Multimodal Vision / Expert Reasoning / Geo-cultural / Sub-domain Granularity"—the study reveals a universal **modality gap** (an average 18.6% drop in accuracy for visual meteorological charts compared to text), a **reasoning gap** (correct answers with hallucinated rationales), and a **geo-cultural gap** (the smaller local model A.X-4.0 outperformed the 235B Qwen3-VL 78.9 to 72.6 on Korean-specific questions). This demonstrates that parameter scale alone cannot resolve cultural localization issues.

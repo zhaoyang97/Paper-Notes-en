@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 244371edbf8b8408
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/test-time_accuracy-cost_control_in_neural_simulators_via_recurrent-depth/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/test-time_accuracy-cost_control_in_neural_simulators_via_recurrent-depth/) for clean math rendering, diagrams, and cross-venue search.
+
 # Test-Time Accuracy-Cost Control in Neural Simulators via Recurrent-Depth
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=U2j9ZNgHqw](https://openreview.net/forum?id=U2j9ZNgHqw)  
 **Code**: None (Open-source promised, no link provided at publication)  
 **Area**: AI for Science / Neural PDE Simulators  
-**Keywords**: Neural simulators, accuracy-cost trade-off, recurrent-depth, adaptive computation, fixed point
+**Keywords**: Neural simulators, accuracy-cost trade-off, recurrent-depth, adaptive computation, fixed point  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/test-time_accuracy-cost_control_in_neural_simulators_via_recurrent-depth/](https://en.papernotes.org/ICLR2026/physics/test-time_accuracy-cost_control_in_neural_simulators_via_recurrent-depth/)  
 
 ## TL;DR
 This paper proposes RecurrSim (Recurrent-Depth Simulator)—a model-agnostic "Encoder + Recurrent Block + Decoder" framework. It enables a trained neural PDE simulator to **slide between accuracy and computational cost during inference using a single knob $K$ (iteration count)** without retraining or architectural changes. On multiple fluid dynamics benchmarks, it achieves or exceeds larger baselines and diffusion-based adaptive methods with fewer parameters and lower VRAM.

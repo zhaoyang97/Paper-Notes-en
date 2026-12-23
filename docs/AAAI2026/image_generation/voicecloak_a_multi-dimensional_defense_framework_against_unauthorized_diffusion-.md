@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3eb35a8df4dd2eab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/voicecloak_a_multi-dimensional_defense_framework_against_unauthorized_diffusion-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/voicecloak_a_multi-dimensional_defense_framework_against_unauthorized_diffusion-/) for clean math rendering, diagrams, and cross-venue search.
+
 # VoiceCloak: A Multi-Dimensional Defense Framework against Unauthorized Diffusion-based Voice Cloning
 
 **Conference**: AAAI2026
 **arXiv**: [2505.12332](https://arxiv.org/abs/2505.12332)  
 **Code**: [Demo](https://voice-cloak.github.io/VoiceCloak/)  
 **Area**: Image Generation
-**Keywords**: voice cloning defense, adversarial perturbation, diffusion model, speaker identity, proactive defense
+**Keywords**: voice cloning defense, adversarial perturbation, diffusion model, speaker identity, proactive defense  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/voicecloak_a_multi-dimensional_defense_framework_against_unauthorized_diffusion-/](https://en.papernotes.org/AAAI2026/image_generation/voicecloak_a_multi-dimensional_defense_framework_against_unauthorized_diffusion-/)  
 
 ## TL;DR
 VoiceCloak is a proactive defense framework against diffusion-based voice cloning that simultaneously achieves speaker identity obfuscation and perceptual quality degradation via four-dimensional adversarial perturbations, attaining a DSR of 71.4% on LibriTTS and substantially outperforming all existing defense methods.

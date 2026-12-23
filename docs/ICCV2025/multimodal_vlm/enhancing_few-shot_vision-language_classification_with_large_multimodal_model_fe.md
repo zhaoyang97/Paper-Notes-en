@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b54132cb6ee7794c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/enhancing_few-shot_vision-language_classification_with_large_multimodal_model_fe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/enhancing_few-shot_vision-language_classification_with_large_multimodal_model_fe/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Few-Shot Vision-Language Classification with Large Multimodal Model Features
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.00142](https://arxiv.org/abs/2412.00142)  
 **Code**: None  
 **Area**: Multimodal VLM
-**Keywords**: Sparse attention vectors, few-shot classification, feature extraction, training-free, vision-language classification
+**Keywords**: Sparse attention vectors, few-shot classification, feature extraction, training-free, vision-language classification  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/enhancing_few-shot_vision-language_classification_with_large_multimodal_model_fe/](https://en.papernotes.org/ICCV2025/multimodal_vlm/enhancing_few-shot_vision-language_classification_with_large_multimodal_model_fe/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d1dd23ab90a44213
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/graph_learning/mygram_modality-aware_graph_transformer_with_global_distribution_for_multi-modal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/graph_learning/mygram_modality-aware_graph_transformer_with_global_distribution_for_multi-modal/) for clean math rendering, diagrams, and cross-venue search.
+
 # MyGram: Modality-aware Graph Transformer with Global Distribution for Multi-modal Entity Alignment
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.11885](https://arxiv.org/abs/2601.11885)  
 **Code**: [https://github.com/HubuKG/MyGram](https://github.com/HubuKG/MyGram)  
 **Area**: Graph Learning / Knowledge Graphs
-**Keywords**: Multi-modal Entity Alignment, Knowledge Graph, Gram Matrix, Graph Diffusion Learning, Transformer
+**Keywords**: Multi-modal Entity Alignment, Knowledge Graph, Gram Matrix, Graph Diffusion Learning, Transformer  
+**Web**: [https://en.papernotes.org/AAAI2026/graph_learning/mygram_modality-aware_graph_transformer_with_global_distribution_for_multi-modal/](https://en.papernotes.org/AAAI2026/graph_learning/mygram_modality-aware_graph_transformer_with_global_distribution_for_multi-modal/)  
 
 ## TL;DR
 

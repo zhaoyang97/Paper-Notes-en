@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 252915b1e1b96350
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_pretraining/incremental_bpe_tokenization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_pretraining/incremental_bpe_tokenization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Incremental BPE Tokenization
 
 **Conference**: ICML 2026 Spotlight  
 **arXiv**: [2605.30813](https://arxiv.org/abs/2605.30813)  
 **Code**: https://github.com/ModelTC/mtc-inc-bpe (Available)  
 **Area**: NLP Understanding / LLM Efficiency (Tokenizers, Streaming Inference)  
-**Keywords**: BPE Tokenization, Incremental Algorithm, Aho–Corasick, Centroid Decomposition, Streaming Output
+**Keywords**: BPE Tokenization, Incremental Algorithm, Aho–Corasick, Centroid Decomposition, Streaming Output  
+**Web**: [https://en.papernotes.org/ICML2026/llm_pretraining/incremental_bpe_tokenization/](https://en.papernotes.org/ICML2026/llm_pretraining/incremental_bpe_tokenization/)  
 
 ## TL;DR
 This paper proposes the first incremental BPE tokenization algorithm with a strict $\mathcal{O}(\log^2 t)$ worst-case per-byte complexity. By utilizing an Aho–Corasick automaton to locate the search space and binary search on a Centroid Decomposition of the "Suffix-Successor Tree" to identify the "last token," it serves as a drop-in replacement achieving up to $\sim 3\times$ speedup over Hugging Face tokenizers. Furthermore, it eliminates the $\mathcal{O}(n^2)$ degradation of tiktoken on pathological inputs.

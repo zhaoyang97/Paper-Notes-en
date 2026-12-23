@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d64361308c7c7d04
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/se-ga_memory-augmented_self-evolution_for_gui_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/se-ga_memory-augmented_self-evolution_for_gui_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # SE-GA: Memory-Augmented Self-Evolution for GUI Agents
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.16883](https://arxiv.org/abs/2605.16883)  
 **Code**: https://github.com/jinshilong-dev/SE-GA (Available)  
 **Area**: Agent / Multimodal VLM / Reinforcement Learning  
-**Keywords**: GUI Agent, Hierarchical Memory, Self-evolution, GRPO, Hindsight Goal-Shifting
+**Keywords**: GUI Agent, Hierarchical Memory, Self-evolution, GRPO, Hindsight Goal-Shifting  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/se-ga_memory-augmented_self-evolution_for_gui_agents/](https://en.papernotes.org/ICML2026/llm_agent/se-ga_memory-augmented_self-evolution_for_gui_agents/)  
 
 ## TL;DR
 SE-GA equips VLM-based GUI agents with a triple-tier memory (TTME: episodic + semantic + experiential) and a two-stage memory-augmented self-evolution training pipeline (MASE: SFT → improved GRPO). This approach pushes Qwen2.5-VL-7B to 89.0 on ScreenSpot, 75.8 on AndroidControl-High, and 39.0 on AndroidWorld, comprehensively outperforming same-scale baselines and matching the performance of 72B models.

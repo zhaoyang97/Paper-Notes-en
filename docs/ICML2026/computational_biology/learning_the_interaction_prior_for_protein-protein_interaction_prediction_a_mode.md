@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 15665a0fb3ca8c4c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/computational_biology/learning_the_interaction_prior_for_protein-protein_interaction_prediction_a_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/computational_biology/learning_the_interaction_prior_for_protein-protein_interaction_prediction_a_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning the Interaction Prior for Protein-Protein Interaction Prediction: A Model-Agnostic Approach
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.09964](https://arxiv.org/abs/2605.09964)  
 **Code**: Not mentioned  
 **Area**: Protein-Protein Interaction Prediction / Graph Prompt Learning / Biological Priors  
-**Keywords**: PPI Prediction, L3 Rule, Graph Prompt Learning, Complementarity Prior, Plug-and-play Classification Head
+**Keywords**: PPI Prediction, L3 Rule, Graph Prompt Learning, Complementarity Prior, Plug-and-play Classification Head  
+**Web**: [https://en.papernotes.org/ICML2026/computational_biology/learning_the_interaction_prior_for_protein-protein_interaction_prediction_a_mode/](https://en.papernotes.org/ICML2026/computational_biology/learning_the_interaction_prior_for_protein-protein_interaction_prediction_a_mode/)  
 
 ## TL;DR
 L3-PPI transforms the biological "L3 rule" (where more length-3 paths between protein pairs indicate a higher likelihood of interaction) into a learnable graph prompt. It utilizes a pre-trained GNN to recognize L3 patterns and a gated network to generate virtual L3 paths, regularizing the path count based on PPI labels. This serves as a plug-and-play classification head that improves the performance of various PPI representation models by 2-4 percentage points on average.

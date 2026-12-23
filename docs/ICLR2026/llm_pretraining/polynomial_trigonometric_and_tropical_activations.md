@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4fae9b1073e2e747
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/polynomial_trigonometric_and_tropical_activations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/polynomial_trigonometric_and_tropical_activations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Polynomial, trigonometric, and tropical activations
 
 **Conference**: ICLR 2026  
 **arXiv**: [2502.01247](https://arxiv.org/abs/2502.01247)  
 **Code**: [K-H-Ismail/torchortho](https://github.com/K-H-Ismail/torchortho)  
 **Area**: LLM Pre-training  
-**Keywords**: Activation functions, Hermite polynomials, Fourier trigonometric bases, Tropical polynomials, Variance-preserving initialization
+**Keywords**: Activation functions, Hermite polynomials, Fourier trigonometric bases, Tropical polynomials, Variance-preserving initialization  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/polynomial_trigonometric_and_tropical_activations/](https://en.papernotes.org/ICLR2026/llm_pretraining/polynomial_trigonometric_and_tropical_activations/)  
 
 ## TL;DR
 This paper systematically explores a family of learnable activation functions based on orthogonal bases (Hermite polynomials, Fourier trigonometric bases) and tropicalization. By addressing the gradient explosion/vanishing issues of polynomial activations through variance-preserving initialization, it successfully replaces GELU to achieve effective training on GPT-2 and ConvNeXt.

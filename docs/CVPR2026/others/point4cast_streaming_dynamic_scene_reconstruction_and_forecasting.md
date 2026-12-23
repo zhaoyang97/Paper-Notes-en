@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 69603891044f83d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/point4cast_streaming_dynamic_scene_reconstruction_and_forecasting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/point4cast_streaming_dynamic_scene_reconstruction_and_forecasting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Point4Cast: Streaming Dynamic Scene Reconstruction and Forecasting
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Point4Cast_Streaming_Dynamic_Scene_Reconstruction_and_Forecasting_CVPR_2026_paper.html)  
 **Code**: Project Page https://merl.com/research/highlights/point4cast (Open source code not explicitly provided)  
 **Area**: Others  
-**Keywords**: Streaming Reconstruction, Dynamic Scenes, Pointmap Forecasting, Spatio-Temporal Representation, Feed-forward 3D
+**Keywords**: Streaming Reconstruction, Dynamic Scenes, Pointmap Forecasting, Spatio-Temporal Representation, Feed-forward 3D  
+**Web**: [https://en.papernotes.org/CVPR2026/others/point4cast_streaming_dynamic_scene_reconstruction_and_forecasting/](https://en.papernotes.org/CVPR2026/others/point4cast_streaming_dynamic_scene_reconstruction_and_forecasting/)  
 
 ## TL;DR
 Point4Cast utilizes a "continuously evolving latent spatio-temporal representation" to uniformly process streaming video frames. It can reconstruct 3D pointmaps for past and current frames while feed-forwardly **forecasting pointmaps and camera parameters for future timestamps**. It also derives scene flow in a training-free manner, setting new SOTA benchmarks on PointOdyssey and TAPVid-3D for both dynamic scene reconstruction and the newly proposed "3D pointmap forecasting" task.

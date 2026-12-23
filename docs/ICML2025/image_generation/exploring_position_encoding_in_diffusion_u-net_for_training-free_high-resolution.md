@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 5a2c4c2a5efbffce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/exploring_position_encoding_in_diffusion_u-net_for_training-free_high-resolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/exploring_position_encoding_in_diffusion_u-net_for_training-free_high-resolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring Position Encoding in Diffusion U-Net for Training-free High-resolution Image Generation
 
 **Conference**: ICML 2025  
@@ -24,6 +27,7 @@ content_hash: 5a2c4c2a5efbffce
 **Code**: Undisclosed  
 **Area**: Image Generation  
 **Keywords**: High-resolution image generation, position encoding, U-Net, zero-padding, training-free method, diffusion models  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/exploring_position_encoding_in_diffusion_u-net_for_training-free_high-resolution/](https://en.papernotes.org/ICML2025/image_generation/exploring_position_encoding_in_diffusion_u-net_for_training-free_high-resolution/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: efb285e82f004825
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/localization_slam/aerialmegadepth_learning_aerial-ground_reconstruction_and_view_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/localization_slam/aerialmegadepth_learning_aerial-ground_reconstruction_and_view_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # AerialMegaDepth: Learning Aerial-Ground Reconstruction and View Synthesis
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.13157](https://arxiv.org/abs/2504.13157)  
 **Code**: [https://aerial-megadepth.github.io](https://aerial-megadepth.github.io)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Joint Aerial-Ground Reconstruction, Cross-View Matching, Pseudo-Synthetic Data, Multi-View Geometry, Novel View Synthesis
+**Keywords**: Joint Aerial-Ground Reconstruction, Cross-View Matching, Pseudo-Synthetic Data, Multi-View Geometry, Novel View Synthesis  
+**Web**: [https://en.papernotes.org/CVPR2025/localization_slam/aerialmegadepth_learning_aerial-ground_reconstruction_and_view_synthesis/](https://en.papernotes.org/CVPR2025/localization_slam/aerialmegadepth_learning_aerial-ground_reconstruction_and_view_synthesis/)  
 
 ## TL;DR
 This paper proposes the AerialMegaDepth dataset generation framework. By co-registering pseudo-synthetic aerial renders from Google Earth and real ground-level images from MegaDepth into a unified coordinate system, it constructs a large-scale training dataset of 132k mixed-altitude images. Fine-tuning DUSt3R on this dataset improves the camera rotation estimation accuracy for aerial-ground pairs from 5% to 56%, while also significantly enhancing the quality of novel view synthesis.

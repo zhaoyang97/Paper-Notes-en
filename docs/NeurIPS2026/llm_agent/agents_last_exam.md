@@ -13,6 +13,9 @@ date: 2026-10-29
 content_hash: 06c7f43ca736a79e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/agents_last_exam/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/agents_last_exam/) for clean math rendering, diagrams, and cross-venue search.
+
 # Agents' Last Exam
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 06c7f43ca736a79e
 **Paper**: [https://arxiv.org/abs/2606.05405](https://arxiv.org/abs/2606.05405)  
 **Code**: [https://github.com/agents-last-exam/ale](https://github.com/agents-last-exam/ale)  
 **Area**: LLM Agent  
-**Keywords**: Agent Evaluation, Computer-Use Agent (CUA), Real-World Workflows, Long-Horizon Planning, Deterministic Verification
+**Keywords**: Agent Evaluation, Computer-Use Agent (CUA), Real-World Workflows, Long-Horizon Planning, Deterministic Verification  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/agents_last_exam/](https://en.papernotes.org/NeurIPS2026/llm_agent/agents_last_exam/)  
 
 ## TL;DR
 Developed with over 250 industry experts across 13 industry clusters and 55 digital subfields, Agents' Last Exam (ALE) benchmarks Generalist Computer-Use Agents on 1K+ long-horizon authentic workflows, revealing that frontier agent systems achieve less than 1% full pass rate on the hardest industrial tier.

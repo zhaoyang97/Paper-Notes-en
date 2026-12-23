@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 30491a11ee0a27a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_alignment/importance-aware_data_selection_for_efficient_llm_instruction_tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_alignment/importance-aware_data_selection_for_efficient_llm_instruction_tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Importance-Aware Data Selection for Efficient LLM Instruction Tuning
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.07074](https://arxiv.org/abs/2511.07074)  
 **Code**: None  
 **Area**: Alignment RLHF / Data Selection
-**Keywords**: Data Selection, MIWV, ICL, Data Efficiency, Instruction Tuning
+**Keywords**: Data Selection, MIWV, ICL, Data Efficiency, Instruction Tuning  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_alignment/importance-aware_data_selection_for_efficient_llm_instruction_tuning/](https://en.papernotes.org/AAAI2026/llm_alignment/importance-aware_data_selection_for_efficient_llm_instruction_tuning/)  
 
 ## TL;DR
 This paper proposes MIWV (Model Instruction Weakness Value), a metric that measures the importance of each instruction sample for improving model capability by comparing LLM loss with and without a one-shot ICL demonstration. Using only 1% (520 samples) of the Alpaca dataset, the method comprehensively outperforms fine-tuning on the full 52,002 samples.

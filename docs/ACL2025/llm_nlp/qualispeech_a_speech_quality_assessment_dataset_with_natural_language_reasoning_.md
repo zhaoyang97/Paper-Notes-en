@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0e6033ef057640a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/qualispeech_a_speech_quality_assessment_dataset_with_natural_language_reasoning_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/qualispeech_a_speech_quality_assessment_dataset_with_natural_language_reasoning_/) for clean math rendering, diagrams, and cross-venue search.
+
 # QualiSpeech: A Speech Quality Assessment Dataset with Natural Language Reasoning
 
 **Conference**: ACL2025  
@@ -22,6 +25,7 @@ content_hash: 0e6033ef057640a1
 **Code**: [HuggingFace: tsinghua-ee/QualiSpeech](https://huggingface.co/datasets/tsinghua-ee/QualiSpeech)  
 **Area**: others (Speech Quality Assessment)  
 **Keywords**: Speech Quality Assessment, Natural Language Description, Audio Large Language Model, Low-level Speech Perception, Reasoning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/qualispeech_a_speech_quality_assessment_dataset_with_natural_language_reasoning_/](https://en.papernotes.org/ACL2025/llm_nlp/qualispeech_a_speech_quality_assessment_dataset_with_natural_language_reasoning_/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: e887d699243bda2e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/d-gara_a_dynamic_benchmarking_framework_for_gui_agent_robust/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/d-gara_a_dynamic_benchmarking_framework_for_gui_agent_robust/) for clean math rendering, diagrams, and cross-venue search.
+
 # D-GARA: A Dynamic Benchmarking Framework for GUI Agent Robustness in Real-World Anomalies
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.16590](https://arxiv.org/abs/2511.16590)  
 **Code**: [sen0609/D-GARA](https://github.com/sen0609/D-GARA)  
 **Area**: Agent / LLM
-**Keywords**: GUI Agent, robustness evaluation, dynamic benchmark, anomaly injection, Android, interruption handling
+**Keywords**: GUI Agent, robustness evaluation, dynamic benchmark, anomaly injection, Android, interruption handling  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/d-gara_a_dynamic_benchmarking_framework_for_gui_agent_robust/](https://en.papernotes.org/AAAI2026/llm_agent/d-gara_a_dynamic_benchmarking_framework_for_gui_agent_robust/)  
 
 ## TL;DR
 

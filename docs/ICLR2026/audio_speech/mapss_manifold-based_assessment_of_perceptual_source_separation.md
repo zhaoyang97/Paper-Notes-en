@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2408d5e2ce45ea6b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/mapss_manifold-based_assessment_of_perceptual_source_separation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/mapss_manifold-based_assessment_of_perceptual_source_separation/) for clean math rendering, diagrams, and cross-venue search.
+
 # MAPSS: Manifold-Based Assessment of Perceptual Source Separation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.09212](https://arxiv.org/abs/2509.09212)  
 **Code**: Yes ([https://github.com/Amir-Ivry/MAPSS-measures](https://github.com/Amir-Ivry/MAPSS-measures))  
 **Area**: Audio and Speech  
-**Keywords**: Source separation evaluation, perceptual metrics, diffusion maps, manifold learning, self-supervised representation
+**Keywords**: Source separation evaluation, perceptual metrics, diffusion maps, manifold learning, self-supervised representation  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/mapss_manifold-based_assessment_of_perceptual_source_separation/](https://en.papernotes.org/ICLR2026/audio_speech/mapss_manifold-based_assessment_of_perceptual_source_separation/)  
 
 ## TL;DR
 

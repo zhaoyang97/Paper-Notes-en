@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5dfb6f28f21fe71b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_evaluation/beyond_the_surface_enhancing_llm-as-a-judge_alignment_with_human_via_internal_re/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_evaluation/beyond_the_surface_enhancing_llm-as-a-judge_alignment_with_human_via_internal_re/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond the Surface: Enhancing LLM-as-a-Judge Alignment with Human via Internal Representations
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2508.03550](https://arxiv.org/abs/2508.03550)  
 **Code**: [https://github.com/sustech-nlp/LAGER](https://github.com/sustech-nlp/LAGER)  
 **Area**: LLM Evaluation
-**Keywords**: LLM-as-a-Judge, hidden representations, cross-layer aggregation, evaluation alignment, plug-and-play
+**Keywords**: LLM-as-a-Judge, hidden representations, cross-layer aggregation, evaluation alignment, plug-and-play  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_evaluation/beyond_the_surface_enhancing_llm-as-a-judge_alignment_with_human_via_internal_re/](https://en.papernotes.org/NeurIPS2025/llm_evaluation/beyond_the_surface_enhancing_llm-as-a-judge_alignment_with_human_via_internal_re/)  
 
 ## TL;DR
 This paper proposes LAGER, a framework that aggregates score token logits from intermediate to final layers of an LLM and computes an expected score to derive the final judgment. Without any model fine-tuning, LAGER improves human alignment by up to 7.5% and matches or surpasses reasoning-based methods without requiring chain-of-thought inference.

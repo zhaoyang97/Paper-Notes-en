@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e28f1015456114d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/fine-grained_image-text_correspondence_with_cost_aggregation_for_open-vocabulary/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/fine-grained_image-text_correspondence_with_cost_aggregation_for_open-vocabulary/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fine-Grained Image-Text Correspondence with Cost Aggregation for Open-Vocabulary Part Segmentation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.09688](https://arxiv.org/abs/2501.09688)  
 **Code**: [https://github.com/jihochoi/PartCATSeg](https://github.com/jihochoi/PartCATSeg)  
 **Area**: Segmentation  
-**Keywords**: Open-Vocabulary Segmentation, Part Segmentation, Cost Aggregation, Vision-Language Models, DINO Structural Guidance
+**Keywords**: Open-Vocabulary Segmentation, Part Segmentation, Cost Aggregation, Vision-Language Models, DINO Structural Guidance  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/fine-grained_image-text_correspondence_with_cost_aggregation_for_open-vocabulary/](https://en.papernotes.org/CVPR2025/segmentation/fine-grained_image-text_correspondence_with_cost_aggregation_for_open-vocabulary/)  
 
 ## TL;DR
 

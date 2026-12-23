@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 7250c9df50e5427c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/disco_device-server_collaborative_llm-based_text_streaming_services/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/disco_device-server_collaborative_llm-based_text_streaming_services/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiSCo: Device-Server Collaborative LLM-Based Text Streaming Services
 
 **Conference**: ACL 2025  
@@ -23,6 +26,7 @@ content_hash: 7250c9df50e5427c
 **Code**: Not open-sourced  
 **Area**: LLM Inference Systems / Device-Server Collaboration  
 **Keywords**: Device-Server Collaboration, QoE, TTFT, TBT, Token Migration, LLM Serving  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/disco_device-server_collaborative_llm-based_text_streaming_services/](https://en.papernotes.org/ACL2025/llm_nlp/disco_device-server_collaborative_llm-based_text_streaming_services/)  
 
 ## TL;DR
 

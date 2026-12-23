@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 57a8c5bd47720d9a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/parameter-efficient_fine-tuning_of_state_space_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/parameter-efficient_fine-tuning_of_state_space_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Parameter-Efficient Fine-Tuning of State Space Models
 
 **Conference**: ICML 2025  
 **arXiv**: [2410.09016](https://arxiv.org/abs/2410.09016)  
 **Code**: [GitHub](https://github.com/furiosa-ai/ssm-peft)  
 **Area**: Model Compression/Parameter-Efficient Fine-Tuning  
-**Keywords**: State Space Models, Parameter-Efficient Fine-Tuning, LoRA, Mamba, Sparse Dimension Tuning
+**Keywords**: State Space Models, Parameter-Efficient Fine-Tuning, LoRA, Mamba, Sparse Dimension Tuning  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/parameter-efficient_fine-tuning_of_state_space_models/](https://en.papernotes.org/ICML2025/model_compression/parameter-efficient_fine-tuning_of_state_space_models/)  
 
 ## TL;DR
 

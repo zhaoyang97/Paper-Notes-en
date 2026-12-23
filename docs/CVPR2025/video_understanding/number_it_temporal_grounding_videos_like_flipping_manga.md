@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7fec58c9853194e6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/number_it_temporal_grounding_videos_like_flipping_manga/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/number_it_temporal_grounding_videos_like_flipping_manga/) for clean math rendering, diagrams, and cross-venue search.
+
 # Number it: Temporal Grounding Videos like Flipping Manga
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.10332](https://arxiv.org/abs/2411.10332)  
 **Code**: [https://github.com/yongliang-wu/NumPro](https://github.com/yongliang-wu/NumPro)  
 **Area**: Video Understanding / Vid-LLM / Visual Prompting  
-**Keywords**: Video Temporal Grounding, Frame Number Overlay, Vid-LLM, Moment Retrieval, Highlight Detection
+**Keywords**: Video Temporal Grounding, Frame Number Overlay, Vid-LLM, Moment Retrieval, Highlight Detection  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/number_it_temporal_grounding_videos_like_flipping_manga/](https://en.papernotes.org/CVPR2025/video_understanding/number_it_temporal_grounding_videos_like_flipping_manga/)  
 
 ## TL;DR
 This paper introduces NumPro, which overlays frame indices directly onto the bottom-right corner of video frames. This binds the tasks of "observing an event" and "reporting the corresponding frame index" into a single OCR task for Vid-LLMs, significantly improving the mIoU and mAP of Video Temporal Grounding (VTG) under zero-shot settings or lightweight LoRA fine-tuning.

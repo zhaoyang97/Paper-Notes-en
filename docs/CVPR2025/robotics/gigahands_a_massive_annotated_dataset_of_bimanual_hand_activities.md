@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c78e921502af12b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/robotics/gigahands_a_massive_annotated_dataset_of_bimanual_hand_activities/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/robotics/gigahands_a_massive_annotated_dataset_of_bimanual_hand_activities/) for clean math rendering, diagrams, and cross-venue search.
+
 # GigaHands: A Massive Annotated Dataset of Bimanual Hand Activities
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.04244](https://arxiv.org/abs/2412.04244)  
 **Code**: [https://ivl.cs.brown.edu/research/gigahands.html](https://ivl.cs.brown.edu/research/gigahands.html)  
 **Area**: Robotics  
-**Keywords**: Bimanual Activity Dataset, Hand Motion Capture, Text Annotation, Motion Generation, Markerless Capture
+**Keywords**: Bimanual Activity Dataset, Hand Motion Capture, Text Annotation, Motion Generation, Markerless Capture  
+**Web**: [https://en.papernotes.org/CVPR2025/robotics/gigahands_a_massive_annotated_dataset_of_bimanual_hand_activities/](https://en.papernotes.org/CVPR2025/robotics/gigahands_a_massive_annotated_dataset_of_bimanual_hand_activities/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-11-10
 content_hash: 4d79d01c7c2f9c8d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/where_to_look_and_what_to_use_retrieve_localize_generate_for_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/where_to_look_and_what_to_use_retrieve_localize_generate_for_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # Where to Look and What to Use: Retrieve–Localize–Generate for Long-Term Conversational Memory Question Answering
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1211/)  
 **Code**: [https://github.com/Nikol-coder/MemLoc](https://github.com/Nikol-coder/MemLoc)  
 **Area**: LLM Reasoning  
-**Keywords**: Long-term conversational memory, Multi-granularity retrieval, Evidence localization, Self-reflective hint policy optimization, Retrieval-augmented generation
+**Keywords**: Long-term conversational memory, Multi-granularity retrieval, Evidence localization, Self-reflective hint policy optimization, Retrieval-augmented generation  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/where_to_look_and_what_to_use_retrieve_localize_generate_for_l/](https://en.papernotes.org/EMNLP2026/llm_reasoning/where_to_look_and_what_to_use_retrieve_localize_generate_for_l/)  
 
 ## TL;DR
 MemLoc addresses the core challenges of cross-session evidence fragmentation and intra-session noise-induced "lost-in-the-middle" effects in long-term conversational memory QA through a unified Retrieve–Localize–Generate framework, integrating entropy-routed multi-granularity graph retrieval, a reasoning-based evidence locator trained via Self-reflective Hint Policy Optimization (SHPO), and lightweight location ID cue guidance.

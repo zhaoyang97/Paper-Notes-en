@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5d3834b5f80e1c3f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/decaflow_a_deconfounding_causal_generative_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/decaflow_a_deconfounding_causal_generative_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeCaFlow: A Deconfounding Causal Generative Model
 
 **Conference**: NeurIPS 2025 (Spotlight)  
 **arXiv**: [2503.15114](https://arxiv.org/abs/2503.15114)  
 **Code**: [GitHub](https://github.com/aalmodovares/DeCaFlow)  
 **Area**: Causal Inference / Generative Models  
-**Keywords**: Causal Inference, Hidden Confounders, Normalizing Flow, Counterfactual Queries, do-calculus
+**Keywords**: Causal Inference, Hidden Confounders, Normalizing Flow, Counterfactual Queries, do-calculus  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/decaflow_a_deconfounding_causal_generative_model/](https://en.papernotes.org/NeurIPS2025/image_generation/decaflow_a_deconfounding_causal_generative_model/)  
 
 ## TL;DR
 

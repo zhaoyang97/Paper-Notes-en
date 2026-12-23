@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8543b814b40b56f7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_efficiency/ladder-residual_parallelism-aware_architecture_for_accelerating_large_model_infe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_efficiency/ladder-residual_parallelism-aware_architecture_for_accelerating_large_model_infe/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ladder Residual: Parallelism-Aware Architecture for Accelerating Large Model Inference
 
 **Conference**: ICML 2025  
 **arXiv**: [2501.06589](https://arxiv.org/abs/2501.06589)  
 **Code**: None (Implemented based on gpt-fast)  
 **Area**: LLM Efficiency  
-**Keywords**: Tensor Parallelism, Communication Hiding, Residual Connection, Inference Acceleration, Model Architecture
+**Keywords**: Tensor Parallelism, Communication Hiding, Residual Connection, Inference Acceleration, Model Architecture  
+**Web**: [https://en.papernotes.org/ICML2025/llm_efficiency/ladder-residual_parallelism-aware_architecture_for_accelerating_large_model_infe/](https://en.papernotes.org/ICML2025/llm_efficiency/ladder-residual_parallelism-aware_architecture_for_accelerating_large_model_infe/)  
 
 ## TL;DR
 This paper proposes Ladder Residual, a simple architectural modification that shifts the input of each block from the output of the previous layer to the output of the layer before the previous one (staggered residual connection). This design decouples module computation from AllReduce communication, enabling overlap between communication and computation. It achieves a 29% end-to-end acceleration in 8-GPU Tensor Parallelism (TP) inference on a 70B model with performance comparable to standard Transformers.

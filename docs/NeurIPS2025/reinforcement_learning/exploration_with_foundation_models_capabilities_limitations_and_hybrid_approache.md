@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ca837d008d6ff1fb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/exploration_with_foundation_models_capabilities_limitations_and_hybrid_approache/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/exploration_with_foundation_models_capabilities_limitations_and_hybrid_approache/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploration with Foundation Models: Capabilities, Limitations, and Hybrid Approaches
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.19924](https://arxiv.org/abs/2509.19924)  
 **Code**: None  
 **Area**: Reinforcement Learning
-**Keywords**: foundation models, exploration, reinforcement-learning, VLM, knowing-doing gap
+**Keywords**: foundation models, exploration, reinforcement-learning, VLM, knowing-doing gap  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/exploration_with_foundation_models_capabilities_limitations_and_hybrid_approache/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/exploration_with_foundation_models_capabilities_limitations_and_hybrid_approache/)  
 
 ## TL;DR
 

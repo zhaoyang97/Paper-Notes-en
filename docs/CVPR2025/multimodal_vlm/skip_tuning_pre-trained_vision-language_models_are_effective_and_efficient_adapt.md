@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c31ebe4563f2b7d5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/skip_tuning_pre-trained_vision-language_models_are_effective_and_efficient_adapt/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/skip_tuning_pre-trained_vision-language_models_are_effective_and_efficient_adapt/) for clean math rendering, diagrams, and cross-venue search.
+
 # Skip Tuning: Pre-trained Vision-Language Models are Effective and Efficient Adapters Themselves
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.11509](https://arxiv.org/abs/2412.11509)  
 **Code**: [https://github.com/Koorye/SkipTuning](https://github.com/Koorye/SkipTuning)  
 **Area**: Multimodal VLM  
-**Keywords**: VLM fine-tuning, Skip connection, efficient adaptation, prompt tuning alternative, CLIP
+**Keywords**: VLM fine-tuning, Skip connection, efficient adaptation, prompt tuning alternative, CLIP  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/skip_tuning_pre-trained_vision-language_models_are_effective_and_efficient_adapt/](https://en.papernotes.org/CVPR2025/multimodal_vlm/skip_tuning_pre-trained_vision-language_models_are_effective_and_efficient_adapt/)  
 
 ## TL;DR
 This paper reveals that prompt tuning with frozen VLM parameters neither facilitates knowledge transfer nor significantly improves efficiency (only reducing memory by 6% and time by 16%). It proposes Skip Tuning, which shortens the gradient propagation flow of full fine-tuning through Layer-wise Skipping (LSkip) and Class-wise Skipping (CSkip), achieving 15× speedup and 6.4× memory efficiency while delivering superior accuracy.

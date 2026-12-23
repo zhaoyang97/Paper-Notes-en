@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2a1838ab4c27c15b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/panorama_generation_from_nfov_image_done_right/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/panorama_generation_from_nfov_image_done_right/) for clean math rendering, diagrams, and cross-venue search.
+
 # Panorama Generation From NFoV Image Done Right
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.18420](https://arxiv.org/abs/2503.18420)  
 **Code**: [https://isee-laboratory.github.io/PanoDecouple/](https://isee-laboratory.github.io/PanoDecouple/)  
 **Area**: Image Generation  
-**Keywords**: Panorama Generation, Diffusion Models, Distortion Guidance, Decoupled Framework, CLIP Fine-tuning
+**Keywords**: Panorama Generation, Diffusion Models, Distortion Guidance, Decoupled Framework, CLIP Fine-tuning  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/panorama_generation_from_nfov_image_done_right/](https://en.papernotes.org/CVPR2025/image_generation/panorama_generation_from_nfov_image_done_right/)  
 
 ## TL;DR
 Discovered the "visual cheating" phenomenon in existing panorama generation methods (sacrificing distortion accuracy for visual quality). Proposed PanoDecouple, a decoupled framework that divides panorama generation into distortion guidance (DistortNet) and content completion (ContentNet), achieving optimal performance in both distortion and visual quality with only 3K training samples.

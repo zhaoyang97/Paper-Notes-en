@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 49ce4702c5288d74
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/flashin_fast_and_accurate_image_inversion_for_real-time_image_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/flashin_fast_and_accurate_image_inversion_for_real-time_image_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlashIn: Fast and Accurate Image Inversion for Real-time Image Editing
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_FlashIn_Fast_and_Accurate_Image_Inversion_for_Real-time_Image_Editing_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Diffusion Models / Image Editing  
-**Keywords**: Image Inversion, Real-time Editing, Cycle Consistency, Adversarial Training, Flux
+**Keywords**: Image Inversion, Real-time Editing, Cycle Consistency, Adversarial Training, Flux  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/flashin_fast_and_accurate_image_inversion_for_real-time_image_editing/](https://en.papernotes.org/CVPR2026/image_generation/flashin_fast_and_accurate_image_inversion_for_real-time_image_editing/)  
 
 ## TL;DR
 FlashIn uses a learnable neural network to **directly map an image back to its seed noise in a single step**. Combined with "synthetic data + cycle consistency loss" to provide explicit supervision, and adversarial training to recover details, it compresses diffusion image inversion from 30~50 steps to 1~4 steps, achieving SOTA background preservation and editing fidelity on PIE-Bench at a cost of approximately 1 second/image.

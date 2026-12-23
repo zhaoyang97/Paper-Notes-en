@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 331db016d9556a56
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/optimization/a_distributed_asynchronous_generalized_momentum_algorithm_wi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/optimization/a_distributed_asynchronous_generalized_momentum_algorithm_wi/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Distributed Asynchronous Generalized Momentum Algorithm Without Delay Bounds
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.08218](https://arxiv.org/abs/2508.08218)  
 **Code**: [GitHub](https://github.com/aaai26tagm-sim/TAGM)  
 **Area**: Optimization / Distributed Computing
-**Keywords**: Distributed Optimization, Total Asynchrony, Generalized Momentum, No Delay Bound, Linear Convergence
+**Keywords**: Distributed Optimization, Total Asynchrony, Generalized Momentum, No Delay Bound, Linear Convergence  
+**Web**: [https://en.papernotes.org/AAAI2026/optimization/a_distributed_asynchronous_generalized_momentum_algorithm_wi/](https://en.papernotes.org/AAAI2026/optimization/a_distributed_asynchronous_generalized_momentum_algorithm_wi/)  
 
 ## TL;DR
 This paper proposes a totally asynchronous Generalized Momentum (GM) distributed optimization algorithm that guarantees linear convergence without assuming any upper bound on communication or computation delays. On a Fashion-MNIST classification task, the proposed method requires 71% fewer iterations than gradient descent, 41% fewer than Heavy Ball, and 19% fewer than Nesterov accelerated gradient.

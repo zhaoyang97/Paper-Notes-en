@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3432e3808d00e609
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/prefdisco_benchmarking_proactive_personalized_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/prefdisco_benchmarking_proactive_personalized_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # PrefDisco: Benchmarking Proactive Personalized Reasoning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=O1hfVE0UxG](https://openreview.net/forum?id=O1hfVE0UxG)  
 **Code**: https://github.com/stellalisy/PrefDisco  
 **Area**: LLM Evaluation / Personalized Reasoning / Preference Alignment  
-**Keywords**: Personalized reasoning, preference discovery, cold start, rubric evaluation, proactive questioning
+**Keywords**: Personalized reasoning, preference discovery, cold start, rubric evaluation, proactive questioning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/prefdisco_benchmarking_proactive_personalized_reasoning/](https://en.papernotes.org/ICLR2026/llm_evaluation/prefdisco_benchmarking_proactive_personalized_reasoning/)  
 
 ## TL;DR
 This paper proposes PrefDisco—a suite of evaluation methods that transform any static reasoning benchmark into an "interactive personalized task." It requires models to proactively ask questions to discover hidden user preferences under cold-start conditions (no history), adjust reasoning chains accordingly, and measure the degree of alignment using fine-grained rubric metrics (PrefAlign). Testing 21 frontier models across 10 tasks revealed that 29.0% of personalization attempts performed worse than generic responses.

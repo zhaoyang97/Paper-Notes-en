@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2b690181cf0616a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/reinforcement_learning/a_goal_without_a_plan_is_just_a_wish_efficient_and_effective_global_planner_trai/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/reinforcement_learning/a_goal_without_a_plan_is_just_a_wish_efficient_and_effective_global_planner_trai/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Goal Without a Plan Is Just a Wish: Efficient and Effective Global Planner Training for Long-Horizon Agent Tasks (EAGLET)
 
 **Conference**: ACL 2026  
 **arXiv**: [2510.05608](https://arxiv.org/abs/2510.05608)  
 **Code**: No public link provided in the abstract  
 **Area**: Reinforcement Learning / LLM Agent  
-**Keywords**: plan-and-execute, GRPO, global planner, long-horizon tasks, executor capability gain reward
+**Keywords**: plan-and-execute, GRPO, global planner, long-horizon tasks, executor capability gain reward  
+**Web**: [https://en.papernotes.org/ACL2026/reinforcement_learning/a_goal_without_a_plan_is_just_a_wish_efficient_and_effective_global_planner_trai/](https://en.papernotes.org/ACL2026/reinforcement_learning/a_goal_without_a_plan_is_just_a_wish_efficient_and_effective_global_planner_trai/)  
 
 ## TL;DR
 EAGLET decouples long-horizon agent tasks into "global planner + local executor" modules. It trains a plug-and-play planner through a two-step pipeline: "cold-start SFT with homologous consensus filtering" followed by "GRPO fine-tuning using executor capability gain as reward." It achieves new SOTA on three long-horizon benchmarks while reducing training costs to 1/8 of RL baselines.

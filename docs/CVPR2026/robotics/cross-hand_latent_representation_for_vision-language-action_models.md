@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3f8a2922b0f63124
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/cross-hand_latent_representation_for_vision-language-action_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/cross-hand_latent_representation_for_vision-language-action_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-Hand Latent Representation for Vision-Language-Action Models
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 3f8a2922b0f63124
 **Code**: https://xl-vla.github.io (Project Page)  
 **Area**: Robotics / Embodied AI  
 **Keywords**: Vision-Language-Action Models, Dexterous Hands, Cross-Embodiment, Latent Action Space, Retargeting  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/cross-hand_latent_representation_for_vision-language-action_models/](https://en.papernotes.org/CVPR2026/robotics/cross-hand_latent_representation_for_vision-language-action_models/)  
 
 ## TL;DR
 XL-VLA trains a shared, embodiment-independent latent action space for four structurally diverse dexterous hands. By plugging this space into a VLA framework like $\pi_0$ to replace original joint state tokens, a single hand-agnostic policy can simultaneously control multiple dexterous hands, improving the average cross-embodiment manipulation success rate from 0.55 to 0.90 on real hardware.

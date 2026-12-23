@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 788d6c05de27bb7c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/refining_and_reusing_annotation_guidelines_for_llm_annotation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/refining_and_reusing_annotation_guidelines_for_llm_annotation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Refining and Reusing Annotation Guidelines for LLM Annotation
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: 788d6c05de27bb7c
 **Code**: https://github.com/KonWooKim/llm-guideline-moderation  
 **Area**: LLM (Other)  
 **Keywords**: Annotation Guidelines, LLM Annotation, Biomedical NER, guideline refinement, moderation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/refining_and_reusing_annotation_guidelines_for_llm_annotation/](https://en.papernotes.org/ACL2026/llm_nlp/refining_and_reusing_annotation_guidelines_for_llm_annotation/)  
 
 ## TL;DR
 This paper transfers the guideline reuse and moderation processes from traditional manual annotation projects to LLM annotation. It demonstrates that explicit annotation guidelines, reasoning-based models, and iterative guideline refinement driven by a small amount of gold discrepancy can significantly improve strict span+type F1 in biomedical NER.

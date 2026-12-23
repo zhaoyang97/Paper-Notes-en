@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b69fbd271cdab001
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/consim_measuring_concept-based_explanations_effectiveness_with_automated_simulat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/consim_measuring_concept-based_explanations_effectiveness_with_automated_simulat/) for clean math rendering, diagrams, and cross-venue search.
+
 # ConSim: Measuring Concept-Based Explanations' Effectiveness with Automated Simulatability
 
 **Conference**: ACL 2025  
 **arXiv**: [2501.05855](https://arxiv.org/abs/2501.05855)  
 **Code**: [https://github.com/AnonymousConSim/ConSim](https://github.com/AnonymousConSim/ConSim)  
 **Area**: Others  
-**Keywords**: Concept-based explanation, simulatability evaluation, LLM-based automatic evaluation, Explainable AI (XAI), explanation quality metrics
+**Keywords**: Concept-based explanation, simulatability evaluation, LLM-based automatic evaluation, Explainable AI (XAI), explanation quality metrics  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/consim_measuring_concept-based_explanations_effectiveness_with_automated_simulat/](https://en.papernotes.org/ACL2025/llm_nlp/consim_measuring_concept-based_explanations_effectiveness_with_automated_simulat/)  
 
 ## TL;DR
 

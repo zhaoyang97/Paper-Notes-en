@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5ec06e5ef99599bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/ualm_unified_audio_language_model_for_understanding_generation_and_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/ualm_unified_audio_language_model_for_understanding_generation_and_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # UALM: Unified Audio Language Model for Understanding, Generation and Reasoning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TsdlOjcQNu](https://openreview.net/forum?id=TsdlOjcQNu)  
 **Code**: https://github.com/NVIDIA/audio-intelligence/tree/main/UALM  
 **Area**: Audio & Speech / Multimodal / Unified Generation and Understanding  
-**Keywords**: Unified Audio Language Model, Text-to-Audio Generation, Multimodal Reasoning, Audio tokens, Self-reflection
+**Keywords**: Unified Audio Language Model, Text-to-Audio Generation, Multimodal Reasoning, Audio tokens, Self-reflection  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/ualm_unified_audio_language_model_for_understanding_generation_and_reasoning/](https://en.papernotes.org/ICLR2026/audio_speech/ualm_unified_audio_language_model_for_understanding_generation_and_reasoning/)  
 
 ## TL;DR
 UALM utilizes a single autoregressive language model to unify audio understanding, text-to-audio generation, and multimodal reasoning. It first demonstrates that a pure LM directly predicting audio tokens can match the generation quality of diffusion models (UALM-Gen), then integrates all three capabilities into one model via data mixing and modal alignment (UALM), and finally empowers the model with generative multimodal reasoning through interleaved "text+audio" Chain-of-Thought for planning, self-evaluation, and revision (UALM-Reason).

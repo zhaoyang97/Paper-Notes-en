@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 460036a829a7bce2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/selection_reflection_and_self-refinement_revisit_reasoning_tasks_via_a_causal_le/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/selection_reflection_and_self-refinement_revisit_reasoning_tasks_via_a_causal_le/) for clean math rendering, diagrams, and cross-venue search.
+
 # Selection, Reflection and Self-Refinement: Revisit Reasoning Tasks via a Causal Lens
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 460036a829a7bce2
 **Code**: https://github.com/dengyl20/SR2  
 **Area**: LLM Reasoning / Causal Analysis  
 **Keywords**: Causal Selection Mechanism, Latent Variable Reasoning, Recurrent Transformer, Self-Refinement, Constraint Satisfaction  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/selection_reflection_and_self-refinement_revisit_reasoning_tasks_via_a_causal_le/](https://en.papernotes.org/ICLR2026/llm_reasoning/selection_reflection_and_self-refinement_revisit_reasoning_tasks_via_a_causal_le/)  
 
 ## TL;DR
 This paper interprets reasoning tasks such as Sudoku, Maze, and ARC as latent variable constraint satisfaction problems under a causal selection mechanism. It proposes SR2, which iteratively corrects latent representations via reflective representation learning, dependency self-refinement, and periodic intermediate alignment, significantly improving structured reasoning accuracy with fewer parameters.

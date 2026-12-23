@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 982bbf20dcb40cec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_evaluation/agent_world_model_infinity_synthetic_environments_for_agentic_reinforcement_lear/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_evaluation/agent_world_model_infinity_synthetic_environments_for_agentic_reinforcement_lear/) for clean math rendering, diagrams, and cross-venue search.
+
 # Agent World Model: Infinity Synthetic Environments for Agentic Reinforcement Learning
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 982bbf20dcb40cec
 **Code**: https://github.com/Snowflake-Labs/agent-world-model  
 **Area**: LLM Agent / Reinforcement Learning  
 **Keywords**: Agent Environment Synthesis, Tool Use, MCP, Reinforcement Learning, Executable World Models  
+**Web**: [https://en.papernotes.org/ICML2026/llm_evaluation/agent_world_model_infinity_synthetic_environments_for_agentic_reinforcement_lear/](https://en.papernotes.org/ICML2026/llm_evaluation/agent_world_model_infinity_synthetic_environments_for_agentic_reinforcement_lear/)  
 
 ## TL;DR
 This paper proposes Agent World Model, a fully synthetic pipeline encompassing scenarios, tasks, databases, MCP tool interfaces, and verifiers. It generates 1,000 executable, database-driven environments used to train tool-calling agents, achieving superior out-of-distribution generalization on BFCLv3, $\tau^2$-bench, and MCP-Universe.

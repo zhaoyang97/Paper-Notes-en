@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ba2e9c07949146ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_understanding/miore_var-miore_benchmarks_to_push_the_boundaries_of_restoration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_understanding/miore_var-miore_benchmarks_to_push_the_boundaries_of_restoration/) for clean math rendering, diagrams, and cross-venue search.
+
 # MIORe & VAR-MIORe: Benchmarks to Push the Boundaries of Restoration
 
 **Conference**: ICCV 2025
 **arXiv**: [2509.06803](https://arxiv.org/abs/2509.06803)  
 **Code**: [https://github.com/george200150/MIORe](https://github.com/george200150/MIORe)  
 **Area**: Image/Video Restoration
-**Keywords**: Motion Deblurring, Video Frame Interpolation, Optical Flow Estimation, High Frame Rate Dataset, Multi-Task Benchmark
+**Keywords**: Motion Deblurring, Video Frame Interpolation, Optical Flow Estimation, High Frame Rate Dataset, Multi-Task Benchmark  
+**Web**: [https://en.papernotes.org/ICCV2025/video_understanding/miore_var-miore_benchmarks_to_push_the_boundaries_of_restoration/](https://en.papernotes.org/ICCV2025/video_understanding/miore_var-miore_benchmarks_to_push_the_boundaries_of_restoration/)  
 
 ## TL;DR
 

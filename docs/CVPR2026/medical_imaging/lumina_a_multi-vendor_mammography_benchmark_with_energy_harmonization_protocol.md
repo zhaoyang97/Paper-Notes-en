@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8e3a26b9a63d4a0d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/lumina_a_multi-vendor_mammography_benchmark_with_energy_harmonization_protocol/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/lumina_a_multi-vendor_mammography_benchmark_with_energy_harmonization_protocol/) for clean math rendering, diagrams, and cross-venue search.
+
 # LUMINA: A Multi-Vendor Mammography Benchmark with Energy Harmonization Protocol
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.14644](https://arxiv.org/abs/2603.14644)  
 **Code**: [Yes](https://github.com/NUBagciLab/LUMINA)  
 **Area**: Medical Imaging  
-**Keywords**: Mammography, Multi-vendor datasets, Energy harmonization, Histogram matching, benchmark
+**Keywords**: Mammography, Multi-vendor datasets, Energy harmonization, Histogram matching, benchmark  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/lumina_a_multi-vendor_mammography_benchmark_with_energy_harmonization_protocol/](https://en.papernotes.org/CVPR2026/medical_imaging/lumina_a_multi-vendor_mammography_benchmark_with_energy_harmonization_protocol/)  
 
 ## TL;DR
 

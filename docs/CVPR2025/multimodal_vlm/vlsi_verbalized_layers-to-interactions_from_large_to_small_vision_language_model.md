@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3cd2f150b18f3b5e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/vlsi_verbalized_layers-to-interactions_from_large_to_small_vision_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/vlsi_verbalized_layers-to-interactions_from_large_to_small_vision_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # VLsI: Verbalized Layers-to-Interactions from Large to Small Vision Language Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.01822](https://arxiv.org/abs/2412.01822)  
 **Code**: [https://github.com/byungkwanlee/VLsI](https://github.com/byungkwanlee/VLsI)  
 **Area**: Multimodal VLM  
-**Keywords**: Knowledge Distillation, Layer-wise Alignment, Natural Language Distillation, Small VLM, Efficient Inference
+**Keywords**: Knowledge Distillation, Layer-wise Alignment, Natural Language Distillation, Small VLM, Efficient Inference  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/vlsi_verbalized_layers-to-interactions_from_large_to_small_vision_language_model/](https://en.papernotes.org/CVPR2025/multimodal_vlm/vlsi_verbalized_layers-to-interactions_from_large_to_small_vision_language_model/)  
 
 ## TL;DR
 VLsI proposes a natural language-based layer-wise distillation method. By introducing "verbalizers" in the intermediate layers of large and small VLMs to map features into the language space, combined with an adaptive layer matching strategy to align inference processes, VLsI enables 2B/7B small models to outperform GPT-4V by an average of 11.0%/17.4% on 10 VL benchmarks without any architectural modifications or parameter increases.

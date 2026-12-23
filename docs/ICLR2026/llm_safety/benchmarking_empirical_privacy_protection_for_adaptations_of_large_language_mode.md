@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: f0f5d0bd737ffe00
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/benchmarking_empirical_privacy_protection_for_adaptations_of_large_language_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/benchmarking_empirical_privacy_protection_for_adaptations_of_large_language_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # Benchmarking Empirical Privacy Protection for Adaptations of Large Language Models
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: f0f5d0bd737ffe00
 **Code**: To be confirmed  
 **Area**: LLM Privacy & Security / Differential Privacy / Membership Inference Attacks  
 **Keywords**: Differential Privacy, DP Fine-tuning, Membership Inference Attack (RMIA), Data Extraction, Distribution Shift, LoRA, Privacy Auditing  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/benchmarking_empirical_privacy_protection_for_adaptations_of_large_language_mode/](https://en.papernotes.org/ICLR2026/llm_safety/benchmarking_empirical_privacy_protection_for_adaptations_of_large_language_mode/)  
 
 ## TL;DR
 The authors systematically challenge a prevailing tenet—that "applying Differential Privacy (DP) to LLM adaptation ensures security"—finding that empirical privacy risk is primarily driven by the **distribution distance between adaptation data and pre-training data**: the closer to the pre-training distribution, the higher the risk (even without direct overlap). LoRA provides the strongest empirical protection for OOD data under the same theoretical $\varepsilon$.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a9a886b41bf7562d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/recedit-drive_3d_reconstruction-guided_spatiotemporal_video_editing_for_autonomo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/recedit-drive_3d_reconstruction-guided_spatiotemporal_video_editing_for_autonomo/) for clean math rendering, diagrams, and cross-venue search.
+
 # RecEdit-Drive: 3D Reconstruction-Guided Spatiotemporal Video Editing for Autonomous Driving Scenes
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_RecEdit-Drive_3D_Reconstruction-Guided_Spatiotemporal_Video_Editing_for_Autonomous_Driving_Scenes_CVPR_2026_paper.html)  
 **Code**: https://github.com/TJU-IDVLab/RecEdit-Drive  
 **Area**: Video Editing / Autonomous Driving / Diffusion Models  
-**Keywords**: Video Editing, Autonomous Driving, 3D Reconstruction Prior, Spatiotemporal Consistency, Diffusion Models
+**Keywords**: Video Editing, Autonomous Driving, 3D Reconstruction Prior, Spatiotemporal Consistency, Diffusion Models  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/recedit-drive_3d_reconstruction-guided_spatiotemporal_video_editing_for_autonomo/](https://en.papernotes.org/CVPR2026/video_generation/recedit-drive_3d_reconstruction-guided_spatiotemporal_video_editing_for_autonomo/)  
 
 ## TL;DR
 RecEdit-Drive integrates a 3D reconstruction model (SV3D multi-view synthesis) into a video diffusion editing pipeline. It utilizes "Spatial Feature Warping" to construct foreground object views from multiple relevant novel perspectives and "Spatiotemporal Collaborative Modeling" with Gaussian cross-frame attention to blend edited foregrounds into backgrounds. Coupled with an inference-time background noise replacement strategy, it achieves SOTA results on the nuScenes dataset for four types of editing: deletion, replacement, insertion, and repositioning, while effectively serving as data augmentation for downstream 3D detection.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: da9ea211e2f0b7ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/janus-pro-r1_advancing_collaborative_visual_comprehension_and_generation_via_rei/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/janus-pro-r1_advancing_collaborative_visual_comprehension_and_generation_via_rei/) for clean math rendering, diagrams, and cross-venue search.
+
 # Janus-Pro-R1: Advancing Collaborative Visual Comprehension and Generation via Reinforcement Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.01480](https://arxiv.org/abs/2506.01480)  
 **Code**: [https://janus-pro-r1.github.io](https://janus-pro-r1.github.io) (project page)  
 **Area**: Multimodal Large Language Models / Image Generation
-**Keywords**: MLLM, visual generation, reinforcement-learning, Chain-of-Thought, Aha Moment
+**Keywords**: MLLM, visual generation, reinforcement-learning, Chain-of-Thought, Aha Moment  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/janus-pro-r1_advancing_collaborative_visual_comprehension_and_generation_via_rei/](https://en.papernotes.org/NeurIPS2025/image_generation/janus-pro-r1_advancing_collaborative_visual_comprehension_and_generation_via_rei/)  
 
 ## TL;DR
 

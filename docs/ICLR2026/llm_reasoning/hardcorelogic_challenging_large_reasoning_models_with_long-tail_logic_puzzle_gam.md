@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 67153d3c3357fee0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/hardcorelogic_challenging_large_reasoning_models_with_long-tail_logic_puzzle_gam/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/hardcorelogic_challenging_large_reasoning_models_with_long-tail_logic_puzzle_gam/) for clean math rendering, diagrams, and cross-venue search.
+
 # HardcoreLogic: Challenging Large Reasoning Models with Long-tail Logic Puzzle Games
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 67153d3c3357fee0
 **Code**: [https://github.com/ljcleo/hardcore-logic](https://github.com/ljcleo/hardcore-logic)  
 **Area**: LLM Reasoning / Logical Reasoning Benchmark  
 **Keywords**: Large Reasoning Models (LRM), Logic Puzzles, Long-tail Variants, Reasoning Robustness, Memorization Shortcut, Unsolvable Puzzles  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/hardcorelogic_challenging_large_reasoning_models_with_long-tail_logic_puzzle_gam/](https://en.papernotes.org/ICLR2026/llm_reasoning/hardcorelogic_challenging_large_reasoning_models_with_long-tail_logic_puzzle_gam/)  
 
 ## TL;DR
 HardcoreLogic constructs a benchmark of 5,000+ atypical logic puzzles across 10 types by applying three long-tail transformations: "Increasing Complexity," "Uncommon Elements," and "Unsolvable Puzzles." It reveals that even state-of-the-art models like GPT-5 rely heavily on memorized patterns of classic problems, suffering significant performance drops when encountering these variants.

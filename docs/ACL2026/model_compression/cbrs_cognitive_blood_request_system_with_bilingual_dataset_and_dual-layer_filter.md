@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ee00c160519594f3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/cbrs_cognitive_blood_request_system_with_bilingual_dataset_and_dual-layer_filter/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/cbrs_cognitive_blood_request_system_with_bilingual_dataset_and_dual-layer_filter/) for clean math rendering, diagrams, and cross-venue search.
+
 # CBRS: Cognitive Blood Request System with Bilingual Dataset and Dual-Layer Filtering
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.16665](https://arxiv.org/abs/2604.16665)  
 **Code**: [GitHub](https://github.com/aaniksahaa/CBRS)  
 **Area**: Model Compression  
-**Keywords**: Blood Donation Request, Bilingual Dataset, Dual-Layer Filtering, Low-Resource Languages, Information Extraction
+**Keywords**: Blood Donation Request, Bilingual Dataset, Dual-Layer Filtering, Low-Resource Languages, Information Extraction  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/cbrs_cognitive_blood_request_system_with_bilingual_dataset_and_dual-layer_filter/](https://en.papernotes.org/ACL2026/model_compression/cbrs_cognitive_blood_request_system_with_bilingual_dataset_and_dual-layer_filter/)  
 
 ## TL;DR
 CBRS proposes a multi-platform framework that efficiently detects and parses blood donation requests from social media streams via a dual-layer filtering architecture (lightweight classifier + LLM). It constructs the first dataset containing 11K Bengali-English-Transliterated Bengali blood donation requests, where a LoRA-fine-tuned Llama-3.2-3B achieves a 92% zero-shot accuracy in parsing tasks.

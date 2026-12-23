@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 53f3393bab1ca172
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/intrinsic_training_dynamics_of_deep_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/intrinsic_training_dynamics_of_deep_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Intrinsic Training Dynamics of Deep Neural Networks
 
 **Conference**: ICLR 2026  
 **arXiv**: [2508.07370](https://arxiv.org/abs/2508.07370)  
 **Code**: None  
 **Area**: Deep Learning Theory / Optimization Dynamics  
-**Keywords**: intrinsic dynamics, gradient flow, conservation laws, implicit bias, Riemannian metric
+**Keywords**: intrinsic dynamics, gradient flow, conservation laws, implicit bias, Riemannian metric  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/intrinsic_training_dynamics_of_deep_neural_networks/](https://en.papernotes.org/ICLR2026/llm_pretraining/intrinsic_training_dynamics_of_deep_neural_networks/)  
 
 ## TL;DR
 

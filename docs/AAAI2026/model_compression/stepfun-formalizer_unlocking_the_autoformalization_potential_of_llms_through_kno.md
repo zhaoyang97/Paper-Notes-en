@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 6a00eb72f99b9ea3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/stepfun-formalizer_unlocking_the_autoformalization_potential_of_llms_through_kno/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/stepfun-formalizer_unlocking_the_autoformalization_potential_of_llms_through_kno/) for clean math rendering, diagrams, and cross-venue search.
+
 # StepFun-Formalizer: Unlocking the Autoformalization Potential of LLMs Through Knowledge-Reasoning Fusion
 
 - **Conference**: AAAI 2026
@@ -16,6 +19,7 @@ content_hash: 6a00eb72f99b9ea3
 - **Code**: [stepfun-ai/StepFun-Formalizer](https://github.com/stepfun-ai/StepFun-Formalizer)
 - **Area**: Autoformalization / Mathematical Reasoning
 - **Keywords**: Autoformalization, Lean 4, Knowledge Distillation, Reasoning Templates, RLVR, SFT, Formal Verification
+- **Web**: [https://en.papernotes.org/AAAI2026/model_compression/stepfun-formalizer_unlocking_the_autoformalization_potential_of_llms_through_kno/](https://en.papernotes.org/AAAI2026/model_compression/stepfun-formalizer_unlocking_the_autoformalization_potential_of_llms_through_kno/)
 
 ## TL;DR
 

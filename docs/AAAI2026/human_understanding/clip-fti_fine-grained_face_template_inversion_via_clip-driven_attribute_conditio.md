@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1523f65612cad68a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/human_understanding/clip-fti_fine-grained_face_template_inversion_via_clip-driven_attribute_conditio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/human_understanding/clip-fti_fine-grained_face_template_inversion_via_clip-driven_attribute_conditio/) for clean math rendering, diagrams, and cross-venue search.
+
 # CLIP-FTI: Fine-Grained Face Template Inversion via CLIP-Driven Attribute Conditioning
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.15433](https://arxiv.org/abs/2512.15433)  
 **Code**: N/A  
 **Area**: Human Understanding
-**Keywords**: Face Template Inversion, CLIP, StyleGAN, Adversarial Attack, Cross-Model Transferability
+**Keywords**: Face Template Inversion, CLIP, StyleGAN, Adversarial Attack, Cross-Model Transferability  
+**Web**: [https://en.papernotes.org/AAAI2026/human_understanding/clip-fti_fine-grained_face_template_inversion_via_clip-driven_attribute_conditio/](https://en.papernotes.org/AAAI2026/human_understanding/clip-fti_fine-grained_face_template_inversion_via_clip-driven_attribute_conditio/)  
 
 ## TL;DR
 

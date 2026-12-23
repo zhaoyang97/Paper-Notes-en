@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7ce3d8e915f65e8d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/self-predictive_representations_for_combinatorial_generalization_in_behavioral_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/self-predictive_representations_for_combinatorial_generalization_in_behavioral_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Predictive Representations for Combinatorial Generalization in Behavioral Cloning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 7ce3d8e915f65e8d
 **Paper**: [Project Page](https://self-pred-bc.github.io/)  
 **Area**: Self-Supervised Representation Learning / Behavioral Cloning / Reinforcement Learning  
 **Keywords**: Successor Representation, Self-Predictive Representation, BYOL, Combinatorial Generalization, Goal-Conditioned Behavioral Cloning  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/self-predictive_representations_for_combinatorial_generalization_in_behavioral_c/](https://en.papernotes.org/ICLR2026/self_supervised/self-predictive_representations_for_combinatorial_generalization_in_behavioral_c/)  
 
 ## TL;DR
 Addressing the combinatorial generalization deficit in Goal-Conditioned Behavioral Cloning (GCBC), which fails to "stitch" novel state-goal pairs, this paper proposes BYOL-$\gamma$: a self-predictive representation learning objective that samples future states using a geometric distribution to approximate the successor measure. As an auxiliary loss for BC, it requires neither TD learning nor negative samples, achieving average success rates across OGBench stitching tasks that surpass all baseline methods.

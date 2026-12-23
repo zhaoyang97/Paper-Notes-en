@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 45536dcea6c6e0d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/latent_diffusion_model_without_variational_autoencoder/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/latent_diffusion_model_without_variational_autoencoder/) for clean math rendering, diagrams, and cross-venue search.
+
 # Latent Diffusion Model without Variational Autoencoder
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 45536dcea6c6e0d7
 **Code**: [GitHub](https://github.com/shiml20/SVG)  
 **Area**: Diffusion Models / Visual Representation  
 **Keywords**: Self-supervised representation, DINOv3, VAE-free Latent Diffusion, Unified Feature Space, Few-step Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/latent_diffusion_model_without_variational_autoencoder/](https://en.papernotes.org/ICLR2026/image_generation/latent_diffusion_model_without_variational_autoencoder/)  
 
 ## TL;DR
 SVG is proposed to replace the VAE latent space with frozen DINOv3 self-supervised features for building diffusion models. By supplementing fine-grained details via a lightweight residual encoder, it achieves faster training, more efficient inference, and cross-task universal visual representations.

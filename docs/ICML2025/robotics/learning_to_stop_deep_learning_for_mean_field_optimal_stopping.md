@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 3b234333a02b32e3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/robotics/learning_to_stop_deep_learning_for_mean_field_optimal_stopping/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/robotics/learning_to_stop_deep_learning_for_mean_field_optimal_stopping/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Stop: Deep Learning for Mean Field Optimal Stopping
 
 ****Conference****: ICML 2025  
@@ -16,6 +19,7 @@ content_hash: 3b234333a02b32e3
 ****Authors****: Lorenzo Magnino, Yuchen Zhu, Mathieu Laurière (NYU Shanghai, Georgia Tech)  
 ****Area****: Optimization & Control / Machine Learning  
 ****Keywords****: Optimal Stopping, Mean Field Control, Multi-Agent Systems, Deep Learning, Dynamic Programming  
+**Web**: [https://en.papernotes.org/ICML2025/robotics/learning_to_stop_deep_learning_for_mean_field_optimal_stopping/](https://en.papernotes.org/ICML2025/robotics/learning_to_stop_deep_learning_for_mean_field_optimal_stopping/)  
 
 ## TL;DR
 

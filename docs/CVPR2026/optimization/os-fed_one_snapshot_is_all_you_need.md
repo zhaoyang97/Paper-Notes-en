@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 3bb01eb8f64a5720
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/optimization/os-fed_one_snapshot_is_all_you_need/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/optimization/os-fed_one_snapshot_is_all_you_need/) for clean math rendering, diagrams, and cross-venue search.
+
 # OS-FED: One Snapshot Is All You Need
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qian_OS-Fed_One_Snapshot_Is_All_You_Need_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Optimization  
-**Keywords**: Federated Learning, Communication Efficiency, Gradient Compression, Data Distillation, One-Shot
+**Keywords**: Federated Learning, Communication Efficiency, Gradient Compression, Data Distillation, One-Shot  
+**Web**: [https://en.papernotes.org/CVPR2026/optimization/os-fed_one_snapshot_is_all_you_need/](https://en.papernotes.org/CVPR2026/optimization/os-fed_one_snapshot_is_all_you_need/)  
 
 ## TL;DR
 OS-FED encodes the cumulative gradients of a client's entire local training period into a "synthetic snapshot"—comprising one 224×224 synthetic image and a set of learnable labels. In each round, only this snapshot is transmitted. The server recovers and aggregates global updates through a single feedforward and backpropagation step, reducing communication overhead by 1.5–16× and accelerating convergence by 18–45% compared to SOTA methods.

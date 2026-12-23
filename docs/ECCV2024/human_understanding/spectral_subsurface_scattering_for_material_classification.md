@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f6f42c1924e09cd6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/spectral_subsurface_scattering_for_material_classification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/spectral_subsurface_scattering_for_material_classification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spectral Subsurface Scattering for Material Classification
 
 **Conference**: ECCV 2024  
 **Institution**: Carnegie Mellon University  
 **Code**: None  
 **Area**: Computational Photography / Material Classification  
-**Keywords**: Subsurface scattering, spectral imaging, material classification, point spread function, computational photography
+**Keywords**: Subsurface scattering, spectral imaging, material classification, point spread function, computational photography  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/spectral_subsurface_scattering_for_material_classification/](https://en.papernotes.org/ECCV2024/human_understanding/spectral_subsurface_scattering_for_material_classification/)  
 
 ## TL;DR
 

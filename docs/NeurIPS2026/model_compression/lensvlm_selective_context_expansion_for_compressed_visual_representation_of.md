@@ -14,6 +14,9 @@ date: 2026-10-30
 content_hash: 732e8690ba6afd74
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/model_compression/lensvlm_selective_context_expansion_for_compressed_visual_representation_of/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/model_compression/lensvlm_selective_context_expansion_for_compressed_visual_representation_of/) for clean math rendering, diagrams, and cross-venue search.
+
 # LensVLM: Selective Context Expansion for Compressed Visual Representation of Text
 
 **Conference**: NeurIPS 2026  
@@ -21,6 +24,7 @@ content_hash: 732e8690ba6afd74
 **Code**: [https://github.com/apple-aiml-research/ml-lensvlm](https://github.com/apple-aiml-research/ml-lensvlm)  
 **Area**: Model Compression  
 **Keywords**: Visual-Text Compression, Selective Context Expansion, Tool-Augmented Reasoning, Reinforcement Learning, Long-Context Efficiency  
+**Web**: [https://en.papernotes.org/NeurIPS2026/model_compression/lensvlm_selective_context_expansion_for_compressed_visual_representation_of/](https://en.papernotes.org/NeurIPS2026/model_compression/lensvlm_selective_context_expansion_for_compressed_visual_representation_of/)  
 
 ## TL;DR
 LensVLM compresses long documents into low-resolution rendered images for efficient global scanning and trains the VLM to selectively expand critical regions into uncompressed text via an Expand tool, matching full-text QA accuracy at 4.3x effective compression while outperforming retrieval and token pruning baselines.

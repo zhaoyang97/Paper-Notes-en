@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a385345d912fe0e1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/circuit_insights_towards_interpretability_beyond_activations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/circuit_insights_towards_interpretability_beyond_activations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Circuit Insights: Towards Interpretability Beyond Activations
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=2Jyb1yu3nN](https://openreview.net/forum?id=2Jyb1yu3nN)  
 **Code**: https://github.com/egolimblevskaia/WeightLens; https://github.com/egolimblevskaia/CircuitLens  
 **Area**: Interpretability / Mechanistic Interpretability / Circuit Interpretability  
-**Keywords**: Circuit Interpretability, Transcoder, Automated Interpretability, Feature Attribution, Sparse Features
+**Keywords**: Circuit Interpretability, Transcoder, Automated Interpretability, Feature Attribution, Sparse Features  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/circuit_insights_towards_interpretability_beyond_activations/](https://en.papernotes.org/ICLR2026/interpretability/circuit_insights_towards_interpretability_beyond_activations/)  
 
 ## TL;DR
 This paper introduces WeightLens and CircuitLens to evolve automated interpretability from merely observing activation-triggering samples to analyzing weight connections and circuit attributions. This approach more robustly explains token-level, context-dependent, and polysemantic features in transcoder activations.

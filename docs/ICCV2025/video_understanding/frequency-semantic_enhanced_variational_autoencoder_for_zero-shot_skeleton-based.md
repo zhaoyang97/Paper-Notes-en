@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 01ae2ce22aebceba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_understanding/frequency-semantic_enhanced_variational_autoencoder_for_zero-shot_skeleton-based/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_understanding/frequency-semantic_enhanced_variational_autoencoder_for_zero-shot_skeleton-based/) for clean math rendering, diagrams, and cross-venue search.
+
 # Frequency-Semantic Enhanced Variational Autoencoder for Zero-Shot Skeleton-based Action Recognition
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.22179](https://arxiv.org/abs/2506.22179)  
 **Code**: N/A  
 **Area**: Video Understanding / Action Recognition
-**Keywords**: Zero-shot action recognition, skeleton sequences, frequency decomposition, semantic alignment, variational autoencoder
+**Keywords**: Zero-shot action recognition, skeleton sequences, frequency decomposition, semantic alignment, variational autoencoder  
+**Web**: [https://en.papernotes.org/ICCV2025/video_understanding/frequency-semantic_enhanced_variational_autoencoder_for_zero-shot_skeleton-based/](https://en.papernotes.org/ICCV2025/video_understanding/frequency-semantic_enhanced_variational_autoencoder_for_zero-shot_skeleton-based/)  
 
 ## TL;DR
 

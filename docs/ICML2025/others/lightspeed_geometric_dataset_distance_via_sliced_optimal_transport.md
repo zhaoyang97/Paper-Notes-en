@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 545f5084c8b56ae6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/lightspeed_geometric_dataset_distance_via_sliced_optimal_transport/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/lightspeed_geometric_dataset_distance_via_sliced_optimal_transport/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lightspeed Geometric Dataset Distance via Sliced Optimal Transport
 
 **Conference**: ICML2025  
 **arXiv**: [2501.18901](https://arxiv.org/abs/2501.18901)  
 **Code**: [hainn2803/s-OTDD](https://github.com/hainn2803/s-OTDD)  
 **Area**: Optimal Transport / Dataset Distance  
-**Keywords**: Sliced Optimal Transport, Dataset Distance, Moment Transform Projection, Wasserstein Distance, Transfer Learning
+**Keywords**: Sliced Optimal Transport, Dataset Distance, Moment Transform Projection, Wasserstein Distance, Transfer Learning  
+**Web**: [https://en.papernotes.org/ICML2025/others/lightspeed_geometric_dataset_distance_via_sliced_optimal_transport/](https://en.papernotes.org/ICML2025/others/lightspeed_geometric_dataset_distance_via_sliced_optimal_transport/)  
 
 ## TL;DR
 

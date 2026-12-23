@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5cc5a17dbb1df6f3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/tipsv2_patch_text_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/tipsv2_patch_text_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # TIPSv2: Advancing Vision-Language Pretraining with Enhanced Patch-Text Alignment
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.12012](https://arxiv.org/abs/2604.12012)  
 **Code**: [https://gdm-tipsv2.github.io/](https://gdm-tipsv2.github.io/)  
 **Area**: Multimodal VLM  
-**Keywords**: Vision-Language Pretraining, patch-text alignment, iBOT++, distillation, zero-shot segmentation
+**Keywords**: Vision-Language Pretraining, patch-text alignment, iBOT++, distillation, zero-shot segmentation  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/tipsv2_patch_text_alignment/](https://en.papernotes.org/CVPR2026/multimodal_vlm/tipsv2_patch_text_alignment/)  
 
 ## TL;DR
 

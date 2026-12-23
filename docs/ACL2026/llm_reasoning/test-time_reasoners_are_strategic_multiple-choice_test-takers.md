@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9d215b0a74b273bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/test-time_reasoners_are_strategic_multiple-choice_test-takers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/test-time_reasoners_are_strategic_multiple-choice_test-takers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Test-Time Reasoners Are Strategic Multiple-Choice Test-Takers
 
 **Conference**: ACL2026  
 **arXiv**: [2510.07761](https://arxiv.org/abs/2510.07761)  
 **Code**: https://github.com/nbalepur/mcqa-shortcuts  
 **Area**: Reasoning  
-**Keywords**: Multiple-Choice Evaluation, Test-Time Reasoning, partial-input, choices-only, Reasoning Traces
+**Keywords**: Multiple-Choice Evaluation, Test-Time Reasoning, partial-input, choices-only, Reasoning Traces  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/test-time_reasoners_are_strategic_multiple-choice_test-takers/](https://en.papernotes.org/ACL2026/llm_reasoning/test-time_reasoners_are_strategic_multiple-choice_test-takers/)  
 
 ## TL;DR
 This paper systematically compares 12 reasoning LLMs on full multiple-choice questions (MCQs) versus choices-only MCQs. It finds that test-time reasoning (TTR) indeed allows models to perform above chance in choices-only scenarios. However, reasoning traces reveal that this is not entirely shallow cheating but includes "strategic test-taking" behaviors such as inferring missing questions, eliminating incorrect options, and invoking factual knowledge.

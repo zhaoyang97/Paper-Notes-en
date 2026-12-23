@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c2d1a87b68ef5b2a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/semc_structure-enhanced_mixture-of-experts_contrastive_learning_for_ultrasound_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/semc_structure-enhanced_mixture-of-experts_contrastive_learning_for_ultrasound_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # SEMC: Structure-Enhanced Mixture-of-Experts Contrastive Learning for Ultrasound Standard Plane Recognition
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.12559](https://arxiv.org/abs/2511.12559)  
 **Code**: [https://github.com/YanGuihao/SEMC](https://github.com/YanGuihao/SEMC)  
 **Area**: Medical Imaging / Ultrasound Imaging
-**Keywords**: Ultrasound standard plane recognition, mixture of experts, contrastive learning, semantic-structure fusion, liver ultrasound
+**Keywords**: Ultrasound standard plane recognition, mixture of experts, contrastive learning, semantic-structure fusion, liver ultrasound  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/semc_structure-enhanced_mixture-of-experts_contrastive_learning_for_ultrasound_s/](https://en.papernotes.org/AAAI2026/medical_imaging/semc_structure-enhanced_mixture-of-experts_contrastive_learning_for_ultrasound_s/)  
 
 ## TL;DR
 

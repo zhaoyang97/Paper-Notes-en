@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c4cbc1408a7863f4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/pointtpa_dynamic_network_parameter_adaptation_for_3d_scene_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/pointtpa_dynamic_network_parameter_adaptation_for_3d_scene_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # PointTPA: Dynamic Network Parameter Adaptation for 3D Scene Understanding
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.04933](https://arxiv.org/abs/2604.04933)  
 **Code**: [https://github.com/H-EmbodVis/PointTPA](https://github.com/H-EmbodVis/PointTPA)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Point Cloud Semantic Segmentation, Test-time Parameter Adaptation, Dynamic Networks, Parameter-Efficient Fine-Tuning, Scene-level Understanding
+**Keywords**: Point Cloud Semantic Segmentation, Test-time Parameter Adaptation, Dynamic Networks, Parameter-Efficient Fine-Tuning, Scene-level Understanding  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/pointtpa_dynamic_network_parameter_adaptation_for_3d_scene_understanding/](https://en.papernotes.org/CVPR2026/3d_understanding/pointtpa_dynamic_network_parameter_adaptation_for_3d_scene_understanding/)  
 
 ## TL;DR
 

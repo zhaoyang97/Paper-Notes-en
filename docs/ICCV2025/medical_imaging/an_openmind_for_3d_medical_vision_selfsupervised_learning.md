@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0f482ffffc0faae2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/medical_imaging/an_openmind_for_3d_medical_vision_selfsupervised_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/medical_imaging/an_openmind_for_3d_medical_vision_selfsupervised_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # An OpenMind for 3D Medical Vision Self-supervised Learning
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.17041](https://arxiv.org/abs/2412.17041)  
 **Code**: [https://github.com/MIC-DKFZ/nnssl](https://github.com/MIC-DKFZ/nnssl)  
 **Area**: Medical Imaging
-**Keywords**: Self-supervised learning, 3D medical imaging, pretraining dataset, brain MRI, benchmark
+**Keywords**: Self-supervised learning, 3D medical imaging, pretraining dataset, brain MRI, benchmark  
+**Web**: [https://en.papernotes.org/ICCV2025/medical_imaging/an_openmind_for_3d_medical_vision_selfsupervised_learning/](https://en.papernotes.org/ICCV2025/medical_imaging/an_openmind_for_3d_medical_vision_selfsupervised_learning/)  
 
 ## TL;DR
 This work releases OpenMind, the largest publicly available 3D medical imaging pretraining dataset (114k brain MRI volumes), and conducts a systematic benchmark of existing 3D SSL methods on this dataset using state-of-the-art CNN (ResEnc-L) and Transformer (Primus-M) architectures, establishing the current SOTA for 3D medical image SSL.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dc53ae3d88b3e3f7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/ateliereval_agentic_evaluation_of_humans_llms_as_text-to-image_prompters/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/ateliereval_agentic_evaluation_of_humans_llms_as_text-to-image_prompters/) for clean math rendering, diagrams, and cross-venue search.
+
 # AtelierEval: Agentic Evaluation of Humans & LLMs as Text-to-Image Prompters
 
 **Conference**: ICML2026  
 **arXiv**: [2605.22645](https://arxiv.org/abs/2605.22645)  
 **Code**: The paper indicates that tools and data have been released, but the cached text does not provide a repository URL.  
 **Area**: Image Generation / T2I Evaluation  
-**Keywords**: Text-to-Image, Prompting Proficiency Evaluation, Agent-as-a-Judge, Multimodal Large Language Models, Human-AI Comparison
+**Keywords**: Text-to-Image, Prompting Proficiency Evaluation, Agent-as-a-Judge, Multimodal Large Language Models, Human-AI Comparison  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/ateliereval_agentic_evaluation_of_humans_llms_as_text-to-image_prompters/](https://en.papernotes.org/ICML2026/image_generation/ateliereval_agentic_evaluation_of_humans_llms_as_text-to-image_prompters/)  
 
 ## TL;DR
 AtelierEval is the first to evaluate the "prompter" in the text-to-image workflow. Using 360 expert tasks, three cognitive task categories, and the AtelierJudge agentic evaluator system, it quantitatively measures the prompting proficiency of humans and MLLMs, discovering that image-mimicry prompting is often more reliable than pure text-planning prompting.

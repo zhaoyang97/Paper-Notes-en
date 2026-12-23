@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c26a7ac0bc132db7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/featurefool_zero-query_fooling_of_video_models_via_feature_map/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/featurefool_zero-query_fooling_of_video_models_via_feature_map/) for clean math rendering, diagrams, and cross-venue search.
+
 # FeatureFool: Zero-Query Fooling of Video Models via Feature Map
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: c26a7ac0bc132db7
 **Code**: Not disclosed  
 **Area**: Safety  
 **Keywords**: Zero-Query Attack, Black-box Adversarial Attack, Feature Map, Video LLM, Guided Backpropagation  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/featurefool_zero-query_fooling_of_video_models_via_feature_map/](https://en.papernotes.org/CVPR2026/llm_safety/featurefool_zero-query_fooling_of_video_models_via_feature_map/)  
 
 ## TL;DR
 FeatureFool proposes the first **zero-query** black-box adversarial attack for videos: it extracts a motion-semantic-rich feature map using Guided Back-propagation (GB) on the "maximum optical flow frame" from a public pre-trained 3D-CNN, and broadcasts it as a universal perturbation across all frames. This causes traditional video classifiers to misclassify (ASR >70%) and forces Video-LLMs to miss harmful content like violence/pornography (ASR >70%) without any queries, while maintaining high visual quality (SSIM >0.87, PSNR >28dB).

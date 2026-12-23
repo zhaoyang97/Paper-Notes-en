@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 76fe26900c68a4b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/boosting_visual_reprogramming_for_clip_with_dual_granularity_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/boosting_visual_reprogramming_for_clip_with_dual_granularity_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Boosting Visual Reprogramming for CLIP with Dual Granularity Alignment
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 76fe26900c68a4b6
 **Code**: https://github.com/JiayangWU66/DGA  
 **Area**: Multimodal VLM  
 **Keywords**: Visual Reprogramming, CLIP Few-shot, Label Hierarchy, Multi-scale Alignment, Uncertainty Weighting  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/boosting_visual_reprogramming_for_clip_with_dual_granularity_alignment/](https://en.papernotes.org/CVPR2026/multimodal_vlm/boosting_visual_reprogramming_for_clip_with_dual_granularity_alignment/)  
 
 ## TL;DR
 Addressing the flaw of "single-level alignment" in CLIP visual reprogramming (which only trains visual prompts at the input while freezing the black-box CLIP), this paper proposes DGA. DGA extracts two overlooked types of structural information—semantic granularity (label hierarchy) and visual granularity (multi-scale). It uses PLH+HKP for hierarchical semantic alignment and multi-scale cropping + UPF for uncertainty-weighted visual alignment. These two paths collaborate to achieve an average improvement of 4.5% over the previous SOTA (DVP) across 12 recognition datasets.

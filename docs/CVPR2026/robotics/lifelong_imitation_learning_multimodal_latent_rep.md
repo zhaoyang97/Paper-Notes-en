@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5f522586b1d8057c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/lifelong_imitation_learning_multimodal_latent_rep/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/lifelong_imitation_learning_multimodal_latent_rep/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lifelong Imitation Learning with Multimodal Latent Replay and Incremental Adjustment
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.10929](https://arxiv.org/abs/2603.10929)  
 **Code**: [https://github.com/yfqi/lifelong_mlr_ifa](https://github.com/yfqi/lifelong_mlr_ifa)  
 **Area**: Robotics  
-**Keywords**: lifelong imitation learning, multimodal latent replay, incremental feature adjustment, catastrophic forgetting, LIBERO
+**Keywords**: lifelong imitation learning, multimodal latent replay, incremental feature adjustment, catastrophic forgetting, LIBERO  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/lifelong_imitation_learning_multimodal_latent_rep/](https://en.papernotes.org/CVPR2026/robotics/lifelong_imitation_learning_multimodal_latent_rep/)  
 
 ## TL;DR
 A lifelong imitation learning framework is proposed that stores and replays compact representations in the feature space of frozen encoders via Multimodal Latent Replay (MLR). It introduces the Incremental Feature Adjustment (IFA) mechanism with angular distance constraints to maintain inter-task separability, achieving a 10-17 point AUC improvement and up to 65% reduction in forgetting on the LIBERO benchmark.

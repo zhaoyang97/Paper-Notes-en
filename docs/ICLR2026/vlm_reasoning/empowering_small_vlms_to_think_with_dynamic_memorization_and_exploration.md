@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1255f195abecc905
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/empowering_small_vlms_to_think_with_dynamic_memorization_and_exploration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/empowering_small_vlms_to_think_with_dynamic_memorization_and_exploration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Empowering Small VLMs to Think with Dynamic Memorization and Exploration
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.23061](https://arxiv.org/abs/2506.23061)  
 **Code**: [Available](https://github.com/HKUST-LongGroup/DyME)  
 **Area**: Multimodal VLM  
-**Keywords**: Small-scale Vision-Language Models, Reasoning Capability, Dynamic Switching, SFT and RLVR Fusion, Visual Supervision
+**Keywords**: Small-scale Vision-Language Models, Reasoning Capability, Dynamic Switching, SFT and RLVR Fusion, Visual Supervision  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/empowering_small_vlms_to_think_with_dynamic_memorization_and_exploration/](https://en.papernotes.org/ICLR2026/vlm_reasoning/empowering_small_vlms_to_think_with_dynamic_memorization_and_exploration/)  
 
 ## TL;DR
 The paper proposes DyME (Dynamic Memorize-Explore), which enables small-scale vision-language models (<1B parameters) to achieve reasoning capabilities on specific tasks for the first time by dynamically switching between SFT memorization and GRPO exploration modes.

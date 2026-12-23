@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1c873d5260e36844
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/beyond_3d_vqas_injecting_3d_spatial_priors_into_vision-language_models_for_enhan/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/beyond_3d_vqas_injecting_3d_spatial_priors_into_vision-language_models_for_enhan/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond 3D VQAs: Injecting 3D Spatial Priors into Vision-Language Models for Enhanced Geometric Reasoning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.30231](https://arxiv.org/abs/2605.30231)  
 **Code**: https://danielchyeh.github.io/GASP/ (Project Page)  
 **Area**: Multimodal VLM / 3D Spatial Reasoning  
-**Keywords**: Geometric Priors, Visual Correspondence, Depth Supervision, Spatial Reasoning, Deep Supervision
+**Keywords**: Geometric Priors, Visual Correspondence, Depth Supervision, Spatial Reasoning, Deep Supervision  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/beyond_3d_vqas_injecting_3d_spatial_priors_into_vision-language_models_for_enhan/](https://en.papernotes.org/CVPR2026/vlm_reasoning/beyond_3d_vqas_injecting_3d_spatial_priors_into_vision-language_models_for_enhan/)  
 
 ## TL;DR
 GASP moves away from fine-tuning VLMs on 3D VQA data. Instead, it injects a lightweight "correspondence head" into every transformer layer of the LLM, using ground-truth point correspondence and depth from real video scenes for deep supervision. This improves the internal "cross-view matching" capability from <5% to over 70%, achieving 18~29% gains on spatial reasoning benchmarks like All-Angles and VSI-Bench with zero 3D VQA training.

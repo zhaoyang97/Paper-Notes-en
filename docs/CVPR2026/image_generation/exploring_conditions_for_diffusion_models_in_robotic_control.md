@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7c3740bf7a3ee380
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/exploring_conditions_for_diffusion_models_in_robotic_control/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/exploring_conditions_for_diffusion_models_in_robotic_control/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring Conditions for Diffusion Models in Robotic Control
 
 **Conference**: CVPR 2026  
 **arXiv**: [2510.15510](https://arxiv.org/abs/2510.15510)  
 **Code**: [https://orca-rc.github.io/](https://orca-rc.github.io/)  
 **Area**: Diffusion Models / Robotic Control  
-**Keywords**: Diffusion Models, Robotic Control, Visual Representation, Task Adaptation, Learnable Prompts
+**Keywords**: Diffusion Models, Robotic Control, Visual Representation, Task Adaptation, Learnable Prompts  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/exploring_conditions_for_diffusion_models_in_robotic_control/](https://en.papernotes.org/CVPR2026/image_generation/exploring_conditions_for_diffusion_models_in_robotic_control/)  
 
 ## TL;DR
 This paper explores how to use the conditioning mechanism of pre-trained text-to-image diffusion models to generate task-adaptive visual representations for robotic control. It finds that text conditions are ineffective in control environments due to domain gaps. The proposed ORCA framework introduces learnable task prompts and per-frame visual prompts as conditioning mechanisms, achieving SOTA on 12 tasks across DMC, MetaWorld, and Adroit benchmarks.

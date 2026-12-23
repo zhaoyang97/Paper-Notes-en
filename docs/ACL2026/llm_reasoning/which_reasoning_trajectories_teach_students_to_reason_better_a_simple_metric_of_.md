@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 72a5e240f0ee9a3a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/which_reasoning_trajectories_teach_students_to_reason_better_a_simple_metric_of_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/which_reasoning_trajectories_teach_students_to_reason_better_a_simple_metric_of_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Which Reasoning Trajectories Teach Students to Reason Better? A Simple Metric of Informative Alignment
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.14249](https://arxiv.org/abs/2601.14249)  
 **Code**: [GitHub](https://github.com/UmeanNever/RankSurprisalRatio)  
 **Area**: Model Compression  
-**Keywords**: Knowledge Distillation, Reasoning Trajectories, Data Selection, Chain-of-Thought, Large Language Models
+**Keywords**: Knowledge Distillation, Reasoning Trajectories, Data Selection, Chain-of-Thought, Large Language Models  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/which_reasoning_trajectories_teach_students_to_reason_better_a_simple_metric_of_/](https://en.papernotes.org/ACL2026/llm_reasoning/which_reasoning_trajectories_teach_students_to_reason_better_a_simple_metric_of_/)  
 
 ## TL;DR
 

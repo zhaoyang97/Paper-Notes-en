@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8d2f7189c6c1eb48
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/bilevel_optimization_over_saddle_points_of_zero-sum_markov_games/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/bilevel_optimization_over_saddle_points_of_zero-sum_markov_games/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bilevel Optimization over Saddle Points of Zero-Sum Markov Games
 
 **Conference**: ICML2026  
 **arXiv**: [2605.26654](https://arxiv.org/abs/2605.26654)  
 **Code**: None  
 **Area**: Reinforcement Learning  
-**Keywords**: Bilevel Optimization, Zero-Sum Markov Games, Policy Gradient, Nikaido-Isoda Function, Saddle Point Equilibrium
+**Keywords**: Bilevel Optimization, Zero-Sum Markov Games, Policy Gradient, Nikaido-Isoda Function, Saddle Point Equilibrium  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/bilevel_optimization_over_saddle_points_of_zero-sum_markov_games/](https://en.papernotes.org/ICML2026/reinforcement_learning/bilevel_optimization_over_saddle_points_of_zero-sum_markov_games/)  
 
 ## TL;DR
 The PANDA algorithm is proposed to solve bilevel RL problems where the lower level is a regularized zero-sum Markov game. By employing a penalty reformulation based on the Nikaido-Isoda function and utilizing purely first-order policy gradient methods, it achieves an iteration complexity of $\tilde{O}(\epsilon^{-1})$ and a sample complexity of $\tilde{O}(\epsilon^{-3})$, matching the best-known rates for single-policy lower-level BRL.

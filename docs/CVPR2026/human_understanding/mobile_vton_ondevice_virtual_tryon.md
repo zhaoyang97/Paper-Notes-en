@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 02d910886c1b5724
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/mobile_vton_ondevice_virtual_tryon/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/mobile_vton_ondevice_virtual_tryon/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mobile-VTON: High-Fidelity On-Device Virtual Try-On
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 02d910886c1b5724
 **Code**: Available ([https://zhenchenwan.github.io/Mobile-VTON/](https://zhenchenwan.github.io/Mobile-VTON/))  
 **Area**: Human Understanding  
 **Keywords**: Virtual Try-On, Mobile Deployment, Knowledge Distillation, Diffusion Models, Privacy Protection  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/mobile_vton_ondevice_virtual_tryon/](https://en.papernotes.org/CVPR2026/human_understanding/mobile_vton_ondevice_virtual_tryon/)  
 
 ## TL;DR
 The first fully offline mobile-side diffusion-based virtual try-on framework, based on the TeacherNet-GarmentNet-TryonNet (TGT) architecture. Through Feature-Guided Adversarial Distillation (FGA), the capabilities of SD3.5 Large are transferred to a lightweight student network with 415M parameters. It matches or even exceeds server-side baselines on VITON-HD and DressCode at 1024×768 resolution, with an end-to-end inference time of approximately 80 seconds (Xiaomi 17 Pro Max).

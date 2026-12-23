@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1d294b98cba2d34b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/condition_errors_refinement_in_autoregressive_image_generation_with_diffusion_lo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/condition_errors_refinement_in_autoregressive_image_generation_with_diffusion_lo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Condition Errors Refinement in Autoregressive Image Generation with Diffusion Loss
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.07022](https://arxiv.org/abs/2602.07022)  
 **Code**: None  
 **Area**: Diffusion Models / Autoregressive Image Generation  
-**Keywords**: autoregressive generation, diffusion loss, condition refinement, optimal transport, Wasserstein gradient flow
+**Keywords**: autoregressive generation, diffusion loss, condition refinement, optimal transport, Wasserstein gradient flow  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/condition_errors_refinement_in_autoregressive_image_generation_with_diffusion_lo/](https://en.papernotes.org/ICLR2026/image_generation/condition_errors_refinement_in_autoregressive_image_generation_with_diffusion_lo/)  
 
 ## TL;DR
 The paper theoretically analyzes the advantages of autoregressive diffusion loss models over conditional diffusion models in condition error correction (exponential decay of gradient norm). It proposes a condition refinement method based on Optimal Transport (Wasserstein Gradient Flow) to solve the "condition inconsistency" problem in the autoregressive process, achieving an FID of 1.31 on ImageNet (based on MAR).

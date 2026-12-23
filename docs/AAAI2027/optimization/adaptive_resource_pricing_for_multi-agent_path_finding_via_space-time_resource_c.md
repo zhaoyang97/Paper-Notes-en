@@ -11,12 +11,17 @@ tags:
   - Adaptive resource pricing
 content_hash: 37e3301b331f83ab
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/optimization/adaptive_resource_pricing_for_multi-agent_path_finding_via_space-time_resource_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/optimization/adaptive_resource_pricing_for_multi-agent_path_finding_via_space-time_resource_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Resource Pricing for Multi-Agent Path Finding via Space-Time Resource Competition
 
 **Conference**: AAAI 2027 (acceptance as stated by the authors)  
 **arXiv**: [2612.01756](https://arxiv.org/abs/2612.01756)  
 **Area**: Optimization  
 **Keywords**: multi-agent path finding, space-time resource competition, adaptive pricing, space-time A*, large-neighborhood search  
+**Web**: [https://en.papernotes.org/AAAI2027/optimization/adaptive_resource_pricing_for_multi-agent_path_finding_via_space-time_resource_c/](https://en.papernotes.org/AAAI2027/optimization/adaptive_resource_pricing_for_multi-agent_path_finding_via_space-time_resource_c/)  
 
 ## TL;DR
 

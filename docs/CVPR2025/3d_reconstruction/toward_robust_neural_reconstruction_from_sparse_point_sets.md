@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9943c162ddda1632
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/toward_robust_neural_reconstruction_from_sparse_point_sets/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/toward_robust_neural_reconstruction_from_sparse_point_sets/) for clean math rendering, diagrams, and cross-venue search.
+
 # Toward Robust Neural Reconstruction from Sparse Point Sets
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.16361](https://arxiv.org/abs/2412.16361)  
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Sparse Point Cloud Reconstruction, Signed Distance Function, Distributionally Robust Optimization, Wasserstein Distance, Adversarial Examples
+**Keywords**: Sparse Point Cloud Reconstruction, Signed Distance Function, Distributionally Robust Optimization, Wasserstein Distance, Adversarial Examples  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/toward_robust_neural_reconstruction_from_sparse_point_sets/](https://en.papernotes.org/CVPR2025/3d_reconstruction/toward_robust_neural_reconstruction_from_sparse_point_sets/)  
 
 ## TL;DR
 

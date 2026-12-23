@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 886ce6ed0d0ae455
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_nlp/any_ssr_how_recursive_least_squares_works_in_continual_learning_of_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_nlp/any_ssr_how_recursive_least_squares_works_in_continual_learning_of_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Any-SSR: How Recursive Least Squares Works in Continual Learning of Large Language Models
 
 **Conference**: ICCV 2025
 **Code**: [GitHub](https://github.com/ZHUANGHP/Any-SSR)  
 **Area**: Continual Learning / Large Language Models
-**Keywords**: continual learning, LLM, recursive least squares, LoRA, catastrophic forgetting
+**Keywords**: continual learning, LLM, recursive least squares, LoRA, catastrophic forgetting  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_nlp/any_ssr_how_recursive_least_squares_works_in_continual_learning_of_large_language_models/](https://en.papernotes.org/ICCV2025/llm_nlp/any_ssr_how_recursive_least_squares_works_in_continual_learning_of_large_language_models/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 62929fc9432d47c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/progress-think_semantic_progress_reasoning_for_vision-language_navigation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/progress-think_semantic_progress_reasoning_for_vision-language_navigation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Progress-Think: Semantic Progress Reasoning for Vision-Language Navigation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Progress-Think_Semantic_Progress_Reasoning_for_Vision-Language_Navigation_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://horizonrobotics.github.io/robot_lab/progress-think)  
 **Area**: Vision-Language Navigation / Embodied AI  
-**Keywords**: VLN-CE, Semantic Progress Reasoning, Self-supervised Alignment, GRPO, VLA
+**Keywords**: VLN-CE, Semantic Progress Reasoning, Self-supervised Alignment, GRPO, VLA  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/progress-think_semantic_progress_reasoning_for_vision-language_navigation/](https://en.papernotes.org/CVPR2026/vlm_reasoning/progress-think_semantic_progress_reasoning_for_vision-language_navigation/)  
 
 ## TL;DR
 Addressing the issue in Vision-Language Navigation (VLN) where agents "do not know which step of the instruction they have reached," Progress-Think moves away from predicting numerical completion. Instead, it enables the model to reason the "completed instruction text" from historical observations. Using an annotation-free three-stage framework (Self-supervised Progress Pre-training → Progress-Guided Policy Pre-training → Progress-Policy Joint RL Fine-tuning), it couples progress reasoning with action policies, achieving SOTA on R2R-CE / RxR-CE using only monocular RGB.

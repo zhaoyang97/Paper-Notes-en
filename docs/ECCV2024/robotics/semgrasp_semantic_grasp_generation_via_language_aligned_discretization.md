@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5ab3ae7ca39d906b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/robotics/semgrasp_semantic_grasp_generation_via_language_aligned_discretization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/robotics/semgrasp_semantic_grasp_generation_via_language_aligned_discretization/) for clean math rendering, diagrams, and cross-venue search.
+
 # SemGrasp: Semantic Grasp Generation via Language Aligned Discretization
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.03590](https://arxiv.org/abs/2404.03590)  
 **Code**: [https://kailinli.github.io/SemGrasp](https://kailinli.github.io/SemGrasp)  
 **Area**: Robotics / Semantic Grasp Generation  
-**Keywords**: Semantic Grasp Generation, VQ-VAE Discretization, Multimodal Large Language Model, Hand-Object Interaction, Grasp Representation Learning
+**Keywords**: Semantic Grasp Generation, VQ-VAE Discretization, Multimodal Large Language Model, Hand-Object Interaction, Grasp Representation Learning  
+**Web**: [https://en.papernotes.org/ECCV2024/robotics/semgrasp_semantic_grasp_generation_via_language_aligned_discretization/](https://en.papernotes.org/ECCV2024/robotics/semgrasp_semantic_grasp_generation_via_language_aligned_discretization/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8940fee18d3f6a8b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_nlp/merit_maximum-normalized_element-wise_ratio_for_language_model_large-batch_train/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_nlp/merit_maximum-normalized_element-wise_ratio_for_language_model_large-batch_train/) for clean math rendering, diagrams, and cross-venue search.
+
 # MERIT: Maximum-normalized Element-wise Ratio for Language Model Large-batch Training
 
 **Conference**: ICML 2025  
 **arXiv**: [2508.20577](https://arxiv.org/abs/2508.20577)  
 **Code**: [GitHub](https://github.com/NUS-HPC-AI-Lab/MERIT)  
 **Area**: LLM/NLP  
-**Keywords**: Large-batch training, optimizer, trust ratio, maximum norm, language models
+**Keywords**: Large-batch training, optimizer, trust ratio, maximum norm, language models  
+**Web**: [https://en.papernotes.org/ICML2025/llm_nlp/merit_maximum-normalized_element-wise_ratio_for_language_model_large-batch_train/](https://en.papernotes.org/ICML2025/llm_nlp/merit_maximum-normalized_element-wise_ratio_for_language_model_large-batch_train/)  
 
 ## TL;DR
 

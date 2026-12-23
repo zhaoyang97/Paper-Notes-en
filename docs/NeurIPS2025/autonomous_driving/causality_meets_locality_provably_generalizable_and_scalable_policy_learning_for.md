@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d6db80e2d9b28f9d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/autonomous_driving/causality_meets_locality_provably_generalizable_and_scalable_policy_learning_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/autonomous_driving/causality_meets_locality_provably_generalizable_and_scalable_policy_learning_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # Causality Meets Locality: Provably Generalizable and Scalable Policy Learning for Networked Systems
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.21427](https://arxiv.org/abs/2510.21427)  
 **Code**: To be confirmed  
 **Area**: Autonomous Driving
-**Keywords**: Networked MARL, Causal Mask, Approximate Compact Representation ACR, Domain Generalization, Meta Actor-Critic
+**Keywords**: Networked MARL, Causal Mask, Approximate Compact Representation ACR, Domain Generalization, Meta Actor-Critic  
+**Web**: [https://en.papernotes.org/NeurIPS2025/autonomous_driving/causality_meets_locality_provably_generalizable_and_scalable_policy_learning_for/](https://en.papernotes.org/NeurIPS2025/autonomous_driving/causality_meets_locality_provably_generalizable_and_scalable_policy_learning_for/)  
 
 ## TL;DR
 This paper proposes the GSAC framework, which integrates causal representation learning with meta Actor-Critic. By learning sparse causal masks from networked MARL to construct Approximate Compact Representations (ACR), GSAC achieves scalability; by conditioning policies on domain factors, it achieves cross-domain generalization. Finite-sample guarantees are provided for causal recovery, convergence, and adaptation gap.

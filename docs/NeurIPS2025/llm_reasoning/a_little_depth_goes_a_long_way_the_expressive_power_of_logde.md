@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dedda6334e564c44
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/a_little_depth_goes_a_long_way_the_expressive_power_of_logde/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/a_little_depth_goes_a_long_way_the_expressive_power_of_logde/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Little Depth Goes a Long Way: The Expressive Power of Log-Depth Transformers
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.03961](https://arxiv.org/abs/2503.03961)  
 **Code**: Available (provided in the camera-ready version)  
 **Area**: Video Understanding
-**Keywords**: log-depth transformer, expressive power, regular language recognition, graph connectivity, computational complexity
+**Keywords**: log-depth transformer, expressive power, regular language recognition, graph connectivity, computational complexity  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/a_little_depth_goes_a_long_way_the_expressive_power_of_logde/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/a_little_depth_goes_a_long_way_the_expressive_power_of_logde/)  
 
 ## TL;DR
 

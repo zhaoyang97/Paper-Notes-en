@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 82fab7f4e70cb1a8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/hankel_singular_value_regularization_for_highly_compressible_state_space_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/hankel_singular_value_regularization_for_highly_compressible_state_space_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hankel Singular Value Regularization for Highly Compressible State Space Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.22951](https://arxiv.org/abs/2510.22951)  
 **Code**: [GitHub](https://github.com/Algopaul/hankelreg)  
 **Area**: Model Compression / State Space Models
-**Keywords**: SSM compression, Hankel singular values, balanced truncation, regularization, Long Range Arena
+**Keywords**: SSM compression, Hankel singular values, balanced truncation, regularization, Long Range Arena  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/hankel_singular_value_regularization_for_highly_compressible_state_space_models/](https://en.papernotes.org/NeurIPS2025/model_compression/hankel_singular_value_regularization_for_highly_compressible_state_space_models/)  
 
 ## TL;DR
 

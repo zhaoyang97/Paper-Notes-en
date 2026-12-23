@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 51fd361cd43395ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/stop_integrated_spatial-temporal_dynamic_prompting_for_video_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/stop_integrated_spatial-temporal_dynamic_prompting_for_video_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # STOP: Integrated Spatial-Temporal Dynamic Prompting for Video Understanding
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.15973](https://arxiv.org/abs/2503.15973)  
 **Code**: [GitHub](https://github.com/zhoujiahuan1991/CVPR2025-STOP)  
 **Area**: Video Understanding  
-**Keywords**: Video Prompt Learning, Vision-Language Models, Dynamic Prompting, Spatial-Temporal Modeling, CLIP Adaptation
+**Keywords**: Video Prompt Learning, Vision-Language Models, Dynamic Prompting, Spatial-Temporal Modeling, CLIP Adaptation  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/stop_integrated_spatial-temporal_dynamic_prompting_for_video_understanding/](https://en.papernotes.org/CVPR2025/video_understanding/stop_integrated_spatial-temporal_dynamic_prompting_for_video_understanding/)  
 
 ## TL;DR
 

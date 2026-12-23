@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cc19f9e08f55f0cd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/omnivinci_enhancing_architecture_and_data_for_omni-modal_understanding_llm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/omnivinci_enhancing_architecture_and_data_for_omni-modal_understanding_llm/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniVinci: Enhancing Architecture and Data for Omni-Modal Understanding LLM
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DZeic3NpHy](https://openreview.net/forum?id=DZeic3NpHy)  
 **Code**: Yes (NVIDIA open source, including model weights and project page)  
 **Area**: Multimodal VLM  
-**Keywords**: Omni-modal LLM, visual-audio alignment, temporal encoding, data synthesis, contrastive learning
+**Keywords**: Omni-modal LLM, visual-audio alignment, temporal encoding, data synthesis, contrastive learning  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/omnivinci_enhancing_architecture_and_data_for_omni-modal_understanding_llm/](https://en.papernotes.org/ICLR2026/multimodal_vlm/omnivinci_enhancing_architecture_and_data_for_omni-modal_understanding_llm/)  
 
 ## TL;DR
 OmniVinci employs three architectural improvements for "visual-audio alignment" (OmniAlignNet semantic alignment, temporal grouping, and Constrained Rotary Time Embedding) alongside a data pipeline capable of synthesizing 24 million dialogues. Trained on only 0.2T tokens, this open-source omni-modal LLM understands video, audio, speech, and text simultaneously, outperforming Qwen2.5-Omni (while using only 1/6 of its training tokens) across multiple cross-modal, audio, and visual benchmarks.

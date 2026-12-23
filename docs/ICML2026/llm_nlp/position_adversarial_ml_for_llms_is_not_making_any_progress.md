@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ecc65536f2e74028
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_nlp/position_adversarial_ml_for_llms_is_not_making_any_progress/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_nlp/position_adversarial_ml_for_llms_is_not_making_any_progress/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position: Adversarial ML for LLMs Is Not Making Any Progress
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: ecc65536f2e74028
 **Code**: None (Position Paper)  
 **Area**: LLM Safety / Adversarial ML / Evaluation Methodology  
 **Keywords**: Adversarial ML, LLM Safety, Jailbreaking, Prompt Injection, Evaluation Reproducibility  
+**Web**: [https://en.papernotes.org/ICML2026/llm_nlp/position_adversarial_ml_for_llms_is_not_making_any_progress/](https://en.papernotes.org/ICML2026/llm_nlp/position_adversarial_ml_for_llms_is_not_making_any_progress/)  
 
 ## TL;DR
 This position paper argues that adversarial machine learning (ML) research in the LLM era focuses on problems that are "harder to define, harder to solve, and harder to evaluate" compared to traditional classifier scenarios. Having made slow progress on "toy problems" like $\ell_p$ robustness over the past decade, the full shift to LLMs risks another decade of research without producing measurable or reproducible security guarantees.

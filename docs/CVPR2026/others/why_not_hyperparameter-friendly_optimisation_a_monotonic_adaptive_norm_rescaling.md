@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: bb03bf723c0541f7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/why_not_hyperparameter-friendly_optimisation_a_monotonic_adaptive_norm_rescaling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/why_not_hyperparameter-friendly_optimisation_a_monotonic_adaptive_norm_rescaling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Why Not Hyperparameter-Friendly Optimisation? A Monotonic Adaptive Norm Rescaling Approach For Long-Tailed Recognition
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Why_Not_Hyperparameter-Friendly_Optimisation_A_Monotonic_Adaptive_Norm_Rescaling_Approach_CVPR_2026_paper.html)  
 **Code**: https://github.com/Zhangshuojackpot/SAMN  
 **Area**: Long-Tailed Recognition / Image Classification / Representation Learning  
-**Keywords**: Long-Tailed Recognition, Weight Norm Rescaling, Monotonic Constraint, PAVA Isotonic Regression, Hyperparameter-free
+**Keywords**: Long-Tailed Recognition, Weight Norm Rescaling, Monotonic Constraint, PAVA Isotonic Regression, Hyperparameter-free  
+**Web**: [https://en.papernotes.org/CVPR2026/others/why_not_hyperparameter-friendly_optimisation_a_monotonic_adaptive_norm_rescaling/](https://en.papernotes.org/CVPR2026/others/why_not_hyperparameter-friendly_optimisation_a_monotonic_adaptive_norm_rescaling/)  
 
 ## TL;DR
 Addressing the critical pain point that "classifier norm rescaling highly relies on hyperparameters" in long-tailed recognition, this paper proposes SAMN. By using Celera/Pool Adjacent Violators Algorithm (PAVA) to directly enforce a monotonic non-decreasing constraint on class weight norms from head to tail classes, SAMN completely eliminates regularization hyperparameters. It can be integrated in a plug-and-play manner, pushing methods like CE, SLAS, and GLMC to SOTA performance on four long-tailed benchmarks: CIFAR, ImageNet, and iNaturalist.

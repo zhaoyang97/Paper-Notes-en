@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 9c536f183f3a93c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/compression_in_transformer_language_models_has_a_surprising_relationship_with_pe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/compression_in_transformer_language_models_has_a_surprising_relationship_with_pe/) for clean math rendering, diagrams, and cross-venue search.
+
 # Compression in Transformer Language Models Has a Surprising Relationship with Performance
 
 **Conference**: ACL 2025  
 **Code**: None  
 **Area**: Model Compression  
-**Keywords**: Information Theory, Transformer Compression, Language Model Performance, Minimum Description Length, Compression and Generalization
+**Keywords**: Information Theory, Transformer Compression, Language Model Performance, Minimum Description Length, Compression and Generalization  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/compression_in_transformer_language_models_has_a_surprising_relationship_with_pe/](https://en.papernotes.org/ACL2025/model_compression/compression_in_transformer_language_models_has_a_surprising_relationship_with_pe/)  
 
 ## TL;DR
 This paper investigates the relationship between compression (weight compressibility) and model performance in Transformer language models from an information-theoretic perspective. It uncovers a counter-intuitive phenomenon: within a certain range, models that are easier to compress actually exhibit better generalization performance, which aligns with the prediction of the Minimum Description Length (MDL) principle.

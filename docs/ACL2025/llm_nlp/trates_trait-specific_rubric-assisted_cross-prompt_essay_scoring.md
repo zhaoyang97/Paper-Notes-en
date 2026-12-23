@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2885e93b7670e6e7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/trates_trait-specific_rubric-assisted_cross-prompt_essay_scoring/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/trates_trait-specific_rubric-assisted_cross-prompt_essay_scoring/) for clean math rendering, diagrams, and cross-venue search.
+
 # TRATES: Trait-Specific Rubric-Assisted Cross-Prompt Essay Scoring
 
 **Conference**: ACL2025  
@@ -22,6 +25,7 @@ content_hash: 2885e93b7670e6e7
 **Code**: [GitHub](https://github.com/Sohaila-se/TRATES)  
 **Area**: LLM/NLP  
 **Keywords**: Automated Essay Scoring, Cross-Prompt Generalization, Trait Scoring, Rubrics, LLM Feature Generation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/trates_trait-specific_rubric-assisted_cross-prompt_essay_scoring/](https://en.papernotes.org/ACL2025/llm_nlp/trates_trait-specific_rubric-assisted_cross-prompt_essay_scoring/)  
 
 ## TL;DR
 

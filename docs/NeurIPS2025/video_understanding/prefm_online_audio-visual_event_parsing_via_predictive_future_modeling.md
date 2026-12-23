@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 22b77602bb901756
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_understanding/prefm_online_audio-visual_event_parsing_via_predictive_future_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_understanding/prefm_online_audio-visual_event_parsing_via_predictive_future_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # PreFM: Online Audio-Visual Event Parsing via Predictive Future Modeling
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.23155](https://arxiv.org/abs/2505.23155)  
 **Code**: [GitHub](https://github.com/XiaoYu-1123/PreFM)  
 **Area**: Video Understanding / Audio-Visual Event Parsing
-**Keywords**: Online audio-visual event parsing, predictive future modeling, multimodal fusion, real-time video understanding, knowledge distillation
+**Keywords**: Online audio-visual event parsing, predictive future modeling, multimodal fusion, real-time video understanding, knowledge distillation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_understanding/prefm_online_audio-visual_event_parsing_via_predictive_future_modeling/](https://en.papernotes.org/NeurIPS2025/video_understanding/prefm_online_audio-visual_event_parsing_via_predictive_future_modeling/)  
 
 ## TL;DR
 

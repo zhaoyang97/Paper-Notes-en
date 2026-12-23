@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cd6b77a8f5020c0d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/sam4d_segment_anything_in_camera_and_lidar_streams/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/sam4d_segment_anything_in_camera_and_lidar_streams/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAM4D: Segment Anything in Camera and LiDAR Streams
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.21547](https://arxiv.org/abs/2506.21547)  
 **Code**: [SAM4D-Project.github.io](https://SAM4D-Project.github.io)  
 **Area**: Autonomous Driving
-**Keywords**: Multimodal Segmentation, Foundation Model, Camera-LiDAR Fusion, Temporal Segmentation, SAM
+**Keywords**: Multimodal Segmentation, Foundation Model, Camera-LiDAR Fusion, Temporal Segmentation, SAM  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/sam4d_segment_anything_in_camera_and_lidar_streams/](https://en.papernotes.org/ICCV2025/autonomous_driving/sam4d_segment_anything_in_camera_and_lidar_streams/)  
 
 ## TL;DR
 

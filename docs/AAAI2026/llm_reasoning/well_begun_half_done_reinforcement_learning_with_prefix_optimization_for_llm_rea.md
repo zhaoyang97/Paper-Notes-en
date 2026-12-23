@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 336983f942703948
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_reasoning/well_begun_half_done_reinforcement_learning_with_prefix_optimization_for_llm_rea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_reasoning/well_begun_half_done_reinforcement_learning_with_prefix_optimization_for_llm_rea/) for clean math rendering, diagrams, and cross-venue search.
+
 # Well Begun, Half Done: Reinforcement Learning with Prefix Optimization for LLM Reasoning
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.15274](https://arxiv.org/abs/2512.15274)  
 **Code**: None  
 **Area**: Reinforcement Learning
-**Keywords**: LLM Reasoning, RLVR, Prefix Optimization, Path Dependence, GRPO
+**Keywords**: LLM Reasoning, RLVR, Prefix Optimization, Path Dependence, GRPO  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_reasoning/well_begun_half_done_reinforcement_learning_with_prefix_optimization_for_llm_rea/](https://en.papernotes.org/AAAI2026/llm_reasoning/well_begun_half_done_reinforcement_learning_with_prefix_optimization_for_llm_rea/)  
 
 ## TL;DR
 

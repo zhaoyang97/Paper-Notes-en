@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cc5984f3eca5ee67
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/reinforcement_learning/prompt-based_personality_profiling_reinforcement_learning_for_relevance_filterin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/reinforcement_learning/prompt-based_personality_profiling_reinforcement_learning_for_relevance_filterin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prompt-based Personality Profiling: Reinforcement Learning for Relevance Filtering
 
 **Conference**: ACL 2025  
 **arXiv**: [2409.04122](https://arxiv.org/abs/2409.04122)  
 **Code**: [GitHub](https://github.com/bluzukk/rl-profiler)  
 **Area**: Author Profiling / Personality Prediction  
-**Keywords**: personality profiling, reinforcement-learning, relevance filtering, LLM prompting, Big Five
+**Keywords**: personality profiling, reinforcement-learning, relevance filtering, LLM prompting, Big Five  
+**Web**: [https://en.papernotes.org/ACL2025/reinforcement_learning/prompt-based_personality_profiling_reinforcement_learning_for_relevance_filterin/](https://en.papernotes.org/ACL2025/reinforcement_learning/prompt-based_personality_profiling_reinforcement_learning_for_relevance_filterin/)  
 
 ## TL;DR
 This paper proposes RL-Profiler, which trains a post relevance filter (SelNet) using reinforcement learning to select a small subset of posts relevant to personality traits from a user's large profile. These selected posts are then passed to an LLM for zero-shot personality prediction, thereby significantly reducing context length while maintaining prediction performance close to using all posts.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d9d328f05bc90bc7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/localization_slam/tapip3d_tracking_any_point_in_persistent_3d_geometry/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/localization_slam/tapip3d_tracking_any_point_in_persistent_3d_geometry/) for clean math rendering, diagrams, and cross-venue search.
+
 # TAPIP3D: Tracking Any Point in Persistent 3D Geometry
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2504.14717](https://arxiv.org/abs/2504.14717)  
 **Code**: [Project Page](https://tapip3d.github.io/)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: 3D point tracking, feature point cloud, world coordinate system, neighborhood attention, camera motion elimination
+**Keywords**: 3D point tracking, feature point cloud, world coordinate system, neighborhood attention, camera motion elimination  
+**Web**: [https://en.papernotes.org/NeurIPS2025/localization_slam/tapip3d_tracking_any_point_in_persistent_3d_geometry/](https://en.papernotes.org/NeurIPS2025/localization_slam/tapip3d_tracking_any_point_in_persistent_3d_geometry/)  
 
 ## TL;DR
 

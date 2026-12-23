@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 98324b0ffe1ac004
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/repit_steering_language_models_with_concept-specific_refusal_vectors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/repit_steering_language_models_with_concept-specific_refusal_vectors/) for clean math rendering, diagrams, and cross-venue search.
+
 # RepIt: Steering Language Models with Concept-Specific Refusal Vectors
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 98324b0ffe1ac004
 **Code**: https://github.com/wang-research-lab/RepIt  
 **Area**: LLM Safety / Representation Engineering / Jailbreak Attacks  
 **Keywords**: Activation Steering, Refusal Vector, Concept Disentanglement, Benchmark Evasion, Model Organism  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/repit_steering_language_models_with_concept-specific_refusal_vectors/](https://en.papernotes.org/ICLR2026/llm_safety/repit_steering_language_models_with_concept-specific_refusal_vectors/)  
 
 ## TL;DR
 RepIt utilizes a three-step "reweighting → whitening → orthogonalization" process to disentangle the overlapping components of "target concepts" and "non-target concepts" from the Difference-in-Means (DIM) refusal vector. With only a dozen samples, it can precisely disable refusal for a specific dangerous concept (e.g., Weapons of Mass Destruction) while keeping the model's refusal behavior intact on other safety benchmarks. This creates a "seemingly safe, yet backdoored" model organism, exposing blind spots in current benchmark-based safety evaluations.

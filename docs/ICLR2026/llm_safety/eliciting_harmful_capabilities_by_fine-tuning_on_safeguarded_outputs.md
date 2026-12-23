@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f0489991587ff171
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/eliciting_harmful_capabilities_by_fine-tuning_on_safeguarded_outputs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/eliciting_harmful_capabilities_by_fine-tuning_on_safeguarded_outputs/) for clean math rendering, diagrams, and cross-venue search.
+
 # Eliciting Harmful Capabilities by Fine-Tuning on Safeguarded Outputs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=viBAbg9ihM](https://openreview.net/forum?id=viBAbg9ihM)  
 **Code**: Not disclosed  
 **Area**: Safety  
-**Keywords**: Elicitation Attack, Fine-tuning, Output-level Safety Guardrails, Ecosystem-level Risk, Capability Assessment, Red Teaming
+**Keywords**: Elicitation Attack, Fine-tuning, Output-level Safety Guardrails, Ecosystem-level Risk, Capability Assessment, Red Teaming  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/eliciting_harmful_capabilities_by_fine-tuning_on_safeguarded_outputs/](https://en.papernotes.org/ICLR2026/llm_safety/eliciting_harmful_capabilities_by_fine-tuning_on_safeguarded_outputs/)  
 
 ## TL;DR
 Even if frontier models strictly block direct harmful outputs using classifiers, attackers can obtain "surface-benign" responses in adjacent domains (e.g., general organic synthesis) and use these pairs to fine-tune open-weights models. This "elicitation attack" recovers approximately 40% of the capability gap in chemical weapon scenarios, revealing the failure of output-level guardrails at the ecosystem level.

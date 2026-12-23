@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: d591e24c4024bf5f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/dupo_enabling_reliable_self-verification_via_dual_preference_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/dupo_enabling_reliable_self-verification_via_dual_preference_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # DuPO: Enabling Reliable Self-Verification via Dual Preference Optimization
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: d591e24c4024bf5f
 **Code**: TBD  
 **Area**: Reinforcement Learning / LLM Self-Supervised Optimization  
 **Keywords**: Dual Learning, Preference Optimization, Self-Supervised Rewards, Unlabeled RL, Self-Verification, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/dupo_enabling_reliable_self-verification_via_dual_preference_optimization/](https://en.papernotes.org/ICLR2026/reinforcement_learning/dupo_enabling_reliable_self-verification_via_dual_preference_optimization/)  
 
 ## TL;DR
 DuPO relaxes traditional dual learning from "strictly reversible task pairs" to "complementary dependency relationships"—allowing the dual task to reconstruct only an **unknown component** of the input from the primary task output. By using reconstruction consistency as a self-supervised reward, it achieves RL optimization without any labels for irreversible tasks like mathematical reasoning and multilingual translation.

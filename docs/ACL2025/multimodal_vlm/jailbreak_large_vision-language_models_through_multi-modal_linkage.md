@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a7f29f33c3be4b4a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/jailbreak_large_vision-language_models_through_multi-modal_linkage/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/jailbreak_large_vision-language_models_through_multi-modal_linkage/) for clean math rendering, diagrams, and cross-venue search.
+
 # Jailbreak Large Vision-Language Models Through Multi-Modal Linkage
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.00473](https://arxiv.org/abs/2412.00473)  
 **Code**: [github.com/wangyu-ovo/MML](https://github.com/wangyu-ovo/MML)  
 **Area**: Multimodal VLM  
-**Keywords**: Jailbreak Attack, Vision-Language Models, Multimodal Safety, Encryption-Decryption, Alignment Bypass
+**Keywords**: Jailbreak Attack, Vision-Language Models, Multimodal Safety, Encryption-Decryption, Alignment Bypass  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/jailbreak_large_vision-language_models_through_multi-modal_linkage/](https://en.papernotes.org/ACL2025/multimodal_vlm/jailbreak_large_vision-language_models_through_multi-modal_linkage/)  
 
 ## TL;DR
 

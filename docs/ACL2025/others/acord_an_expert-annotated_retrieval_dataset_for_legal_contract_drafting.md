@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 261d87ca09612820
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/acord_an_expert-annotated_retrieval_dataset_for_legal_contract_drafting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/acord_an_expert-annotated_retrieval_dataset_for_legal_contract_drafting/) for clean math rendering, diagrams, and cross-venue search.
+
 # ACORD: An Expert-Annotated Retrieval Dataset for Legal Contract Clause Retrieval
 
 **Conference**: ACL 2025  
 **arXiv**: [2501.06582](https://arxiv.org/abs/2501.06582)  
 **Code**: [GitHub](https://github.com/wang-steven-h/ACORD)  
 **Area**: Others  
-**Keywords**: Contract Clause Retrieval, Legal NLP, Expert Annotation, Information Retrieval, RAG
+**Keywords**: Contract Clause Retrieval, Legal NLP, Expert Annotation, Information Retrieval, RAG  
+**Web**: [https://en.papernotes.org/ACL2025/others/acord_an_expert-annotated_retrieval_dataset_for_legal_contract_drafting/](https://en.papernotes.org/ACL2025/others/acord_an_expert-annotated_retrieval_dataset_for_legal_contract_drafting/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d5d0ce262445b35b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/disco_reinforcing_large_reasoning_models_with_discriminative_constrained_optimiz/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/disco_reinforcing_large_reasoning_models_with_discriminative_constrained_optimiz/) for clean math rendering, diagrams, and cross-venue search.
+
 # DisCO: Reinforcing Large Reasoning Models with Discriminative Constrained Optimization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.12366](https://arxiv.org/abs/2505.12366)  
 **Code**: [https://github.com/Optimization-AI/DisCO](https://github.com/Optimization-AI/DisCO)  
 **Area**: LLM Reasoning
-**Keywords**: GRPO, discriminative optimization, AUC maximization, constrained optimization, data imbalance
+**Keywords**: GRPO, discriminative optimization, AUC maximization, constrained optimization, data imbalance  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/disco_reinforcing_large_reasoning_models_with_discriminative_constrained_optimiz/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/disco_reinforcing_large_reasoning_models_with_discriminative_constrained_optimiz/)  
 
 ## TL;DR
 

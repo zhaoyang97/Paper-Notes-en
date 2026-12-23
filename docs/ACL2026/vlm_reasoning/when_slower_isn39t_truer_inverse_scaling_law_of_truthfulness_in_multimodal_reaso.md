@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b07a3a40699b24f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/vlm_reasoning/when_slower_isn39t_truer_inverse_scaling_law_of_truthfulness_in_multimodal_reaso/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/vlm_reasoning/when_slower_isn39t_truer_inverse_scaling_law_of_truthfulness_in_multimodal_reaso/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Slower Isn't Truer: Inverse Scaling Law of Truthfulness in Multimodal Reasoning
 
 **Conference**: ACL 2026  
 **arXiv**: [2505.20214](https://arxiv.org/abs/2505.20214)  
 **Code**: [https://truthfulvqa.github.io](https://truthfulvqa.github.io)  
 **Area**: Multimodal VLM / AI Safety  
-**Keywords**: Multimodal Reasoning, Truthfulness Evaluation, Inverse Scaling Law, Depth-First Reasoning, Hallucination Detection
+**Keywords**: Multimodal Reasoning, Truthfulness Evaluation, Inverse Scaling Law, Depth-First Reasoning, Hallucination Detection  
+**Web**: [https://en.papernotes.org/ACL2026/vlm_reasoning/when_slower_isn39t_truer_inverse_scaling_law_of_truthfulness_in_multimodal_reaso/](https://en.papernotes.org/ACL2026/vlm_reasoning/when_slower_isn39t_truer_inverse_scaling_law_of_truthfulness_in_multimodal_reaso/)  
 
 ## TL;DR
 

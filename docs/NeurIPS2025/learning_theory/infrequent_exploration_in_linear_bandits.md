@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8f97477ba21c4cc4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/learning_theory/infrequent_exploration_in_linear_bandits/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/learning_theory/infrequent_exploration_in_linear_bandits/) for clean math rendering, diagrams, and cross-venue search.
+
 # Infrequent Exploration in Linear Bandits
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.26000](https://arxiv.org/abs/2510.26000)  
 **Code**: None  
 **Area**: Other
-**Keywords**: linear bandits, infrequent exploration, greedy policy, regret bound, exploration-exploitation
+**Keywords**: linear bandits, infrequent exploration, greedy policy, regret bound, exploration-exploitation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/learning_theory/infrequent_exploration_in_linear_bandits/](https://en.papernotes.org/NeurIPS2025/learning_theory/infrequent_exploration_in_linear_bandits/)  
 
 ## TL;DR
 This paper proposes the INFEX framework, which executes a baseline algorithm (e.g., LinUCB/LinTS) at designated exploration steps according to a given schedule and selects arms greedily at all other time steps. It is proven that as long as the number of exploration steps exceeds $\omega(\log T)$, INFEX achieves the same poly-logarithmic regret as full-time exploration while substantially reducing computational overhead (80%–99% of time steps are greedy).

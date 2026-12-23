@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c3b5927f7bdb6c81
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_nlp/revisiting_parameter-based_knowledge_editing_in_large_language_models_theoretica/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_nlp/revisiting_parameter-based_knowledge_editing_in_large_language_models_theoretica/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting Parameter-Based Knowledge Editing in Large Language Models: Theoretical Limits and Empirical Evidence
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.00570](https://arxiv.org/abs/2606.00570)  
 **Code**: GitHub link mentioned in the paper (specific URL to be confirmed)  
 **Area**: LLM (Other)  
-**Keywords**: Parameter-based knowledge editing, dimension collapse, sequential editing, representation space perturbation, retrieval-augmented baseline
+**Keywords**: Parameter-based knowledge editing, dimension collapse, sequential editing, representation space perturbation, retrieval-augmented baseline  
+**Web**: [https://en.papernotes.org/ICML2026/llm_nlp/revisiting_parameter-based_knowledge_editing_in_large_language_models_theoretica/](https://en.papernotes.org/ICML2026/llm_nlp/revisiting_parameter-based_knowledge_editing_in_large_language_models_theoretica/)  
 
 ## TL;DR
 Ours starts from the "dimension collapse" hypothesis, proving that parameter-level knowledge editing is amplified along directions with low singular values and accumulates linearly with sequential editing. This systematically degrades core LLM capabilities across multiple models, datasets, and evaluation dimensions. Ours further indicates that a simple retrieval-based baseline, SCR, outperforms existing parameter editing methods in all settings.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 71a8545f6ddedfd5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/one_token_embedding_is_enough_to_deadlock_your_large_reasoning_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/one_token_embedding_is_enough_to_deadlock_your_large_reasoning_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # One Token Embedding Is Enough to Deadlock Your Large Reasoning Model
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.15965](https://arxiv.org/abs/2510.15965)  
 **Code**: [GitHub](https://github.com/UNITES-Lab/Deadlock-Attack)  
 **Area**: LLM Reasoning / AI Safety
-**Keywords**: adversarial attack, reasoning model security, resource exhaustion attack, backdoor attack, Chain-of-Thought
+**Keywords**: adversarial attack, reasoning model security, resource exhaustion attack, backdoor attack, Chain-of-Thought  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/one_token_embedding_is_enough_to_deadlock_your_large_reasoning_model/](https://en.papernotes.org/NeurIPS2025/llm_safety/one_token_embedding_is_enough_to_deadlock_your_large_reasoning_model/)  
 
 ## TL;DR
 This paper proposes the Deadlock Attack, which optimizes a single adversarial token embedding and implants it into a Large Reasoning Model (LRM) via a backdoor mechanism, causing the model to enter a permanent reasoning loop during inference (endlessly generating transition words such as "Wait" and "But"). The attack achieves a 100% attack success rate across 4 LRMs and 3 mathematical reasoning benchmarks, with negligible performance degradation on clean inputs.

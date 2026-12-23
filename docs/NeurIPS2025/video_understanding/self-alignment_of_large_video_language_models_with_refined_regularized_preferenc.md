@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0c6c0b2680efba51
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_understanding/self-alignment_of_large_video_language_models_with_refined_regularized_preferenc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_understanding/self-alignment_of_large_video_language_models_with_refined_regularized_preferenc/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-alignment of Large Video Language Models with Refined Regularized Preference Optimization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2504.12083](https://arxiv.org/abs/2504.12083)  
 **Code**: [GitHub](https://pritamsarkar.com/RRPO)  
 **Area**: LLM Alignment
-**Keywords**: video LLM, preference optimization, self-alignment, hallucination, temporal understanding
+**Keywords**: video LLM, preference optimization, self-alignment, hallucination, temporal understanding  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_understanding/self-alignment_of_large_video_language_models_with_refined_regularized_preferenc/](https://en.papernotes.org/NeurIPS2025/video_understanding/self-alignment_of_large_video_language_models_with_refined_regularized_preferenc/)  
 
 ## TL;DR
 This paper proposes RRPO (Refined Regularized Preference Optimization), which replaces DPO's response-level rewards with subsequence-level fine-grained rewards and token-wise KL regularization. Combined with a self-alignment data generation framework, RRPO reduces hallucinations and improves temporal reasoning on video understanding tasks.

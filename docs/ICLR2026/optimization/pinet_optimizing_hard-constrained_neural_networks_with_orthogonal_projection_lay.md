@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0dc3720f36acec34
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/pinet_optimizing_hard-constrained_neural_networks_with_orthogonal_projection_lay/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/pinet_optimizing_hard-constrained_neural_networks_with_orthogonal_projection_lay/) for clean math rendering, diagrams, and cross-venue search.
+
 # Πnet: Optimizing Hard-Constrained Neural Networks with Orthogonal Projection Layers
 
 **Conference**: ICLR 2026 (Oral)  
 **arXiv**: [2508.10480](https://arxiv.org/abs/2508.10480)  
 **Code**: [github.com/antonioterpin/pinet](https://github.com/antonioterpin/pinet)  
 **Area**: Optimization / Constrained Neural Networks  
-**Keywords**: Hard-constrained neural networks, orthogonal projection, operator splitting, implicit function theorem, Douglas-Rachford
+**Keywords**: Hard-constrained neural networks, orthogonal projection, operator splitting, implicit function theorem, Douglas-Rachford  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/pinet_optimizing_hard-constrained_neural_networks_with_orthogonal_projection_lay/](https://en.papernotes.org/ICLR2026/optimization/pinet_optimizing_hard-constrained_neural_networks_with_orthogonal_projection_lay/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8b1ca5f9dd1745d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/revisiting_geometric_obfuscation_with_dual_convergent_lines_for_privacy-preservi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/revisiting_geometric_obfuscation_with_dual_convergent_lines_for_privacy-preservi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting Geometric Obfuscation with Dual Convergent Lines for Privacy-Preserving Image Queries in Visual Localization
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.22310](https://arxiv.org/abs/2604.22310)  
 **Code**: None  
 **Area**: Privacy-Preserving / Visual Localization / Geometric Obfuscation  
-**Keywords**: Privacy-Preserving Image Queries, Visual Localization, Geometric Obfuscation, Keypoint Recovery Attack, Dual Convergent Lines
+**Keywords**: Privacy-Preserving Image Queries, Visual Localization, Geometric Obfuscation, Keypoint Recovery Attack, Dual Convergent Lines  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/revisiting_geometric_obfuscation_with_dual_convergent_lines_for_privacy-preservi/](https://en.papernotes.org/CVPR2026/segmentation/revisiting_geometric_obfuscation_with_dual_convergent_lines_for_privacy-preservi/)  
 
 ## TL;DR
 Addressing the vulnerability of geometric obfuscation—replacing keypoints with random lines—to neighborhood geometric recovery attacks, this paper proposes Dual Convergent Lines (DCL). By lifting each keypoint into a line pointing toward one of two fixed anchors, DCL transforms the attacker's recovery optimization into an ill-posed problem (either collapsing to anchors or diverging with high variance at the boundary). DCL remains compatible with l6P solvers for real-time localization while being the only geometric obfuscation scheme currently resistant to such attacks.

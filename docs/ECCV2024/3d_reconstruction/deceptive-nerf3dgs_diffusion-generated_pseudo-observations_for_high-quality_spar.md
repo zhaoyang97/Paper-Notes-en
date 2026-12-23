@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4c69148a071492d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/deceptive-nerf3dgs_diffusion-generated_pseudo-observations_for_high-quality_spar/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/deceptive-nerf3dgs_diffusion-generated_pseudo-observations_for_high-quality_spar/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deceptive-NeRF/3DGS: Diffusion-Generated Pseudo-observations for High-Quality Sparse-View Reconstruction
 
 **Conference**: ECCV2024  
 **arXiv**: [2305.15171](https://arxiv.org/abs/2305.15171)  
 **Code**: [https://xinhangliu.com/deceptive-nerf-3dgs](https://xinhangliu.com/deceptive-nerf-3dgs)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Sparse-view reconstruction, Diffusion models, NeRF, 3D Gaussian Splatting, Pseudo-observation generation
+**Keywords**: Sparse-view reconstruction, Diffusion models, NeRF, 3D Gaussian Splatting, Pseudo-observation generation  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/deceptive-nerf3dgs_diffusion-generated_pseudo-observations_for_high-quality_spar/](https://en.papernotes.org/ECCV2024/3d_reconstruction/deceptive-nerf3dgs_diffusion-generated_pseudo-observations_for_high-quality_spar/)  
 
 ## TL;DR
 A fine-tuned Stable Diffusion + ControlNet is used to transform coarse NeRF/3DGS renderings into high-quality pseudo-observations. By densifying sparse input views by $5$-$10\times$ before retraining, this approach outperforms methods like FreeNeRF by $1$-$2\text{ dB}$ PSNR on datasets such as Hypersim, LLFF, and ScanNet, while training about $10\times$ faster than diffusion-regularization methods.

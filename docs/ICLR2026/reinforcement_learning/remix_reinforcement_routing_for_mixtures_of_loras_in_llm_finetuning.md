@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 6a7c45b485538fba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/remix_reinforcement_routing_for_mixtures_of_loras_in_llm_finetuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/remix_reinforcement_routing_for_mixtures_of_loras_in_llm_finetuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pruning as a Cooperative Game: Surrogate-Assisted Layer Contribution Estimation for Large Language Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.07804](https://arxiv.org/abs/2602.07804)  
 **Code**: [GitHub](https://github.com/920927/Pruning_As_A_Cooperative_Game)  
 **Area**: Reinforcement Learning  
-**Keywords**: Layer pruning, cooperative game, Shapley value, surrogate network, Monte Carlo sampling, depth pruning
+**Keywords**: Layer pruning, cooperative game, Shapley value, surrogate network, Monte Carlo sampling, depth pruning  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/remix_reinforcement_routing_for_mixtures_of_loras_in_llm_finetuning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/remix_reinforcement_routing_for_mixtures_of_loras_in_llm_finetuning/)  
 
 ## TL;DR
 LLM layer pruning is modeled as a cooperative game (each layer = player, model performance = utility). Since exact Shapley value calculation is infeasible ($2^L$ combinations), a two-stage approximation is proposed: (1) stratified Monte Carlo sampling to generate masks and evaluate PPL as supervision signals; (2) training a lightweight surrogate network to predict performance for arbitrary masks. This allows efficient estimation of each layer's Shapley value while capturing inter-layer dependencies, significantly outperforming static heuristic pruning baselines.

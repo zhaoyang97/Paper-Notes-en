@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 9be4d9aa53f128da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_agent/feature4x_bridging_any_monocular_video_to_4d_agentic_ai_with_versatile_gaussian_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_agent/feature4x_bridging_any_monocular_video_to_4d_agentic_ai_with_versatile_gaussian_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Feature4X: Bridging Any Monocular Video to 4D Agentic AI with Versatile Gaussian Feature Fields
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.20776](https://arxiv.org/abs/2503.20776)  
 **Code**: None  
 **Area**: LLM Agent / 3D Computer Vision  
-**Keywords**: 4D scene understanding, Gaussian Feature Fields, monocular video, agentic AI, feature distillation, SAM2, InternVideo2
+**Keywords**: 4D scene understanding, Gaussian Feature Fields, monocular video, agentic AI, feature distillation, SAM2, InternVideo2  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_agent/feature4x_bridging_any_monocular_video_to_4d_agentic_ai_with_versatile_gaussian_/](https://en.papernotes.org/CVPR2025/llm_agent/feature4x_bridging_any_monocular_video_to_4d_agentic_ai_with_versatile_gaussian_/)  
 
 ## TL;DR
 This paper proposes Feature4X, a versatile framework that distills the functionalities of various 2D visual foundation models (e.g., SAM2, InternVideo2) from arbitrary monocular videos into a unified 4D Gaussian feature field via a dynamic optimization strategy. This work represents the first attempt to lift video foundation models to 4D features based on Gaussian Splatting, supporting segment anything from novel views, geometric/appearance editing, and free-form VQA.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e3406baee3f64dfe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/vlm_reasoning/perspective-aware_reasoning_in_vision-language_models_via_mental_imagery_simulat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/vlm_reasoning/perspective-aware_reasoning_in_vision-language_models_via_mental_imagery_simulat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Perspective-Aware Reasoning in Vision-Language Models via Mental Imagery Simulation
 
 **Conference**: ICCV 2025
 **arXiv**: [2504.17207](https://arxiv.org/abs/2504.17207)  
 **Code**: [https://github.com/KAIST-Visual-AI-Group/APC-VLM](https://github.com/KAIST-Visual-AI-Group/APC-VLM)  
 **Area**: Multimodal VLM
-**Keywords**: perspective-aware reasoning, mental imagery simulation, vision-language models, spatial reasoning, perspective transformation
+**Keywords**: perspective-aware reasoning, mental imagery simulation, vision-language models, spatial reasoning, perspective transformation  
+**Web**: [https://en.papernotes.org/ICCV2025/vlm_reasoning/perspective-aware_reasoning_in_vision-language_models_via_mental_imagery_simulat/](https://en.papernotes.org/ICCV2025/vlm_reasoning/perspective-aware_reasoning_in_vision-language_models_via_mental_imagery_simulat/)  
 
 ## TL;DR
 

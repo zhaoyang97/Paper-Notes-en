@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4a4ce29612d1a76c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_nlp/optimizing_diversity_and_quality_through_base-aligned_model_collaboration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_nlp/optimizing_diversity_and_quality_through_base-aligned_model_collaboration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optimizing Diversity and Quality through Base-Aligned Model Collaboration
 
 **Conference**: ICML 2026  
 **arXiv**: [2511.05650](https://arxiv.org/abs/2511.05650)  
 **Code**: Available (Project page + Repository open-sourced)  
 **Area**: LLM / NLP  
-**Keywords**: Diversity-Quality Trade-off, Inference-time Collaboration, Token-level Routing, Alignment, Open-ended Generation
+**Keywords**: Diversity-Quality Trade-off, Inference-time Collaboration, Token-level Routing, Alignment, Open-ended Generation  
+**Web**: [https://en.papernotes.org/ICML2026/llm_nlp/optimizing_diversity_and_quality_through_base-aligned_model_collaboration/](https://en.papernotes.org/ICML2026/llm_nlp/optimizing_diversity_and_quality_through_base-aligned_model_collaboration/)  
 
 ## TL;DR
 The authors propose BACO, an inference-time token-level routing framework. It allows an "unaligned base model" and an "aligned instruct model" to switch token-by-token during a single decoding pass. Decisions are based on logit uncertainty and content signals, achieving base-level diversity and aligned-level quality without re-training or multiple sampling. The best router achieves a 21.3% joint improvement in diversity and quality over the strongest baseline.

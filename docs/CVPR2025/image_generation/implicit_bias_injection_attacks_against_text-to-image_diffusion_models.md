@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f0de11e27531b8e0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/implicit_bias_injection_attacks_against_text-to-image_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/implicit_bias_injection_attacks_against_text-to-image_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Implicit Bias Injection Attacks against Text-to-Image Diffusion Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.01819](https://arxiv.org/abs/2504.01819)  
 **Code**: [https://github.com/Hannah1102/IBI-attacks](https://github.com/Hannah1102/IBI-attacks)  
 **Area**: Image Generation  
-**Keywords**: Implicit Bias Injection, Text-to-Image Diffusion Models, Adversarial Attacks, Embedding Space Manipulation, Adaptive Feature Selection
+**Keywords**: Implicit Bias Injection, Text-to-Image Diffusion Models, Adversarial Attacks, Embedding Space Manipulation, Adaptive Feature Selection  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/implicit_bias_injection_attacks_against_text-to-image_diffusion_models/](https://en.papernotes.org/CVPR2025/image_generation/implicit_bias_injection_attacks_against_text-to-image_diffusion_models/)  
 
 ## TL;DR
 This paper proposes the Implicit Bias Injection Attack framework (IBI-Attacks). By pre-computing a universal bias direction vector in the text embedding space and dynamically adjusting it according to different user inputs using an adaptive feature selection module, this approach implants implicit biases (e.g., emotions, cultural inclinations) into pre-trained text-to-image diffusion models in a plug-and-play manner. This framework preserves the original semantics of the generated content and achieves over an 80% attack success rate, while only 35.8% of the attacks are perceived by human evaluators.

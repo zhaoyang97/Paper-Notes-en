@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e2d9d8409e0ceb27
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/dtg-restore_training-free_diffusion_refinement_for_generative_video_super-resolu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/dtg-restore_training-free_diffusion_refinement_for_generative_video_super-resolu/) for clean math rendering, diagrams, and cross-venue search.
+
 # DTG-Restore: Training-Free Diffusion Refinement for Generative Video Super-Resolution
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yesiltepe_DTG-Restore_Training-Free_Diffusion_Refinement_for_Generative_Video_Super-Resolution_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: Image/Video Restoration  
-**Keywords**: Video Super-Resolution, Diffusion Prior, Training-Free, Classifier-Free Guidance, Temporal Decoupling
+**Keywords**: Video Super-Resolution, Diffusion Prior, Training-Free, Classifier-Free Guidance, Temporal Decoupling  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/dtg-restore_training-free_diffusion_refinement_for_generative_video_super-resolu/](https://en.papernotes.org/CVPR2026/image_generation/dtg-restore_training-free_diffusion_refinement_for_generative_video_super-resolu/)  
 
 ## TL;DR
 DTG-Restore proposes a **training-free, model-agnostic** video super-resolution framework: during diffusion sampling, the unconditional branch is evaluated at a cleaner (lower noise) timestep, injecting a "lookahead prior" into the current step. This suppresses the replication of distorted geometry while preserving appearance details when restoring low-resolution or degraded videos. The framework can be followed by any off-the-shelf super-resolution module to supplement high-frequency details, significantly outperforming recent diffusion-based video restoration methods in both perceptual quality and geometric stability.

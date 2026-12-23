@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 8952f84930ffb620
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/input_dependent_soft_prompting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/input_dependent_soft_prompting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Leveraging Self-Attention for Input-Dependent Soft Prompting in LLMs
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.05629](https://arxiv.org/abs/2506.05629)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: Soft Prompting, Parameter-Efficient Fine-Tuning, Self-Attention, Input-Dependent, PEFT, prompt tuning
+**Keywords**: Soft Prompting, Parameter-Efficient Fine-Tuning, Self-Attention, Input-Dependent, PEFT, prompt tuning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/input_dependent_soft_prompting/](https://en.papernotes.org/ACL2025/llm_nlp/input_dependent_soft_prompting/)  
 
 ## TL;DR
 

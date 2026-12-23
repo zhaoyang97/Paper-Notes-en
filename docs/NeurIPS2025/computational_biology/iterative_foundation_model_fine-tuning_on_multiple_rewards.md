@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9ccacbcce9ebfb0f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/iterative_foundation_model_fine-tuning_on_multiple_rewards/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/iterative_foundation_model_fine-tuning_on_multiple_rewards/) for clean math rendering, diagrams, and cross-venue search.
+
 # Iterative Foundation Model Fine-Tuning on Multiple Rewards
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.00220](https://arxiv.org/abs/2511.00220)  
 **Code**: [GitHub](https://github.com/pouyamghari/IterativeRS)  
 **Area**: Medical Imaging / Multi-Objective Reinforcement Learning Fine-Tuning
-**Keywords**: Multi-objective fine-tuning, reinforcement learning, foundation models, iterative merging, Rewarded Soups
+**Keywords**: Multi-objective fine-tuning, reinforcement learning, foundation models, iterative merging, Rewarded Soups  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/iterative_foundation_model_fine-tuning_on_multiple_rewards/](https://en.papernotes.org/NeurIPS2025/computational_biology/iterative_foundation_model_fine-tuning_on_multiple_rewards/)  
 
 ## TL;DR
 

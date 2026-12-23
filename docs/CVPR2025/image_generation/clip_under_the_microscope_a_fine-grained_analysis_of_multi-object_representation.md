@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a3ebe616f256a19e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/clip_under_the_microscope_a_fine-grained_analysis_of_multi-object_representation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/clip_under_the_microscope_a_fine-grained_analysis_of_multi-object_representation/) for clean math rendering, diagrams, and cross-venue search.
+
 # CLIP Under the Microscope: A Fine-Grained Analysis of Multi-Object Representation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.19842](https://arxiv.org/abs/2502.19842)  
 **Code**: [https://clip-oscope.github.io/](https://clip-oscope.github.io/)  
 **Area**: Image Generation  
-**Keywords**: CLIP Bias Analysis, Multi-Object Representation, Text Encoder Bias, Contrastive Learning, ComCO Dataset
+**Keywords**: CLIP Bias Analysis, Multi-Object Representation, Text Encoder Bias, Contrastive Learning, ComCO Dataset  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/clip_under_the_microscope_a_fine-grained_analysis_of_multi-object_representation/](https://en.papernotes.org/CVPR2025/image_generation/clip_under_the_microscope_a_fine-grained_analysis_of_multi-object_representation/)  
 
 ## TL;DR
 This work systematically reveals two types of bias in CLIP within multi-object scenarios: text encoders bias toward earlier-mentioned objects, and image encoders bias toward larger objects. It traces the origin of these biases to the statistical pattern in contrastive training data where larger objects tend to be mentioned first.

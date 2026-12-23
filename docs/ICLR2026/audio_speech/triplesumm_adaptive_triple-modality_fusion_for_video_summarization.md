@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 71593c2eb273be8a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/triplesumm_adaptive_triple-modality_fusion_for_video_summarization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/triplesumm_adaptive_triple-modality_fusion_for_video_summarization/) for clean math rendering, diagrams, and cross-venue search.
+
 # TripleSumm: Adaptive Triple-Modality Fusion for Video Summarization
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.01169](https://arxiv.org/abs/2603.01169)  
 **Code**: [https://github.com/smkim37/TripleSumm](https://github.com/smkim37/TripleSumm)  
 **Area**: Audio and Speech  
-**Keywords**: Video Summarization, Triple-Modality Fusion, Adaptive Weights, Multi-scale Temporal, Large-scale Dataset
+**Keywords**: Video Summarization, Triple-Modality Fusion, Adaptive Weights, Multi-scale Temporal, Large-scale Dataset  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/triplesumm_adaptive_triple-modality_fusion_for_video_summarization/](https://en.papernotes.org/ICLR2026/audio_speech/triplesumm_adaptive_triple-modality_fusion_for_video_summarization/)  
 
 ## TL;DR
 TripleSumm is proposed to achieve dynamic frame-level modality importance adjustment using Multi-Scale Temporal blocks (hierarchical sliding window attention) and Cross-Modal Fusion blocks (adaptive weighting of vision/text/audio via a fusion token). The authors also release MoSu, the first large-scale triple-modality video summarization dataset (52,678 videos), achieving SOTA results across 4 benchmarks.

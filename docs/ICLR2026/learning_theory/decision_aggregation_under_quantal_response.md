@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 4465925bf0eb256f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/decision_aggregation_under_quantal_response/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/decision_aggregation_under_quantal_response/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decision Aggregation under Quantal Response
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=VtN1z92lvu](https://openreview.net/forum?id=VtN1z92lvu)  
 **Code**: To be confirmed  
 **Area**: Learning Theory / Information Aggregation / Bounded Rationality  
-**Keywords**: Decision Aggregation, Quantal Response, Bounded Rationality, Majority Voting, Minimax Regret
+**Keywords**: Decision Aggregation, Quantal Response, Bounded Rationality, Majority Voting, Minimax Regret  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/decision_aggregation_under_quantal_response/](https://en.papernotes.org/ICLR2026/learning_theory/decision_aggregation_under_quantal_response/)  
 
 ## TL;DR
 This paper investigates the aggregation of binary decisions from $n$ experts under bounded rationality characterized by quantal response. It proves that when collective rationality is below a threshold $g(n)$ dependent on the group size, naive majority voting is the minimax optimal robust aggregator. Furthermore, groups with bounded rationality can unexpectedly outperform fully rational groups because randomness in decision-making encodes weak signals that are lost in deterministic behavior; this phenomenon is empirically validated using the temperature parameter of LLMs as a natural "rationality knob."

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ed95129f913dc8b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_pretraining/heterogeneous_adversarial_play_in_interactive_environments/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_pretraining/heterogeneous_adversarial_play_in_interactive_environments/) for clean math rendering, diagrams, and cross-venue search.
+
 # Heterogeneous Adversarial Play in Interactive Environments
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.18407](https://arxiv.org/abs/2510.18407)  
 **Code**: [Project Page](https://sites.google.com/view/hap-learning)  
 **Area**: Curriculum Learning / Reinforcement Learning
-**Keywords**: Adversarial Curriculum Learning, Heterogeneous Self-Play, Teacher-Student, Multi-Task RL, Adaptive Curriculum
+**Keywords**: Adversarial Curriculum Learning, Heterogeneous Self-Play, Teacher-Student, Multi-Task RL, Adaptive Curriculum  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_pretraining/heterogeneous_adversarial_play_in_interactive_environments/](https://en.papernotes.org/NeurIPS2025/llm_pretraining/heterogeneous_adversarial_play_in_interactive_environments/)  
 
 ## TL;DR
 

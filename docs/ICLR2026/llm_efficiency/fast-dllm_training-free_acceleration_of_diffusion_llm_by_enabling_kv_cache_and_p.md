@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c73b97f488fa8133
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/fast-dllm_training-free_acceleration_of_diffusion_llm_by_enabling_kv_cache_and_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/fast-dllm_training-free_acceleration_of_diffusion_llm_by_enabling_kv_cache_and_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fast-dLLM: Training-free Acceleration of Diffusion LLM by Enabling KV Cache and Parallel Decoding
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3Z3Is6hnOT](https://openreview.net/forum?id=3Z3Is6hnOT)  
 **Code**: https://nvlabs.github.io/Fast-dLLM  
 **Area**: LLM Efficiency / Diffusion LLM  
-**Keywords**: Diffusion LLM, KV Cache, Parallel Decoding, Inference Acceleration, Confidence Threshold
+**Keywords**: Diffusion LLM, KV Cache, Parallel Decoding, Inference Acceleration, Confidence Threshold  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/fast-dllm_training-free_acceleration_of_diffusion_llm_by_enabling_kv_cache_and_p/](https://en.papernotes.org/ICLR2026/llm_efficiency/fast-dllm_training-free_acceleration_of_diffusion_llm_by_enabling_kv_cache_and_p/)  
 
 ## TL;DR
 Fast-dLLM accelerates bidirectional Diffusion LLMs without retraining by introducing a block-wise approximate KV Cache and replacing fixed top-K parallel decoding with a "confidence threshold" strategy. It achieves up to a 27.6× end-to-end throughput gain on LLaDA and Dream with almost no loss in accuracy.

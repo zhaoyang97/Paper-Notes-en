@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2afcfacc7dfa6874
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/babyvlm_data-efficient_pretraining_of_vlms_inspired_by_infant_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/babyvlm_data-efficient_pretraining_of_vlms_inspired_by_infant_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # BabyVLM: Data-Efficient Pretraining of VLMs Inspired by Infant Learning
 
 **Conference**: ICCV 2025
 **arXiv**: [2504.09426](https://arxiv.org/abs/2504.09426)  
 **Code**: [https://github.com/shawnking98/BabyVLM](https://github.com/shawnking98/BabyVLM) (Project page: shawnking98.github.io/BabyVLM)  
 **Area**: Multimodal VLM
-**Keywords**: data-efficient pretraining, infant learning inspiration, vision-language models, developmental psychology, synthetic data
+**Keywords**: data-efficient pretraining, infant learning inspiration, vision-language models, developmental psychology, synthetic data  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/babyvlm_data-efficient_pretraining_of_vlms_inspired_by_infant_learning/](https://en.papernotes.org/ICCV2025/multimodal_vlm/babyvlm_data-efficient_pretraining_of_vlms_inspired_by_infant_learning/)  
 
 ## TL;DR
 Inspired by the efficient learning capabilities of human infants, this paper proposes the BabyVLM framework, which includes a synthetic training dataset (converting general-purpose data into child-directed formats) and multiple developmentally aligned evaluation benchmarks. The framework enables data-efficient pretraining of compact VLMs, achieving performance that surpasses models trained solely on SAYCam or generic data.

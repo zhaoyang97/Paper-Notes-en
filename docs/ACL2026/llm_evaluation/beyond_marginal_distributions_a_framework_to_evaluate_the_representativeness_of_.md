@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e9f2598ea9b4c9bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/beyond_marginal_distributions_a_framework_to_evaluate_the_representativeness_of_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/beyond_marginal_distributions_a_framework_to_evaluate_the_representativeness_of_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Marginal Distributions: A Framework to Evaluate the Representativeness of Demographic-Aligned LLMs
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2601.15755](https://arxiv.org/abs/2601.15755)  
 **Code**: [https://github.com/tdw75/beyond-marginal-distributions](https://github.com/tdw75/beyond-marginal-distributions)  
 **Area**: LLM Alignment  
-**Keywords**: Demographic Alignment, Correlation Structure, Marginal Distributions, Value Surveys, Representativeness Evaluation
+**Keywords**: Demographic Alignment, Correlation Structure, Marginal Distributions, Value Surveys, Representativeness Evaluation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/beyond_marginal_distributions_a_framework_to_evaluate_the_representativeness_of_/](https://en.papernotes.org/ACL2026/llm_evaluation/beyond_marginal_distributions_a_framework_to_evaluate_the_representativeness_of_/)  
 
 ## TL;DR
 

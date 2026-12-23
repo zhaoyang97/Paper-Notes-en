@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d50f21d529e1dd98
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/impossibility_fair_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/impossibility_fair_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Impossibility of Fair LLMs
 
 **Conference**: ACL 2025 (Long Paper)  
 **arXiv**: [2406.03198](https://arxiv.org/abs/2406.03198)  
 **Code**: None  
 **Area**: AI Safety / Fairness / LLM Ethics  
-**Keywords**: LLM Fairness, Impossibility Result, Group Fairness, Fair Representations, Algorithmic Bias
+**Keywords**: LLM Fairness, Impossibility Result, Group Fairness, Fair Representations, Algorithmic Bias  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/impossibility_fair_llms/](https://en.papernotes.org/ACL2025/llm_nlp/impossibility_fair_llms/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7d2c9c7f9316f133
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/wise_a_framework_for_gigapixel_whole-slide-image_lossless_compression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/wise_a_framework_for_gigapixel_whole-slide-image_lossless_compression/) for clean math rendering, diagrams, and cross-venue search.
+
 # WISE: A Framework for Gigapixel Whole-Slide-Image Lossless Compression
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.18074](https://arxiv.org/abs/2503.18074)  
 **Code**: None  
 **Area**: Medical Imaging  
-**Keywords**: Lossless Compression, Whole Slide Images, Pathology Images, Dictionary Coding, Information Irregularity
+**Keywords**: Lossless Compression, Whole Slide Images, Pathology Images, Dictionary Coding, Information Irregularity  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/wise_a_framework_for_gigapixel_whole-slide-image_lossless_compression/](https://en.papernotes.org/CVPR2025/medical_imaging/wise_a_framework_for_gigapixel_whole-slide-image_lossless_compression/)  
 
 ## TL;DR
 To address the failure of existing lossless compression methods caused by the "information irregularity" (widespread high-frequency signals and high volatility) of WSI images, this paper proposes the WISE three-step compression framework (hierarchical projection coding $\rightarrow$ bitmap encoding $\rightarrow$ dictionary coding), achieving an average of 36x and up to 136x lossless compression.

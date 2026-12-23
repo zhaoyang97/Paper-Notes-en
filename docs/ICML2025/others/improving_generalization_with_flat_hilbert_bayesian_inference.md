@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d5a0977c5162c6fb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/improving_generalization_with_flat_hilbert_bayesian_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/improving_generalization_with_flat_hilbert_bayesian_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Generalization with Flat Hilbert Bayesian Inference
 
 **Conference**: ICML2025  
 **arXiv**: [2410.04196](https://arxiv.org/abs/2410.04196)  
 **Code**: To be confirmed  
 **Area**: LLM Evaluation  
-**Keywords**: Bayesian Inference, Sharpness-Aware Minimization, RKHS, SVGD, LoRA, Generalization
+**Keywords**: Bayesian Inference, Sharpness-Aware Minimization, RKHS, SVGD, LoRA, Generalization  
+**Web**: [https://en.papernotes.org/ICML2025/others/improving_generalization_with_flat_hilbert_bayesian_inference/](https://en.papernotes.org/ICML2025/others/improving_generalization_with_flat_hilbert_bayesian_inference/)  
 
 ## TL;DR
 

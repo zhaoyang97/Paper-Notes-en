@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 10ad7bf7c8c479f3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_pretraining/exploring_visual_pretraining_for_learning_language_intelligence/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_pretraining/exploring_visual_pretraining_for_learning_language_intelligence/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring Visual Pretraining for Learning Language Intelligence
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 10ad7bf7c8c479f3
 **Code**: TBD  
 **Area**: Self-supervised representation learning / Multimodal pretraining  
 **Keywords**: Visual pretraining, Masked Autoregression, LLM, Document images, Mathematical reasoning  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_pretraining/exploring_visual_pretraining_for_learning_language_intelligence/](https://en.papernotes.org/CVPR2026/llm_pretraining/exploring_visual_pretraining_for_learning_language_intelligence/)  
 
 ## TL;DR
 This paper proposes MAPLE: instead of extracting text from PDFs to feed into LLMs, it directly performs masked autoregressive pretraining on **document page images**. By allowing the LLM to learn language intelligence through "generating latent hypotheses for occluded regions," it achieves an average improvement of up to 40.2% over pure text pretraining across four mathematical reasoning benchmarks.

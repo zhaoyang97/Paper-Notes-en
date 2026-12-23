@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1dbff8bdb395204e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/feat_free_energy_estimators_with_adaptive_transport/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/feat_free_energy_estimators_with_adaptive_transport/) for clean math rendering, diagrams, and cross-venue search.
+
 # FEAT: Free Energy Estimators with Adaptive Transport
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2504.11516](https://arxiv.org/abs/2504.11516)  
 **Code**: [GitHub](https://github.com/jiajunhe98/FEAT)  
 **Area**: Computational Physics / Molecular Simulation
-**Keywords**: Free energy estimation, stochastic interpolants, Jarzynski equality, Crooks theorem, variational bounds
+**Keywords**: Free energy estimation, stochastic interpolants, Jarzynski equality, Crooks theorem, variational bounds  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/feat_free_energy_estimators_with_adaptive_transport/](https://en.papernotes.org/NeurIPS2025/physics/feat_free_energy_estimators_with_adaptive_transport/)  
 
 ## TL;DR
 

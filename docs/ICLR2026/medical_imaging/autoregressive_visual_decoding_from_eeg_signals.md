@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: d75ac27ace7e187b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/autoregressive_visual_decoding_from_eeg_signals/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/autoregressive_visual_decoding_from_eeg_signals/) for clean math rendering, diagrams, and cross-venue search.
+
 # Autoregressive Visual Decoding from EEG Signals
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: d75ac27ace7e187b
 **Code**: [https://github.com/ddicee/avde](https://github.com/ddicee/avde)  
 **Area**: Brain-Computer Interface / EEG Visual Decoding / Autoregressive Image Generation  
 **Keywords**: EEG-to-Image, Visual Decoding, LaBraM, Next-Scale Prediction (VAR), Contrastive Learning, BCI  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/autoregressive_visual_decoding_from_eeg_signals/](https://en.papernotes.org/ICLR2026/medical_imaging/autoregressive_visual_decoding_from_eeg_signals/)  
 
 ## TL;DR
 AVDE reformulates "decoding EEG signals into images" into a **two-stage, autoregressive** lightweight pipeline: first, it aligns EEG to the CLIP image space using the pre-trained EEG foundation model LaBraM combined with contrastive learning; then, it uses "Next-Scale Prediction" from the VAR framework to generate images progressively from EEG embeddings. With only 10% of the parameters, it outperforms previous SOTA models that rely on large diffusion models in both retrieval and reconstruction tasks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 356f5056c7b41596
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/bendfm_a_taxonomy_and_synthetic_cad_dataset_for_manufacturability_assessment_in_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/bendfm_a_taxonomy_and_synthetic_cad_dataset_for_manufacturability_assessment_in_/) for clean math rendering, diagrams, and cross-venue search.
+
 # BenDFM: A taxonomy and synthetic CAD dataset for manufacturability assessment in sheet metal bending
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.13102](https://arxiv.org/abs/2603.13102)  
 **Code**: [GitHub](https://github.com/UGent-CVAMO/bendfm)  
 **Area**: Others / Design for Manufacturing / CAD Dataset  
-**Keywords**: Design for Manufacturing (DFM), Manufacturability Assessment, Sheet Metal Bending, Synthetic CAD Dataset, Geometric Deep Learning, Taxonomy
+**Keywords**: Design for Manufacturing (DFM), Manufacturability Assessment, Sheet Metal Bending, Synthetic CAD Dataset, Geometric Deep Learning, Taxonomy  
+**Web**: [https://en.papernotes.org/CVPR2025/others/bendfm_a_taxonomy_and_synthetic_cad_dataset_for_manufacturability_assessment_in_/](https://en.papernotes.org/CVPR2025/others/bendfm_a_taxonomy_and_synthetic_cad_dataset_for_manufacturability_assessment_in_/)  
 
 ## TL;DR
 

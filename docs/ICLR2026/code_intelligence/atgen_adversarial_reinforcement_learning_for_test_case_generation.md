@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8eac452388805266
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/atgen_adversarial_reinforcement_learning_for_test_case_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/atgen_adversarial_reinforcement_learning_for_test_case_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ATGen: Adversarial Reinforcement Learning for Test Case Generation
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Sxj4o3qXtl](https://openreview.net/forum?id=Sxj4o3qXtl)  
 **Code**: https://github.com/SIMONLQY/ATGen  
 **Area**: Code Intelligence / Test Case Generation  
-**Keywords**: Test Case Generation, Adversarial Reinforcement Learning, GRPO, Dynamic Curriculum, Code Reliability
+**Keywords**: Test Case Generation, Adversarial Reinforcement Learning, GRPO, Dynamic Curriculum, Code Reliability  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/atgen_adversarial_reinforcement_learning_for_test_case_generation/](https://en.papernotes.org/ICLR2026/code_intelligence/atgen_adversarial_reinforcement_learning_for_test_case_generation/)  
 
 ## TL;DR
 ATGen places a "test case generator" and an "adversarial code generator" into a competitive reinforcement learning loop. As the generator strengthens, the opponent is forced to produce more subtle bugs. This self-escalating dynamic curriculum breaks the "fixed-difficulty ceiling" of static datasets, doubling the attack success rate of a 7B model compared to the SFT-based UTGen (36.99% vs 16.24%).

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d894af8b06d29f58
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/efficient_real-time_raw-to-raw_denoising_for_extreme_low-light_ultra_hd_video_on/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/efficient_real-time_raw-to-raw_denoising_for_extreme_low-light_ultra_hd_video_on/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Real-Time Raw-to-Raw Denoising for Extreme Low-Light Ultra HD Video on Mobile Devices
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: d894af8b06d29f58
 **Code**: None (Project page in paper, code not public)  
 **Area**: Image/Video Restoration  
 **Keywords**: RAW Video Denoising, Extreme Low-Light, Mobile Deployment, Structural Re-parameterization, Real-Time ISP  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/efficient_real-time_raw-to-raw_denoising_for_extreme_low-light_ultra_hd_video_on/](https://en.papernotes.org/CVPR2026/image_generation/efficient_real-time_raw-to-raw_denoising_for_extreme_low-light_ultra_hd_video_on/)  
 
 ## TL;DR
 To address the challenge of high noise in 4K/8K videos captured by mobile phones under extreme low-light ($<1$lx) while meeting strict constraints of $<33$ms latency and $<250$mA power consumption, this Samsung paper presents an end-to-end engineering solution ranging from "Mixed Dataset Construction → Lightweight mRLFB Denoising Network → Distillation/Re-parameterization/Quantization Optimization." It develops a real-time denoiser that can be directly integrated into commercial ISP pipelines (raw-in/raw-out, preserving CFA), running at 4K@30fps on Snapdragon NPUs with PSNR comparable to heavy SOTA models but with latency and power consumption reduced by an order of magnitude.

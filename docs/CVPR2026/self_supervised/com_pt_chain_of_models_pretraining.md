@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e5810bf54d987202
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/com_pt_chain_of_models_pretraining/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/com_pt_chain_of_models_pretraining/) for clean math rendering, diagrams, and cross-venue search.
+
 # Chain-of-Models Pre-Training: Rethinking Training Acceleration of Vision Foundation Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.12391](https://arxiv.org/abs/2604.12391)  
 **Code**: [https://github.com/deep-optimization/CoM-PT](https://github.com/deep-optimization/CoM-PT)  
 **Area**: Self-Supervised Learning / Training Acceleration  
-**Keywords**: Model Chain, Pre-training Acceleration, Inverse Knowledge Transfer, CLIP, Vision Foundation Models
+**Keywords**: Model Chain, Pre-training Acceleration, Inverse Knowledge Transfer, CLIP, Vision Foundation Models  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/com_pt_chain_of_models_pretraining/](https://en.papernotes.org/CVPR2026/self_supervised/com_pt_chain_of_models_pretraining/)  
 
 ## TL;DR
 

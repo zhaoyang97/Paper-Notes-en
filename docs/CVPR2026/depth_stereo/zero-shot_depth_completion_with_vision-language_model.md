@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c6f00c9ba2dd0d2d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/depth_stereo/zero-shot_depth_completion_with_vision-language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/depth_stereo/zero-shot_depth_completion_with_vision-language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Zero-Shot Depth Completion with Vision-Language Model
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yan_Zero-Shot_Depth_Completion_with_Vision-Language_Model_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Depth Completion, Vision-Language Model, Zero-Shot, Sparse Depth, Textual Supervision
+**Keywords**: Depth Completion, Vision-Language Model, Zero-Shot, Sparse Depth, Textual Supervision  
+**Web**: [https://en.papernotes.org/CVPR2026/depth_stereo/zero-shot_depth_completion_with_vision-language_model/](https://en.papernotes.org/CVPR2026/depth_stereo/zero-shot_depth_completion_with_vision-language_model/)  
 
 ## TL;DR
 Sparse depth is injected into a minimally modified VLM (Qwen2.5-VL 3B) via "visual tokens + text prompts + text supervision." This allows the model to understand "where to fill and where to preserve" like verbal instructions, enabling zero-shot depth completion without dense ground truth and achieving up to a 17.3% improvement across 7 cross-domain benchmarks.

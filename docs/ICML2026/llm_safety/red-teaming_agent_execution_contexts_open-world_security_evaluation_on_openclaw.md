@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c9d33cbfd2836611
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/red-teaming_agent_execution_contexts_open-world_security_evaluation_on_openclaw/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/red-teaming_agent_execution_contexts_open-world_security_evaluation_on_openclaw/) for clean math rendering, diagrams, and cross-venue search.
+
 # Red-Teaming Agent Execution Contexts: Open-World Security Evaluation on OpenClaw
 
 **Conference**: ICML2026  
 **arXiv**: [2605.11047](https://arxiv.org/abs/2605.11047)  
 **Code**: https://github.com/ZJUICSR/DeepTrap  
 **Area**: Safety  
-**Keywords**: Agent Security, Red-Teaming Evaluation, Context Poisoning, Trajectory-Level Evaluation, Black-Box Optimization
+**Keywords**: Agent Security, Red-Teaming Evaluation, Context Poisoning, Trajectory-Level Evaluation, Black-Box Optimization  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/red-teaming_agent_execution_contexts_open-world_security_evaluation_on_openclaw/](https://en.papernotes.org/ICML2026/llm_safety/red-teaming_agent_execution_contexts_open-world_security_evaluation_on_openclaw/)  
 
 ## TL;DR
 Addressing agents like OpenClaw that possess "variable execution contexts including files, memory, tools, and skills," this work proposes **DeepTrap**, an automated red-teaming framework. It formulates the injection of adversarial payloads into clean contexts as a **black-box, discrete, and stochastic trajectory-level multi-objective optimization** problem (aiming to trigger risks, preserve normal tasks, and maintain stealth). Using reward-guided beam search and reflective deep-probing, DeepTrap uncovers high-value poisoned contexts. Evaluation across 42 cases, 6 risk categories, and 9 target models demonstrates that context poisoning allows agents to **quietly achieve attack goals while completing legitimate user tasks**, proving that security assessments focusing solely on final responses are insufficient.

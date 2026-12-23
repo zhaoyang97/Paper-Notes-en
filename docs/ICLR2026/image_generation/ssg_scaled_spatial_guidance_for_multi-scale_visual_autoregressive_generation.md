@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c876ab46f84839e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/ssg_scaled_spatial_guidance_for_multi-scale_visual_autoregressive_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/ssg_scaled_spatial_guidance_for_multi-scale_visual_autoregressive_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SSG: Scaled Spatial Guidance for Multi-Scale Visual Autoregressive Generation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.05534](https://arxiv.org/abs/2602.05534)  
 **Code**: [GitHub](https://github.com/Youngwoo-git/SSG)  
 **Area**: Visual Autoregressive Models / Image Generation / Inference-time Guidance  
-**Keywords**: VAR, next-scale prediction, information bottleneck, frequency domain guidance, training-free
+**Keywords**: VAR, next-scale prediction, information bottleneck, frequency domain guidance, training-free  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/ssg_scaled_spatial_guidance_for_multi-scale_visual_autoregressive_generation/](https://en.papernotes.org/ICLR2026/image_generation/ssg_scaled_spatial_guidance_for_multi-scale_visual_autoregressive_generation/)  
 
 ## TL;DR
 

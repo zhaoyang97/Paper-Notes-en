@@ -13,12 +13,16 @@ date: 2026-11-30
 content_hash: c7a94e8b31d8e62f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/human_understanding/fashionchameleon_towards_real-time_and_interactive_human-garment_video_customi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/human_understanding/fashionchameleon_towards_real-time_and_interactive_human-garment_video_customi/) for clean math rendering, diagrams, and cross-venue search.
+
 # FashionChameleon: Towards Real-Time and Interactive Human-Garment Video Customization
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.15824](https://arxiv.org/abs/2605.15824)  
 **Area**: Human Understanding  
-**Keywords**: Video Customization, Virtual Try-On, Autoregressive Video Generation, Interactive Generation, Model Distillation
+**Keywords**: Video Customization, Virtual Try-On, Autoregressive Video Generation, Interactive Generation, Model Distillation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/human_understanding/fashionchameleon_towards_real-time_and_interactive_human-garment_video_customi/](https://en.papernotes.org/NeurIPS2026/human_understanding/fashionchameleon_towards_real-time_and_interactive_human-garment_video_customi/)  
 
 ## TL;DR
 Addressing the high latency and lack of interactive garment control in conventional video customization, FashionChameleon introduces an in-context hybrid autoregressive framework featuring gradient-reweighted distribution matching distillation and training-free KV cache rescheduling, enabling 720p streaming video generation at 23.8 FPS on a single H200 GPU with seamless interactive garment switching.

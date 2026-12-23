@@ -13,13 +13,17 @@ date: 2026-12-18
 content_hash: cc7c9d4908ed9b9f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/multilingual_mt/multilinguality_in_hybrid_attention_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/multilingual_mt/multilinguality_in_hybrid_attention_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multilinguality in Hybrid Attention LLMs
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.35378](https://arxiv.org/abs/2609.35378)  
 **OpenReview**: [https://openreview.net/forum?id=xT5agIyCVG](https://openreview.net/forum?id=xT5agIyCVG)  
 **Area**: Multilingual & Translation  
-**Keywords**: Hybrid Attention, Multilingual LLMs, Cross-Lingual Alignment, SoftCKA, Layer-Placement Distillation
+**Keywords**: Hybrid Attention, Multilingual LLMs, Cross-Lingual Alignment, SoftCKA, Layer-Placement Distillation  
+**Web**: [https://en.papernotes.org/ICLR2027/multilingual_mt/multilinguality_in_hybrid_attention_llms/](https://en.papernotes.org/ICLR2027/multilingual_mt/multilinguality_in_hybrid_attention_llms/)  
 
 ## TL;DR
 This paper presents the first systematic study of how hybrid attention architectures interact with multilinguality, showing that cross-lingual representations undergo abrupt reorganization at the first full-attention layer and demonstrating via multilingual distillation that placing full attention in the first decoder layer speeds up learning by up to 2.5x.

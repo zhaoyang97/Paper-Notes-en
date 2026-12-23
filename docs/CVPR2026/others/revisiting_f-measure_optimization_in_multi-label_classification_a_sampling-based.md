@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 992c14d2dd4a9fef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/revisiting_f-measure_optimization_in_multi-label_classification_a_sampling-based/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/revisiting_f-measure_optimization_in_multi-label_classification_a_sampling-based/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting F-measure Optimization in Multi-Label Classification: A Sampling-based Approach
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Revisiting_F-measure_Optimization_in_Multi-Label_Classification_A_Sampling-based_Approach_CVPR_2026_paper.html)  
 **Code**: https://github.com/ZixunWang/MLC-F1-Sampling  
 **Area**: Multi-label Classification / F-measure Optimization  
-**Keywords**: Multi-label classification, F-measure optimization, Bayesian decision rules, Autoregressive sampling, FFT acceleration
+**Keywords**: Multi-label classification, F-measure optimization, Bayesian decision rules, Autoregressive sampling, FFT acceleration  
+**Web**: [https://en.papernotes.org/CVPR2026/others/revisiting_f-measure_optimization_in_multi-label_classification_a_sampling-based/](https://en.papernotes.org/CVPR2026/others/revisiting_f-measure_optimization_in_multi-label_classification_a_sampling-based/)  
 
 ## TL;DR
 Addressing optimal F-measure prediction in multi-label classification, this paper rewrites the $O(q^3)$ matrix multiplication in the Bayesian rule into a convolution using the Hankel structure, further reducing complexity to $O(q^2\log q)$ via FFT. It replaces the traditionally difficult-to-train $q$ multinomial estimators with a "train $q$ binary estimators + autoregressive sampling + Monte Carlo integration" strategy to alleviate sparsity issues, consistently outperforming standard practices from the past decade across six datasets.

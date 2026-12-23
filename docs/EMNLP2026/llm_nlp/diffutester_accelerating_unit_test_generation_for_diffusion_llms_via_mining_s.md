@@ -14,13 +14,17 @@ date: 2026-11-10
 content_hash: eb30f4bc6eabd753
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_nlp/diffutester_accelerating_unit_test_generation_for_diffusion_llms_via_mining_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_nlp/diffutester_accelerating_unit_test_generation_for_diffusion_llms_via_mining_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiffuTester: Accelerating Unit Test Generation for Diffusion LLMs via Mining Structural Pattern
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1046/)  
 **Code**: [https://github.com/THU-Agent/DiffuTester](https://github.com/THU-Agent/DiffuTester)  
 **Area**: LLM (Other)  
-**Keywords**: diffusion language models, unit test generation, structural pattern mining, abstract syntax tree, inference acceleration
+**Keywords**: diffusion language models, unit test generation, structural pattern mining, abstract syntax tree, inference acceleration  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_nlp/diffutester_accelerating_unit_test_generation_for_diffusion_llms_via_mining_s/](https://en.papernotes.org/EMNLP2026/llm_nlp/diffutester_accelerating_unit_test_generation_for_diffusion_llms_via_mining_s/)  
 
 ## TL;DR
 DiffuTester accelerates unit test generation in diffusion LLMs by 2x–3x without compromising test coverage, dynamically extracting shared syntactic skeletons across concurrent test cases via line-granularity AST merging while isolating literal values to protect test input diversity.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: f7774728995f43b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/gas_enhancing_reward-cost_balance_of_generative_model-assisted_offline_safe_rl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/gas_enhancing_reward-cost_balance_of_generative_model-assisted_offline_safe_rl/) for clean math rendering, diagrams, and cross-venue search.
+
 # GAS: Enhancing Reward-Cost Balance of Generative Model-assisted Offline Safe RL
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: f7774728995f43b7
 **Code**: To be confirmed  
 **Area**: Reinforcement Learning / Offline Safe RL  
 **Keywords**: Offline Safe RL, Generative Models, Trajectory Stitching, Objective Function, Expectile Regression, Reward-Cost Trade-off  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/gas_enhancing_reward-cost_balance_of_generative_model-assisted_offline_safe_rl/](https://en.papernotes.org/ICLR2026/reinforcement_learning/gas_enhancing_reward-cost_balance_of_generative_model-assisted_offline_safe_rl/)  
 
 ## TL;DR
 GAS enhances generative model-driven Offline Safe RL with trajectory stitching capabilities through objective functions, transition-level data augmentation/relabeling, and data reshaping. It automatically calibrates user-specified (potentially unreliable) reward-cost targets into the optimal reachable targets within the dataset that satisfy constraints, achieving higher safety under tight constraints and higher rewards under loose constraints.

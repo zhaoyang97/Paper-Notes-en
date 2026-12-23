@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fdb403ee3da4eda2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/non-stationary_bandit_convex_optimization_a_comprehensive_study/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/non-stationary_bandit_convex_optimization_a_comprehensive_study/) for clean math rendering, diagrams, and cross-venue search.
+
 # Non-Stationary Bandit Convex Optimization: A Comprehensive Study
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.02980](https://arxiv.org/abs/2506.02980)  
 **Code**: None  
 **Area**: Optimization
-**Keywords**: Bandit Convex Optimization, Non-Stationary Environments, Dynamic Regret, Adaptive Regret, Minimax Optimality
+**Keywords**: Bandit Convex Optimization, Non-Stationary Environments, Dynamic Regret, Adaptive Regret, Minimax Optimality  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/non-stationary_bandit_convex_optimization_a_comprehensive_study/](https://en.papernotes.org/NeurIPS2025/optimization/non-stationary_bandit_convex_optimization_a_comprehensive_study/)  
 
 ## TL;DR
 

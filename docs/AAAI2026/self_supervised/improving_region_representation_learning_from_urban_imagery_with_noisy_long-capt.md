@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 8dfbb36847ccf8e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/self_supervised/improving_region_representation_learning_from_urban_imagery_with_noisy_long-capt/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/self_supervised/improving_region_representation_learning_from_urban_imagery_with_noisy_long-capt/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Region Representation Learning from Urban Imagery with Noisy Long-Caption Supervision
 
 **Conference**: AAAI2026
 **arXiv**: [2511.07062](https://arxiv.org/abs/2511.07062)  
 **Code**: To be confirmed  
 **Area**: Self-Supervised Learning
-**Keywords**: urban computing, region representation, cross-modal pre-training, CLIP, noise suppression, self-distillation
+**Keywords**: urban computing, region representation, cross-modal pre-training, CLIP, noise suppression, self-distillation  
+**Web**: [https://en.papernotes.org/AAAI2026/self_supervised/improving_region_representation_learning_from_urban_imagery_with_noisy_long-capt/](https://en.papernotes.org/AAAI2026/self_supervised/improving_region_representation_learning_from_urban_imagery_with_noisy_long-capt/)  
 
 ## TL;DR
 This paper proposes UrbanLN, a framework that improves urban region representation learning from LLM-generated captions via a long-caption-aware positional encoding interpolation strategy and a dual-level (data and model) noise suppression mechanism.

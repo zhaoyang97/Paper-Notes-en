@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c762df84e3c9f423
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/segmentation/do_we_need_perfect_data_leveraging_noise_for_domain_generalized_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/segmentation/do_we_need_perfect_data_leveraging_noise_for_domain_generalized_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do We Need Perfect Data? Leveraging Noise for Domain Generalized Segmentation
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.22948](https://arxiv.org/abs/2511.22948)  
 **Code**: [Available](https://github.com/VisualScienceLab-KHU/FLEX-Seg)  
 **Area**: Segmentation
-**Keywords**: Domain generalized semantic segmentation, boundary misalignment, diffusion model synthetic data, adaptive prototypes, uncertainty weighting
+**Keywords**: Domain generalized semantic segmentation, boundary misalignment, diffusion model synthetic data, adaptive prototypes, uncertainty weighting  
+**Web**: [https://en.papernotes.org/AAAI2026/segmentation/do_we_need_perfect_data_leveraging_noise_for_domain_generalized_segmentation/](https://en.papernotes.org/AAAI2026/segmentation/do_we_need_perfect_data_leveraging_noise_for_domain_generalized_segmentation/)  
 
 ## TL;DR
 

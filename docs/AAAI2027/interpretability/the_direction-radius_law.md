@@ -12,6 +12,9 @@ tags:
 content_hash: 1d7b29d3495d3cc3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/interpretability/the_direction-radius_law/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/interpretability/the_direction-radius_law/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Direction-Radius Law
 
 **Conference**: AAAI 2027 (acceptance reported by the authors only)  
@@ -19,6 +22,7 @@ content_hash: 1d7b29d3495d3cc3
 **Code**: [https://github.com/NessimBenA/direction-radius-law](https://github.com/NessimBenA/direction-radius-law)  
 **Area**: Interpretability  
 **Keywords**: residual stream, activation geometry, direction–radius law, activation replacement  
+**Web**: [https://en.papernotes.org/AAAI2027/interpretability/the_direction-radius_law/](https://en.papernotes.org/AAAI2027/interpretability/the_direction-radius_law/)  
 
 ## TL;DR
 

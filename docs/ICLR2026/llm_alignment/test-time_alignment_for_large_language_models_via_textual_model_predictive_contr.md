@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c3ba8a63e3792e43
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/test-time_alignment_for_large_language_models_via_textual_model_predictive_contr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/test-time_alignment_for_large_language_models_via_textual_model_predictive_contr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Test-Time Alignment for Large Language Models via Textual Model Predictive Control
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: c3ba8a63e3792e43
 **Paper**: [Project Page](https://rl-bandits-lab.github.io/TMPC/)  
 **Code**: https://rl-bandits-lab.github.io/TMPC/ (Project Page)  
 **Area**: Alignment RLHF / LLM Test-Time Alignment  
-**Keywords**: Test-time Alignment, Model Predictive Control, Subgoal Planning, Trajectory Optimization, Inference-time Search
+**Keywords**: Test-time Alignment, Model Predictive Control, Subgoal Planning, Trajectory Optimization, Inference-time Search  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/test-time_alignment_for_large_language_models_via_textual_model_predictive_contr/](https://en.papernotes.org/ICLR2026/llm_alignment/test-time_alignment_for_large_language_models_via_textual_model_predictive_contr/)  
 
 ## TL;DR
 This paper reformulates the test-time preference alignment of LLMs as a trajectory optimization problem, utilizing Model Predictive Control (MPC) from control theory for "planning while moving." By employing **hindsight subgoal identification** to extract high-reward segments from generated rollouts as waypoints and performing **conditioned regeneration**, the method achieves rolling approximation of the optimum. It stably improves performance across machine translation, long-form response, and code generation tasks without modifying model parameters.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 80c04e6d6cd23c11
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/self_supervised/mosic_optimal-transport_motion_trajectory_for_dense_self-supervised_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/self_supervised/mosic_optimal-transport_motion_trajectory_for_dense_self-supervised_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoSiC: Optimal-Transport Motion Trajectory for Dense Self-Supervised Learning
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.08694](https://arxiv.org/abs/2506.08694)  
 **Code**: [github.com/SMSD75/MoSiC](https://github.com/SMSD75/MoSiC)  
 **Area**: Self-Supervised Learning / Video Representation Learning
-**Keywords**: Dense self-supervised learning, optimal transport, motion trajectories, spatiotemporal consistency, video segmentation
+**Keywords**: Dense self-supervised learning, optimal transport, motion trajectories, spatiotemporal consistency, video segmentation  
+**Web**: [https://en.papernotes.org/ICCV2025/self_supervised/mosic_optimal-transport_motion_trajectory_for_dense_self-supervised_learning/](https://en.papernotes.org/ICCV2025/self_supervised/mosic_optimal-transport_motion_trajectory_for_dense_self-supervised_learning/)  
 
 ## TL;DR
 

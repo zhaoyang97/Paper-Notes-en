@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0e64de3aa291f75a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/multilingual_unlearning_in_llms_transfer_dynamics_and_reversibility/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/multilingual_unlearning_in_llms_transfer_dynamics_and_reversibility/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multilingual Unlearning in LLMs: Transfer, Dynamics, and Reversibility
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.03291](https://arxiv.org/abs/2606.03291)  
 **Code**: https://github.com/MLCY1/multilingual-unlearning-in-llms  
 **Area**: Safety  
-**Keywords**: LLM Unlearning, Cross-lingual Transfer, Representation Space, Steering Vector, Reversible Unlearning
+**Keywords**: LLM Unlearning, Cross-lingual Transfer, Representation Space, Steering Vector, Reversible Unlearning  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/multilingual_unlearning_in_llms_transfer_dynamics_and_reversibility/](https://en.papernotes.org/ICML2026/llm_safety/multilingual_unlearning_in_llms_transfer_dynamics_and_reversibility/)  
 
 ## TL;DR
 This paper extends the TOFU unlearning benchmark to 5 languages to systematically study "cross-lingual unlearning transfer." It finds that unlearning strength varies with the kinship of language families/writing systems and primarily modifies late-stage language-specific decoding layers while leaving the shared semantic space in earlier layers nearly untouched. Consequently, an inference-time steering vector can recover 50% of forgotten knowledge on Qwen and 90% on Gemma, indicating that existing LLM unlearning is essentially "surface suppression" rather than true erasure.

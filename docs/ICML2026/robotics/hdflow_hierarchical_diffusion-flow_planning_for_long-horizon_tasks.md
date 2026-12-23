@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ef6d19ed9f013edd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/hdflow_hierarchical_diffusion-flow_planning_for_long-horizon_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/hdflow_hierarchical_diffusion-flow_planning_for_long-horizon_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # HDFlow: Hierarchical Diffusion-Flow Planning for Long-horizon Tasks
 
 **Conference**: ICML 2026 Spotlight  
 **arXiv**: [2605.04525](https://arxiv.org/abs/2605.04525)  
 **Code**: https://hdflow-page.github.io/ (Project Page)  
 **Area**: Robotics / Long-horizon Planning / Generative Planning  
-**Keywords**: Hierarchical Planning, Diffusion Models, Rectified Flow, Energy-based Models, Manifold Projection
+**Keywords**: Hierarchical Planning, Diffusion Models, Rectified Flow, Energy-based Models, Manifold Projection  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/hdflow_hierarchical_diffusion-flow_planning_for_long-horizon_tasks/](https://en.papernotes.org/ICML2026/robotics/hdflow_hierarchical_diffusion-flow_planning_for_long-horizon_tasks/)  
 
 ## TL;DR
 HDFlow employs diffusion models to generate sparse strategic sub-goals and rectified flows to generate dense trajectories, integrated with energy guidance and manifold projection. This forms a dual-layer "slow-fast" planner that improves success rates by 20–30% in long-horizon sparse-reward tasks such as furniture assembly.

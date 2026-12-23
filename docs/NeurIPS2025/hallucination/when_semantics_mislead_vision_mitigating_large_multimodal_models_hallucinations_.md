@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 15baf4b4bd553bd9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/hallucination/when_semantics_mislead_vision_mitigating_large_multimodal_models_hallucinations_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/hallucination/when_semantics_mislead_vision_mitigating_large_multimodal_models_hallucinations_/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Semantics Mislead Vision: Mitigating Large Multimodal Models Hallucinations
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.05551](https://arxiv.org/abs/2506.05551)  
 **Code**: [GitHub](https://github.com/shuyansy/MLLM-Semantic-Hallucination)  
 **Area**: Hallucination Detection
-**Keywords**: semantic hallucination, scene text recognition, large multimodal models, attention correction, training-free
+**Keywords**: semantic hallucination, scene text recognition, large multimodal models, attention correction, training-free  
+**Web**: [https://en.papernotes.org/NeurIPS2025/hallucination/when_semantics_mislead_vision_mitigating_large_multimodal_models_hallucinations_/](https://en.papernotes.org/NeurIPS2025/hallucination/when_semantics_mislead_vision_mitigating_large_multimodal_models_hallucinations_/)  
 
 ## TL;DR
 

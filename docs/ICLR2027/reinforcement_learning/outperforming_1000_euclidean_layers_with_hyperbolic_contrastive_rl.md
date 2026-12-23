@@ -13,6 +13,9 @@ date: 2026-12-19
 content_hash: a074387b9277fd8b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/reinforcement_learning/outperforming_1000_euclidean_layers_with_hyperbolic_contrastive_rl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/reinforcement_learning/outperforming_1000_euclidean_layers_with_hyperbolic_contrastive_rl/) for clean math rendering, diagrams, and cross-venue search.
+
 # Outperforming 1000 Euclidean Layers With Hyperbolic Contrastive RL
 
 **Conference**: ICLR 2027  
@@ -20,7 +23,8 @@ content_hash: a074387b9277fd8b
 **OpenReview**: [https://openreview.net/forum?id=ldn229Iy07](https://openreview.net/forum?id=ldn229Iy07)  
 **Code**: [https://github.com/Probabilistic-and-Interactive-ML/HypGCRL](https://github.com/Probabilistic-and-Interactive-ML/HypGCRL)  
 **Area**: Reinforcement Learning  
-**Keywords**: goal-conditioned reinforcement learning, contrastive RL, hyperbolic representation learning, maze navigation, trajectory stitching
+**Keywords**: goal-conditioned reinforcement learning, contrastive RL, hyperbolic representation learning, maze navigation, trajectory stitching  
+**Web**: [https://en.papernotes.org/ICLR2027/reinforcement_learning/outperforming_1000_euclidean_layers_with_hyperbolic_contrastive_rl/](https://en.papernotes.org/ICLR2027/reinforcement_learning/outperforming_1000_euclidean_layers_with_hyperbolic_contrastive_rl/)  
 
 ## TL;DR
 Hyperbolic CRL replaces the Euclidean distance in contrastive reinforcement learning critics with geodesic distance on a Lorentz hyperboloid, allowing depth-64 agents to outperform 1024-layer Euclidean networks on hard humanoid mazes while training over 12x faster with roughly 13x fewer parameters.

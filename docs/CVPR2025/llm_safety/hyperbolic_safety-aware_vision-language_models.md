@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7f9345c17932768c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_safety/hyperbolic_safety-aware_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_safety/hyperbolic_safety-aware_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hyperbolic Safety-Aware Vision-Language Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.12127](https://arxiv.org/abs/2503.12127)  
 **Code**: [https://github.com/aimagelab/HySAC](https://github.com/aimagelab/HySAC)  
 **Area**: Multimodal VLM  
-**Keywords**: Hyperbolic space, content safety, CLIP, entailment learning, NSFW detection
+**Keywords**: Hyperbolic space, content safety, CLIP, entailment learning, NSFW detection  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_safety/hyperbolic_safety-aware_vision-language_models/](https://en.papernotes.org/CVPR2025/llm_safety/hyperbolic_safety-aware_vision-language_models/)  
 
 ## TL;DR
 HySAC proposes constructing safety-aware vision-language models in hyperbolic space. By mapping safe and unsafe content to different regions of hyperbolic space via entailment cones (safe content near the origin, unsafe content far from the origin), the model is equipped with safe content classification and dynamic redirection capabilities, significantly outperforming existing unlearning methods in retrieval safety and NSFW detection.

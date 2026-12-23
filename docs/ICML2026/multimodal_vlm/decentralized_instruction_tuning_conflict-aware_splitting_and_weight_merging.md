@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 940a366949ee7c59
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/decentralized_instruction_tuning_conflict-aware_splitting_and_weight_merging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/decentralized_instruction_tuning_conflict-aware_splitting_and_weight_merging/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decentralized Instruction Tuning: Conflict-Aware Splitting and Weight Merging
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 940a366949ee7c59
 **Code**: https://github.com/naver-ai/merit  
 **Area**: Multimodal VLM / Model Merging / Distributed Training  
 **Keywords**: Instruction tuning, Weight merging, Gradient conflict, PCA splitting, Multimodal alignment  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/decentralized_instruction_tuning_conflict-aware_splitting_and_weight_merging/](https://en.papernotes.org/ICML2026/multimodal_vlm/decentralized_instruction_tuning_conflict-aware_splitting_and_weight_merging/)  
 
 ## TL;DR
 The authors develop a local quadratic theory for weight merging starting from "merge-ready flat basins": merging gain equals curvature-weighted checkpoint variance. Splitting along the principal directions of gradient conflict via PCA maximizes this gain. Based on this, the MERIT pipeline is proposed: PCA-based splitting by dataset conflict, independent fine-tuning with zero communication, and final one-shot token-weighted averaging. It improves the 8-benchmark average of Qwen2.5-VL-3B from 54.3 to 57.0 on 136 Vision-FLAN tasks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 59684d5842e4a462
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/look_and_tell_a_dataset_for_multimodal_grounding_across_egocentric_and_exocentri/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/look_and_tell_a_dataset_for_multimodal_grounding_across_egocentric_and_exocentri/) for clean math rendering, diagrams, and cross-venue search.
+
 # Look and Tell: A Dataset for Multimodal Grounding Across Egocentric and Exocentric Views
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.22672](https://arxiv.org/abs/2510.22672)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal grounding, egocentric/exocentric views, gaze tracking, referential communication, spatial intelligence
+**Keywords**: Multimodal grounding, egocentric/exocentric views, gaze tracking, referential communication, spatial intelligence  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/look_and_tell_a_dataset_for_multimodal_grounding_across_egocentric_and_exocentri/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/look_and_tell_a_dataset_for_multimodal_grounding_across_egocentric_and_exocentri/)  
 
 ## TL;DR
 

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: b5f377710731d959
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/transform_to_transfer_boosting_adversarial_attack_transferability_on_vision-lang/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/transform_to_transfer_boosting_adversarial_attack_transferability_on_vision-lang/) for clean math rendering, diagrams, and cross-venue search.
+
 # Transform to Transfer: Boosting Adversarial Attack Transferability on Vision-Language Pre-training Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Transform_to_Transfer_Boosting_Adversarial_Attack_Transferability_on_Vision-Language_Pre-training_CVPR_2026_paper.html)  
 **Area**: Safety  
-**Keywords**: VLP Adversarial Attack, Black-box Transfer, Learnable Transformation, Integrated Gradients, Cross-architecture Transfer
+**Keywords**: VLP Adversarial Attack, Black-box Transfer, Learnable Transformation, Integrated Gradients, Cross-architecture Transfer  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/transform_to_transfer_boosting_adversarial_attack_transferability_on_vision-lang/](https://en.papernotes.org/CVPR2026/llm_safety/transform_to_transfer_boosting_adversarial_attack_transferability_on_vision-lang/)  
 
 ## TL;DR
 To address the poor transferability of black-box adversarial examples on Vision-Language Pre-training (VLP) models, this paper proposes the Transform to Transfer Attack (TTA). It employs a set of **learnable block-level image transformations** to automatically select optimal transformation combinations to expand input diversity, combined with **Boosted Integrated Gradients (Boosted IG)** to sample gradients along multiple transformation paths. This approach effectively decouples the attack from source model overfitting, improving attack success rates by up to nearly 40 percentage points in cross-architecture (ALBEF ↔ CLIP) transfers.

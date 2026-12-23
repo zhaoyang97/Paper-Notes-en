@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: d94792f90f9a70d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/infllm-v2_dense-sparse_switchable_attention_for_seamless_short-to-long_adaptatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/infllm-v2_dense-sparse_switchable_attention_for_seamless_short-to-long_adaptatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # InfLLM-V2: Dense-Sparse Switchable Attention for Seamless Short-to-Long Adaptation
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: d94792f90f9a70d3
 **Code**: [https://github.com/OpenBMB/infllmv2_cuda_impl](https://github.com/OpenBMB/infllmv2_cuda_impl)  
 **Area**: Efficient LLM Inference / Trainable Sparse Attention / Long Context  
 **Keywords**: Trainable Sparse Attention, Long Context, Short-to-Long Adaptation, Block-Sparse Attention, GQA, FlashAttention, MiniCPM4.1  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/infllm-v2_dense-sparse_switchable_attention_for_seamless_short-to-long_adaptatio/](https://en.papernotes.org/ICLR2026/llm_efficiency/infllm-v2_dense-sparse_switchable_attention_for_seamless_short-to-long_adaptatio/)  
 
 ## TL;DR
 InfLLM-V2 utilizes a trainable sparse attention with "zero extra parameters and reused dense attention weights," allowing the model to switch seamlessly between dense and sparse modes based on sequence length. This aligns with the "short pre-training → long fine-tuning" paradigm and is implemented via hardware-friendly block selection, achieving 4× speedup over dense attention while retaining 98.1% / 99.7% of performance in long-context understanding and reasoning.

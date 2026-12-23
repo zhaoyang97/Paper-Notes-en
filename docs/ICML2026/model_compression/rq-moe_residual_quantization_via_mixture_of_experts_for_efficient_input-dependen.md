@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 19cfd791a49fe328
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/rq-moe_residual_quantization_via_mixture_of_experts_for_efficient_input-dependen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/rq-moe_residual_quantization_via_mixture_of_experts_for_efficient_input-dependen/) for clean math rendering, diagrams, and cross-venue search.
+
 # RQ-MoE: Residual Quantization via Mixture of Experts for Efficient Input-Dependent Vector Compression
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.14359](https://arxiv.org/abs/2605.14359)  
 **Code**: [KDEGroup/RQ-MoE](https://github.com/KDEGroup/RQ-MoE)  
 **Area**: Model Compression / Vector Quantization  
-**Keywords**: Residual Quantization, MoE, Input-Adaptive Codebook, Parallel Decoding, Normalized Residual Loss
+**Keywords**: Residual Quantization, MoE, Input-Adaptive Codebook, Parallel Decoding, Normalized Residual Loss  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/rq-moe_residual_quantization_via_mixture_of_experts_for_efficient_input-dependen/](https://en.papernotes.org/ICML2026/model_compression/rq-moe_residual_quantization_via_mixture_of_experts_for_efficient_input-dependen/)  
 
 ## TL;DR
 RQ-MoE introduces a "two-level MoE + dual-stream quantization" design, enabling the codebook in Residual Quantization (RQ) to be dynamically generated per input. By decoupling the instruction stream from the reconstruction stream, it achieves 6–14× decoding acceleration while matching or exceeding QINCo's MSE/Recall performance across four retrieval benchmarks.

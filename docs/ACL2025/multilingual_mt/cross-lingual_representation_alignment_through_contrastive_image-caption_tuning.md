@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 92c82a63bb663374
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/cross-lingual_representation_alignment_through_contrastive_image-caption_tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/cross-lingual_representation_alignment_through_contrastive_image-caption_tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-Lingual Representation Alignment Through Contrastive Image-Caption Tuning
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.13628](https://arxiv.org/abs/2505.13628)  
 **Code**: Yes (github.com/nkrasner/cl-clip-align)  
 **Area**: Multilingual Translation  
-**Keywords**: Cross-Lingual Alignment, Contrastive Learning, Image-Text, Low-Resource Languages, Multilingual Representations
+**Keywords**: Cross-Lingual Alignment, Contrastive Learning, Image-Text, Low-Resource Languages, Multilingual Representations  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/cross-lingual_representation_alignment_through_contrastive_image-caption_tuning/](https://en.papernotes.org/ACL2025/multilingual_mt/cross-lingual_representation_alignment_through_contrastive_image-caption_tuning/)  
 
 ## TL;DR
 

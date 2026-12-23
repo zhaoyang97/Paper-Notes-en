@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 53046bda78c26f54
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/evidence_for_limited_metacognition_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/evidence_for_limited_metacognition_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evidence for Limited Metacognition in LLMs
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 53046bda78c26f54
 **Code**: Publicly available (as stated in the paper source code publicly available on GitHub)  
 **Area**: Interpretability / LLM Self-awareness (metacognition / introspection)  
 **Keywords**: Metacognition, Introspection, Self-modeling, Confidence signals, Model self-awareness, AI Safety  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/evidence_for_limited_metacognition_in_llms/](https://en.papernotes.org/ICLR2026/interpretability/evidence_for_limited_metacognition_in_llms/)  
 
 ## TL;DR
 The authors borrow the "behavior-only, no self-report" metacognition measurement paradigm from ethology to design two experimental frameworks: the Delegate Game (testing "knowing whether one knows") and the Second Chance Game (testing "knowing what one will answer"). They demonstrate that frontier LLMs since 2024 possess **limited, context-dependent, and non-human-like** metacognitive abilities—they can perceive and utilize internal confidence signals, though these are used weakly and inconsistently.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cd148076c6c7d49e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/entropylong_effective_long-context_training_via_predictive_uncertainty/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/entropylong_effective_long-context_training_via_predictive_uncertainty/) for clean math rendering, diagrams, and cross-venue search.
+
 # EntropyLong: Effective Long-Context Training via Predictive Uncertainty
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=SFXX5Pjl5K](https://openreview.net/forum?id=SFXX5Pjl5K)  
 **Code**: To be confirmed (The paper states that the dataset will be open-sourced)  
 **Area**: LLM Efficiency  
-**Keywords**: Long-context training, predictive entropy, information gain, data construction, model-in-the-loop verification
+**Keywords**: Long-context training, predictive entropy, information gain, data construction, model-in-the-loop verification  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/entropylong_effective_long-context_training_via_predictive_uncertainty/](https://en.papernotes.org/ICLR2026/llm_efficiency/entropylong_effective_long-context_training_via_predictive_uncertainty/)  
 
 ## TL;DR
 EntropyLong utilizes the model's own predictive entropy to locate "information gaps," retrieves distant context, and **empirically tests whether it reduces entropy at those positions**. By retaining only dependencies that bring genuine information gain to concatenate 128K training samples, it constructs "verified" long-range dependencies, significantly outperforming heuristic data construction methods on RULER and LongBench-v2.

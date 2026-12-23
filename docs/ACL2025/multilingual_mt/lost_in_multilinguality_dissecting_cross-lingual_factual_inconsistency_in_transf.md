@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5a34cb76eabb22b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/lost_in_multilinguality_dissecting_cross-lingual_factual_inconsistency_in_transf/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/lost_in_multilinguality_dissecting_cross-lingual_factual_inconsistency_in_transf/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lost in Multilinguality: Dissecting Cross-lingual Factual Inconsistency in Transformer Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2504.04264](https://arxiv.org/abs/2504.04264)  
 **Code**: [https://github.com/boschresearch/KLAR-CLC](https://github.com/boschresearch/KLAR-CLC)  
 **Area**: Multilingual Translation  
-**Keywords**: cross-lingual consistency, mechanistic interpretability, language transition, factual knowledge, multilingual LM
+**Keywords**: cross-lingual consistency, mechanistic interpretability, language transition, factual knowledge, multilingual LM  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/lost_in_multilinguality_dissecting_cross-lingual_factual_inconsistency_in_transf/](https://en.papernotes.org/ACL2025/multilingual_mt/lost_in_multilinguality_dissecting_cross-lingual_factual_inconsistency_in_transf/)  
 
 ## TL;DR
 This work dissects the cross-lingual factual inconsistency in multilingual LLMs using mechanistic interpretability. It reveals that while models process knowledge in a language-agnostic concept space across most layers, inconsistencies arise from failures during the "language transition" process in the final few layers. A linear shortcut method is proposed to bypass these final layers, improving both consistency and accuracy.

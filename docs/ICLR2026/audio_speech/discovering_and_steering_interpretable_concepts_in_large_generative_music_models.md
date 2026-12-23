@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fb1ec166fe3fe635
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/discovering_and_steering_interpretable_concepts_in_large_generative_music_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/discovering_and_steering_interpretable_concepts_in_large_generative_music_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Discovering and Steering Interpretable Concepts in Large Generative Music Models
 
 **Conference**: ICLR2026  
 **arXiv**: [2505.18186](https://arxiv.org/abs/2505.18186)  
 **Code**: [musicdiscovery.media.mit.edu](https://musicdiscovery.media.mit.edu)  
 **Area**: Audio & Speech  
-**Keywords**: Sparse Autoencoder, Music Generation, interpretability, MusicGen, Feature Steering
+**Keywords**: Sparse Autoencoder, Music Generation, interpretability, MusicGen, Feature Steering  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/discovering_and_steering_interpretable_concepts_in_large_generative_music_models/](https://en.papernotes.org/ICLR2026/audio_speech/discovering_and_steering_interpretable_concepts_in_large_generative_music_models/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3ab0af378bf8ae49
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/treegrpo_tree-advantage_grpo_for_online_rl_post-training_of_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/treegrpo_tree-advantage_grpo_for_online_rl_post-training_of_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # TreeGRPO: Tree-Advantage GRPO for Online RL Post-Training of Diffusion Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3rZdp4TmUb](https://openreview.net/forum?id=3rZdp4TmUb)  
 **Code**: https://treegrpo.github.io (Project Page)  
 **Area**: Diffusion Models / RL Alignment  
-**Keywords**: GRPO, Diffusion RL Post-training, Tree Search, Credit Assignment, Sampling Efficiency
+**Keywords**: GRPO, Diffusion RL Post-training, Tree Search, Credit Assignment, Sampling Efficiency  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/treegrpo_tree-advantage_grpo_for_online_rl_post-training_of_diffusion_models/](https://en.papernotes.org/ICLR2026/image_generation/treegrpo_tree-advantage_grpo_for_online_rl_post-training_of_diffusion_models/)  
 
 ## TL;DR
 The denoising process of diffusion/flow models is reinterpreted as a search tree—starting from shared noise, branching only within scheduled SDE windows, and reusing public prefixes for ODE steps. By backpropagating leaf rewards along the tree to derive per-edge advantages for GRPO updates, this method achieves 2.4× faster training under the same sampling budget and consistently outperforms DanceGRPO/MixGRPO on the efficiency-reward Pareto frontier.

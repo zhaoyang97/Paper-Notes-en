@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2e380aff43b6087e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/benchmarking_ecg_fms_a_reality_check_across_clinical_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/benchmarking_ecg_fms_a_reality_check_across_clinical_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Benchmarking ECG FMs: A Reality Check Across Clinical Tasks
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 2e380aff43b6087e
 **Code**: [https://github.com/AI4HealthUOL/ecg-fm-benchmarking](https://github.com/AI4HealthUOL/ecg-fm-benchmarking)  
 **Area**: Time Series  
 **Keywords**: ECG, Foundation Models, Structured State Space Models, Electrocardiogram, Benchmarking  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/benchmarking_ecg_fms_a_reality_check_across_clinical_tasks/](https://en.papernotes.org/ICLR2026/time_series/benchmarking_ecg_fms_a_reality_check_across_clinical_tasks/)  
 
 ## TL;DR
 A comprehensive "reality check" benchmarking of eight ECG foundation models across 12 datasets and 26 clinical tasks reveals that ECG-CPC, a compact Structured State Space Model (SSM), outperforms large-scale Transformers in five out of seven task categories, proving that architectural design is more critical than model scale.

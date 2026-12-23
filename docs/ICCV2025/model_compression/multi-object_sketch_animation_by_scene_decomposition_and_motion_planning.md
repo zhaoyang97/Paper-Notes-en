@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 58f6244783169d04
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/model_compression/multi-object_sketch_animation_by_scene_decomposition_and_motion_planning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/model_compression/multi-object_sketch_animation_by_scene_decomposition_and_motion_planning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Object Sketch Animation by Scene Decomposition and Motion Planning
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.19351](https://arxiv.org/abs/2503.19351)  
 **Code**: None (planned open-source)  
 **Area**: Diffusion Models
-**Keywords**: Sketch Animation, Multi-Object Animation, LLM Motion Planning, Score Distillation Sampling, Compositional Generation
+**Keywords**: Sketch Animation, Multi-Object Animation, LLM Motion Planning, Score Distillation Sampling, Compositional Generation  
+**Web**: [https://en.papernotes.org/ICCV2025/model_compression/multi-object_sketch_animation_by_scene_decomposition_and_motion_planning/](https://en.papernotes.org/ICCV2025/model_compression/multi-object_sketch_animation_by_scene_decomposition_and_motion_planning/)  
 
 ## TL;DR
 

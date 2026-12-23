@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4bf91fd91440e1f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/in-context_linear_regression_demystified_training_dynamics_and_mechanistic_inter/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/in-context_linear_regression_demystified_training_dynamics_and_mechanistic_inter/) for clean math rendering, diagrams, and cross-venue search.
+
 # In-Context Linear Regression Demystified: Training Dynamics and Mechanistic Interpretability of Multi-Head Softmax Attention
 
 **Conference**: ICML 2025  
 **arXiv**: [2503.12734](https://arxiv.org/abs/2503.12734)  
 **Code**: None  
 **Area**: Optimization  
-**Keywords**: In-context learning, transformer, multi-head attention, training dynamics, mechanistic interpretability
+**Keywords**: In-context learning, transformer, multi-head attention, training dynamics, mechanistic interpretability  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/in-context_linear_regression_demystified_training_dynamics_and_mechanistic_inter/](https://en.papernotes.org/ICML2025/optimization/in-context_linear_regression_demystified_training_dynamics_and_mechanistic_inter/)  
 
 ## TL;DR
 This paper theoretically and empirically demonstrates that multi-head softmax attention, trained on linear regression ICL tasks, spontaneously develops elegant attention patterns (diagonal-homogeneous KQ and last-entry-only zero-sum OV). It proves that these structures enable the model to approximate a debiased gradient descent predictor, achieving near-Bayes-optimal performance.

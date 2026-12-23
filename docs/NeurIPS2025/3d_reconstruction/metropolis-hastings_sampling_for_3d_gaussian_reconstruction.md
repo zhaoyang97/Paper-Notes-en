@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 65a3b1aacd26b3ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/metropolis-hastings_sampling_for_3d_gaussian_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/metropolis-hastings_sampling_for_3d_gaussian_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Metropolis-Hastings Sampling for 3D Gaussian Reconstruction
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.12945](https://arxiv.org/abs/2506.12945)  
 **Code**: [Project Page](https://hjhyunjinkim.github.io/MH-3DGS)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Metropolis-Hastings, Adaptive Density Control, Novel View Synthesis, MCMC
+**Keywords**: 3D Gaussian Splatting, Metropolis-Hastings, Adaptive Density Control, Novel View Synthesis, MCMC  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_reconstruction/metropolis-hastings_sampling_for_3d_gaussian_reconstruction/](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/metropolis-hastings_sampling_for_3d_gaussian_reconstruction/)  
 
 ## TL;DR
 

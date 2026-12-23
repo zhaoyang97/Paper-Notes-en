@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dbcc55bdb61bbad8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/4d_langsplat_4d_language_gaussian_splatting_via_multimodal_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/4d_langsplat_4d_language_gaussian_splatting_via_multimodal_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # 4D LangSplat: 4D Language Gaussian Splatting via Multimodal Large Language Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.10437](https://arxiv.org/abs/2503.10437)  
 **Code**: [https://github.com/4d-langsplat/4d-langsplat](https://github.com/4d-langsplat/4d-langsplat)  
 **Area**: Multimodal VLM  
-**Keywords**: 4D Language Field, Gaussian Splatting, Multimodal Large Language Model, Open-Vocabulary Query, Dynamic Scene Understanding
+**Keywords**: 4D Language Field, Gaussian Splatting, Multimodal Large Language Model, Open-Vocabulary Query, Dynamic Scene Understanding  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/4d_langsplat_4d_language_gaussian_splatting_via_multimodal_large_language_models/](https://en.papernotes.org/CVPR2025/multimodal_vlm/4d_langsplat_4d_language_gaussian_splatting_via_multimodal_large_language_models/)  
 
 ## TL;DR
 This paper proposes 4D LangSplat, which constructs a 4D language field by leveraging multimodal large language models (MLLMs) to generate object-wise video captions. Combined with a status deformable network to model the temporally continuous evolution of semantics, it achieves the first time-sensitive and time-agnostic open-vocabulary queries in dynamic scenes.

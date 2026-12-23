@@ -14,6 +14,9 @@ date: 2026-10-30
 content_hash: 7e73891ba3d973ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/when_simulation_lies_a_sim-to-real_benchmark_and_domain-randomized_rl_recipe_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/when_simulation_lies_a_sim-to-real_benchmark_and_domain-randomized_rl_recipe_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Simulation Lies: A Sim-to-Real Benchmark and Domain-Randomized RL Recipe for Tool-Use Agents
 
 **Conference**: NeurIPS 2026  
@@ -21,7 +24,8 @@ content_hash: 7e73891ba3d973ff
 **OpenReview**: [https://openreview.net/forum?id=gsyvQACB3x](https://openreview.net/forum?id=gsyvQACB3x)  
 **Code**: [https://github.com/WillChow66/robustbench-tc-release.git](https://github.com/WillChow66/robustbench-tc-release.git)  
 **Area**: Robotics  
-**Keywords**: Sim-to-Real Transfer, Domain Randomization, Tool-Use Agents, Partially Observable Markov Decision Process, Reinforcement Learning
+**Keywords**: Sim-to-Real Transfer, Domain Randomization, Tool-Use Agents, Partially Observable Markov Decision Process, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/when_simulation_lies_a_sim-to-real_benchmark_and_domain-randomized_rl_recipe_for/](https://en.papernotes.org/NeurIPS2026/robotics/when_simulation_lies_a_sim-to-real_benchmark_and_domain-randomized_rl_recipe_for/)  
 
 ## TL;DR
 Formalizing the deployment brittleness of tool-use language agents as a partially observable Markov decision process (POMDP) sim-to-real gap, this work introduces RobustBench-TC with 22 production-grounded perturbation types, and demonstrates that domain-randomized reinforcement learning (ToolRL-DR) on static perturbations zero-shot transfers to close roughly 27% of unseen runtime transition failures.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d11eb4075cdc8b7f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/the_devil_is_in_attention_sharing_improving_complex_non-rigid_image_editing_fait/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/the_devil_is_in_attention_sharing_improving_complex_non-rigid_image_editing_fait/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Devil is in Attention Sharing: Improving Complex Non-rigid Image Editing Faithfulness via Attention Synergy
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: d11eb4075cdc8b7f
 **Code**: [Project Page](https://synps26.github.io/)  
 **Area**: Diffusion Models / Image Editing  
 **Keywords**: Non-rigid Image Editing, Attention Sharing, Positional Encoding, RoPE, Training-free Editing  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/the_devil_is_in_attention_sharing_improving_complex_non-rigid_image_editing_fait/](https://en.papernotes.org/CVPR2026/image_generation/the_devil_is_in_attention_sharing_improving_complex_non-rigid_image_editing_fait/)  
 
 ## TL;DR
 Addressing the "attention collapse" problem in training-free non-rigid image editing, this paper proposes SynPS: it first quantifies the editing degree per step via the ratio of image similarity to text similarity, and then **dynamically scales the relative distance of RoPE in attention sharing**. This adaptively balances "preserving source structure" and "following target semantics," achieving a new SOTA in MLLM scores on PIE-Bench and self-built benchmarks.

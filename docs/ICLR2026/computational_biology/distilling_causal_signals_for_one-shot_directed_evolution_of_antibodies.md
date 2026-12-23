@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8f1a713820a06e90
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/distilling_causal_signals_for_one-shot_directed_evolution_of_antibodies/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/distilling_causal_signals_for_one-shot_directed_evolution_of_antibodies/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distilling Causal Signals for One-Shot Directed Evolution of Antibodies
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=M7PDJTrqcS](https://openreview.net/forum?id=M7PDJTrqcS)  
 **Code**: https://github.com/prescient-design/AffinityEnhancer  
 **Area**: Computational Biology / Protein Design / Antibody Affinity Maturation  
-**Keywords**: Antibody affinity maturation, one-shot directed evolution, causal signal distillation, paired data matching, Graph Transformer
+**Keywords**: Antibody affinity maturation, one-shot directed evolution, causal signal distillation, paired data matching, Graph Transformer  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/distilling_causal_signals_for_one-shot_directed_evolution_of_antibodies/](https://en.papernotes.org/ICLR2026/computational_biology/distilling_causal_signals_for_one-shot_directed_evolution_of_antibodies/)  
 
 ## TL;DR
 AFFINITYENHANCER proposes antibody affinity maturation in an extreme "one-shot" setting: "given only a single lead antibody sequence, no antigen information, no fine-tuning, and no antigen-antibody complex structures." By constructing "same-antigen, low-affinity → high-affinity" neighbor pairs within cross-antigen datasets, a residual Graph Transformer learns a mapping in a frozen sequence-structure embedding space to "push low-affinity embeddings toward high-affinity ones." It theoretically proves that this paired supervision is dominated by causal changes, keeping spurious shifts within a small budget, thereby generalizing to completely unseen antibody seeds and concentrating mutations on the paratope interface rim, outperforming structure-conditioned Inverse Folding (AntiFold) and sequence inpainting (IgCraft) baselines.

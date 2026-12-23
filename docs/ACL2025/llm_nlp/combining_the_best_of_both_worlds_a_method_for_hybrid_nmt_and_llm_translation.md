@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 47a2f242eac94eef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/combining_the_best_of_both_worlds_a_method_for_hybrid_nmt_and_llm_translation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/combining_the_best_of_both_worlds_a_method_for_hybrid_nmt_and_llm_translation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Combining the Best of Both Worlds: A Method for Hybrid NMT and LLM Translation
 
 **Conference**: ACL2025  
 **arXiv**: [2505.13554](https://arxiv.org/abs/2505.13554)  
 **Code**: To be confirmed  
 **Area**: LLM/NLP  
-**Keywords**: Machine Translation, NMT-LLM Integration, Scheduling Policy, Binary Decision Maker, Translation Quality Estimation
+**Keywords**: Machine Translation, NMT-LLM Integration, Scheduling Policy, Binary Decision Maker, Translation Quality Estimation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/combining_the_best_of_both_worlds_a_method_for_hybrid_nmt_and_llm_translation/](https://en.papernotes.org/ACL2025/llm_nlp/combining_the_best_of_both_worlds_a_method_for_hybrid_nmt_and_llm_translation/)  
 
 ## TL;DR
 A hybrid NMT and LLM translation scheduling strategy (PPLT and JDM) based on source sentence features is proposed. It maintains optimal translation quality while reducing the LLM invocation rate to approximately 25-30%, significantly decreasing computational overhead.

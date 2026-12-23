@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 8be2e27f89781aef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_nlp/hybrid-dmkg_a_hybrid_reasoning_framework_over_dynamic_multimodal_knowledge_graph/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_nlp/hybrid-dmkg_a_hybrid_reasoning_framework_over_dynamic_multimodal_knowledge_graph/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hybrid-DMKG: A Hybrid Reasoning Framework over Dynamic Multimodal Knowledge Graphs for Multimodal Multihop QA with Knowledge Editing
 
 **Conference**: AAAI2026
@@ -23,7 +26,8 @@ content_hash: 8be2e27f89781aef
 **Authors**: Li Yuan, Qingfei Huang, Bingshan Zhu, Yi Cai, Qingbao Huang, Changmeng Zheng, Zikun Deng, Tao Wang (SCUT et al.)
 **Code**: [YuanLi95/Hybrid-DMKG](https://github.com/YuanLi95/Hybrid-DMKG)  
 **Area**: LLM (Other)  
-**Keywords**: Multimodal Knowledge Editing, Multihop QA, Dynamic Knowledge Graph, Cross-modal Retrieval, RAG, Hybrid Reasoning
+**Keywords**: Multimodal Knowledge Editing, Multihop QA, Dynamic Knowledge Graph, Cross-modal Retrieval, RAG, Hybrid Reasoning  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_nlp/hybrid-dmkg_a_hybrid_reasoning_framework_over_dynamic_multimodal_knowledge_graph/](https://en.papernotes.org/AAAI2026/llm_nlp/hybrid-dmkg_a_hybrid_reasoning_framework_over_dynamic_multimodal_knowledge_graph/)  
 
 ## TL;DR
 

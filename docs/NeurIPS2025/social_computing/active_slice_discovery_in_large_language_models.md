@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 903ec5116d573024
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/social_computing/active_slice_discovery_in_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/social_computing/active_slice_discovery_in_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Active Slice Discovery in Large Language Models
 
 **Conference**: NeurIPS 2025 (Workshop: Reliable ML from Unreliable Data)
 **arXiv**: [2511.20713](https://arxiv.org/abs/2511.20713)  
 **Code**: To be released (promised by the authors)  
 **Area**: Social Computing
-**Keywords**: slice discovery, active learning, LLM interpretability, toxicity classification, sparse autoencoder
+**Keywords**: slice discovery, active learning, LLM interpretability, toxicity classification, sparse autoencoder  
+**Web**: [https://en.papernotes.org/NeurIPS2025/social_computing/active_slice_discovery_in_large_language_models/](https://en.papernotes.org/NeurIPS2025/social_computing/active_slice_discovery_in_large_language_models/)  
 
 ## TL;DR
 

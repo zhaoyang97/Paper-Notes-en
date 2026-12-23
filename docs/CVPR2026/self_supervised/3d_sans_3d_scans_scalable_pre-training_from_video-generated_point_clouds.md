@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1798e011d0de318f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/3d_sans_3d_scans_scalable_pre-training_from_video-generated_point_clouds/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/3d_sans_3d_scans_scalable_pre-training_from_video-generated_point_clouds/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3D sans 3D Scans: Scalable Pre-training from Video-Generated Point Clouds
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.23042](https://arxiv.org/abs/2512.23042)  
 **Code**: [https://github.com/ryosuke-yamada/lam3c](https://github.com/ryosuke-yamada/lam3c)  
 **Area**: Self-Supervised Learning  
-**Keywords**: 3D Self-supervised Learning, Video-Generated Point Clouds, Sinkhorn-Knopp Clustering, Noise Regularization, Indoor Scene Understanding
+**Keywords**: 3D Self-supervised Learning, Video-Generated Point Clouds, Sinkhorn-Knopp Clustering, Noise Regularization, Indoor Scene Understanding  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/3d_sans_3d_scans_scalable_pre-training_from_video-generated_point_clouds/](https://en.papernotes.org/CVPR2026/self_supervised/3d_sans_3d_scans_scalable_pre-training_from_video-generated_point_clouds/)  
 
 ## TL;DR
 The LAM3C framework demonstrates for the first time that Video-Generated Point Clouds (VGPC) reconstructed from unlabeled web videos (e.g., real estate tours) can substitute for real 3D scans in 3D self-supervised pre-training. By employing Laplacian smoothing and noise consistency losses to stabilize representation learning on noisy point clouds, combined with the self-constructed RoomTours dataset (49K scenes), the method matches or surpasses approaches using real scans in indoor semantic and instance segmentation.

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: e77051883499bbcb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/distributional_machine_unlearning_via_selective_data_removal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/distributional_machine_unlearning_via_selective_data_removal/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distributional Machine Unlearning via Selective Data Removal
 
 **Conference**: ICLR 2026  
 **Code**: [https://github.com/ysfalh/unlearning-distribution](https://github.com/ysfalh/unlearning-distribution)  
 **Area**: Safety  
 **Keywords**: distributional unlearning, selective data removal, KL divergence, Pareto frontier, sample efficiency  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/distributional_machine_unlearning_via_selective_data_removal/](https://en.papernotes.org/ICLR2026/llm_safety/distributional_machine_unlearning_via_selective_data_removal/)  
 
 ## TL;DR
 This work formalizes "forgetting an unwanted sub-distribution" as an information-theoretic problem. It proves that removing a small set of high-impact samples furthest from the retained distribution yields a quadratic improvement in sample efficiency in low-divergence scenarios, reducing data deletion by 15–82% compared to "full deletion" in empirical tests.

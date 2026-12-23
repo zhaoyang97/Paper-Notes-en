@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b18947e32e84673a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/toward_diffusible_high-dimensional_latent_spaces_a_frequency_perspective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/toward_diffusible_high-dimensional_latent_spaces_a_frequency_perspective/) for clean math rendering, diagrams, and cross-venue search.
+
 # Toward Diffusible High-Dimensional Latent Spaces: A Frequency Perspective
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lai_Toward_Diffusible_High-Dimensional_Latent_Spaces_A_Frequency_Perspective_CVPR_2026_paper.html)  
 **Code**: Project Page https://bolinlai.github.io/projects/FreqWarm (Official repository not yet available)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Latent Diffusion, High-Dimensional Latent Spaces, Frequency Analysis, Autoencoders, Plug-and-Play Curriculum
+**Keywords**: Latent Diffusion, High-Dimensional Latent Spaces, Frequency Analysis, Autoencoders, Plug-and-Play Curriculum  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/toward_diffusible_high-dimensional_latent_spaces_a_frequency_perspective/](https://en.papernotes.org/CVPR2026/image_generation/toward_diffusible_high-dimensional_latent_spaces_a_frequency_perspective/)  
 
 ## TL;DR
 The authors use frequency perturbation experiments to dissect the high-dimensional trade-off in latent diffusion—where better reconstruction often leads to worse generation. The root cause is identified as the decoder's extreme reliance on high-frequency latent components, while the encoder tends to discard them. Based on this, FreqWarm is proposed: a curriculum that feeds low-pass filtered images to the diffusion model during early training for high-frequency "warm-up" before switching back to full-frequency fine-tuning. This approach reduces the gFID of several high-dimensional VAEs by 4–14 points without modifying any autoencoders.

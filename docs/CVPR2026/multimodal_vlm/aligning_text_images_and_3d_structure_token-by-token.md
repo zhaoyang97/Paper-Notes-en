@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f9d6f2bb12929196
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/aligning_text_images_and_3d_structure_token-by-token/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/aligning_text_images_and_3d_structure_token-by-token/) for clean math rendering, diagrams, and cross-venue search.
+
 # Aligning Text, Images and 3D Structure Token-by-Token
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sahoo_Aligning_Text_Images_and_3D_Structure_Token_by_Token_CVPR_2026_paper.html)  
 **Code**: https://glab-caltech.github.io/kyvo (Project page, code and data promised to be open-sourced)  
 **Area**: Multimodal VLM  
-**Keywords**: Structured 3D Modality, Autoregressive Multimodal LLM, 3D Tokenization, Single-image 3D Reconstruction, Unified Token Space
+**Keywords**: Structured 3D Modality, Autoregressive Multimodal LLM, 3D Tokenization, Single-image 3D Reconstruction, Unified Token Space  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/aligning_text_images_and_3d_structure_token-by-token/](https://en.papernotes.org/CVPR2026/multimodal_vlm/aligning_text_images_and_3d_structure_token-by-token/)  
 
 ## TL;DR
 This paper proposes Kyvo—a decoder-only autoregressive LLM (based on Llama-3.2-1B) that treats "structured 3D scenes" as a third modality within the same token space as text and images. Through a systematic "cookbook," it provides key recipes for 3D shape tokenization, coordinate encoding, and sequence design, enabling a single model to perform four types of 3D tasks: rendering, single-image 3D reconstruction/recognition, instruction editing, and QA.

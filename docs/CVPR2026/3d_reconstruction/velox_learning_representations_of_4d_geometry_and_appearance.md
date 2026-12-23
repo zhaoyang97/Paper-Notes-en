@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3b1ce9eeaa183787
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/velox_learning_representations_of_4d_geometry_and_appearance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/velox_learning_representations_of_4d_geometry_and_appearance/) for clean math rendering, diagrams, and cross-venue search.
+
 # Velox: Learning Representations of 4D Geometry and Appearance
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.04527](https://arxiv.org/abs/2605.04527)  
 **Code**: https://apple.github.io/ml-velox (Project Page)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 4D Representation Learning, Dynamic Point Clouds, Dynamic Tokens, Flow Matching, 3D Gaussians
+**Keywords**: 4D Representation Learning, Dynamic Point Clouds, Dynamic Tokens, Flow Matching, 3D Gaussians  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/velox_learning_representations_of_4d_geometry_and_appearance/](https://en.papernotes.org/CVPR2026/3d_reconstruction/velox_learning_representations_of_4d_geometry_and_appearance/)  
 
 ## TL;DR
 Velox utilizes a Perceiver encoder to compress unstructured spatiotemporal colored point clouds into a small set of "dynamic tokens" (>30× compression). These tokens are jointly supervised by two complementary decoders: a Flow Matching 4D surface decoder for geometry and a 3D Gaussian decoder for appearance. This creates a general latent representation that characterizes both 4D geometry and appearance without requiring temporal correspondences, which can be directly applied to video-to-4D generation, 3D tracking, and cloth simulation, achieving SOTA performance.

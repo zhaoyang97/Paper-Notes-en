@@ -14,12 +14,16 @@ date: 2026-05-08
 content_hash: cacf9663bd99e6b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/battling_against_tough_resister_strategy_planning_with_adversarial_game_for_non-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/battling_against_tough_resister_strategy_planning_with_adversarial_game_for_non-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Battling against Tough Resister: Strategy Planning with Adversarial Game for Non-collaborative Dialogues
 
 **Conference**: ACL 2025  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Non-collaborative dialogue, adversarial game, strategy planning, persuasive dialogue, negotiation
+**Keywords**: Non-collaborative dialogue, adversarial game, strategy planning, persuasive dialogue, negotiation  
+**Web**: [https://en.papernotes.org/ACL2025/others/battling_against_tough_resister_strategy_planning_with_adversarial_game_for_non-/](https://en.papernotes.org/ACL2025/others/battling_against_tough_resister_strategy_planning_with_adversarial_game_for_non-/)  
 
 ## TL;DR
 This paper proposes a strategy planning framework based on adversarial games to address strategy selection when facing a tough opponent in non-collaborative dialogues (e.g., persuasion, negotiation), generating more effective persuasive strategies by modeling the adversarial dynamics between both parties.

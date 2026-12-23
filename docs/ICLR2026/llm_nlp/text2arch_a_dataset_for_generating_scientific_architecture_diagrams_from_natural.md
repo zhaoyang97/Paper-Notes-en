@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ef728ac03181de85
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/text2arch_a_dataset_for_generating_scientific_architecture_diagrams_from_natural/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/text2arch_a_dataset_for_generating_scientific_architecture_diagrams_from_natural/) for clean math rendering, diagrams, and cross-venue search.
+
 # TEXT2ARCH: A Dataset for Generating Scientific Architecture Diagrams from Natural Language Descriptions
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dHWtOTiceO](https://openreview.net/forum?id=dHWtOTiceO)  
 **Code**: https://github.com/shivank21/text2arch (Including models and dataset)  
 **Area**: NLP Understanding / Code Generation / Multimodal  
-**Keywords**: Text-to-Diagram, Architecture Diagrams, DOT Code, Dataset Construction, Graph-level Evaluation Metrics
+**Keywords**: Text-to-Diagram, Architecture Diagrams, DOT Code, Dataset Construction, Graph-level Evaluation Metrics  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/text2arch_a_dataset_for_generating_scientific_architecture_diagrams_from_natural/](https://en.papernotes.org/ICLR2026/llm_nlp/text2arch_a_dataset_for_generating_scientific_architecture_diagrams_from_natural/)  
 
 ## TL;DR
 This paper proposes TEXT2ARCH—a large-scale dataset containing 75,000 "architecture image + clean text description + DOT code" triplets. It formalizes the under-explored task of "text description → scientific architecture diagram" as "text → intermediate DOT code → compilation into image." A series of 7B–8B small models are fine-tuned on this data, significantly outperforming DiagramAgent and matching GPT-4o's in-context learning performance.

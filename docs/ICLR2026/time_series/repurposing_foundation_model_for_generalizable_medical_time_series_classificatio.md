@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 519ccec07de7ce4d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/repurposing_foundation_model_for_generalizable_medical_time_series_classificatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/repurposing_foundation_model_for_generalizable_medical_time_series_classificatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Repurposing Foundation Model for Generalizable Medical Time Series Classification
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wNEzRYiyZM](https://openreview.net/forum?id=wNEzRYiyZM)  
 **Code**: https://github.com/DL4mHealth/FORMED  
 **Area**: Time Series / Medical Signals / Foundation Model Adaptation  
-**Keywords**: Medical Time Series, Foundation Model Repurposing, Channel Embedding, Label Query, Cross-dataset Generalization
+**Keywords**: Medical Time Series, Foundation Model Repurposing, Channel Embedding, Label Query, Cross-dataset Generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/repurposing_foundation_model_for_generalizable_medical_time_series_classificatio/](https://en.papernotes.org/ICLR2026/time_series/repurposing_foundation_model_for_generalizable_medical_time_series_classificatio/)  
 
 ## TL;DR
 FORMED freezes a forecasting foundation model (TimesFM) pre-trained on general time series to serve as a feature extractor, appending a novel classification head composed of "Channel Embedding + Label Query + Shared Decoding Attention." By jointly training on multiple MedTS datasets, medical domain knowledge is consolidated into the shared layers. This enables adaptation to new medical time series datasets with arbitrary channel counts, sequence lengths, and class numbers using only 0.1% of the parameters, achieving a maximum absolute F1 improvement of 35% on ADFTD.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2cb2a900683fe9ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/recon-ipsundrum_an_inspectable_recurrent_persistence_loop_agent_with_affect-coup/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/recon-ipsundrum_an_inspectable_recurrent_persistence_loop_agent_with_affect-coup/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReCoN-Ipsundrum: An Inspectable Recurrent Persistence Loop Agent with Affect-Coupled Cognition
 
 **Conference**: AAAI 2026
 **arXiv**: [2602.23232](https://arxiv.org/abs/2602.23232)  
 **Code**: [GitHub](https://github.com/xcellect/recips)  
 **Area**: Machine Consciousness / Cognitive Architecture / AI Safety & Ethics
-**Keywords**: machine consciousness, sentience loop, affect coupling, causal ablation, consciousness indicators
+**Keywords**: machine consciousness, sentience loop, affect coupling, causal ablation, consciousness indicators  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/recon-ipsundrum_an_inspectable_recurrent_persistence_loop_agent_with_affect-coup/](https://en.papernotes.org/AAAI2026/medical_imaging/recon-ipsundrum_an_inspectable_recurrent_persistence_loop_agent_with_affect-coup/)  
 
 ## TL;DR
 

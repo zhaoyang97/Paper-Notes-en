@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c12265ade60c7ca3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/graphbev_towards_robust_bev_feature_alignment_for_multi-modal_3d_object_detectio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/graphbev_towards_robust_bev_feature_alignment_for_multi-modal_3d_object_detectio/) for clean math rendering, diagrams, and cross-venue search.
+
 # GraphBEV: Towards Robust BEV Feature Alignment for Multi-Modal 3D Object Detection
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.11848](https://arxiv.org/abs/2403.11848)  
 **Code**: [https://github.com/adept-thu/GraphBEV](https://github.com/adept-thu/GraphBEV)  
 **Area**: Autonomous Driving  
-**Keywords**: 3D Object Detection, Multi-Modal Fusion, BEV Feature Alignment, LiDAR-Camera, Graph Matching
+**Keywords**: 3D Object Detection, Multi-Modal Fusion, BEV Feature Alignment, LiDAR-Camera, Graph Matching  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/graphbev_towards_robust_bev_feature_alignment_for_multi-modal_3d_object_detectio/](https://en.papernotes.org/ECCV2024/autonomous_driving/graphbev_towards_robust_bev_feature_alignment_for_multi-modal_3d_object_detectio/)  
 
 ## TL;DR
 To address the feature misalignment caused by calibration errors between LiDAR and cameras in multi-modal BEV fusion, this paper proposes the GraphBEV framework. It introduces two modules: LocalAlign (KD-Tree-based neighborhood depth graph matching) and GlobalAlign (global alignment via learnable offsets). GraphBEV achieves 70.1% mAP on nuScenes (outperforming BEVFusion by 1.6%) and outperforms BEVFusion by 8.3% in noisy misalignment scenarios.

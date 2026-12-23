@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: adb89dd800f3d2dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/improving_black-box_generative_attacks_via_generator_semantic_consistency/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/improving_black-box_generative_attacks_via_generator_semantic_consistency/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Black-Box Generative Attacks via Generator Semantic Consistency
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.18248](https://arxiv.org/abs/2506.18248)  
 **Code**: To be released  
 **Area**: Audio and Speech  
-**Keywords**: Generative Adversarial Attacks, Black-box Transferability, Mean Teacher, Semantic Consistency, Feature Distillation
+**Keywords**: Generative Adversarial Attacks, Black-box Transferability, Mean Teacher, Semantic Consistency, Feature Distillation  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/improving_black-box_generative_attacks_via_generator_semantic_consistency/](https://en.papernotes.org/ICLR2026/audio_speech/improving_black-box_generative_attacks_via_generator_semantic_consistency/)  
 
 ## TL;DR
 

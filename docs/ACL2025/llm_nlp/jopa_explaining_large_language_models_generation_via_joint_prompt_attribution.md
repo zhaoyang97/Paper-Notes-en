@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b6748bbf719c3e8a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/jopa_explaining_large_language_models_generation_via_joint_prompt_attribution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/jopa_explaining_large_language_models_generation_via_joint_prompt_attribution/) for clean math rendering, diagrams, and cross-venue search.
+
 # JoPA: Explaining Large Language Model's Generation via Joint Prompt Attribution
 
 **Conference**: ACL 2025  
 **arXiv**: [2405.20404](https://arxiv.org/abs/2405.20404)  
 **Code**: [https://github.com/yuruic/JoPA](https://github.com/yuruic/JoPA)  
 **Area**: LLM/NLP  
-**Keywords**: prompt attribution, interpretability, counterfactual, combinatorial optimization, generation explanation
+**Keywords**: prompt attribution, interpretability, counterfactual, combinatorial optimization, generation explanation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/jopa_explaining_large_language_models_generation_via_joint_prompt_attribution/](https://en.papernotes.org/ACL2025/llm_nlp/jopa_explaining_large_language_models_generation_via_joint_prompt_attribution/)  
 
 ## TL;DR
 This work proposes the JoPA (Joint Prompt Attribution) framework, which models prompt attribution for LLM generation tasks as a combinatorial optimization problem. It utilizes a probabilistic search algorithm to efficiently find combinations of input tokens that causally impact the output, thereby addressing the limitation of existing methods that ignore cooperative effects among tokens.

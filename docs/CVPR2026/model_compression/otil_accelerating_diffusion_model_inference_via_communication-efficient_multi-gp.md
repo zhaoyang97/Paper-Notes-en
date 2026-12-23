@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8169161cda28a71a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/otil_accelerating_diffusion_model_inference_via_communication-efficient_multi-gp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/otil_accelerating_diffusion_model_inference_via_communication-efficient_multi-gp/) for clean math rendering, diagrams, and cross-venue search.
+
 # Otil: Accelerating Diffusion Model Inference via Communication-Efficient Multi-GPU Parallelism
 
 **Conference**: CVPR 2026  
 **Thesis**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Otil_Accelerating_Diffusion_Model_Inference_via_Communication-Efficient_Multi-GPU_Parallelism_CVPR_2026_paper.html)  
 **Code**: https://github.com/uplaoli/OTIL-PROJECT  
 **Area**: Model Compression / Diffusion Model Inference Acceleration  
-**Keywords**: Multi-GPU Parallelism, Diffusion Models, Communication Optimization, Inference Acceleration, Plug-and-Play
+**Keywords**: Multi-GPU Parallelism, Diffusion Models, Communication Optimization, Inference Acceleration, Plug-and-Play  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/otil_accelerating_diffusion_model_inference_via_communication-efficient_multi-gp/](https://en.papernotes.org/CVPR2026/model_compression/otil_accelerating_diffusion_model_inference_via_communication-efficient_multi-gp/)  
 
 ## TL;DR
 Otil discovers that latent activations in adjacent steps of diffusion denoising change significantly only within a few spatial regions. Therefore, during multi-GPU parallel inference, it **transmits only a few sub-blocks with the largest changes**, while employing a dynamic round-robin mechanism to guarantee ultimate coverage of all regions. This reduces GPU-to-GPU communication overhead by up to 87.5%, achieving speedups of 1.8× (2 GPUs for SD1.5) to 2.6× (4 GPUs for SDXL) under PCIe interconnects, without requiring retraining and maintaining full compatibility with few-step samplers and LoRA.

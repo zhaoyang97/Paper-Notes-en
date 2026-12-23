@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e07899028e8c2f5e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/aim-cot_active_information-driven_multimodal_chain-of-thought_for_vision-languag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/aim-cot_active_information-driven_multimodal_chain-of-thought_for_vision-languag/) for clean math rendering, diagrams, and cross-venue search.
+
 # AIM-CoT: Active Information-driven Multimodal Chain-of-Thought for Vision-Language Reasoning
 
 **Conference**: ACL 2026  
 **arXiv**: [2509.25699](https://arxiv.org/abs/2509.25699)  
 **Code**: [GitHub](https://anonymous.4open.science/r/AIMCoT)  
 **Area**: Vision-Language Reasoning / Multimodal CoT  
-**Keywords**: Interleaved Multimodal Chain-of-Thought, Information Foraging Theory, Active Visual Probing, Dynamic Triggering, Visual Question Answering
+**Keywords**: Interleaved Multimodal Chain-of-Thought, Information Foraging Theory, Active Visual Probing, Dynamic Triggering, Visual Question Answering  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/aim-cot_active_information-driven_multimodal_chain-of-thought_for_vision-languag/](https://en.papernotes.org/ACL2026/llm_reasoning/aim-cot_active_information-driven_multimodal_chain-of-thought_for_vision-languag/)  
 
 ## TL;DR
 

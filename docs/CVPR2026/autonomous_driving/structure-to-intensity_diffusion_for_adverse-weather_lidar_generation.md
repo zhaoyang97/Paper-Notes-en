@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 884a0f31343ed117
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/structure-to-intensity_diffusion_for_adverse-weather_lidar_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/structure-to-intensity_diffusion_for_adverse-weather_lidar_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Structure-to-Intensity Diffusion for Adverse-Weather LiDAR Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ni_Structure-to-Intensity_Diffusion_for_Adverse-Weather_LiDAR_Generation_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Autonomous Driving / LiDAR Generation / Diffusion Models  
-**Keywords**: Adverse Weather, LiDAR Point Cloud Generation, Diffusion Models, Causal Decomposition, Data Augmentation
+**Keywords**: Adverse Weather, LiDAR Point Cloud Generation, Diffusion Models, Causal Decomposition, Data Augmentation  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/structure-to-intensity_diffusion_for_adverse-weather_lidar_generation/](https://en.papernotes.org/CVPR2026/autonomous_driving/structure-to-intensity_diffusion_for_adverse-weather_lidar_generation/)  
 
 ## TL;DR
 SiD explicitly decomposes the denoising process of adverse-weather LiDAR generation into two branches at each step: "reconstruct geometric structure first, then denoise reflectance intensity conditioned on the structure." Combined with the RPWS module that synthesizes degraded data using real sensor statistics, SiD significantly reduces multiple distribution metrics for fog, rain, and snow point cloud generation compared to previous SOTA models of similar scale.

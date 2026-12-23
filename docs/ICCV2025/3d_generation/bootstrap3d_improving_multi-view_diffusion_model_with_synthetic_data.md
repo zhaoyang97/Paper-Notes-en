@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 23007a00a935d5d6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_generation/bootstrap3d_improving_multi-view_diffusion_model_with_synthetic_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_generation/bootstrap3d_improving_multi-view_diffusion_model_with_synthetic_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bootstrap3D: Improving Multi-view Diffusion Model with Synthetic Data
 
 **Conference**: ICCV 2025
 **arXiv**: [2406.00093](https://arxiv.org/abs/2406.00093)  
 **Code**: [https://github.com/SunzeY/Bootstrap3D](https://github.com/SunzeY/Bootstrap3D)  
 **Area**: 3D Generation & Editing  
-**Keywords**: multi-view diffusion model, synthetic data, data augmentation, 3D generation, multimodal large language model
+**Keywords**: multi-view diffusion model, synthetic data, data augmentation, 3D generation, multimodal large language model  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_generation/bootstrap3d_improving_multi-view_diffusion_model_with_synthetic_data/](https://en.papernotes.org/ICCV2025/3d_generation/bootstrap3d_improving_multi-view_diffusion_model_with_synthetic_data/)  
 
 ## TL;DR
 This paper proposes Bootstrap3D, a framework that leverages video diffusion models to generate synthetic multi-view data, employs a fine-tuned MV-LLaVA for quality filtering and dense caption rewriting, and introduces a Training Timestep Reschedule (TTR) strategy for training multi-view diffusion models — substantially improving image quality and text alignment without sacrificing view consistency.

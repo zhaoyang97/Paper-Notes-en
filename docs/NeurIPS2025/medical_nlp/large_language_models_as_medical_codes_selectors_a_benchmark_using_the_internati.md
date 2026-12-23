@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ff2f6a5ae10385c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_nlp/large_language_models_as_medical_codes_selectors_a_benchmark_using_the_internati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_nlp/large_language_models_as_medical_codes_selectors_a_benchmark_using_the_internati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Large Language Models as Medical Codes Selectors: A Benchmark Using the International Classification of Primary Care
 
 **Conference**: NeurIPS 2025 (GenAI for Health Workshop)  
 **arXiv**: [2507.14681](https://arxiv.org/abs/2507.14681)  
 **Code**: Available  
 **Area**: Medical Imaging / Medical Coding  
-**Keywords**: Medical coding, ICPC-2, LLM benchmark, extreme multi-label classification, semantic retrieval
+**Keywords**: Medical coding, ICPC-2, LLM benchmark, extreme multi-label classification, semantic retrieval  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_nlp/large_language_models_as_medical_codes_selectors_a_benchmark_using_the_internati/](https://en.papernotes.org/NeurIPS2025/medical_nlp/large_language_models_as_medical_codes_selectors_a_benchmark_using_the_internati/)  
 
 ## TL;DR
 

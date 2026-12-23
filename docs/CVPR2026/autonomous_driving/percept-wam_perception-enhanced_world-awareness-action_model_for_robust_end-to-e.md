@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9b1eca4f10503abc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/percept-wam_perception-enhanced_world-awareness-action_model_for_robust_end-to-e/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/percept-wam_perception-enhanced_world-awareness-action_model_for_robust_end-to-e/) for clean math rendering, diagrams, and cross-venue search.
+
 # Percept-WAM: Perception-Enhanced World-Awareness-Action Model for Robust End-to-End Autonomous Driving
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 9b1eca4f10503abc
 **Code**: None  
 **Area**: Autonomous Driving / End-to-End Driving / Vision-Language-Action Models  
 **Keywords**: End-to-End Autonomous Driving, VLA, BEV Perception, Confidence Calibration, Trajectory Planning  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/percept-wam_perception-enhanced_world-awareness-action_model_for_robust_end-to-e/](https://en.papernotes.org/CVPR2026/autonomous_driving/percept-wam_perception-enhanced_world-awareness-action_model_for_robust_end-to-e/)  
 
 ## TL;DR
 Percept-WAM unifies 2D/3D perception tasks by encoding them into two classes of "world tokens" (World-PV and World-BEV) within a single VLM (InternVL2-8B), which are then paired with a set of World-Action tokens to directly output trajectories. This approach executes "perception-reasoning-planning" end-to-end inside a single backbone, achieving 51.7 mAP on COCO 2D detection, 58.9 mAP on nuScenes BEV 3D detection, and a closed-loop PDMS of 90.2 on NAVSIM, outperforming DiffusionDrive by 2.1 points.

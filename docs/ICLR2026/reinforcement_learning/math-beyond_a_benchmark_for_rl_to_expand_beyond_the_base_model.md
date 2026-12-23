@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 42c152c7d707e984
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/math-beyond_a_benchmark_for_rl_to_expand_beyond_the_base_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/math-beyond_a_benchmark_for_rl_to_expand_beyond_the_base_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # MATH-Beyond: A Benchmark for RL to Expand Beyond the Base Model
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 42c152c7d707e984
 **Code / Data**: [https://huggingface.co/datasets/brendel-group/MATH-Beyond](https://huggingface.co/datasets/brendel-group/MATH-Beyond)  
 **Area**: Reinforcement Learning / LLM Mathematical Reasoning / Evaluation Benchmark  
 **Keywords**: RL for Reasoning, Exploration, pass@k, Expansion Rate, Benchmark, Math Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/math-beyond_a_benchmark_for_rl_to_expand_beyond_the_base_model/](https://en.papernotes.org/ICLR2026/reinforcement_learning/math-beyond_a_benchmark_for_rl_to_expand_beyond_the_base_model/)  
 
 ## TL;DR
 The authors argue that popular mathematical reasoning benchmarks (MATH-500, AIME24) are already almost entirely solved by open-source base models under $pass@1024$. Consequently, RL fine-tuning merely "sharpens" existing solutions rather than "discovering" new capabilities. To address this, they constructed MATH-Beyond—a set of high school competition problems that $\le 8B$ open-source models consistently fail to solve even with $1024$ samples—shifting the evaluation focus from "improving $pass@k$" to "expanding the reasoning boundaries of base models."

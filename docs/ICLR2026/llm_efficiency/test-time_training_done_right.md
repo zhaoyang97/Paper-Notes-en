@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d64fa9c81fe140d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/test-time_training_done_right/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/test-time_training_done_right/) for clean math rendering, diagrams, and cross-venue search.
+
 # Test-Time Training Done Right
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Tb9qAxT3xv](https://openreview.net/forum?id=Tb9qAxT3xv)  
 **Code**: Open sourced (Project page: https://tianyuanzhang.com/projects/ttt-done-right/ )  
 **Area**: LLM Efficiency / Long-Context Modeling / Test-Time Training  
-**Keywords**: Test-Time Training, Large-Chunk Update, Fast Weights, Long Context, Linear Complexity
+**Keywords**: Test-Time Training, Large-Chunk Update, Fast Weights, Long Context, Linear Complexity  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/test-time_training_done_right/](https://en.papernotes.org/ICLR2026/llm_efficiency/test-time_training_done_right/)  
 
 ## TL;DR
 This paper points out that existing Test-Time Training (TTT) approaches fail on long sequences because they adhere to tiny online mini-batches (updating fast weights every 16~64 tokens), causing modern GPU utilization to remain below 5%. The authors take the opposite approach and propose **LaCT (Large-Chunk Test-Time Training)**, which expands the update granularity to massive chunks of 2K~1M tokens. Combined with window attention to compensate for intra-chunk locality, LaCT achieves 70% GPU utilization with just a few dozen lines of pure PyTorch code. It demonstrates scalability up to 14B parameters and 56K~1M token contexts across three modalities: new view synthesis, language modeling, and autoregressive video diffusion.

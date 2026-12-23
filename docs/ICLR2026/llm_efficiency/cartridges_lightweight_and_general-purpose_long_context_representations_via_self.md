@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 062bbea8e361944d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/cartridges_lightweight_and_general-purpose_long_context_representations_via_self/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/cartridges_lightweight_and_general-purpose_long_context_representations_via_self/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cartridges: Lightweight and General-Purpose Long Context Representations via Self-Study
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 062bbea8e361944d
 **Code**: To be confirmed  
 **Area**: Efficient LLM Inference / Long Context / KV Cache Compression  
 **Keywords**: KV Cache, Long Context, Context Distillation, prefix-tuning, Offline Training, Synthetic Data  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/cartridges_lightweight_and_general-purpose_long_context_representations_via_self/](https://en.papernotes.org/ICLR2026/llm_efficiency/cartridges_lightweight_and_general-purpose_long_context_representations_via_self/)  
 
 ## TL;DR
 Replace "online prefilling of long documents into KV cache" with "offline training of a small learnable KV cache (Cartridge) for each corpus." Use **Self-Study** (self-generated synthetic dialogues + context distillation) to replicate the general-purpose In-Context Learning (ICL) capabilities in the small cache, achieving a 38.6× reduction in memory and a 26.4× increase in throughput on average.

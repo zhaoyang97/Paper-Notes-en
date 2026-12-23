@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: b940f68def0af390
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/learnability-driven_submodular_optimization_for_active_roadside_3d_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/learnability-driven_submodular_optimization_for_active_roadside_3d_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learnability-Driven Submodular Optimization for Active Roadside 3D Detection
 
 **Conference**: CVPR2026  
 **arXiv**: [2601.01695](https://arxiv.org/abs/2601.01695)  
 **Code**: Unreleased  
 **Area**: Autonomous Driving  
-**Keywords**: Active Learning, Roadside Perception, Monocular 3D Detection, BEV, Submodular Optimization, Learnability, Data Selection
+**Keywords**: Active Learning, Roadside Perception, Monocular 3D Detection, BEV, Submodular Optimization, Learnability, Data Selection  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/learnability-driven_submodular_optimization_for_active_roadside_3d_detection/](https://en.papernotes.org/CVPR2026/autonomous_driving/learnability-driven_submodular_optimization_for_active_roadside_3d_detection/)  
 
 ## TL;DR
 

@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 97a41b0d4599fd32
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/learning_to_summarize_by_learning_to_quiz_adversarial_agentic_collaboration_for_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/learning_to_summarize_by_learning_to_quiz_adversarial_agentic_collaboration_for_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Summarize by Learning to Quiz: Adversarial Agentic Collaboration for Long Document Summarization
 
 **Conference**: ICLR 2026  
@@ -21,6 +24,7 @@ content_hash: 97a41b0d4599fd32
 **Code**: [https://github.com/weixuan-wang123/SummQ](https://github.com/weixuan-wang123/SummQ)  
 **Area**: LLM Agent  
 **Keywords**: Long Document Summarization, Multi-agent, Adversarial Collaboration, LLM-as-a-Judge, Quiz Verification  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/learning_to_summarize_by_learning_to_quiz_adversarial_agentic_collaboration_for_/](https://en.papernotes.org/ICLR2026/llm_agent/learning_to_summarize_by_learning_to_quiz_adversarial_agentic_collaboration_for_/)  
 
 ## TL;DR
 SUMMQ structures "summarization" and "quizzing" as a pair of adversarial multi-agent tasks: the summarizer is responsible for full-text coverage, while the quizzer interrogates whether the summary omits information or exhibits distortion. An additional "examinee" agent validates if the summary can answer the quiz, utilizing multi-round feedback to refine the summary for improved completeness and factual consistency in long documents.

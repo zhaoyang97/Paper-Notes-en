@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: bed8bb168667776c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/robust_3d_object_detection_using_probabilistic_point_clouds_from_single-photon_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/robust_3d_object_detection_using_probabilistic_point_clouds_from_single-photon_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust 3D Object Detection using Probabilistic Point Clouds from Single-Photon LiDARs
 
 **Conference**: ICCV2025  
 **arXiv**: [2508.00169](https://arxiv.org/abs/2508.00169)  
 **Code**: [Project Page](https://bhavyagoyal.github.io/ppc)  
 **Area**: Autonomous Driving  
-**Keywords**: Probabilistic Point Cloud, Single-Photon LiDAR, 3D Object Detection, SPAD, Sensor Uncertainty Propagation, Noise Robustness
+**Keywords**: Probabilistic Point Cloud, Single-Photon LiDAR, 3D Object Detection, SPAD, Sensor Uncertainty Propagation, Noise Robustness  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/robust_3d_object_detection_using_probabilistic_point_clouds_from_single-photon_l/](https://en.papernotes.org/ICCV2025/autonomous_driving/robust_3d_object_detection_using_probabilistic_point_clouds_from_single-photon_l/)  
 
 ## TL;DR
 This paper proposes the Probabilistic Point Cloud (PPC) representation, which attaches measurement confidence derived from raw single-photon LiDAR timing histograms as a probability attribute to each 3D point. Combined with a lightweight NPD filter and FPPS sampling strategy, PPC enables robust 3D object detection under low signal-to-background ratio (SBR) conditions, substantially outperforming point cloud denoising baselines on SUN RGB-D and KITTI with negligible computational overhead.

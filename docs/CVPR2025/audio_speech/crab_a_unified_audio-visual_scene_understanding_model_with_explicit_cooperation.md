@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3c17f6b6ca41256f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/audio_speech/crab_a_unified_audio-visual_scene_understanding_model_with_explicit_cooperation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/audio_speech/crab_a_unified_audio-visual_scene_understanding_model_with_explicit_cooperation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Crab: A Unified Audio-Visual Scene Understanding Model with Explicit Cooperation
 
 **Conference**: CVPR 2025  
@@ -22,7 +25,8 @@ content_hash: 3c17f6b6ca41256f
 **Code**: [GeWu-Lab/Crab](https://github.com/GeWu-Lab/Crab)  
 **Institution**: Renmin University of China / Tsinghua University / Tencent PCG
 **Area**: Audio-visual understanding / Multimodal learning  
-**Keywords**: audio-visual understanding, unified model, interaction-aware LoRA, instruction tuning, multi-task learning
+**Keywords**: audio-visual understanding, unified model, interaction-aware LoRA, instruction tuning, multi-task learning  
+**Web**: [https://en.papernotes.org/CVPR2025/audio_speech/crab_a_unified_audio-visual_scene_understanding_model_with_explicit_cooperation/](https://en.papernotes.org/CVPR2025/audio_speech/crab_a_unified_audio-visual_scene_understanding_model_with_explicit_cooperation/)  
 
 ## TL;DR
 This paper proposes Crab, a unified audio-visual scene understanding model. By constructing the AV-UIE dataset (200K samples) with explicit reasoning processes, it clarifies the collaborative relationships across tasks. Combined with interaction-aware LoRA (multi-head LoRA) designed to learn different audio-visual interaction patterns, Crab outperforms specialized models across multiple tasks.

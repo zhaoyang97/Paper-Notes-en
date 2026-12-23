@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 4139039438d80011
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/fsnet_feasibility-seeking_neural_network_for_constrained_optimization_with_guara/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/fsnet_feasibility-seeking_neural_network_for_constrained_optimization_with_guara/) for clean math rendering, diagrams, and cross-venue search.
+
 # FSNet: Feasibility-Seeking Neural Network for Constrained Optimization with Guarantees
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.00362](https://arxiv.org/abs/2506.00362)  
 **Code**: [GitHub](https://github.com/MOSSLab-MIT/FSNet)  
 **Area**: Other
-**Keywords**: constrained optimization, feasibility seeking, neural network surrogate, end-to-end training, convergence guarantees
+**Keywords**: constrained optimization, feasibility seeking, neural network surrogate, end-to-end training, convergence guarantees  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/fsnet_feasibility-seeking_neural_network_for_constrained_optimization_with_guara/](https://en.papernotes.org/NeurIPS2025/others/fsnet_feasibility-seeking_neural_network_for_constrained_optimization_with_guara/)  
 
 ## TL;DR
 

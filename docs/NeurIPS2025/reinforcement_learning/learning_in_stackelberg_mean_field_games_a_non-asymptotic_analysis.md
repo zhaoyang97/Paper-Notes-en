@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 58829b5dfc33b4cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/learning_in_stackelberg_mean_field_games_a_non-asymptotic_analysis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/learning_in_stackelberg_mean_field_games_a_non-asymptotic_analysis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning in Stackelberg Mean Field Games: A Non-Asymptotic Analysis
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.15392](https://arxiv.org/abs/2509.15392)  
 **Code**: Available (provided in supplementary material)  
 **Area**: Reinforcement Learning
-**Keywords**: Stackelberg games, mean field games, Actor-Critic, non-asymptotic convergence, bilevel optimization
+**Keywords**: Stackelberg games, mean field games, Actor-Critic, non-asymptotic convergence, bilevel optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/learning_in_stackelberg_mean_field_games_a_non-asymptotic_analysis/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/learning_in_stackelberg_mean_field_games_a_non-asymptotic_analysis/)  
 
 ## TL;DR
 

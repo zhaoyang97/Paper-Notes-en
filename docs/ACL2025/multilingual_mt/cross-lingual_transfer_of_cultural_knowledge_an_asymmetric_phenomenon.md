@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8669ca85375ebf54
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/cross-lingual_transfer_of_cultural_knowledge_an_asymmetric_phenomenon/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/cross-lingual_transfer_of_cultural_knowledge_an_asymmetric_phenomenon/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-Lingual Transfer of Cultural Knowledge: An Asymmetric Phenomenon
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.01675](https://arxiv.org/abs/2506.01675)  
 **Code**: [GitHub](https://github.com/luciusssss/cross-lingual-culture)  
 **Area**: Multilingual Translation  
-**Keywords**: Cross-lingual transfer, cultural knowledge, low-resource languages, language adaptation, frequency hypothesis
+**Keywords**: Cross-lingual transfer, cultural knowledge, low-resource languages, language adaptation, frequency hypothesis  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/cross-lingual_transfer_of_cultural_knowledge_an_asymmetric_phenomenon/](https://en.papernotes.org/ACL2025/multilingual_mt/cross-lingual_transfer_of_cultural_knowledge_an_asymmetric_phenomenon/)  
 
 ## TL;DR
 

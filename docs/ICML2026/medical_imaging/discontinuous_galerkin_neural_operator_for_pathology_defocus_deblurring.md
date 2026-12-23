@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7fb537c93e222362
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/medical_imaging/discontinuous_galerkin_neural_operator_for_pathology_defocus_deblurring/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/medical_imaging/discontinuous_galerkin_neural_operator_for_pathology_defocus_deblurring/) for clean math rendering, diagrams, and cross-venue search.
+
 # DGNO: Discontinuous Galerkin Neural Operator for Pathology Defocus Deblurring
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.23282](https://arxiv.org/abs/2605.23282)  
 **Code**: https://github.com/DeepMed-Lab-ECNU/Single-Image-Deblur  
 **Area**: Medical Image / Neural Operator / Image Restoration  
-**Keywords**: Pathological Image Deblurring, Neural Operator, Discontinuous Galerkin, Element-wise Local Operator, Interface Flux
+**Keywords**: Pathological Image Deblurring, Neural Operator, Discontinuous Galerkin, Element-wise Local Operator, Interface Flux  
+**Web**: [https://en.papernotes.org/ICML2026/medical_imaging/discontinuous_galerkin_neural_operator_for_pathology_defocus_deblurring/](https://en.papernotes.org/ICML2026/medical_imaging/discontinuous_galerkin_neural_operator_for_pathology_defocus_deblurring/)  
 
 ## TL;DR
 DGNO reformulates defocus deblurring of pathological microscopy images as an inverse problem of "spatially varying integral operators." Using a Discontinuous Galerkin (DG) style, it decomposes the global kernel into element-local integral operators and interface numerical fluxes. This preserves the physical interpretability of neural operators while effectively handling the inherently local discontinuous blur in pathological images, surpassing SOTAs such as NAFNet, Restormer, and MambaIRv2 on datasets like BBBC006w1.

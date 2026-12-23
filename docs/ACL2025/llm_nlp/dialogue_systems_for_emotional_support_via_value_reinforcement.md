@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6bb7cc4a0f5faddd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/dialogue_systems_for_emotional_support_via_value_reinforcement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/dialogue_systems_for_emotional_support_via_value_reinforcement/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dialogue Systems for Emotional Support via Value Reinforcement
 
 **Conference**: ACL 2025  
 **arXiv**: [2501.17182](https://arxiv.org/abs/2501.17182)  
 **Code**: [GitHub](https://github.com/holi-lab/ES-Value)  
 **Area**: LLM (Other)  
-**Keywords**: emotional support, value reinforcement, dialogue system, DPO, seeker simulator
+**Keywords**: emotional support, value reinforcement, dialogue system, DPO, seeker simulator  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/dialogue_systems_for_emotional_support_via_value_reinforcement/](https://en.papernotes.org/ACL2025/llm_nlp/dialogue_systems_for_emotional_support_via_value_reinforcement/)  
 
 ## TL;DR
 

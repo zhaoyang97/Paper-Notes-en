@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f106dc47fa7dfe72
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/evaluation_of_vision-llms_in_surveillance_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/evaluation_of_vision-llms_in_surveillance_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluation of Vision-LLMs in Surveillance Video
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.23190](https://arxiv.org/abs/2510.23190)  
 **Code**: [GitHub](https://github.com/pascalbenschopTU/VLLM_AnomalyRecognition)  
 **Area**: 3D Vision
-**Keywords**: Vision-LLM, Zero-shot Anomaly Detection, Surveillance Video, Privacy Protection, Natural Language Inference
+**Keywords**: Vision-LLM, Zero-shot Anomaly Detection, Surveillance Video, Privacy Protection, Natural Language Inference  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/evaluation_of_vision-llms_in_surveillance_video/](https://en.papernotes.org/NeurIPS2025/llm_safety/evaluation_of_vision-llms_in_surveillance_video/)  
 
 ## TL;DR
 

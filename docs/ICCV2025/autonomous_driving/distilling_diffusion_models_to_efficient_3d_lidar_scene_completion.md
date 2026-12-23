@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aec2fb34d7435451
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/distilling_diffusion_models_to_efficient_3d_lidar_scene_completion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/distilling_diffusion_models_to_efficient_3d_lidar_scene_completion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distilling Diffusion Models to Efficient 3D LiDAR Scene Completion
 
 **Conference**: ICCV 2025 (Oral)  
 **arXiv**: [2412.03515](https://arxiv.org/abs/2412.03515)  
 **Code**: [https://github.com/happyw1nd/ScoreLiDAR](https://github.com/happyw1nd/ScoreLiDAR)  
 **Area**: Autonomous Driving / 3D Vision  
-**Keywords**: LiDAR scene completion, diffusion model distillation, structural loss, point cloud reconstruction, autonomous driving perception
+**Keywords**: LiDAR scene completion, diffusion model distillation, structural loss, point cloud reconstruction, autonomous driving perception  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/distilling_diffusion_models_to_efficient_3d_lidar_scene_completion/](https://en.papernotes.org/ICCV2025/autonomous_driving/distilling_diffusion_models_to_efficient_3d_lidar_scene_completion/)  
 
 ## TL;DR
 

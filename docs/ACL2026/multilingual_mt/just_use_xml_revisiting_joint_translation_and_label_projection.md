@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 574b3c80a975928b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/just_use_xml_revisiting_joint_translation_and_label_projection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/just_use_xml_revisiting_joint_translation_and_label_projection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Just Use XML: Revisiting Joint Translation and Label Projection
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2603.12021](https://arxiv.org/abs/2603.12021)  
 **Code**: [https://github.com/thennal10/LabelPigeon](https://github.com/thennal10/LabelPigeon)  
 **Area**: Multilingual Translation / Cross-lingual Transfer  
-**Keywords**: Label Projection, XML tagging, Joint Translation, Cross-lingual Transfer, NER
+**Keywords**: Label Projection, XML tagging, Joint Translation, Cross-lingual Transfer, NER  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/just_use_xml_revisiting_joint_translation_and_label_projection/](https://en.papernotes.org/ACL2026/multilingual_mt/just_use_xml_revisiting_joint_translation_and_label_projection/)  
 
 ## TL;DR
 

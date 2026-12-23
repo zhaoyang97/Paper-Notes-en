@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 130d23eb3e23546b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/causal_inference/doubly_protected_estimation_for_survival_outcomes_utilizing_external_controls_fo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/causal_inference/doubly_protected_estimation_for_survival_outcomes_utilizing_external_controls_fo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Doubly Protected Estimation for Survival Outcomes Utilizing External Controls for Randomized Clinical Trials
 
 **Conference**: ICML 2025  
 **arXiv**: [2410.18409](https://arxiv.org/abs/2410.18409)  
 **Code**: To be released (the paper mentions open-sourcing after acceptance)  
 **Area**: Biostatistics / Clinical Trials  
-**Keywords**: External controls, survival analysis, doubly robust estimation, restricted mean survival time, selective borrowing
+**Keywords**: External controls, survival analysis, doubly robust estimation, restricted mean survival time, selective borrowing  
+**Web**: [https://en.papernotes.org/ICML2025/causal_inference/doubly_protected_estimation_for_survival_outcomes_utilizing_external_controls_fo/](https://en.papernotes.org/ICML2025/causal_inference/doubly_protected_estimation_for_survival_outcomes_utilizing_external_controls_fo/)  
 
 ## TL;DR
 

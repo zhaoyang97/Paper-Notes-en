@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 1e3376a6469003e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/pku-saferlhf_towards_multi-level_safety_alignment_for_llms_with_human_preference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/pku-saferlhf_towards_multi-level_safety_alignment_for_llms_with_human_preference/) for clean math rendering, diagrams, and cross-venue search.
+
 # PKU-SafeRLHF: Towards Multi-Level Safety Alignment for LLMs with Human Preference
 
 ## Basic Information
@@ -25,6 +28,7 @@ content_hash: 1e3376a6469003e5
 **Institution**: Peking University / HKUST / Infinigence-AI  
 **Area**: LLM Safety Alignment / RLHF  
 **Keywords**: safety alignment, RLHF, preference data, harm categories, severity levels, moderation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/pku-saferlhf_towards_multi-level_safety_alignment_for_llms_with_human_preference/](https://en.papernotes.org/ACL2025/llm_alignment/pku-saferlhf_towards_multi-level_safety_alignment_for_llms_with_human_preference/)  
 
 ## TL;DR
 

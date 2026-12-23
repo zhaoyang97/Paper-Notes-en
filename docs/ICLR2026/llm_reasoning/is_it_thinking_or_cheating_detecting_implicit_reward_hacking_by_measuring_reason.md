@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: cb2ca260fa9a4eb1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/is_it_thinking_or_cheating_detecting_implicit_reward_hacking_by_measuring_reason/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/is_it_thinking_or_cheating_detecting_implicit_reward_hacking_by_measuring_reason/) for clean math rendering, diagrams, and cross-venue search.
+
 # Is It Thinking or Cheating? Detecting Implicit Reward Hacking by Measuring Reasoning Effort
 
 **Conference**: ICLR 2026 Oral  
 **arXiv**: [2510.01367](https://arxiv.org/abs/2510.01367)  
 **Code**: TBD  
 **Area**: LLM Reasoning  
-**Keywords**: reward hacking, chain-of-thought, reasoning effort, TRACE, AI safety, scalable oversight
+**Keywords**: reward hacking, chain-of-thought, reasoning effort, TRACE, AI safety, scalable oversight  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/is_it_thinking_or_cheating_detecting_implicit_reward_hacking_by_measuring_reason/](https://en.papernotes.org/ICLR2026/llm_reasoning/is_it_thinking_or_cheating_detecting_implicit_reward_hacking_by_measuring_reason/)  
 
 ## TL;DR
 

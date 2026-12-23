@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 968e1dfb62551fd0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_pretraining/linking_modality_isolation_in_heterogeneous_collaborative_perception/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_pretraining/linking_modality_isolation_in_heterogeneous_collaborative_perception/) for clean math rendering, diagrams, and cross-venue search.
+
 # Linking Modality Isolation in Heterogeneous Collaborative Perception
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.00609](https://arxiv.org/abs/2603.00609)  
 **Code**: [cxliu0314/CodeAlign](https://github.com/cxliu0314/CodeAlign)  
 **Area**: LLM Pre-training  
-**Keywords**: Collaborative Perception, Heterogeneous Alignment, Modality Isolation, Codebook, Cross-modality Translation
+**Keywords**: Collaborative Perception, Heterogeneous Alignment, Modality Isolation, Codebook, Cross-modality Translation  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_pretraining/linking_modality_isolation_in_heterogeneous_collaborative_perception/](https://en.papernotes.org/CVPR2026/llm_pretraining/linking_modality_isolation_in_heterogeneous_collaborative_perception/)  
 
 ## TL;DR
 

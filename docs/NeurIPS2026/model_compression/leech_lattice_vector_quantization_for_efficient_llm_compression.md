@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: 0219a469b6f92152
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/model_compression/leech_lattice_vector_quantization_for_efficient_llm_compression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/model_compression/leech_lattice_vector_quantization_for_efficient_llm_compression/) for clean math rendering, diagrams, and cross-venue search.
+
 # Leech Lattice Vector Quantization for Efficient LLM Compression
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2603.11021](https://arxiv.org/abs/2603.11021)  
 **OpenReview**: [https://openreview.net/forum?id=tRi401SBRQ](https://openreview.net/forum?id=tRi401SBRQ)  
 **Area**: Model Compression  
-**Keywords**: LLM Quantization, Vector Quantization, Leech Lattice, Spherical Code, Post-Training Quantization
+**Keywords**: LLM Quantization, Vector Quantization, Leech Lattice, Spherical Code, Post-Training Quantization  
+**Web**: [https://en.papernotes.org/NeurIPS2026/model_compression/leech_lattice_vector_quantization_for_efficient_llm_compression/](https://en.papernotes.org/NeurIPS2026/model_compression/leech_lattice_vector_quantization_for_efficient_llm_compression/)  
 
 ## TL;DR
 This paper introduces LLVQ, a codebook-free vector quantization framework using the 24-dimensional Leech lattice with multi-shell angular search, invertible Golay-based indexing, and norm-preserving Spherical GPTQ, establishing new SOTA at 2 bits per weight while enabling rotation-free PTQ.

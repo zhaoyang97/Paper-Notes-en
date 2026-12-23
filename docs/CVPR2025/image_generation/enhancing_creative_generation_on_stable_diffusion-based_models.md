@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 52315540a01a8312
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/enhancing_creative_generation_on_stable_diffusion-based_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/enhancing_creative_generation_on_stable_diffusion-based_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Creative Generation on Stable Diffusion-based Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.23538](https://arxiv.org/abs/2503.23538)  
 **Code**: None  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Creative Generation, Stable Diffusion, Feature Amplification, Denoising Process, Training-Free
+**Keywords**: Creative Generation, Stable Diffusion, Feature Amplification, Denoising Process, Training-Free  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/enhancing_creative_generation_on_stable_diffusion-based_models/](https://en.papernotes.org/CVPR2025/image_generation/enhancing_creative_generation_on_stable_diffusion-based_models/)  
 
 ## TL;DR
 This paper proposes C3 (Creative Concept Catalyst), a training-free method that enhances creative generation capabilities of Stable Diffusion by selectively amplifying features during the denoising process, and provides selection guidelines for amplification factors based on two primary dimensions of creativity.

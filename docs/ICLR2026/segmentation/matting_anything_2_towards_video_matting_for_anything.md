@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: a96191ee05d7cbd4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/segmentation/matting_anything_2_towards_video_matting_for_anything/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/segmentation/matting_anything_2_towards_video_matting_for_anything/) for clean math rendering, diagrams, and cross-venue search.
+
 # Matting Anything 2: Towards Video Matting for Anything
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: a96191ee05d7cbd4
 **Code**: Matting-Anything-2 (Open source claimed in paper)  
 **Area**: Video Matting / Segmentation  
 **Keywords**: Video Matting, SAM2, Trimap, Promptable Decoder, Temporal Consistency, Transparent Objects  
+**Web**: [https://en.papernotes.org/ICLR2026/segmentation/matting_anything_2_towards_video_matting_for_anything/](https://en.papernotes.org/ICLR2026/segmentation/matting_anything_2_towards_video_matting_for_anything/)  
 
 ## TL;DR
 MAM2 is a universal video matting model built on SAM2, driven by point/box/mask prompts. It addresses the cross-frame collapse of transparent objects through a "dual-modal decoder predicting mask and trimap simultaneously" and a "memory-separated siamese mechanism," extending matting capabilities from portraits to arbitrary natural objects like flames, bubbles, and water.

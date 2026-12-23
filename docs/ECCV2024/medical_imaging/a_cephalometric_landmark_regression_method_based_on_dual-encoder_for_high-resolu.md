@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 62276c5e2186cbcd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/medical_imaging/a_cephalometric_landmark_regression_method_based_on_dual-encoder_for_high-resolu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/medical_imaging/a_cephalometric_landmark_regression_method_based_on_dual-encoder_for_high-resolu/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Cephalometric Landmark Regression Method Based on Dual-Encoder for High-Resolution X-Ray Image
 
 **Conference**: ECCV 2024  
 **Code**: [https://github.com/huang229/D-CeLR](https://github.com/huang229/D-CeLR)  
 **Area**: Medical Image  
-**Keywords**: Cephalometric, Landmark Detection, Dual-Encoder, Transformer, High-Resolution X-Ray
+**Keywords**: Cephalometric, Landmark Detection, Dual-Encoder, Transformer, High-Resolution X-Ray  
+**Web**: [https://en.papernotes.org/ECCV2024/medical_imaging/a_cephalometric_landmark_regression_method_based_on_dual-encoder_for_high-resolu/](https://en.papernotes.org/ECCV2024/medical_imaging/a_cephalometric_landmark_regression_method_based_on_dual-encoder_for_high-resolu/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5c439aaedf884dbb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_agent/ishift_lightweight_slow-fast_gui_agent_with_adaptive_perception/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_agent/ishift_lightweight_slow-fast_gui_agent_with_adaptive_perception/) for clean math rendering, diagrams, and cross-venue search.
+
 # iSHIFT: Lightweight Slow-Fast GUI Agent with Adaptive Perception
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mehrotra_iSHIFT_Lightweight_Slow-Fast_GUI_Agent_with_Adaptive_Perception_CVPR_2026_paper.html)  
 **Code**: Yes (the paper states it is open-source, but no specific link is provided in the CVF main text)  
 **Area**: GUI Agent / Multimodal VLM  
-**Keywords**: GUI Agent, Slow-Fast Inference, Implicit Thinking Token, Adaptive Perception, Visual Grounding
+**Keywords**: GUI Agent, Slow-Fast Inference, Implicit Thinking Token, Adaptive Perception, Visual Grounding  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_agent/ishift_lightweight_slow-fast_gui_agent_with_adaptive_perception/](https://en.papernotes.org/CVPR2026/llm_agent/ishift_lightweight_slow-fast_gui_agent_with_adaptive_perception/)  
 
 ## TL;DR
 iSHIFT is a multimodal GUI agent with only 2.5B parameters that allows the model to decide whether to enter "slow thinking" **via token generation itself**. Simple actions (such as swiping) take a lightweight fast path, while a DINO visual perception module is temporarily turned on for fine-grained localization only when precise clicks on small icons are needed, thereby matching the accuracy of 18B-class SOTA models within a small model footprint.

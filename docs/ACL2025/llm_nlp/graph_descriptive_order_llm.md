@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: e7def90cce7a324a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/graph_descriptive_order_llm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/graph_descriptive_order_llm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can Graph Descriptive Order Affect Solving Graph Problems with LLMs?
 
 **Conference**: ACL 2025  
@@ -23,6 +26,7 @@ content_hash: e7def90cce7a324a
 **Code**: None  
 **Area**: LLM/NLP  
 **Keywords**: Graph Reasoning, Graph Description Order, Prompt Engineering, BFS/DFS, PageRank, Graph Problems  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/graph_descriptive_order_llm/](https://en.papernotes.org/ACL2025/llm_nlp/graph_descriptive_order_llm/)  
 
 ## TL;DR
 

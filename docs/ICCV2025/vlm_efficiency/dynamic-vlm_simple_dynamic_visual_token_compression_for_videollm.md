@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0446b15443893483
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/vlm_efficiency/dynamic-vlm_simple_dynamic_visual_token_compression_for_videollm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/vlm_efficiency/dynamic-vlm_simple_dynamic_visual_token_compression_for_videollm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic-VLM: Simple Dynamic Visual Token Compression for VideoLLM
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.09530](https://arxiv.org/abs/2412.09530)  
 **Code**: None  
 **Area**: Multimodal Large Models / Video Understanding
-**Keywords**: VideoLLM, Visual Token Compression, Dynamic Compression, Synthetic Data, Multimodal
+**Keywords**: VideoLLM, Visual Token Compression, Dynamic Compression, Synthetic Data, Multimodal  
+**Web**: [https://en.papernotes.org/ICCV2025/vlm_efficiency/dynamic-vlm_simple_dynamic_visual_token_compression_for_videollm/](https://en.papernotes.org/ICCV2025/vlm_efficiency/dynamic-vlm_simple_dynamic_visual_token_compression_for_videollm/)  
 
 ## TL;DR
 

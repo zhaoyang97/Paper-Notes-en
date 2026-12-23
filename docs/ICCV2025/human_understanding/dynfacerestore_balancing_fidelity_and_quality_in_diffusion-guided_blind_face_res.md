@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b196c32182f53bde
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/dynfacerestore_balancing_fidelity_and_quality_in_diffusion-guided_blind_face_res/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/dynfacerestore_balancing_fidelity_and_quality_in_diffusion-guided_blind_face_res/) for clean math rendering, diagrams, and cross-venue search.
+
 # DynFaceRestore: Balancing Fidelity and Quality in Diffusion-Guided Blind Face Restoration
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.13797](https://arxiv.org/abs/2507.13797)  
 **Code**: [Project Page](https://github.com/)  
 **Area**: Diffusion Models / Face Restoration
-**Keywords**: Blind face restoration, diffusion model guidance, dynamic blur mapping, fidelity-quality balance, region-adaptive guidance
+**Keywords**: Blind face restoration, diffusion model guidance, dynamic blur mapping, fidelity-quality balance, region-adaptive guidance  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/dynfacerestore_balancing_fidelity_and_quality_in_diffusion-guided_blind_face_res/](https://en.papernotes.org/ICCV2025/human_understanding/dynfacerestore_balancing_fidelity_and_quality_in_diffusion-guided_blind_face_res/)  
 
 ## TL;DR
 

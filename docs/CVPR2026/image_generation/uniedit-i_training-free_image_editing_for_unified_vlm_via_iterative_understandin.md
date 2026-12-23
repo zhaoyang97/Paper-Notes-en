@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 2f7b15e0cecd4325
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/uniedit-i_training-free_image_editing_for_unified_vlm_via_iterative_understandin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/uniedit-i_training-free_image_editing_for_unified_vlm_via_iterative_understandin/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniEdit-I: Training-free Image Editing for Unified VLM via Iterative Understanding, Editing and Verifying
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bai_UniEdit-I_Training-free_Image_Editing_for_Unified_VLM_via_Iterative_Understanding_CVPR_2026_paper.html)  
 **Area**: Image Generation / Image Editing  
-**Keywords**: Training-free image editing, Unified VLM, Closed-loop feedback, Semantic latent space, FlowEdit
+**Keywords**: Training-free image editing, Unified VLM, Closed-loop feedback, Semantic latent space, FlowEdit  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/uniedit-i_training-free_image_editing_for_unified_vlm_via_iterative_understandin/](https://en.papernotes.org/CVPR2026/image_generation/uniedit-i_training-free_image_editing_for_unified_vlm_via_iterative_understandin/)  
 
 ## TL;DR
 UniEdit-I utilizes the semantic latent space (CLIP features) of unified Vision-Language Models (VLMs) as an editable canvas and introduces an "Understanding-Editing-Verifying" (UEV) closed loop. By using the VLM to parse instructions, traverse FlowEdit trajectories in the CLIP space, and provide real-time feedback to dynamically adjust editing intensity or determine early stopping/retries, it achieves state-of-the-art open-source performance on GEdit-Bench, approaching GPT-4o, **without any fine-tuning or structural modifications**.

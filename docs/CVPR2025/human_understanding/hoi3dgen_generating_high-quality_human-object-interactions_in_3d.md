@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1e85bfda50d41c97
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/hoi3dgen_generating_high-quality_human-object-interactions_in_3d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/hoi3dgen_generating_high-quality_human-object-interactions_in_3d/) for clean math rendering, diagrams, and cross-venue search.
+
 # HOI3DGen: Generating High-Quality Human-Object-Interactions in 3D
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12126](https://arxiv.org/abs/2603.12126)  
 **Code**: [https://virtualhumans.mpi-inf.mpg.de/hoi3dgen/](https://virtualhumans.mpi-inf.mpg.de/hoi3dgen/)  
 **Area**: Human Understanding  
-**Keywords**: Human-Object Interaction Generation, Text-to-3D, Contact Semantics, Data Annotation, SMPL
+**Keywords**: Human-Object Interaction Generation, Text-to-3D, Contact Semantics, Data Annotation, SMPL  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/hoi3dgen_generating_high-quality_human-object-interactions_in_3d/](https://en.papernotes.org/CVPR2025/human_understanding/hoi3dgen_generating_high-quality_human-object-interactions_in_3d/)  
 
 ## TL;DR
 The HOI3DGen framework is proposed, which automatically annotates high-quality interaction data via MLLMs, fine-tunes a diffusion model conditioned on view, and performs 3D lifting along with SMPL registration. It is the first to achieve high-quality 3D human-object interaction generation with precise contact-semantic control from text, outperforming baselines by 4-15x in text consistency.

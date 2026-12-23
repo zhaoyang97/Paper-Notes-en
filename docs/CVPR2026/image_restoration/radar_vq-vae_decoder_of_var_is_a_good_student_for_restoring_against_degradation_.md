@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a5c54d32d82b3cc2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/radar_vq-vae_decoder_of_var_is_a_good_student_for_restoring_against_degradation_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/radar_vq-vae_decoder_of_var_is_a_good_student_for_restoring_against_degradation_/) for clean math rendering, diagrams, and cross-venue search.
+
 # RADAR: VQ-VAE Decoder of VAR is a Good Student for Restoring Against Degradation by Acceleration
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_RADAR_VQ-VAE_Decoder_of_VAR_is_a_Good_Student_for_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Image Restoration / Visual Autoregressive Generation / Inference Acceleration  
-**Keywords**: VAR Acceleration, Attention Masking, Knowledge Distillation, VQ-VAE Decoder, LoRA
+**Keywords**: VAR Acceleration, Attention Masking, Knowledge Distillation, VQ-VAE Decoder, LoRA  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/radar_vq-vae_decoder_of_var_is_a_good_student_for_restoring_against_degradation_/](https://en.papernotes.org/CVPR2026/image_restoration/radar_vq-vae_decoder_of_var_is_a_good_student_for_restoring_against_degradation_/)  
 
 ## TL;DR
 To address the issue of latent representation degradation and decreased image quality in Visual Autoregressive (VAR) models after acceleration, this paper proposes RADAR, a two-stage framework. First, the Semantic Cost-Aware Mask (SCA-Mask) converts attention pruning into an optimization problem of "retaining maximum semantic information under budget constraints." Second, Post-Acceleration Adaptation (PAA) utilizes a LoRA attached to the VQ-VAE decoder and uses the unaccelerated branch as a teacher for internal knowledge distillation to restore degraded latent representations into high-fidelity images. This achieves approximately 1.6–1.9× speedup on ImageNet-1K with almost no loss in FID (restoring VAR-d20 from a degraded 5.02 back to 2.68, compared to the original 2.61).

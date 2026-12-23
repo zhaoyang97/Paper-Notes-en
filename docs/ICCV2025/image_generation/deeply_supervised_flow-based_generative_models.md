@@ -15,9 +15,13 @@ date: 2026-05-08
 content_hash: 97acc4cdd7aa642c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/deeply_supervised_flow-based_generative_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/deeply_supervised_flow-based_generative_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deeply Supervised Flow-Based Generative Models
 
-**Conference**: ICCV 2025
+**Conference**: ICCV 2025  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/deeply_supervised_flow-based_generative_models/](https://en.papernotes.org/ICCV2025/image_generation/deeply_supervised_flow-based_generative_models/)  
 
 **arXiv**: [2503.14494](https://arxiv.org/abs/2503.14494)
 

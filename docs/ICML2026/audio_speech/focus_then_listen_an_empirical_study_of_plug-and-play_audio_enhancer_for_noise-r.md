@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ffed9787767685eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/audio_speech/focus_then_listen_an_empirical_study_of_plug-and-play_audio_enhancer_for_noise-r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/audio_speech/focus_then_listen_an_empirical_study_of_plug-and-play_audio_enhancer_for_noise-r/) for clean math rendering, diagrams, and cross-venue search.
+
 # Focus Then Listen: An Empirical Study of Plug-and-Play Audio Enhancer for Noise-Robust Large Audio Language Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2603.04862](https://arxiv.org/abs/2603.04862)  
 **Code**: [Project Page](https://sites.google.com/view/ftl-lalm)  
 **Area**: Audio & Speech / Large Audio Language Models / Noise Robustness  
-**Keywords**: LALM, Plug-and-Play Enhancer, Speech/Non-speech Separation, Instruction-aware, Noise Robustness
+**Keywords**: LALM, Plug-and-Play Enhancer, Speech/Non-speech Separation, Instruction-aware, Noise Robustness  
+**Web**: [https://en.papernotes.org/ICML2026/audio_speech/focus_then_listen_an_empirical_study_of_plug-and-play_audio_enhancer_for_noise-r/](https://en.papernotes.org/ICML2026/audio_speech/focus_then_listen_an_empirical_study_of_plug-and-play_audio_enhancer_for_noise-r/)  
 
 ## TL;DR
 This paper proposes Focus-Then-Listen (FTL), a plug-and-play audio enhancer that **does not update LALM parameters**. It decomposes the input waveform into speech and non-speech tracks, utilizes an LLM router to determine "which category to listen to" based on user instructions, and finally employs a modality-aware fusion block to generate task-adaptive enhanced audio for the Large Audio Language Model (LALM), thereby improving perception and reasoning performance under various noise conditions.

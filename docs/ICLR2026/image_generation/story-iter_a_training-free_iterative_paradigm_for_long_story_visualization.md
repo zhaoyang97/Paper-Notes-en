@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: fef951a705cf450b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/story-iter_a_training-free_iterative_paradigm_for_long_story_visualization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/story-iter_a_training-free_iterative_paradigm_for_long_story_visualization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Story-Iter: A Training-free Iterative Paradigm for Long Story Visualization
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: fef951a705cf450b
 **Code**: https://github.com/UCSC-VLAA/story-iter  
 **Area**: Image Generation / Long Story Visualization  
 **Keywords**: Long story visualization, training-free iterative generation, global reference cross-attention, character consistency, text-to-image diffusion models  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/story-iter_a_training-free_iterative_paradigm_for_long_story_visualization/](https://en.papernotes.org/ICLR2026/image_generation/story-iter_a_training-free_iterative_paradigm_for_long_story_visualization/)  
 
 ## TL;DR
 Story-Iter transforms long story visualization from a "one-time dependency on fixed reference images" into a training-free external iterative process: it first generates the entire story via text, then repeatedly uses the full-length frames from the previous round as a global reference through the GRCA attention module to maintain character consistency and fine-grained text interaction, significantly outperforming existing paradigms on 100-frame long stories.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3cb791f0a3f7d4f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/real-time_generation_of_streamable_talking_portrait_video_with_reference-guided_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/real-time_generation_of_streamable_talking_portrait_video_with_reference-guided_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Real-Time Generation of Streamable Talking Portrait Video with Reference-Guided Deep Compression VAEs
 
 **Conference**: CVPR 2026  
 **arXiv**: [2606.01620](https://arxiv.org/abs/2606.01620)  
 **Code**: None  
 **Area**: Video Generation  
-**Keywords**: Talking Portrait Video, Streamable Generation, Deep Compression VAE, Autoregressive Rectified Flow, Real-Time Generation
+**Keywords**: Talking Portrait Video, Streamable Generation, Deep Compression VAE, Autoregressive Rectified Flow, Real-Time Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/real-time_generation_of_streamable_talking_portrait_video_with_reference-guided_/](https://en.papernotes.org/CVPR2026/video_generation/real-time_generation_of_streamable_talking_portrait_video_with_reference-guided_/)  
 
 ## TL;DR
 The Microsoft team proposes a **real-time and streamable** audio-driven talking portrait video generation framework: using a "Reference-Guided + Causal Residual" Deep Compression VAE to compress video into a 768× compact latent space, then employing a block-wise autoregressive Rectified Flow Transformer to generate latents block by block. This achieves 42 FPS (over 25× faster than existing diffusion methods) with image quality comparable to or better than large models.

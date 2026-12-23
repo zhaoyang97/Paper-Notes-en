@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ac655c860d3e1dde
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/massive_editing_for_large_language_models_based_on_dynamic_weight_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/massive_editing_for_large_language_models_based_on_dynamic_weight_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Massive Editing for Large Language Models Based on Dynamic Weight Generation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: ac655c860d3e1dde
 **Code**: [https://github.com/RodeWayne/MeG-for-Knowledge-Editing](https://github.com/RodeWayne/MeG-for-Knowledge-Editing)  
 **Area**: Knowledge Editing / Massive Model Editing / Diffusion Model Weight Generation  
 **Keywords**: Knowledge Editing, Massive Editing, Dynamic Weight Generation, Diffusion Transformer, Locality  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/massive_editing_for_large_language_models_based_on_dynamic_weight_generation/](https://en.papernotes.org/ICLR2026/llm_nlp/massive_editing_for_large_language_models_based_on_dynamic_weight_generation/)  
 
 ## TL;DR
 MeG attaches a "dynamic weight neuron" to the LLM, using a diffusion model to generate the neuron's weights conditioned on the knowledge query. This allows massive knowledge editing (1024–10k entries) while adding only a single neuron—simultaneously expanding knowledge capacity and locking interference to the original model as a constant, thereby significantly outperforming existing weight-modification methods on Locality metrics.

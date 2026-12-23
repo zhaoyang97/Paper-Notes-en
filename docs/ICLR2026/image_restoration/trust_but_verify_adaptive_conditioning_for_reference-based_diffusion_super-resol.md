@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8fe705329beb73b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/trust_but_verify_adaptive_conditioning_for_reference-based_diffusion_super-resol/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/trust_but_verify_adaptive_conditioning_for_reference-based_diffusion_super-resol/) for clean math rendering, diagrams, and cross-venue search.
+
 # Trust but Verify: Adaptive Conditioning for Reference-Based Diffusion Super-Resolution
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.01864](https://arxiv.org/abs/2602.01864)  
 **Code**: [https://github.com/vivoCameraResearch/AdaRefSR](https://github.com/vivoCameraResearch/AdaRefSR)  
 **Area**: Image Restoration  
-**Keywords**: Reference-based Super-Resolution, diffusion model, Adaptive Gating, Implicit Correlation, Single-step Diffusion
+**Keywords**: Reference-based Super-Resolution, diffusion model, Adaptive Gating, Implicit Correlation, Single-step Diffusion  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/trust_but_verify_adaptive_conditioning_for_reference-based_diffusion_super-resol/](https://en.papernotes.org/ICLR2026/image_restoration/trust_but_verify_adaptive_conditioning_for_reference-based_diffusion_super-resol/)  
 
 ## TL;DR
 

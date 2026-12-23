@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0ea8be858f17dc34
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/coopdiff_a_diffusion-guided_approach_for_cooperation_under_corruptions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/coopdiff_a_diffusion-guided_approach_for_cooperation_under_corruptions/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoopDiff: A Diffusion-Guided Approach for Cooperation under Corruptions
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 0ea8be858f17dc34
 **Code**: TBD  
 **Area**: Autonomous Driving / Cooperative Perception  
 **Keywords**: Cooperative Perception, V2X, Diffusion Denoising, Robust Fusion, Teacher-Student Distillation  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/coopdiff_a_diffusion-guided_approach_for_cooperation_under_corruptions/](https://en.papernotes.org/CVPR2026/autonomous_driving/coopdiff_a_diffusion-guided_approach_for_cooperation_under_corruptions/)  
 
 ## TL;DR
 CoopDiff reformulates the "corruption robustness" problem in multi-agent cooperative perception as a **feature-space diffusion denoising** task. A quality-aware teacher generates clean supervisory features, which a dual-branch diffusion student reconstructs from noisy inputs. This approach consistently outperforms existing SOTA across six types of corruption, including fog, motion blur, and EMI.

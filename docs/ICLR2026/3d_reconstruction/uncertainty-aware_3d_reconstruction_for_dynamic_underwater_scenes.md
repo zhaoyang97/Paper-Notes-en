@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5a461e8e98cf3d2f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/uncertainty-aware_3d_reconstruction_for_dynamic_underwater_scenes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/uncertainty-aware_3d_reconstruction_for_dynamic_underwater_scenes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Uncertainty-Aware 3D Reconstruction for Dynamic Underwater Scenes
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=96DTvuYq4h](https://openreview.net/forum?id=96DTvuYq4h)  
 **Project Page**: [https://underwater-dynamic-field.github.io/UDF](https://underwater-dynamic-field.github.io/UDF)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Underwater 3D reconstruction, dynamic scenes, 3D Gaussian Splatting, medium modeling, heteroscedastic uncertainty
+**Keywords**: Underwater 3D reconstruction, dynamic scenes, 3D Gaussian Splatting, medium modeling, heteroscedastic uncertainty  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/uncertainty-aware_3d_reconstruction_for_dynamic_underwater_scenes/](https://en.papernotes.org/ICLR2026/3d_reconstruction/uncertainty-aware_3d_reconstruction_for_dynamic_underwater_scenes/)  
 
 ## TL;DR
 This paper proposes UDF (Uncertainty-aware Dynamic Field) to simultaneously model underwater dynamic geometry and time-varying participating media in a unified 4D field. It utilizes per-pixel uncertainty derived from "surface observation blurring + inter-frame optical flow inconsistency" to weight the rendering loss, achieving high-quality reconstruction and new-view synthesis on both controlled and in-the-wild underwater videos.

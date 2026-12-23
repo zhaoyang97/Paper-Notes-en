@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 700c4408473ffdcc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/generase_generalizable_and_semantically-aware_concept_erasure_in_diffusion_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/generase_generalizable_and_semantically-aware_concept_erasure_in_diffusion_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # GenErase: Generalizable and Semantically-Aware Concept Erasure in Diffusion Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Vardhana_GenErase_Generalizable_and_Semantically-Aware_Concept_Erasure_in_Diffusion_Models_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Diffusion Models / Concept Erasure / Generative Safety  
-**Keywords**: Concept erasure, training-free, cross-attention value space, geometric gating, paraphrase generalization
+**Keywords**: Concept erasure, training-free, cross-attention value space, geometric gating, paraphrase generalization  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/generase_generalizable_and_semantically-aware_concept_erasure_in_diffusion_model/](https://en.papernotes.org/CVPR2026/image_generation/generase_generalizable_and_semantically-aware_concept_erasure_in_diffusion_model/)  
 
 ## TL;DR
 GenErase is a **training-free, inference-time only** concept erasure framework for diffusion models. Operating in the cross-attention value (CA-V) space, it leverages a trio of "token-specific preservation projection + hard geometric gating + orthogonal erase-and-replace" to precisely erase target concepts (celebrities, copyrighted characters, NSFW content, etc.) from generation results without harming unrelated content, remaining robust against paraphrases, aliases, and contextual changes in prompts.

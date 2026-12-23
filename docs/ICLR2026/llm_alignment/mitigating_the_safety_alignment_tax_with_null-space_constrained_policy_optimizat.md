@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4ae5abe781c38c68
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/mitigating_the_safety_alignment_tax_with_null-space_constrained_policy_optimizat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/mitigating_the_safety_alignment_tax_with_null-space_constrained_policy_optimizat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mitigating the Safety Alignment Tax with Null-Space Constrained Policy Optimization
 
 **Conference**: ICLR 2026  
 **arXiv**: [2512.11391](https://arxiv.org/abs/2512.11391)  
 **Code**: [https://github.com/ivanniu/NSPO](https://github.com/ivanniu/NSPO)  
 **Area**: Alignment RLHF  
-**Keywords**: Safety Alignment, Null Space, Policy Optimization, Alignment Tax, gradient projection
+**Keywords**: Safety Alignment, Null Space, Policy Optimization, Alignment Tax, gradient projection  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/mitigating_the_safety_alignment_tax_with_null-space_constrained_policy_optimizat/](https://en.papernotes.org/ICLR2026/llm_alignment/mitigating_the_safety_alignment_tax_with_null-space_constrained_policy_optimizat/)  
 
 ## TL;DR
 This paper proposes NSPO, which projects safety alignment policy gradients into the null space of general task representations. This ensures, from a geometric perspective, that safety optimization does not damage general capabilities. Using only 40% of safety data, it achieves SOTA on 7 safety benchmarks with almost no performance loss in mathematics, coding, or instruction following.

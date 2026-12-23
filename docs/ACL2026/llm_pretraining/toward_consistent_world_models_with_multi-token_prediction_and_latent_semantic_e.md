@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6c25d1d9efaa83cd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_pretraining/toward_consistent_world_models_with_multi-token_prediction_and_latent_semantic_e/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_pretraining/toward_consistent_world_models_with_multi-token_prediction_and_latent_semantic_e/) for clean math rendering, diagrams, and cross-venue search.
+
 # Toward Consistent World Models with Multi-Token Prediction and Latent Semantic Enhancement
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.06155](https://arxiv.org/abs/2604.06155)  
 **Code**: [GitHub](https://github.com/QiminZhong/LSE-MTP)  
 **Area**: World Models / LLM Representation Learning  
-**Keywords**: Multi-token prediction, World models, Belief states, Structural hallucinations, Latent semantic enhancement
+**Keywords**: Multi-token prediction, World models, Belief states, Structural hallucinations, Latent semantic enhancement  
+**Web**: [https://en.papernotes.org/ACL2026/llm_pretraining/toward_consistent_world_models_with_multi-token_prediction_and_latent_semantic_e/](https://en.papernotes.org/ACL2026/llm_pretraining/toward_consistent_world_models_with_multi-token_prediction_and_latent_semantic_e/)  
 
 ## TL;DR
 This paper theoretically analyzes how Multi-Token Prediction (MTP) induces representation contractivity through a gradient coupling mechanism, facilitating the emergence of belief states. However, it also reveals the "structural hallucination" problem of MTP (illegal shortcuts in latent space). The proposed LSE-MTP framework anchors predictions to true latent state trajectories through latent consistency and semantic anchoring losses, significantly improving path legality and robustness in synthetic graphs and real-world Manhattan taxi navigation.

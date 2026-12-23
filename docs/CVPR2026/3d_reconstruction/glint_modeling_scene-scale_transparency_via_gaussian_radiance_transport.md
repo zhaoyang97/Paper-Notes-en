@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1978fc8db4cfc32e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/glint_modeling_scene-scale_transparency_via_gaussian_radiance_transport/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/glint_modeling_scene-scale_transparency_via_gaussian_radiance_transport/) for clean math rendering, diagrams, and cross-venue search.
+
 # GLINT: Modeling Scene-Scale Transparency via Gaussian Radiance Transport
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.26181](https://arxiv.org/abs/2603.26181)  
 **Code**: [https://youngju-na.github.io/GLINT](https://youngju-na.github.io/GLINT)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Gaussian Splatting, Transparent Surface Reconstruction, Radiance Transport Decomposition, Hybrid Rendering, Scene Reconstruction
+**Keywords**: Gaussian Splatting, Transparent Surface Reconstruction, Radiance Transport Decomposition, Hybrid Rendering, Scene Reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/glint_modeling_scene-scale_transparency_via_gaussian_radiance_transport/](https://en.papernotes.org/CVPR2026/3d_reconstruction/glint_modeling_scene-scale_transparency_via_gaussian_radiance_transport/)  
 
 ## TL;DR
 GLINT achieves SOTA geometric and appearance reconstruction of scene-scale transparent surfaces (e.g., glass walls, display cases) by decomposing Gaussian representations into interface, transmission, and reflection components integrated within a hybrid rasterization + ray tracing pipeline.

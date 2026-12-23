@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e02044a6b036b6d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/boundary_to_region_supervision_for_offline_safe_rl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/boundary_to_region_supervision_for_offline_safe_rl/) for clean math rendering, diagrams, and cross-venue search.
+
 # Boundary-to-Region Supervision for Offline Safe Reinforcement Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.25727](https://arxiv.org/abs/2509.25727)  
 **Code**: [https://github.com/HuikangSu/B2R](https://github.com/HuikangSu/B2R)  
 **Area**: Reinforcement Learning
-**Keywords**: Offline Safe Reinforcement Learning, Decision Transformer, Cost Constraints, Asymmetric Conditioning, Safe Region Supervision
+**Keywords**: Offline Safe Reinforcement Learning, Decision Transformer, Cost Constraints, Asymmetric Conditioning, Safe Region Supervision  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/boundary_to_region_supervision_for_offline_safe_rl/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/boundary_to_region_supervision_for_offline_safe_rl/)  
 
 ## TL;DR
 This paper proposes B2R (Boundary-to-Region), a framework that addresses the symmetric conditioning fallacy of sequence models in offline safe RL by introducing Cost-to-Go (CTG) Realignment. It converts sparse boundary supervision into dense safe-region supervision, satisfying safety constraints on 35 out of 38 safety-critical tasks.

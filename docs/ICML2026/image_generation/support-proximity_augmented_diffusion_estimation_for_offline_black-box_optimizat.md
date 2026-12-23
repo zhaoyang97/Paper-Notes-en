@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: fbff636b5fdfa087
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/support-proximity_augmented_diffusion_estimation_for_offline_black-box_optimizat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/support-proximity_augmented_diffusion_estimation_for_offline_black-box_optimizat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Support-Proximity Augmented Diffusion Estimation for Offline Black-Box Optimization
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.11246](https://arxiv.org/abs/2605.11246)  
 **Code**: https://github.com/HarryYoung2018/spade (Available)  
 **Area**: Diffusion Models / Offline Black-Box Optimization  
-**Keywords**: Offline BBO, Conditional Diffusion Surrogate, kNN Support Regularization, LCB Acquisition Function
+**Keywords**: Offline BBO, Conditional Diffusion Surrogate, kNN Support Regularization, LCB Acquisition Function  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/support-proximity_augmented_diffusion_estimation_for_offline_black-box_optimizat/](https://en.papernotes.org/ICML2026/image_generation/support-proximity_augmented_diffusion_estimation_for_offline_black-box_optimizat/)  
 
 ## TL;DR
 SPADE replaces traditional regression surrogates with a conditional diffusion model to model $p(y\mid\boldsymbol{x})$. By incorporating "mean/ranking calibration" and "kNN support regularization (mean shrinkage + variance expansion)," it implicitly injects data priors into the surrogate, enabling offline black-box optimization to consistently achieve SOTA performance on Design-Bench and LLM data mixture tasks.

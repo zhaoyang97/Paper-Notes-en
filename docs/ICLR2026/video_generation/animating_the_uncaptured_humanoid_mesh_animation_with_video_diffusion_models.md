@@ -9,6 +9,10 @@ tags:
 date: 2026-05-08
 content_hash: 9514f97fbe2dbda5
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/) for clean math rendering, diagrams, and cross-venue search.
+
 # Animating the Uncaptured: Humanoid Mesh Animation with Video Diffusion Models
 
 **Conference**: ICLR2026  
@@ -16,7 +20,8 @@ content_hash: 9514f97fbe2dbda5
 **Full-Text Cache**: paper_cache/ICLR2026/or-animating_the_uncaptured_humanoid_mesh_animation_with_video_diffusion_models.txt
 **Code**: To be confirmed  
 **Area**: applications to computer vision, audio, language, and other modalities  
-**Keywords**: To be added
+**Keywords**: To be added  
+**Web**: [https://en.papernotes.org/ICLR2026/](https://en.papernotes.org/ICLR2026/)  
 
 ## TL;DR
 To be added after deeper reading.

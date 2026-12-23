@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: db3741e8dbe8dbac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/poli-rl_a_point-to-list_reinforcement_learning_framework_for_conditional_semanti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/poli-rl_a_point-to-list_reinforcement_learning_framework_for_conditional_semanti/) for clean math rendering, diagrams, and cross-venue search.
+
 # PoLi-RL: A Point-to-List Reinforcement Learning Framework for Conditional Semantic Textual Similarity
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sLcRCH1U68](https://openreview.net/forum?id=sLcRCH1U68)  
 **Code**: https://github.com/ZBWpro/PoLi-RL  
 **Area**: Reinforcement Learning / LLM Alignment / Semantic Textual Similarity  
-**Keywords**: Conditional Semantic Textual Similarity (C-STS), Reinforcement Learning, Ranking Reward, Curriculum Learning, Cross-encoder
+**Keywords**: Conditional Semantic Textual Similarity (C-STS), Reinforcement Learning, Ranking Reward, Curriculum Learning, Cross-encoder  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/poli-rl_a_point-to-list_reinforcement_learning_framework_for_conditional_semanti/](https://en.papernotes.org/ICLR2026/reinforcement_learning/poli-rl_a_point-to-list_reinforcement_learning_framework_for_conditional_semanti/)  
 
 ## TL;DR
 This paper introduces Reinforcement Learning (RL) to the Conditional Semantic Textual Similarity (C-STS) task for the first time. It proposes PoLi-RL, a two-stage curriculum RL framework that progresses from "point-to-list," along with a Parallel Sliced Ranking Reward (PSRR) mechanism that decomposes coarse batch-level ranking signals into precise rewards for each individual completion. An 8B model trained with this framework achieves a Spearman correlation of 48.18 on the official C-STS benchmark, surpassing GPT-4o and DeepSeek-R1 to set a new Cross-encoder SOTA.

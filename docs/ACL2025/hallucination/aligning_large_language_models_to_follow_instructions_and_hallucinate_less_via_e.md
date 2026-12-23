@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a1c6a93acf7f9bea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/hallucination/aligning_large_language_models_to_follow_instructions_and_hallucinate_less_via_e/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/hallucination/aligning_large_language_models_to_follow_instructions_and_hallucinate_less_via_e/) for clean math rendering, diagrams, and cross-venue search.
+
 # Aligning Large Language Models to Follow Instructions and Hallucinate Less via Effective Data Filtering
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.07340](https://arxiv.org/abs/2502.07340)  
 **Code**: [GitHub](https://github.com/S1s-Z/NOVA)  
 **Area**: Hallucination Detection  
-**Keywords**: Hallucination Mitigation, Data Filtering, Instruction Tuning, Knowledge Alignment, Internal Consistency
+**Keywords**: Hallucination Mitigation, Data Filtering, Instruction Tuning, Knowledge Alignment, Internal Consistency  
+**Web**: [https://en.papernotes.org/ACL2025/hallucination/aligning_large_language_models_to_follow_instructions_and_hallucinate_less_via_e/](https://en.papernotes.org/ACL2025/hallucination/aligning_large_language_models_to_follow_instructions_and_hallucinate_less_via_e/)  
 
 ## TL;DR
 

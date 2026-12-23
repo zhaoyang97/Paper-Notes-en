@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3f9e52b44378cce3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/learning_theory/streaming_generated_gaussian_process_experts_for_online_learning_and_control_ext/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/learning_theory/streaming_generated_gaussian_process_experts_for_online_learning_and_control_ext/) for clean math rendering, diagrams, and cross-venue search.
+
 # Streaming Generated Gaussian Process Experts for Online Learning and Control: Extended Version
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.03679](https://arxiv.org/abs/2508.03679)  
 **Code**: [https://github.com/Zewen-Yang/SkyGP](https://github.com/Zewen-Yang/SkyGP)  
 **Area**: Machine Learning / Online Learning
-**Keywords**: Gaussian Process, Online Learning, Streaming Data, Mixture of Experts, Robot Control
+**Keywords**: Gaussian Process, Online Learning, Streaming Data, Mixture of Experts, Robot Control  
+**Web**: [https://en.papernotes.org/AAAI2026/learning_theory/streaming_generated_gaussian_process_experts_for_online_learning_and_control_ext/](https://en.papernotes.org/AAAI2026/learning_theory/streaming_generated_gaussian_process_experts_for_online_learning_and_control_ext/)  
 
 ## TL;DR
 

@@ -11,12 +11,17 @@ tags:
   - Temporal Grounding
 content_hash: bc285e5e46fd8e09
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/human_understanding/fitaqa_a_benchmark_of_fitness_action_quality_assessment_for_multimodal_large_lan/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/human_understanding/fitaqa_a_benchmark_of_fitness_action_quality_assessment_for_multimodal_large_lan/) for clean math rendering, diagrams, and cross-venue search.
+
 # FitAQA: A Benchmark of Fitness Action Quality Assessment for Multimodal Large Language Models
 
 **Conference**: AAAI2027 (acceptance reported by the authors only)  
 **arXiv**: [2608.08736](https://arxiv.org/abs/2608.08736)  
 **Area**: Human Understanding  
 **Keywords**: fitness action quality assessment, video question answering, temporal grounding, multimodal large language models  
+**Web**: [https://en.papernotes.org/AAAI2027/human_understanding/fitaqa_a_benchmark_of_fitness_action_quality_assessment_for_multimodal_large_lan/](https://en.papernotes.org/AAAI2027/human_understanding/fitaqa_a_benchmark_of_fitness_action_quality_assessment_for_multimodal_large_lan/)  
 
 ## TL;DR
 

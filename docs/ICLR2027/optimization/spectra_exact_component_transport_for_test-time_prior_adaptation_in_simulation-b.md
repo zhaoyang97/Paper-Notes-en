@@ -14,6 +14,9 @@ content_hash: be580b8286b7ccb6
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/spectra_exact_component_transport_for_test-time_prior_adaptation_in_simulation-b/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/spectra_exact_component_transport_for_test-time_prior_adaptation_in_simulation-b/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spectra: Exact Component Transport for Test-Time Prior Adaptation in Simulation-Based Inference
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=H6BXp56mQj](https://openreview.net/forum?id=H6BXp56mQj)  
 **Code**: [https://github.com/TtoastXin/Spectra](https://github.com/TtoastXin/Spectra)  
 **Area**: Optimization  
-**Keywords**: simulation-based inference, diffusion model, test-time prior adaptation, exact score transport, path-space importance sampling
+**Keywords**: simulation-based inference, diffusion model, test-time prior adaptation, exact score transport, path-space importance sampling  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/spectra_exact_component_transport_for_test-time_prior_adaptation_in_simulation-b/](https://en.papernotes.org/ICLR2027/optimization/spectra_exact_component_transport_for_test-time_prior_adaptation_in_simulation-b/)  
 
 ## TL;DR
 This paper introduces Spectra, a test-time prior adaptation method for frozen diffusion-based simulation-based inference (SBI) models that obtains adapted noisy posterior scores in closed form via a single transformed model query without retraining, extra simulations, or network Jacobians, and extends to richer prior changes through positive mixtures with path-space weight estimation, outperforming PriorGuide across six SBI benchmarks while running 2.4-3.2x faster online.

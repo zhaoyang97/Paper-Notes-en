@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b8a29674fb4943f3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/phat_modeling_period_heterogeneity_for_multivariate_time_series_forecasting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/phat_modeling_period_heterogeneity_for_multivariate_time_series_forecasting/) for clean math rendering, diagrams, and cross-venue search.
+
 # PHAT: Modeling Period Heterogeneity for Multivariate Time Series Forecasting
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lr4RlISR6x](https://openreview.net/forum?id=lr4RlISR6x)  
 **Code**: Open-sourced (The paper states that the source code is on GitHub; the repository link is to be confirmed)  
 **Area**: Time Series Forecasting  
-**Keywords**: Multivariate Time Series Forecasting, Period Heterogeneity, Period Buckets, Positive/Negative Attention, Frequency Domain Analysis
+**Keywords**: Multivariate Time Series Forecasting, Period Heterogeneity, Period Buckets, Positive/Negative Attention, Frequency Domain Analysis  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/phat_modeling_period_heterogeneity_for_multivariate_time_series_forecasting/](https://en.papernotes.org/ICLR2026/time_series/phat_modeling_period_heterogeneity_for_multivariate_time_series_forecasting/)  
 
 ## TL;DR
 PHAT identifies that in real-world multivariate time series, different variables have distinct and dynamically changing period lengths (period heterogeneity). It first uses FFT to group variables into "period buckets" according to their primary periods and folds them into phase-aligned 2D tensors. Then, an "X-shaped" self-attention mechanism with positive/negative decomposition and periodic modulation terms is used to model periodic dependencies. Finally, multiple periodic components are fused via weighting based on frequency saliency. PHAT achieves SOTA results on approximately 74% of metrics across 14 real-world datasets and 18 baselines, while maintaining parameters and computational costs over an order of magnitude lower than Transformer-based methods.

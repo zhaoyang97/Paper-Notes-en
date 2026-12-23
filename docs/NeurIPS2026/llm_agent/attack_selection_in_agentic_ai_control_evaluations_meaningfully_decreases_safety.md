@@ -13,6 +13,9 @@ tags:
   - "Safety Evaluation"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/attack_selection_in_agentic_ai_control_evaluations_meaningfully_decreases_safety/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/attack_selection_in_agentic_ai_control_evaluations_meaningfully_decreases_safety/) for clean math rendering, diagrams, and cross-venue search.
+
 # Attack Selection in Agentic AI Control Evaluations Meaningfully Decreases Safety
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=epUTu7x3Fj](https://openreview.net/forum?id=epUTu7x3Fj)  
 **Code**: [https://anonymous.4open.science/r/agentic-attack-selection/README.md](https://anonymous.4open.science/r/agentic-attack-selection/README.md)  
 **Area**: LLM Agent  
-**Keywords**: AI Control, Attack Selection, Agentic Red Teaming, Trusted Monitoring, Safety Evaluation
+**Keywords**: AI Control, Attack Selection, Agentic Red Teaming, Trusted Monitoring, Safety Evaluation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/attack_selection_in_agentic_ai_control_evaluations_meaningfully_decreases_safety/](https://en.papernotes.org/NeurIPS2026/llm_agent/attack_selection_in_agentic_ai_control_evaluations_meaningfully_decreases_safety/)  
 
 ## TL;DR
 This paper exposes the pervasive optimistic bias in agentic AI control evaluations caused by the indiscriminate attack assumption, demonstrating that decomposing attack decisions into a task-level start policy and a turn-level stop policy reduces empirical safety by 20–28 percentage points without altering underlying attack capabilities.

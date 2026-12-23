@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cd8e099b1eccdf93
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/meshfeat_multi-resolution_features_for_neural_fields_on_meshes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/meshfeat_multi-resolution_features_for_neural_fields_on_meshes/) for clean math rendering, diagrams, and cross-venue search.
+
 # MeshFeat: Multi-Resolution Features for Neural Fields on Meshes
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.13592](https://arxiv.org/abs/2407.13592)  
 **Code**: [https://maharajamihir.github.io/MeshFeat/](https://maharajamihir.github.io/MeshFeat/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Parametric Feature Encoding, Multi-Resolution Mesh, Neural Fields, Mesh Simplification, Texture Reconstruction
+**Keywords**: Parametric Feature Encoding, Multi-Resolution Mesh, Neural Fields, Mesh Simplification, Texture Reconstruction  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/meshfeat_multi-resolution_features_for_neural_fields_on_meshes/](https://en.papernotes.org/ECCV2024/3d_reconstruction/meshfeat_multi-resolution_features_for_neural_fields_on_meshes/)  
 
 ## TL;DR
 

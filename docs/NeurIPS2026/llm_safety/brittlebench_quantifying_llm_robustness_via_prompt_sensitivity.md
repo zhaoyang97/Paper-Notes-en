@@ -13,13 +13,17 @@ tags:
   - "brittleness quantification"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_safety/brittlebench_quantifying_llm_robustness_via_prompt_sensitivity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_safety/brittlebench_quantifying_llm_robustness_via_prompt_sensitivity/) for clean math rendering, diagrams, and cross-venue search.
+
 # BrittleBench: Quantifying LLM Robustness via Prompt Sensitivity
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2603.13285](https://arxiv.org/abs/2603.13285)  
 **Code**: [https://github.com/facebookresearch/Brittlebench](https://github.com/facebookresearch/Brittlebench)  
 **Area**: Safety  
-**Keywords**: prompt sensitivity, LLM robustness, variance decomposition, meta-evaluation, brittleness quantification
+**Keywords**: prompt sensitivity, LLM robustness, variance decomposition, meta-evaluation, brittleness quantification  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_safety/brittlebench_quantifying_llm_robustness_via_prompt_sensitivity/](https://en.papernotes.org/NeurIPS2026/llm_safety/brittlebench_quantifying_llm_robustness_via_prompt_sensitivity/)  
 
 ## TL;DR
 Addressing the flaw in static benchmarks that conflate item difficulty with prompt sensitivity, this paper proposes Brittlebench, a variance-decomposition-based meta-evaluation framework with a four-category semantics-preserving perturbation taxonomy, revealing that minor perturbations degrade accuracy by up to 21%, alter model rankings in 63% of cases, and account for up to 50% of total performance variance.

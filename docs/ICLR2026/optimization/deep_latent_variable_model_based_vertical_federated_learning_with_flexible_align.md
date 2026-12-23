@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 446dedb288f6a5a3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/deep_latent_variable_model_based_vertical_federated_learning_with_flexible_align/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/deep_latent_variable_model_based_vertical_federated_learning_with_flexible_align/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deep Latent Variable Model based Vertical Federated Learning with Flexible Alignment and Labeling Scenarios
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=qCM2vo896B](https://openreview.net/forum?id=qCM2vo896B)  
 **Code**: TBD  
 **Area**: Federated Learning / Probabilistic Methods / Variational Inference  
-**Keywords**: Vertical Federated Learning, Deep Latent Variable Models, Missing Data Mechanisms, Semi-supervised, Variational Inference
+**Keywords**: Vertical Federated Learning, Deep Latent Variable Models, Missing Data Mechanisms, Semi-supervised, Variational Inference  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/deep_latent_variable_model_based_vertical_federated_learning_with_flexible_align/](https://en.papernotes.org/ICLR2026/optimization/deep_latent_variable_model_based_vertical_federated_learning_with_flexible_align/)  
 
 ## TL;DR
 The problem of "misaligned users" in Vertical Federated Learning (VFL) is reinterpreted as a classic "blockwise missing data" problem. By employing a deep latent variable model with a two-stage training approach (unsupervised pre-training followed by supervised fine-tuning), this work simultaneously handles misaligned, unlabeled, and data under arbitrary missing mechanisms (MCAR/MAR/MNAR) in multi-party scenarios. It outperforms the strongest baselines in 160 out of 168 configurations, with an average lead of 9.6 percentage points.

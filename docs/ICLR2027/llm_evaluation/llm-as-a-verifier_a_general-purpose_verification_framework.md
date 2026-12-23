@@ -13,13 +13,18 @@ date: 2026-12-19
 content_hash: a33ec0d4dfe75652
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_evaluation/llm-as-a-verifier_a_general-purpose_verification_framework/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_evaluation/llm-as-a-verifier_a_general-purpose_verification_framework/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM-as-a-Verifier: A General-Purpose Verification Framework
 
 **Conference**: ICLR 2027  
 **arXiv**: [2607.05391](https://arxiv.org/abs/2607.05391)  
 **OpenReview**: [https://openreview.net/forum?id=XkPHo8tXiS](https://openreview.net/forum?id=XkPHo8tXiS)  
 **Area**: LLM Evaluation  
-**Keywords**: LLM verification, scoring-token expectation, verification scaling, Probabilistic Pivot Tournament, dense reward signal
+**Keywords**: LLM verification, scoring-token expectation, verification scaling, Probabilistic Pivot Tournament, dense reward signal  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_evaluation/llm-as-a-verifier_a_general-purpose_verification_framework/](https://en.papernotes.org/ICLR2027/llm_evaluation/llm-as-a-verifier_a_general-purpose_verification_framework/)  
 
 ## TL;DR
 This paper introduces **LLM-as-a-Verifier**, a training-free general-purpose verification framework that derives continuous rewards from the expectation over scoring-token logits, scales verification along score granularity, repeated evaluation, and criteria decomposition, and selects solutions in $\mathcal{O}(Nk)$ comparisons via Probabilistic Pivot Tournament (PPT), achieving SOTA on Terminal-Bench V2 (86.5%), SWE-Bench Verified (78.2%), RoboRewardBench (87.4%), and MedAgentBench (73.3%).

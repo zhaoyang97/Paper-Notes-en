@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 17b671c681a8233a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/hallucination/causally-grounded_dual-path_attention_intervention_for_objec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/hallucination/causally-grounded_dual-path_attention_intervention_for_objec/) for clean math rendering, diagrams, and cross-venue search.
+
 # Causally-Grounded Dual-Path Attention Intervention for Object Hallucination Mitigation in LVLMs
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.09018](https://arxiv.org/abs/2511.09018)  
 **Code**: [https://github.com/CikZ2023/OWL](https://github.com/CikZ2023/OWL)  
 **Area**: Hallucination Detection
-**Keywords**: Object Hallucination, Causal Inference, Attention Intervention, Contrastive Decoding, Large Vision-Language Models
+**Keywords**: Object Hallucination, Causal Inference, Attention Intervention, Contrastive Decoding, Large Vision-Language Models  
+**Web**: [https://en.papernotes.org/AAAI2026/hallucination/causally-grounded_dual-path_attention_intervention_for_objec/](https://en.papernotes.org/AAAI2026/hallucination/causally-grounded_dual-path_attention_intervention_for_objec/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ce52a285edf02b65
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/latent_space_imaging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/latent_space_imaging/) for clean math rendering, diagrams, and cross-venue search.
+
 # Latent Space Imaging
 
 **Conference**: CVPR 2025  
 **arXiv**: [2407.07052](https://arxiv.org/abs/2407.07052)  
 **Code**: [https://github.com/vccimaging/latent-imaging](https://github.com/vccimaging/latent-imaging)  
 **Area**: Image Generation / Computational Imaging  
-**Keywords**: Latent Space Imaging, single-pixel camera, generative models, extreme compression, optical-software co-design
+**Keywords**: Latent Space Imaging, single-pixel camera, generative models, extreme compression, optical-software co-design  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/latent_space_imaging/](https://en.papernotes.org/CVPR2025/image_generation/latent_space_imaging/)  
 
 ## TL;DR
 Latent Space Imaging (LSI) proposes a new imaging paradigm that integrates optical encoding with generative model decoding. By directly encoding image information into the semantic latent space of StyleGAN, it achieves extreme compression ratios from 1:100 to 1:16384, while still enabling downstream tasks such as face reconstruction, attribute classification, segmentation, and landmark detection.

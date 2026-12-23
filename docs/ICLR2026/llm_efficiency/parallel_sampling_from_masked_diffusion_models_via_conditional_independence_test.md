@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3066ceb629c7471c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/parallel_sampling_from_masked_diffusion_models_via_conditional_independence_test/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/parallel_sampling_from_masked_diffusion_models_via_conditional_independence_test/) for clean math rendering, diagrams, and cross-venue search.
+
 # Parallel Sampling from Masked Diffusion Models via Conditional Independence Testing
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XjcHRIu0iF](https://openreview.net/forum?id=XjcHRIu0iF)  
 **Code**: To be confirmed  
 **Area**: LLM Efficiency / Discrete Diffusion / Parallel Decoding  
-**Keywords**: Masked Diffusion Models, Parallel Sampling, Conditional Independence, Training-free Sampler, Inference Acceleration
+**Keywords**: Masked Diffusion Models, Parallel Sampling, Conditional Independence, Training-free Sampler, Inference Acceleration  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/parallel_sampling_from_masked_diffusion_models_via_conditional_independence_test/](https://en.papernotes.org/ICLR2026/llm_efficiency/parallel_sampling_from_masked_diffusion_models_via_conditional_independence_test/)  
 
 ## TL;DR
 PUNT is a training-free and model-agnostic sampler for Masked Diffusion Models (MDMs). In each step, it utilizes "contextual independence" testing combined with divide-and-conquer pruning to select a batch of non-interfering, high-confidence tokens for simultaneous decoding in only $O(\log |M|)$ forward passes. It achieves higher generation quality with fewer forward passes on long-text alignment benchmarks (up to 16% higher on IFEval compared to baselines).

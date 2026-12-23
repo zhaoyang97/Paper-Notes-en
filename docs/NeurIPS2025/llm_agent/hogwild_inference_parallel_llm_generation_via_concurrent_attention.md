@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f739dbcf496bdd88
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/hogwild_inference_parallel_llm_generation_via_concurrent_attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/hogwild_inference_parallel_llm_generation_via_concurrent_attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hogwild! Inference: Parallel LLM Generation via Concurrent Attention
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2504.06261](https://arxiv.org/abs/2504.06261)  
 **Code**: [https://github.com/eqimp/hogwild_llm](https://github.com/eqimp/hogwild_llm)  
 **Area**: LLM Agent
-**Keywords**: parallel inference, shared KV cache, collaborative inference, RoPE positional encoding, LLM acceleration
+**Keywords**: parallel inference, shared KV cache, collaborative inference, RoPE positional encoding, LLM acceleration  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/hogwild_inference_parallel_llm_generation_via_concurrent_attention/](https://en.papernotes.org/NeurIPS2025/llm_agent/hogwild_inference_parallel_llm_generation_via_concurrent_attention/)  
 
 ## TL;DR
 This paper proposes Hogwild! Inference—a parallel LLM inference protocol that requires no predefined collaboration framework. Multiple LLM instances synchronize in real time through a shared concurrent KV cache, leveraging RoPE positional encoding to avoid recomputation, achieving higher accuracy with fewer serial steps on mathematical reasoning and programming tasks.

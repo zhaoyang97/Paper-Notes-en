@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 490fda5d9dafeb8a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/all_you_need_is_one_capsule_prompt_tuning_with_a_single_vector/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/all_you_need_is_one_capsule_prompt_tuning_with_a_single_vector/) for clean math rendering, diagrams, and cross-venue search.
+
 # All You Need is One: Capsule Prompt Tuning with a Single Vector
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.16670](https://arxiv.org/abs/2510.16670)  
 **Code**: None  
 **Area**: Model Compression
-**Keywords**: prompt tuning, PEFT, capsule prompt, attention anchor, parameter efficiency
+**Keywords**: prompt tuning, PEFT, capsule prompt, attention anchor, parameter efficiency  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/all_you_need_is_one_capsule_prompt_tuning_with_a_single_vector/](https://en.papernotes.org/NeurIPS2025/model_compression/all_you_need_is_one_capsule_prompt_tuning_with_a_single_vector/)  
 
 ## TL;DR
 This paper proposes Capsule Prompt-Tuning (CaPT), identifying that existing task-aware soft prompts exhibit minimal interaction with input tokens — an "attention island" phenomenon. Incorporating instance-aware information into a single capsule prompt enables it to serve as an "attention anchor" that activates attention toward critical structural information, achieving superior performance over multi-prompt methods with extremely few parameters (e.g., only 0.003% of parameters on Llama3.2-1B).

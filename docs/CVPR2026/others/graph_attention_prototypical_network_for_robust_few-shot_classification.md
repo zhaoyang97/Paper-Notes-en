@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 1d2daf6424b5c902
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/graph_attention_prototypical_network_for_robust_few-shot_classification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/graph_attention_prototypical_network_for_robust_few-shot_classification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Graph Attention Prototypical Network for Robust Few-Shot Classification
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Graph_Attention_Prototypical_Network_for_Robust_Few-Shot_Classification_CVPR_2026_paper.html)  
 **Code**: Not open-sourced (No code link provided in paper)  
 **Area**: Few-Shot Learning / Graph Neural Networks  
-**Keywords**: Few-shot classification, Label noise, Prototypical networks, Graph attention, Robust learning
+**Keywords**: Few-shot classification, Label noise, Prototypical networks, Graph attention, Robust learning  
+**Web**: [https://en.papernotes.org/CVPR2026/others/graph_attention_prototypical_network_for_robust_few-shot_classification/](https://en.papernotes.org/CVPR2026/others/graph_attention_prototypical_network_for_robust_few-shot_classification/)  
 
 ## TL;DR
 To address the "prototype shift" problem where Prototypical Networks experience sharp accuracy drops due to mislabeled samples in the support set, GAPNet introduces a four-step pipeline: "Global+Local Dual Features → Pseudo-label Guided Graph Construction → Edge-Aware Graph Attention → Adaptive Noise-Robust Prototype Generation." By explicitly modeling intra/inter-class relationships and dynamically suppressing noise sample weights, it outperforms the SOTA by 3%~8% on 5-way 5-shot tasks across four datasets and exhibits significantly slower decay under 40% label noise.

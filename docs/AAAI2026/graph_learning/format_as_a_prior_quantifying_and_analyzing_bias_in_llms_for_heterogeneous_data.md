@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 5972c717a00988c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/graph_learning/format_as_a_prior_quantifying_and_analyzing_bias_in_llms_for_heterogeneous_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/graph_learning/format_as_a_prior_quantifying_and_analyzing_bias_in_llms_for_heterogeneous_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Format as a Prior: Quantifying and Analyzing Bias in LLMs for Heterogeneous Data
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.15793](https://arxiv.org/abs/2508.15793)  
 **Code**: [github.com/NLPGM/Format-as-a-prior](https://github.com/NLPGM/Format-as-a-prior)  
 **Area**: Graph Learning / LLMs with Heterogeneous Data
-**Keywords**: Format Bias, LLM, Heterogeneous Data, Knowledge Graph, Attention Mechanism, Information Richness, Structural Quality
+**Keywords**: Format Bias, LLM, Heterogeneous Data, Knowledge Graph, Attention Mechanism, Information Richness, Structural Quality  
+**Web**: [https://en.papernotes.org/AAAI2026/graph_learning/format_as_a_prior_quantifying_and_analyzing_bias_in_llms_for_heterogeneous_data/](https://en.papernotes.org/AAAI2026/graph_learning/format_as_a_prior_quantifying_and_analyzing_bias_in_llms_for_heterogeneous_data/)  
 
 ## TL;DR
 

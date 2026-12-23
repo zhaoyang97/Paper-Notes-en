@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c7ef01713bd22e08
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/autofly_vision-language-action_model_for_uav_autonomous_navigation_in_the_wild/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/autofly_vision-language-action_model_for_uav_autonomous_navigation_in_the_wild/) for clean math rendering, diagrams, and cross-venue search.
+
 # AutoFly: Vision-Language-Action Model for UAV Autonomous Navigation in the Wild
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.09657](https://arxiv.org/abs/2602.09657)  
 **Code**: [https://xiaolousun.github.io/AutoFly](https://xiaolousun.github.io/AutoFly)  
 **Area**: Remote Sensing  
-**Keywords**: VLA, UAV navigation, pseudo-depth, autonomous navigation, sim-to-real
+**Keywords**: VLA, UAV navigation, pseudo-depth, autonomous navigation, sim-to-real  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/autofly_vision-language-action_model_for_uav_autonomous_navigation_in_the_wild/](https://en.papernotes.org/ICLR2026/robotics/autofly_vision-language-action_model_for_uav_autonomous_navigation_in_the_wild/)  
 
 ## TL;DR
 The paper proposes AutoFly, an end-to-end VLA model for autonomous UAV navigation in the wild. By using a pseudo-depth encoder to infer spatial information from RGB inputs and a newly constructed autonomous navigation dataset (13K+ trajectories including 1K real flights), it achieves a 3.9% higher success rate and a 2.6% lower collision rate than OpenVLA in both simulated and real environments.

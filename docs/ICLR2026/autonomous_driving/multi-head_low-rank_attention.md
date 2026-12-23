@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 44cc39e68f0ae8f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/autonomous_driving/multi-head_low-rank_attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/autonomous_driving/multi-head_low-rank_attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Head Low-Rank Attention (MLRA)
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 44cc39e68f0ae8f8
 **Code**: [GitHub](https://github.com/SongtaoLiu0823/MLRA) / [HuggingFace](https://huggingface.co/Soughing/MLRA)  
 **Area**: Autonomous Driving  
 **Keywords**: KV Cache, Tensor Parallelism, Low-Rank Attention, Decoding Efficiency, Multi-Head Latent Attention  
+**Web**: [https://en.papernotes.org/ICLR2026/autonomous_driving/multi-head_low-rank_attention/](https://en.papernotes.org/ICLR2026/autonomous_driving/multi-head_low-rank_attention/)  
 
 ## TL;DR
 

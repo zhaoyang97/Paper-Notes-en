@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d1d85c72a4b8b893
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/vlm_efficiency/filter_correlate_compress_training-free_token_reduction_for_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/vlm_efficiency/filter_correlate_compress_training-free_token_reduction_for_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Filter, Correlate, Compress: Training-Free Token Reduction for MLLM Acceleration
 
 **Conference**: AAAI 2026
 **arXiv**: [2411.17686](https://arxiv.org/abs/2411.17686)  
 **Code**: [https://github.com/kawhiiiileo/FiCoCo](https://github.com/kawhiiiileo/FiCoCo)  
 **Area**: Multimodal VLM / Model Compression
-**Keywords**: Visual token compression, MLLM acceleration, training-free, information recycling, redundancy metric
+**Keywords**: Visual token compression, MLLM acceleration, training-free, information recycling, redundancy metric  
+**Web**: [https://en.papernotes.org/AAAI2026/vlm_efficiency/filter_correlate_compress_training-free_token_reduction_for_/](https://en.papernotes.org/AAAI2026/vlm_efficiency/filter_correlate_compress_training-free_token_reduction_for_/)  
 
 ## TL;DR
 This paper proposes FiCoCo, a three-stage framework (Filter–Correlate–Compress) that identifies redundant tokens via integrated vision-aware and semantic-aware redundancy metrics, adaptively recycles information from discarded tokens via inter-token correlation, and achieves training-free MLLM acceleration. On LLaVA-NeXT, FiCoCo achieves a 14.7× FLOPs reduction while retaining 93.6% of performance, and consistently outperforms FastV, SparseVLM, and other state-of-the-art methods across five MLLM architectures.

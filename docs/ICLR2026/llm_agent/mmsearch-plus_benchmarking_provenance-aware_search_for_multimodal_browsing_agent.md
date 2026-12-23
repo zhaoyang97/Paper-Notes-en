@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 934305d81689bc1f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/mmsearch-plus_benchmarking_provenance-aware_search_for_multimodal_browsing_agent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/mmsearch-plus_benchmarking_provenance-aware_search_for_multimodal_browsing_agent/) for clean math rendering, diagrams, and cross-venue search.
+
 # MMSearch-Plus: Benchmarking Provenance-Aware Search for Multimodal Browsing Agents
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 934305d81689bc1f
 **Code**: TBD  
 **Area**: Multimodal Agents / Agent Benchmark  
 **Keywords**: Multimodal Browsing Agents, Set-of-Mark, Spatial-Temporal Extrapolation, provenance-aware search, MLLM Agent  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/mmsearch-plus_benchmarking_provenance-aware_search_for_multimodal_browsing_agent/](https://en.papernotes.org/ICLR2026/llm_agent/mmsearch-plus_benchmarking_provenance-aware_search_for_multimodal_browsing_agent/)  
 
 ## TL;DR
 MMSearch-Plus introduces a multimodal browsing benchmark comprising 311 questions. By employing "spatial-temporal extrapolation," it mandates that agents extrapolate from fine-grained visual cues to facts outside the image. Accompanying this is a model-agnostic agent framework with Set-of-Mark (SoM) zoom-in retrieval, revealing that the end-to-end accuracy of current state-of-the-art MLLMs is only 36%.

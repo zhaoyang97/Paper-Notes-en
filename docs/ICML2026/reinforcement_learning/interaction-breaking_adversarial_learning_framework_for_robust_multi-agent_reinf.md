@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6c934ebbe2155902
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/interaction-breaking_adversarial_learning_framework_for_robust_multi-agent_reinf/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/interaction-breaking_adversarial_learning_framework_for_robust_multi-agent_reinf/) for clean math rendering, diagrams, and cross-venue search.
+
 # Interaction-Breaking Adversarial Learning Framework for Robust Multi-Agent Reinforcement Learning
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 6c934ebbe2155902
 **Code**: https://sunwoolee0504.github.io/IBAL  
 **Area**: Reinforcement Learning / Multi-Agent / Robust MARL  
 **Keywords**: MARL, CTDE, Mutual Information, Adversarial Training, Collaborative Robustness  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/interaction-breaking_adversarial_learning_framework_for_robust_multi-agent_reinf/](https://en.papernotes.org/ICML2026/reinforcement_learning/interaction-breaking_adversarial_learning_framework_for_robust_multi-agent_reinf/)  
 
 ## TL;DR
 From an information-theoretic perspective, this paper characterizes the "mutual influence" between agents using conditional mutual information. It designs attackers that simultaneously mask observations and perturb actions to minimize cross-group mutual information. Consequently, the IBAL policy is trained to maintain stable decision-making even during collaborative collapses. It significantly outperforms existing robust MARL methods under various attacks and "missing teammate" perturbations in SMAC / SMACv2 / LBF.

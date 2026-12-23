@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6873800f30090b30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/faster_parameter-efficient_tuning_with_token_redundancy_reduction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/faster_parameter-efficient_tuning_with_token_redundancy_reduction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Faster Parameter-Efficient Tuning with Token Redundancy Reduction (FPET)
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.20282](https://arxiv.org/abs/2503.20282)  
 **Code**: [github.com/kyk120/fpet](https://github.com/kyk120/fpet)  
 **Area**: Model Compression / Parameter-Efficient Fine-Tuning  
-**Keywords**: Parameter-Efficient Fine-Tuning, Token Merging, Inference Acceleration, Differentiable Matching, Straight-Through Estimator
+**Keywords**: Parameter-Efficient Fine-Tuning, Token Merging, Inference Acceleration, Differentiable Matching, Straight-Through Estimator  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/faster_parameter-efficient_tuning_with_token_redundancy_reduction/](https://en.papernotes.org/CVPR2025/model_compression/faster_parameter-efficient_tuning_with_token_redundancy_reduction/)  
 
 ## TL;DR
 

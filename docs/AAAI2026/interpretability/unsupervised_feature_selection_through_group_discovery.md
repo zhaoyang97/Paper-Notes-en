@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9ce1a9a84429f03e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/interpretability/unsupervised_feature_selection_through_group_discovery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/interpretability/unsupervised_feature_selection_through_group_discovery/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unsupervised Feature Selection Through Group Discovery
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.09166](https://arxiv.org/abs/2511.09166)  
 **Code**: None  
 **Area**: Machine Learning / Feature Selection
-**Keywords**: Unsupervised feature selection, feature grouping, graph Laplacian, Gumbel-Softmax, sparse regularization
+**Keywords**: Unsupervised feature selection, feature grouping, graph Laplacian, Gumbel-Softmax, sparse regularization  
+**Web**: [https://en.papernotes.org/AAAI2026/interpretability/unsupervised_feature_selection_through_group_discovery/](https://en.papernotes.org/AAAI2026/interpretability/unsupervised_feature_selection_through_group_discovery/)  
 
 ## TL;DR
 

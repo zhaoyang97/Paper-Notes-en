@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: fc7f1f3ed957b5ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/miclip_learning_to_interpret_representation_in_vision_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/miclip_learning_to_interpret_representation_in_vision_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # MICLIP: Learning to Interpret Representation in Vision Models
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: fc7f1f3ed957b5ae
 **Code**: [Project Homepage](https://foundation-model-research.github.io/MICLIP)  
 **Area**: interpretability and explainable AI  
 **Keywords**: Mechanistic interpretability, Contrastive learning, CLIP, Neuron interpretation, Sparse Autoencoders, Model control  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/miclip_learning_to_interpret_representation_in_vision_models/](https://en.papernotes.org/ICLR2026/interpretability/miclip_learning_to_interpret_representation_in_vision_models/)  
 
 ## TL;DR
 MICLIP adapts the CLIP contrastive learning paradigm to "internal model representations," training a neuron encoder to project neuron/SAE features into the CLIP semantic space. This bypasses the old "activation-magnitude" assumption, providing a unified framework for both interpreting and precisely controlling internal mechanisms of vision models.

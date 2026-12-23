@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 09b7207671d9da47
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/improving_autoregressive_video_modeling_with_history_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/improving_autoregressive_video_modeling_with_history_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Autoregressive Video Modeling with History Understanding
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 09b7207671d9da47
 **Code**: To be confirmed  
 **Area**: Video Generation / Autoregressive Video Modeling  
 **Keywords**: VideoAR, Diffusion Models, Masked Modeling, History Representation, Self-supervised Representation Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/improving_autoregressive_video_modeling_with_history_understanding/](https://en.papernotes.org/ICLR2026/video_generation/improving_autoregressive_video_modeling_with_history_understanding/)  
 
 ## TL;DR
 This paper identifies the "quality of internal representations of historical frames" as an overlooked key variable in diffusion-based autoregressive video generation (VideoAR). It proposes **MiMo (Masked History Modeling)**, which performs masked reconstruction of clean historical frames alongside the diffusion denoising objective. This approach learns stronger history representations in a self-supervised manner, significantly improving convergence speed and generation quality without relying on Visual Foundation Models (VFM).

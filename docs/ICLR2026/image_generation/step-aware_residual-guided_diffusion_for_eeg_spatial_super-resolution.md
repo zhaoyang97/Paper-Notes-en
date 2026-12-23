@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fd89753f04ef66b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/step-aware_residual-guided_diffusion_for_eeg_spatial_super-resolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/step-aware_residual-guided_diffusion_for_eeg_spatial_super-resolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Step-Aware Residual-Guided Diffusion for EEG Spatial Super-Resolution
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.19166](https://arxiv.org/abs/2510.19166)  
 **Code**: [GitHub](https://github.com/DhrLhj/ICLR2026SRGDiff)  
 **Area**: Diffusion Models / EEG Signals / Super-Resolution  
-**Keywords**: EEG Super-resolution, Residual-guided Diffusion, Step-aware Modulation, Brain-computer Interface, Conditional Generation
+**Keywords**: EEG Super-resolution, Residual-guided Diffusion, Step-aware Modulation, Brain-computer Interface, Conditional Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/step-aware_residual-guided_diffusion_for_eeg_spatial_super-resolution/](https://en.papernotes.org/ICLR2026/image_generation/step-aware_residual-guided_diffusion_for_eeg_spatial_super-resolution/)  
 
 ## TL;DR
 

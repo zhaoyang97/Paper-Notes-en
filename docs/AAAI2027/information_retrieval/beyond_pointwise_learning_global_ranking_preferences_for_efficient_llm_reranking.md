@@ -13,12 +13,16 @@ date: 2026-12-09
 content_hash: 2f117524b455133b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/information_retrieval/beyond_pointwise_learning_global_ranking_preferences_for_efficient_llm_reranking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/information_retrieval/beyond_pointwise_learning_global_ranking_preferences_for_efficient_llm_reranking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Pointwise: Learning Global Ranking Preferences for Efficient LLM Reranking
 
 **Conference**: AAAI2027 (acceptance reported by the authors)  
 **arXiv**: [2612.02056](https://arxiv.org/abs/2612.02056)  
 **Area**: Information Retrieval & RAG  
 **Keywords**: large language models, passage reranking, pointwise scoring, ranking preferences, RankNet  
+**Web**: [https://en.papernotes.org/AAAI2027/information_retrieval/beyond_pointwise_learning_global_ranking_preferences_for_efficient_llm_reranking/](https://en.papernotes.org/AAAI2027/information_retrieval/beyond_pointwise_learning_global_ranking_preferences_for_efficient_llm_reranking/)  
 
 ## TL;DR
 

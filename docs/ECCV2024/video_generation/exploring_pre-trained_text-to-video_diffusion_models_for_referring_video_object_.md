@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2ceb2b01fa267f88
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_generation/exploring_pre-trained_text-to-video_diffusion_models_for_referring_video_object_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_generation/exploring_pre-trained_text-to-video_diffusion_models_for_referring_video_object_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring Pre-trained Text-to-Video Diffusion Models for Referring Video Object Segmentation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.12042](https://arxiv.org/abs/2403.12042)  
 **Code**: [https://github.com/buxiangzhiren/VD-IT](https://github.com/buxiangzhiren/VD-IT)  
 **Area**: Video Generation  
-**Keywords**: Text-to-Video Diffusion Models, Referring Video Object Segmentation, Temporal Consistency, Visual Feature Extraction, Generative Pre-training
+**Keywords**: Text-to-Video Diffusion Models, Referring Video Object Segmentation, Temporal Consistency, Visual Feature Extraction, Generative Pre-training  
+**Web**: [https://en.papernotes.org/ECCV2024/video_generation/exploring_pre-trained_text-to-video_diffusion_models_for_referring_video_object_/](https://en.papernotes.org/ECCV2024/video_generation/exploring_pre-trained_text-to-video_diffusion_models_for_referring_video_object_/)  
 
 ## TL;DR
 This paper is the first to explore the visual features of pre-trained text-to-video (T2V) diffusion models for video understanding tasks. It proposes the VD-IT framework, which extracts visual features with superior temporal-semantic consistency from a frozen T2V diffusion model using two key designs: text-guided image projection and video-specific noise prediction. VD-IT outperforms state-of-the-art methods using discriminatively pre-trained video backbones (such as Video Swin Transformer) across four major R-VOS benchmarks.

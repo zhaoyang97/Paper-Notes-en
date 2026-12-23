@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 606097b78d5392a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_pretraining/whitened_clip_as_a_likelihood_surrogate_of_images_and_captions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_pretraining/whitened_clip_as_a_likelihood_surrogate_of_images_and_captions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Whitened CLIP as a Likelihood Surrogate of Images and Captions
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.06934](https://arxiv.org/abs/2505.06934)  
 **Code**: Yes (Link provided in the paper)  
 **Area**: LLM Pre-training  
-**Keywords**: CLIP, Whitening Transformation, Likelihood Surrogate, Isotropy, OOD Detection
+**Keywords**: CLIP, Whitening Transformation, Likelihood Surrogate, Isotropy, OOD Detection  
+**Web**: [https://en.papernotes.org/ICML2025/llm_pretraining/whitened_clip_as_a_likelihood_surrogate_of_images_and_captions/](https://en.papernotes.org/ICML2025/llm_pretraining/whitened_clip_as_a_likelihood_surrogate_of_images_and_captions/)  
 
 ## TL;DR
 

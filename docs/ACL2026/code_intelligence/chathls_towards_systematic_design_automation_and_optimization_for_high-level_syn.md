@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 24f14fcac22e4fbc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/code_intelligence/chathls_towards_systematic_design_automation_and_optimization_for_high-level_syn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/code_intelligence/chathls_towards_systematic_design_automation_and_optimization_for_high-level_syn/) for clean math rendering, diagrams, and cross-venue search.
+
 # ChatHLS: Towards Systematic Design Automation and Optimization for High-Level Synthesis
 
 **Conference**: ACL 2026  
 **arXiv**: [2507.00642](https://arxiv.org/abs/2507.00642)  
 **Code**: None  
 **Area**: LLM-aided Hardware Design  
-**Keywords**: High-Level Synthesis, LLM-aided Design, Multi-agent, Pragma Optimization, Automatic Debugging
+**Keywords**: High-Level Synthesis, LLM-aided Design, Multi-agent, Pragma Optimization, Automatic Debugging  
+**Web**: [https://en.papernotes.org/ACL2026/code_intelligence/chathls_towards_systematic_design_automation_and_optimization_for_high-level_syn/](https://en.papernotes.org/ACL2026/code_intelligence/chathls_towards_systematic_design_automation_and_optimization_for_high-level_syn/)  
 
 ## TL;DR
 

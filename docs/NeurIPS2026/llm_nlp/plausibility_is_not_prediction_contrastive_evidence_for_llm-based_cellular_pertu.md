@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: 7d6c6e12e75e96a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_nlp/plausibility_is_not_prediction_contrastive_evidence_for_llm-based_cellular_pertu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_nlp/plausibility_is_not_prediction_contrastive_evidence_for_llm-based_cellular_pertu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Plausibility Is Not Prediction: Contrastive Evidence for LLM-Based Cellular Perturbation Reasoning
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2606.01042](https://arxiv.org/abs/2606.01042)  
 **OpenReview**: [https://openreview.net/forum?id=TK0wNbf8IH](https://openreview.net/forum?id=TK0wNbf8IH)  
 **Area**: LLM (Other)  
-**Keywords**: cellular perturbation prediction, large language models, differential expression, contrastive evidence, biomedical knowledge graph
+**Keywords**: cellular perturbation prediction, large language models, differential expression, contrastive evidence, biomedical knowledge graph  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_nlp/plausibility_is_not_prediction_contrastive_evidence_for_llm-based_cellular_pertu/](https://en.papernotes.org/NeurIPS2026/llm_nlp/plausibility_is_not_prediction_contrastive_evidence_for_llm-based_cellular_pertu/)  
 
 ## TL;DR
 Reveals that LLM-based virtual-cell models suffer from severe miscalibration and false-positive bias by confusing mechanistic plausibility with empirical prediction, and introduces CORE to organize contrastive same-gene support evidence from a harmonized knowledge graph to restore perturbation-specific discrimination.

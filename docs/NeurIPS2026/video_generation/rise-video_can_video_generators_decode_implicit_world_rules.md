@@ -12,6 +12,9 @@ tags:
   - "LMM-as-a-Judge"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/video_generation/rise-video_can_video_generators_decode_implicit_world_rules/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/video_generation/rise-video_can_video_generators_decode_implicit_world_rules/) for clean math rendering, diagrams, and cross-venue search.
+
 # RISE-Video: Can Video Generators Decode Implicit World Rules?
 
 **Conference**: NeurIPS 2026  
@@ -19,7 +22,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=LriqPuIS7K](https://openreview.net/forum?id=LriqPuIS7K)  
 **Code**: [https://github.com/VisionXLab/RISE-Video](https://github.com/VisionXLab/RISE-Video)  
 **Area**: Others  
-**Keywords**: Video Generation, Text-Image-to-Video, Implicit World Rules, Reasoning Benchmark, LMM-as-a-Judge
+**Keywords**: Video Generation, Text-Image-to-Video, Implicit World Rules, Reasoning Benchmark, LMM-as-a-Judge  
+**Web**: [https://en.papernotes.org/NeurIPS2026/video_generation/rise-video_can_video_generators_decode_implicit_world_rules/](https://en.papernotes.org/NeurIPS2026/video_generation/rise-video_can_video_generators_decode_implicit_world_rules/)  
 
 ## TL;DR
 Presents RISE-Video, a cognitive reasoning-centric benchmark for Text-Image-to-Video (TI2V) evaluation across 8 knowledge domains with 467 expert-annotated samples, decoupling reasoning alignment, temporal consistency, physical rationality, and visual quality to expose severe reasoning deficits in state-of-the-art video generators.

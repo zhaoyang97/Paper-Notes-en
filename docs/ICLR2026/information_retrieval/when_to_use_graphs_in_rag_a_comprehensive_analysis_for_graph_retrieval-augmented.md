@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4b1b261b2d236ffa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/when_to_use_graphs_in_rag_a_comprehensive_analysis_for_graph_retrieval-augmented/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/when_to_use_graphs_in_rag_a_comprehensive_analysis_for_graph_retrieval-augmented/) for clean math rendering, diagrams, and cross-venue search.
+
 # When to use Graphs in RAG: A Comprehensive Analysis for Graph Retrieval-Augmented Generation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=i9q9xDMjG7](https://openreview.net/forum?id=i9q9xDMjG7)  
 **Code**: https://github.com/GraphRAG-Bench/GraphRAG-Benchmark  
 **Area**: Information Retrieval / Retrieval-Augmented Generation (RAG) / GraphRAG / Benchmarking  
-**Keywords**: GraphRAG, Retrieval-Augmented Generation, Benchmark, Multi-hop Reasoning, Graph-structured Retrieval
+**Keywords**: GraphRAG, Retrieval-Augmented Generation, Benchmark, Multi-hop Reasoning, Graph-structured Retrieval  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/when_to_use_graphs_in_rag_a_comprehensive_analysis_for_graph_retrieval-augmented/](https://en.papernotes.org/ICLR2026/information_retrieval/when_to_use_graphs_in_rag_a_comprehensive_analysis_for_graph_retrieval-augmented/)  
 
 ## TL;DR
 Addressing the contradiction that GraphRAG often underperforms relative to basic RAG on real-world tasks, this paper proposes GraphRAG-Bench. This benchmark covers the entire pipeline from graph construction to retrieval and generation, featuring tasks across four difficulty levels. It systematically answers "when and why to use graphs": basic RAG suffices for simple fact retrieval, while graph structures provide substantial gains in complex multi-hop reasoning and context summarization tasks requiring the integration of scattered concepts, though at the cost of significantly higher token consumption.

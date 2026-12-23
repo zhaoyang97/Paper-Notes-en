@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 519dfcacb040b55d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/image_generation/think_bright_diffuse_nice_enhancing_t2i-icl_via_inductive-bias_hint_instruction_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/image_generation/think_bright_diffuse_nice_enhancing_t2i-icl_via_inductive-bias_hint_instruction_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Think Bright, Diffuse Nice: Enhancing T2I-ICL via Inductive-Bias Hint Instruction and Query Contrastive Decoding
 
 **Conference**: ACL 2026  
@@ -22,6 +25,7 @@ content_hash: 519dfcacb040b55d
 **Code**: https://github.com/Calendula597/TBDN  
 **Area**: Image Generation / Multimodal Reasoning / Text-to-Image In-Context Learning  
 **Keywords**: T2I-ICL, Prompt Inductive Bias, Query Contrastive Decoding, Diffusion Models, In-Context Learning  
+**Web**: [https://en.papernotes.org/ACL2026/image_generation/think_bright_diffuse_nice_enhancing_t2i-icl_via_inductive-bias_hint_instruction_/](https://en.papernotes.org/ACL2026/image_generation/think_bright_diffuse_nice_enhancing_t2i-icl_via_inductive-bias_hint_instruction_/)  
 
 ## TL;DR
 This paper proposes TBDN, a training-free framework that utilizes Hint Instruction to focus LVLMs on the final query and Query Contrastive Decoding to suppress prior-dominated hallucinations. By delivering more accurate textual descriptions to diffusion models, it significantly improves text-to-image in-context learning performance on CoBSAT and T2I Fast Mini-ImageNet.

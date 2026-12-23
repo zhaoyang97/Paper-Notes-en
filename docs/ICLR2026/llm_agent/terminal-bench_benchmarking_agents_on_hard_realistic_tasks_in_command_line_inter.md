@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 718aa147812f8b9b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/terminal-bench_benchmarking_agents_on_hard_realistic_tasks_in_command_line_inter/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/terminal-bench_benchmarking_agents_on_hard_realistic_tasks_in_command_line_inter/) for clean math rendering, diagrams, and cross-venue search.
+
 # Terminal-Bench: Benchmarking Agents on Difficult, Real-World Tasks in the Command Line Interface
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=a7Qa4CcHak](https://openreview.net/forum?id=a7Qa4CcHak)  
 **Code**: https://www.tbench.ai (Data and evaluation harness are open-sourced; experimental configurations are available at github.com/laude-institute/terminal-bench-experiments)  
 **Area**: Agent  
-**Keywords**: Agent benchmarks, Command Line/Terminal, Long-horizon tasks, Docker sandboxing, Failure mode analysis
+**Keywords**: Agent benchmarks, Command Line/Terminal, Long-horizon tasks, Docker sandboxing, Failure mode analysis  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/terminal-bench_benchmarking_agents_on_hard_realistic_tasks_in_command_line_inter/](https://en.papernotes.org/ICLR2026/llm_agent/terminal-bench_benchmarking_agents_on_hard_realistic_tasks_in_command_line_inter/)  
 
 ## TL;DR
 Terminal-Bench introduces an agent evaluation framework structured around a "terminal environment + Docker container + test verification + oracle solution" unit. It releases Terminal-Bench 2.0, a dataset of 89 hard tasks audited through hundreds of person-hours. Results demonstrate that even the most powerful frontier models/agents (GPT-5.2 + Codex CLI) achieve a solve rate of only ~63%, while small models settle around 15%. Based on these results, a failure mode taxonomy is provided to guide subsequent improvements.

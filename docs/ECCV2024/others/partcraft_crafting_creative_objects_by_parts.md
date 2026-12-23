@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: a3b6ef25907bf145
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/others/partcraft_crafting_creative_objects_by_parts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/others/partcraft_crafting_creative_objects_by_parts/) for clean math rendering, diagrams, and cross-venue search.
+
 # PartCraft: Crafting Creative Objects by Parts
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.04604](https://arxiv.org/abs/2407.04604)  
 **Code**: [https://github.com/kamwoh/partcraft](https://github.com/kamwoh/partcraft)  
 **Area**: Others (Generative AI / Controllable Generation)  
-**Keywords**: Part-level control, text-to-image generation, textual inversion, attention loss, creative generation
+**Keywords**: Part-level control, text-to-image generation, textual inversion, attention loss, creative generation  
+**Web**: [https://en.papernotes.org/ECCV2024/others/partcraft_crafting_creative_objects_by_parts/](https://en.papernotes.org/ECCV2024/others/partcraft_crafting_creative_objects_by_parts/)  
 
 ## TL;DR
 

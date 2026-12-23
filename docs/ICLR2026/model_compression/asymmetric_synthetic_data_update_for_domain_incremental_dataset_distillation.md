@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 55ba2bf8b0e1ec2a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/asymmetric_synthetic_data_update_for_domain_incremental_dataset_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/asymmetric_synthetic_data_update_for_domain_incremental_dataset_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Asymmetric Synthetic Data Update for Domain Incremental Dataset Distillation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 55ba2bf8b0e1ec2a
 **Code**: To be confirmed  
 **Area**: Dataset Distillation / Continual Learning / Model Compression  
 **Keywords**: Dataset Distillation, Domain Incremental Learning, Catastrophic Forgetting, Bi-level Optimization, Stability-Plasticity  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/asymmetric_synthetic_data_update_for_domain_incremental_dataset_distillation/](https://en.papernotes.org/ICLR2026/model_compression/asymmetric_synthetic_data_update_for_domain_incremental_dataset_distillation/)  
 
 ## TL;DR
 This paper introduces the new problem of "Domain Incremental Dataset Distillation (DIDD)" — continuously distilling sequentially arriving data from different domains into a **single, fixed-size** synthetic set. It proposes an **Asymmetric Synthetic Data Update** strategy based on meta-learning bi-level optimization to learn individual stability and plasticity gradient update rates for each synthetic image, thereby alleviating catastrophic forgetting under a fixed storage budget.

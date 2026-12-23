@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5118d33a2f460453
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/styletextgen_style-conditioned_multilingual_scene_text_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/styletextgen_style-conditioned_multilingual_scene_text_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # StyleTextGen: Style-Conditioned Multilingual Scene Text Generation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 5118d33a2f460453
 **Code**: None  
 **Area**: Diffusion Models / Image Generation / Scene Text Generation  
 **Keywords**: Style-conditioned generation, multilingual scene text, dual-branch style encoder, style consistency loss, diffusion inpainting  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/styletextgen_style-conditioned_multilingual_scene_text_generation/](https://en.papernotes.org/CVPR2026/image_generation/styletextgen_style-conditioned_multilingual_scene_text_generation/)  
 
 ## TL;DR
 StyleTextGen models "generating scene text based on the style of a reference image" as a DiT diffusion inpainting task. It utilizes a **dual-branch style encoder** (a text branch for extracting glyph textures and a vision branch for capturing global tones) to extract style embeddings decoupled from the background. By incorporating a **style consistency loss** calculated exclusively within text regions and an inference strategy that **injects reference KV only during the first 10 steps**, it achieves SOTA results in style similarity and character accuracy for both monolingual and cross-lingual scene text generation in Chinese and English.

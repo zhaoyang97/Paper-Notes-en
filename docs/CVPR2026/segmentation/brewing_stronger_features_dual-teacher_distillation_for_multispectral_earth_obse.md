@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 83d0e8a6d61b84d6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/brewing_stronger_features_dual-teacher_distillation_for_multispectral_earth_obse/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/brewing_stronger_features_dual-teacher_distillation_for_multispectral_earth_obse/) for clean math rendering, diagrams, and cross-venue search.
+
 # Brewing Stronger Features: Dual-Teacher Distillation for Multispectral Earth Observation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 83d0e8a6d61b84d6
 **Code**: [Project Page](https://wolfilip.github.io/DEO/)  
 **Area**: Image Segmentation  
 **Keywords**: Remote Sensing Foundation Models, Multispectral, Knowledge Distillation, Contrastive Learning, Dual-Teacher Training  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/brewing_stronger_features_dual-teacher_distillation_for_multispectral_earth_obse/](https://en.papernotes.org/CVPR2026/segmentation/brewing_stronger_features_dual-teacher_distillation_for_multispectral_earth_obse/)  
 
 ## TL;DR
 

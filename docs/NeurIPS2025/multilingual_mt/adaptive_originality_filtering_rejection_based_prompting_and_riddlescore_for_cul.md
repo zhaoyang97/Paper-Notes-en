@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 165e8d4f6e214b13
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multilingual_mt/adaptive_originality_filtering_rejection_based_prompting_and_riddlescore_for_cul/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multilingual_mt/adaptive_originality_filtering_rejection_based_prompting_and_riddlescore_for_cul/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Originality Filtering: Rejection-Based Prompting and RiddleScore for Culturally Grounded Multilingual Riddle Generation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2508.18709](https://arxiv.org/abs/2508.18709)  
 **Code**: None  
 **Area**: NLP Generation / Multilingual Creative Generation
-**Keywords**: Adaptive Originality Filtering, RiddleScore, multilingual riddle generation, rejection sampling, cultural adaptation
+**Keywords**: Adaptive Originality Filtering, RiddleScore, multilingual riddle generation, rejection sampling, cultural adaptation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multilingual_mt/adaptive_originality_filtering_rejection_based_prompting_and_riddlescore_for_cul/](https://en.papernotes.org/NeurIPS2025/multilingual_mt/adaptive_originality_filtering_rejection_based_prompting_and_riddlescore_for_cul/)  
 
 ## TL;DR
 This paper proposes Adaptive Originality Filtering (AOF)—a semantic rejection-sampling prompting strategy that filters repetitive or templated outputs via MiniLM embedding cosine similarity, compelling LLMs to generate more novel, diverse, and culturally grounded multilingual riddles. It also introduces the RiddleScore composite evaluation metric (Novelty + Diversity + Fluency + Alignment), achieving a human correlation of $\rho=0.83$.

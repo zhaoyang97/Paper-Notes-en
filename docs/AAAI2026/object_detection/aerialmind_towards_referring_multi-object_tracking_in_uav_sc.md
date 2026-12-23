@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d769dc07ec90aae9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/object_detection/aerialmind_towards_referring_multi-object_tracking_in_uav_sc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/object_detection/aerialmind_towards_referring_multi-object_tracking_in_uav_sc/) for clean math rendering, diagrams, and cross-venue search.
+
 # AerialMind: Towards Referring Multi-Object Tracking in UAV Scenarios
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.21053v2](https://arxiv.org/abs/2511.21053v2)  
 **Code**: [Available (dataset)](https://github.com/shawnliang420/AerialMind)  
 **Area**: Object Detection / Multi-Object Tracking / Vision-Language
-**Keywords**: RMOT, UAV, vision-language fusion, multi-object tracking, benchmark dataset
+**Keywords**: RMOT, UAV, vision-language fusion, multi-object tracking, benchmark dataset  
+**Web**: [https://en.papernotes.org/AAAI2026/object_detection/aerialmind_towards_referring_multi-object_tracking_in_uav_sc/](https://en.papernotes.org/AAAI2026/object_detection/aerialmind_towards_referring_multi-object_tracking_in_uav_sc/)  
 
 ## TL;DR
 This paper introduces AerialMind, the first large-scale Referring Multi-Object Tracking (RMOT) benchmark dataset for UAV scenarios, and proposes HawkEyeTrack (HETrack), a method that achieves language-guided multi-object tracking in aerial UAV scenes via a co-evolutionary fusion encoder and a scale-adaptive contextual refinement module.

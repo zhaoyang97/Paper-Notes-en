@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3fe8d0b720652bc3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/unifit_towards_universal_virtual_try-on_with_mllm-guided_semantic_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/unifit_towards_universal_virtual_try-on_with_mllm-guided_semantic_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniFit: Towards Universal Virtual Try-on with MLLM-Guided Semantic Alignment
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.15831](https://arxiv.org/abs/2511.15831)  
 **Code**: [github.com/zwplus/UniFit](https://github.com/zwplus/UniFit)  
 **Area**: Multimodal VLM
-**Keywords**: Virtual try-on, MLLM, semantic alignment, Diffusion Transformer, self-synthesis training
+**Keywords**: Virtual try-on, MLLM, semantic alignment, Diffusion Transformer, self-synthesis training  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/unifit_towards_universal_virtual_try-on_with_mllm-guided_semantic_alignment/](https://en.papernotes.org/AAAI2026/multimodal_vlm/unifit_towards_universal_virtual_try-on_with_mllm-guided_semantic_alignment/)  
 
 ## TL;DR
 

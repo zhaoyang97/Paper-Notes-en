@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6b08170c93cce39f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_generation/genpc_zero-shot_point_cloud_completion_via_3d_generative_priors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_generation/genpc_zero-shot_point_cloud_completion_via_3d_generative_priors/) for clean math rendering, diagrams, and cross-venue search.
+
 # GenPC: Zero-shot Point Cloud Completion via 3D Generative Priors
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.19896](https://arxiv.org/abs/2502.19896)  
 **Code**: None  
 **Area**: 3D Generation & Editing  
-**Keywords**: Point Cloud Completion, Zero-shot, 3D Generative Priors, Depth Prompting, Geometric Preserving Fusion
+**Keywords**: Point Cloud Completion, Zero-shot, 3D Generative Priors, Depth Prompting, Geometric Preserving Fusion  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_generation/genpc_zero-shot_point_cloud_completion_via_3d_generative_priors/](https://en.papernotes.org/CVPR2025/3d_generation/genpc_zero-shot_point_cloud_completion_via_3d_generative_priors/)  
 
 ## TL;DR
 

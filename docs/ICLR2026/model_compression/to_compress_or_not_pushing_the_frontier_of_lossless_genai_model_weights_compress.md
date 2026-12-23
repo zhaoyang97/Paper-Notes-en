@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 89dc8482b8772559
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/to_compress_or_not_pushing_the_frontier_of_lossless_genai_model_weights_compress/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/to_compress_or_not_pushing_the_frontier_of_lossless_genai_model_weights_compress/) for clean math rendering, diagrams, and cross-venue search.
+
 # To Compress or Not? Pushing the Frontier of Lossless GenAI Model Weights Compression with Exponent Concentration
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XI1CeufywD](https://openreview.net/forum?id=XI1CeufywD)  
 **Code**: https://github.com/zeyuyang8/ecf8  
 **Area**: Model Compression  
-**Keywords**: Lossless Compression, FP8, Exponent Concentration, Huffman Coding, Inference Acceleration
+**Keywords**: Lossless Compression, FP8, Exponent Concentration, Huffman Coding, Inference Acceleration  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/to_compress_or_not_pushing_the_frontier_of_lossless_genai_model_weights_compress/](https://en.papernotes.org/ICLR2026/model_compression/to_compress_or_not_pushing_the_frontier_of_lossless_genai_model_weights_compress/)  
 
 ## TL;DR
 This paper discovers the "exponent concentration" (low entropy) phenomenon in post-training GenAI weights. It theoretically proves bounded exponent entropy via $\alpha$-stable distribution theory, corresponding to a compression limit of approximately FP4.67. Based on this, the authors design ECF8, a lossless FP8 compression framework (entropy-aware Huffman coding + GPU parallel decoding + just-in-the-time tensor management), achieving up to 26.9% memory savings and 177.1% throughput improvement on LLMs and DiTs with up to 671B parameters, maintaining zero bit-wise deviation in output.

@@ -14,13 +14,17 @@ tags:
 content_hash: aaeb818dc070a706
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/are_we_really_tilting_the_mechanics_of_reward_guidance_in_flow_and_diffusion_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/are_we_really_tilting_the_mechanics_of_reward_guidance_in_flow_and_diffusion_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # Are we really tilting? The mechanics of reward guidance in flow and diffusion models
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2606.02884](https://arxiv.org/abs/2606.02884)  
 **Code**: [https://github.com/sanjitdp/reward-guidance](https://github.com/sanjitdp/reward-guidance)  
 **Area**: Image Generation  
-**Keywords**: Reward Guidance, Flow Matching & Diffusion Models, Reward Hacking, Doob h-Transform, Reward Damping Schedule
+**Keywords**: Reward Guidance, Flow Matching & Diffusion Models, Reward Hacking, Doob h-Transform, Reward Damping Schedule  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/are_we_really_tilting_the_mechanics_of_reward_guidance_in_flow_and_diffusion_mod/](https://en.papernotes.org/NeurIPS2026/image_generation/are_we_really_tilting_the_mechanics_of_reward_guidance_in_flow_and_diffusion_mod/)  
 
 ## TL;DR
 This paper theoretically proves that reward hacking and mode-selection failure in reward-guided flow and diffusion models stem from the finite-particle plug-in approximation of the Doob $h$-function, proposing a zero-overhead closed-form reward damping schedule to eliminate within-mode collapse and clarifying how Best-of-$n$ sampling compensates for cross-mode selection.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: eb2a3719f42092ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/chartr_evaluating_reasoning_accuracy_and_robustness_in_chart_question_answering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/chartr_evaluating_reasoning_accuracy_and_robustness_in_chart_question_answering/) for clean math rendering, diagrams, and cross-venue search.
+
 # ChartR: Evaluating Reasoning Accuracy and Robustness in Chart Question Answering
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: eb2a3719f42092ad
 **Code**: None (Not released)  
 **Area**: Multimodal VLM  
 **Keywords**: Chart Question Answering, Reasoning Chain Evaluation, Visual Robustness, MLLM, benchmark  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/chartr_evaluating_reasoning_accuracy_and_robustness_in_chart_question_answering/](https://en.papernotes.org/CVPR2026/vlm_reasoning/chartr_evaluating_reasoning_accuracy_and_robustness_in_chart_question_answering/)  
 
 ## TL;DR
 ChartR decomposes each chart question into 4–10 dependent sub-questions and provides four visual perturbation variants for each image. Using eight metrics to simultaneously evaluate "step-by-step reasoning accuracy" and "robustness under perturbation," the study reveals that across 12 MLLMs, full-chain accuracy is generally below 10%, numerical value extraction is the primary bottleneck, and models rely heavily on text annotations rather than genuine visual understanding.

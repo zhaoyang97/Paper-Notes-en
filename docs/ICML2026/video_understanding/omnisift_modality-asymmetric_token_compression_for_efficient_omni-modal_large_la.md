@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 06b78c873a73629e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/video_understanding/omnisift_modality-asymmetric_token_compression_for_efficient_omni-modal_large_la/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/video_understanding/omnisift_modality-asymmetric_token_compression_for_efficient_omni-modal_large_la/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniSIFT: Modality-Asymmetric Token Compression for Efficient Omni-modal Large Language Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.04804](https://arxiv.org/abs/2602.04804)  
 **Code**: https://github.com/dingyue772/OmniSIFT  
 **Area**: Multimodal VLM / Video Understanding / Model Compression  
-**Keywords**: Omni-LLM, Token Compression, Video-Audio Understanding, Spatio-Temporal Pruning, Vision-Guided
+**Keywords**: Omni-LLM, Token Compression, Video-Audio Understanding, Spatio-Temporal Pruning, Vision-Guided  
+**Web**: [https://en.papernotes.org/ICML2026/video_understanding/omnisift_modality-asymmetric_token_compression_for_efficient_omni-modal_large_la/](https://en.papernotes.org/ICML2026/video_understanding/omnisift_modality-asymmetric_token_compression_for_efficient_omni-modal_large_la/)  
 
 ## TL;DR
 This paper argues that existing Omni-LLM token compression methods are suboptimal due to their "symmetric" treatment of audio and video. It proposes OmniSIFT—a two-stage asymmetric compression framework that first prunes video redundancy via spatio-temporal saliency to obtain "visual anchors," which then guide audio selection. With only 4.85M additional parameters, it consistently outperforms existing baselines and even the original model on Qwen2.5-Omni-7B while retaining only 25% of tokens.

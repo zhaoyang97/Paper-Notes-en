@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: fc99ec8089d32b11
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/segmentation/pixel-level_reasoning_segmentation_via_multi-turn_conversations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/segmentation/pixel-level_reasoning_segmentation_via_multi-turn_conversations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pixel-Level Reasoning Segmentation via Multi-turn Conversations
+
+**Web**: [https://en.papernotes.org/ACL2025/segmentation/pixel-level_reasoning_segmentation_via_multi-turn_conversations/](https://en.papernotes.org/ACL2025/segmentation/pixel-level_reasoning_segmentation_via_multi-turn_conversations/)  
 
 | Conference | arXiv | Code | Area | Keywords |
 |------|-------|------|------|--------|

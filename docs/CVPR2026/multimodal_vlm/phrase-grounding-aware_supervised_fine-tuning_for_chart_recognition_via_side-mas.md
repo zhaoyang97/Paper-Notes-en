@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 46062bd233a857f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/phrase-grounding-aware_supervised_fine-tuning_for_chart_recognition_via_side-mas/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/phrase-grounding-aware_supervised_fine-tuning_for_chart_recognition_via_side-mas/) for clean math rendering, diagrams, and cross-venue search.
+
 # Phrase-Grounding-Aware Supervised Fine-Tuning for Chart Recognition via Side-Masked Attention
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ito_Phrase-Grounding-Aware_Supervised_Fine-Tuning_for_Chart_Recognition_via_Side-Masked_Attention_CVPR_2026_paper.html)  
 **Code**: https://github.com/jaxa/PGA-SFT (Paper states it will be open-sourced soon)  
 **Area**: Multimodal VLM  
-**Keywords**: Chart Recognition, Phrase Grounding, Supervised Fine-Tuning, Masked Attention, Logit Contribution
+**Keywords**: Chart Recognition, Phrase Grounding, Supervised Fine-Tuning, Masked Attention, Logit Contribution  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/phrase-grounding-aware_supervised_fine-tuning_for_chart_recognition_via_side-mas/](https://en.papernotes.org/CVPR2026/multimodal_vlm/phrase-grounding-aware_supervised_fine-tuning_for_chart_recognition_via_side-mas/)  
 
 ## TL;DR
 During the VLM fine-tuning phase, a zero-parameter "Side-Masked Attention Module" (SMAM) is inserted to align each phrase in the answer to text regions on the chart. By supervising the logit contribution of these regions, the model learns to "ground" its generation to correct visual areas during chart QA, consistently outperforming standard SFT on benchmarks like ChartQA and C2T.

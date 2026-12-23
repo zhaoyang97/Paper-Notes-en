@@ -16,13 +16,17 @@ date: 2026-11-10
 content_hash: d341404862227955
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/phrase-localized_language-contrastive_guidance_training-free_localized_accent_co/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/phrase-localized_language-contrastive_guidance_training-free_localized_accent_co/) for clean math rendering, diagrams, and cross-venue search.
+
 # Phrase-Localized Language-Contrastive Guidance: Training-Free Localized Accent Control for Code-Switching Text-to-Speech
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1325/)  
 **Code**: [https://github.com/saga1214/PhraseLocalizedLCG](https://github.com/saga1214/PhraseLocalizedLCG)  
 **Area**: LLM Reasoning / Speech Synthesis / Cross-Lingual TTS  
-**Keywords**: Code-switching TTS, Cross-lingual accent leakage, Training-free inference guidance, Self-attention probing, Language-contrastive guidance
+**Keywords**: Code-switching TTS, Cross-lingual accent leakage, Training-free inference guidance, Self-attention probing, Language-contrastive guidance  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/phrase-localized_language-contrastive_guidance_training-free_localized_accent_co/](https://en.papernotes.org/EMNLP2026/llm_reasoning/phrase-localized_language-contrastive_guidance_training-free_localized_accent_co/)  
 
 ## TL;DR
 Addressing the severe cross-lingual accent leakage in zero-shot multilingual TTS where foreign embedded phrases are flattened into the matrix carrier accent during code-switching, this work introduces Phrase-Localized Language-Contrastive Guidance (LCG). LCG extracts acoustic phrase masks via internal self-attention probing and decouples contrastive language steering from global text guidance, delivering authentic native-accented pronunciations without fine-tuning.

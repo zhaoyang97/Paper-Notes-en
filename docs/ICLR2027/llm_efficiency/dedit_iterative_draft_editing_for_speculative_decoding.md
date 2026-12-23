@@ -14,13 +14,17 @@ content_hash: 2e375e230cfd3892
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_efficiency/dedit_iterative_draft_editing_for_speculative_decoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_efficiency/dedit_iterative_draft_editing_for_speculative_decoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # DEdit: Iterative Draft Editing for Speculative Decoding
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.38510](https://arxiv.org/abs/2609.38510)  
 **OpenReview**: [https://openreview.net/forum?id=eC6P6sHuT2](https://openreview.net/forum?id=eC6P6sHuT2)  
 **Area**: LLM Efficiency  
-**Keywords**: speculative decoding, diffusion drafter, iterative editing, bidirectional attention, inference acceleration
+**Keywords**: speculative decoding, diffusion drafter, iterative editing, bidirectional attention, inference acceleration  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_efficiency/dedit_iterative_draft_editing_for_speculative_decoding/](https://en.papernotes.org/ICLR2027/llm_efficiency/dedit_iterative_draft_editing_for_speculative_decoding/)  
 
 ## TL;DR
 DEdit turns a parallel diffusion drafter into a shared-weight iterative bidirectional editor trained with confidence-based ProposalMix, leveraging correct future draft tokens to repair earlier errors and achieving 5.72× and 5.97× greedy speedups on Qwen3-4B and Qwen3-8B.

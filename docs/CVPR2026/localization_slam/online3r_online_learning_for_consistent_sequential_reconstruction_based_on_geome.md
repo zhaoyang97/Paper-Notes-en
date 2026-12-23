@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: acb185b549696f97
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/online3r_online_learning_for_consistent_sequential_reconstruction_based_on_geome/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/online3r_online_learning_for_consistent_sequential_reconstruction_based_on_geome/) for clean math rendering, diagrams, and cross-venue search.
+
 # Online3R: Online Learning for Consistent Sequential Reconstruction Based on Geometry Foundation Model
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_Online3R_Online_Learning_for_Consistent_Sequential_Reconstruction_Based_on_Geometry_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://shunkaizhou.github.io/online3r-1.0/)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Sequential reconstruction, geometry foundation model, visual prompt tuning, test-time self-supervision, consistency constraint
+**Keywords**: Sequential reconstruction, geometry foundation model, visual prompt tuning, test-time self-supervision, consistency constraint  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/online3r_online_learning_for_consistent_sequential_reconstruction_based_on_geome/](https://en.papernotes.org/CVPR2026/localization_slam/online3r_online_learning_for_consistent_sequential_reconstruction_based_on_geome/)  
 
 ## TL;DR
 Online3R integrates a set of lightweight learnable visual prompts into a frozen geometry foundation model (MASt3R-SLAM), updating them online during test time via "local fusion pseudo-ground truth + global reference frame invariance" self-supervised constraints. This allows the feed-forward reconstruction network to adapt to new scenes during the reconstruction process, thereby eliminating inconsistency and long-range drift in sequential reconstruction and outperforming previous SOTA on multiple pose and geometry benchmarks.

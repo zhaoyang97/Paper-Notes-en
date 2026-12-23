@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a8f62d81e105f5c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/code_intelligence/why_do_open-source_llms_struggle_with_data_analysis_a_systematic_empirical_study/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/code_intelligence/why_do_open-source_llms_struggle_with_data_analysis_a_systematic_empirical_study/) for clean math rendering, diagrams, and cross-venue search.
+
 # Why Do Open-Source LLMs Struggle with Data Analysis? A Systematic Empirical Study
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2506.19794](https://arxiv.org/abs/2506.19794)  
 **Code**: [github.com/zjunlp/DataMind](https://github.com/zjunlp/DataMind)  
 **Area**: Code Intelligence  
-**Keywords**: Data Analysis, LLM Agent, Strategic Planning, Data Synthesis, Open-Source Models
+**Keywords**: Data Analysis, LLM Agent, Strategic Planning, Data Synthesis, Open-Source Models  
+**Web**: [https://en.papernotes.org/AAAI2026/code_intelligence/why_do_open-source_llms_struggle_with_data_analysis_a_systematic_empirical_study/](https://en.papernotes.org/AAAI2026/code_intelligence/why_do_open-source_llms_struggle_with_data_analysis_a_systematic_empirical_study/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7008f8dbdb92ca76
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_safety/a_closed-form_solution_for_debiasing_vision-language_models_with_utility_guarant/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_safety/a_closed-form_solution_for_debiasing_vision-language_models_with_utility_guarant/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Closed-Form Solution for Debiasing Vision-Language Models with Utility Guarantees Across Modalities and Tasks
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12998](https://arxiv.org/abs/2603.12998)  
 **Code**: [https://github.com/Supltz/Debias_VLM](https://github.com/Supltz/Debias_VLM)  
 **Area**: Multimodal VLM  
-**Keywords**: VLM debiasing, fairness, closed-form solution, Pareto-optimal, cross-modal space
+**Keywords**: VLM debiasing, fairness, closed-form solution, Pareto-optimal, cross-modal space  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_safety/a_closed-form_solution_for_debiasing_vision-language_models_with_utility_guarant/](https://en.papernotes.org/CVPR2025/llm_safety/a_closed-form_solution_for_debiasing_vision-language_models_with_utility_guarant/)  
 
 ## TL;DR
 Proposed a training-free, data-free debiasing method for VLMs. By deriving closed-form solutions in a cross-modal space, it achieves Pareto-optimal trade-offs between fairness and utility retention, consistently outperforming existing approaches across three downstream tasks: zero-shot classification, text-to-image retrieval, and text-to-image generation.

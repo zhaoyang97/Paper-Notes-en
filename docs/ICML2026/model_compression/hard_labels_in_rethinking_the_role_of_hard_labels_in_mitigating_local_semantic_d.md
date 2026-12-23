@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 739ca6fca9201d84
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/hard_labels_in_rethinking_the_role_of_hard_labels_in_mitigating_local_semantic_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/hard_labels_in_rethinking_the_role_of_hard_labels_in_mitigating_local_semantic_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hard Labels In! Rethinking the Role of Hard Labels in Mitigating Local Semantic Drift
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 739ca6fca9201d84
 **Code**: https://github.com/Jiacheng8/HALD  
 **Area**: Model Compression / Dataset Distillation  
 **Keywords**: Dataset Distillation, Soft Label Compression, Local Semantic Drift, Hard Label Calibration, SRe2L  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/hard_labels_in_rethinking_the_role_of_hard_labels_in_mitigating_local_semantic_d/](https://en.papernotes.org/ICML2026/model_compression/hard_labels_in_rethinking_the_role_of_hard_labels_in_mitigating_local_semantic_d/)  
 
 ## TL;DR
 Addressing the exorbitant storage costs of "storing massive soft labels per image" in large-scale dataset distillation, this paper demonstrates that **Local View Semantic Drift (LVSD)** occurs when the number of soft labels per image $s$ is restricted. A three-stage training paradigm, HALD (soft→hard→soft), is proposed to use smoothed hard labels as semantic anchors to pull training back on track. On ImageNet-1K, it achieves 42.7% accuracy with 285M soft label storage, outperforming the SOTA LPLD by 9.0% while compressing soft label storage by 100x.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2bf52ec603ce093a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/model_compression/unic_universal_classification_models_via_multi-teacher_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/model_compression/unic_universal_classification_models_via_multi-teacher_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # UNIC: Universal Classification Models via Multi-teacher Distillation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2408.05088](https://arxiv.org/abs/2408.05088)  
 **Code**: Yes (Project Page)  
 **Area**: Model Compression  
-**Keywords**: Multi-teacher distillation, universal classification model, ladder of projectors, teacher dropping, knowledge fusion
+**Keywords**: Multi-teacher distillation, universal classification model, ladder of projectors, teacher dropping, knowledge fusion  
+**Web**: [https://en.papernotes.org/ECCV2024/model_compression/unic_universal_classification_models_via_multi-teacher_distillation/](https://en.papernotes.org/ECCV2024/model_compression/unic_universal_classification_models_via_multi-teacher_distillation/)  
 
 ## TL;DR
 

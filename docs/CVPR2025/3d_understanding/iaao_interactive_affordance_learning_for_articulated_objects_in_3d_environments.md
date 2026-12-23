@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 9521ecdebdabeaf4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_understanding/iaao_interactive_affordance_learning_for_articulated_objects_in_3d_environments/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_understanding/iaao_interactive_affordance_learning_for_articulated_objects_in_3d_environments/) for clean math rendering, diagrams, and cross-venue search.
+
 # IAAO: Interactive Affordance Learning for Articulated Objects in 3D Environments
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.06827](https://arxiv.org/abs/2504.06827)  
 **Code**: [https://lulusindazc.github.io/IAAOproject/](https://lulusindazc.github.io/IAAOproject/)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: articulated objects, affordance, 3D Gaussian Splatting, foundation models, motion recovery, scene understanding
+**Keywords**: articulated objects, affordance, 3D Gaussian Splatting, foundation models, motion recovery, scene understanding  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_understanding/iaao_interactive_affordance_learning_for_articulated_objects_in_3d_environments/](https://en.papernotes.org/CVPR2025/3d_understanding/iaao_interactive_affordance_learning_for_articulated_objects_in_3d_environments/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 82a80fe169fa58a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/a_multi-agent_conversational_bandit_approach_to_online_evaluation_and_selection_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/a_multi-agent_conversational_bandit_approach_to_online_evaluation_and_selection_/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Multi-Agent Conversational Bandit Approach to Online Evaluation and Selection of User-Aligned LLM Responses
 
 **Conference**: AAAI 2026
 **arXiv**: [2501.01849](https://arxiv.org/abs/2501.01849)  
 **Code**: [GitHub](https://github.com/TarferSoul/MACO)  
 **Area**: Reinforcement Learning
-**Keywords**: multi-agent bandit, conversational bandit, LLM response selection, user preference alignment, regret bound
+**Keywords**: multi-agent bandit, conversational bandit, LLM response selection, user preference alignment, regret bound  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/a_multi-agent_conversational_bandit_approach_to_online_evaluation_and_selection_/](https://en.papernotes.org/AAAI2026/reinforcement_learning/a_multi-agent_conversational_bandit_approach_to_online_evaluation_and_selection_/)  
 
 ## TL;DR
 

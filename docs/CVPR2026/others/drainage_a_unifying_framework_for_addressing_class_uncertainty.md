@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 1d477169bb23f8e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/drainage_a_unifying_framework_for_addressing_class_uncertainty/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/drainage_a_unifying_framework_for_addressing_class_uncertainty/) for clean math rendering, diagrams, and cross-venue search.
+
 # Drainage: A Unifying Framework for Addressing Class Uncertainty
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Taha_Drainage_A_Unifying_Framework_for_Addressing_Class_Uncertainty_CVPR_2026_paper.html)  
 **Code**: https://github.com/ZKI-PH-ImageAnalysis/Drainage  
 **Area**: Learning with Noisy Labels / Robust Loss / Open-Set Recognition  
-**Keywords**: Label Noise, Class Uncertainty, Drainage Node, Robust Loss, Open-Set Recognition
+**Keywords**: Label Noise, Class Uncertainty, Drainage Node, Robust Loss, Open-Set Recognition  
+**Web**: [https://en.papernotes.org/CVPR2026/others/drainage_a_unifying_framework_for_addressing_class_uncertainty/](https://en.papernotes.org/CVPR2026/others/drainage_a_unifying_framework_for_addressing_class_uncertainty/)  
 
 ## TL;DR
 By adding an extra "drainage node" to the output layer and a "drainage loss" generalized from cross-entropy, the framework allows ambiguous, out-of-distribution, or mislabeled samples to direct their probability mass into this node rather than being forced into an incorrect class. This approach achieves up to 10% higher accuracy in high-noise scenarios compared to existing robust losses and directly serves as a rejector for open-set recognition.

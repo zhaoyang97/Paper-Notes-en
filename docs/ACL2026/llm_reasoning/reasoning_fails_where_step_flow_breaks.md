@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8cbd4907fdaa2856
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/reasoning_fails_where_step_flow_breaks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/reasoning_fails_where_step_flow_breaks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reasoning Fails Where Step Flow Breaks
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.06695](https://arxiv.org/abs/2604.06695)  
 **Code**: [GitHub](https://github.com/XiaoyuXu-Vincent/step-saliency)  
 **Area**: Interpretability  
-**Keywords**: Reasoning Model Interpretability, Information Flow Analysis, Test-time Intervention, Attention Mechanism, Chain-of-Thought
+**Keywords**: Reasoning Model Interpretability, Information Flow Analysis, Test-time Intervention, Attention Mechanism, Chain-of-Thought  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/reasoning_fails_where_step_flow_breaks/](https://en.papernotes.org/ACL2026/llm_reasoning/reasoning_fails_where_step_flow_breaks/)  
 
 ## TL;DR
 This work proposes Step-Saliency, a diagnostic tool discovered two depth-related information flow failure modes (Shallow Lock-in and Deep Decay) in Large Reasoning Models (LRMs), and designs StepFlow, a test-time intervention method that repairs information propagation and improves reasoning accuracy without retraining.

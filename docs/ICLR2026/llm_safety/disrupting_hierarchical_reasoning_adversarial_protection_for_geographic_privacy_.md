@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4f2a0c98f558fe7d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/disrupting_hierarchical_reasoning_adversarial_protection_for_geographic_privacy_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/disrupting_hierarchical_reasoning_adversarial_protection_for_geographic_privacy_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Disrupting Hierarchical Reasoning: Adversarial Protection for Geographic Privacy in Multimodal Reasoning Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5S6YTG9dL0](https://openreview.net/forum?id=5S6YTG9dL0)  
 **Code**: None (Project Page only)  
 **Area**: AI Safety / Privacy Protection / Multimodal Adversarial  
-**Keywords**: Geographic Privacy, Multimodal Reasoning Models, Adversarial Perturbation, Concept-aware, Hierarchical Reasoning
+**Keywords**: Geographic Privacy, Multimodal Reasoning Models, Adversarial Perturbation, Concept-aware, Hierarchical Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/disrupting_hierarchical_reasoning_adversarial_protection_for_geographic_privacy_/](https://en.papernotes.org/ICLR2026/llm_safety/disrupting_hierarchical_reasoning_adversarial_protection_for_geographic_privacy_/)  
 
 ## TL;DR
 Addressing the privacy threat where multimodal large reasoning models (MLRMs) like GPT-o3, GPT-5, and Gemini 2.5 Pro can "reason step-by-step" to pinpoint precise geographic locations from personal photos, this paper proposes ReasonBreak—a defense framework that uses "concept-aware" adversarial perturbations to disrupt the reasoning chain. It also releases the GeoPrivacy-6K dataset, nearly doubling the street-block level privacy protection rate (33.5% vs. 16.8%) across 7 top-tier models.

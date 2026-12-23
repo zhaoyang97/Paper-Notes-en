@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 579f49e6f3650615
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/align-then-unlearn_embedding_alignment_for_llm_unlearning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/align-then-unlearn_embedding_alignment_for_llm_unlearning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Align-then-Unlearn: Embedding Alignment for LLM Unlearning
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.13181](https://arxiv.org/abs/2506.13181)  
 **Code**: [https://github.com/ExplainableML/align-then-unlearn](https://github.com/ExplainableML/align-then-unlearn)  
 **Area**: AI Safety  
-**Keywords**: LLM Unlearning, Embedding Space, Semantic Unlearning, Privacy Protection, Concept-level Unlearning
+**Keywords**: LLM Unlearning, Embedding Space, Semantic Unlearning, Privacy Protection, Concept-level Unlearning  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/align-then-unlearn_embedding_alignment_for_llm_unlearning/](https://en.papernotes.org/ICML2025/llm_safety/align-then-unlearn_embedding_alignment_for_llm_unlearning/)  
 
 ## TL;DR
 The Align-then-Unlearn framework is proposed to perform unlearning in the semantic embedding space (rather than at the token level). It first pre-trains an embedding prediction module to align future semantic representations, and then fine-tunes the LLM to push predicted embeddings away from the target concept embedding, achieving concept-level knowledge unlearning that is robust to prompt rephrasings.

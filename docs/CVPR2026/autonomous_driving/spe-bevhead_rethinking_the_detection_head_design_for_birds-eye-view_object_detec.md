@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f2876795c781e558
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/spe-bevhead_rethinking_the_detection_head_design_for_birds-eye-view_object_detec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/spe-bevhead_rethinking_the_detection_head_design_for_birds-eye-view_object_detec/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spe-BEVHead: Rethinking the Detection Head Design for Bird's-Eye-View Object Detection
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: f2876795c781e558
 **Code**: To be confirmed  
 **Area**: Autonomous Driving / 3D Object Detection  
 **Keywords**: BEV Detection, Detection Head, Rotated Box Kernel, End-to-End Detection, Dual-branch  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/spe-bevhead_rethinking_the_detection_head_design_for_birds-eye-view_object_detec/](https://en.papernotes.org/CVPR2026/autonomous_driving/spe-bevhead_rethinking_the_detection_head_design_for_birds-eye-view_object_detec/)  
 
 ## TL;DR
 To address the issues of "geometric mismatch in Gaussian kernels / performance collapse after removing NMS / sparse supervision signals" caused by the long-standing use of 2D center-based detection heads in autonomous driving BEV 3D detection, this paper proposes Spe-BEVHead. This plug-and-play detection head employs a Rotated Box Kernel (RBK), a Local Response Refinement Module (LRRM), and a dual-branch structure. It achieves performance gains on nuScenes by simply replacing the head and maintains competitiveness in end-to-end (NMS-free) settings.

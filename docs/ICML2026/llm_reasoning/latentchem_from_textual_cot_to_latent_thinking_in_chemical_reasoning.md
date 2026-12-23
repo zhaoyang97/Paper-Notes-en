@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 11e90e3ddae91e04
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/latentchem_from_textual_cot_to_latent_thinking_in_chemical_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/latentchem_from_textual_cot_to_latent_thinking_in_chemical_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # LatentChem: From Textual CoT to Latent Thinking in Chemical Reasoning
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.07075](https://arxiv.org/abs/2602.07075)  
 **Code**: Available (The paper claims GitHub + HuggingFace are public, but exact links are not provided in the footnotes)  
 **Area**: LLM Reasoning / Scientific Computing (Chemical LLM)  
-**Keywords**: chemical reasoning, latent thinking, continuous thinking vectors, GRPO, modality mismatch
+**Keywords**: chemical reasoning, latent thinking, continuous thinking vectors, GRPO, modality mismatch  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/latentchem_from_textual_cot_to_latent_thinking_in_chemical_reasoning/](https://en.papernotes.org/ICML2026/llm_reasoning/latentchem_from_textual_cot_to_latent_thinking_in_chemical_reasoning/)  
 
 ## TL;DR
 LatentChem replaces "explicit CoT text chains" with "continuous latent thinking vectors + dynamic molecular-aware updates" in chemical LLMs. Under GRPO outcome-only rewards, the model was observed to **spontaneously abandon text CoT** in favor of latent reasoning. It achieved a non-tie win rate of 59.88% against explicit CoT baselines on ChemCoTBench, with an average 10.84x reduction in reasoning steps and a 5.96x wall-clock speedup.

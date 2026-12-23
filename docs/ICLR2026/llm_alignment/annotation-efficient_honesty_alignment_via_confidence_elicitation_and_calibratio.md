@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: da603d6c6fdc85f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/annotation-efficient_honesty_alignment_via_confidence_elicitation_and_calibratio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/annotation-efficient_honesty_alignment_via_confidence_elicitation_and_calibratio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Annotation-Efficient Honesty Alignment via Confidence Elicitation and Calibration
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=cW6oDsPobl](https://openreview.net/forum?id=cW6oDsPobl)  
 **Code**: TBD  
 **Area**: RLHF Alignment / LLM Honesty  
-**Keywords**: Honesty Alignment, Confidence Calibration, Self-consistency, Annotation Efficiency, AUROC
+**Keywords**: Honesty Alignment, Confidence Calibration, Self-consistency, Annotation Efficiency, AUROC  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/annotation-efficient_honesty_alignment_via_confidence_elicitation_and_calibratio/](https://en.papernotes.org/ICLR2026/llm_alignment/annotation-efficient_honesty_alignment_via_confidence_elicitation_and_calibratio/)  
 
 ## TL;DR
 This paper decomposes "honesty alignment" (enabling LLMs to accurately state their confidence before answering) into an "Elicitation-then-Calibration" two-stage paradigm: first, the model is taught to externalize its internal confidence using annotation-free self-consistency signals; second, this elicited confidence is calibrated to actual accuracy using a minimal amount of correctness labels (~1k samples, approximately 0.18% of the full set). The authors release HonestyBench with 560k training samples, demonstrating that using only 1k labels achieves 98% of the performance of full supervision.

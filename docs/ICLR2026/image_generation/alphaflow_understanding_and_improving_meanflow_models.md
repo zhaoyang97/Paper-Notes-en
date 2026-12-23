@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a93d2e7504dcb33b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/alphaflow_understanding_and_improving_meanflow_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/alphaflow_understanding_and_improving_meanflow_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # AlphaFlow: Understanding and Improving MeanFlow Models
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=adacb4JTIv](https://openreview.net/forum?id=adacb4JTIv)  
 **Code**: https://github.com/snap-research/alphaflow  
 **Area**: Diffusion Models / Few-step Generation  
-**Keywords**: MeanFlow, Flow Matching, Few-step Generation, Curriculum Learning, Trajectory Consistency
+**Keywords**: MeanFlow, Flow Matching, Few-step Generation, Curriculum Learning, Trajectory Consistency  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/alphaflow_understanding_and_improving_meanflow_models/](https://en.papernotes.org/ICLR2026/image_generation/alphaflow_understanding_and_improving_meanflow_models/)  
 
 ## TL;DR
 This paper decomposes the training objective of MeanFlow into two terms: "Trajectory Flow Matching + Trajectory Consistency." It identifies that the strong negative correlation between their gradients leads to optimization conflicts. Consequently, the authors propose the $\alpha$-Flow objective family, which unifies Flow Matching, Shortcut, and MeanFlow. Using a curriculum strategy that anneals $\alpha$ from 1 to 0, they achieve a 1-NFE FID of 2.58 and a 2-NFE FID of 2.15 on ImageNet-256 using pure DiT trained from scratch.

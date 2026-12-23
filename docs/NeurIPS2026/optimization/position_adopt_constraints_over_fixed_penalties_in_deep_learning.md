@@ -13,13 +13,17 @@ date: 2026-10-26
 content_hash: 4f41251c98b9b9c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/optimization/position_adopt_constraints_over_fixed_penalties_in_deep_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/optimization/position_adopt_constraints_over_fixed_penalties_in_deep_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position: Adopt Constraints Over Fixed Penalties in Deep Learning
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2505.20628](https://arxiv.org/abs/2505.20628)  
 **Code**: [https://github.com/merajhashemi/constraints-vs-penalties](https://github.com/merajhashemi/constraints-vs-penalties)  
 **Area**: Optimization  
-**Keywords**: constrained optimization, fixed weighted-sum penalization, Lagrange multipliers, non-convex deep learning, hyperparameter tuning
+**Keywords**: constrained optimization, fixed weighted-sum penalization, Lagrange multipliers, non-convex deep learning, hyperparameter tuning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/optimization/position_adopt_constraints_over_fixed_penalties_in_deep_learning/](https://en.papernotes.org/NeurIPS2026/optimization/position_adopt_constraints_over_fixed_penalties_in_deep_learning/)  
 
 ## TL;DR
 Challenging the standard deep learning practice of replacing non-negotiable requirements with fixed weighted penalties, this paper demonstrates that scalarization fails geometrically on non-convex objectives, alters problem definitions, and induces severe tuning burdens, advocating for native primal-dual Lagrangian constraint formulations.

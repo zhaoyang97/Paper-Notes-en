@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4c015f89fd8990a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_generation/scenefactor_factored_latent_3d_diffusion_for_controllable_3d_scene_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_generation/scenefactor_factored_latent_3d_diffusion_for_controllable_3d_scene_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SceneFactor: Factored Latent 3D Diffusion for Controllable 3D Scene Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.01801](https://arxiv.org/abs/2412.01801)  
 **Code**: None  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D scene generation, chunk-based diffusion, semantic guidance, editable generation, VQ-VAE
+**Keywords**: 3D scene generation, chunk-based diffusion, semantic guidance, editable generation, VQ-VAE  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_generation/scenefactor_factored_latent_3d_diffusion_for_controllable_3d_scene_generation/](https://en.papernotes.org/CVPR2025/3d_generation/scenefactor_factored_latent_3d_diffusion_for_controllable_3d_scene_generation/)  
 
 ## TL;DR
 

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 3ffe2c5697eb3051
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/trainref_curating_data_with_label_distribution_and_minimal_reference_for_accurat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/trainref_curating_data_with_label_distribution_and_minimal_reference_for_accurat/) for clean math rendering, diagrams, and cross-venue search.
+
 # TrainRef: Curating Data with Label Distributions and Minimal Reference Samples for Accurate Prediction and Reliable Confidence
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jSs8CDsF0A](https://openreview.net/forum?id=jSs8CDsF0A)  
 **Area**: Self-supervised Representation Learning / Learning with Noisy Labels  
-**Keywords**: Noisy Label Learning, Confidence Calibration, Data Curation, Label Distribution, Reference Set
+**Keywords**: Noisy Label Learning, Confidence Calibration, Data Curation, Label Distribution, Reference Set  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/trainref_curating_data_with_label_distribution_and_minimal_reference_for_accurat/](https://en.papernotes.org/ICLR2026/self_supervised/trainref_curating_data_with_label_distribution_and_minimal_reference_for_accurat/)  
 
 ## TL;DR
 TrainRef utilizes a minimal (one sample per class is sufficient) trusted reference set $D_\text{ref}$ as "extrinsic normality" to select clean samples. It rewrites labels from "one-hot classes" into "label distributions." Through a three-phase process—MIM pre-training, influence function filtering, and curation-training co-evolution—it achieves new SOTA performance in both accuracy and Expected Calibration Error (ECE) on CIFAR-100, Animal-10N, and WebVision.

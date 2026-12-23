@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: edb36d175f1228b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/mcts_video_captioning_eval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/mcts_video_captioning_eval/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluating Multimodal Large Language Models on Video Captioning via Monte Carlo Tree Search
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: edb36d175f1228b9
 **Code**: [https://github.com/tjunlp-lab/MCTS-VCB](https://github.com/tjunlp-lab/MCTS-VCB)  
 **Area**: Multimodal VLM  
 **Keywords**: Video Captioning, MCTS, Evaluation Benchmark, Keypoint Generation, Video Understanding  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/mcts_video_captioning_eval/](https://en.papernotes.org/ACL2025/multimodal_vlm/mcts_video_captioning_eval/)  
 
 ## TL;DR
 Proposes the AutoCaption framework, which uses Monte Carlo Tree Search (MCTS) to automatically and iteratively generate fine-grained video captioning keypoints (averaging 122 per video). It builds the MCTS-VCB benchmark to evaluate the video captioning capabilities of 20+ MLLMs, and demonstrates that the generated data can be used for fine-tuning to significantly improve model performance.

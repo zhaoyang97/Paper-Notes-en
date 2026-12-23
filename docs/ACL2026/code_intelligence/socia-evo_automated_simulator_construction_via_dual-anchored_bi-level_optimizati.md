@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3d721d9b01647d85
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/code_intelligence/socia-evo_automated_simulator_construction_via_dual-anchored_bi-level_optimizati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/code_intelligence/socia-evo_automated_simulator_construction_via_dual-anchored_bi-level_optimizati/) for clean math rendering, diagrams, and cross-venue search.
+
 # SOCIA-EVO: Automated Simulator Construction via Dual-Anchored Bi-Level Optimization
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.17351](https://arxiv.org/abs/2604.17351)  
 **Code**: [https://github.com/cruiseresearchgroup/SOCIA/tree/evo](https://github.com/cruiseresearchgroup/SOCIA/tree/evo)  
 **Area**: Code Intelligence  
-**Keywords**: Automated Simulator Construction, Dual-Anchored Evolutionary Framework, Bi-Level Optimization, Strategy Playbook, Distributional Fidelity
+**Keywords**: Automated Simulator Construction, Dual-Anchored Evolutionary Framework, Bi-Level Optimization, Strategy Playbook, Distributional Fidelity  
+**Web**: [https://en.papernotes.org/ACL2026/code_intelligence/socia-evo_automated_simulator_construction_via_dual-anchored_bi-level_optimizati/](https://en.papernotes.org/ACL2026/code_intelligence/socia-evo_automated_simulator_construction_via_dual-anchored_bi-level_optimizati/)  
 
 ## TL;DR
 

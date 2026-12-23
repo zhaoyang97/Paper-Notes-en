@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 05fecc3650bce5c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/depth_stereo/the_midas_touch_for_metric_depth/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/depth_stereo/the_midas_touch_for_metric_depth/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Midas Touch for Metric Depth
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_The_Midas_Touch_for_Metric_Depth_CVPR_2026_paper.html)  
 **Code**: https://mias.group/MTD (Project Page)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Metric Depth, Relative Depth, Depth Completion, Sparse Point Clouds, Geodesics
+**Keywords**: Metric Depth, Relative Depth, Depth Completion, Sparse Point Clouds, Geodesics  
+**Web**: [https://en.papernotes.org/CVPR2026/depth_stereo/the_midas_touch_for_metric_depth/](https://en.papernotes.org/CVPR2026/depth_stereo/the_midas_touch_for_metric_depth/)  
 
 ## TL;DR
 MTD (Midas Touch for Depth) employs a training-free, mathematically interpretable "coarse-to-fine" algorithm to convert relative depth from foundation models into metric depth using extremely sparse 3D seeds (e.g., LiDAR or stereo matching). It aligns local scales via segment-wise graph optimization and performs pixel-level detailing using "discontinuity-aware geodesic cost + dynamic programming." It outperforms SOTA methods like BP-Net, DMD3C, and Marigold-DC in zero-shot depth completion and estimation, with a backend latency of only 1.9 ms.

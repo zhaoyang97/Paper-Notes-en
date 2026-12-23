@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ee1a16cb6186b0a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/posegam_robust_unseen_object_pose_estimation_via_geometry-aware_multi-view_reaso/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/posegam_robust_unseen_object_pose_estimation_via_geometry-aware_multi-view_reaso/) for clean math rendering, diagrams, and cross-venue search.
+
 # PoseGAM: Robust Unseen Object Pose Estimation via Geometry-Aware Multi-View Reasoning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_PoseGAM_Robust_Unseen_Object_Pose_Estimation_via_Geometry-Aware_Multi-View_Reasoning_CVPR_2026_paper.html)  
 **Code**: https://windvchen.github.io/PoseGAM (Project Page)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: 6D pose estimation, unseen objects, multi-view foundation models, geometry injection, synthetic dataset
+**Keywords**: 6D pose estimation, unseen objects, multi-view foundation models, geometry injection, synthetic dataset  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/posegam_robust_unseen_object_pose_estimation_via_geometry-aware_multi-view_reaso/](https://en.papernotes.org/CVPR2026/localization_slam/posegam_robust_unseen_object_pose_estimation_via_geometry-aware_multi-view_reaso/)  
 
 ## TL;DR
 PoseGAM adapts multi-view geometry foundation models like VGGT for 6D object pose estimation, allowing the network to directly perform end-to-end pose regression by processing a "query image + a set of template rendered images with known poses". This completely discards the explicit feature matching of traditional match-then-localize pipelines. Through cross-attention, it injects the object's point maps and point cloud geometry features in the form of "view maps", achieving an average AR improvement of 5.1% across 5 BOP datasets (+17.6% on TUD-L).

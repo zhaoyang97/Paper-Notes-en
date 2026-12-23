@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c4d0e10e1e9cec4c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/graph_learning/kg_rag_recommendation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/graph_learning/kg_rag_recommendation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Knowledge Graph Retrieval-Augmented Generation for LLM-based Recommendation (K-RagRec)
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: c4d0e10e1e9cec4c
 **Code**: Unavailable  
 **Area**: Recommender Systems/Graph Learning  
 **Keywords**: knowledge graph, RAG, LLM recommendation, GNN, sub-graph retrieval  
+**Web**: [https://en.papernotes.org/ACL2025/graph_learning/kg_rag_recommendation/](https://en.papernotes.org/ACL2025/graph_learning/kg_rag_recommendation/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3cc2765720338e77
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/rlvr-world_training_world_models_with_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/rlvr-world_training_world_models_with_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # RLVR-World: Training World Models with Reinforcement Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.13934](https://arxiv.org/abs/2505.13934)  
 **Code**: [GitHub](https://thuml.github.io/RLVR-World)  
 **Area**: World Models / RL Post-Training
-**Keywords**: World Models, RLVR, GRPO, Video Prediction, Autoregressive Generation
+**Keywords**: World Models, RLVR, GRPO, Video Prediction, Autoregressive Generation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/rlvr-world_training_world_models_with_reinforcement_learning/](https://en.papernotes.org/NeurIPS2025/image_generation/rlvr-world_training_world_models_with_reinforcement_learning/)  
 
 ## TL;DR
 

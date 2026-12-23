@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b711b115eed1dd02
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/idlm_inverse-distilled_diffusion_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/idlm_inverse-distilled_diffusion_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # IDLM: Inverse-distilled Diffusion Language Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.19066](https://arxiv.org/abs/2602.19066)  
 **Code**: https://david-cripto.com/idlm (Available)  
 **Area**: LLM Pre-training / Diffusion Language Models / Distillation Acceleration  
-**Keywords**: Diffusion Language Models, Inverse Distillation, Discrete Diffusion, Few-step Sampling, MDLM/Duo
+**Keywords**: Diffusion Language Models, Inverse Distillation, Discrete Diffusion, Few-step Sampling, MDLM/Duo  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/idlm_inverse-distilled_diffusion_language_models/](https://en.papernotes.org/ICML2026/model_compression/idlm_inverse-distilled_diffusion_language_models/)  
 
 ## TL;DR
 This paper extends "Inverse Distillation" from continuous diffusion to discrete text diffusion models. By proving that the unique optimal solution for the IDLM loss under SEDD/MDLM/Duo is the true data distribution $p^*$, and combining simplex relaxation with Gaussian reparameterization to solve the instability of discrete backpropagation, it compresses a 1024-step teacher DLM to 16 or even 4 steps while maintaining GenPPL, Entropy, and MAUVE with almost no degradation.

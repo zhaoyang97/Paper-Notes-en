@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7404c9f8a782f3b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/physical_simulator_in-the-loop_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/physical_simulator_in-the-loop_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Physical Simulator In-the-Loop Video Generation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.06408](https://arxiv.org/abs/2603.06408)  
 **Code**: [https://vcai.mpi-inf.mpg.de/projects/PSIVG](https://vcai.mpi-inf.mpg.de/projects/PSIVG)  
 **Area**: Video Generation / Physical Consistency  
-**Keywords**: Physical Simulator In-the-Loop, Video Diffusion Model, MPM Simulation, Test-Time Optimization, Physically Consistent Generation
+**Keywords**: Physical Simulator In-the-Loop, Video Diffusion Model, MPM Simulation, Test-Time Optimization, Physically Consistent Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/physical_simulator_in-the-loop_video_generation/](https://en.papernotes.org/CVPR2026/video_generation/physical_simulator_in-the-loop_video_generation/)  
 
 ## TL;DR
 PSIVG is proposed as the first training-free inference-time framework that embeds a physical simulator into the video diffusion generation loop. It reconstructs 4D scenes and object meshes from a template video, generates physically consistent trajectories in an MPM simulator, guides video generation with optical flow, and ensures texture consistency of moving objects via Test-Time Consistency Optimization (TTCO), achieving a user preference rate of 82.3%.

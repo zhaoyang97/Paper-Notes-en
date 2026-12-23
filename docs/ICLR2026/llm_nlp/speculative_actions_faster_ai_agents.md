@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 795549ad91625fd8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/speculative_actions_faster_ai_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/speculative_actions_faster_ai_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Speculative Actions: A Lossless Framework for Faster AI Agents
 
 **Conference**: ICLR 2026 Oral  
@@ -22,6 +25,7 @@ content_hash: 795549ad91625fd8
 **Code**: None  
 **Area**: Other  
 **Keywords**: speculative execution, AI agents, latency reduction, lossless acceleration, MDP  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/speculative_actions_faster_ai_agents/](https://en.papernotes.org/ICLR2026/llm_nlp/speculative_actions_faster_ai_agents/)  
 
 ## TL;DR
 Drawing inspiration from CPU speculative execution and LLM speculative decoding, this paper proposes the Speculative Actions framework: while a slow Actor (large model) computes, a fast Speculator (small model) predicts and pre-executes future actions. If the prediction matches, the wait time is skipped to achieve lossless acceleration. The framework reduces latency by 15-30% in scenarios such as Chess, e-commerce, and QA. A confidence-based dynamic branching strategy achieves acceleration effects similar to 3 speculative branches using 40% fewer tokens.

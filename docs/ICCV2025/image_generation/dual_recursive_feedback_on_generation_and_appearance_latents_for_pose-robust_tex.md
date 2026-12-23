@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 7805018f03422fff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/dual_recursive_feedback_on_generation_and_appearance_latents_for_pose-robust_tex/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/dual_recursive_feedback_on_generation_and_appearance_latents_for_pose-robust_tex/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dual Recursive Feedback on Generation and Appearance Latents for Pose-Robust Text-to-Image Diffusion
 
 **Conference**: ICCV 2025
 **Code**: [GitHub](https://github.com/jwonkm/DRF)  
 **Area**: Image Generation
 **Keywords**: T2I diffusion model, controllable generation, pose transfer, appearance fidelity, Score Distillation, training-free
-**Authors**: Jiwon Kim, Pureum Kim, SeonHwa Kim et al. (Korea University, Sookmyung Women's University)
+**Authors**: Jiwon Kim, Pureum Kim, SeonHwa Kim et al. (Korea University, Sookmyung Women's University)  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/dual_recursive_feedback_on_generation_and_appearance_latents_for_pose-robust_tex/](https://en.papernotes.org/ICCV2025/image_generation/dual_recursive_feedback_on_generation_and_appearance_latents_for_pose-robust_tex/)  
 
 ## TL;DR
 

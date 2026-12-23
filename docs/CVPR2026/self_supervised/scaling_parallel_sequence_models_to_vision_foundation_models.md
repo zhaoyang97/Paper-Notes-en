@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 76df7b99501a9446
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/scaling_parallel_sequence_models_to_vision_foundation_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/scaling_parallel_sequence_models_to_vision_foundation_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Parallel Sequence Models to Vision Foundation Models
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 76df7b99501a9446
 **Code**: None  
 **Area**: Vision Foundation Models / Self-supervised Representation Learning  
 **Keywords**: Sub-quadratic operators, Spatial Propagation Network, Cross-operator distillation, High-resolution encoder, CLIP pre-training  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/scaling_parallel_sequence_models_to_vision_foundation_models/](https://en.papernotes.org/CVPR2026/self_supervised/scaling_parallel_sequence_models_to_vision_foundation_models/)  
 
 ## TL;DR
 This paper transforms the linear-complexity 2D Spatial Propagation Network (GSPN) into a compressed latent space version (C-GSPN) and uses two-stage cross-operator distillation to transfer knowledge from an attention-based teacher. It marks the first successful push of sub-quadratic operators to CLIP-level vision foundation model pre-training—achieving 2× faster block-level latency than FlashAttention at 1K resolution, a 2.1% improvement in segmentation, and zero-shot accuracy approaching attention baselines.

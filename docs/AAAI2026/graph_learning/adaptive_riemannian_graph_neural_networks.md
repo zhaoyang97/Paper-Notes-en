@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8587f13de050ba2b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/graph_learning/adaptive_riemannian_graph_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/graph_learning/adaptive_riemannian_graph_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Riemannian Graph Neural Networks
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.02600](https://arxiv.org/abs/2508.02600)  
 **Code**: Available (public repository, built on PyG + Geoopt)  
 **Area**: Graph Neural Networks / Geometric Deep Learning
-**Keywords**: Riemannian geometry, adaptive metric tensor, Ricci flow regularization, geometric heterogeneity, message passing
+**Keywords**: Riemannian geometry, adaptive metric tensor, Ricci flow regularization, geometric heterogeneity, message passing  
+**Web**: [https://en.papernotes.org/AAAI2026/graph_learning/adaptive_riemannian_graph_neural_networks/](https://en.papernotes.org/AAAI2026/graph_learning/adaptive_riemannian_graph_neural_networks/)  
 
 ## TL;DR
 

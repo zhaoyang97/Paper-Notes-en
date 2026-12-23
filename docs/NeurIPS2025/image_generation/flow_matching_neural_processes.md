@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 671a81250035aac4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/flow_matching_neural_processes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/flow_matching_neural_processes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flow Matching Neural Processes
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.23853](https://arxiv.org/abs/2512.23853)  
 **Code**: [danrsm/flowNP](https://github.com/danrsm/flowNP)  
 **Area**: Image Generation
-**Keywords**: neural processes, flow matching, stochastic processes, conditional generation, transformer
+**Keywords**: neural processes, flow matching, stochastic processes, conditional generation, transformer  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/flow_matching_neural_processes/](https://en.papernotes.org/NeurIPS2025/image_generation/flow_matching_neural_processes/)  
 
 ## TL;DR
 

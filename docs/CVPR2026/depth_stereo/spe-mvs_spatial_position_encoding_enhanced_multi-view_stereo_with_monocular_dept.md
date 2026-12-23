@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1ee0bf5b32fa57c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/depth_stereo/spe-mvs_spatial_position_encoding_enhanced_multi-view_stereo_with_monocular_dept/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/depth_stereo/spe-mvs_spatial_position_encoding_enhanced_multi-view_stereo_with_monocular_dept/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPE-MVS: Spatial Position Encoding Enhanced Multi-View Stereo with Monocular Depth Priors
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_SPE-MVS_Spatial_Position_Encoding_Enhanced_Multi-View_Stereo_with_Monocular_Depth_CVPR_20_paper.html)  
 **Code**: https://github.com/bdwsq1996/SPE-MVS  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Multi-View Stereo, Spatial Position Encoding, Monocular Depth Priors, Cost Volume, Weak-texture Reconstruction
+**Keywords**: Multi-View Stereo, Spatial Position Encoding, Monocular Depth Priors, Cost Volume, Weak-texture Reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2026/depth_stereo/spe-mvs_spatial_position_encoding_enhanced_multi-view_stereo_with_monocular_dept/](https://en.papernotes.org/CVPR2026/depth_stereo/spe-mvs_spatial_position_encoding_enhanced_multi-view_stereo_with_monocular_dept/)  
 
 ## TL;DR
 SPE-MVS utilizes metric monocular depth priors to construct a "Spatial Position Encoding (SPE)" in a unified coordinate system for each pixel across views. This encoding is fed into feature extraction and cost volume construction alongside the images. A monocular depth-guided two-stage refinement module is then used to polish the probability maps, significantly improving MVS reconstruction quality in areas where photometric matching fails, such as weak-textured and non-Lambertian surfaces.

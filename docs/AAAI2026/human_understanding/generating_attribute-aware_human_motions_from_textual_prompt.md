@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f3f84872f5f75248
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/human_understanding/generating_attribute-aware_human_motions_from_textual_prompt/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/human_understanding/generating_attribute-aware_human_motions_from_textual_prompt/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generating Attribute-Aware Human Motions from Textual Prompt
 
 **Conference**: AAAI 2026
 **arXiv**: [2506.21912](https://arxiv.org/abs/2506.21912)  
 **Code**: None  
 **Area**: Human Understanding
-**Keywords**: Human motion generation, attribute-awareness, causal decoupling, VQVAE, text-driven
+**Keywords**: Human motion generation, attribute-awareness, causal decoupling, VQVAE, text-driven  
+**Web**: [https://en.papernotes.org/AAAI2026/human_understanding/generating_attribute-aware_human_motions_from_textual_prompt/](https://en.papernotes.org/AAAI2026/human_understanding/generating_attribute-aware_human_motions_from_textual_prompt/)  
 
 ## TL;DR
 

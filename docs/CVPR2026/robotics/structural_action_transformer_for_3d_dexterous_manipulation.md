@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5e4e068b18d9bea6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/structural_action_transformer_for_3d_dexterous_manipulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/structural_action_transformer_for_3d_dexterous_manipulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Structural Action Transformer for 3D Dexterous Manipulation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lei_Structural_Action_Transformer_for_3D_Dexterous_Manipulation_CVPR_2026_paper.html)  
 **Code**: None (Project Page: [SAT](https://xiaohanlei.github.io/projects/SAT))  
 **Area**: Robotics / Embodied AI (3D Dexterous Manipulation)  
-**Keywords**: Dexterous Manipulation, Cross-Embodiment Transfer, Action Representation, Flow Matching, Point Cloud Strategy
+**Keywords**: Dexterous Manipulation, Cross-Embodiment Transfer, Action Representation, Flow Matching, Point Cloud Strategy  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/structural_action_transformer_for_3d_dexterous_manipulation/](https://en.papernotes.org/CVPR2026/robotics/structural_action_transformer_for_3d_dexterous_manipulation/)  
 
 ## TL;DR
 SAT flips dexterous action chunks from "temporally ordered action vectors $(T,D_a)$" to "joint-ordered trajectory sequences $(D_a,T)$." This allows the Transformer to naturally handle heterogeneous embodiments by treating the number of joints as a variable sequence length. Coupled with an Embodied Joint Codebook describing kinematic roles and Flow Matching to generate actions from 3D point clouds, the model outperforms 2D/3D baselines on 11 simulation and 6 real-world bimanual tasks with only 19.36M parameters.

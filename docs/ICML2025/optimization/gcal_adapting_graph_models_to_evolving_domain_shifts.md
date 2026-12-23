@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 954704f66549ead8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/gcal_adapting_graph_models_to_evolving_domain_shifts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/gcal_adapting_graph_models_to_evolving_domain_shifts/) for clean math rendering, diagrams, and cross-venue search.
+
 # GCAL: Adapting Graph Models to Evolving Domain Shifts
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.16860](https://arxiv.org/abs/2505.16860)  
 **Code**: [https://github.com/joe817/GCAL](https://github.com/joe817/GCAL)  
 **Area**: Optimization  
-**Keywords**: Graph Continual Learning, Domain Adaptation, Catastrophic Forgetting, Memory Replay, Information Bottleneck
+**Keywords**: Graph Continual Learning, Domain Adaptation, Catastrophic Forgetting, Memory Replay, Information Bottleneck  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/gcal_adapting_graph_models_to_evolving_domain_shifts/](https://en.papernotes.org/ICML2025/optimization/gcal_adapting_graph_models_to_evolving_domain_shifts/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5cfbe7d0835da658
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/medical_imaging/eeg-based_multimodal_learning_via_hyperbolic_mixture-of-curvature_experts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/medical_imaging/eeg-based_multimodal_learning_via_hyperbolic_mixture-of-curvature_experts/) for clean math rendering, diagrams, and cross-venue search.
+
 # EEG-Based Multimodal Learning via Hyperbolic Mixture-of-Curvature Experts
 
 **Conference**: ICML 2026  
 **arXiv**: [2604.12579](https://arxiv.org/abs/2604.12579)  
 **Code**: The paper states "Code will be released", currently not public  
 **Area**: Medical Imaging / Brain-Computer Interface / Multimodal Learning / Hyperbolic Geometry  
-**Keywords**: EEG, Mixture-of-Curvature, Lorentz Manifold, Cross-subject generalization, δ-hyperbolicity
+**Keywords**: EEG, Mixture-of-Curvature, Lorentz Manifold, Cross-subject generalization, δ-hyperbolicity  
+**Web**: [https://en.papernotes.org/ICML2026/medical_imaging/eeg-based_multimodal_learning_via_hyperbolic_mixture-of-curvature_experts/](https://en.papernotes.org/ICML2026/medical_imaging/eeg-based_multimodal_learning_via_hyperbolic_mixture-of-curvature_experts/)  
 
 ## TL;DR
 EEG-MoCE assigns a Lorentz manifold expert with **learnable curvature** to each modality in EEG-based multimodal learning (emotion/sleep/cognition). It utilizes curvature-aware attention, where "higher curvature signifies richer hierarchical structure and thus higher weight in fusion," to perform cross-modal integration. This approach achieves cross-subject accuracy gains of +14.14%, +3.34%, and +7.98% on the EAV, ISRUC, and Cognitive datasets, respectively.

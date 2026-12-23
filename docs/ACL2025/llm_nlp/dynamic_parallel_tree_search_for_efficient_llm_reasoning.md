@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 2129def92934cb5d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/dynamic_parallel_tree_search_for_efficient_llm_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/dynamic_parallel_tree_search_for_efficient_llm_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic Parallel Tree Search for Efficient LLM Reasoning
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.16235](https://arxiv.org/abs/2502.16235)  
 **Code**: Not publicly released  
 **Area**: LLM/NLP  
-**Keywords**: Tree of Thoughts, Tree Search, Parallel Inference, MCTS, LLM Inference Acceleration, Early Stopping, Deep Search
+**Keywords**: Tree of Thoughts, Tree Search, Parallel Inference, MCTS, LLM Inference Acceleration, Early Stopping, Deep Search  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/dynamic_parallel_tree_search_for_efficient_llm_reasoning/](https://en.papernotes.org/ACL2025/llm_nlp/dynamic_parallel_tree_search_for_efficient_llm_reasoning/)  
 
 ## TL;DR
 

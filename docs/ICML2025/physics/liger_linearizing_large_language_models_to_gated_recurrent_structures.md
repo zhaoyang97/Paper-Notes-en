@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d085db4ad3643baf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/physics/liger_linearizing_large_language_models_to_gated_recurrent_structures/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/physics/liger_linearizing_large_language_models_to_gated_recurrent_structures/) for clean math rendering, diagrams, and cross-venue search.
+
 # Liger: Linearizing Large Language Models to Gated Recurrent Structures
 
 **Conference**: ICML2025  
 **arXiv**: [2503.01496](https://arxiv.org/abs/2503.01496)  
 **Code**: [OpenSparseLLMs/Linearization](https://github.com/OpenSparseLLMs/Linearization)  
 **Area**: Model Compression  
-**Keywords**: LLM Linearization, Gated Linear Recurrent, Linear Attention, LoRA, Sliding Window Attention
+**Keywords**: LLM Linearization, Gated Linear Recurrent, Linear Attention, LoRA, Sliding Window Attention  
+**Web**: [https://en.papernotes.org/ICML2025/physics/liger_linearizing_large_language_models_to_gated_recurrent_structures/](https://en.papernotes.org/ICML2025/physics/liger_linearizing_large_language_models_to_gated_recurrent_structures/)  
 
 ## TL;DR
 Liger converts pretrained Transformer LLMs into gated linear recurrent structures without adding extra parameters by reusing the Key projection matrix to construct the gating mechanism. It recovers up to 93% of the original model's performance using only 0.02% of the pretraining tokens, while achieving linear-time inference and constant memory overhead.

@@ -14,6 +14,9 @@ content_hash: e45d0ee5864b4206
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_agent/servelearnbench_how_well_can_agents_self-improve_from_serving_experience/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_agent/servelearnbench_how_well_can_agents_self-improve_from_serving_experience/) for clean math rendering, diagrams, and cross-venue search.
+
 # ServeLearnBench: How Well Can Agents Self-Improve from Serving Experience?
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=ln32dm0b7b](https://openreview.net/forum?id=ln32dm0b7b)  
 **Code**: [https://github.com/Infini-AI-Lab/ServeLearnBench](https://github.com/Infini-AI-Lab/ServeLearnBench)  
 **Area**: LLM Agent  
-**Keywords**: Continual Agent Learning, Evolving Environment Benchmark, Serving Experience, Memory & Skill Harnesses, Exploration & Knowledge Acquisition
+**Keywords**: Continual Agent Learning, Evolving Environment Benchmark, Serving Experience, Memory & Skill Harnesses, Exploration & Knowledge Acquisition  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_agent/servelearnbench_how_well_can_agents_self-improve_from_serving_experience/](https://en.papernotes.org/ICLR2027/llm_agent/servelearnbench_how_well_can_agents_self-improve_from_serving_experience/)  
 
 ## TL;DR
 This paper formalizes the Evolving-Environment Streaming Dataset (EESD) paradigm and introduces ServeLearnBench (3 domains, 9 difficulty scenarios, 53 environment windows, 7,718 tasks) to evaluate 6 frontier models across 5 continual-learning harnesses under hidden, evolving policies, exposing major gaps in learning reliability, adaptation cost and collateral degradation, and behavioral exploration.

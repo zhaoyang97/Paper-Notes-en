@@ -15,13 +15,17 @@ date: '2026-11-10'
 content_hash: 483c78093b5d9652
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_safety/addressing_corpus_knowledge_poisoning_attacks_on_rag_using_sparse_1399/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_safety/addressing_corpus_knowledge_poisoning_attacks_on_rag_using_sparse_1399/) for clean math rendering, diagrams, and cross-venue search.
+
 # Addressing Corpus Knowledge Poisoning Attacks on RAG Using Sparse Attention
 
 **Conference**: EMNLP 2026  
 **Paper**: [https://aclanthology.org/2026.emnlp-main.1399/](https://aclanthology.org/2026.emnlp-main.1399/)  
 **Code**: [https://github.com/sagiede/SDAG](https://github.com/sagiede/SDAG)  
 **Area**: Safety  
-**Keywords**: Retrieval-Augmented Generation (RAG), Corpus Knowledge Poisoning, Sparse Attention, Decoder-only LLMs, Block-sparse Attention
+**Keywords**: Retrieval-Augmented Generation (RAG), Corpus Knowledge Poisoning, Sparse Attention, Decoder-only LLMs, Block-sparse Attention  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_safety/addressing_corpus_knowledge_poisoning_attacks_on_rag_using_sparse_1399/](https://en.papernotes.org/EMNLP2026/llm_safety/addressing_corpus_knowledge_poisoning_attacks_on_rag_using_sparse_1399/)  
 
 ## TL;DR
 

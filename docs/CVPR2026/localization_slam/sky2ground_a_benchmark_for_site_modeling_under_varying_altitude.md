@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ea115fa93a0883ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/sky2ground_a_benchmark_for_site_modeling_under_varying_altitude/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/sky2ground_a_benchmark_for_site_modeling_under_varying_altitude/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sky2Ground: A Benchmark for Site Modeling under Varying Altitude
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.13740](https://arxiv.org/abs/2603.13740)  
 **Code**: Coming soon  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Cross-view Localization, Satellite-Aerial-Ground, Multi-altitude 3D Reconstruction, Gaussian Splatting, Curriculum Learning
+**Keywords**: Cross-view Localization, Satellite-Aerial-Ground, Multi-altitude 3D Reconstruction, Gaussian Splatting, Curriculum Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/sky2ground_a_benchmark_for_site_modeling_under_varying_altitude/](https://en.papernotes.org/CVPR2026/localization_slam/sky2ground_a_benchmark_for_site_modeling_under_varying_altitude/)  
 
 ## TL;DR
 This paper introduces the Sky2Ground dataset (51 scenes, 80k images, unified coverage of synthetic and real images across satellite, aerial, and ground views) and the SkyNet model (dual-stream encoder + masked satellite attention + progressive view sampling). It represents the first systematic study of joint camera localization across ground, aerial, and satellite perspectives, achieving gains of 9.6% in RRA@5 and 18.1% in RTA@5.

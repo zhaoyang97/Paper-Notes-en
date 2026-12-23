@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8ad46c06e537ac1b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/faster_and_better_3d_splatting_via_group_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/faster_and_better_3d_splatting_via_group_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Faster and Better 3D Splatting via Group Training
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.07608](https://arxiv.org/abs/2412.07608)  
 **Code**: [Project Page](https://chengbo-wang.github.io/3DGS-with-Group-Training/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Training Acceleration, Group Training, Opacity-based Sampling, Novel View Synthesis
+**Keywords**: 3D Gaussian Splatting, Training Acceleration, Group Training, Opacity-based Sampling, Novel View Synthesis  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/faster_and_better_3d_splatting_via_group_training/](https://en.papernotes.org/ICCV2025/3d_reconstruction/faster_and_better_3d_splatting_via_group_training/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 019729c31a21c6d6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/not_all_models_suit_expert_offloading_on_local_routing_consistency_of_mixture-of/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/not_all_models_suit_expert_offloading_on_local_routing_consistency_of_mixture-of/) for clean math rendering, diagrams, and cross-venue search.
+
 # Not All Models Suit Expert Offloading: On Local Routing Consistency of Mixture-of-Expert Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2XMAUP74ig](https://openreview.net/forum?id=2XMAUP74ig)  
 **Code**: https://github.com/ljcleo/moe-lrc  
 **Area**: LLM Efficiency  
-**Keywords**: Mixture-of-Experts, Expert Offloading, Routing Consistency, Cache Hit Rate, Edge Deployment
+**Keywords**: Mixture-of-Experts, Expert Offloading, Routing Consistency, Cache Hit Rate, Edge Deployment  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/not_all_models_suit_expert_offloading_on_local_routing_consistency_of_mixture-of/](https://en.papernotes.org/ICLR2026/llm_efficiency/not_all_models_suit_expert_offloading_on_local_routing_consistency_of_mixture-of/)  
 
 ## TL;DR
 This paper proposes two metrics, SRP and SCH, to quantify the "Local Routing Consistency" (whether consecutive tokens tend to activate the same set of experts) of MoE models. Through systematic analysis of 20 real-world MoE LLMs and a series of controlled TOY models, it reveals trade-offs between local load balancing and routing consistency. Key findings include that shared experts hurt consistency while domain-specialized experts enhance it. The paper concludes with the deployment insight that a cache size of twice the number of active experts is most cost-effective.

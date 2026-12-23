@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 53d87265f92d576a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/social_computing/exploring_the_impact_of_instruction-tuning_on_llms_susceptibility_to_misinformat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/social_computing/exploring_the_impact_of_instruction-tuning_on_llms_susceptibility_to_misinformat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring the Impact of Instruction-Tuning on LLMs' Susceptibility to Misinformation
 
 **Conference**: ACL 2025  
 **arXiv**: [2507.18203](https://arxiv.org/abs/2507.18203)  
 **Code**: None  
 **Area**: Social Computing  
-**Keywords**: instruction-tuning, misinformation, sycophancy, knowledge conflict, user-role bias
+**Keywords**: instruction-tuning, misinformation, sycophancy, knowledge conflict, user-role bias  
+**Web**: [https://en.papernotes.org/ACL2025/social_computing/exploring_the_impact_of_instruction-tuning_on_llms_susceptibility_to_misinformat/](https://en.papernotes.org/ACL2025/social_computing/exploring_the_impact_of_instruction-tuning_on_llms_susceptibility_to_misinformat/)  
 
 ## TL;DR
 This paper presents the first systematic study on how instruction-tuning affects the susceptibility of LLMs to misinformation. The authors find that instruction-tuning shifts the model's trust from the assistant-role to the user-role, with susceptibility peaking when misinformation is presented as an independent user-turn, thereby revealing a "side effect" of instruction-tuning.

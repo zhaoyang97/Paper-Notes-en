@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 661e49831c2ea885
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/unleashing_the_power_of_chain-of-prediction_for_monocular_3d_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/unleashing_the_power_of_chain-of-prediction_for_monocular_3d_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unleashing the Power of Chain-of-Prediction for Monocular 3D Object Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Unleashing_the_Power_of_Chain-of-Prediction_for_Monocular_3D_Object_Detection_CVPR_2026_paper.html)  
 **Code**: https://github.com/alanzhangcs/MonoCoP  
 **Area**: Autonomous Driving  
-**Keywords**: Monocular 3D Detection, Attribute Correlation, Chain-of-Prediction, Uncertainty Routing, Depth Estimation
+**Keywords**: Monocular 3D Detection, Attribute Correlation, Chain-of-Prediction, Uncertainty Routing, Depth Estimation  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/unleashing_the_power_of_chain-of-prediction_for_monocular_3d_object_detection/](https://en.papernotes.org/CVPR2026/autonomous_driving/unleashing_the_power_of_chain-of-prediction_for_monocular_3d_object_detection/)  
 
 ## TL;DR
 MonoCoP transforms the coupled attributes of size, orientation, and depth in monocular 3D detection from "independent parallel prediction" to **feature-level chain-of-prediction** (size→orientation→depth propagation with residual aggregation). It employs an **Uncertainty-Guided Selector** to dynamically switch between chain and parallel paths, significantly improving 3D detection performance on KITTI, nuScenes, and Waymo, especially for distant objects.

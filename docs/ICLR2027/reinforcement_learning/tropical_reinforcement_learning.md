@@ -14,13 +14,17 @@ content_hash: 943e97f869978866
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/reinforcement_learning/tropical_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/reinforcement_learning/tropical_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tropical Reinforcement Learning
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.02478](https://arxiv.org/abs/2610.02478)  
 **OpenReview**: [https://openreview.net/forum?id=edIoUy5lh2](https://openreview.net/forum?id=edIoUy5lh2)  
 **Area**: Reinforcement Learning  
-**Keywords**: Tropical RL, Compositional Reasoning, Max-Plus Semiring, Policy Optimization, Trajectory Composition
+**Keywords**: Tropical RL, Compositional Reasoning, Max-Plus Semiring, Policy Optimization, Trajectory Composition  
+**Web**: [https://en.papernotes.org/ICLR2027/reinforcement_learning/tropical_reinforcement_learning/](https://en.papernotes.org/ICLR2027/reinforcement_learning/tropical_reinforcement_learning/)  
 
 ## TL;DR
 This paper introduces Tropical Reinforcement Learning and its practical algorithm Tropic, replacing probability summation over alternative trajectories with the maximum (the max-plus semiring) so language models can assemble verified solutions from fragments across separate rollouts, outperforming the strongest on-policy baselines by up to 16.2 percentage points across four agentic benchmarks.

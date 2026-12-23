@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b9496748921ef36a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/sample_lottery_unsupervised_discovery_of_critical_instances_for_llm_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/sample_lottery_unsupervised_discovery_of_critical_instances_for_llm_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sample Lottery: Unsupervised Discovery of Critical Instances for LLM Reasoning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=76OZBE4Rb6](https://openreview.net/forum?id=76OZBE4Rb6)  
 **Code**: https://github.com/YushengZhao/SampleLottery  
 **Area**: LLM Reasoning / RLVR / Data Selection  
-**Keywords**: Lottery Sample Hypothesis, Process Volatility, Outcome Volatility, Conformal Prediction, GRPO
+**Keywords**: Lottery Sample Hypothesis, Process Volatility, Outcome Volatility, Conformal Prediction, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/sample_lottery_unsupervised_discovery_of_critical_instances_for_llm_reasoning/](https://en.papernotes.org/ICLR2026/llm_reasoning/sample_lottery_unsupervised_discovery_of_critical_instances_for_llm_reasoning/)  
 
 ## TL;DR
 This paper proposes the "Lottery Sample Hypothesis"—asserting that a minimal subset exists within the RLVR training set which, when used for training alone, can approximate the performance of the full dataset. The authors design an unsupervised selection framework, CONST, which characterizes the potential value of each problem using "Process Volatility + Outcome Volatility." By using the size of the conformal prediction set as a filtering criterion, the approach achieves reasoning performance close to that of the full dataset while labeling and training on < 0.5% of samples, outperforming various baselines by an average of 10.97%.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 5bb93e969bcf7992
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/target-agnostic_calibration_under_distribution_shift_with_frequency-aware_gradie/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/target-agnostic_calibration_under_distribution_shift_with_frequency-aware_gradie/) for clean math rendering, diagrams, and cross-venue search.
+
 # Target-Agnostic Calibration under Distribution Shift with Frequency-Aware Gradient Rectification
 
 **Conference**: ICML 2026  
 **arXiv**: [2508.19830](https://arxiv.org/abs/2508.19830)  
 **Code**: https://github.com/YilinZhang107/FGR-Calib (Available)  
 **Area**: Interpretability / Confidence Calibration / Distribution Shift Robustness  
-**Keywords**: Calibration, Distribution Shift, DCT Low-pass Filtering, Gradient Projection, Domain-Invariant Features
+**Keywords**: Calibration, Distribution Shift, DCT Low-pass Filtering, Gradient Projection, Domain-Invariant Features  
+**Web**: [https://en.papernotes.org/ICML2026/others/target-agnostic_calibration_under_distribution_shift_with_frequency-aware_gradie/](https://en.papernotes.org/ICML2026/others/target-agnostic_calibration_under_distribution_shift_with_frequency-aware_gradie/)  
 
 ## TL;DR
 FGR employs DCT low-pass filtering to remove high-frequency spurious shortcuts from training images to achieve more accurate OOD calibration. It resolves the gradient conflict between "improving calibration" and "maintaining ID performance" through a geometric projection as a hard constraint, suppressing OOD ECE while preserving ID performance without hyperparameter tuning for loss weights.

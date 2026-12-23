@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2ccbbe5854640d71
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/traversing_distortion-perception_tradeoff_using_a_single_score-based_generative_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/traversing_distortion-perception_tradeoff_using_a_single_score-based_generative_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Traversing Distortion-Perception Tradeoff Using a Single Score-Based Generative Model
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.20297](https://arxiv.org/abs/2503.20297)  
 **Code**: None  
 **Area**: Diffusion Models  
-**Keywords**: Distortion-Perception Tradeoff, Diffusion Models, Inverse Problems, Variance Scaling, MMSE Estimation
+**Keywords**: Distortion-Perception Tradeoff, Diffusion Models, Inverse Problems, Variance Scaling, MMSE Estimation  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/traversing_distortion-perception_tradeoff_using_a_single_score-based_generative_/](https://en.papernotes.org/CVPR2025/image_generation/traversing_distortion-perception_tradeoff_using_a_single_score-based_generative_/)  
 
 ## TL;DR
 

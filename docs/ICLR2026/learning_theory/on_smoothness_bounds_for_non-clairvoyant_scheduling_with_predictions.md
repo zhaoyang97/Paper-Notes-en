@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 76ed46b7fe6f75cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/on_smoothness_bounds_for_non-clairvoyant_scheduling_with_predictions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/on_smoothness_bounds_for_non-clairvoyant_scheduling_with_predictions/) for clean math rendering, diagrams, and cross-venue search.
+
 # On Smoothness Bounds for Non-Clairvoyant Scheduling with Predictions
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Zcn4n57lHg](https://openreview.net/forum?id=Zcn4n57lHg)  
 **Code**: None  
 **Area**: Theory of Learning-Augmented Algorithms / Online Scheduling  
-**Keywords**: Algorithms with Predictions, Smoothness, Non-Clairvoyant Scheduling, Competitive Ratio, Adversarial Lower Bounds
+**Keywords**: Algorithms with Predictions, Smoothness, Non-Clairvoyant Scheduling, Competitive Ratio, Adversarial Lower Bounds  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/on_smoothness_bounds_for_non-clairvoyant_scheduling_with_predictions/](https://en.papernotes.org/ICLR2026/learning_theory/on_smoothness_bounds_for_non-clairvoyant_scheduling_with_predictions/)  
 
 ## TL;DR
 This paper redefines the "smoothness" metric in algorithms with predictions by measuring the competitive ratio only on subsets of instances where the "prediction actually provides additional information," thereby preventing the old definition from being contaminated by uninformative instances. Under this new metric, the paper provides tighter lower bounds and matching algorithms for three types of non-clairvoyant scheduling problems (single-machine total completion time: $\eta$ lower bound + $\eta^2$ algorithm; identical parallel machine makespan: $2-O(\eta^{-2})$ lower bound + $O(\eta^2)$ algorithm; related machine makespan: tight $\lceil\log\eta\rceil$ bound).

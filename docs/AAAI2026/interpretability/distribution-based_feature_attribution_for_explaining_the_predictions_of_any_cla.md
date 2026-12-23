@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 42963821b110e3e6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/interpretability/distribution-based_feature_attribution_for_explaining_the_predictions_of_any_cla/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/interpretability/distribution-based_feature_attribution_for_explaining_the_predictions_of_any_cla/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distribution-Based Feature Attribution for Explaining the Predictions of Any Classifier
 
 **Conference**: AAAI 2026 (Oral)  
 **arXiv**: [2511.09332](https://arxiv.org/abs/2511.09332)  
 **Code**: None  
 **Area**: Explainable AI / Feature Attribution  
-**Keywords**: Feature attribution, explainable AI, kernel density estimation, model-agnostic, distributional methods
+**Keywords**: Feature attribution, explainable AI, kernel density estimation, model-agnostic, distributional methods  
+**Web**: [https://en.papernotes.org/AAAI2026/interpretability/distribution-based_feature_attribution_for_explaining_the_predictions_of_any_cla/](https://en.papernotes.org/AAAI2026/interpretability/distribution-based_feature_attribution_for_explaining_the_predictions_of_any_cla/)  
 
 ## TL;DR
 

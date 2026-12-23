@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 442c1d7585838604
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/coft_counterfactual-conformal_decoding_for_fair_chain-of-thought_reasoning_in_la/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/coft_counterfactual-conformal_decoding_for_fair_chain-of-thought_reasoning_in_la/) for clean math rendering, diagrams, and cross-venue search.
+
 # COFT: Counterfactual-Conformal Decoding for Fair Chain-of-Thought Reasoning in Large Language Models
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 442c1d7585838604
 **Code**: None  
 **Area**: Safety  
 **Keywords**: Counterfactual fairness, conformal prediction, chain-of-thought debiasing, decoding-time intervention, training-free debiasing  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/coft_counterfactual-conformal_decoding_for_fair_chain-of-thought_reasoning_in_la/](https://en.papernotes.org/ICML2026/llm_safety/coft_counterfactual-conformal_decoding_for_fair_chain-of-thought_reasoning_in_la/)  
 
 ## TL;DR
 

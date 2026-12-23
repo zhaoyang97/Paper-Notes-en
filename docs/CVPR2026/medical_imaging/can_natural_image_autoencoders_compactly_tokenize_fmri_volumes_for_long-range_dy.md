@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cc200fb4afb04e89
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/can_natural_image_autoencoders_compactly_tokenize_fmri_volumes_for_long-range_dy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/can_natural_image_autoencoders_compactly_tokenize_fmri_volumes_for_long-range_dy/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can Natural Image Autoencoders Compactly Tokenize fMRI Volumes for Long-Range Dynamics Modeling?
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.03619](https://arxiv.org/abs/2604.03619)  
 **Code**: [GitHub](https://github.com/beotborry/TABLeT)  
 **Area**: Medical Imaging  
-**Keywords**: fMRI analysis, Autoencoder transfer, Long-range modeling, Transformer, Masked token modeling
+**Keywords**: fMRI analysis, Autoencoder transfer, Long-range modeling, Transformer, Masked token modeling  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/can_natural_image_autoencoders_compactly_tokenize_fmri_volumes_for_long-range_dy/](https://en.papernotes.org/CVPR2026/medical_imaging/can_natural_image_autoencoders_compactly_tokenize_fmri_volumes_for_long-range_dy/)  
 
 ## TL;DR
 TABLeT is proposed, utilizing a pre-trained 2D natural image autoencoder (DCAE) to compress 3D fMRI volumes into just 27 continuous tokens. Paired with a simple Transformer encoder, it achieves unprecedented long-range temporal modeling (256 frames), surpassing SOTA voxel-based methods on tasks across UKB, HCP, and ADHD-200 with significantly improved computational efficiency.

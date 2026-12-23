@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d8e2e8a39fb8cfc5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_restoration/blur-robust_detection_via_feature_restoration_an_end-to-end_framework_for_prior-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_restoration/blur-robust_detection_via_feature_restoration_an_end-to-end_framework_for_prior-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Blur-Robust Detection via Feature Restoration: An End-to-End Framework for Prior-Guided Infrared UAV Target Detection
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.14371](https://arxiv.org/abs/2511.14371)  
 **Code**: [IVPLaboratory/JFD3](https://github.com/IVPLaboratory/JFD3)  
 **Area**: Image Restoration
-**Keywords**: Motion blur, infrared UAV target detection, feature-domain deblurring, frequency structure guidance, end-to-end joint framework
+**Keywords**: Motion blur, infrared UAV target detection, feature-domain deblurring, frequency structure guidance, end-to-end joint framework  
+**Web**: [https://en.papernotes.org/AAAI2026/image_restoration/blur-robust_detection_via_feature_restoration_an_end-to-end_framework_for_prior-/](https://en.papernotes.org/AAAI2026/image_restoration/blur-robust_detection_via_feature_restoration_an_end-to-end_framework_for_prior-/)  
 
 ## TL;DR
 This paper proposes JFD3, an end-to-end dual-branch framework that performs deblurring in the feature domain rather than the image domain, and leverages frequency structure priors to guide the detection network, achieving high-accuracy real-time infrared UAV target detection under motion blur conditions.

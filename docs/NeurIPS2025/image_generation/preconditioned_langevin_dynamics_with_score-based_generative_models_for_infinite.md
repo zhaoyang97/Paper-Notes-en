@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fae79d3a4669e135
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/preconditioned_langevin_dynamics_with_score-based_generative_models_for_infinite/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/preconditioned_langevin_dynamics_with_score-based_generative_models_for_infinite/) for clean math rendering, diagrams, and cross-venue search.
+
 # Preconditioned Langevin Dynamics with Score-Based Generative Models for Infinite-Dimensional Linear Bayesian Inverse Problems
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.18276](https://arxiv.org/abs/2505.18276)  
 **Code**: Unavailable  
 **Area**: Diffusion Models / Image Generation
-**Keywords**: Preconditioned Langevin dynamics, score-based generative models, infinite-dimensional Bayesian inverse problems, function space, optimal preconditioner
+**Keywords**: Preconditioned Langevin dynamics, score-based generative models, infinite-dimensional Bayesian inverse problems, function space, optimal preconditioner  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/preconditioned_langevin_dynamics_with_score-based_generative_models_for_infinite/](https://en.papernotes.org/NeurIPS2025/image_generation/preconditioned_langevin_dynamics_with_score-based_generative_models_for_infinite/)  
 
 ## TL;DR
 This paper rigorously analyzes score-based generative model (SGM)-driven Langevin posterior samplers in infinite-dimensional Hilbert spaces, derives for the first time convergence bounds that explicitly depend on score approximation errors, and identifies an optimal preconditioner that jointly depends on the forward operator and score errors, guaranteeing uniform convergence rates across all posterior modes.

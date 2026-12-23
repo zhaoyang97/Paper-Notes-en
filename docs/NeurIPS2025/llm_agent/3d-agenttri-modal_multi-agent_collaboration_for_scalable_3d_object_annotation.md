@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 25e41ab6ee343a6e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/3d-agenttri-modal_multi-agent_collaboration_for_scalable_3d_object_annotation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/3d-agenttri-modal_multi-agent_collaboration_for_scalable_3d_object_annotation/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3D-Agent: Tri-Modal Multi-Agent Collaboration for Scalable 3D Object Annotation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2601.04404](https://arxiv.org/abs/2601.04404)  
 **Code**: To be released  
 **Area**: LLM Agent  
-**Keywords**: 3D object annotation, multi-agent collaboration, VLM, Multi-Armed Bandit, point cloud verification, cross-modal alignment
+**Keywords**: 3D object annotation, multi-agent collaboration, VLM, Multi-Armed Bandit, point cloud verification, cross-modal alignment  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/3d-agenttri-modal_multi-agent_collaboration_for_scalable_3d_object_annotation/](https://en.papernotes.org/NeurIPS2025/llm_agent/3d-agenttri-modal_multi-agent_collaboration_for_scalable_3d_object_annotation/)  
 
 ## TL;DR
 

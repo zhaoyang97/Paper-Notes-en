@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b87defb6d243ca45
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/minos_a_multimodal_evaluation_model_for_bidirectional_generation_between_image_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/minos_a_multimodal_evaluation_model_for_bidirectional_generation_between_image_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Minos: A Multimodal Evaluation Model for Bidirectional Generation Between Image and Text
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2506.02494](https://arxiv.org/abs/2506.02494)  
 **Code**: https://github.com/reroze/MINOS  
 **Area**: Multimodal Evaluation / MLLM-as-a-Judge / Preference Alignment  
-**Keywords**: Multimodal Evaluation, Data Quality Control, I2T/T2I Bidirectional Evaluation, DPO Alignment, reference-free scoring
+**Keywords**: Multimodal Evaluation, Data Quality Control, I2T/T2I Bidirectional Evaluation, DPO Alignment, reference-free scoring  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/minos_a_multimodal_evaluation_model_for_bidirectional_generation_between_image_a/](https://en.papernotes.org/ACL2026/llm_evaluation/minos_a_multimodal_evaluation_model_for_bidirectional_generation_between_image_a/)  
 
 ## TL;DR
 By employing a three-step strategy of "stringent data quality control + SFT + DPO alignment," the authors trained Minos, an 8B evaluation model. Using 57K high-quality evaluation samples—less than half the scale of existing works—Minos can score bidirectional multimodal generation tasks (I2T and T2I). It outperforms all open-source MLLM-evaluators across 16 out-of-domain tasks and approaches the performance of GPT-4o.

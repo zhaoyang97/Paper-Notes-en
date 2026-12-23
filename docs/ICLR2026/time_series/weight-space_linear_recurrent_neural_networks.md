@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: c282b7292ba82c6c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/weight-space_linear_recurrent_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/weight-space_linear_recurrent_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Weight-Space Linear Recurrent Neural Networks
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.01153](https://arxiv.org/abs/2506.01153)  
 **Area**: Time Series  
-**Keywords**: Weight-space learning, Linear RNN, Adaptive prediction, Dynamical system reconstruction, Gradient-free adaptation
+**Keywords**: Weight-space learning, Linear RNN, Adaptive prediction, Dynamical system reconstruction, Gradient-free adaptation  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/weight-space_linear_recurrent_neural_networks/](https://en.papernotes.org/ICLR2026/time_series/weight-space_linear_recurrent_neural_networks/)  
 
 ## TL;DR
 

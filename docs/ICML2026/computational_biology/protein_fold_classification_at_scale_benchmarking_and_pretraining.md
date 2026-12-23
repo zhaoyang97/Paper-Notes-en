@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2abe7fd11fbe9e27
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/computational_biology/protein_fold_classification_at_scale_benchmarking_and_pretraining/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/computational_biology/protein_fold_classification_at_scale_benchmarking_and_pretraining/) for clean math rendering, diagrams, and cross-venue search.
+
 # Protein Fold Classification at Scale: Benchmarking and Pretraining
 
 **Conference**: ICML 2026 Spotlight  
 **arXiv**: [2605.18552](https://arxiv.org/abs/2605.18552)  
 **Code**: https://github.com/BorgwardtLab/TEDBench  
 **Area**: Scientific Computing / Protein Structure Representation Learning  
-**Keywords**: Protein fold classification, Large-scale benchmark, Masked Autoencoder, SE(3) invariant, Self-supervised pretraining
+**Keywords**: Protein fold classification, Large-scale benchmark, Masked Autoencoder, SE(3) invariant, Self-supervised pretraining  
+**Web**: [https://en.papernotes.org/ICML2026/computational_biology/protein_fold_classification_at_scale_benchmarking_and_pretraining/](https://en.papernotes.org/ICML2026/computational_biology/protein_fold_classification_at_scale_benchmarking_and_pretraining/)  
 
 ## TL;DR
 The authors constructed TEDBench, an unprecedentedly large (approx. 490k entries, 965 classes) and non-redundant protein fold classification benchmark based on AlphaFold structures clustered via TED + Foldseek. They further proposed MiAE, an SE(3)-invariant Masked Autoencoder. Utilizing an extreme masking rate of 90% and an asymmetric architecture with a heavy encoder and light decoder, MiAE outperforms significantly larger models like ESM2-650M and SaProt-650M in linear probing and fine-tuning with only 100M parameters.

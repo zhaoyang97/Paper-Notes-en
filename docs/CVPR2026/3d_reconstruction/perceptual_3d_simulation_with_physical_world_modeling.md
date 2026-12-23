@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aa2659dd152f7000
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/perceptual_3d_simulation_with_physical_world_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/perceptual_3d_simulation_with_physical_world_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # P3Sim: Perceptual 3D Simulation with Physical World Modeling
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_Perceptual_3D_Simulation_With_Physical_World_Modeling_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Perceptual 3D Simulation, World Models, Probabilistic Graphical Models, Autoregressive Sequence Modeling, Geometric Conditioning
+**Keywords**: Perceptual 3D Simulation, World Models, Probabilistic Graphical Models, Autoregressive Sequence Modeling, Geometric Conditioning  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/perceptual_3d_simulation_with_physical_world_modeling/](https://en.papernotes.org/CVPR2026/3d_reconstruction/perceptual_3d_simulation_with_physical_world_modeling/)  
 
 ## TL;DR
 P3Sim models "predicting scene evolution from a single image" as probabilistic inference over multimodal scene variables (RGB / depth / optical flow). Utilizing a 7B autoregressive Transformer with pointer-value sequences for random-access decoding, combined with a geometric conditioning module and persistent scene memory, the system supports Novel View Synthesis (NVS), rigid/deformable manipulation, collisions, and multi-agent prediction, outperforming specialized baselines in NVS and 3D object manipulation benchmarks.

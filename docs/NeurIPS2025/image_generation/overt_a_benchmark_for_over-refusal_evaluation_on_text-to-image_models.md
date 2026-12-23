@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3c8724c38ece6adf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/overt_a_benchmark_for_over-refusal_evaluation_on_text-to-image_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/overt_a_benchmark_for_over-refusal_evaluation_on_text-to-image_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # OVERT: A Benchmark for Over-Refusal Evaluation on Text-to-Image Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.21347](https://arxiv.org/abs/2505.21347)  
 **Code**: [GitHub](https://github.com/yixiao-huang/OVERT)  
 **Area**: Image Generation / AI Safety / Benchmark Evaluation
-**Keywords**: over-refusal, text-to-image models, safety alignment, benchmark, safety-utility trade-off
+**Keywords**: over-refusal, text-to-image models, safety alignment, benchmark, safety-utility trade-off  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/overt_a_benchmark_for_over-refusal_evaluation_on_text-to-image_models/](https://en.papernotes.org/NeurIPS2025/image_generation/overt_a_benchmark_for_over-refusal_evaluation_on_text-to-image_models/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f7a49741720bc3bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/model_compression/local_dense_logit_relations_for_enhanced_knowledge_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/model_compression/local_dense_logit_relations_for_enhanced_knowledge_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Local Dense Logit Relations for Enhanced Knowledge Distillation
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.15911](https://arxiv.org/abs/2507.15911)  
 **Code**: None (promised by authors)  
 **Area**: Model Compression
-**Keywords**: Knowledge Distillation, Logit Distillation, Class-Pair Relations, Adaptive Decay Weights, Fine-Grained Knowledge Transfer
+**Keywords**: Knowledge Distillation, Logit Distillation, Class-Pair Relations, Adaptive Decay Weights, Fine-Grained Knowledge Transfer  
+**Web**: [https://en.papernotes.org/ICCV2025/model_compression/local_dense_logit_relations_for_enhanced_knowledge_distillation/](https://en.papernotes.org/ICCV2025/model_compression/local_dense_logit_relations_for_enhanced_knowledge_distillation/)  
 
 ## TL;DR
 This paper proposes Local Dense Relational Logit Distillation (LDRLD), which captures fine-grained inter-class relations by recursively decoupling and recombining logit knowledge, combined with an Adaptive Decay Weight (ADW) strategy that assigns higher weights to critical class pairs. LDRLD consistently outperforms existing logit distillation state-of-the-art methods on CIFAR-100, ImageNet-1K, and Tiny-ImageNet.

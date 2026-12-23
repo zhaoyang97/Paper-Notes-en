@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 53d3700009de5c98
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/from_samples_to_scenarios_a_new_paradigm_for_probabilistic_forecasting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/from_samples_to_scenarios_a_new_paradigm_for_probabilistic_forecasting/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Samples to Scenarios: A New Paradigm for Probabilistic Forecasting
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.19975](https://arxiv.org/abs/2509.19975)  
 **Code**: [GitHub](https://github.com/Fifthky/TimePrism)  
 **Area**: Time Series  
-**Keywords**: probabilistic forecasting, time series, scenario generation, discrete probability, linear model
+**Keywords**: probabilistic forecasting, time series, scenario generation, discrete probability, linear model  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/from_samples_to_scenarios_a_new_paradigm_for_probabilistic_forecasting/](https://en.papernotes.org/ICLR2026/time_series/from_samples_to_scenarios_a_new_paradigm_for_probabilistic_forecasting/)  
 
 ## TL;DR
 The authors propose the Probabilistic Scenarios paradigm, which replaces sampling by directly outputting a finite set of {scenario, probability} pairs. Using TimePrism—a model consisting of only three parallel linear layers—they achieve 9/10 SOTA results across 5 benchmark datasets.

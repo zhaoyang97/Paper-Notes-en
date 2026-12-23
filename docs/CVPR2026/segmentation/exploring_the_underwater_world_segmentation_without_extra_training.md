@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8e9f53a53d5d8572
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/exploring_the_underwater_world_segmentation_without_extra_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/exploring_the_underwater_world_segmentation_without_extra_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring the Underwater World Segmentation without Extra Training
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 8e9f53a53d5d8572
 **Code**: https://github.com/LiBingyu01/Earth2Ocean  
 **Area**: Semantic Segmentation / Open-Vocabulary Segmentation  
 **Keywords**: Underwater Segmentation, Open-Vocabulary, training-free, CLIP, MLLM Reasoning  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/exploring_the_underwater_world_segmentation_without_extra_training/](https://en.papernotes.org/CVPR2026/segmentation/exploring_the_underwater_world_segmentation_without_extra_training/)  
 
 ## TL;DR
 Addressing the scarcity of data and models in underwater scenarios, this work introduces the first fine-grained underwater open-vocabulary segmentation dataset and benchmark (AquaOV255 / UOVSBench). It also proposes Earth2Ocean, a training-free framework that corrects CLIP visual features with geometric self-similarity priors and enhances text embeddings via MLLM reasoning. This transfers terrestrial VLMs to underwater contexts without any extra training, achieving an average mIoU improvement of 6+.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b9f7ddb91ce1b10a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/fact_faithful_concept_traces_for_explaining_neural_network_decisions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/fact_faithful_concept_traces_for_explaining_neural_network_decisions/) for clean math rendering, diagrams, and cross-venue search.
+
 # FaCT: Faithful Concept Traces for Explaining Neural Network Decisions
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.25512](https://arxiv.org/abs/2510.25512)  
 **Code**: [https://github.com/m-parchami/FaCT](https://github.com/m-parchami/FaCT)  
 **Area**: Interpretability / Concept Explanation
-**Keywords**: concept explanation, faithful attribution, B-cos networks, sparse autoencoders, interpretable models
+**Keywords**: concept explanation, faithful attribution, B-cos networks, sparse autoencoders, interpretable models  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/fact_faithful_concept_traces_for_explaining_neural_network_decisions/](https://en.papernotes.org/NeurIPS2025/interpretability/fact_faithful_concept_traces_for_explaining_neural_network_decisions/)  
 
 ## TL;DR
 This paper proposes FaCT, an inherently interpretable model combining B-cos transformations and sparse autoencoders (SAE) that **faithfully** decomposes model predictions into concept contributions (Logit = $\sum$ concept contributions) and faithfully visualizes each concept down to the input pixel level (concept activation = $\sum$ pixel contributions). A DINOv2-based C²-score is also introduced to evaluate concept consistency.

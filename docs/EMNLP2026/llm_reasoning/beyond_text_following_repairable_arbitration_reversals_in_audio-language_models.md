@@ -16,12 +16,16 @@ date: 2026-11-10
 content_hash: 43d54f5d6d9323ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/beyond_text_following_repairable_arbitration_reversals_in_audio-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/beyond_text_following_repairable_arbitration_reversals_in_audio-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Text Following: Repairable Arbitration Reversals in Audio-Language Models
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1088/)  
 **Area**: LLM Reasoning  
-**Keywords**: Audio-language models, multimodal evidence arbitration, repairable arbitration reversals, activation patching, training-free logit correction
+**Keywords**: Audio-language models, multimodal evidence arbitration, repairable arbitration reversals, activation patching, training-free logit correction  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/beyond_text_following_repairable_arbitration_reversals_in_audio-language_models/](https://en.papernotes.org/EMNLP2026/llm_reasoning/beyond_text_following_repairable_arbitration_reversals_in_audio-language_models/)  
 
 ## TL;DR
 This work demonstrates that text-following errors in audio-language models during multimodal conflict stem from arbitration readout reversals rather than perceptual failures, and introduces GACL, a training-free gated counterfactual decoding rule that rescues audio-supported answers under strict faithfulness budgets.

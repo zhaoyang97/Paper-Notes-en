@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 896c24b2881fc9f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/trimr_verifier-based_training-free_thinking_trimming_for_efficient_test-time_sca/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/trimr_verifier-based_training-free_thinking_trimming_for_efficient_test-time_sca/) for clean math rendering, diagrams, and cross-venue search.
+
 # TrimR: Validator-based, Training-free Thinking Trimming for Efficient Test-time Scaling
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ofEkphaqg7](https://openreview.net/forum?id=ofEkphaqg7)  
 **Code**: None  
 **Area**: LLM Efficiency  
-**Keywords**: Large Reasoning Models, Test-time Scaling, Thinking Trimming, Overthinking, Online Inference Systems
+**Keywords**: Large Reasoning Models, Test-time Scaling, Thinking Trimming, Overthinking, Online Inference Systems  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/trimr_verifier-based_training-free_thinking_trimming_for_efficient_test-time_sca/](https://en.papernotes.org/ICLR2026/llm_efficiency/trimr_verifier-based_training-free_thinking_trimming_for_efficient_test-time_sca/)  
 
 ## TL;DR
 TrimR utilizes a finetuning-free 7B small validator to real-time detect three types of redundancies—"overthinking / underthinking / repetition"—during the Chain-of-Thought (CoT) generation of Large Reasoning Models (LRMs). By injecting guide prompts to **mildly or forcibly** conclude the reasoning, TrimR reduces the runtime of QwQ-32B, R1-Distill-Qwen-32B, and Pangu-R-38B by up to 70% on MATH500, AIME24/25, and GPQA, while maintaining near-identical accuracy (maximum drop of 1.7%).

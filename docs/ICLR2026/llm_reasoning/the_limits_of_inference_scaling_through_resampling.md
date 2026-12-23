@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e6cbc43f9a978928
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/the_limits_of_inference_scaling_through_resampling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/the_limits_of_inference_scaling_through_resampling/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Limits of Inference Scaling Through Resampling
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=j8H84v6AZ1](https://openreview.net/forum?id=j8H84v6AZ1)  
 **Code**: https://github.com/benediktstroebl/inference-scaling-limits  
 **Area**: LLM Inference  
-**Keywords**: Inference Scaling, Resampling, Imperfect Verifier, False Positive, Test-time Compute
+**Keywords**: Inference Scaling, Resampling, Imperfect Verifier, False Positive, Test-time Compute  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/the_limits_of_inference_scaling_through_resampling/](https://en.papernotes.org/ICLR2026/llm_reasoning/the_limits_of_inference_scaling_through_resampling/)  
 
 ## TL;DR
 This paper demonstrates both theoretically and empirically that when verifiers are imperfect (e.g., incomplete unit test coverage, non-zero false positive rates), scaling inference compute through "repeated sampling until passing a verifier" hits an **insurmountable accuracy ceiling**. Regardless of the compute budget allocated to a weak model, it cannot match the single-call accuracy of a sufficiently strong model, and the optimal number of samples is often as low as single digits.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a7906aa498d74da4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/uniicl_icl_framework/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/uniicl_icl_framework/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniICL: An Efficient ICL Framework Unifying Compression, Selection, and Generation
 
 **Conference**: ACL 2025 (Long Paper, acl-long.24)  
@@ -22,6 +25,7 @@ content_hash: a7906aa498d74da4
 **Code**: None  
 **Area**: In-Context Learning / Prompt Compression / Demonstration Selection  
 **Keywords**: ICL, Demonstration Compression, Virtual Token, Demonstration Bank, Contrastive Learning  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/uniicl_icl_framework/](https://en.papernotes.org/ACL2025/model_compression/uniicl_icl_framework/)  
 
 ## TL;DR
 

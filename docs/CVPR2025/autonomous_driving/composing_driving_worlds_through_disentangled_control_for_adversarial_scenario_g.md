@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7140f8475019d5d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/composing_driving_worlds_through_disentangled_control_for_adversarial_scenario_g/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/composing_driving_worlds_through_disentangled_control_for_adversarial_scenario_g/) for clean math rendering, diagrams, and cross-venue search.
+
 # CompoSIA: Composing Driving Worlds through Disentangled Control for Adversarial Scenario Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12864](https://arxiv.org/abs/2603.12864)  
 **Code**: [GitHub](https://github.com/Yifever20002/CompoSIA)  
 **Area**: Autonomous Driving / Video Generation / Scenario Simulation  
-**Keywords**: Driving World Models, Disentangled Control, Adversarial Scenario Generation, Identity Injection, Flow Matching
+**Keywords**: Driving World Models, Disentangled Control, Adversarial Scenario Generation, Identity Injection, Flow Matching  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/composing_driving_worlds_through_disentangled_control_for_adversarial_scenario_g/](https://en.papernotes.org/CVPR2025/autonomous_driving/composing_driving_worlds_through_disentangled_control_for_adversarial_scenario_g/)  
 
 ## TL;DR
 CompoSIA proposes a compositional driving video generation framework based on Flow Matching DiT. By disentangling the injection of three types of control signals—structure (3D bboxes), identity (a single reference image), and ego-motion (camera trajectories)—it achieves fine-grained independent control and compositional editing for systematically synthesizing adversarial driving scenarios, resulting in a 17% improvement in FVD and a 173% increase in collision rate.

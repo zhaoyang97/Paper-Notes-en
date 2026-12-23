@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 18024ddb7e8fbc93
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/toward_early_quality_assessment_of_text-to-image_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/toward_early_quality_assessment_of_text-to-image_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Toward Early Quality Assessment of Text-to-Image Diffusion Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Guo_Toward_Early_Quality_Assessment_of_Text-to-Image_Diffusion_Models_CVPR_2026_paper.html)  
 **Code**: https://github.com/Guhuary/ProbeSelect (Available)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Early Quality Assessment, Text-to-Image Diffusion, Intermediate Activation Probes, Selective Generation, Sampling Acceleration
+**Keywords**: Early Quality Assessment, Text-to-Image Diffusion, Intermediate Activation Probes, Selective Generation, Sampling Acceleration  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/toward_early_quality_assessment_of_text-to-image_diffusion_models/](https://en.papernotes.org/CVPR2026/image_generation/toward_early_quality_assessment_of_text-to-image_diffusion_models/)  
 
 ## TL;DR
 This paper proposes Probe-Select, a lightweight probe attached to the intermediate activations of diffusion denoisers. By running only 20% of the generation trajectory, it predicts the final quality score of an image, allowing for the early pruning of unpromising random seeds. This approach reduces the sampling overhead of the "generate-then-select" pipeline by approximately 64% while simultaneously improving the quality of the retained images.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1ad6cbf30d2789cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/from_inpainting_to_layer_decomposition_repurposing_generative_inpainting_models_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/from_inpainting_to_layer_decomposition_repurposing_generative_inpainting_models_/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Inpainting to Layer Decomposition: Repurposing Generative Inpainting Models for Image Layer Decomposition
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.20996](https://arxiv.org/abs/2511.20996)  
 **Code**: [https://inpaintinglayerdecomp.github.io/](https://inpaintinglayerdecomp.github.io/)  
 **Area**: Diffusion Models / Image Editing  
-**Keywords**: Layer Decomposition, Image Inpainting, Diffusion Models, Foreground Extraction, Parameter-Efficient Fine-Tuning
+**Keywords**: Layer Decomposition, Image Inpainting, Diffusion Models, Foreground Extraction, Parameter-Efficient Fine-Tuning  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/from_inpainting_to_layer_decomposition_repurposing_generative_inpainting_models_/](https://en.papernotes.org/CVPR2026/image_generation/from_inpainting_to_layer_decomposition_repurposing_generative_inpainting_models_/)  
 
 ## TL;DR
 This paper observes the intrinsic link between image layer decomposition and image inpainting/outpainting tasks. It proposes the Outpaint-and-Remove method, which efficiently adapts a pre-trained inpainting DiT model (FLUX.1-Fill-dev) into a layer decomposition model via lightweight LoRA fine-tuning. By introducing a multimodal context fusion module to preserve details and using only 100,000 synthetic training samples, it achieves SOTA performance.

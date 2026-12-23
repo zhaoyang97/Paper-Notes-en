@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a80347d5702df125
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/matrix-free_two-to-infinity_and_one-to-two_norms_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/matrix-free_two-to-infinity_and_one-to-two_norms_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Matrix-Free Two-to-Infinity and One-to-Two Norms Estimation
 
 **Conference**: AAAI 2026  
 **arXiv**: [2508.04444](https://arxiv.org/abs/2508.04444)  
 **Code**: [github](https://github.com/fallnlove/TwoToInfinity)  
 **Area**: Safety  
-**Keywords**: matrix norm estimation, two-to-infinity norm, Hutchinson estimator, Jacobian regularization, adversarial robustness
+**Keywords**: matrix norm estimation, two-to-infinity norm, Hutchinson estimator, Jacobian regularization, adversarial robustness  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/matrix-free_two-to-infinity_and_one-to-two_norms_estimation/](https://en.papernotes.org/AAAI2026/llm_safety/matrix-free_two-to-infinity_and_one-to-two_norms_estimation/)  
 
 ## TL;DR
 

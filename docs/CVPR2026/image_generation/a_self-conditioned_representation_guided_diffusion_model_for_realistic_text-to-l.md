@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d17b984217f4beb4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/a_self-conditioned_representation_guided_diffusion_model_for_realistic_text-to-l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/a_self-conditioned_representation_guided_diffusion_model_for_realistic_text-to-l/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Self-Conditioned Representation Guided Diffusion Model for Realistic Text-to-LiDAR Scene Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qu_A_Self-Conditioned_Representation_Guided_Diffusion_Model_for_Realistic_Text-to_LiDAR_Scene_CVPR_2026_paper.html)  
 **Code**: https://github.com/QWTforGithub/T2LDM  
 **Area**: Diffusion Models / Autonomous Driving / 3D Scene Generation  
-**Keywords**: Text-to-LiDAR generation, Diffusion models, Representation guidance, Directional positional encoding, Controllability evaluation
+**Keywords**: Text-to-LiDAR generation, Diffusion models, Representation guidance, Directional positional encoding, Controllability evaluation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/a_self-conditioned_representation_guided_diffusion_model_for_realistic_text-to-l/](https://en.papernotes.org/CVPR2026/image_generation/a_self-conditioned_representation_guided_diffusion_model_for_realistic_text-to-l/)  
 
 ## TL;DR
 T2LDM utilizes a "Guidance Network" (SCRG) that provides geometric reconstruction supervision during training but is discarded at inference, along with Directional Positional Encoding (DPE) to correct street distortion from spherical projection. It generates finely structured and controllable LiDAR scenes despite the extreme scarcity of Text-LiDAR pairs, and introduces the controllability benchmark T2nuScenes and the TBR metric.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8f56fe811917e1c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_pretraining/predicting_large_model_test_losses_with_a_noisy_quadratic_system/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_pretraining/predicting_large_model_test_losses_with_a_noisy_quadratic_system/) for clean math rendering, diagrams, and cross-venue search.
+
 # Predicting Large Model Test Losses with a Noisy Quadratic System
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.09154](https://arxiv.org/abs/2605.09154)  
 **Code**: GitHub release promised in the paper  
 **Area**: LLM Pre-training / Scaling Laws / Training Dynamics  
-**Keywords**: Noisy Quadratic System, Chinchilla, scaling law, batch size modeling, extrapolation prediction
+**Keywords**: Noisy Quadratic System, Chinchilla, scaling law, batch size modeling, extrapolation prediction  
+**Web**: [https://en.papernotes.org/ICML2026/llm_pretraining/predicting_large_model_test_losses_with_a_noisy_quadratic_system/](https://en.papernotes.org/ICML2026/llm_pretraining/predicting_large_model_test_losses_with_a_noisy_quadratic_system/)  
 
 ## TL;DR
 This paper proposes the Noisy Quadratic System (NQS)—a mechanistic loss model that frames LLM test loss as $L(N, B, K)$ (model size / batch size / update steps). It is the first to explicitly model batch size within a scaling law, improving extrapolation capabilities on Pythia + OWT2 from Chinchilla's ~20× compute range to ~4000×.

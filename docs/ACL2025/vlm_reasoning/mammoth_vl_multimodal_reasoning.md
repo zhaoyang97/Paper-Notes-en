@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: 842b46763fa33d26
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/vlm_reasoning/mammoth_vl_multimodal_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/vlm_reasoning/mammoth_vl_multimodal_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # MAmmoTH-VL: Eliciting Multimodal Reasoning with Instruction Tuning at Scale
+
+**Web**: [https://en.papernotes.org/ACL2025/vlm_reasoning/mammoth_vl_multimodal_reasoning/](https://en.papernotes.org/ACL2025/vlm_reasoning/mammoth_vl_multimodal_reasoning/)  
 
 | Conference | arXiv | Code | Area | Keywords |
 |------|-------|------|------|----------|

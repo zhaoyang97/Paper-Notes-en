@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b5dbbea49e10fcd8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/roots_beneath_the_cut_uncovering_the_risk_of_concept_revival_in_pruning-based_un/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/roots_beneath_the_cut_uncovering_the_risk_of_concept_revival_in_pruning-based_un/) for clean math rendering, diagrams, and cross-venue search.
+
 # Roots Beneath the Cut: Uncovering the Risk of Concept Revival in Pruning-Based Unlearning for Diffusion Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Roots_Beneath_the_Cut_Uncovering_the_Risk_of_Concept_Revival_CVPR_2026_paper.html)  
 **Code**: https://github.com/Brankozz/Roots-Beneath-the-Cut  
 **Area**: Safety  
-**Keywords**: Machine Unlearning, Concept Erasure, Pruning, Side-channel Attack, Diffusion Model Security
+**Keywords**: Machine Unlearning, Concept Erasure, Pruning, Side-channel Attack, Diffusion Model Security  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/roots_beneath_the_cut_uncovering_the_risk_of_concept_revival_in_pruning-based_un/](https://en.papernotes.org/CVPR2026/llm_safety/roots_beneath_the_cut_uncovering_the_risk_of_concept_revival_in_pruning-based_un/)  
 
 ## TL;DR
 This paper reveals a neglected security vulnerability in "pruning-based concept unlearning": the positions of pruned (zeroed-out) weights themselves leak conceptual information. The authors design a completely data-free and training-free attack framework that restores the recognition accuracy of erased concepts from an average of 8% to 54% within 7 minutes by merely recovering the signs of the weights.

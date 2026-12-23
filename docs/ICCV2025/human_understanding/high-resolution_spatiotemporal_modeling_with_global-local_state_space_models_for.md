@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1f27ba584a96e569
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/high-resolution_spatiotemporal_modeling_with_global-local_state_space_models_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/high-resolution_spatiotemporal_modeling_with_global-local_state_space_models_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # High-Resolution Spatiotemporal Modeling with Global-Local State Space Models for Video-Based Human Pose Estimation
 
 **Conference**: ICCV 2025
 **arXiv**: [2510.11017](https://arxiv.org/abs/2510.11017)  
 **Code**: N/A  
 **Area**: Human Understanding
-**Keywords**: Video Human Pose Estimation, Mamba, State Space Model, Spatiotemporal Modeling, High-Resolution
+**Keywords**: Video Human Pose Estimation, Mamba, State Space Model, Spatiotemporal Modeling, High-Resolution  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/high-resolution_spatiotemporal_modeling_with_global-local_state_space_models_for/](https://en.papernotes.org/ICCV2025/human_understanding/high-resolution_spatiotemporal_modeling_with_global-local_state_space_models_for/)  
 
 ## TL;DR
 

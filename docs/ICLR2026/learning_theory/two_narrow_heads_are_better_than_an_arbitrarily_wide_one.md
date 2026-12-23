@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: c2a294ea486cfa73
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/two_narrow_heads_are_better_than_an_arbitrarily_wide_one/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/two_narrow_heads_are_better_than_an_arbitrarily_wide_one/) for clean math rendering, diagrams, and cross-venue search.
+
 # Two (narrow) heads are better than (an arbitrarily wide) one
 
 **Conference**: ICLR2026  
@@ -24,6 +27,7 @@ content_hash: c2a294ea486cfa73
 **Code**: supplementary material  
 **Area**: Learning Theory / Transformer Expressivity  
 **Keywords**: Transformer theory, multi-head attention, expressivity lower bounds, Endpoint Selection Problem, induction heads  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/two_narrow_heads_are_better_than_an_arbitrarily_wide_one/](https://en.papernotes.org/ICLR2026/learning_theory/two_narrow_heads_are_better_than_an_arbitrarily_wide_one/)  
 
 ## TL;DR
 Using the Endpoint Selection Problem, this paper proves that a single-head attention-only Transformer of arbitrary width and precision cannot perform endpoint selection on cyclic directed graphs, whereas two narrow heads can solve it with zero error on all directed graphs, providing a clear separation in the expressivity of multi-head attention.

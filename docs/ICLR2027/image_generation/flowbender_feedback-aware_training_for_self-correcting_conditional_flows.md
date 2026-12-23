@@ -14,6 +14,9 @@ content_hash: d07efeb9cf2a954c
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/image_generation/flowbender_feedback-aware_training_for_self-correcting_conditional_flows/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/image_generation/flowbender_feedback-aware_training_for_self-correcting_conditional_flows/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlowBender: Feedback-Aware Training for Self-Correcting Conditional Flows
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=kCPZKv2VbP](https://openreview.net/forum?id=kCPZKv2VbP)  
 **Paper**: [Project Page](https://flow-bender.github.io/)  
 **Area**: Image Generation  
-**Keywords**: Conditional Flow Matching, Closed-Loop Self-Correction, Feedback-Aware Training, Controllable Image Generation, 3D Mesh Texturing
+**Keywords**: Conditional Flow Matching, Closed-Loop Self-Correction, Feedback-Aware Training, Controllable Image Generation, 3D Mesh Texturing  
+**Web**: [https://en.papernotes.org/ICLR2027/image_generation/flowbender_feedback-aware_training_for_self-correcting_conditional_flows/](https://en.papernotes.org/ICLR2027/image_generation/flowbender_feedback-aware_training_for_self-correcting_conditional_flows/)  
 
 ## TL;DR
 FlowBender feeds alignment errors computed via the forward operator back into a conditional flow-matching model as a first-class input during both training and sampling, learning a nonlinear self-correction policy that simultaneously improves condition fidelity and sample plausibility across image translation, restoration, and 3D mesh texturing.

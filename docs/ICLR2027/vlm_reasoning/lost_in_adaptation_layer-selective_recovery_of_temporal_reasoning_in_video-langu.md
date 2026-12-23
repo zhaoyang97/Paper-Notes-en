@@ -14,13 +14,17 @@ content_hash: b6da9e1957d42ba4
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/vlm_reasoning/lost_in_adaptation_layer-selective_recovery_of_temporal_reasoning_in_video-langu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/vlm_reasoning/lost_in_adaptation_layer-selective_recovery_of_temporal_reasoning_in_video-langu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lost in Adaptation: Layer-Selective Recovery of Temporal Reasoning in Video-Language Models
 
 **Conference**: ICLR 2027  
 **arXiv**: [2604.11399](https://arxiv.org/abs/2604.11399)  
 **OpenReview**: [https://openreview.net/forum?id=xjhDSxr3GE](https://openreview.net/forum?id=xjhDSxr3GE)  
 **Area**: VLM Reasoning  
-**Keywords**: Video-Language Models, Temporal Reasoning, Model Merging, Layer Selection, CMA-ES
+**Keywords**: Video-Language Models, Temporal Reasoning, Model Merging, Layer Selection, CMA-ES  
+**Web**: [https://en.papernotes.org/ICLR2027/vlm_reasoning/lost_in_adaptation_layer-selective_recovery_of_temporal_reasoning_in_video-langu/](https://en.papernotes.org/ICLR2027/vlm_reasoning/lost_in_adaptation_layer-selective_recovery_of_temporal_reasoning_in_video-langu/)  
 
 ## TL;DR
 This paper introduces MERIT, a gradient-free layer-selective model merging framework that uses CMA-ES under a perception-constrained objective to assign each self-attention layer a VLM-dominant or pre-adaptation LLM-dominant interpolation, recovering adaptation-degraded temporal reasoning across 3 VLM families and 5 video benchmarks (improving all 15 reasoning evaluations by up to 27.8% relative) with zero extra parameters or inference overhead.

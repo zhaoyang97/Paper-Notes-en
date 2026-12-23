@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 2fda4059ba2ee5a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/heads_collapse_features_stay_why_replay_needs_big_buffers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/heads_collapse_features_stay_why_replay_needs_big_buffers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Heads Collapse, Features Stay: Why Replay Needs Big Buffers
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 2fda4059ba2ee5a5
 **Code**: TBD  
 **Area**: Continual Learning Theory / Neural Collapse / OOD Detection  
 **Keywords**: Continual Learning, Experience Replay, Catastrophic Forgetting, Neural Collapse, Linear Separability, OOD Detection  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/heads_collapse_features_stay_why_replay_needs_big_buffers/](https://en.papernotes.org/ICLR2026/learning_theory/heads_collapse_features_stay_why_replay_needs_big_buffers/)  
 
 ## TL;DR
 Ours decouples "deep forgetting (feature space)" from "shallow forgetting (classification head)" and proves via Neural Collapse theory that any non-zero replay ratio asymptotically preserves the linear separability of old task features. However, small buffers cause the classification head to fall into "underdetermined optimization," resulting in covariance rank deficiency and class mean expansion, thus requiring much larger buffers to fix output-layer alignment—a phenomenon termed the "replay efficiency gap."

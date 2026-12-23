@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0e1b923af2f9bb55
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/cost-of-pass_an_economic_framework_for_evaluating_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/cost-of-pass_an_economic_framework_for_evaluating_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cost-of-Pass: An Economic Framework for Evaluating Language Models
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=vC9S20zsgN](https://openreview.net/forum?id=vC9S20zsgN)  
 **Code**: https://github.com/mhamzaerol/Cost-of-Pass  
 **Area**: LLM Evaluation  
-**Keywords**: Language model evaluation, inference cost, production frontier, cost-benefit, economic framework
+**Keywords**: Language model evaluation, inference cost, production frontier, cost-benefit, economic framework  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/cost-of-pass_an_economic_framework_for_evaluating_language_models/](https://en.papernotes.org/ICLR2026/llm_evaluation/cost-of-pass_an_economic_framework_for_evaluating_language_models/)  
 
 ## TL;DR
 Borrowing the "production frontier" theory from economics, this paper proposes **cost-of-pass** (the expected dollar cost to generate one correct answer) as a unified evaluation framework that merges "accuracy × inference cost" into a single metric. It uses this framework to reveal the economic niches of models of different sizes across various tasks, the rate of decline in the cost frontier over the past year, and the fact that most inference-time enhancement techniques (majority voting, self-correction) are actually not cost-effective on the scale of "buying correctness."

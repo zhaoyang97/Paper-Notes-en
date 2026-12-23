@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: effd9e62b5f68fe4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/diverse_dictionary_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/diverse_dictionary_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diverse Dictionary Learning
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: effd9e62b5f68fe4
 **Code**: TBD  
 **Area**: Representation Learning / Identifiability Theory  
 **Keywords**: Identifiability, Nonlinear ICA, Dictionary Learning, Disentangled Representations, Set Theory, Dependency Sparsity, Sparse Autoencoders  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/diverse_dictionary_learning/](https://en.papernotes.org/ICLR2026/self_supervised/diverse_dictionary_learning/)  
 
 ## TL;DR
 When the generative process $g$ of observations $X=g(Z)$ and the latent variables $Z$ are both unknown, and one is reluctant to introduce strong assumptions like linearity or auxiliary supervision, this paper proves that the intersection, complement, symmetric difference of latent variable "sets," as well as the latent-observation dependency structure, remain identifiable under minimal assumptions. It identifies that achieving this only requires a universal inductive bias during estimation: adding an L1 sparsity penalty to the Jacobian ("dependency sparsity").

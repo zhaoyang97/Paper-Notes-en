@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 836d698a51c2c9b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_reasoning/rationale-enhanced_decoding_for_multi-modal_chain-of-thought/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_reasoning/rationale-enhanced_decoding_for_multi-modal_chain-of-thought/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rationale-Enhanced Decoding for Multi-modal Chain-of-Thought
 
 **Conference**: CVPR 2026  
 **arXiv**: [2507.07685](https://arxiv.org/abs/2507.07685)  
 **Code**: None  
 **Area**: LLM Reasoning  
-**Keywords**: Chain-of-Thought reasoning, Multimodal Large Language Models, Decoding strategy, rationale grounding, plug-and-play
+**Keywords**: Chain-of-Thought reasoning, Multimodal Large Language Models, Decoding strategy, rationale grounding, plug-and-play  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_reasoning/rationale-enhanced_decoding_for_multi-modal_chain-of-thought/](https://en.papernotes.org/CVPR2026/llm_reasoning/rationale-enhanced_decoding_for_multi-modal_chain-of-thought/)  
 
 ## TL;DR
 This paper discovers that existing LVLMs actually ignore the content of intermediate rationales during CoT reasoning. It proposes RED (Rationale-Enhanced Decoding), which multiplies next-token distributions conditioned on images and rationales at the logit level. Theoretically equivalent to the optimal solution for KL-constrained reward maximization, RED significantly improves multimodal reasoning accuracy without requiring training.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c46c2bf0dd7d24e7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/scaling_with_collapse_efficient_and_predictable_training_of_llm_families/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/scaling_with_collapse_efficient_and_predictable_training_of_llm_families/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling with Collapse: Efficient and Predictable Training of LLM Families
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.25087](https://arxiv.org/abs/2509.25087)  
 **Code**: None  
 **Area**: Pre-training  
-**Keywords**: Training loss curve collapse, Hyperparameter scaling, Training diagnostics, Early stopping, Cerebras
+**Keywords**: Training loss curve collapse, Hyperparameter scaling, Training diagnostics, Early stopping, Cerebras  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/scaling_with_collapse_efficient_and_predictable_training_of_llm_families/](https://en.papernotes.org/ICLR2026/llm_pretraining/scaling_with_collapse_efficient_and_predictable_training_of_llm_families/)  
 
 ## TL;DR
 It is demonstrated that training loss curves (TLC) of LLM families "collapse" onto a single universal curve when optimization hyperparameters are matched to the data budget. This phenomenon is leveraged for two practical applications: (1) using deviation from collapse as an early diagnostic signal for training pathologies, and (2) achieving early stopping in large-scale hyperparameter tuning through the predictability of the collapse curve.

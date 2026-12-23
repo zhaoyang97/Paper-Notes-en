@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: bd29a71931bfa6da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/structural_prognostic_event_modeling_for_multimodal_cancer_survival_analysis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/structural_prognostic_event_modeling_for_multimodal_cancer_survival_analysis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Structural Prognostic Event Modeling for Multimodal Cancer Survival Analysis
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: bd29a71931bfa6da
 **Code**: https://github.com/zylvemvet/SlotSPE  
 **Area**: Computational Biology / Multimodal Cancer Prognosis  
 **Keywords**: Cancer Survival Analysis, Multimodal Learning, Pathomic Fusion, Slot Attention, Structural Prognostic Events  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/structural_prognostic_event_modeling_for_multimodal_cancer_survival_analysis/](https://en.papernotes.org/ICLR2026/computational_biology/structural_prognostic_event_modeling_for_multimodal_cancer_survival_analysis/)  
 
 ## TL;DR
 SlotSPE compresses pathology WSI and transcriptomic pathway features into a few patient-adaptive prognostic event slots. It utilizes selective activation, cross-modal reconstruction, and iterative slot interaction for survival risk prediction, achieving an average C-index of 0.721 across 10 TCGA cancer types and maintaining an overall performance of 0.704 even when genomic data is missing.

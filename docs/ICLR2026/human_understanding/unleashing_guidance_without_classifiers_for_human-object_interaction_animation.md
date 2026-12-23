@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e5bfb343c3fe3ffd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/unleashing_guidance_without_classifiers_for_human-object_interaction_animation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/unleashing_guidance_without_classifiers_for_human-object_interaction_animation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unleashing Guidance Without Classifiers for Human-Object Interaction Animation
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: e5bfb343c3fe3ffd
 **Paper**: [Project Page](http://ziyinwang1.github.io/LIGHT)  
 **Code**: TBD  
 **Area**: Human Understanding / Human-Object Interaction Generation / Diffusion Models  
-**Keywords**: HOI Animation, Text-to-Motion, Diffusion Forcing, Implicit Guidance, Contact Fidelity
+**Keywords**: HOI Animation, Text-to-Motion, Diffusion Forcing, Implicit Guidance, Contact Fidelity  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/unleashing_guidance_without_classifiers_for_human-object_interaction_animation/](https://en.papernotes.org/ICLR2026/human_understanding/unleashing_guidance_without_classifiers_for_human-object_interaction_animation/)  
 
 ## TL;DR
 LIGHT transforms the "diffusion forcing" mechanism—where each token can have its own noise level—into a **classifier-free guidance approach**. By allowing the body, hands, and objects to follow different denoising paces, clean modalities guide noisy ones via cross-attention. This generates text-driven human-object interaction (HOI) animations with more realistic contact without relying on manual contact priors.

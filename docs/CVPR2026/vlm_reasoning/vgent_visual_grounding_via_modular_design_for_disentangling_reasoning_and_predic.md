@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 40a6db08fa18546a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/vgent_visual_grounding_via_modular_design_for_disentangling_reasoning_and_predic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/vgent_visual_grounding_via_modular_design_for_disentangling_reasoning_and_predic/) for clean math rendering, diagrams, and cross-venue search.
+
 # VGent: Visual Grounding via Modular Design for Disentangling Reasoning and Prediction
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kang_VGent_Visual_Grounding_via_Modular_Design_for_Disentangling_Reasoning_and_CVPR_20_26_paper.html)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM (Visual Grounding)  
-**Keywords**: Visual Grounding, Multi-target Grounding, Modular Design, Frozen MLLM, RL Reasoning
+**Keywords**: Visual Grounding, Multi-target Grounding, Modular Design, Frozen MLLM, RL Reasoning  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/vgent_visual_grounding_via_modular_design_for_disentangling_reasoning_and_predic/](https://en.papernotes.org/CVPR2026/vlm_reasoning/vgent_visual_grounding_via_modular_design_for_disentangling_reasoning_and_predic/)  
 
 ## TL;DR
 VGent decomposes visual grounding into "high-level reasoning" and "low-level box prediction". It utilizes a frozen Multimodal Large Language Model (MLLM) as an encoder responsible solely for reasoning, employs off-the-shelf detectors to generate candidate boxes, and uses a decoder to cross-attend to the encoder's hidden states to "select" target boxes. This avoids the slowness and hallucinations associated with autoregressive word-by-word decoding, achieving a massive +20.6% F1 gain on multi-target benchmarks with constant inference latency.

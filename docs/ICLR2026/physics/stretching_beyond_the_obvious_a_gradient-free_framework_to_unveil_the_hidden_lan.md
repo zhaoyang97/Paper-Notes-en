@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 83bd73249d4af346
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/stretching_beyond_the_obvious_a_gradient-free_framework_to_unveil_the_hidden_lan/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/stretching_beyond_the_obvious_a_gradient-free_framework_to_unveil_the_hidden_lan/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stretching Beyond the Obvious: A Gradient-Free Framework to Unveil the Hidden Landscape of Visual Invariance
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.17040](https://arxiv.org/abs/2506.17040)  
 **Code**: [GitHub](https://github.com/zoccolan-lab/SnS)  
 **Area**: Interpretability  
-**Keywords**: visual invariance, gradient-free optimization, adversarial examples, feature visualization, CNN interpretability, robust models
+**Keywords**: visual invariance, gradient-free optimization, adversarial examples, feature visualization, CNN interpretability, robust models  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/stretching_beyond_the_obvious_a_gradient-free_framework_to_unveil_the_hidden_lan/](https://en.papernotes.org/ICLR2026/physics/stretching_beyond_the_obvious_a_gradient-free_framework_to_unveil_the_hidden_lan/)  
 
 ## TL;DR
 

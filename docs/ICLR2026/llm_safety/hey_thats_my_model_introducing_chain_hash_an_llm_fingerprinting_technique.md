@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 74d9a269c4e0c046
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/hey_thats_my_model_introducing_chain_hash_an_llm_fingerprinting_technique/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/hey_thats_my_model_introducing_chain_hash_an_llm_fingerprinting_technique/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hey, That's My Model! Introducing Chain & Hash, An LLM Fingerprinting Technique
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 74d9a269c4e0c046
 **Code**: [https://github.com/microsoft/Chain-Hash](https://github.com/microsoft/Chain-Hash)  
 **Area**: LLM Security / Model Copyright Protection / Fingerprinting  
 **Keywords**: LLM Fingerprinting, Model IP Protection, Cryptographic Binding, Black-box Verification, Meta-prompt Robustness, LoRA  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/hey_thats_my_model_introducing_chain_hash_an_llm_fingerprinting_technique/](https://en.papernotes.org/ICLR2026/llm_safety/hey_thats_my_model_introducing_chain_hash_an_llm_fingerprinting_technique/)  
 
 ## TL;DR
 The paper proposes Chain & Hash: an LLM fingerprinting technique that **deterministically binds** a set of fingerprint questions to their target answers using cryptographic hashing. This allows model owners to provide non-forgeable proof of ownership under pure black-box conditions. Through random padding and meta-prompt diversification during training, the fingerprint survives fine-tuning, quantization, and style-altering prompts.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c829aa442cf671fb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/pinfdit_energy-based_physics-informed_diffusion_transformers_for_general-purpose/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/pinfdit_energy-based_physics-informed_diffusion_transformers_for_general-purpose/) for clean math rendering, diagrams, and cross-venue search.
+
 # PINFDiT: Energy-Based Physics-Informed Diffusion Transformers for General-purpose Time Series Tasks
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=EphTlUJ4XN](https://openreview.net/forum?id=EphTlUJ4XN)  
 **Code**: TBD  
 **Area**: Physics-informed Machine Learning / Diffusion Models / Time Series / PDE Solving  
-**Keywords**: Diffusion Transformer, Physics Injection, Langevin Correction, Boltzmann Energy, Zero-shot Forecasting
+**Keywords**: Diffusion Transformer, Physics Injection, Langevin Correction, Boltzmann Energy, Zero-shot Forecasting  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/pinfdit_energy-based_physics-informed_diffusion_transformers_for_general-purpose/](https://en.papernotes.org/ICLR2026/physics/pinfdit_energy-based_physics-informed_diffusion_transformers_for_general-purpose/)  
 
 ## TL;DR
 PINFDiT utilizes a Diffusion Transformer with a unified masking strategy as a "statistical generalist," then inserts a training-free, architecture-agnostic physical correction step during the **inference stage**. By treating PDE residuals as energy terms and employing calibrated Langevin dynamics to pull generated samples toward solutions satisfying physical laws, it achieves state-of-the-art (SOTA) performance across scientific time series tasks including forecasting, generation, imputation, anomaly detection, and zero-shot tasks.

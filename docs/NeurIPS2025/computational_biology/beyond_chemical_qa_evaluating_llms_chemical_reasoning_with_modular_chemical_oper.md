@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8f626f2d76b48be2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/beyond_chemical_qa_evaluating_llms_chemical_reasoning_with_modular_chemical_oper/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/beyond_chemical_qa_evaluating_llms_chemical_reasoning_with_modular_chemical_oper/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Chemical QA: Evaluating LLM's Chemical Reasoning with Modular Chemical Operations
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.21318](https://arxiv.org/abs/2505.21318)  
 **Code**: [https://github.com/IDEA-XL/ChemCoTBench/](https://github.com/IDEA-XL/ChemCoTBench/)  
 **Area**: LLM Reasoning
-**Keywords**: chemical reasoning, Chain-of-Thought, benchmark, molecular operations, SMILES
+**Keywords**: chemical reasoning, Chain-of-Thought, benchmark, molecular operations, SMILES  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/beyond_chemical_qa_evaluating_llms_chemical_reasoning_with_modular_chemical_oper/](https://en.papernotes.org/NeurIPS2025/computational_biology/beyond_chemical_qa_evaluating_llms_chemical_reasoning_with_modular_chemical_oper/)  
 
 ## TL;DR
 This paper introduces ChemCoTBench, the first CoT-based benchmark for evaluating chemical reasoning in LLMs. It decomposes complex chemical problems into modular chemical operations (adding/deleting/substituting functional groups), and is accompanied by ChemCoTDataset — a large-scale dataset of 22,000 expert-annotated CoT samples — enabling systematic evaluation of both reasoning and non-reasoning LLMs across molecular understanding, editing, optimization, and reaction prediction.

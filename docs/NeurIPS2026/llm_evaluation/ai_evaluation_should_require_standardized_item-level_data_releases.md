@@ -15,6 +15,9 @@ tags:
 - OpenEval
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_evaluation/ai_evaluation_should_require_standardized_item-level_data_releases/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_evaluation/ai_evaluation_should_require_standardized_item-level_data_releases/) for clean math rendering, diagrams, and cross-venue search.
+
 # AI Evaluation Should Require Standardized Item-Level Data Releases
 
 **Conference**: NeurIPS 2026  
@@ -22,7 +25,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=MTjR4BxEXy](https://openreview.net/forum?id=MTjR4BxEXy)  
 **Code**: [https://open-eval.com/](https://open-eval.com/)  
 **Area**: LLM Evaluation  
-**Keywords**: AI Evaluation, Item-Level Data, Construct Validity, Classical Test Theory, OpenEval
+**Keywords**: AI Evaluation, Item-Level Data, Construct Validity, Classical Test Theory, OpenEval  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_evaluation/ai_evaluation_should_require_standardized_item-level_data_releases/](https://en.papernotes.org/NeurIPS2026/llm_evaluation/ai_evaluation_should_require_standardized_item-level_data_releases/)  
 
 ## TL;DR
 Addressing the crisis where aggregate benchmark scores conceal construct misalignment and item degradation, this paper proposes standardizing item-level data releases as essential AI evaluation infrastructure and introduces OpenEval, archiving 10.7M+ responses across 444 models.

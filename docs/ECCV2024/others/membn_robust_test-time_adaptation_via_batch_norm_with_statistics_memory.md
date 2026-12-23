@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 02d9211b7096f11d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/others/membn_robust_test-time_adaptation_via_batch_norm_with_statistics_memory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/others/membn_robust_test-time_adaptation_via_batch_norm_with_statistics_memory/) for clean math rendering, diagrams, and cross-venue search.
+
 # MemBN: Robust Test-Time Adaptation via Batch Norm with Statistics Memory
 
 **Conference**: ECCV 2024  
 **Authors**: Juwon Kang, Nayeong Kim, Jungseul Ok, Suha Kwak  
 **Code**: None  
 **Area**: Model Robustness / Test-Time Adaptation  
-**Keywords**: Test-Time Adaptation, Batch Normalization, Statistics Memory, Small-Batch Robustness, Distribution Shift
+**Keywords**: Test-Time Adaptation, Batch Normalization, Statistics Memory, Small-Batch Robustness, Distribution Shift  
+**Web**: [https://en.papernotes.org/ECCV2024/others/membn_robust_test-time_adaptation_via_batch_norm_with_statistics_memory/](https://en.papernotes.org/ECCV2024/others/membn_robust_test-time_adaptation_via_batch_norm_with_statistics_memory/)  
 
 ## TL;DR
 

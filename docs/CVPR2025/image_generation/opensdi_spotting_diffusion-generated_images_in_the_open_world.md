@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5ae7777d93d5b4f7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/opensdi_spotting_diffusion-generated_images_in_the_open_world/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/opensdi_spotting_diffusion-generated_images_in_the_open_world/) for clean math rendering, diagrams, and cross-venue search.
+
 # OpenSDI: Spotting Diffusion-Generated Images in the Open World
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.19653](https://arxiv.org/abs/2503.19653)  
 **Code**: [https://github.com/iamwangyabin/OpenSDI](https://github.com/iamwangyabin/OpenSDI)  
 **Area**: Diffusion Models / AI Safety  
-**Keywords**: AI-Generated Image Detection, Diffusion Image Localization, Open World, Foundation Model Collaboration, CLIP+MAE
+**Keywords**: AI-Generated Image Detection, Diffusion Image Localization, Open World, Foundation Model Collaboration, CLIP+MAE  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/opensdi_spotting_diffusion-generated_images_in_the_open_world/](https://en.papernotes.org/CVPR2025/image_generation/opensdi_spotting_diffusion-generated_images_in_the_open_world/)  
 
 ## TL;DR
 

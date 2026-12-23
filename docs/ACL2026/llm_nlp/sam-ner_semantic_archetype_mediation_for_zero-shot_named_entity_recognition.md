@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 817dd5da1d6c008d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/sam-ner_semantic_archetype_mediation_for_zero-shot_named_entity_recognition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/sam-ner_semantic_archetype_mediation_for_zero-shot_named_entity_recognition/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAM-NER: Semantic Archetype Mediation for Zero-Shot Named Entity Recognition
 
 **Conference**: ACL2026 Findings  
 **arXiv**: [2605.03706](https://arxiv.org/abs/2605.03706)  
 **Code**: https://github.com/DMIRLAB-Group/SAM-NER  
 **Area**: LLM (Other)  
-**Keywords**: Zero-Shot NER, Semantic Archetypes, Cross-Domain Transfer, Definition Calibration, Entity Discovery
+**Keywords**: Zero-Shot NER, Semantic Archetypes, Cross-Domain Transfer, Definition Calibration, Entity Discovery  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/sam-ner_semantic_archetype_mediation_for_zero-shot_named_entity_recognition/](https://en.papernotes.org/ACL2026/llm_nlp/sam-ner_semantic_archetype_mediation_for_zero-shot_named_entity_recognition/)  
 
 ## TL;DR
 SAM-NER utilizes a three-stage mediation framework consisting of "Entity Discovery → 14 Universal Semantic Archetypes → Target Type Definition Calibration" to alleviate schema drift in zero-shot NER, achieving an average micro-F1 of 66.3 on CrossNER, surpassing several strong baselines.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5eb3d93469624352
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_restoration/dyllm_efficient_diffusion_llm_inference_via_saliency-based_token_selection_and_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_restoration/dyllm_efficient_diffusion_llm_inference_via_saliency-based_token_selection_and_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # DyLLM: Efficient Diffusion LLM Inference via Saliency-based Token Selection and Partial Attention
 
 **Conference**: ICML2026  
 **arXiv**: [2603.08026](https://arxiv.org/abs/2603.08026)  
 **Code**: https://github.com/scale-snu/DyLLM.git (Available)  
 **Area**: LLM Efficiency  
-**Keywords**: Diffusion Language Models, Inference Acceleration, Temporal Sparsity, Salient Token Selection, Approximate Attention
+**Keywords**: Diffusion Language Models, Inference Acceleration, Temporal Sparsity, Salient Token Selection, Approximate Attention  
+**Web**: [https://en.papernotes.org/ICML2026/image_restoration/dyllm_efficient_diffusion_llm_inference_via_saliency-based_token_selection_and_p/](https://en.papernotes.org/ICML2026/image_restoration/dyllm_efficient_diffusion_llm_inference_via_saliency-based_token_selection_and_p/)  
 
 ## TL;DR
 DyLLM is a training-free inference acceleration framework for diffusion LLMs. It identifies "salient tokens" by measuring the cosine similarity of attention contexts between adjacent denoising steps. By recalculating FFN and attention only for these tokens using salient-aware approximate attention, it increases throughput to 7.6× / 9.6× on LLaDA / Dream with negligible performance loss.

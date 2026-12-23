@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 28322759ddae6b69
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/dsp_dynamic_sequence_parallelism_for_multi-dimensional_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/dsp_dynamic_sequence_parallelism_for_multi-dimensional_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # DSP: Dynamic Sequence Parallelism for Multi-Dimensional Transformers
 
 **Conference**: ICML2025  
 **arXiv**: [2403.10266](https://arxiv.org/abs/2403.10266)  
 **Code**: [https://github.com/NUS-HPC-AI-Lab/VideoSys](https://github.com/NUS-HPC-AI-Lab/VideoSys)  
 **Area**: Others  
-**Keywords**: Sequence Parallelism, Multi-Dimensional Transformer, Dynamic Switching, All-to-All Communication, Video Generation
+**Keywords**: Sequence Parallelism, Multi-Dimensional Transformer, Dynamic Switching, All-to-All Communication, Video Generation  
+**Web**: [https://en.papernotes.org/ICML2025/others/dsp_dynamic_sequence_parallelism_for_multi-dimensional_transformers/](https://en.papernotes.org/ICML2025/others/dsp_dynamic_sequence_parallelism_for_multi-dimensional_transformers/)  
 
 ## TL;DR
 

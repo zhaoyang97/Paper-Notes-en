@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 7c6c886f653dd999
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/knowledge_boundary_crosslingual/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/knowledge_boundary_crosslingual/) for clean math rendering, diagrams, and cross-venue search.
+
 # Analyzing LLMs' Knowledge Boundary Cognition Across Languages Through the Lens of Internal Representations
 
 **Conference**: ACL 2025  
@@ -23,6 +26,7 @@ content_hash: 7c6c886f653dd999
 **Code**: [https://github.com/DAMO-NLP-SG/LLM-Multilingual-Knowledge-Boundaries](https://github.com/DAMO-NLP-SG/LLM-Multilingual-Knowledge-Boundaries)  
 **Area**: LLM/NLP  
 **Keywords**: knowledge boundaries, cross-lingual transfer, internal representation probing, hallucination mitigation, low-resource languages, subspace alignment  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/knowledge_boundary_crosslingual/](https://en.papernotes.org/ACL2025/llm_nlp/knowledge_boundary_crosslingual/)  
 
 ## TL;DR
 

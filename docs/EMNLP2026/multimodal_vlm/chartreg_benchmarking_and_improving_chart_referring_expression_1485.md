@@ -13,12 +13,16 @@ date: 2026-11-10
 content_hash: 70b4eab49c53265b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/multimodal_vlm/chartreg_benchmarking_and_improving_chart_referring_expression_1485/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/multimodal_vlm/chartreg_benchmarking_and_improving_chart_referring_expression_1485/) for clean math rendering, diagrams, and cross-venue search.
+
 # ChartREG++: Benchmarking and Improving Chart Referring Expression Grounding under Diverse referring clues and Multi-Target Referring
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1485/)  
 **Area**: Multimodal VLM  
-**Keywords**: Chart Referring Expression Grounding, Multimodal Large Language Models, Chart Instance Segmentation, Set-of-Mark Prompting, Fine-Grained Chart Understanding
+**Keywords**: Chart Referring Expression Grounding, Multimodal Large Language Models, Chart Instance Segmentation, Set-of-Mark Prompting, Fine-Grained Chart Understanding  
+**Web**: [https://en.papernotes.org/EMNLP2026/multimodal_vlm/chartreg_benchmarking_and_improving_chart_referring_expression_1485/](https://en.papernotes.org/EMNLP2026/multimodal_vlm/chartreg_benchmarking_and_improving_chart_referring_expression_1485/)  
 
 ## TL;DR
 To tackle the limitations of existing chart grounding benchmarks constrained by coarse bounding boxes, single targets, and narrow textual cues, this paper introduces ChartREG++ supporting point/box/mask formats, multi-target grounding, and 13 fine-grained referring cue types, alongside an LLM-free Matplotlib Artist-hierarchy mask synthesis pipeline that substantially enhances chart referring expression segmentation.

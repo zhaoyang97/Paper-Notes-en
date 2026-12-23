@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7d60430716819d4f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/segtune_structured_and_fine-grained_control_for_song_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/segtune_structured_and_fine-grained_control_for_song_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 <!-- Generated automatically by src/gen_stubs.py -->
 # SegTune: Structured and Fine-Grained Control for Song Generation
 
@@ -22,7 +25,8 @@ content_hash: 7d60430716819d4f
 **arXiv**: [2606.02638](https://arxiv.org/abs/2606.02638)  
 **Code**: TBD  
 **Area**: Audio and Speech  
-**Keywords**: Song Generation, Segmented Control, Diffusion Transformer, Duration Prediction, Hierarchical Conditioning
+**Keywords**: Song Generation, Segmented Control, Diffusion Transformer, Duration Prediction, Hierarchical Conditioning  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/segtune_structured_and_fine-grained_control_for_song_generation/](https://en.papernotes.org/ACL2026/audio_speech/segtune_structured_and_fine-grained_control_for_song_generation/)  
 
 ## TL;DR
 The authors propose SegTune, a song generation framework based on Diffusion Transformer. It achieves fine-grained temporal control over song structure and musical attributes through hierarchical text conditions (global + segment-level prompts) and an LLM-based duration predictor.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 76fff65b519dbe88
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/physics_from_video_identifiability_of_time-invariant_second-order_odes_under_min/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/physics_from_video_identifiability_of_time-invariant_second-order_odes_under_min/) for clean math rendering, diagrams, and cross-venue search.
+
 # Physics from Video: Identifiability of Time-Invariant Second-Order ODEs under Minimal Trajectory Conditions
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 76fff65b519dbe88
 **Code**: https://github.com/wenjiewang3/PhysicsFromVideo (Available)  
 **Area**: Physical Parameter Identification from Video / Causal Representation Learning / Scientific Machine Learning  
 **Keywords**: Structural Identifiability, Second-Order ODE, Decoder-Free, Level-Set Slope Coverage, Variance Lower Bound Regularization  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/physics_from_video_identifiability_of_time-invariant_second-order_odes_under_min/](https://en.papernotes.org/ICML2026/interpretability/physics_from_video_identifiability_of_time-invariant_second-order_odes_under_min/)  
 
 ## TL;DR
 This paper provides the first structural identifiability theorem for identifying second-order linear ODE parameters $(\gamma_1,\gamma_0)$ from raw video using only an encoder (without a decoder/pixel reconstruction). It characterizes the boundary between "single trajectory sufficiency vs. three trajectories necessity" via a geometric condition called **level-set slope coverage**. It proves that underdamped systems are identifiable from a single video, while other regimes require three distinct trajectories, and proposes a finite-sample estimator using "variance lower bound regularization + central difference."

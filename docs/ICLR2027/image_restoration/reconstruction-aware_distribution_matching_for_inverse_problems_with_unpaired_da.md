@@ -15,6 +15,9 @@ content_hash: 0ddb9484c3da10fd
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/image_restoration/reconstruction-aware_distribution_matching_for_inverse_problems_with_unpaired_da/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/image_restoration/reconstruction-aware_distribution_matching_for_inverse_problems_with_unpaired_da/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reconstruction-Aware Distribution Matching for Inverse Problems with Unpaired Data
 
 **Conference**: ICLR 2027  
@@ -22,7 +25,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=XSUChuUG9R](https://openreview.net/forum?id=XSUChuUG9R)  
 **Code**: [https://github.com/inria-thoth/reco-aware-ddm](https://github.com/inria-thoth/reco-aware-ddm)  
 **Area**: Image Restoration  
-**Keywords**: image inverse problems, unpaired data, distribution matching, forward operator estimation, plug-and-play restoration
+**Keywords**: image inverse problems, unpaired data, distribution matching, forward operator estimation, plug-and-play restoration  
+**Web**: [https://en.papernotes.org/ICLR2027/image_restoration/reconstruction-aware_distribution_matching_for_inverse_problems_with_unpaired_da/](https://en.papernotes.org/ICLR2027/image_restoration/reconstruction-aware_distribution_matching_for_inverse_problems_with_unpaired_da/)  
 
 ## TL;DR
 This paper augments unpaired explicit forward-operator learning with a clean-side distribution matching objective computed through a differentiable plug-and-play restorer (DPIR), resolving the low-SNR insensitivity of measurement-only matching and substantially improving operator calibration and restoration across uniform blur, spatially varying chromatic PSF fields, blind super-resolution, and real lens capture.

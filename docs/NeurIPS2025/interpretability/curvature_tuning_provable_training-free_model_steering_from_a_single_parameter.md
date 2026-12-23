@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ff82031974c81d94
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/curvature_tuning_provable_training-free_model_steering_from_a_single_parameter/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/curvature_tuning_provable_training-free_model_steering_from_a_single_parameter/) for clean math rendering, diagrams, and cross-venue search.
+
 # Curvature Tuning: Provable Training-free Model Steering From a Single Parameter
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.07783](https://arxiv.org/abs/2502.07783)  
 **Code**: [GitHub](https://github.com/Leon-Leyang/curvature-tuning)  
 **Area**: Interpretability
-**Keywords**: curvature tuning, activation functions, spline theory, parameter-efficient fine-tuning, decision boundary
+**Keywords**: curvature tuning, activation functions, spline theory, parameter-efficient fine-tuning, decision boundary  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/curvature_tuning_provable_training-free_model_steering_from_a_single_parameter/](https://en.papernotes.org/NeurIPS2025/interpretability/curvature_tuning_provable_training-free_model_steering_from_a_single_parameter/)  
 
 ## TL;DR
 

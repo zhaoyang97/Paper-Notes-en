@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4e44b0131d582d8b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/first_is_not_really_better_than_last_evaluating_layer_choice_and_aggregation_str/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/first_is_not_really_better_than_last_evaluating_layer_choice_and_aggregation_str/) for clean math rendering, diagrams, and cross-venue search.
+
 # First is Not Really Better Than Last: Evaluating Layer Choice and Aggregation Strategies in Language Model Data Influence Estimation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2511.04715](https://arxiv.org/abs/2511.04715)  
 **Code**: Yes  
 **Area**: LLM/NLP (Other)  
-**Keywords**: Influence Functions, Data Attribution, Layer Analysis, LLM Interpretability, Training Data Quality
+**Keywords**: Influence Functions, Data Attribution, Layer Analysis, LLM Interpretability, Training Data Quality  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/first_is_not_really_better_than_last_evaluating_layer_choice_and_aggregation_str/](https://en.papernotes.org/ICLR2026/llm_nlp/first_is_not_really_better_than_last_evaluating_layer_choice_and_aggregation_str/)  
 
 ## TL;DR
 This work demonstrates theoretically and experimentally that the conclusion from prior work—claiming the first layer (embedding) is most suitable for influence estimation—is unreliable. It finds that middle attention layers are superior choices and proposes two new cross-layer aggregation strategies, Rank and Vote, along with the Noise Detection Rate (NDR) proxy metric, significantly improving the detection of harmful training samples in LLMs.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 046a617fc5ce062f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/physics/the_dark_side_of_the_forces_assessing_non-conservative_force_models_for_atomisti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/physics/the_dark_side_of_the_forces_assessing_non-conservative_force_models_for_atomisti/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Dark Side of the Forces: Assessing Non-Conservative Force Models for Atomistic Machine Learning
 
 **Conference**: ICML 2025 Oral  
 **arXiv**: [2412.11569](https://arxiv.org/abs/2412.11569)  
 **Code**: [Zenodo](https://zenodo.org/records/14778891)  
 **Area**: Molecular Simulation / Machine Learning Interatomic Potentials  
-**Keywords**: Energy Conservation, Non-conservative Forces, Molecular Dynamics, Machine Learning Interatomic Potentials, Multiple-Timestep
+**Keywords**: Energy Conservation, Non-conservative Forces, Molecular Dynamics, Machine Learning Interatomic Potentials, Multiple-Timestep  
+**Web**: [https://en.papernotes.org/ICML2025/physics/the_dark_side_of_the_forces_assessing_non-conservative_force_models_for_atomisti/](https://en.papernotes.org/ICML2025/physics/the_dark_side_of_the_forces_assessing_non-conservative_force_models_for_atomisti/)  
 
 ## TL;DR
 This work systematically assesses the catastrophic consequences of non-conservative machine learning interatomic potentials (which directly predict forces instead of deriving them from potential energy) in geometry optimization and molecular dynamics, and proposes a hybrid conservative/non-conservative model that balances efficiency and physical correctness using a multiple-timestep (MTS) scheme.

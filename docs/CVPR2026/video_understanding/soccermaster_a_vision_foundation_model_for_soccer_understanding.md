@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bb688fad51bef4a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/soccermaster_a_vision_foundation_model_for_soccer_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/soccermaster_a_vision_foundation_model_for_soccer_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # SoccerMaster: A Vision Foundation Model for Soccer Understanding
 
 **Conference**: CVPR2026  
 **arXiv**: [2512.11016](https://arxiv.org/abs/2512.11016)  
 **Code**: https://haolinyang-hlyang.github.io/SoccerMaster (Project homepage; data/code/models promised to be open-sourced)  
 **Area**: Video Understanding / Vision Foundation Models  
-**Keywords**: Soccer Understanding, Vision Foundation Models, Multi-task Pre-training, Spatio-temporal Attention, Automated Data Annotation
+**Keywords**: Soccer Understanding, Vision Foundation Models, Multi-task Pre-training, Spatio-temporal Attention, Automated Data Annotation  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/soccermaster_a_vision_foundation_model_for_soccer_understanding/](https://en.papernotes.org/CVPR2026/video_understanding/soccermaster_a_vision_foundation_model_for_soccer_understanding/)  
 
 ## TL;DR
 SoccerMaster utilizes a shared spatio-temporal ViT encoder and five lightweight task heads to integrate four categories of "spatial perception + semantic reasoning" tasks—player detection/identification, pitch registration, event classification, and vision-language alignment—into a single supervised multi-task pre-training stage. Supported by an automated annotation pipeline, SoccerFactory, which mass-produces dense spatial labels, the model outperforms general vision foundation models (SigLIP 2 / DINOv3) and specialized soccer models (MatchVision) across downstream tasks such as detection, tracking, camera calibration, and commentary generation.

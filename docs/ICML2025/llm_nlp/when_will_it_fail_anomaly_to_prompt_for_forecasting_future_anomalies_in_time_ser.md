@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1c32bcd23a2a363a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_nlp/when_will_it_fail_anomaly_to_prompt_for_forecasting_future_anomalies_in_time_ser/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_nlp/when_will_it_fail_anomaly_to_prompt_for_forecasting_future_anomalies_in_time_ser/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Will It Fail?: Anomaly to Prompt for Forecasting Future Anomalies in Time Series
 
 **Conference**: ICML 2025  
@@ -22,7 +25,8 @@ content_hash: 1c32bcd23a2a363a
 **Authors**: Min-Yeong Park, Won-Jeong Lee, Seong Tae Kim, Gyeong-Moon Park (Korea University)  
 **Code**: [KU-VGI/AP](https://github.com/KU-VGI/AP)  
 **Area**: Time Series  
-**Keywords**: Anomaly Prediction, Time Series Forecasting, Anomaly Detection, prompt learning, synthetic anomaly
+**Keywords**: Anomaly Prediction, Time Series Forecasting, Anomaly Detection, prompt learning, synthetic anomaly  
+**Web**: [https://en.papernotes.org/ICML2025/llm_nlp/when_will_it_fail_anomaly_to_prompt_for_forecasting_future_anomalies_in_time_ser/](https://en.papernotes.org/ICML2025/llm_nlp/when_will_it_fail_anomaly_to_prompt_for_forecasting_future_anomalies_in_time_ser/)  
 
 ## TL;DR
 

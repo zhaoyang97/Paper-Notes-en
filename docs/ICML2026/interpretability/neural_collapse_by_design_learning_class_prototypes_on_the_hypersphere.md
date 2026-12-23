@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b31cce0fcd58537a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/neural_collapse_by_design_learning_class_prototypes_on_the_hypersphere/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/neural_collapse_by_design_learning_class_prototypes_on_the_hypersphere/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Collapse by Design: Learning Class Prototypes on the Hypersphere
 
 **Conference**: ICML2026  
 **arXiv**: [2605.20302](https://arxiv.org/abs/2605.20302)  
 **Code**: https://github.com/pakoromilas/nc_by_design  
 **Area**: Interpretability  
-**Keywords**: Neural Collapse, Hypersphere, Prototype Contrast, Normalized Softmax, Supervised Contrastive Learning
+**Keywords**: Neural Collapse, Hypersphere, Prototype Contrast, Normalized Softmax, Supervised Contrastive Learning  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/neural_collapse_by_design_learning_class_prototypes_on_the_hypersphere/](https://en.papernotes.org/ICML2026/interpretability/neural_collapse_by_design_learning_class_prototypes_on_the_hypersphere/)  
 
 ## TL;DR
 The paper unifies "Classifier Learning (CE)" and "Supervised Contrastive Learning (SCL)" as prototype contrast on the hypersphere. By introducing two new losses, NTCE/NONL (to fix the CE pathway), and a Fixed Prototype classifier (FP) (to fix the SCL pathway), the authors ensure that Neural Collapse (NC) is achieved "by design." This approach shows comprehensive advantages in accuracy, transferability, long-tail classification, and robustness.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 019c768c94512e3c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/hallucination/intervene-all-paths_unified_mitigation_of_lvlm_hallucinations_across_alignment_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/hallucination/intervene-all-paths_unified_mitigation_of_lvlm_hallucinations_across_alignment_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # Intervene-All-Paths: Unified Mitigation of LVLM Hallucinations across Alignment Formats
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.17254](https://arxiv.org/abs/2511.17254)  
 **Code**: [https://github.com/SooLab/AllPath](https://github.com/SooLab/AllPath)  
 **Area**: Hallucination Detection
-**Keywords**: hallucination, attention head intervention, causal path, multi-path framework, training-free
+**Keywords**: hallucination, attention head intervention, causal path, multi-path framework, training-free  
+**Web**: [https://en.papernotes.org/NeurIPS2025/hallucination/intervene-all-paths_unified_mitigation_of_lvlm_hallucinations_across_alignment_f/](https://en.papernotes.org/NeurIPS2025/hallucination/intervene-all-paths_unified_mitigation_of_lvlm_hallucinations_across_alignment_f/)  
 
 ## TL;DR
 This paper proposes AllPath, a multi-path hallucination intervention framework grounded in the Transformer causal architecture. It is the first to demonstrate that hallucinations in LVLMs do not stem from a single causal path but from the interaction of three paths — image-to-input-text, image-to-output-text, and text-to-text — and that models adaptively rely on different paths depending on the question-answer alignment format. By designing lightweight key-head identification methods for each path and performing adaptive intervention, AllPath consistently reduces hallucinations across four benchmarks covering different alignment formats: POPE, MCQ-POPE, CHAIR, and MME.

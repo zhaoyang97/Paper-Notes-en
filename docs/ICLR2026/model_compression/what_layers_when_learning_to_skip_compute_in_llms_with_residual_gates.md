@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 4b907112d8155e33
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/what_layers_when_learning_to_skip_compute_in_llms_with_residual_gates/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/what_layers_when_learning_to_skip_compute_in_llms_with_residual_gates/) for clean math rendering, diagrams, and cross-venue search.
+
 # What Layers When: Learning to Skip Compute in LLMs with Residual Gates
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.13876](https://arxiv.org/abs/2510.13876)  
 **Area**: Model Compression  
-**Keywords**: Residual Gating, token-level layer skipping, adaptive depth, GateSkip, inference acceleration
+**Keywords**: Residual Gating, token-level layer skipping, adaptive depth, GateSkip, inference acceleration  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/what_layers_when_learning_to_skip_compute_in_llms_with_residual_gates/](https://en.papernotes.org/ICLR2026/model_compression/what_layers_when_learning_to_skip_compute_in_llms_with_residual_gates/)  
 
 ## TL;DR
 

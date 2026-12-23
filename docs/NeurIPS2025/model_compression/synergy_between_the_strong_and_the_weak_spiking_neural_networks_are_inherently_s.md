@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5032542f77e34bc7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/synergy_between_the_strong_and_the_weak_spiking_neural_networks_are_inherently_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/synergy_between_the_strong_and_the_weak_spiking_neural_networks_are_inherently_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # Synergy between the Strong and the Weak: Spiking Neural Networks Are Inherently Superior in Temporal Processing
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.07924](https://arxiv.org/abs/2510.07924)  
 **Code**: None  
 **Area**: Model Compression / Spiking Neural Networks
-**Keywords**: Spiking Neural Networks, Self-Distillation, Knowledge Distillation, Temporal Dimension, Strong2Weak
+**Keywords**: Spiking Neural Networks, Self-Distillation, Knowledge Distillation, Temporal Dimension, Strong2Weak  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/synergy_between_the_strong_and_the_weak_spiking_neural_networks_are_inherently_s/](https://en.papernotes.org/NeurIPS2025/model_compression/synergy_between_the_strong_and_the_weak_spiking_neural_networks_are_inherently_s/)  
 
 ## TL;DR
 

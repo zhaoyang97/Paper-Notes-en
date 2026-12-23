@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b1eb7fae9954e52f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_nlp/regress_dont_guess_--_a_regression-like_loss_on_number_tokens_for_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_nlp/regress_dont_guess_--_a_regression-like_loss_on_number_tokens_for_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Regress, Don't Guess — A Regression-like Loss on Number Tokens for Language Models
 
 **Conference**: ICML 2025  
@@ -22,6 +25,7 @@ content_hash: b1eb7fae9954e52f
 **Code**: [GitHub (ntloss)](https://github.com/ai4sd/number-token-loss)  
 **Area**: Language Modeling / Numerical Reasoning  
 **Keywords**: number token loss, Wasserstein distance, numerical reasoning, regression loss, LLM  
+**Web**: [https://en.papernotes.org/ICML2025/llm_nlp/regress_dont_guess_--_a_regression-like_loss_on_number_tokens_for_language_model/](https://en.papernotes.org/ICML2025/llm_nlp/regress_dont_guess_--_a_regression-like_loss_on_number_tokens_for_language_model/)  
 
 ## TL;DR
 

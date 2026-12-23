@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e7f9c5d5ac3b3530
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/graph_your_own_prompt/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/graph_your_own_prompt/) for clean math rendering, diagrams, and cross-venue search.
+
 # Graph Your Own Prompt
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.23373](https://arxiv.org/abs/2509.23373)  
 **Code**: To be confirmed (the paper mentions a Project website and Code link)  
 **Area**: Model Compression
-**Keywords**: Graph regularization, feature alignment, semantic consistency, classification, parameter-free module
+**Keywords**: Graph regularization, feature alignment, semantic consistency, classification, parameter-free module  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/graph_your_own_prompt/](https://en.papernotes.org/NeurIPS2025/model_compression/graph_your_own_prompt/)  
 
 ## TL;DR
 

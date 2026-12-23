@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: a946248526569cb4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/neural_bandit_based_optimal_llm_selection_for_a_pipeline_of_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/neural_bandit_based_optimal_llm_selection_for_a_pipeline_of_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Bandit Based Optimal LLM Selection for a Pipeline of Tasks
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.09958](https://arxiv.org/abs/2508.09958)  
 **Code**: Available (includes self-constructed dataset)  
 **Area**: Medical Imaging / LLM Routing & Selection
-**Keywords**: LLM selection, multi-armed bandit, neural contextual bandit, pipeline tasks, medical diagnosis prediction, cost-awareness
+**Keywords**: LLM selection, multi-armed bandit, neural contextual bandit, pipeline tasks, medical diagnosis prediction, cost-awareness  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/neural_bandit_based_optimal_llm_selection_for_a_pipeline_of_tasks/](https://en.papernotes.org/AAAI2026/medical_imaging/neural_bandit_based_optimal_llm_selection_for_a_pipeline_of_tasks/)  
 
 ## TL;DR
 This paper proposes Sequential Bandits, an online learning method based on neural contextual multi-armed bandits, for selecting the optimal LLM for each subtask in a task pipeline (e.g., "summarization → diagnosis"). The method jointly optimizes accuracy and cost, and outperforms existing bandit baselines on two pipeline task benchmarks: medical diagnosis prediction and telecommunications QA.

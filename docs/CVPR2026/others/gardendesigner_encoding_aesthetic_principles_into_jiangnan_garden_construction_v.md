@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 9e6b3417b282dc0f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/gardendesigner_encoding_aesthetic_principles_into_jiangnan_garden_construction_v/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/gardendesigner_encoding_aesthetic_principles_into_jiangnan_garden_construction_v/) for clean math rendering, diagrams, and cross-venue search.
+
 # GardenDesigner: Encoding Aesthetic Principles into Jiangnan Garden Construction via a Chain of Agents
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.01777](https://arxiv.org/abs/2604.01777)  
 **Code**: [https://github.com/monad-cube/GardenDesigner](https://github.com/monad-cube/GardenDesigner)  
 **Area**: Scene Generation / Cultural Heritage  
-**Keywords**: Jiangnan Garden, Chain of Agents, Procedural Modeling, Aesthetic Constraints, Layout Optimization
+**Keywords**: Jiangnan Garden, Chain of Agents, Procedural Modeling, Aesthetic Constraints, Layout Optimization  
+**Web**: [https://en.papernotes.org/CVPR2026/others/gardendesigner_encoding_aesthetic_principles_into_jiangnan_garden_construction_v/](https://en.papernotes.org/CVPR2026/others/gardendesigner_encoding_aesthetic_principles_into_jiangnan_garden_construction_v/)  
 
 ## TL;DR
 The GardenDesigner framework is proposed to encode the aesthetic principles of Jiangnan gardens into computable constraints via a Chain of Agents (Terrain Distribution → Road Generation → Asset Selection → Layout Optimization). Combined with the expert-annotated GardenVerse dataset, it enables non-professional users to automatically construct Jiangnan gardens that comply with aesthetic standards within one minute via text input.

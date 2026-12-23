@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 99883858dd79496c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/generating_multi-image_synthetic_data_for_text-to-image_customization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/generating_multi-image_synthetic_data_for_text-to-image_customization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generating Multi-Image Synthetic Data for Text-to-Image Customization
 
 **Conference**: ICCV 2025  
 **arXiv**: [2502.01720](https://arxiv.org/abs/2502.01720)  
 **Code**: [Project Page](https://nupurkmr9.github.io/SynCD/)  
 **Area**: Diffusion Models / Image Customization  
-**Keywords**: Text-to-image customization, synthetic dataset, shared attention, encoder-based method, 3D consistency
+**Keywords**: Text-to-image customization, synthetic dataset, shared attention, encoder-based method, 3D consistency  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/generating_multi-image_synthetic_data_for_text-to-image_customization/](https://en.papernotes.org/ICCV2025/image_generation/generating_multi-image_synthetic_data_for_text-to-image_customization/)  
 
 ## TL;DR
 

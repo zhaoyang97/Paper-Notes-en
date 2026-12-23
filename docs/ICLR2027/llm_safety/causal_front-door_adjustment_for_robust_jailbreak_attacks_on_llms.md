@@ -14,13 +14,17 @@ content_hash: 794624341da0da1e
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_safety/causal_front-door_adjustment_for_robust_jailbreak_attacks_on_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_safety/causal_front-door_adjustment_for_robust_jailbreak_attacks_on_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Causal Front-Door Adjustment for Robust Jailbreak Attacks on LLMs
 
 **Conference**: ICLR 2027  
 **arXiv**: [2602.05444](https://arxiv.org/abs/2602.05444)  
 **OpenReview**: [https://openreview.net/forum?id=Rsl5OMHAGB](https://openreview.net/forum?id=Rsl5OMHAGB)  
 **Area**: Safety  
-**Keywords**: Jailbreak Attack, Front-Door Adjustment, Sparse Autoencoder, Weight Orthogonalization, LLM Safety
+**Keywords**: Jailbreak Attack, Front-Door Adjustment, Sparse Autoencoder, Weight Orthogonalization, LLM Safety  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_safety/causal_front-door_adjustment_for_robust_jailbreak_attacks_on_llms/](https://en.papernotes.org/ICLR2027/llm_safety/causal_front-door_adjustment_for_robust_jailbreak_attacks_on_llms/)  
 
 ## TL;DR
 This paper frames LLM jailbreaking through Pearl's causal front-door adjustment and introduces CFA2, a white-box framework that uses Sparse Autoencoders (SAEs) with task-matched refusal/compliance pairs to isolate defense directions and removes them via offline weight orthogonalization, achieving 99.45% average ASR on HarmBench across four open-source LLMs with zero per-prompt optimization while guiding same-family black-box prompt transfer.

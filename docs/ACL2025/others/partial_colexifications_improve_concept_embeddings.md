@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 9c9cf3d838e5962d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/partial_colexifications_improve_concept_embeddings/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/partial_colexifications_improve_concept_embeddings/) for clean math rendering, diagrams, and cross-venue search.
+
 # Partial Colexifications Improve Concept Embeddings
 
 - **Conference**: ACL 2025
@@ -16,6 +19,7 @@ content_hash: 9c9cf3d838e5962d
 - **Code**: [GitHub](https://github.com/calc-project/concept-embeddings)
 - **Area**: Computational Linguistics / Lexical Semantics
 - **Keywords**: Concept Embeddings, Colexification, Partial Colexification, Graph Embeddings, Cross-lingual Semantics, Node2Vec, ProNE
+- **Web**: [https://en.papernotes.org/ACL2025/others/partial_colexifications_improve_concept_embeddings/](https://en.papernotes.org/ACL2025/others/partial_colexifications_improve_concept_embeddings/)
 
 ## TL;DR
 

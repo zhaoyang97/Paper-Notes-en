@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6aca600f18f11902
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/compass_control_multi_object_orientation_control_for_text-to-image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/compass_control_multi_object_orientation_control_for_text-to-image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Compass Control: Multi Object Orientation Control for Text-to-Image Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.06752](https://arxiv.org/abs/2504.06752)  
 **Code**: None  
 **Area**: 3D Vision / Controllable Image Generation  
-**Keywords**: Orientation Control, Text-to-Image Generation, Diffusion Models, Multi-Object Scenes, Attention Constraints
+**Keywords**: Orientation Control, Text-to-Image Generation, Diffusion Models, Multi-Object Scenes, Attention Constraints  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/compass_control_multi_object_orientation_control_for_text-to-image_generation/](https://en.papernotes.org/CVPR2025/image_generation/compass_control_multi_object_orientation_control_for_text-to-image_generation/)  
 
 ## TL;DR
 

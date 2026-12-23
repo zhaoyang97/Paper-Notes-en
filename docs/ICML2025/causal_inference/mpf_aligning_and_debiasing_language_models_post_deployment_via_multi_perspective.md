@@ -16,9 +16,13 @@ date: 2026-05-08
 content_hash: fab8104f00cf3a16
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/causal_inference/mpf_aligning_and_debiasing_language_models_post_deployment_via_multi_perspective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/causal_inference/mpf_aligning_and_debiasing_language_models_post_deployment_via_multi_perspective/) for clean math rendering, diagrams, and cross-venue search.
+
 # MPF: Aligning and Debiasing Language Models post Deployment via Multi Perspective Fusion
 
-**Conference**: ICML 2025 (AIW Workshop)
+**Conference**: ICML 2025 (AIW Workshop)  
+**Web**: [https://en.papernotes.org/ICML2025/causal_inference/mpf_aligning_and_debiasing_language_models_post_deployment_via_multi_perspective/](https://en.papernotes.org/ICML2025/causal_inference/mpf_aligning_and_debiasing_language_models_post_deployment_via_multi_perspective/)  
 
 **arXiv**: [2507.02595](https://arxiv.org/abs/2507.02595)
 

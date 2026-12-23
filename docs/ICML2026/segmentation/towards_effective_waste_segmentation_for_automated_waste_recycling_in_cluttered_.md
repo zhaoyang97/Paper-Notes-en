@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cb78fd9ad28e2216
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/segmentation/towards_effective_waste_segmentation_for_automated_waste_recycling_in_cluttered_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/segmentation/towards_effective_waste_segmentation_for_automated_waste_recycling_in_cluttered_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Effective Waste Segmentation for Automated Waste Recycling in Cluttered Background
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.13587](https://arxiv.org/abs/2606.13587)  
 **Code**: Available (Code / Webpage links provided in paper)  
 **Area**: Semantic Segmentation / Frequency Domain Enhancement / Automated Waste Recycling  
-**Keywords**: Waste Segmentation, Frequency Domain Context, Difference of Gaussians, Boundary Enhancement, Lightweight Segmentation
+**Keywords**: Waste Segmentation, Frequency Domain Context, Difference of Gaussians, Boundary Enhancement, Lightweight Segmentation  
+**Web**: [https://en.papernotes.org/ICML2026/segmentation/towards_effective_waste_segmentation_for_automated_waste_recycling_in_cluttered_/](https://en.papernotes.org/ICML2026/segmentation/towards_effective_waste_segmentation_for_automated_waste_recycling_in_cluttered_/)  
 
 ## TL;DR
 To address the challenges of "cluttered backgrounds + translucent/deformable waste + heavy existing backbones" in automated waste recycling, this paper proposes EWSegNet: a lightweight segmentation network that utilizes **spatial domain modules for local structures and frequency domain modules for global context** through cascaded complementarity. It further incorporates an Auxiliary Feature Enhancement Module (AFEM) using **Difference of Gaussians (DoG) + Pooling Attention** to strengthen boundaries and blobs, achieving SOTA-level accuracy with fewer parameters and lower latency.

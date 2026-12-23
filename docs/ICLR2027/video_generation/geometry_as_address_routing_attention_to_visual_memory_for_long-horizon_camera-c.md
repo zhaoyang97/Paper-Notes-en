@@ -14,13 +14,17 @@ content_hash: dbbdfe5d5214a8db
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/video_generation/geometry_as_address_routing_attention_to_visual_memory_for_long-horizon_camera-c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/video_generation/geometry_as_address_routing_attention_to_visual_memory_for_long-horizon_camera-c/) for clean math rendering, diagrams, and cross-venue search.
+
 # Geometry as Address: Routing Attention to Visual Memory for Long-Horizon Camera-Controlled Video Generation
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.34722](https://arxiv.org/abs/2609.34722)  
 **Paper**: [Project Page](https://zju3dv.github.io/geometry-as-address/) / [OpenReview](https://openreview.net/forum?id=P2pKT1E7k5)  
 **Area**: Video Generation  
-**Keywords**: Long-Horizon Video Generation, Camera-Controlled Video Generation, Visual Memory Addressing, Geometric Correspondence Attention, Invisible Octree
+**Keywords**: Long-Horizon Video Generation, Camera-Controlled Video Generation, Visual Memory Addressing, Geometric Correspondence Attention, Invisible Octree  
+**Web**: [https://en.papernotes.org/ICLR2027/video_generation/geometry_as_address_routing_attention_to_visual_memory_for_long-horizon_camera-c/](https://en.papernotes.org/ICLR2027/video_generation/geometry_as_address_routing_attention_to_visual_memory_for_long-horizon_camera-c/)  
 
 ## TL;DR
 This paper introduces GEAR, a framework that treats per-frame 3D geometry solely as a token-level address for historical latent memory rather than a persistent 3D scene state, combining an Invisible Octree visibility filter with sparse Geometric Correspondence Attention (GCA) on a frozen Wan2.1-14B backbone (1.9% added parameters) to enable minute-long, revisit-consistent video generation with an 80.3% reduction in camera ATE over the strongest baseline.

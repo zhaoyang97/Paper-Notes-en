@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: e30459567e9f707e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/sd_fsmis_adapting_stable_diffusion_for_few_shot_medical_image_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/sd_fsmis_adapting_stable_diffusion_for_few_shot_medical_image_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SD-FSMIS: Adapting Stable Diffusion for Few-Shot Medical Image Segmentation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.03134](https://arxiv.org/abs/2604.03134)  
 **Code**: None  
 **Area**: Medical Image Segmentation  
-**Keywords**: few-shot segmentation, medical imaging, stable diffusion, cross-domain, foundation model
+**Keywords**: few-shot segmentation, medical imaging, stable diffusion, cross-domain, foundation model  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/sd_fsmis_adapting_stable_diffusion_for_few_shot_medical_image_segmentation/](https://en.papernotes.org/CVPR2026/medical_imaging/sd_fsmis_adapting_stable_diffusion_for_few_shot_medical_image_segmentation/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6cdcba45d0a379b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/orion_decoupling_and_alignment_for_unified_autoregressive_understanding_and_gene/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/orion_decoupling_and_alignment_for_unified_autoregressive_understanding_and_gene/) for clean math rendering, diagrams, and cross-venue search.
+
 # ORION: Decoupling and Alignment for Unified Autoregressive Understanding and Generation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=PP7j0xvvUB](https://openreview.net/forum?id=PP7j0xvvUB)  
 **Code**: TBD (Authors declare all code/data/models will be open-sourced)  
 **Area**: Multimodal VLM / Unified Understanding and Generation  
-**Keywords**: Unified MLLM, Autoregressive, Semantic-Structural Conflict, Representation Alignment, Knowledge Distillation
+**Keywords**: Unified MLLM, Autoregressive, Semantic-Structural Conflict, Representation Alignment, Knowledge Distillation  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/orion_decoupling_and_alignment_for_unified_autoregressive_understanding_and_gene/](https://en.papernotes.org/ICLR2026/multimodal_vlm/orion_decoupling_and_alignment_for_unified_autoregressive_understanding_and_gene/)  
 
 ## TL;DR
 ORION identifies a **semantic-structural representation conflict** in "monolithic autoregressive" unified MLLMs when learning understanding and generation simultaneously (understanding requires semantic separability, while generation requires low-level reconstructability, creating a "tug-of-war" in shared representations). By employing a **non-linear visual head for decoupling** and a **representation consistency distillation loss for alignment**, combined with a three-stage progressive training strategy, a pure monolithic autoregressive backbone achieves performance comparable to or exceeding more complex unified models without any task-specific parameters.

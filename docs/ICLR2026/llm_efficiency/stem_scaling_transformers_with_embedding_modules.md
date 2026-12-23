@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c3aa0cd8c17a4504
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/stem_scaling_transformers_with_embedding_modules/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/stem_scaling_transformers_with_embedding_modules/) for clean math rendering, diagrams, and cross-venue search.
+
 # STEM: Scaling Transformers with Embedding Modules
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gufRimweSQ](https://openreview.net/forum?id=gufRimweSQ)  
 **Code**: None  
 **Area**: LLM Efficiency  
-**Keywords**: Static Sparsity, Token Indexing, FFN, Parameter Memory, CPU offload
+**Keywords**: Static Sparsity, Token Indexing, FFN, Parameter Memory, CPU offload  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/stem_scaling_transformers_with_embedding_modules/](https://en.papernotes.org/ICLR2026/llm_efficiency/stem_scaling_transformers_with_embedding_modules/)  
 
 ## TL;DR
 STEM replaces the up-projection matrix in the SwiGLU FFN with a layer-local embedding table indexed by token ID. By utilizing static sparsity instead of dynamic MoE routing, it eliminates approximately one-third of FFN parameters and reduces per-token FLOPs. This approach results in more stable training and larger knowledge capacity, improving downstream average scores by approximately 3–4% at the 350M/1B scales.

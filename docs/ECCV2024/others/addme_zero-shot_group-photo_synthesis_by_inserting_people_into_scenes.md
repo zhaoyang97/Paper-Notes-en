@@ -14,12 +14,16 @@ date: 2026-05-08
 content_hash: 8151a48197d15965
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/others/addme_zero-shot_group-photo_synthesis_by_inserting_people_into_scenes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/others/addme_zero-shot_group-photo_synthesis_by_inserting_people_into_scenes/) for clean math rendering, diagrams, and cross-venue search.
+
 # AddMe: Zero-Shot Group-Photo Synthesis by Inserting People Into Scenes
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Portrait Insertion, Group-Photo Synthesis, Diffusion Models, Identity Preservation, Zero-Shot Generation
+**Keywords**: Portrait Insertion, Group-Photo Synthesis, Diffusion Models, Identity Preservation, Zero-Shot Generation  
+**Web**: [https://en.papernotes.org/ECCV2024/others/addme_zero-shot_group-photo_synthesis_by_inserting_people_into_scenes/](https://en.papernotes.org/ECCV2024/others/addme_zero-shot_group-photo_synthesis_by_inserting_people_into_scenes/)  
 
 ## TL;DR
 

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 69b2d2832538913d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/depth_stereo/sediff_structure_extraction_for_domain_adaptive_depth_estimation_via_denoising_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/depth_stereo/sediff_structure_extraction_for_domain_adaptive_depth_estimation_via_denoising_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # SEDiff: Structure Extraction for Domain Adaptive Depth Estimation via Denoising Diffusion Models
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Monocular Depth Estimation, Domain Adaptation, Diffusion Models, Structure Extraction, Style Transfer
+**Keywords**: Monocular Depth Estimation, Domain Adaptation, Diffusion Models, Structure Extraction, Style Transfer  
+**Web**: [https://en.papernotes.org/ECCV2024/depth_stereo/sediff_structure_extraction_for_domain_adaptive_depth_estimation_via_denoising_d/](https://en.papernotes.org/ECCV2024/depth_stereo/sediff_structure_extraction_for_domain_adaptive_depth_estimation_via_denoising_d/)  
 
 ## TL;DR
 Proposes SEDiff, which for the first time leverages diffusion models to extract domain-invariant structural information, eliminating the domain gap between synthetic and real data through structure-consistent style transfer to achieve high-performance domain adaptive monocular depth estimation.

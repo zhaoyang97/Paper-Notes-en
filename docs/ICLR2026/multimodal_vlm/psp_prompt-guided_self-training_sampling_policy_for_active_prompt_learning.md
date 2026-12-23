@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a104cdda044ebee6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/psp_prompt-guided_self-training_sampling_policy_for_active_prompt_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/psp_prompt-guided_self-training_sampling_policy_for_active_prompt_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # PSP: Prompt-Guided Self-Training Sampling Policy for Active Prompt Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7D7VLU9227](https://openreview.net/forum?id=7D7VLU9227)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM  
-**Keywords**: Active Prompt Learning, CLIP, Soft Actor-Critic, Self-Training, Pseudo-labeling
+**Keywords**: Active Prompt Learning, CLIP, Soft Actor-Critic, Self-Training, Pseudo-labeling  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/psp_prompt-guided_self-training_sampling_policy_for_active_prompt_learning/](https://en.papernotes.org/ICLR2026/multimodal_vlm/psp_prompt-guided_self-training_sampling_policy_for_active_prompt_learning/)  
 
 ## TL;DR
 PSP models the "sample selection" process as a reinforcement learning problem. It utilizes Soft Actor-Critic (SAC) with a "real-pseudo hybrid reward" derived from prompt learning feedback to optimize the sampling policy end-to-end. Simultaneously, it leverages a teacher CLIP model to assign reliable pseudo-labels to unselected samples, ensuring selected samples effectively serve the optimization of prompt templates. This approach improves average accuracy across seven downstream datasets from 74.36% to 76.87%.

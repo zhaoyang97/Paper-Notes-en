@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f1b3c65f413a4f5f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/sigma-gen_structure_and_identity_guided_multi-subject_assembly_for_image_generat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/sigma-gen_structure_and_identity_guided_multi-subject_assembly_for_image_generat/) for clean math rendering, diagrams, and cross-venue search.
+
 # SIGMA-GEN: Structure and Identity Guided Multi-Subject Assembly for Image Generation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=x2DWTywZ1i](https://openreview.net/forum?id=x2DWTywZ1i)  
 **Code**: https://oindrilasaha.github.io/SIGMA-Gen/ (Available)  
 **Area**: Diffusion Models / Controllable Image Generation  
-**Keywords**: Multi-subject generation, Identity preservation, Structural control, Synthetic dataset, Diffusion Transformer
+**Keywords**: Multi-subject generation, Identity preservation, Structural control, Synthetic dataset, Diffusion Transformer  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/sigma-gen_structure_and_identity_guided_multi-subject_assembly_for_image_generat/](https://en.papernotes.org/ICLR2026/image_generation/sigma-gen_structure_and_identity_guided_multi-subject_assembly_for_image_generat/)  
 
 ## TL;DR
 SIGMA-GEN unifies "what each subject looks like (identity)" and "where each subject is placed, its orientation, and occlusion (structure)" into two control maps. This enables a Diffusion Transformer to incorporate up to 10 identity-preserving subjects in a **single forward pass**. The authors curate a synthetic dataset, SIGMA-SET27K, with identity/mask/depth/2D/3D box annotations. SIGMA-GEN outperforms iterative baselines that insert subjects one-by-one in terms of identity fidelity, image quality, and inference speed.

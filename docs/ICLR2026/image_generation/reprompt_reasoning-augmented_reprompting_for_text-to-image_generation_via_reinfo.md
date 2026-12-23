@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4e4c5ea5ee3037de
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/reprompt_reasoning-augmented_reprompting_for_text-to-image_generation_via_reinfo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/reprompt_reasoning-augmented_reprompting_for_text-to-image_generation_via_reinfo/) for clean math rendering, diagrams, and cross-venue search.
+
 # RePrompt: Reasoning-Augmented Reprompting for Text-to-Image Generation via Reinforcement Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HJ3vgg7TYQ](https://openreview.net/forum?id=HJ3vgg7TYQ)  
 **Code**: https://github.com/microsoft/DKI_LLM/tree/main/RePrompt  
 **Area**: Diffusion Models / Text-to-Image Generation  
-**Keywords**: Prompt Rewriting, Chain-of-Thought, Reinforcement Learning, GRPO, Compositional Generation
+**Keywords**: Prompt Rewriting, Chain-of-Thought, Reinforcement Learning, GRPO, Compositional Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/reprompt_reasoning-augmented_reprompting_for_text-to-image_generation_via_reinfo/](https://en.papernotes.org/ICLR2026/image_generation/reprompt_reasoning-augmented_reprompting_for_text-to-image_generation_via_reinfo/)  
 
 ## TL;DR
 RePrompt trains a small language model (Qwen2.5-3B) using reinforcement learning to perform explicit chain-of-thought reasoning before generating structured enhanced prompts. By directly optimizing downstream generation results with a "level-image" integrated reward, it achieves new SOTA performance in compositional abilities (spatial positioning, counting) on GenEval and T2I-Compbench, with inference latency significantly lower than iterative optimization methods.

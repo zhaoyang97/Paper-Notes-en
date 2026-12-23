@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 30adf5a6e0c42bcd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/web_agents_should_use_typed_actions_instead_of_click-based_browsing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/web_agents_should_use_typed_actions_instead_of_click-based_browsing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Web Agents Should Use Typed Actions Instead of Click-Based Browsing
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 30adf5a6e0c42bcd
 **Code**: https://github.com/nlweb-ai/MSR-Web-Verbs  
 **Area**: Web Agent / LLM Agent (Position Paper)  
 **Keywords**: Web Agent, Typed Actions, Semantic Layer, Web Verbs, Verifiable Execution  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/web_agents_should_use_typed_actions_instead_of_click-based_browsing/](https://en.papernotes.org/ICML2026/llm_agent/web_agents_should_use_typed_actions_instead_of_click-based_browsing/)  
 
 ## TL;DR
 This position paper argues that building a reliable "agentic web" requires more than just scaling models; websites must expose common web operations as **typed actions with signatures**—specifically designed as **web verbs**. These verbs consist of structured functions with defined inputs/outputs and documented behaviors, regardless of whether the implementation is a server-side API or a client-side browser workflow. By synthesizing tasks into short, auditable programs with explicit control/data flow on this layer, agents become significantly more reliable, efficient, and verifiable than those relying on low-level "click + keyboard + DOM" primitives.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 885bcd5d40163876
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/enhancing_marker_scoring_accuracy_through_ordinal_confidence_modelling_in_educat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/enhancing_marker_scoring_accuracy_through_ordinal_confidence_modelling_in_educat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Marker Scoring Accuracy through Ordinal Confidence Modelling in Educational Assessments
 
 **Conference**: ACL 2025 (Industry Track)  
 **arXiv**: [2505.23315](https://arxiv.org/abs/2505.23315)  
 **Code**: None (uses proprietary dataset)  
 **Area**: Other  
-**Keywords**: Automated Essay Scoring, confidence modeling, ordinal classification, KWOCCE loss, CEFR
+**Keywords**: Automated Essay Scoring, confidence modeling, ordinal classification, KWOCCE loss, CEFR  
+**Web**: [https://en.papernotes.org/ACL2025/others/enhancing_marker_scoring_accuracy_through_ordinal_confidence_modelling_in_educat/](https://en.papernotes.org/ACL2025/others/enhancing_marker_scoring_accuracy_through_ordinal_confidence_modelling_in_educat/)  
 
 ## TL;DR
 

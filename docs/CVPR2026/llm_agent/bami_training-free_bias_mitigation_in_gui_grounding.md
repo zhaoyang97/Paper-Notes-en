@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 68b5862b024ea32e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_agent/bami_training-free_bias_mitigation_in_gui_grounding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_agent/bami_training-free_bias_mitigation_in_gui_grounding/) for clean math rendering, diagrams, and cross-venue search.
+
 # BAMI: Training-Free Bias Mitigation in GUI Grounding
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.06664](https://arxiv.org/abs/2605.06664)  
 **Code**: https://github.com/Neur-IO/BAMI (Available)  
 **Area**: Agent / Multimodal VLM  
-**Keywords**: GUI Grounding, Training-free, Inductive Bias, Test-time Inference, Coarse-to-fine
+**Keywords**: GUI Grounding, Training-free, Inductive Bias, Test-time Inference, Coarse-to-fine  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_agent/bami_training-free_bias_mitigation_in_gui_grounding/](https://en.papernotes.org/CVPR2026/llm_agent/bami_training-free_bias_mitigation_in_gui_grounding/)  
 
 ## TL;DR
 This paper diagnoses GUI grounding errors using the MPD attribution method, identifying two main types of inductive biases: precision bias and ambiguity bias. It proposes BAMI, a training-free inference framework that eliminates precision bias through "coarse-to-fine focusing" and mitigates ambiguity bias via "candidate selection." BAMI improves the accuracy of TianXi-Action-7B on ScreenSpot-Pro from 51.9% to 57.8%.

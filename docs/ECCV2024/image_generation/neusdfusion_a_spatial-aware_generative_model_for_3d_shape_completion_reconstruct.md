@@ -10,11 +10,15 @@ date: 2026-05-08
 content_hash: ce69a858458509fb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/neusdfusion_a_spatial-aware_generative_model_for_3d_shape_completion_reconstruct/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/neusdfusion_a_spatial-aware_generative_model_for_3d_shape_completion_reconstruct/) for clean math rendering, diagrams, and cross-venue search.
+
 # NeuSDFusion: A Spatial-Aware Generative Model for 3D Shape Completion, Reconstruction, and Generation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.18241](https://arxiv.org/abs/2403.18241)  
-**Area**: Image Generation
+**Area**: Image Generation  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/neusdfusion_a_spatial-aware_generative_model_for_3d_shape_completion_reconstruct/](https://en.papernotes.org/ECCV2024/image_generation/neusdfusion_a_spatial-aware_generative_model_for_3d_shape_completion_reconstruct/)  
 
 ## TL;DR
 

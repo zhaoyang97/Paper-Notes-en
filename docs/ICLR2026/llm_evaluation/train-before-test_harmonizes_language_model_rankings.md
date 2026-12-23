@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 697f4d70b1c95442
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/train-before-test_harmonizes_language_model_rankings/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/train-before-test_harmonizes_language_model_rankings/) for clean math rendering, diagrams, and cross-venue search.
+
 # Train-before-Test Harmonizes Language Model Rankings
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ORv3SAzus1](https://openreview.net/forum?id=ORv3SAzus1)  
 **Code**: https://github.com/socialfoundations/lm-harmony  
 **Area**: LLM Evaluation / Model Ranking / Benchmark Methodology  
-**Keywords**: Model Evaluation, Ranking Consistency, Fine-tuning, External Validity, Perplexity
+**Keywords**: Model Evaluation, Ranking Consistency, Fine-tuning, External Validity, Perplexity  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/train-before-test_harmonizes_language_model_rankings/](https://en.papernotes.org/ICLR2026/llm_evaluation/train-before-test_harmonizes_language_model_rankings/)  
 
 ## TL;DR
 The paper proposes **train-before-test**—a standardized protocol where every model undergoes uniform fine-tuning on a benchmark's training set before being evaluated on its test set. Demonstrated across 24 benchmarks and 61 models, this "potential-based" ranking is highly consistent across benchmarks (average Kendall's $\tau$ increased from 0.52 to 0.76). It restores the link between perplexity and downstream performance and reveals that the model-score matrix is nearly rank-one.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8257f24429979287
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/self_supervised/goal_geometrically_optimal_alignment_for_continual_generalized_category_discover/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/self_supervised/goal_geometrically_optimal_alignment_for_continual_generalized_category_discover/) for clean math rendering, diagrams, and cross-venue search.
+
 # GOAL: Geometrically Optimal Alignment for Continual Generalized Category Discovery
 
 **Conference**: AAAI 2026
 **arXiv**: [2602.19872](https://arxiv.org/abs/2602.19872)  
 **Code**: None  
 **Area**: LLM Evaluation
-**Keywords**: continual generalized category discovery, Neural Collapse, ETF classifier, forgetting mitigation, confidence-guided alignment
+**Keywords**: continual generalized category discovery, Neural Collapse, ETF classifier, forgetting mitigation, confidence-guided alignment  
+**Web**: [https://en.papernotes.org/AAAI2026/self_supervised/goal_geometrically_optimal_alignment_for_continual_generalized_category_discover/](https://en.papernotes.org/AAAI2026/self_supervised/goal_geometrically_optimal_alignment_for_continual_generalized_category_discover/)  
 
 ## TL;DR
 Grounded in Neural Collapse theory, this paper replaces dynamic classifiers with a fixed Equiangular Tight Frame (ETF) classifier and achieves continual generalized category discovery via supervised alignment and confidence-guided unsupervised alignment, reducing forgetting by 16.1% and improving novel category discovery by 3.2% across four benchmarks.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d9fd7ced272e4426
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/from_few-way_to_many-way_rethinking_few-shot_fine-grained_image_classification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/from_few-way_to_many-way_rethinking_few-shot_fine-grained_image_classification/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Few-way to Many-way: Rethinking Few-shot Fine-grained Image Classification
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: d9fd7ced272e4426
 **Code**: https://github.com/Legenddddd/SCEG  
 **Area**: Few-shot Learning / Representation Learning  
 **Keywords**: Few-shot fine-grained classification, many-way setting, class discriminative index, multi-layer feature synergy, Intra-Inter Loss  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/from_few-way_to_many-way_rethinking_few-shot_fine-grained_image_classification/](https://en.papernotes.org/CVPR2026/self_supervised/from_few-way_to_many-way_rethinking_few-shot_fine-grained_image_classification/)  
 
 ## TL;DR
 This paper points out that existing Few-shot Fine-grained Classification (FSFG) methods are trained and evaluated only in "few-class" scenarios (e.g., 5-way), failing significantly when faced with "many-way" settings. The authors decompose the causes of this failure into three actionable guiding principles using a generalization bound based on the Class Discriminative Index. Accordingly, they propose SCEG—featuring multi-layer self and collaborative feature enhancement plus an episodic/global dual-scale Intra-Inter Loss—which achieves significant leads across 4 datasets in both few-way and the newly proposed many-way settings.

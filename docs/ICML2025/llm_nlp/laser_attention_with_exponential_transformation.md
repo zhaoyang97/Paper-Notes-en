@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1245aa7b18b2d212
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_nlp/laser_attention_with_exponential_transformation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_nlp/laser_attention_with_exponential_transformation/) for clean math rendering, diagrams, and cross-venue search.
+
 # LASER: Attention with Exponential Transformation
 
 **Conference**: ICML 2025  
 **arXiv**: [2411.03493](https://arxiv.org/abs/2411.03493)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: attention mechanism, vanishing gradient, Log-Sum-Exp, Softmax, Transformer
+**Keywords**: attention mechanism, vanishing gradient, Log-Sum-Exp, Softmax, Transformer  
+**Web**: [https://en.papernotes.org/ICML2025/llm_nlp/laser_attention_with_exponential_transformation/](https://en.papernotes.org/ICML2025/llm_nlp/laser_attention_with_exponential_transformation/)  
 
 ## TL;DR
 

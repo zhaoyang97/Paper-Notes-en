@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 11462fe85eb08da6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_nlp/position_on_llm-assisted_peer_review_addressing_reviewer_gap_through_mentoring_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_nlp/position_on_llm-assisted_peer_review_addressing_reviewer_gap_through_mentoring_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position on LLM-Assisted Peer Review: Addressing Reviewer Gap through Mentoring and Feedback
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.09182](https://arxiv.org/abs/2601.09182)  
 **Code**: None  
 **Area**: LLM/NLP
-**Keywords**: LLM-assisted peer review, peer review, mentoring, review quality, position paper
+**Keywords**: LLM-assisted peer review, peer review, mentoring, review quality, position paper  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_nlp/position_on_llm-assisted_peer_review_addressing_reviewer_gap_through_mentoring_a/](https://en.papernotes.org/AAAI2026/llm_nlp/position_on_llm-assisted_peer_review_addressing_reviewer_gap_through_mentoring_a/)  
 
 ## TL;DR
 This position paper proposes shifting the role of LLMs in peer review from "automatically generating reviews" to "augmenting human reviewer capabilities" — via an LLM-driven mentoring system (three-phase training + certification) and a feedback system (violation detection + evidence-based feedback + reliability testing) to close the reviewer quality gap.

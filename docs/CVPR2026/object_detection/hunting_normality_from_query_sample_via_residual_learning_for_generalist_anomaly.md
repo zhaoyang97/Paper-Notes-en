@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eec4d4411f3fda62
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/hunting_normality_from_query_sample_via_residual_learning_for_generalist_anomaly/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/hunting_normality_from_query_sample_via_residual_learning_for_generalist_anomaly/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hunting Normality from Query Sample via Residual Learning for Generalist Anomaly Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Hunting_Normality_from_Query_Sample_via_Residual_Learning_for_Generalist_CVPR_2026_paper.html)  
 **Code**: The paper mentions "Code is available at HNQ-GAD" (⚠️ Refer to the original text/project page for the full repository link)  
 **Area**: Object Detection  
-**Keywords**: Generalist Anomaly Detection, Residual Features, Cross-Domain Generalization, Attention Proxies, Normality Modeling
+**Keywords**: Generalist Anomaly Detection, Residual Features, Cross-Domain Generalization, Attention Proxies, Normality Modeling  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/hunting_normality_from_query_sample_via_residual_learning_for_generalist_anomaly/](https://en.papernotes.org/CVPR2026/object_detection/hunting_normality_from_query_sample_via_residual_learning_for_generalist_anomaly/)  
 
 ## TL;DR
 Addressing the issue in Generalist Anomaly Detection (GAD) where "directly modeling residual distributions" leads to misjudgments due to inconsistency between residuals and instance features, Ours no longer classifies residuals directly. Instead, it treats residuals as a **guide**: learnable proxies extract patterns from residuals (RFL), then these residual proxies aggregate query-related "normality proxies" (NLS) from the support set. Finally, these normality proxies are used to **search for normal regions** (HNQ) within the query features to locate anomalies. Ours achieves competitive few-shot performance on cross-domain benchmarks including Industrial→Industrial and Industrial→Medical.

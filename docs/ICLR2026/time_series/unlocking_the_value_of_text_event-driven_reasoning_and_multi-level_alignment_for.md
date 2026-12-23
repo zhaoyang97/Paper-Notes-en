@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 15e588ca9f90b732
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/unlocking_the_value_of_text_event-driven_reasoning_and_multi-level_alignment_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/unlocking_the_value_of_text_event-driven_reasoning_and_multi-level_alignment_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unlocking the Value of Text: Event-Driven Reasoning and Multi-Level Alignment for Time Series Forecasting
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.15452](https://arxiv.org/abs/2603.15452)  
 **Area**: Time Series  
-**Keywords**: Multi-modal time series forecasting, event-driven reasoning, text alignment, adaptive frequency fusion, LLM reasoning
+**Keywords**: Multi-modal time series forecasting, event-driven reasoning, text alignment, adaptive frequency fusion, LLM reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/unlocking_the_value_of_text_event-driven_reasoning_and_multi-level_alignment_for/](https://en.papernotes.org/ICLR2026/time_series/unlocking_the_value_of_text_event-driven_reasoning_and_multi-level_alignment_for/)  
 
 ## TL;DR
 

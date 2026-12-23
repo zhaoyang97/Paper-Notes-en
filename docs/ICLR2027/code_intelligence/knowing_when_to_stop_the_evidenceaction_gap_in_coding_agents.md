@@ -14,13 +14,17 @@ content_hash: 6c286fbcacc55490
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/code_intelligence/knowing_when_to_stop_the_evidenceaction_gap_in_coding_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/code_intelligence/knowing_when_to_stop_the_evidenceaction_gap_in_coding_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Knowing When to Stop: The Evidence–Action Gap in Coding Agents
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.31895](https://arxiv.org/abs/2610.31895)  
 **OpenReview**: [https://openreview.net/forum?id=M8J1WmXMo5](https://openreview.net/forum?id=M8J1WmXMo5)  
 **Area**: Code Intelligence  
-**Keywords**: Coding Agents, Stopping Decisions, Evidence-Action Gap, Benchmark, Human Escalation
+**Keywords**: Coding Agents, Stopping Decisions, Evidence-Action Gap, Benchmark, Human Escalation  
+**Web**: [https://en.papernotes.org/ICLR2027/code_intelligence/knowing_when_to_stop_the_evidenceaction_gap_in_coding_agents/](https://en.papernotes.org/ICLR2027/code_intelligence/knowing_when_to_stop_the_evidenceaction_gap_in_coding_agents/)  
 
 ## TL;DR
 Introduces ImpasseBench by injecting 12 realistic environment blockers into solvable software-repair tasks and anchoring evaluation at the sufficient-evidence step $t^*$ across 19,371 trajectories from 8 frontier models, revealing a wide evidence-action gap where agents over-persist and trigger unsafe requests after $t^*$, and showing that an escalation tool and a rule-based harness monitor cut budget exhaustion from 34.0% to 6.7% and nearly triple restored task success.

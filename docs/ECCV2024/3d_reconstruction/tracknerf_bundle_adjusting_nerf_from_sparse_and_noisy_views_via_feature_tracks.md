@@ -10,12 +10,16 @@ date: 2026-05-08
 content_hash: 1394d82c9f7e9f24
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/tracknerf_bundle_adjusting_nerf_from_sparse_and_noisy_views_via_feature_tracks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/tracknerf_bundle_adjusting_nerf_from_sparse_and_noisy_views_via_feature_tracks/) for clean math rendering, diagrams, and cross-venue search.
+
 # TrackNeRF: Bundle Adjusting NeRF from Sparse and Noisy Views via Feature Tracks
 
 **Conference**: ECCV 2024  
 **arXiv**: [2408.10739](https://arxiv.org/abs/2408.10739)  
 **Code**: [Project Page](https://tracknerf.github.io/)  
 **Area**: 3D Reconstruction & Rendering  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/tracknerf_bundle_adjusting_nerf_from_sparse_and_noisy_views_via_feature_tracks/](https://en.papernotes.org/ECCV2024/3d_reconstruction/tracknerf_bundle_adjusting_nerf_from_sparse_and_noisy_views_via_feature_tracks/)  
 
 ## TL;DR
 

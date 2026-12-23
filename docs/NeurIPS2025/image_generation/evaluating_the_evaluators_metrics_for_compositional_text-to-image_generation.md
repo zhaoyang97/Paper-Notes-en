@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ef93fa531fed68ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/evaluating_the_evaluators_metrics_for_compositional_text-to-image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/evaluating_the_evaluators_metrics_for_compositional_text-to-image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluating the Evaluators: Metrics for Compositional Text-to-Image Generation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.21227](https://arxiv.org/abs/2509.21227)  
 **Code**: None (project page available)  
 **Area**: Image Generation
-**Keywords**: evaluation metrics, compositional alignment, text-to-image, VQA metrics, human judgment
+**Keywords**: evaluation metrics, compositional alignment, text-to-image, VQA metrics, human judgment  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/evaluating_the_evaluators_metrics_for_compositional_text-to-image_generation/](https://en.papernotes.org/NeurIPS2025/image_generation/evaluating_the_evaluators_metrics_for_compositional_text-to-image_generation/)  
 
 ## TL;DR
 

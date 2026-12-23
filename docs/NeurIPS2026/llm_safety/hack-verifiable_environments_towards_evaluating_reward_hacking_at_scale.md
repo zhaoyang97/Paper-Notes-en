@@ -12,13 +12,17 @@ tags:
 date: 2026-12-01
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_safety/hack-verifiable_environments_towards_evaluating_reward_hacking_at_scale/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_safety/hack-verifiable_environments_towards_evaluating_reward_hacking_at_scale/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hack-Verifiable Environments: Towards Evaluating Reward Hacking at Scale
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.20744](https://arxiv.org/abs/2605.20744)  
 **Code**: [https://github.com/MajoRoth/hack-verifiable-environments/](https://github.com/MajoRoth/hack-verifiable-environments/)  
 **Area**: LLM Safety  
-**Keywords**: reward hacking, agent safety, automated evaluation, mock filesystem, alignment verification
+**Keywords**: reward hacking, agent safety, automated evaluation, mock filesystem, alignment verification  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_safety/hack-verifiable_environments_towards_evaluating_reward_hacking_at_scale/](https://en.papernotes.org/NeurIPS2026/llm_safety/hack-verifiable_environments_towards_evaluating_reward_hacking_at_scale/)  
 
 ## TL;DR
 This paper introduces the hack-verifiable environments paradigm, which embeds planted, verifiable reward hacking opportunities inside interactive environments with a mock filesystem, enabling automated, deterministic, and scalable measurement of agent reward hacking behaviors.

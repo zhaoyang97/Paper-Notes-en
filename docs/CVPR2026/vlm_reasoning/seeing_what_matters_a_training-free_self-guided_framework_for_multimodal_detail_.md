@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e11c88706283499f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/seeing_what_matters_a_training-free_self-guided_framework_for_multimodal_detail_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/seeing_what_matters_a_training-free_self-guided_framework_for_multimodal_detail_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seeing What Matters: A Training-Free Self-Guided Framework for Multimodal Detail Perception and Reasoning
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: e11c88706283499f
 **Code**: None  
 **Area**: Multimodal VLM  
 **Keywords**: Training-free inference, fine-grained perception, visual token selection, attention sink, token pruning  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/seeing_what_matters_a_training-free_self-guided_framework_for_multimodal_detail_/](https://en.papernotes.org/CVPR2026/vlm_reasoning/seeing_what_matters_a_training-free_self-guided_framework_for_multimodal_detail_/)  
 
 ## TL;DR
 Imitating the human visual process of "scan-locate-focus", SLoFo requires **no training and no additional modules**. It integrates the MLLM's internal gradient-weighted attention (semantic branch) and PCA reconstruction error (structural branch) into a semantic-structural importance map, crops key sub-images to feed back into the model, and utilizes stage-by-stage token pruning to suppress irrelevant visual noise. It improves TextVQA by 4.79% and DocVQA by 12.01% on LLaVA-v1.5-7B.

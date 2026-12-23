@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e076302605c04461
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/self_supervised/alpha-sql_zero-shot_text-to-sql_using_monte_carlo_tree_search/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/self_supervised/alpha-sql_zero-shot_text-to-sql_using_monte_carlo_tree_search/) for clean math rendering, diagrams, and cross-venue search.
+
 # Alpha-SQL: Zero-Shot Text-to-SQL using Monte Carlo Tree Search
 
 **Conference**: ICML 2025  
 **arXiv**: [2502.17248](https://arxiv.org/abs/2502.17248)  
 **Code**: [HKUSTDial/Alpha-SQL](https://github.com/HKUSTDial/Alpha-SQL)  
 **Area**: Self-Supervised Learning  
-**Keywords**: Text-to-SQL, Monte Carlo Tree Search (MCTS), Large Language Models, Zero-Shot Inference, Test-Time Compute
+**Keywords**: Text-to-SQL, Monte Carlo Tree Search (MCTS), Large Language Models, Zero-Shot Inference, Test-Time Compute  
+**Web**: [https://en.papernotes.org/ICML2025/self_supervised/alpha-sql_zero-shot_text-to-sql_using_monte_carlo_tree_search/](https://en.papernotes.org/ICML2025/self_supervised/alpha-sql_zero-shot_text-to-sql_using_monte_carlo_tree_search/)  
 
 ## TL;DR
 

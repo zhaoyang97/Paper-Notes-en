@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b32c0b02103608b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/six-cd_benchmarking_concept_removals_for_text-to-image_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/six-cd_benchmarking_concept_removals_for_text-to-image_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Six-CD: Benchmarking Concept Removals for Text-to-Image Diffusion Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2406.14855](https://arxiv.org/abs/2406.14855)  
 **Code**: None  
 **Area**: Image Generation / AI Safety  
-**Keywords**: Concept Removal, Diffusion Model Safety, Benchmark Evaluation, NSFW Filtering, Text-to-Image Models
+**Keywords**: Concept Removal, Diffusion Model Safety, Benchmark Evaluation, NSFW Filtering, Text-to-Image Models  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/six-cd_benchmarking_concept_removals_for_text-to-image_diffusion_models/](https://en.papernotes.org/CVPR2025/image_generation/six-cd_benchmarking_concept_removals_for_text-to-image_diffusion_models/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f4d2e65a4b78ae1b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/guidedbench_measuring_and_mitigating_the_evaluation_discrepancies_of_in-the-wild/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/guidedbench_measuring_and_mitigating_the_evaluation_discrepancies_of_in-the-wild/) for clean math rendering, diagrams, and cross-venue search.
+
 # GuidedBench: Measuring and Mitigating the Evaluation Discrepancies of In-the-wild LLM Jailbreak Methods
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: f4d2e65a4b78ae1b
 **Code**: [https://github.com/SproutNan/AI-Safety_Benchmark](https://github.com/SproutNan/AI-Safety_Benchmark)  
 **Area**: AI Safety / Jailbreak Attack Evaluation  
 **Keywords**: jailbreak evaluation, LLM safety, benchmark, LLM-as-a-judge, attack success rate  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/guidedbench_measuring_and_mitigating_the_evaluation_discrepancies_of_in-the-wild/](https://en.papernotes.org/ICLR2026/llm_alignment/guidedbench_measuring_and_mitigating_the_evaluation_discrepancies_of_in-the-wild/)  
 
 ## TL;DR
 By systematically measuring 37 jailbreak studies, this paper reveals that existing jailbreak evaluations are severely distorted due to a "lack of case-specific standards." It proposes GuidedBench—an evaluation system with per-question scoring guidelines that transforms the subjective judgment of "whether a jailbreak succeeded" into an objective check of "whether guideline points were hit," reducing inter-evaluator variance by at least 76.03%.

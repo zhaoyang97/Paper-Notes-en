@@ -14,13 +14,17 @@ date: 2026-12-18
 content_hash: 98071725f3459af3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_pretraining/latent_taxonomies_how_property_induction_develops_in_language_model_pre-training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_pretraining/latent_taxonomies_how_property_induction_develops_in_language_model_pre-training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Latent Taxonomies: How Property Induction Develops in Language Model Pre-training
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.15836](https://arxiv.org/abs/2610.15836)  
 **OpenReview**: [https://openreview.net/forum?id=m5TLPK0U7O](https://openreview.net/forum?id=m5TLPK0U7O)  
 **Area**: Pretraining  
-**Keywords**: Property Induction, Latent Taxonomy, Pretraining Dynamics, Representation Geometry, In-Context Learning
+**Keywords**: Property Induction, Latent Taxonomy, Pretraining Dynamics, Representation Geometry, In-Context Learning  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_pretraining/latent_taxonomies_how_property_induction_develops_in_language_model_pre-training/](https://en.papernotes.org/ICLR2027/llm_pretraining/latent_taxonomies_how_property_induction_develops_in_language_model_pre-training/)  
 
 ## TL;DR
 By mixing a fully controlled pseudoword hierarchy into the continued pretraining streams of Pythia and OLMo 2 (70M to 7B), this paper demonstrates that next-token prediction alone induces category-based property generalization and recoverable hierarchical representations, while revealing that larger models generalize worse under a fixed data budget due to faster rote memorization.

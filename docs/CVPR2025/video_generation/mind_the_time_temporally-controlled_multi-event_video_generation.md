@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ae315864465dd5b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/mind_the_time_temporally-controlled_multi-event_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/mind_the_time_temporally-controlled_multi-event_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mind the Time: Temporally-Controlled Multi-Event Video Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.05263](https://arxiv.org/abs/2412.05263)  
 **Code**: None (project page available)  
 **Area**: Video Generation  
-**Keywords**: Multi-Event Video Generation, Temporal Control, Position Embedding, Diffusion Transformer, Video Generation
+**Keywords**: Multi-Event Video Generation, Temporal Control, Position Embedding, Diffusion Transformer, Video Generation  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/mind_the_time_temporally-controlled_multi-event_video_generation/](https://en.papernotes.org/CVPR2025/video_generation/mind_the_time_temporally-controlled_multi-event_video_generation/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b9b79c9adb177236
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/evolve_to_inspire_novelty_search_for_diverse_image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/evolve_to_inspire_novelty_search_for_diverse_image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evolve to Inspire: Novelty Search for Diverse Image Generation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.00686](https://arxiv.org/abs/2511.00686)  
 **Code**: Not released  
 **Area**: Image Generation
-**Keywords**: Novelty Search, Image Diversity, Evolutionary Strategy, Prompt Optimization, CLIP
+**Keywords**: Novelty Search, Image Diversity, Evolutionary Strategy, Prompt Optimization, CLIP  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/evolve_to_inspire_novelty_search_for_diverse_image_generation/](https://en.papernotes.org/NeurIPS2025/image_generation/evolve_to_inspire_novelty_search_for_diverse_image_generation/)  
 
 ## TL;DR
 

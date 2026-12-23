@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 921b851dc97e10ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/tiacam_text-anchored_invariant_feature_learning_with_auto-augmentation_for_camer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/tiacam_text-anchored_invariant_feature_learning_with_auto-augmentation_for_camer/) for clean math rendering, diagrams, and cross-venue search.
+
 # TIACam: Text-Anchored Invariant Feature Learning with Auto-Augmentation for Camera-Robust Zero-Watermarking
 
 **Conference**: CVPR2026  
 **arXiv**: [2602.18863](https://arxiv.org/abs/2602.18863)  
 **Code**: To be confirmed  
 **Area**: Object Detection (Actual: Multimedia Security/Watermarking)  
-**Keywords**: Zero-watermarking, cross-modal alignment, learnable data augmentation, camera robustness, CLIP, adversarial training, invariant feature learning
+**Keywords**: Zero-watermarking, cross-modal alignment, learnable data augmentation, camera robustness, CLIP, adversarial training, invariant feature learning  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/tiacam_text-anchored_invariant_feature_learning_with_auto-augmentation_for_camer/](https://en.papernotes.org/CVPR2026/image_restoration/tiacam_text-anchored_invariant_feature_learning_with_auto-augmentation_for_camer/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: feee1cbe598612a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/r1-code-interpreter_llms_reason_with_code_via_supervised_and_multi-stage_reinfor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/r1-code-interpreter_llms_reason_with_code_via_supervised_and_multi-stage_reinfor/) for clean math rendering, diagrams, and cross-venue search.
+
 # R1-Code-Interpreter: LLMs Reason with Code via Supervised and Multi-stage Reinforcement Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FNlNH0iFOx](https://openreview.net/forum?id=FNlNH0iFOx)  
 **Code**: https://github.com/yongchao98/R1-Code-Interpreter  
 **Area**: LLM Reasoning / Reinforcement Learning / Tool Use  
-**Keywords**: Code Interpreter, Multi-stage Reinforcement Learning, Curriculum Learning, GRPO, Improvement Potential
+**Keywords**: Code Interpreter, Multi-stage Reinforcement Learning, Curriculum Learning, GRPO, Improvement Potential  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/r1-code-interpreter_llms_reason_with_code_via_supervised_and_multi-stage_reinfor/](https://en.papernotes.org/ICLR2026/reinforcement_learning/r1-code-interpreter_llms_reason_with_code_via_supervised_and_multi-stage_reinfor/)  
 
 ## TL;DR
 This paper employs SFT cold starting and multi-stage curriculum GRPO to train open-source LLMs into general-purpose Code Interpreters that autonomously decide when to write code versus performing text-based reasoning. The key innovation is sorting samples for curriculum learning based on "Improvement Potential" rather than task difficulty. This approach increases the average RL gain from +3.4% to +9.3% across 144 heterogeneous tasks. Ultimately, R1-CI-14B improves accuracy from 44.1% to 72.4% across 37 test tasks, surpassing GPT-4o (including its official Code Interpreter).

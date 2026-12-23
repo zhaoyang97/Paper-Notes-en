@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 391036b176df5614
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/escaping_the_homophily_trap_a_threshold-free_graph_outlier_detection_framework_v/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/escaping_the_homophily_trap_a_threshold-free_graph_outlier_detection_framework_v/) for clean math rendering, diagrams, and cross-venue search.
+
 # Escaping the Homophily Trap: A Threshold-free Graph Outlier Detection Framework via Clustering-guided Edge Reweighting
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Z8f0whjttd](https://openreview.net/forum?id=Z8f0whjttd)  
 **Code**: Not yet open-sourced  
 **Area**: Graph Learning / Graph Outlier Detection  
-**Keywords**: Graph Outlier Detection, Homophily Trap, Edge Reweighting, Clustering Pseudo-labels, Threshold-free Detection
+**Keywords**: Graph Outlier Detection, Homophily Trap, Edge Reweighting, Clustering Pseudo-labels, Threshold-free Detection  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/escaping_the_homophily_trap_a_threshold-free_graph_outlier_detection_framework_v/](https://en.papernotes.org/ICLR2026/graph_learning/escaping_the_homophily_trap_a_threshold-free_graph_outlier_detection_framework_v/)  
 
 ## TL;DR
 Addressing the "homophily trap" where graph convolution pollutes normal node representations with outliers through neighbor aggregation, this paper proposes CER-GOD. It employs a learnable mask to adaptively weaken edge weights between heterophilic neighbors and utilizes an unsupervised binary clustering detector to generate pseudo-labels. These labels guide the mask optimization and provide threshold-free outlier scores. Combined with a diversity loss to prevent cluster collapse, it achieves a new SOTA across 8 benchmarks (e.g., 96.98% AUC on the Email dataset, over 12% higher than the runner-up).

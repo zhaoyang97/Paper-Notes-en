@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 66eeb426ee87cef1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/beyond_pass_1_self-play_with_variational_problem_synthesis_sustains_rlvr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/beyond_pass_1_self-play_with_variational_problem_synthesis_sustains_rlvr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Pass@1: Self-Play with Variational Problem Synthesis Sustains RLVR
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 66eeb426ee87cef1
 **Code**: https://github.com/MasterVito/SvS  
 **Area**: LLM Reasoning / Reinforcement Learning  
 **Keywords**: RLVR, Self-play, Problem Synthesis, Policy Entropy, Pass@k  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/beyond_pass_1_self-play_with_variational_problem_synthesis_sustains_rlvr/](https://en.papernotes.org/ICLR2026/reinforcement_learning/beyond_pass_1_self-play_with_variational_problem_synthesis_sustains_rlvr/)  
 
 ## TL;DR
 To address the issues of policy entropy collapse and Pass@k stagnation in standard RLVR training, this paper proposes **SVS (Self-play with Variational problem Synthesis)**. In this method, the policy model uses its own correct solutions to difficult problems to "back-synthesize" a set of variant problems with the same answers. Solving these new problems online expands the training data and sustains policy entropy, achieving absolute gains in Pass@32 of 18.3% and 22.8% on AIME24/25, respectively.

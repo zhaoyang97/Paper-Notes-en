@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8983b26c59015231
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_nlp/demo_guide-rag_evidence-driven_corpus_curation_for_retrieval-augmented_generatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_nlp/demo_guide-rag_evidence-driven_corpus_curation_for_retrieval-augmented_generatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Demo: Guide-RAG: Evidence-Driven Corpus Curation for Retrieval-Augmented Generation in Long COVID
 
 **Conference**: NeurIPS 2025 (GenAI for Health Workshop)  
 **arXiv**: [2510.15782](https://arxiv.org/abs/2510.15782)  
 **Code**: None  
 **Area**: Medical Imaging / Medical NLP  
-**Keywords**: RAG, Long COVID, corpus curation, LLM-as-a-judge, clinical QA
+**Keywords**: RAG, Long COVID, corpus curation, LLM-as-a-judge, clinical QA  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_nlp/demo_guide-rag_evidence-driven_corpus_curation_for_retrieval-augmented_generatio/](https://en.papernotes.org/NeurIPS2025/medical_nlp/demo_guide-rag_evidence-driven_corpus_curation_for_retrieval-augmented_generatio/)  
 
 ## TL;DR
 This paper systematically evaluates six RAG corpus configurations for Long COVID clinical QA. The GS-4 configuration—combining clinical guidelines with high-quality systematic reviews—consistently outperforms both single-guideline and large-scale literature retrieval baselines across faithfulness, relevance, and comprehensiveness. The authors further introduce the Guide-RAG framework and the LongCOVID-CQ evaluation dataset.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: c5ddea8d501c3214
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/dataset_distillation_for_memorized_data_soft_labels_can_leak_held-out_teacher_kn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/dataset_distillation_for_memorized_data_soft_labels_can_leak_held-out_teacher_kn/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dataset Distillation for Memorized Data: Soft Labels can Leak Held-Out Teacher Knowledge
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: c5ddea8d501c3214
 **Code**: [https://github.com/SPOC-group/dataset-distillation-memorization](https://github.com/SPOC-group/dataset-distillation-memorization)  
 **Area**: Safety  
 **Keywords**: Soft Label Distillation, Memorization Leakage, Privacy Risk, Teacher Function Recovery, Identifiability Threshold, Temperature  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/dataset_distillation_for_memorized_data_soft_labels_can_leak_held-out_teacher_kn/](https://en.papernotes.org/ICLR2026/llm_safety/dataset_distillation_for_memorized_data_soft_labels_can_leak_held-out_teacher_kn/)  
 
 ## TL;DR
 This paper systematically demonstrates that in dataset distillation, by training a student only on a teacher's **soft labels**, the student can achieve accuracy far exceeding random chance on "memorized data" that it has never seen and cannot infer through generalization. This represents both an efficient pathway for transferring memorized knowledge and a hidden privacy leakage channel, precisely regulated by sample complexity and softmax temperature.

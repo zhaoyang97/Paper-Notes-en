@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 00fb67777f4f127d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/video_generation/locot2v-bench_benchmarking_long-form_and_complex_text-to-video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/video_generation/locot2v-bench_benchmarking_long-form_and_complex_text-to-video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # LocoT2V-Bench: Benchmarking Long-form and Complex Text-to-Video Generation
 
 **Conference**: ICML 2026  
 **arXiv**: [2510.26412](https://arxiv.org/abs/2510.26412)  
 **Code**: To be confirmed  
 **Area**: Video Generation / Multimodal VLM / Evaluation Benchmark  
-**Keywords**: Long Video Generation Benchmark, Complex Text Alignment, Hierarchical Metadata, Character Consistency
+**Keywords**: Long Video Generation Benchmark, Complex Text Alignment, Hierarchical Metadata, Character Consistency  
+**Web**: [https://en.papernotes.org/ICML2026/video_generation/locot2v-bench_benchmarking_long-form_and_complex_text-to-video_generation/](https://en.papernotes.org/ICML2026/video_generation/locot2v-bench_benchmarking_long-form_and_complex_text-to-video_generation/)  
 
 ## TL;DR
 LocoT2V-Bench is a professional benchmark designed for **long video + complex scene** generation—comprising 234 real video clips $\times$ 18 themes $\times$ an average of 249-word prompts. Accompanied by the LoCoT2V-Eval framework (5 dimensions, 17 sub-dimensions, including hierarchical VQA + conditional gating + Auditor-Evaluator dual-agent HERD), it systematically evaluates 17 long-video generation models. The results reveal a universal bottleneck: "strong perceptual quality but weak fine-grained alignment and poor character consistency."

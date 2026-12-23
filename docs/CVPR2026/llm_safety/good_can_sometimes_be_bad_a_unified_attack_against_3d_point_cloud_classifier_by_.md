@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 263e6fa60f259b04
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/good_can_sometimes_be_bad_a_unified_attack_against_3d_point_cloud_classifier_by_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/good_can_sometimes_be_bad_a_unified_attack_against_3d_point_cloud_classifier_by_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Good Can Sometimes be Bad: A Unified Attack against 3D Point Cloud Classifier by a Flexible Isotropic Resampling
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 263e6fa60f259b04
 **Code**: None  
 **Area**: Safety  
 **Keywords**: 3D Point Cloud, Adversarial Attack, Backdoor Attack, Unified Attack, Isotropic Resampling  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/good_can_sometimes_be_bad_a_unified_attack_against_3d_point_cloud_classifier_by_/](https://en.papernotes.org/CVPR2026/llm_safety/good_can_sometimes_be_bad_a_unified_attack_against_3d_point_cloud_classifier_by_/)  
 
 ## TL;DR
 This paper proposes UAtt3D, which unifies adversarial and backdoor attacks on 3D point clouds into a single transformation function using a differentiable "Flexible Isotropic Resampling (FIR)". It reverses the traditional paradigm—instead of hiding by minimizing perturbations, it evades detection by **making the attacked point cloud quality higher than the original**, achieving optimal imperceptibility while maintaining high attack success rates.

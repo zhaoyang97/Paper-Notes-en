@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c7c78b97910f3e3f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/recommender/inference-aware_prompt_optimization_for_aligning_black-box_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/recommender/inference-aware_prompt_optimization_for_aligning_black-box_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Inference-Aware Prompt Optimization for Aligning Black-Box Large Language Models
 
 **Conference**: AAAI 2026  
@@ -22,6 +25,7 @@ content_hash: c7c78b97910f3e3f
 **Code**: [https://iapo-aaai25.github.io/](https://iapo-aaai25.github.io/)  
 **Area**: Recommender Systems  
 **Keywords**: Inference-Aware Optimization, Prompt Optimization, Best-of-N Sampling, Contextual Bandits, Black-Box Alignment  
+**Web**: [https://en.papernotes.org/AAAI2026/recommender/inference-aware_prompt_optimization_for_aligning_black-box_large_language_models/](https://en.papernotes.org/AAAI2026/recommender/inference-aware_prompt_optimization_for_aligning_black-box_large_language_models/)  
 
 ## TL;DR
 This paper reveals a non-trivial interaction between prompt selection and inference strategies (Best-of-N, Majority Voting), proposes the IAPO framework that jointly optimizes prompt design and inference scaling as a contextual best-arm identification problem, and introduces PSST—a fixed-budget training algorithm—achieving up to 50% improvement over inference-agnostic methods across 6 tasks.

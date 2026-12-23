@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0f8731cb95ac6726
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/jailbreaking_large_language_models_with_morality_attacks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/jailbreaking_large_language_models_with_morality_attacks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Jailbreaking Large Language Models with Morality Attacks
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.17053](https://arxiv.org/abs/2604.17053)  
 **Code**: [GitHub](https://github.com/MMLC-lab/Jailbreaking-LLM-Morality)  
 **Area**: AI Safety / Moral Robustness  
-**Keywords**: Morality Attack, Jailbreak Attack, Pluralistic Values, LLM Robustness, Moral Judgment
+**Keywords**: Morality Attack, Jailbreak Attack, Pluralistic Values, LLM Robustness, Moral Judgment  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/jailbreaking_large_language_models_with_morality_attacks/](https://en.papernotes.org/ACL2026/llm_safety/jailbreaking_large_language_models_with_morality_attacks/)  
 
 ## TL;DR
 

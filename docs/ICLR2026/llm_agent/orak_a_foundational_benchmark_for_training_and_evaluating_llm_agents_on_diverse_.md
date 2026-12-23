@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 02a9069b441de963
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/orak_a_foundational_benchmark_for_training_and_evaluating_llm_agents_on_diverse_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/orak_a_foundational_benchmark_for_training_and_evaluating_llm_agents_on_diverse_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Orak: A Foundational Benchmark for Training and Evaluating LLM Agents on Diverse Video Games
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=H1ncX6O6Yh](https://openreview.net/forum?id=H1ncX6O6Yh)  
 **Code**: https://github.com/krafton-ai/Orak (Including HuggingFace dataset KRAFTON/Orak)  
 **Area**: Agent / Datasets & Benchmarks  
-**Keywords**: LLM Agent, Game Benchmark, MCP Interface, Agentic Modules, Fine-tuning Dataset
+**Keywords**: LLM Agent, Game Benchmark, MCP Interface, Agentic Modules, Fine-tuning Dataset  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/orak_a_foundational_benchmark_for_training_and_evaluating_llm_agents_on_diverse_/](https://en.papernotes.org/ICLR2026/llm_agent/orak_a_foundational_benchmark_for_training_and_evaluating_llm_agents_on_diverse_/)  
 
 ## TL;DR
 Orak encapsulates 12 real video games covering all 6 major genres into a unified benchmark using Model Context Protocol (MCP) plug-and-play interfaces. It enables systematic evaluation of LLM agentic modules (reflection/planning/tools) and provides a fine-tuning dataset of expert LLM gameplay trajectories to transform general LLMs into effective game agents.

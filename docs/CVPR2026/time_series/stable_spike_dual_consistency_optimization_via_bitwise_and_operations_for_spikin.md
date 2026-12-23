@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 2082ddd5ea957a85
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/time_series/stable_spike_dual_consistency_optimization_via_bitwise_and_operations_for_spikin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/time_series/stable_spike_dual_consistency_optimization_via_bitwise_and_operations_for_spikin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stable Spike: Dual Consistency Optimization via Bitwise AND Operations for Spiking Neural Networks
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.11676](https://arxiv.org/abs/2603.11676)  
 **Code**: To be confirmed  
 **Area**: Time Series  
-**Keywords**: Spiking Neural Networks, Timestep Consistency, Bitwise AND, Stable Spike Skeleton, Amplitude-aware Noise, Neuromorphic Recognition, Low-latency Inference
+**Keywords**: Spiking Neural Networks, Timestep Consistency, Bitwise AND, Stable Spike Skeleton, Amplitude-aware Noise, Neuromorphic Recognition, Low-latency Inference  
+**Web**: [https://en.papernotes.org/CVPR2026/time_series/stable_spike_dual_consistency_optimization_via_bitwise_and_operations_for_spikin/](https://en.papernotes.org/CVPR2026/time_series/stable_spike_dual_consistency_optimization_via_bitwise_and_operations_for_spikin/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4c42794e0d571cee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/geco_geometry-consistent_regularization_for_domain_generalized_semantic_segmenta/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/geco_geometry-consistent_regularization_for_domain_generalized_semantic_segmenta/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeCo: Geometry-Consistent Regularization for Domain Generalized Semantic Segmentation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 4c42794e0d571cee
 **Code**: https://github.com/DZhaoXd/GeCo  
 **Area**: Segmentation  
 **Keywords**: Domain Generalized Semantic Segmentation, Visual Foundation Models, Parameter-Efficient Fine-Tuning, Curvature-Guided Perturbation, Geodesic Regularization  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/geco_geometry-consistent_regularization_for_domain_generalized_semantic_segmenta/](https://en.papernotes.org/CVPR2026/segmentation/geco_geometry-consistent_regularization_for_domain_generalized_semantic_segmenta/)  
 
 ## TL;DR
 Addressing the issue where adapting Visual Foundation Models (VFMs) via PEFT for Domain Generalized Semantic Segmentation (DGSS) leads to overfitting on the source domain and destruction of pre-trained geometric structures, GeCo proposes **Curvature-Guided Perturbation** (adjusting perturbation intensity/direction based on local manifold complexity per token) and **Geodesic Regularization** (constraining prediction consistency on the hypersphere of the probability simplex). It achieves SOTA on closed-set and open-set DGSS with only 4.7M trainable parameters.

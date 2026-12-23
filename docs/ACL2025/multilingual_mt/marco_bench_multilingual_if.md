@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9495dede01009f28
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/marco_bench_multilingual_if/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/marco_bench_multilingual_if/) for clean math rendering, diagrams, and cross-venue search.
+
 # Marco-Bench-MIF: On Multilingual Instruction-Following Capability of Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2507.11882](https://arxiv.org/abs/2507.11882)  
 **Code**: [GitHub](https://github.com/AIDC-AI/Marco-Bench-MIF)  
 **Area**: Multilingual Translation  
-**Keywords**: multilingual benchmark, instruction following, localization, cross-lingual evaluation, IFEval
+**Keywords**: multilingual benchmark, instruction following, localization, cross-lingual evaluation, IFEval  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/marco_bench_multilingual_if/](https://en.papernotes.org/ACL2025/multilingual_mt/marco_bench_multilingual_if/)  
 
 ## TL;DR
 

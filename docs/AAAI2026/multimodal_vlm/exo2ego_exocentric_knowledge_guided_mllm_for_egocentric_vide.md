@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e4c2a18211297d22
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/exo2ego_exocentric_knowledge_guided_mllm_for_egocentric_vide/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/exo2ego_exocentric_knowledge_guided_mllm_for_egocentric_vide/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exo2Ego: Exocentric Knowledge Guided MLLM for Egocentric Video Understanding
 
 **Conference**: AAAI 2026
 **arXiv**: [2503.09143](https://arxiv.org/abs/2503.09143)  
 **Code**: [https://reurl.cc/Ebpyrm](https://reurl.cc/Ebpyrm)  
 **Area**: Video Understanding / Multimodal VLM
-**Keywords**: Egocentric video understanding, exocentric-to-egocentric knowledge transfer, multimodal large language model, cross-view mapping learning, ego-exo alignment
+**Keywords**: Egocentric video understanding, exocentric-to-egocentric knowledge transfer, multimodal large language model, cross-view mapping learning, ego-exo alignment  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/exo2ego_exocentric_knowledge_guided_mllm_for_egocentric_vide/](https://en.papernotes.org/AAAI2026/multimodal_vlm/exo2ego_exocentric_knowledge_guided_mllm_for_egocentric_vide/)  
 
 ## TL;DR
 

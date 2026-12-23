@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bf45d234bf6f4bd2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/vlm_reasoning/georc_a_benchmark_for_geolocation_reasoning_chains/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/vlm_reasoning/georc_a_benchmark_for_geolocation_reasoning_chains/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeoRC: A Benchmark for Geolocation Reasoning Chains
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.21278](https://arxiv.org/abs/2601.21278)  
 **Code**: [GitHub](https://github.com/)  
 **Area**: Multimodal/Geolocation  
-**Keywords**: Geolocation, Reasoning Chains, VLM Evaluation, GeoGuessr, Explainability
+**Keywords**: Geolocation, Reasoning Chains, VLM Evaluation, GeoGuessr, Explainability  
+**Web**: [https://en.papernotes.org/ACL2026/vlm_reasoning/georc_a_benchmark_for_geolocation_reasoning_chains/](https://en.papernotes.org/ACL2026/vlm_reasoning/georc_a_benchmark_for_geolocation_reasoning_chains/)  
 
 ## TL;DR
 

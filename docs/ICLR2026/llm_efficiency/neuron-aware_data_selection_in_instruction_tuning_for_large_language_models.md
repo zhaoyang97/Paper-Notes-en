@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2d704b9d9b49b35f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/neuron-aware_data_selection_in_instruction_tuning_for_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/neuron-aware_data_selection_in_instruction_tuning_for_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neuron-Aware Data Selection in Instruction Tuning for Large Language Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 2d704b9d9b49b35f
 **Code**: Open-source cross-task neuron feature library + Alpaca-NAIT dataset (Paper promises open source, links TBD)  
 **Area**: LLM Efficiency / Instruction Tuning Data Selection  
 **Keywords**: Instruction Tuning, Data Selection, Neuron Activation, PCA Directional Vectors, Ability Transferability  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/neuron-aware_data_selection_in_instruction_tuning_for_large_language_models/](https://en.papernotes.org/ICLR2026/llm_efficiency/neuron-aware_data_selection_in_instruction_tuning_for_large_language_models/)  
 
 ## TL;DR
 NAIT proposes using "neuron activation patterns" to select instruction tuning data. Specifically, it extracts directional vectors corresponding to specific abilities from a small number of in-domain samples and then ranks candidate samples based on their alignment scores with these vectors. On LLaMA-2-7b, using only 10% of Alpaca-GPT4 data selected via NAIT achieves a 3.24% average improvement over full fine-tuning. The method does not rely on external LLMs and costs only 1/19th of AlpaGasus.

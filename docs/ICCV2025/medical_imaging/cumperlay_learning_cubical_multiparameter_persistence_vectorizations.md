@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 255707440dbfa64d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/medical_imaging/cumperlay_learning_cubical_multiparameter_persistence_vectorizations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/medical_imaging/cumperlay_learning_cubical_multiparameter_persistence_vectorizations/) for clean math rendering, diagrams, and cross-venue search.
+
 # CuMPerLay: Learning Cubical Multiparameter Persistence Vectorizations
 
 **Conference**: ICCV 2025
@@ -22,7 +25,8 @@ content_hash: 255707440dbfa64d
 **Code**: [circle-group/cumperlay](https://github.com/circle-group/cumperlay)  
 **Area**: Medical Imaging / Topological Deep Learning
 **Keywords**: Multiparameter Persistent Homology, Cubical Complex, Differentiable Vectorization, Topological Data Analysis, Swin Transformer
-**Institution**: Imperial College London + UT Dallas
+**Institution**: Imperial College London + UT Dallas  
+**Web**: [https://en.papernotes.org/ICCV2025/medical_imaging/cumperlay_learning_cubical_multiparameter_persistence_vectorizations/](https://en.papernotes.org/ICCV2025/medical_imaging/cumperlay_learning_cubical_multiparameter_persistence_vectorizations/)  
 
 ## TL;DR
 

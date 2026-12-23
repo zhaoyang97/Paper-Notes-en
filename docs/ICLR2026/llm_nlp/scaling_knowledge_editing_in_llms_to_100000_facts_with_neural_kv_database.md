@@ -14,12 +14,16 @@ date: 2026-05-08
 content_hash: 63bd22b6759a417f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/scaling_knowledge_editing_in_llms_to_100000_facts_with_neural_kv_database/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/scaling_knowledge_editing_in_llms_to_100000_facts_with_neural_kv_database/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Knowledge Editing in LLMs to 100,000 Facts with Neural KV Database
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Z0CX62CSJQ](https://openreview.net/forum?id=Z0CX62CSJQ)  
 **Area**: LLM (Other)  
-**Keywords**: Knowledge Editing, Locate-and-Edit, KV Database, Gated Retrieval, Mass Editing
+**Keywords**: Knowledge Editing, Locate-and-Edit, KV Database, Gated Retrieval, Mass Editing  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/scaling_knowledge_editing_in_llms_to_100000_facts_with_neural_kv_database/](https://en.papernotes.org/ICLR2026/llm_nlp/scaling_knowledge_editing_in_llms_to_100000_facts_with_neural_kv_database/)  
 
 ## TL;DR
 This paper reinterprets existing Locate-and-Edit knowledge editing methods as "querying a KV database" and proposes NeuralDB. By replacing the traditional linear perturbation $\Delta$ with a non-linear gated retrieval module, the fact capacity is extended from several hundred to 100,000, while maintaining the model's general capabilities.

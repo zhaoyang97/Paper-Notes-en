@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f8266e522ae4d240
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/frequency_matters_when_time_series_foundation_models_fail_under_spectral_shift/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/frequency_matters_when_time_series_foundation_models_fail_under_spectral_shift/) for clean math rendering, diagrams, and cross-venue search.
+
 # Frequency Matters: When Time Series Foundation Models Fail Under Spectral Shift
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.05619](https://arxiv.org/abs/2511.05619)  
 **Code**: None  
 **Area**: Time Series / Foundation Models
-**Keywords**: Time Series Foundation Models, Spectral Shift, Generalization Failure, MOMENT, Player Engagement Prediction
+**Keywords**: Time Series Foundation Models, Spectral Shift, Generalization Failure, MOMENT, Player Engagement Prediction  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/frequency_matters_when_time_series_foundation_models_fail_under_spectral_shift/](https://en.papernotes.org/NeurIPS2025/time_series/frequency_matters_when_time_series_foundation_models_fail_under_spectral_shift/)  
 
 ## TL;DR
 This paper identifies spectral shift—a mismatch between the dominant frequencies of downstream data and those covered by pretraining data—as the key reason for generalization failure of Time Series Foundation Models (TSFMs) in industrial settings. The hypothesis is validated through an industrial-scale mobile game player engagement prediction task and controlled synthetic experiments.

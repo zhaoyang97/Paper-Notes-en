@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0d07b3ce036d0199
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/tomcat_test-time_comprehensive_knowledge_accumulation_for_compositional_zero-sho/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/tomcat_test-time_comprehensive_knowledge_accumulation_for_compositional_zero-sho/) for clean math rendering, diagrams, and cross-venue search.
+
 # TOMCAT: Test-time Comprehensive Knowledge Accumulation for Compositional Zero-Shot Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.20162](https://arxiv.org/abs/2510.20162)  
 **Code**: [https://github.com/xud-yan/TOMCAT](https://github.com/xud-yan/TOMCAT)  
 **Area**: Multimodal VLM
-**Keywords**: Compositional Zero-Shot Learning, Test-Time Adaptation, Knowledge Accumulation, Multimodal Prototypes, CLIP
+**Keywords**: Compositional Zero-Shot Learning, Test-Time Adaptation, Knowledge Accumulation, Multimodal Prototypes, CLIP  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/tomcat_test-time_comprehensive_knowledge_accumulation_for_compositional_zero-sho/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/tomcat_test-time_comprehensive_knowledge_accumulation_for_compositional_zero-sho/)  
 
 ## TL;DR
 This paper proposes TOMCAT, which dynamically updates compositional prototypes by accumulating dual-modality (textual and visual) knowledge from unlabeled test data at test time, addressing label distribution shift and achieving state-of-the-art performance on four CZSL benchmarks.

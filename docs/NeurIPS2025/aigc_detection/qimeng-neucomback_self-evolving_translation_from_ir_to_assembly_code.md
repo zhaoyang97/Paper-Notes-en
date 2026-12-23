@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f58a8a9d79d591c2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/aigc_detection/qimeng-neucomback_self-evolving_translation_from_ir_to_assembly_code/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/aigc_detection/qimeng-neucomback_self-evolving_translation_from_ir_to_assembly_code/) for clean math rendering, diagrams, and cross-venue search.
+
 # QiMeng-NeuComBack: Self-Evolving Translation from IR to Assembly Code
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.01183](https://arxiv.org/abs/2511.01183)  
 **Code**: [https://github.com/](https://github.com/) (not provided)  
 **Area**: Video Understanding
-**Keywords**: Neural Compilation, LLM, IR-to-Assembly Translation, Self-Evolving Prompt Optimization, Compiler
+**Keywords**: Neural Compilation, LLM, IR-to-Assembly Translation, Self-Evolving Prompt Optimization, Compiler  
+**Web**: [https://en.papernotes.org/NeurIPS2025/aigc_detection/qimeng-neucomback_self-evolving_translation_from_ir_to_assembly_code/](https://en.papernotes.org/NeurIPS2025/aigc_detection/qimeng-neucomback_self-evolving_translation_from_ir_to_assembly_code/)  
 
 ## TL;DR
 

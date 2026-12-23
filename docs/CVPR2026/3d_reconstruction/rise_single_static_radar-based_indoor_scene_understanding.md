@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8c665c02652b1803
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/rise_single_static_radar-based_indoor_scene_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/rise_single_static_radar-based_indoor_scene_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # RISE: Single Static Radar-based Indoor Scene Understanding
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_RISE_Single_Static_Radar_based_Indoor_Scene_Understanding_CVPR_2026_paper.html)  
 **Code**: https://rise-cvpr.github.io  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: mmWave Radar, Indoor Scene Understanding, Multipath Reflection, Layout Reconstruction, Diffusion Model
+**Keywords**: mmWave Radar, Indoor Scene Understanding, Multipath Reflection, Layout Reconstruction, Diffusion Model  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/rise_single_static_radar-based_indoor_scene_understanding/](https://en.papernotes.org/CVPR2026/3d_reconstruction/rise_single_static_radar-based_indoor_scene_understanding/)  
 
 ## TL;DR
 RISE utilizes a single **static** mmWave radar to transform "multipath ghosts"—traditionally discarded as noise—into geometric cues. By integrating Dual-angle Multipath Enhancement (BAME) and Sim-to-Real Hierarchical Diffusion (SRHD), it achieves the first indoor wall layout reconstruction and furniture detection under a single static radar, reducing Chamfer distance by 60% (to 16 cm) compared to the SOTA, with a furniture detection IoU of 58%.

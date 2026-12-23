@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 309c2d74f6d68ed1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/gemq_global_expert-level_mixed-precision_quantization_for_moe_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/gemq_global_expert-level_mixed-precision_quantization_for_moe_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # GEMQ: Global Expert-Level Mixed-Precision Quantization for MoE LLMs
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.23078](https://arxiv.org/abs/2605.23078)  
 **Code**: https://github.com/jndeng/GEMQ  
 **Area**: Model Compression / MoE Quantization / LLM Inference  
-**Keywords**: MoE-LLM, Mixed-Precision Quantization, Global Linear Programming, Router Fine-tuning, Progressive Quantization
+**Keywords**: MoE-LLM, Mixed-Precision Quantization, Global Linear Programming, Router Fine-tuning, Progressive Quantization  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/gemq_global_expert-level_mixed-precision_quantization_for_moe_llms/](https://en.papernotes.org/ICML2026/model_compression/gemq_global_expert-level_mixed-precision_quantization_for_moe_llms/)  
 
 ## TL;DR
 GEMQ upgrades expert-level bit allocation for MoE models from intra-layer local Linear Programming (LP) to cross-layer global LP. Combined with "post-quantization router weight fine-tuning" to realign distorted routing distributions and a "progressive bit reduction" iterative framework to refine importance estimation, GEMQ compresses models like Mixtral-8×7B to an average of 2.5 bits per expert with less than a 7% drop in average zero-shot performance across 7 benchmarks. It significantly outperforms PMQ, SpQR, MoEQuant, and EAQuant under the same bit budget.

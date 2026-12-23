@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7c1591564deecde4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/patchdpo_patch-level_dpo_for_finetuning-free_personalized_image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/patchdpo_patch-level_dpo_for_finetuning-free_personalized_image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # PatchDPO: Patch-level DPO for Finetuning-free Personalized Image Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.03177](https://arxiv.org/abs/2412.03177)  
 **Code**: [GitHub](https://github.com/hqhQAQ/PatchDPO)  
 **Area**: Image Generation  
-**Keywords**: Personalized Image Generation, Preference Optimization, Patch-level DPO, Finetuning-free Generation, Quality Estimation
+**Keywords**: Personalized Image Generation, Preference Optimization, Patch-level DPO, Finetuning-free Generation, Quality Estimation  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/patchdpo_patch-level_dpo_for_finetuning-free_personalized_image_generation/](https://en.papernotes.org/CVPR2025/image_generation/patchdpo_patch-level_dpo_for_finetuning-free_personalized_image_generation/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a0f91358e2c716d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/dcer_dual-stage_compression_and_energy-based_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/dcer_dual-stage_compression_and_energy-based_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # DCER: Robust Multimodal Fusion via Dual-Stage Compression and Energy-Based Reconstruction
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.04904](https://arxiv.org/abs/2602.04904)  
 **Code**: To be open-sourced on GitHub (promised in paper)  
 **Area**: Multimodal Fusion / Multimodal Sentiment Analysis  
-**Keywords**: Dual-stage compression, Frequency domain transform, Bottleneck token, Energy-based model, Missing modalities
+**Keywords**: Dual-stage compression, Frequency domain transform, Bottleneck token, Energy-based model, Missing modalities  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/dcer_dual-stage_compression_and_energy-based_reconstruction/](https://en.papernotes.org/ICML2026/multimodal_vlm/dcer_dual-stage_compression_and_energy-based_reconstruction/)  
 
 ## TL;DR
 DCER establishes "intra-modal frequency domain compression + cross-modal bottleneck tokens" as a unified robust fusion pipeline. It utilizes a learned energy function for gradient-descent reconstruction of missing modalities, while treating the final energy value as an intrinsic uncertainty measure, achieving new SOTA results on MOSI/MOSEI/SIMS.

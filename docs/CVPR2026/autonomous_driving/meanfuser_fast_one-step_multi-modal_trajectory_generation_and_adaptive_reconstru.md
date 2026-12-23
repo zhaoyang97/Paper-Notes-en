@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2d1d158a1fd04a26
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/meanfuser_fast_one-step_multi-modal_trajectory_generation_and_adaptive_reconstru/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/meanfuser_fast_one-step_multi-modal_trajectory_generation_and_adaptive_reconstru/) for clean math rendering, diagrams, and cross-venue search.
+
 # MeanFuser: Fast One-Step Multi-Modal Trajectory Generation and Adaptive Reconstruction via MeanFlow for End-to-End Autonomous Driving
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.20060](https://arxiv.org/abs/2602.20060)  
 **Code**: [https://github.com/wjl2244/MeanFuser](https://github.com/wjl2244/MeanFuser)  
 **Area**: Autonomous Driving  
-**Keywords**: End-to-End Planning, MeanFlow, Gaussian Mixture Noise, One-Step Sampling, Adaptive Trajectory Reconstruction
+**Keywords**: End-to-End Planning, MeanFlow, Gaussian Mixture Noise, One-Step Sampling, Adaptive Trajectory Reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/meanfuser_fast_one-step_multi-modal_trajectory_generation_and_adaptive_reconstru/](https://en.papernotes.org/CVPR2026/autonomous_driving/meanfuser_fast_one-step_multi-modal_trajectory_generation_and_adaptive_reconstru/)  
 
 ## TL;DR
 The MeanFuser end-to-end autonomous driving framework is proposed. It uses Gaussian Mixture Noise (GMN) to replace discrete trajectory vocabularies for continuous multi-modal trajectory modeling. By leveraging MeanFlow Identity, it achieves error-free one-step sampling, and an Adaptive Reconstruction Module (ARM) is designed to implicitly decide between selecting existing proposals or reconstructing new trajectories. Using only RGB input and a ResNet-34 backbone, it achieves 89.0 PDMS at 59 FPS on NAVSIM.

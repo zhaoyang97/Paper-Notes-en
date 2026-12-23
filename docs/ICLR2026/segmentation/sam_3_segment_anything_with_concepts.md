@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3bc94d86a714df4d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/segmentation/sam_3_segment_anything_with_concepts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/segmentation/sam_3_segment_anything_with_concepts/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAM 3: Segment Anything with Concepts
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 3bc94d86a714df4d
 **Paper**: [Meta AI SAM 3](https://ai.meta.com/sam3)  
 **Code**: https://github.com/facebookresearch (Open-source SAM 3 weights, inference code, and SA-Co benchmark)  
 **Area**: 3D Vision / Video Understanding / Segmentation  
-**Keywords**: Promptable Concept Segmentation, Open-Vocabulary Detection, presence token, Data Engine, Video Tracking
+**Keywords**: Promptable Concept Segmentation, Open-Vocabulary Detection, presence token, Data Engine, Video Tracking  
+**Web**: [https://en.papernotes.org/ICLR2026/segmentation/sam_3_segment_anything_with_concepts/](https://en.papernotes.org/ICLR2026/segmentation/sam_3_segment_anything_with_concepts/)  
 
 ## TL;DR
 SAM 3 unifies "finding and segmenting all instances of a concept in images/videos" (Promptable Concept Segmentation, PCS) into a single model. By using noun phrases or visual exemplars as prompts, it outputs masks and cross-frame identities for all matching instances via a shared backbone + detector + memory tracker. Supported by a human-AI collaborative data engine producing a training set with 4M concept labels, SAM 3 doubles the accuracy of existing systems in both image and video PCS.

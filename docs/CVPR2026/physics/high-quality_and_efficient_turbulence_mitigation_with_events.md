@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 005fa018900d9080
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/physics/high-quality_and_efficient_turbulence_mitigation_with_events/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/physics/high-quality_and_efficient_turbulence_mitigation_with_events/) for clean math rendering, diagrams, and cross-venue search.
+
 # EHETM: High-Quality and Efficient Turbulence Mitigation with Events
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.20708](https://arxiv.org/abs/2603.20708)  
 **Code**: [https://github.com/Xavier667/EHETM](https://github.com/Xavier667/EHETM)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Atmospheric Turbulence Mitigation, Event Camera, Polarity-Weighted Gradient, Event Tube Constraint, Motion Decoupling
+**Keywords**: Atmospheric Turbulence Mitigation, Event Camera, Polarity-Weighted Gradient, Event Tube Constraint, Motion Decoupling  
+**Web**: [https://en.papernotes.org/CVPR2026/physics/high-quality_and_efficient_turbulence_mitigation_with_events/](https://en.papernotes.org/CVPR2026/physics/high-quality_and_efficient_turbulence_mitigation_with_events/)  
 
 ## TL;DR
 EHETM is proposed as the first method to leverage the microsecond temporal resolution of event cameras to break the accuracy-efficiency bottleneck of traditional multi-frame Turbulence Mitigation (TM). By discovering two key physical phenomena—the correlation between polarity alternation of turbulence-induced events and sharp gradients, and the formation of spatio-temporally coherent "event tubes" by dynamic objects—the authors design the Polarity-Weighted Gradient and Event Tube Constraint modules. EHETM reduces data overhead by 77.3% and system latency by 89.5%, significantly surpassing SOTA methods, especially in dynamic scenes.

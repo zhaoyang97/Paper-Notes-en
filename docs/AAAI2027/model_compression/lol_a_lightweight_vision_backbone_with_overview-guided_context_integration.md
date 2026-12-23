@@ -12,6 +12,9 @@ tags:
 content_hash: b8c02d9d87540302
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/model_compression/lol_a_lightweight_vision_backbone_with_overview-guided_context_integration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/model_compression/lol_a_lightweight_vision_backbone_with_overview-guided_context_integration/) for clean math rendering, diagrams, and cross-venue search.
+
 # LOL: A Lightweight Vision Backbone with Overview-Guided Context Integration
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors; not independently verified)  
@@ -19,6 +22,7 @@ content_hash: b8c02d9d87540302
 **Code**: [https://github.com/leomqyu/Light-OverLoCK](https://github.com/leomqyu/Light-OverLoCK)  
 **Area**: Model Compression  
 **Keywords**: lightweight vision backbone, overview guidance, joint attention, structural reparameterization  
+**Web**: [https://en.papernotes.org/AAAI2027/model_compression/lol_a_lightweight_vision_backbone_with_overview-guided_context_integration/](https://en.papernotes.org/AAAI2027/model_compression/lol_a_lightweight_vision_backbone_with_overview-guided_context_integration/)  
 
 ## TL;DR
 

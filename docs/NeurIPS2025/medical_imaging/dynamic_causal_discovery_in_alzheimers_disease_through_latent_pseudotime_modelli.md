@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 64e7108d57841498
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/dynamic_causal_discovery_in_alzheimers_disease_through_latent_pseudotime_modelli/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/dynamic_causal_discovery_in_alzheimers_disease_through_latent_pseudotime_modelli/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic Causal Discovery in Alzheimer's Disease through Latent Pseudotime Modelling
 
 **Conference**: NEURIPS2025
 **arXiv**: [2511.04619](https://arxiv.org/abs/2511.04619)  
 **Code**: To be confirmed  
 **Area**: Medical Imaging
-**Keywords**: Causal discovery, Alzheimer's disease, Bayesian networks, pseudotime, time-varying causal graphs, biomarkers
+**Keywords**: Causal discovery, Alzheimer's disease, Bayesian networks, pseudotime, time-varying causal graphs, biomarkers  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/dynamic_causal_discovery_in_alzheimers_disease_through_latent_pseudotime_modelli/](https://en.papernotes.org/NeurIPS2025/medical_imaging/dynamic_causal_discovery_in_alzheimers_disease_through_latent_pseudotime_modelli/)  
 
 ## TL;DR
 This paper applies BN-LTE (Bayesian Network with Latent Time Embedding) to real-world ADNI data from AD patients to infer dynamic causal graphs that evolve along a disease pseudotime axis. The learned pseudotime achieves a diagnostic AUC of 0.82, substantially outperforming chronological age (AUC 0.59), and reveals dynamic causal relationships between emerging biomarkers NfL/GFAP and established AD markers.

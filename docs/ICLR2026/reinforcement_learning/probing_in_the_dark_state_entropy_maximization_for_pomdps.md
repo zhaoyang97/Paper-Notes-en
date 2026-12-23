@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: db29ef88e1907a31
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/probing_in_the_dark_state_entropy_maximization_for_pomdps/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/probing_in_the_dark_state_entropy_maximization_for_pomdps/) for clean math rendering, diagrams, and cross-venue search.
+
 # Probing in the Dark: State Entropy Maximization for POMDPs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kxzYGDL4fY](https://openreview.net/forum?id=kxzYGDL4fY)  
 **Code**: [https://github.com/JonathanAshlag/LatEnt](https://github.com/JonathanAshlag/LatEnt)  
 **Area**: Reinforcement Learning / Unsupervised Pre-training / POMDP  
-**Keywords**: Maximum State Entropy, Partially Observable, Information State, Predictive Latent, Reward-free Pre-training
+**Keywords**: Maximum State Entropy, Partially Observable, Information State, Predictive Latent, Reward-free Pre-training  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/probing_in_the_dark_state_entropy_maximization_for_pomdps/](https://en.papernotes.org/ICLR2026/reinforcement_learning/probing_in_the_dark_state_entropy_maximization_for_pomdps/)  
 
 ## TL;DR
 Addressing the POMDP challenge where true states are unobservable, this paper proposes maximizing the **entropy of a predictive latent** as a proxy objective. It introduces the LatEnt algorithm, which concurrently learns latent dynamics and policies. On the custom PROBE benchmark, it induces true state entropy close to the "oracle" view, enabling downstream PPO to solve sparse-reward tasks that are unlearnable from scratch.

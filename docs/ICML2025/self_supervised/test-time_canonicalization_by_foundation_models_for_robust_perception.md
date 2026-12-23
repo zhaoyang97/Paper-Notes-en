@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7255d7ef2fb2ee2e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/self_supervised/test-time_canonicalization_by_foundation_models_for_robust_perception/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/self_supervised/test-time_canonicalization_by_foundation_models_for_robust_perception/) for clean math rendering, diagrams, and cross-venue search.
+
 # Test-Time Canonicalization by Foundation Models for Robust Perception
 
 **Conference**: ICML 2025  
 **arXiv**: [2507.10375](https://arxiv.org/abs/2507.10375)  
 **Code**: [https://github.com/sutkarsh/focal](https://github.com/sutkarsh/focal)  
 **Area**: Self-Supervised Learning  
-**Keywords**: Test-time optimization, canonicalization, foundation models, robust perception, energy function
+**Keywords**: Test-time optimization, canonicalization, foundation models, robust perception, energy function  
+**Web**: [https://en.papernotes.org/ICML2025/self_supervised/test-time_canonicalization_by_foundation_models_for_robust_perception/](https://en.papernotes.org/ICML2025/self_supervised/test-time_canonicalization_by_foundation_models_for_robust_perception/)  
 
 ## TL;DR
 

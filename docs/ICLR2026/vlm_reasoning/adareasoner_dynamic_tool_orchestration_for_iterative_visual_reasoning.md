@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 03658cebaeff57f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/adareasoner_dynamic_tool_orchestration_for_iterative_visual_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/adareasoner_dynamic_tool_orchestration_for_iterative_visual_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdaReasoner: Dynamic Tool Orchestration for Iterative Visual Reasoning
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=nUGPEmQ2ut](https://openreview.net/forum?id=nUGPEmQ2ut)  
 **Code**: https://github.com/ssmisya/AdaReasoner  
 **Area**: Multimodal VLM / Visual Reasoning / Tool Augmentation  
-**Keywords**: Multimodal Reasoning, Tool Orchestration, Multi-turn GRPO, Visual Tools, Adaptive Tool Use
+**Keywords**: Multimodal Reasoning, Tool Orchestration, Multi-turn GRPO, Visual Tools, Adaptive Tool Use  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/adareasoner_dynamic_tool_orchestration_for_iterative_visual_reasoning/](https://en.papernotes.org/ICLR2026/vlm_reasoning/adareasoner_dynamic_tool_orchestration_for_iterative_visual_reasoning/)  
 
 ## TL;DR
 AdaReasoner teaches Multimodal Large Language Models (MLLMs) to **dynamically orchestrate a set of visual tools** during multi-turn visual reasoning. Through a two-stage training process of "Tool Cold Start + Multi-turn Tool GRPO," it enables a 7B small model to autonomously select, discard, and adjust tool usage frequency. It achieves an average performance gain of +38.7%, reaching a near-perfect score of 97.6% on VSP, surpassing GPT-5 and Claude Sonnet 4.

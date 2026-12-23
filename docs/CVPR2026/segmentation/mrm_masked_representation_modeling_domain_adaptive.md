@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 64bc71d3193ca93c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/mrm_masked_representation_modeling_domain_adaptive/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/mrm_masked_representation_modeling_domain_adaptive/) for clean math rendering, diagrams, and cross-venue search.
+
 # Masked Representation Modeling for Domain-Adaptive Segmentation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 64bc71d3193ca93c
 **Code**: None  
 **Area**: Semantic Segmentation / Domain Adaptation / Self-Supervised Learning  
 **Keywords**: Unsupervised Domain Adaptation, Masked Representation Modeling, Semantic Segmentation, Auxiliary Tasks, Feature Reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/mrm_masked_representation_modeling_domain_adaptive/](https://en.papernotes.org/CVPR2026/segmentation/mrm_masked_representation_modeling_domain_adaptive/)  
 
 ## TL;DR
 The paper proposes MRM, an auxiliary task that performs masked modeling in latent space instead of input space. By using a lightweight Rebuilder module to perform mask-reconstruction on encoder features supervised by segmentation loss, it achieves an average +2.3 mIoU improvement across four UDA baselines on GTA→Cityscapes with zero extra overhead during inference.

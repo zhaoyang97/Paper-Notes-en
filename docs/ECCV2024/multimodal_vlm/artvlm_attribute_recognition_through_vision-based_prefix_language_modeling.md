@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c21c533fcaa7d069
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/multimodal_vlm/artvlm_attribute_recognition_through_vision-based_prefix_language_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/multimodal_vlm/artvlm_attribute_recognition_through_vision-based_prefix_language_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # ArtVLM: Attribute Recognition Through Vision-Based Prefix Language Modeling
 
 **Conference**: ECCV 2024  
 **arXiv**: [2408.04102](https://arxiv.org/abs/2408.04102)  
 **Code**: None (VGARank dataset has been released)  
 **Area**: Multimodal VLM  
-**Keywords**: Attribute Recognition, Generative Retrieval, PrefixLM, Contrastive Learning, Conditional Dependency Modeling
+**Keywords**: Attribute Recognition, Generative Retrieval, PrefixLM, Contrastive Learning, Conditional Dependency Modeling  
+**Web**: [https://en.papernotes.org/ECCV2024/multimodal_vlm/artvlm_attribute_recognition_through_vision-based_prefix_language_modeling/](https://en.papernotes.org/ECCV2024/multimodal_vlm/artvlm_attribute_recognition_through_vision-based_prefix_language_modeling/)  
 
 ## TL;DR
 

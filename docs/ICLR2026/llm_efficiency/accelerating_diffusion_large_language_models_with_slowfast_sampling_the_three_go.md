@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0145811bd24f1fb2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/accelerating_diffusion_large_language_models_with_slowfast_sampling_the_three_go/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/accelerating_diffusion_large_language_models_with_slowfast_sampling_the_three_go/) for clean math rendering, diagrams, and cross-venue search.
+
 # Accelerating Diffusion Large Language Models with SlowFast Sampling: The Three Golden Principles
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Uh17FiwF4q](https://openreview.net/forum?id=Uh17FiwF4q)  
 **Code**: https://github.com/LiangrunFlora/Slow-Fast-Sampling  
 **Area**: LLM Efficiency / Diffusion Language Models / Inference Acceleration  
-**Keywords**: Diffusion Language Models, Parallel Decoding, Sampling Acceleration, Confidence, Feature Caching
+**Keywords**: Diffusion Language Models, Parallel Decoding, Sampling Acceleration, Confidence, Feature Caching  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/accelerating_diffusion_large_language_models_with_slowfast_sampling_the_three_go/](https://en.papernotes.org/ICLR2026/llm_efficiency/accelerating_diffusion_large_language_models_with_slowfast_sampling_the_three_go/)  
 
 ## TL;DR
 Addressing the issue that existing sampling strategies for Diffusion Large Language Models (dLLMs) have a "fixed speed that does not adjust with generation states," this paper summarizes three empirical laws (Certainty, Convergence, Locality). Based on these, it designs SlowFast Sampling, which dynamically switches between "Slow Phase Exploration" and "Fast Phase Acceleration." It can be orthogonally combined with dLLM-Cache—achieving up to 15.63× acceleration on LLaDA for GPQA, and reaching 34.22× when integrated with cache, with almost no loss in accuracy.

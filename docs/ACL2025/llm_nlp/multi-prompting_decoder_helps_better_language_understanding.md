@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e441d1a01edcb30f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/multi-prompting_decoder_helps_better_language_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/multi-prompting_decoder_helps_better_language_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Prompting Decoder Helps Better Language Understanding
 
 **Conference**: ACL2025  
 **arXiv**: [2406.06279](https://arxiv.org/abs/2406.06279)  
 **Code**: To be confirmed  
 **Area**: LLM/NLP  
-**Keywords**: Model-as-a-Service, prompt tuning, optimal transport, few-shot learning, output-side adaptation
+**Keywords**: Model-as-a-Service, prompt tuning, optimal transport, few-shot learning, output-side adaptation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/multi-prompting_decoder_helps_better_language_understanding/](https://en.papernotes.org/ACL2025/llm_nlp/multi-prompting_decoder_helps_better_language_understanding/)  
 
 ## TL;DR
 

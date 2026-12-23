@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4ecb826829529b5a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/gavel_towards_rule-based_safety_through_activation_monitoring/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/gavel_towards_rule-based_safety_through_activation_monitoring/) for clean math rendering, diagrams, and cross-venue search.
+
 # GAVEL: Towards Rule-Based Safety through Activation Monitoring
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.19768](https://arxiv.org/abs/2601.19768)  
 **Code**: Open Source (Pending Release)  
 **Area**: AI Safety / Interpretability  
-**Keywords**: Activation Monitoring, Cognitive Elements, Rule-based Safety, Interpretable AI Governance, LLM Safety
+**Keywords**: Activation Monitoring, Cognitive Elements, Rule-based Safety, Interpretable AI Governance, LLM Safety  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/gavel_towards_rule-based_safety_through_activation_monitoring/](https://en.papernotes.org/ICLR2026/interpretability/gavel_towards_rule-based_safety_through_activation_monitoring/)  
 
 ## TL;DR
 

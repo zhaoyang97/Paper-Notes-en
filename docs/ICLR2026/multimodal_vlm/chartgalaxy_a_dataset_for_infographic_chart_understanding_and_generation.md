@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2961efc0f50321ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/chartgalaxy_a_dataset_for_infographic_chart_understanding_and_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/chartgalaxy_a_dataset_for_infographic_chart_understanding_and_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ChartGalaxy: A Dataset for Infographic Chart Understanding and Generation
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=P4lFbvZ4HH](https://openreview.net/forum?id=P4lFbvZ4HH)  
 **Code**: https://github.com/ChartGalaxy/ChartGalaxy  
 **Area**: Multimodal VLM / Chart Understanding / Data Visualization  
-**Keywords**: Infographic chart understanding, chart generation, multimodal dataset, LVLM, D3.js
+**Keywords**: Infographic chart understanding, chart generation, multimodal dataset, LVLM, D3.js  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/chartgalaxy_a_dataset_for_infographic_chart_understanding_and_generation/](https://en.papernotes.org/ICLR2026/multimodal_vlm/chartgalaxy_a_dataset_for_infographic_chart_understanding_and_generation/)  
 
 ## TL;DR
 ChartGalaxy constructs a million-scale infographic dataset by inducing chart types, visual variants, and layout templates from real-world designs, then programmatically synthesizing high-quality infographics with table supervision. It significantly enhances LVLM capabilities in infographic Q&A, code generation, and example-driven chart generation.

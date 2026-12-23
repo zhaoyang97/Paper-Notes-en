@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c01acb1a313ab020
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/swireasoning_switch-thinking_in_latent_and_explicit_for_pareto-superior_reasonin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/swireasoning_switch-thinking_in_latent_and_explicit_for_pareto-superior_reasonin/) for clean math rendering, diagrams, and cross-venue search.
+
 # SwiReasoning: Switch-Thinking in Latent and Explicit for Pareto-Superior Reasoning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.05069](https://arxiv.org/abs/2510.05069)  
 **Code**: [https://github.com/sdc17/SwiReasoning](https://github.com/sdc17/SwiReasoning)  
 **Area**: Model Compression / Efficient Reasoning  
-**Keywords**: Latent Reasoning, Explicit Reasoning, Mode Switching, Token Efficiency, Training-Free Framework
+**Keywords**: Latent Reasoning, Explicit Reasoning, Mode Switching, Token Efficiency, Training-Free Framework  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/swireasoning_switch-thinking_in_latent_and_explicit_for_pareto-superior_reasonin/](https://en.papernotes.org/ICLR2026/model_compression/swireasoning_switch-thinking_in_latent_and_explicit_for_pareto-superior_reasonin/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f96e7427bc069bca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/logical_phase_transitions_understanding_collapse_in_llm_logical_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/logical_phase_transitions_understanding_collapse_in_llm_logical_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Logical Phase Transitions: Understanding Collapse in LLM Logical Reasoning
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.02902](https://arxiv.org/abs/2601.02902)  
 **Code**: [https://github.com/AI4SS/Logical-Phase-Transitions](https://github.com/AI4SS/Logical-Phase-Transitions)  
 **Area**: LLM Reasoning  
-**Keywords**: Logical Reasoning, Phase Transitions, Curriculum Learning, Neuro-Symbolic Alignment, Reasoning Collapse
+**Keywords**: Logical Reasoning, Phase Transitions, Curriculum Learning, Neuro-Symbolic Alignment, Reasoning Collapse  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/logical_phase_transitions_understanding_collapse_in_llm_logical_reasoning/](https://en.papernotes.org/ACL2026/llm_reasoning/logical_phase_transitions_understanding_collapse_in_llm_logical_reasoning/)  
 
 ## TL;DR
 

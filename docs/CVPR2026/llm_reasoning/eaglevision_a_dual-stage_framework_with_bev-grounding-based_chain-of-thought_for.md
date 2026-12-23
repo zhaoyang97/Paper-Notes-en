@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 02298ca67d6f8859
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_reasoning/eaglevision_a_dual-stage_framework_with_bev-grounding-based_chain-of-thought_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_reasoning/eaglevision_a_dual-stage_framework_with_bev-grounding-based_chain-of-thought_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # EagleVision: A Dual-Stage Framework with BEV-grounding-based Chain-of-Thought for Spatial Intelligence
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.15160](https://arxiv.org/abs/2512.15160)  
 **Code**: [https://wallelwan.github.io/EagleVision](https://wallelwan.github.io/EagleVision)  
 **Area**: LLM Reasoning / Spatial Intelligence  
-**Keywords**: Spatial Reasoning, BEV, Active Vision, Chain-of-Thought, DPP Frame Selection, Reinforcement Learning
+**Keywords**: Spatial Reasoning, BEV, Active Vision, Chain-of-Thought, DPP Frame Selection, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_reasoning/eaglevision_a_dual-stage_framework_with_bev-grounding-based_chain-of-thought_for/](https://en.papernotes.org/CVPR2026/llm_reasoning/eaglevision_a_dual-stage_framework_with_bev-grounding-based_chain-of-thought_for/)  
 
 ## TL;DR
 The proposed EagleVision is a dual-stage framework. In the macro-perception stage, it utilizes Semantic-Perspective Fusion DPP (SPF-DPP) to jointly optimize semantic relevance and perspective diversity in $SE(3)$ space for keyframe selection. In the micro-verification stage, the model actively queries new perspective frames on a BEV plane to conduct iterative spatial CoT reasoning (hypothesis $\rightarrow$ view $\rightarrow$ verification loop). The query strategy is trained purely via RL without human annotation, achieving open-source SOTA on VSI-Bench and SQA3D.

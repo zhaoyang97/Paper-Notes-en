@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eba66ff218bbc932
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/human_interaction-aware_3d_reconstruction_from_a_single_image/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/human_interaction-aware_3d_reconstruction_from_a_single_image/) for clean math rendering, diagrams, and cross-venue search.
+
 # Human Interaction-Aware 3D Reconstruction from a Single Image
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.05436](https://arxiv.org/abs/2604.05436)  
 **Code**: None (Project Page: jongheean11.github.io/HUG3D_project)  
 **Area**: Human Understanding  
-**Keywords**: Multi-person 3D reconstruction, Human interaction, Multi-view diffusion, Physical constraints, Occlusion completion
+**Keywords**: Multi-person 3D reconstruction, Human interaction, Multi-view diffusion, Physical constraints, Occlusion completion  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/human_interaction-aware_3d_reconstruction_from_a_single_image/](https://en.papernotes.org/CVPR2026/human_understanding/human_interaction-aware_3d_reconstruction_from_a_single_image/)  
 
 ## TL;DR
 The HUG3D framework is proposed to achieve high-fidelity textured 3D reconstruction of multiple interacting humans from a single image through perspective-orthogonal view transformation, group-instance multi-view diffusion models, and physics-aware geometric reconstruction, significantly outperforming existing methods on metrics such as CD, P2S, and NC.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3575e10926bb4da0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_evaluation/dei_diversity_in_evolutionary_inference_for_quality-diversity_search/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_evaluation/dei_diversity_in_evolutionary_inference_for_quality-diversity_search/) for clean math rendering, diagrams, and cross-venue search.
+
 # DEI: Diversity in Evolutionary Inference for Quality-Diversity Search
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 3575e10926bb4da0
 **Code**: Extension based on SakanaAI/drq open-source implementation, promised release upon publication  
 **Area**: Optimization / Evolutionary Algorithms / Quality-Diversity / LLM as Operators  
 **Keywords**: Quality-Diversity, MAP-Elites, Heterogeneous LLM Ensemble, Asynchronous gossip, Program synthesis  
+**Web**: [https://en.papernotes.org/ICML2026/llm_evaluation/dei_diversity_in_evolutionary_inference_for_quality-diversity_search/](https://en.papernotes.org/ICML2026/llm_evaluation/dei_diversity_in_evolutionary_inference_for_quality-diversity_search/)  
 
 ## TL;DR
 This paper proposes DEI, which treats multiple **LLMs from different families** as heterogeneous mutation operators distributed across different nodes. By using fully asynchronous gossip to broadcast champions of each round, it creates cross-model adversarial pressure. In Core War program synthesis tasks, it achieves a +124% QD-Score and +28% archive coverage compared to single-node baselines under equal total computational budget.

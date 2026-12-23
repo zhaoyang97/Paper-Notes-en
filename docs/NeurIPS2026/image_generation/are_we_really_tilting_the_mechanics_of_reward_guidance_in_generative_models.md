@@ -13,13 +13,17 @@ date: 2026-12-01
 content_hash: 2606028840000000
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/are_we_really_tilting_the_mechanics_of_reward_guidance_in_generative_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/are_we_really_tilting_the_mechanics_of_reward_guidance_in_generative_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Are we really tilting? The mechanics of reward guidance in flow and diffusion models
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2606.02884](https://arxiv.org/abs/2606.02884)  
 **Code**: [https://github.com/sanjitdp/reward-guidance](https://github.com/sanjitdp/reward-guidance)  
 **Area**: Image Generation  
-**Keywords**: Diffusion Models, Flow Matching, Reward Guidance, Reward Hacking, Best-of-N Sampling
+**Keywords**: Diffusion Models, Flow Matching, Reward Guidance, Reward Hacking, Best-of-N Sampling  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/are_we_really_tilting_the_mechanics_of_reward_guidance_in_generative_models/](https://en.papernotes.org/NeurIPS2026/image_generation/are_we_really_tilting_the_mechanics_of_reward_guidance_in_generative_models/)  
 
 ## TL;DR
 This paper proves that reward hacking during test-time reward guidance in diffusion and flow models stems fundamentally from the bias of finite-particle plug-in estimators of the Doob $h$-transform, and introduces a zero-cost closed-form reward damping schedule to rectify within-mode variance collapse and mean overshoot while elucidating best-of-$N$ sampling for mode selection.

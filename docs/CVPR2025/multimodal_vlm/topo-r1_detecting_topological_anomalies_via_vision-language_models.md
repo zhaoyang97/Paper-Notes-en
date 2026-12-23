@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2fe3a63531cb70af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/topo-r1_detecting_topological_anomalies_via_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/topo-r1_detecting_topological_anomalies_via_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Topo-R1: Detecting Topological Anomalies via Vision-Language Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.13054](https://arxiv.org/abs/2603.13054)  
 **Code**: Coming soon  
 **Area**: Multimodal VLM  
-**Keywords**: Topological Anomaly Detection, Tubular Structures, Reinforcement Learning, GRPO, clDice
+**Keywords**: Topological Anomaly Detection, Tubular Structures, Reinforcement Learning, GRPO, clDice  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/topo-r1_detecting_topological_anomalies_via_vision-language_models/](https://en.papernotes.org/CVPR2025/multimodal_vlm/topo-r1_detecting_topological_anomalies_via_vision-language_models/)  
 
 ## TL;DR
 

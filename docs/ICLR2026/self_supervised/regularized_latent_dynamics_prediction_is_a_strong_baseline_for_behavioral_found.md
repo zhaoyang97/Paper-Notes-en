@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0f5959618eeea469
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/regularized_latent_dynamics_prediction_is_a_strong_baseline_for_behavioral_found/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/regularized_latent_dynamics_prediction_is_a_strong_baseline_for_behavioral_found/) for clean math rendering, diagrams, and cross-venue search.
+
 # Regularized Latent Dynamics Prediction is a Strong Baseline for Behavioral Foundation Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.15857](https://arxiv.org/abs/2603.15857)  
 **Code**: None  
 **Area**: Self-Supervised Learning  
-**Keywords**: Behavioral Foundation Models, Zero-Shot RL, Latent Dynamics Prediction, Orthogonal Regularization, State Feature Learning
+**Keywords**: Behavioral Foundation Models, Zero-Shot RL, Latent Dynamics Prediction, Orthogonal Regularization, State Feature Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/regularized_latent_dynamics_prediction_is_a_strong_baseline_for_behavioral_found/](https://en.papernotes.org/ICLR2026/self_supervised/regularized_latent_dynamics_prediction_is_a_strong_baseline_for_behavioral_found/)  
 
 ## TL;DR
 The paper proposes Regularized Latent Dynamics Prediction (RLDP), which maintains feature diversity by adding simple orthogonal regularization to a self-supervised latent next-state prediction objective. RLDP matches or exceeds complex SOTA representation learning methods in zero-shot RL, demonstrating significant advantages particularly in low-coverage scenarios.

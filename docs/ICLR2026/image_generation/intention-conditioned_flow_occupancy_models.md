@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: f08eb75999063d17
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/intention-conditioned_flow_occupancy_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/intention-conditioned_flow_occupancy_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Intention-Conditioned Flow Occupancy Models
+
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/intention-conditioned_flow_occupancy_models/](https://en.papernotes.org/ICLR2026/image_generation/intention-conditioned_flow_occupancy_models/)  
 
 ## TL;DR
 

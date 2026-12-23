@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 90a9ca41bdd32b1c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/model_compression/efficient_adaptation_of_pre-trained_vision_transformer_underpinned_by_approximat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/model_compression/efficient_adaptation_of_pre-trained_vision_transformer_underpinned_by_approximat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Adaptation of Pre-Trained Vision Transformer Underpinned by Approximation Theory
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.13260](https://arxiv.org/abs/2507.13260)  
 **Code**: [Google Drive](https://drive.google.com/file/d/1rg3JYfkmeLGDbRWXspO22wxVspbtnthV/view?usp=drive_link)  
 **Area**: Model Compression
-**Keywords**: parameter-efficient fine-tuning, approximate orthogonality, LoRA, Adapter, Vision Transformer
+**Keywords**: parameter-efficient fine-tuning, approximate orthogonality, LoRA, Adapter, Vision Transformer  
+**Web**: [https://en.papernotes.org/ICCV2025/model_compression/efficient_adaptation_of_pre-trained_vision_transformer_underpinned_by_approximat/](https://en.papernotes.org/ICCV2025/model_compression/efficient_adaptation_of_pre-trained_vision_transformer_underpinned_by_approximat/)  
 
 ## TL;DR
 This paper identifies that the row/column vectors of pre-trained ViT weight matrices exhibit approximate orthogonality, whereas the projection matrices learned by LoRA/Adapter do not. The authors propose AOFT, a strategy that generates approximately orthogonal down/up projection matrices from a single learnable vector, aligning the adaptation modules with the properties of the backbone network. This reduces the generalization error bound and achieves competitive performance on FGVC and VTAB-1k with fewer parameters.

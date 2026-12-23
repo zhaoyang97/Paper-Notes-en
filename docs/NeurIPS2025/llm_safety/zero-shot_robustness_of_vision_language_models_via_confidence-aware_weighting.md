@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 50c0d59be0f61a78
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/zero-shot_robustness_of_vision_language_models_via_confidence-aware_weighting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/zero-shot_robustness_of_vision_language_models_via_confidence-aware_weighting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Zero-Shot Robustness of Vision Language Models Via Confidence-Aware Weighting
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.02913](https://arxiv.org/abs/2510.02913)  
 **Code**: Not available  
 **Area**: Multimodal VLM
-**Keywords**: CLIP, adversarial robustness, zero-shot, adversarial fine-tuning, confidence-aware weighting
+**Keywords**: CLIP, adversarial robustness, zero-shot, adversarial fine-tuning, confidence-aware weighting  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/zero-shot_robustness_of_vision_language_models_via_confidence-aware_weighting/](https://en.papernotes.org/NeurIPS2025/llm_safety/zero-shot_robustness_of_vision_language_models_via_confidence-aware_weighting/)  
 
 ## TL;DR
 

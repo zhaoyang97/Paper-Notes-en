@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 61f13b72bfba1b12
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/accurate_kv_cache_quantization_with_outlier_tokens_tracing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/accurate_kv_cache_quantization_with_outlier_tokens_tracing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Accurate KV Cache Quantization with Outlier Tokens Tracing
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.10938](https://arxiv.org/abs/2505.10938)  
 **Code**: [https://github.com/yisunlp/OTT](https://github.com/yisunlp/OTT)  
 **Area**: Model Compression / LLM Efficiency  
-**Keywords**: KV Cache, quantization, Outlier Tokens, LLM Inference, Memory Efficiency
+**Keywords**: KV Cache, quantization, Outlier Tokens, LLM Inference, Memory Efficiency  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/accurate_kv_cache_quantization_with_outlier_tokens_tracing/](https://en.papernotes.org/ACL2025/model_compression/accurate_kv_cache_quantization_with_outlier_tokens_tracing/)  
 
 ## TL;DR
 

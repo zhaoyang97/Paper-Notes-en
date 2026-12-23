@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a2bd1e75c0cb0c42
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_efficiency/illava_an_image_is_worth_fewer_than_13_input_tokens_in_large_multimodal_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_efficiency/illava_an_image_is_worth_fewer_than_13_input_tokens_in_large_multimodal_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # iLLaVA: An Image Is Worth Fewer Than 1/3 Input Tokens in Large Multimodal Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: a2bd1e75c0cb0c42
 **Code**: [https://github.com/hulianyuyy/iLLaVA](https://github.com/hulianyuyy/iLLaVA)  
 **Area**: Multimodal Large Model Acceleration / Vision Token Compression  
 **Keywords**: LVLM acceleration, token merging, image encoder, training-free, dual-stage compression  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_efficiency/illava_an_image_is_worth_fewer_than_13_input_tokens_in_large_multimodal_models/](https://en.papernotes.org/ICLR2026/vlm_efficiency/illava_an_image_is_worth_fewer_than_13_input_tokens_in_large_multimodal_models/)  
 
 ## TL;DR
 iLLaVA breaks the inertia of "compressing tokens only in the LLM stage" by inserting token merging into both the **image encoder** and the **LLM**. Using an "information tokens + recovery tokens" merging strategy to retrieve useful information from discarded tokens, it achieves 2× throughput and 4× prefilling acceleration training-free while maintaining >95% performance.

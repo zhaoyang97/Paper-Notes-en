@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 119321a44f3b6439
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/inference-time_personalized_safety_control_via_paired_difference-in-means_interv/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/inference-time_personalized_safety_control_via_paired_difference-in-means_interv/) for clean math rendering, diagrams, and cross-venue search.
+
 # Inference-Time Personalized Safety Control via Paired Difference-in-Means Intervention
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 119321a44f3b6439
 **Code**: To be confirmed  
 **Area**: LLM Safety / Activation Steering / Personalized Alignment  
 **Keywords**: Personalized Safety, Activation Intervention, Difference-in-Means, Inference-Time Steering, Training-Free  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/inference-time_personalized_safety_control_via_paired_difference-in-means_interv/](https://en.papernotes.org/ICLR2026/llm_safety/inference-time_personalized_safety_control_via_paired_difference-in-means_interv/)  
 
 ## TL;DR
 The authors propose PCMS (Paired Contrast Mean Shift), a training-free inference-time activation intervention method. It estimates a "harmful direction" using the mean difference vector of **topic-paired** samples and subtracts it from activations. This suppresses specific content types (violence, politics, sexuality, mental health) based on personalized user preferences with minimal utility loss.

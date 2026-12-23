@@ -14,6 +14,9 @@ tags:
 content_hash: 8f330182de78524f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/counterfactual_constraint_conditioned_on_policy_distillation_for_multi_constrain/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/counterfactual_constraint_conditioned_on_policy_distillation_for_multi_constrain/) for clean math rendering, diagrams, and cross-venue search.
+
 # Counterfactual Constraint-Conditioned On-Policy Distillation for Multi-Constraint Instruction Following
 
 **Title**: Counterfactual Constraint-Conditioned On-Policy Distillation for Multi-Constraint Instruction Following  
@@ -22,7 +25,8 @@ content_hash: 8f330182de78524f
 **Paper**: https://aclanthology.org/2026.emnlp-main.1037/  
 **Code**: [https://aclanthology.org/2026.emnlp-main.1037/](https://aclanthology.org/2026.emnlp-main.1037/)  
 **Area**: Reasoning  
-**Keywords**: on-policy distillation, multi-constraint instruction following, counterfactual conditioning, reward shaping, constraint dilution
+**Keywords**: on-policy distillation, multi-constraint instruction following, counterfactual conditioning, reward shaping, constraint dilution  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/counterfactual_constraint_conditioned_on_policy_distillation_for_multi_constrain/](https://en.papernotes.org/EMNLP2026/llm_reasoning/counterfactual_constraint_conditioned_on_policy_distillation_for_multi_constrain/)  
 
 ## TL;DR
 CC-OPD introduces a leave-one-out counterfactual teacher-scoring framework that extracts dense, per-token, per-constraint log-likelihood shifts from a frozen teacher on student rollouts, enabling a 1.5B student model to surpass its own 7B RL-trained teacher on the multi-dimensional constraint benchmark MulDimIF.

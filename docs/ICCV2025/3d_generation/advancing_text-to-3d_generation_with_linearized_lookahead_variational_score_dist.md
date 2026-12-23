@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9b3a7b50a643bf75
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_generation/advancing_text-to-3d_generation_with_linearized_lookahead_variational_score_dist/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_generation/advancing_text-to-3d_generation_with_linearized_lookahead_variational_score_dist/) for clean math rendering, diagrams, and cross-venue search.
+
 # Advancing Text-to-3D Generation with Linearized Lookahead Variational Score Distillation
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.09748](https://arxiv.org/abs/2507.09748)  
 **Code**: Implemented based on the [threestudio](https://github.com/threestudio-project/threestudio) framework  
 **Area**: 3D Generation & Editing  
-**Keywords**: Score Distillation, VSD, Text-to-3D, LoRA, Forward-mode Autodiff
+**Keywords**: Score Distillation, VSD, Text-to-3D, LoRA, Forward-mode Autodiff  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_generation/advancing_text-to-3d_generation_with_linearized_lookahead_variational_score_dist/](https://en.papernotes.org/ICCV2025/3d_generation/advancing_text-to-3d_generation_with_linearized_lookahead_variational_score_dist/)  
 
 ## TL;DR
 

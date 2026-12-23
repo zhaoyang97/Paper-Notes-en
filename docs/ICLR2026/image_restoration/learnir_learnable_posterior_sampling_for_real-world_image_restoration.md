@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: bb95d867fa4f9b30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/learnir_learnable_posterior_sampling_for_real-world_image_restoration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/learnir_learnable_posterior_sampling_for_real-world_image_restoration/) for clean math rendering, diagrams, and cross-venue search.
+
 # LearnIR: Learnable Posterior Sampling for Real-World Image Restoration
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: bb95d867fa4f9b30
 **Code**: [github.com/gityihang/LearnIR](https://github.com/gityihang/LearnIR)  
 **Area**: Image Restoration / Diffusion Models / Posterior Sampling  
 **Keywords**: Real-world Image Restoration, Diffusion Posterior Sampling, Residual Diffusion, Dehazing, Deshadowing, Dynamic Resolution  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/learnir_learnable_posterior_sampling_for_real-world_image_restoration/](https://en.papernotes.org/ICLR2026/image_restoration/learnir_learnable_posterior_sampling_for_real-world_image_restoration/)  
 
 ## TL;DR
 LearnIR utilizes a lightweight network to directly learn the "gradient correction term distribution" in diffusion posterior sampling, bypassing the limitation of traditional DPS that requires a known forward degradation operator $A$. Combined with a VAE-free Dynamic Resolution Module (DRM), it achieves end-to-end, high-fidelity image restoration for real-world degradation tasks like dehazing and deshadowing.

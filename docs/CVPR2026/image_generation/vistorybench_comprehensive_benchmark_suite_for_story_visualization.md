@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ecad47a48cf078c8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/vistorybench_comprehensive_benchmark_suite_for_story_visualization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/vistorybench_comprehensive_benchmark_suite_for_story_visualization/) for clean math rendering, diagrams, and cross-venue search.
+
 # ViStoryBench: Comprehensive Benchmark Suite for Story Visualization
 
 **Conference**: CVPR 2026  
 **arXiv**: [2505.24862](https://arxiv.org/abs/2505.24862)  
 **Code**: [https://github.com/ViStoryBench/ViStoryBench](https://github.com/ViStoryBench/ViStoryBench)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Story Visualization, Benchmarking, Character Consistency, Multi-dimensional Evaluation, Narrative Generation
+**Keywords**: Story Visualization, Benchmarking, Character Consistency, Multi-dimensional Evaluation, Narrative Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/vistorybench_comprehensive_benchmark_suite_for_story_visualization/](https://en.papernotes.org/CVPR2026/image_generation/vistorybench_comprehensive_benchmark_suite_for_story_visualization/)  
 
 ## TL;DR
 ViStoryBench constructs a comprehensive benchmark comprising 80 multi-style stories, 344 characters, and 1,317 shots. It proposes 12 automated evaluation metrics (covering character consistency, style similarity, prompt alignment, copy-paste detection, etc.) to systematically evaluate over 25 open-source and commercial story visualization methods, filling the gap of unified evaluation standards in the field.

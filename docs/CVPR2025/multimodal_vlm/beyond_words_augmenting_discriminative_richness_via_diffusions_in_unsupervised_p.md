@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 236d05a70158b59b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/beyond_words_augmenting_discriminative_richness_via_diffusions_in_unsupervised_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/beyond_words_augmenting_discriminative_richness_via_diffusions_in_unsupervised_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Words: Augmenting Discriminative Richness via Diffusions in Unsupervised Prompt Learning
 
 **Conference**: CVPR 2025  
@@ -22,7 +25,8 @@ content_hash: 236d05a70158b59b
 **Authors**: Hairui Ren, Fan Tang, He Zhao, et al.
 **Institutions**: Jilin University, Chinese Academy of Sciences (CAS), CSIRO  
 **Area**: Multimodal VLM  
-**Keywords**: VLM, unsupervised prompt learning, diffusion model, pseudo-label, auxiliary classifier
+**Keywords**: VLM, unsupervised prompt learning, diffusion model, pseudo-label, auxiliary classifier  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/beyond_words_augmenting_discriminative_richness_via_diffusions_in_unsupervised_p/](https://en.papernotes.org/CVPR2025/multimodal_vlm/beyond_words_augmenting_discriminative_richness_via_diffusions_in_unsupervised_p/)  
 
 ## TL;DR
 This paper proposes the AiR (Augmenting discriminative Richness) framework, which utilizes a LoRA-fine-tuned Stable Diffusion model to generate synthetic images and construct an auxiliary classifier. By complementarily fusing it with the text classifier, the text-to-image matching paradigm in unsupervised prompt learning is extended to image-to-image matching, significantly improving classification accuracy on challenging datasets such as fine-grained categorizations and remote sensing.

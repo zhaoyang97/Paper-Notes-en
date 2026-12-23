@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5147f32330c0eb73
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/posteriq_a_design_perspective_benchmark_for_poster_understanding_and_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/posteriq_a_design_perspective_benchmark_for_poster_understanding_and_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # PosterIQ: A Design Perspective Benchmark for Poster Understanding and Generation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.24078](https://arxiv.org/abs/2603.24078)  
 **Code**: [https://github.com/ArtmeScienceLab/PosterIQ-Benchmark](https://github.com/ArtmeScienceLab/PosterIQ-Benchmark)  
 **Area**: Multi-modal VLM / Image Generation  
-**Keywords**: Poster Design, Multi-modal Benchmark, Visual Understanding, Image Generation, Typography Design
+**Keywords**: Poster Design, Multi-modal Benchmark, Visual Understanding, Image Generation, Typography Design  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/posteriq_a_design_perspective_benchmark_for_poster_understanding_and_generation/](https://en.papernotes.org/CVPR2026/multimodal_vlm/posteriq_a_design_perspective_benchmark_for_poster_understanding_and_generation/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 41db0fe899e4ef75
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/robustifying_learning-augmented_caching_efficiently_without_compromising_1-consi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/robustifying_learning-augmented_caching_efficiently_without_compromising_1-consi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robustifying Learning-Augmented Caching Efficiently without Compromising 1-Consistency
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.16242](https://arxiv.org/abs/2507.16242)  
 **Code**: Available  
 **Area**: Algorithms / Learning-Augmented Algorithms
-**Keywords**: Online caching, learning-augmented algorithms, robustification, 1-consistency, competitive ratio
+**Keywords**: Online caching, learning-augmented algorithms, robustification, 1-consistency, competitive ratio  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/robustifying_learning-augmented_caching_efficiently_without_compromising_1-consi/](https://en.papernotes.org/NeurIPS2025/model_compression/robustifying_learning-augmented_caching_efficiently_without_compromising_1-consi/)  
 
 ## TL;DR
 

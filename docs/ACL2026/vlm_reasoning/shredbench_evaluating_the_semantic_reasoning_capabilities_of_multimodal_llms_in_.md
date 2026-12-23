@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cd6bbd47ae448420
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/vlm_reasoning/shredbench_evaluating_the_semantic_reasoning_capabilities_of_multimodal_llms_in_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/vlm_reasoning/shredbench_evaluating_the_semantic_reasoning_capabilities_of_multimodal_llms_in_/) for clean math rendering, diagrams, and cross-venue search.
+
 # ShredBench: Evaluating the Semantic Reasoning Capabilities of Multimodal LLMs in Document Reconstruction
 
 **Conference**: ACL2026 Findings  
 **arXiv**: [2604.23813](https://arxiv.org/abs/2604.23813)  
 **Code**: https://github.com/ythere-y/ShredBench  
 **Area**: Multimodal VLM / Document Understanding / Multimodal Reasoning  
-**Keywords**: Document Reconstruction, MLLM Evaluation, Fragmented Documents, Semantic Reasoning, OCR Robustness
+**Keywords**: Document Reconstruction, MLLM Evaluation, Fragmented Documents, Semantic Reasoning, OCR Robustness  
+**Web**: [https://en.papernotes.org/ACL2026/vlm_reasoning/shredbench_evaluating_the_semantic_reasoning_capabilities_of_multimodal_llms_in_/](https://en.papernotes.org/ACL2026/vlm_reasoning/shredbench_evaluating_the_semantic_reasoning_capabilities_of_multimodal_llms_in_/)  
 
 ## TL;DR
 ShredBench constructs an evaluation benchmark centered on "restoring content from shredded documents using multimodal large language models," demonstrating that current MLLMs, despite being strong in conventional OCR, generally lack the ability to perform reasoning by integrating visual fragments, reading order, and semantic context.

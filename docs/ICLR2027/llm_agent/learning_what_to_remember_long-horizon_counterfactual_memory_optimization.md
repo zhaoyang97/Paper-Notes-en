@@ -14,13 +14,17 @@ content_hash: 84ef49233d965329
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_agent/learning_what_to_remember_long-horizon_counterfactual_memory_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_agent/learning_what_to_remember_long-horizon_counterfactual_memory_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning What to Remember: Long-horizon Counterfactual Memory Optimization
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.37930](https://arxiv.org/abs/2609.37930)  
 **OpenReview**: [https://openreview.net/forum?id=1xjSetmIGX](https://openreview.net/forum?id=1xjSetmIGX)  
 **Area**: LLM Agent  
-**Keywords**: Persistent Memory, Counterfactual Credit Assignment, Reinforcement Learning, Long-horizon Reasoning, Document-level Information Extraction
+**Keywords**: Persistent Memory, Counterfactual Credit Assignment, Reinforcement Learning, Long-horizon Reasoning, Document-level Information Extraction  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_agent/learning_what_to_remember_long-horizon_counterfactual_memory_optimization/](https://en.papernotes.org/ICLR2027/llm_agent/learning_what_to_remember_long-horizon_counterfactual_memory_optimization/)  
 
 ## TL;DR
 This paper introduces Memory Gain Policy Optimization (MGPO), which decouples a trainable persistent-memory writer from a frozen downstream reader and credits each memory rewrite by its counterfactual utility difference over current and future targets, improving document-level information extraction while cutting average memory length by nearly 80% and enabling zero-shot transfer across readers and domains.

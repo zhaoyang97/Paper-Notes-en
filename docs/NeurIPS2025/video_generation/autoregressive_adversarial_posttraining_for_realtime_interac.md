@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 41cac6ba272631a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_generation/autoregressive_adversarial_posttraining_for_realtime_interac/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_generation/autoregressive_adversarial_posttraining_for_realtime_interac/) for clean math rendering, diagrams, and cross-venue search.
+
 # Autoregressive Adversarial Post-Training for Real-Time Interactive Video Generation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.09350](https://arxiv.org/abs/2506.09350)  
 **Code**: [https://seaweed-apt.com/2](https://seaweed-apt.com/2)  
 **Area**: Diffusion Models / Video Generation
-**Keywords**: adversarial training, autoregressive video generation, real-time interaction, one-step generation, KV cache
+**Keywords**: adversarial training, autoregressive video generation, real-time interaction, one-step generation, KV cache  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_generation/autoregressive_adversarial_posttraining_for_realtime_interac/](https://en.papernotes.org/NeurIPS2025/video_generation/autoregressive_adversarial_posttraining_for_realtime_interac/)  
 
 ## TL;DR
 

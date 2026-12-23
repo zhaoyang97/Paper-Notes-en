@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 552bda69f2a87951
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/comrag_retrieval-augmented_generation_with_dynamic_vector_stores_for_real-time_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/comrag_retrieval-augmented_generation_with_dynamic_vector_stores_for_real-time_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # ComRAG: Retrieval-Augmented Generation with Dynamic Vector Stores for Real-time Community Question Answering in Industry
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.21098](https://arxiv.org/abs/2506.21098)  
 **Code**: None  
 **Area**: Information Retrieval  
-**Keywords**: Retrieval-Augmented Generation, Community Question Answering, Dynamic Vector Stores, Centroid-Based Memory Mechanism, Industrial Deployment
+**Keywords**: Retrieval-Augmented Generation, Community Question Answering, Dynamic Vector Stores, Centroid-Based Memory Mechanism, Industrial Deployment  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/comrag_retrieval-augmented_generation_with_dynamic_vector_stores_for_real-time_c/](https://en.papernotes.org/ACL2025/information_retrieval/comrag_retrieval-augmented_generation_with_dynamic_vector_stores_for_real-time_c/)  
 
 ## TL;DR
 

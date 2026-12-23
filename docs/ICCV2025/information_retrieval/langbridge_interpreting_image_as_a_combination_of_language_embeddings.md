@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 4dedf5bafacac09f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/information_retrieval/langbridge_interpreting_image_as_a_combination_of_language_embeddings/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/information_retrieval/langbridge_interpreting_image_as_a_combination_of_language_embeddings/) for clean math rendering, diagrams, and cross-venue search.
+
 # LangBridge: Interpreting Image as a Combination of Language Embeddings
 
 ## Basic Information
@@ -18,6 +21,7 @@ content_hash: 4dedf5bafacac09f
 - **Code**: [Project Page](https://curryx-001.github.io/LangBridge.github.io/)
 - **Area**: Information Retrieval
 - **Keywords**: Vision-language alignment, adapter transfer, vocabulary embedding projection, MLP analysis, cross-model reuse
+- **Web**: [https://en.papernotes.org/ICCV2025/information_retrieval/langbridge_interpreting_image_as_a_combination_of_language_embeddings/](https://en.papernotes.org/ICCV2025/information_retrieval/langbridge_interpreting_image_as_a_combination_of_language_embeddings/)
 
 ## TL;DR
 

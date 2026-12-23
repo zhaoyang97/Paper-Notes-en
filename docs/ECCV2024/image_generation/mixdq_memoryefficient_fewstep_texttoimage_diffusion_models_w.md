@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dc5eaf1eb6f14f96
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/mixdq_memoryefficient_fewstep_texttoimage_diffusion_models_w/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/mixdq_memoryefficient_fewstep_texttoimage_diffusion_models_w/) for clean math rendering, diagrams, and cross-venue search.
+
 # MixDQ: Memory-Efficient Few-Step Text-to-Image Diffusion Models with Metric-Decoupled Mixed-Precision Quantization
 
 **Conference**: ECCV 2024  
 **arXiv**: [2405.17873](https://arxiv.org/abs/2405.17873)  
 **Code**: Yes (to be released)  
 **Area**: Image Generation  
-**Keywords**: Diffusion model quantization, mixed-precision, text-to-image generation, BOS-aware quantization, metric decoupling
+**Keywords**: Diffusion model quantization, mixed-precision, text-to-image generation, BOS-aware quantization, metric decoupling  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/mixdq_memoryefficient_fewstep_texttoimage_diffusion_models_w/](https://en.papernotes.org/ECCV2024/image_generation/mixdq_memoryefficient_fewstep_texttoimage_diffusion_models_w/)  
 
 ## TL;DR
 To address the issue that few-step diffusion models (such as SDXL-turbo 1-step) are harder to quantize than multi-step models, this paper proposes MixDQ, a mixed-precision quantization method. It incorporates BOS-aware text embedding quantization, metric-decoupled sensitivity analysis, and integer programming-based bit allocation. Under W4A8, it increases FID by only 0.5, achieving 3x model compression and 1.5x speedup.

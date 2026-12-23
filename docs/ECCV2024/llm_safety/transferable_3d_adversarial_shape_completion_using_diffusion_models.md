@@ -10,12 +10,16 @@ date: 2026-05-08
 content_hash: bd71ba348761ce4f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_safety/transferable_3d_adversarial_shape_completion_using_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_safety/transferable_3d_adversarial_shape_completion_using_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Transferable 3D Adversarial Shape Completion using Diffusion Models
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.10077](https://arxiv.org/abs/2407.10077)  
 **Code**: None  
 **Area**: Safety  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_safety/transferable_3d_adversarial_shape_completion_using_diffusion_models/](https://en.papernotes.org/ECCV2024/llm_safety/transferable_3d_adversarial_shape_completion_using_diffusion_models/)  
 
 ## TL;DR
 

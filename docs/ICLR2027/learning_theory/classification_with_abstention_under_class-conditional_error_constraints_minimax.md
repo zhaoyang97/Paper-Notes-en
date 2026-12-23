@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: ab42b57b33372e53
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/learning_theory/classification_with_abstention_under_class-conditional_error_constraints_minimax/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/learning_theory/classification_with_abstention_under_class-conditional_error_constraints_minimax/) for clean math rendering, diagrams, and cross-venue search.
+
 # Classification with Abstention under Class-Conditional Error Constraints: Minimax Rate and Algorithm
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.22632](https://arxiv.org/abs/2609.22632)  
 **OpenReview**: [https://openreview.net/forum?id=sRFfu07zKr](https://openreview.net/forum?id=sRFfu07zKr)  
 **Area**: Learning Theory  
-**Keywords**: classification with abstention, class-conditional error constraints, minimax rate, surrogate loss, primal-dual optimization
+**Keywords**: classification with abstention, class-conditional error constraints, minimax rate, surrogate loss, primal-dual optimization  
+**Web**: [https://en.papernotes.org/ICLR2027/learning_theory/classification_with_abstention_under_class-conditional_error_constraints_minimax/](https://en.papernotes.org/ICLR2027/learning_theory/classification_with_abstention_under_class-conditional_error_constraints_minimax/)  
 
 ## TL;DR
 This paper characterizes the distribution-free $\tilde{\Theta}(\sqrt{d_{\mathcal{H}}/n})$ minimax rate of excess abstention risk for binary classification under two separate class-conditional error constraints, and pairs additive and multiplicative surrogate losses with a one-projection stochastic primal-dual algorithm that substantially lowers abstention across six datasets.

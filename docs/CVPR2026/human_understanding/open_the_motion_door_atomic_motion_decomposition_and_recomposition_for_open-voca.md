@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c65f3a81df5b32b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/open_the_motion_door_atomic_motion_decomposition_and_recomposition_for_open-voca/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/open_the_motion_door_atomic_motion_decomposition_and_recomposition_for_open-voca/) for clean math rendering, diagrams, and cross-venue search.
+
 # Open the Motion Door: Atomic Motion Decomposition and Recomposition for Open-Vocabulary Motion Generation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: c65f3a81df5b32b7
 **Code**: Project Page https://vankouf.github.io/OpenTheMotionDoor/  
 **Area**: Human Understanding / Text-driven Motion Generation  
 **Keywords**: Text-to-Motion, Open-vocabulary, Atomic Motion, Decomposition-Recomposition, RVQ-VAE  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/open_the_motion_door_atomic_motion_decomposition_and_recomposition_for_open-voca/](https://en.papernotes.org/CVPR2026/human_understanding/open_the_motion_door_atomic_motion_decomposition_and_recomposition_for_open-voca/)  
 
 ## TL;DR
 To address the poor generalization of Text-to-Motion (T2M) models on out-of-distribution text, this paper proposes an "Atomic Motion Decomposition-Recomposition" framework. It decomposes arbitrary raw text into low-level "atomic motion" descriptions across different body parts and time intervals, then learns to recompose these atomic motions into complete sequences. Using only HumanML3D for training, it significantly outperforms SOTA models on two out-of-distribution datasets (IDEA400, Mixamo).

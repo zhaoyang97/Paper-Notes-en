@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: de74f90d7243fb92
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/hcf_hierarchical_cascade_framework_for_distributed_multi-stage_image_compression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/hcf_hierarchical_cascade_framework_for_distributed_multi-stage_image_compression/) for clean math rendering, diagrams, and cross-venue search.
+
 # HCF: Hierarchical Cascade Framework for Distributed Multi-Stage Image Compression
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2508.02051](https://arxiv.org/abs/2508.02051)  
 **Code**: N/A  
 **Area**: Model Compression
-**Keywords**: Image Compression, Distributed Multi-Stage Compression, Latent Space Transform, Quantization Strategy, Rate-Distortion Optimization
+**Keywords**: Image Compression, Distributed Multi-Stage Compression, Latent Space Transform, Quantization Strategy, Rate-Distortion Optimization  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/hcf_hierarchical_cascade_framework_for_distributed_multi-stage_image_compression/](https://en.papernotes.org/AAAI2026/model_compression/hcf_hierarchical_cascade_framework_for_distributed_multi-stage_image_compression/)  
 
 ## TL;DR
 

@@ -11,12 +11,16 @@ tags:
 content_hash: 41b7ff5cc2708420
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/multimodal_vlm/clear_unlocking_generative_potential_for_degraded_image_understanding_in_unified/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/multimodal_vlm/clear_unlocking_generative_potential_for_degraded_image_understanding_in_unified/) for clean math rendering, diagrams, and cross-venue search.
+
 # CLEAR: Unlocking Generative Potential for Degraded Image Understanding in Unified Multimodal Models
 
 **Conference**: AAAI 2027 (acceptance reported by the authors; not independently verified)  
 **arXiv**: [2604.04780](https://arxiv.org/abs/2604.04780)  
 **Area**: Multimodal VLM  
 **Keywords**: unified multimodal models, degraded-image understanding, visual question answering, latent representations, reinforcement learning  
+**Web**: [https://en.papernotes.org/AAAI2027/multimodal_vlm/clear_unlocking_generative_potential_for_degraded_image_understanding_in_unified/](https://en.papernotes.org/AAAI2027/multimodal_vlm/clear_unlocking_generative_potential_for_degraded_image_understanding_in_unified/)  
 
 ## TL;DR
 

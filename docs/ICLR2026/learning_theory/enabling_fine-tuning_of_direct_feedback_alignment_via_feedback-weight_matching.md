@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 26dd62ce5666ff68
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/enabling_fine-tuning_of_direct_feedback_alignment_via_feedback-weight_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/enabling_fine-tuning_of_direct_feedback_alignment_via_feedback-weight_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enabling Fine-Tuning of Direct Feedback Alignment via Feedback-Weight Matching
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ASwAmbKJHr](https://openreview.net/forum?id=ASwAmbKJHr)  
 **Code**: https://github.com/eai-lab/FeedbackWeightMatching  
 **Area**: Learning Theory / Biologically Plausible Training / Backpropagation-free Training  
-**Keywords**: Direct Feedback Alignment, Fine-tuning, Weight Alignment, Gradient Alignment, Backpropagation Alternative
+**Keywords**: Direct Feedback Alignment, Fine-tuning, Weight Alignment, Gradient Alignment, Backpropagation Alternative  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/enabling_fine-tuning_of_direct_feedback_alignment_via_feedback-weight_matching/](https://en.papernotes.org/ICLR2026/learning_theory/enabling_fine-tuning_of_direct_feedback_alignment_via_feedback-weight_matching/)  
 
 ## TL;DR
 This paper proposes feedback-weight matching: reconstructing DFA feedback matrices from backpropagation (BP) pre-trained weights and then re-initializing the weights using these matrices. This ensures DFA begins fine-tuning in a "strong weight alignment" state, enabling reliable fine-tuning of FCNs and Transformers for the first time (improving image classification by 7.97% over standard DFA and increasing NLP correlation from 0.10 to 0.76).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1156b4a5c8040fcc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_restoration/text-guided_channel_perturbation_and_pretrained_knowledge_integration_for_unifie/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_restoration/text-guided_channel_perturbation_and_pretrained_knowledge_integration_for_unifie/) for clean math rendering, diagrams, and cross-venue search.
+
 # Text-Guided Channel Perturbation and Pretrained Knowledge Integration for Unified Multi-Modality Image Fusion
 
 **Conference**: AAAI2026
 **arXiv**: [2511.12432](https://arxiv.org/abs/2511.12432)  
 **Code**: To be confirmed  
 **Area**: Image Restoration  
-**Keywords**: Multi-modality image fusion, unified model, channel perturbation, CLIP text guidance, pretrained knowledge
+**Keywords**: Multi-modality image fusion, unified model, channel perturbation, CLIP text guidance, pretrained knowledge  
+**Web**: [https://en.papernotes.org/AAAI2026/image_restoration/text-guided_channel_perturbation_and_pretrained_knowledge_integration_for_unifie/](https://en.papernotes.org/AAAI2026/image_restoration/text-guided_channel_perturbation_and_pretrained_knowledge_integration_for_unifie/)  
 
 ## TL;DR
 This paper proposes UP-Fusion, a unified multi-modality image fusion framework comprising three modules — Semantic-aware Channel Pruning Module (SCPM), Geometric Affine Modulation (GAM), and CLIP Text-guided Channel Perturbation Module (TCPM) — that employs a single set of weights (trained solely on infrared-visible data) to simultaneously handle both IVIF and medical image fusion tasks, achieving state-of-the-art performance on both.

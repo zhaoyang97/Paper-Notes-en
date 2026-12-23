@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3bc37061868cac3a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/ga3ce_unconstrained_3d_gaze_estimation_with_gaze-aware_3d_context_encoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/ga3ce_unconstrained_3d_gaze_estimation_with_gaze-aware_3d_context_encoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # GA3CE: Unconstrained 3D Gaze Estimation with Gaze-Aware 3D Context Encoding
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.10671](https://arxiv.org/abs/2505.10671)  
 **Code**: [https://woven-visionai.github.io/ga3ce-project](https://woven-visionai.github.io/ga3ce-project) (Project Page)  
 **Area**: Human Understanding  
-**Keywords**: 3D Gaze Estimation, Egocentric Transformation, Position Encoding, Scene Understanding, Transformer
+**Keywords**: 3D Gaze Estimation, Egocentric Transformation, Position Encoding, Scene Understanding, Transformer  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/ga3ce_unconstrained_3d_gaze_estimation_with_gaze-aware_3d_context_encoding/](https://en.papernotes.org/CVPR2025/human_understanding/ga3ce_unconstrained_3d_gaze_estimation_with_gaze-aware_3d_context_encoding/)  
 
 ## TL;DR
 This paper proposes the GA3CE method, which encodes the subject's 3D pose and scene object locations into a subject-centric egocentric space, and designs a direction-distance-decomposed D3 position encoding. This allows a Transformer to learn the spatial relationships between the 3D gaze direction and the scene context, reducing the 3D gaze angular error by 13%–37% under unconstrained settings.

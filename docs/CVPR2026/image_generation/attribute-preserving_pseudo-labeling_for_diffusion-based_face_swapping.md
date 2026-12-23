@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: af49e2912b1dd0a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/attribute-preserving_pseudo-labeling_for_diffusion-based_face_swapping/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/attribute-preserving_pseudo-labeling_for_diffusion-based_face_swapping/) for clean math rendering, diagrams, and cross-venue search.
+
 # Attribute-Preserving Pseudo-Labeling for Diffusion-Based Face Swapping
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kang_Attribute-Preserving_Pseudo-Labeling_for_Diffusion-Based_Face_Swapping_CVPR_2026_paper.html)  
 **Code**: https://cvlab-kaist.github.io/APPLE (Project Page)  
 **Area**: Diffusion Models / Face Swapping  
-**Keywords**: Face Swapping, Diffusion Models, Teacher-Student, Attribute Preservation, Pseudo-labeling
+**Keywords**: Face Swapping, Diffusion Models, Teacher-Student, Attribute Preservation, Pseudo-labeling  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/attribute-preserving_pseudo-labeling_for_diffusion-based_face_swapping/](https://en.papernotes.org/CVPR2026/image_generation/attribute-preserving_pseudo-labeling_for_diffusion-based_face_swapping/)  
 
 ## TL;DR
 APPLE utilizes a pure diffusion teacher-student framework for face swapping by training a precise teacher to generate high-quality pseudo-labels for the student. The teacher employs **conditional deblurring** (instead of full-face masking) to preserve the target's skin tone, lighting, and pose, while **attribute-aware inversion** anchors fine-grained attributes (makeup, glasses) into the noise to produce clean pseudo-labels. The student learns exclusively from these clean pseudo-labels, ultimately achieving SOTA in attribute preservation (FFHQ FID 2.18, Pose 1.85) while maintaining competitive ID similarity.

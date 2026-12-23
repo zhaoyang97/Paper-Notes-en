@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6bf894dff911e74b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/g4splat_geometry-guided_gaussian_splatting_with_generative_prior/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/g4splat_geometry-guided_gaussian_splatting_with_generative_prior/) for clean math rendering, diagrams, and cross-venue search.
+
 # G4Splat: Geometry-Guided Gaussian Splatting with Generative Prior
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 6bf894dff911e74b
 **Code**: To be confirmed  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: Gaussian Splatting, Sparse-view reconstruction, Generative prior, Planar geometry, Video diffusion inpainting  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/g4splat_geometry-guided_gaussian_splatting_with_generative_prior/](https://en.papernotes.org/ICLR2026/3d_reconstruction/g4splat_geometry-guided_gaussian_splatting_with_generative_prior/)  
 
 ## TL;DR
 G4Splat argues that "accurate geometry is the prerequisite for effectively utilizing generative priors." It first derives scale-accurate plane-aware depth using the planar structures ubiquitous in man-made scenes, then integrates this geometry throughout the entire workflow—including visibility estimation, novel view selection, and video diffusion inpainting—to achieve high-quality sparse-view scene reconstruction with superior geometry and appearance in both observed and unobserved regions.

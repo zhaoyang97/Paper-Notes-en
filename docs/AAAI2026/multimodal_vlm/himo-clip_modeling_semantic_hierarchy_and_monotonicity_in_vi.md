@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f98ec3e47bd893b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/himo-clip_modeling_semantic_hierarchy_and_monotonicity_in_vi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/himo-clip_modeling_semantic_hierarchy_and_monotonicity_in_vi/) for clean math rendering, diagrams, and cross-venue search.
+
 # HiMo-CLIP: Modeling Semantic Hierarchy and Monotonicity in Vision-Language Alignment
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.06653](https://arxiv.org/abs/2511.06653)  
 **Code**: [https://github.com/UnicomAI/HiMo-CLIP](https://github.com/UnicomAI/HiMo-CLIP)  
 **Area**: Information Retrieval
-**Keywords**: Vision-language alignment, semantic hierarchy, semantic monotonicity, contrastive learning, long-text retrieval
+**Keywords**: Vision-language alignment, semantic hierarchy, semantic monotonicity, contrastive learning, long-text retrieval  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/himo-clip_modeling_semantic_hierarchy_and_monotonicity_in_vi/](https://en.papernotes.org/AAAI2026/multimodal_vlm/himo-clip_modeling_semantic_hierarchy_and_monotonicity_in_vi/)  
 
 ## TL;DR
 

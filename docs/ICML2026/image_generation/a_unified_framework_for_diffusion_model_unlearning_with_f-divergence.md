@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e6cec40578d95bc5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/a_unified_framework_for_diffusion_model_unlearning_with_f-divergence/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/a_unified_framework_for_diffusion_model_unlearning_with_f-divergence/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Unified Framework for Diffusion Model Unlearning with f-Divergence
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: e6cec40578d95bc5
 **Code**: https://github.com/tonellolab/f-DMU  
 **Area**: Image Generation / Diffusion Model Unlearning  
 **Keywords**: Diffusion Models, Concept Erasure, Model Unlearning, $f$-divergence, Hellinger Distance  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/a_unified_framework_for_diffusion_model_unlearning_with_f-divergence/](https://en.papernotes.org/ICML2026/image_generation/a_unified_framework_for_diffusion_model_unlearning_with_f-divergence/)  
 
 ## TL;DR
 This paper generalizes MSE/KL alignment in diffusion model concept unlearning to arbitrary $f$-divergence, proposing the f-DMU framework. It identifies that closed-form Hellinger loss is often more stable and better at preserving non-target concepts than MSE.

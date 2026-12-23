@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b98ddcf4cff0a322
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/human_understanding/part-aware_bottom-up_group_reasoning_for_fine-grained_social_interaction_detecti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/human_understanding/part-aware_bottom-up_group_reasoning_for_fine-grained_social_interaction_detecti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Part-Aware Bottom-Up Group Reasoning for Fine-Grained Social Interaction Detection
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.03666](https://arxiv.org/abs/2511.03666)  
 **Code**: N/A  
 **Area**: Human Understanding
-**Keywords**: Social Interaction Detection, Body Part Awareness, Bottom-Up Reasoning, Nonverbal Interaction, Pose Guidance
+**Keywords**: Social Interaction Detection, Body Part Awareness, Bottom-Up Reasoning, Nonverbal Interaction, Pose Guidance  
+**Web**: [https://en.papernotes.org/NeurIPS2025/human_understanding/part-aware_bottom-up_group_reasoning_for_fine-grained_social_interaction_detecti/](https://en.papernotes.org/NeurIPS2025/human_understanding/part-aware_bottom-up_group_reasoning_for_fine-grained_social_interaction_detecti/)  
 
 ## TL;DR
 

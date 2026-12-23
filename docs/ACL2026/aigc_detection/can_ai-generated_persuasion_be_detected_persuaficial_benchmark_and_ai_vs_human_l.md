@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fff731a9d241b47c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/aigc_detection/can_ai-generated_persuasion_be_detected_persuaficial_benchmark_and_ai_vs_human_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/aigc_detection/can_ai-generated_persuasion_be_detected_persuaficial_benchmark_and_ai_vs_human_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can AI-Generated Persuasion Be Detected? Persuaficial Benchmark and AI vs. Human Linguistic Differences
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.04925](https://arxiv.org/abs/2601.04925)  
 **Code**: [https://github.com/ArkadiusDS/Persuaficial](https://github.com/ArkadiusDS/Persuaficial)  
 **Area**: Robotics  
-**Keywords**: Persuasion detection, AI-generated text, Multilingual benchmark, Linguistic difference analysis, Controllable generation
+**Keywords**: Persuasion detection, AI-generated text, Multilingual benchmark, Linguistic difference analysis, Controllable generation  
+**Web**: [https://en.papernotes.org/ACL2026/aigc_detection/can_ai-generated_persuasion_be_detected_persuaficial_benchmark_and_ai_vs_human_l/](https://en.papernotes.org/ACL2026/aigc_detection/can_ai-generated_persuasion_be_detected_persuaficial_benchmark_and_ai_vs_human_l/)  
 
 ## TL;DR
 

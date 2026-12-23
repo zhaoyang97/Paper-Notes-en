@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a394de81a47a5776
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/beyond_skeletons_learning_animation_directly_from_driving_videos_with_same2x_tra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/beyond_skeletons_learning_animation_directly_from_driving_videos_with_same2x_tra/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Skeletons: Learning Animation Directly from Driving Videos with Same2X Training Strategy
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=HdEpZE3wFa](https://openreview.net/forum?id=HdEpZE3wFa)  
 **Code**: TBD (Project page: https://directanimator.github.io/)  
 **Area**: Video Generation / Human Image Animation  
-**Keywords**: Human Image Animation, Driving Video, Skeleton Replacement, DiT, Representation Alignment
+**Keywords**: Human Image Animation, Driving Video, Skeleton Replacement, DiT, Representation Alignment  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/beyond_skeletons_learning_animation_directly_from_driving_videos_with_same2x_tra/](https://en.papernotes.org/ICLR2026/video_generation/beyond_skeletons_learning_animation_directly_from_driving_videos_with_same2x_tra/)  
 
 ## TL;DR
 This paper proposes DirectAnimator, which discards intermediate representations like skeletons or pose estimation. Instead, it animates a reference portrait directly using the raw pixels of driving videos. The method extracts a "Driving Cue Triplet" (Pose/Face/Location) from the original video and injects these cues into the denoising process via a CueFusion DiT Block. Coupled with a Same2X training strategy that aligns cross-ID features to a same-ID model, the system achieves SOTA performance on TikTok and Unseen datasets with 6.7× faster convergence and lower computational costs.

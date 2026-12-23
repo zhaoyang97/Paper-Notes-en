@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 093e5dba3b95e4d6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/optimizing_user_profiles_via_contextual_bandits_for_retrieval-augmented_llm_pers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/optimizing_user_profiles_via_contextual_bandits_for_retrieval-augmented_llm_pers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optimizing User Profiles via Contextual Bandits for Retrieval-Augmented LLM Personalization
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.12078](https://arxiv.org/abs/2601.12078)  
 **Code**: [GitHub](https://github.com/LinfengDu/PURPLE)  
 **Area**: Reinforcement Learning  
-**Keywords**: User profile optimization, Contextual Bandits, RAG Personalization, Plackett-Luce Ranking, Policy Gradient
+**Keywords**: User profile optimization, Contextual Bandits, RAG Personalization, Plackett-Luce Ranking, Policy Gradient  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/optimizing_user_profiles_via_contextual_bandits_for_retrieval-augmented_llm_pers/](https://en.papernotes.org/ACL2026/information_retrieval/optimizing_user_profiles_via_contextual_bandits_for_retrieval-augmented_llm_pers/)  
 
 ## TL;DR
 

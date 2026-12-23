@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7e2c81ea044739e3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/dualprim_compact_3d_reconstruction_with_positive_and_negative_primitives/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/dualprim_compact_3d_reconstruction_with_positive_and_negative_primitives/) for clean math rendering, diagrams, and cross-venue search.
+
 # DualPrim: Compact 3D Reconstruction with Positive and Negative Primitives
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 7e2c81ea044739e3
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: Primitive Reconstruction, Superquadrics, Differentiable Rendering, Boolean Difference, Structured Mesh  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/dualprim_compact_3d_reconstruction_with_positive_and_negative_primitives/](https://en.papernotes.org/CVPR2026/3d_reconstruction/dualprim_compact_3d_reconstruction_with_positive_and_negative_primitives/)  
 
 ## TL;DR
 DualPrim represents 3D shapes using dual primitives paired as "Positive density SuperQuadrics (PSQ) + Negative density SuperQuadrics (NSQ)". This allows the negative primitives to differentiably "subtract" local volumes like an eraser, thereby representing holes and cavities while remaining compact, differentiable, and interpretable. It learns end-to-end from multi-view images via differentiable volume rendering, and directly derives structured meshes using closed-form Boolean differences, achieving SOTA reconstruction accuracy and editability.

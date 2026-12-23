@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bd572438badaaaef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/pet-dino_unifying_visual_cues_into_grounding_dino_with_prompt-enriched_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/pet-dino_unifying_visual_cues_into_grounding_dino_with_prompt-enriched_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # PET-DINO: Unifying Visual Cues into Grounding DINO with Prompt-Enriched Training
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.00503](https://arxiv.org/abs/2604.00503)  
 **Code**: [https://fuweifuvtoo.github.io/pet-dino](https://fuweifuvtoo.github.io/pet-dino)  
 **Area**: Object Detection / Open-Vocabulary Detection  
-**Keywords**: Open-Vocabulary Object Detection, Visual Prompts, Grounding DINO, Training Strategies, Prompt Learning
+**Keywords**: Open-Vocabulary Object Detection, Visual Prompts, Grounding DINO, Training Strategies, Prompt Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/pet-dino_unifying_visual_cues_into_grounding_dino_with_prompt-enriched_training/](https://en.papernotes.org/CVPR2026/object_detection/pet-dino_unifying_visual_cues_into_grounding_dino_with_prompt-enriched_training/)  
 
 ## TL;DR
 

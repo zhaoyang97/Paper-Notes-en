@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 914657f3e4a8464b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/arxiv2table_toward_realistic_benchmarking_and_evaluation_for_llm-based_literatur/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/arxiv2table_toward_realistic_benchmarking_and_evaluation_for_llm-based_literatur/) for clean math rendering, diagrams, and cross-venue search.
+
 # arXiv2Table: Toward Realistic Benchmarking and Evaluation for LLM-Based Literature-Review Table Generation
 
 **Conference**: ACL 2026  
 **arXiv**: [2504.10284](https://arxiv.org/abs/2504.10284)  
 **Code**: [GitHub](https://github.com/JHU-CLSP/arXiv2Table)  
 **Area**: Model Compression  
-**Keywords**: Literature-review table generation, benchmark evaluation, LLM, distractor papers, QA evaluation
+**Keywords**: Literature-review table generation, benchmark evaluation, LLM, distractor papers, QA evaluation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/arxiv2table_toward_realistic_benchmarking_and_evaluation_for_llm-based_literatur/](https://en.papernotes.org/ACL2026/llm_evaluation/arxiv2table_toward_realistic_benchmarking_and_evaluation_for_llm-based_literatur/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a92eb7c63dce17a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/exgrpo_learning_to_reason_from_experience/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/exgrpo_learning_to_reason_from_experience/) for clean math rendering, diagrams, and cross-venue search.
+
 # ExGRPO: Learning to Reason from Experience
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.02245](https://arxiv.org/abs/2510.02245)  
 **Code**: [GitHub](https://github.com/RanranZhang/ExGRPO)  
 **Area**: LLM Reasoning / Reinforcement Learning  
-**Keywords**: Experience Replay, RLVR, Reasoning RL, Experience Management, GRPO
+**Keywords**: Experience Replay, RLVR, Reasoning RL, Experience Management, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/exgrpo_learning_to_reason_from_experience/](https://en.papernotes.org/ICLR2026/reinforcement_learning/exgrpo_learning_to_reason_from_experience/)  
 
 ## TL;DR
 This paper presents the first systematic study on what types of reasoning experiences are most valuable for RLVR. It identifies that medium-difficulty problems combined with low-entropy trajectories are most effective. Based on this, the ExGRPO framework for experience management and hybrid policy optimization is proposed, achieving an average gain of +3.5 points in mathematical reasoning and +7.6 points in general reasoning.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1feaf9101c14307b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/zoomearth_active_perception_for_ultra-high-resolution_geospatial_vision-language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/zoomearth_active_perception_for_ultra-high-resolution_geospatial_vision-language/) for clean math rendering, diagrams, and cross-venue search.
+
 # ZoomEarth: Active Perception for Ultra-High-Resolution Geospatial Vision-Language Tasks
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_ZoomEarth_Active_Perception_for_Ultra-High_Resolution_Geospatial_Vision-Language_Tasks_CVPR_2026_paper.html)  
 **Code**: https://earth-insights.github.io/ZoomEarth (Available, commits to open-sourcing data and code)  
 **Area**: Remote Sensing / Multimodal VLM  
-**Keywords**: Ultra-High-Resolution Remote Sensing, Active Perception, Crop-and-Zoom, GRPO, Region-Guided Reward
+**Keywords**: Ultra-High-Resolution Remote Sensing, Active Perception, Crop-and-Zoom, GRPO, Region-Guided Reward  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/zoomearth_active_perception_for_ultra-high-resolution_geospatial_vision-language/](https://en.papernotes.org/CVPR2026/remote_sensing/zoomearth_active_perception_for_ultra-high-resolution_geospatial_vision-language/)  
 
 ## TL;DR
 To address the deadlock where ultra-high-resolution (UHR) remote sensing images face "information redundancy when fed as a whole and loss of detail when downsampled," ZoomEarth enables a 3B VLM to mimic human behavior by surveying the global view before "zooming in" on regions of interest: the model predicts ROI boxes, crops the local patches from the original high-definition image, and re-feeds them for inspection. Trained via a two-stage SFT + GRPO process with a new "Region-Guided Reward" to alleviate the sparse IoU reward problem in UHR, it achieves zero-shot SOTA on the self-built LRS-GRO benchmark and three public UHR remote sensing benchmarks.

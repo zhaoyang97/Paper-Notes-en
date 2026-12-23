@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 257b8858d56811a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/cooperative_sheaf_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/cooperative_sheaf_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cooperative Sheaf Neural Networks
 
 **Conference**: ICLR 2026  
 **arXiv**: [2507.00647](https://arxiv.org/abs/2507.00647)  
 **Code**: None  
 **Area**: Graph Learning / Graph Neural Networks  
-**Keywords**: Sheaf Neural Networks, Cooperative Behavior, Directed Graphs, Oversquashing, Heterophilic Graphs
+**Keywords**: Sheaf Neural Networks, Cooperative Behavior, Directed Graphs, Oversquashing, Heterophilic Graphs  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/cooperative_sheaf_neural_networks/](https://en.papernotes.org/ICLR2026/graph_learning/cooperative_sheaf_neural_networks/)  
 
 ## TL;DR
 

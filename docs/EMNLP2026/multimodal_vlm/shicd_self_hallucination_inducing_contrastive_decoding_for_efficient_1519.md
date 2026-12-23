@@ -15,12 +15,16 @@ date: 2026-11-10
 content_hash: 27581a2fae34d42d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/multimodal_vlm/shicd_self_hallucination_inducing_contrastive_decoding_for_efficient_1519/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/multimodal_vlm/shicd_self_hallucination_inducing_contrastive_decoding_for_efficient_1519/) for clean math rendering, diagrams, and cross-venue search.
+
 # SHICD: Self-Hallucination-Inducing Contrastive Decoding for Efficient LLM Hallucination Mitigation
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1519/)  
 **Area**: Multimodal VLM  
-**Keywords**: Hallucination Mitigation, Contrastive Decoding, Inducing Layer Selection, FFN Distributional Shift, Adaptive Gating
+**Keywords**: Hallucination Mitigation, Contrastive Decoding, Inducing Layer Selection, FFN Distributional Shift, Adaptive Gating  
+**Web**: [https://en.papernotes.org/EMNLP2026/multimodal_vlm/shicd_self_hallucination_inducing_contrastive_decoding_for_efficient_1519/](https://en.papernotes.org/EMNLP2026/multimodal_vlm/shicd_self_hallucination_inducing_contrastive_decoding_for_efficient_1519/)  
 
 ## TL;DR
 SHICD proposes a training-free, single-pass contrastive decoding framework that mitigates hallucinations in LLMs and vision-language models without requiring auxiliary amateur models or external retrievers. By dynamically identifying the semantic emergence layer, extracting FFN-induced distributional shifts with semantic-preserving reweighting, and adaptively triggering contrastive decoding via Manhattan distance gating, it achieves state-of-the-art factual accuracy with negligible inference overhead (only 1.15× latency and 1.10× GPU memory).

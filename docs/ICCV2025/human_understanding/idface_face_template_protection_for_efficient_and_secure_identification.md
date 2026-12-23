@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5eb18f88c599d9af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/idface_face_template_protection_for_efficient_and_secure_identification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/idface_face_template_protection_for_efficient_and_secure_identification/) for clean math rendering, diagrams, and cross-venue search.
+
 # IDFace: Face Template Protection for Efficient and Secure Identification
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.12050](https://arxiv.org/abs/2507.12050)  
 **Code**: N/A  
 **Area**: Human Understanding / Face Recognition Security
-**Keywords**: face template protection, homomorphic encryption, biometric privacy, large-scale identification, ternary quantization
+**Keywords**: face template protection, homomorphic encryption, biometric privacy, large-scale identification, ternary quantization  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/idface_face_template_protection_for_efficient_and_secure_identification/](https://en.papernotes.org/ICCV2025/human_understanding/idface_face_template_protection_for_efficient_and_secure_identification/)  
 
 ## TL;DR
 

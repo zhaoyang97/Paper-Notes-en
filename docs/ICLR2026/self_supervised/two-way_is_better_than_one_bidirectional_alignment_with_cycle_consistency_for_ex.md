@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 06820487f1d40df6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/two-way_is_better_than_one_bidirectional_alignment_with_cycle_consistency_for_ex/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/two-way_is_better_than_one_bidirectional_alignment_with_cycle_consistency_for_ex/) for clean math rendering, diagrams, and cross-venue search.
+
 # Two-Way is Better Than One: Bidirectional Alignment with Cycle Consistency for Exemplar-Free Class-Incremental Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7UfZAxKo5K](https://openreview.net/forum?id=7UfZAxKo5K)  
 **Code**: https://github.com/HXuSz11/BiCyc_ICLR2026  
 **Area**: Continual Learning / Representation Learning  
-**Keywords**: Exemplar-Free Class-Incremental Learning, Prototype Drift Compensation, Bidirectional Alignment, Cycle Consistency, Gaussian Bayesian Classification
+**Keywords**: Exemplar-Free Class-Incremental Learning, Prototype Drift Compensation, Bidirectional Alignment, Cycle Consistency, Gaussian Bayesian Classification  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/two-way_is_better_than_one_bidirectional_alignment_with_cycle_consistency_for_ex/](https://en.papernotes.org/ICLR2026/self_supervised/two-way_is_better_than_one_bidirectional_alignment_with_cycle_consistency_for_ex/)  
 
 ## TL;DR
 Addressing the challenge of "old class prototype drift caused by backbone updates" in Exemplar-Free Class-Incremental Learning, this paper proposes BiCyc: simultaneously learning an "old $\to$ new" adapter $A$ and a "new $\to$ old" distiller $D$ during the training phase. It enforces both as mutual inverse mappings using stop-gradient gating and cycle consistency loss, thereby accurately transporting old class Gaussian prototypes to the new feature space. It minimizes forgetting and outperforms state-of-the-art methods like AdaGauss and DPCR on from-scratch benchmarks including CIFAR-100 and TinyImageNet.

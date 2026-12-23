@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d04722bfcd725a0a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/edge-recvit_efficient_vision_transformer_via_semantic-refined_dynamic_recursion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/edge-recvit_efficient_vision_transformer_via_semantic-refined_dynamic_recursion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Edge-RecViT: Efficient Vision Transformer via Semantic-Refined Dynamic Recursion
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: d04722bfcd725a0a
 **Code**: https://github.com/RicardoLee510520/Edge-RecViT  
 **Area**: Model Compression  
 **Keywords**: Efficient ViT, Dynamic Depth, Parameter Sharing, Recursive Transformer, Token Adaptation  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/edge-recvit_efficient_vision_transformer_via_semantic-refined_dynamic_recursion/](https://en.papernotes.org/CVPR2026/model_compression/edge-recvit_efficient_vision_transformer_via_semantic-refined_dynamic_recursion/)  
 
 ## TL;DR
 Edge-RecViT utilizes a token-level "edge-aware ranker" to score each patch, routing structurally rich edge tokens into deeper recursive computation while enabling early exiting for smooth foreground interior tokens. Concurrently, it collapses the hidden layers of ViT into a **fully shared recursive block** (head + shared intermediate layer $\times 10$ + tail). Consequently, it achieves comparable or slightly superior accuracy on ImageNet-1K compared to DeiT-Base, while utilizing only ~27% of its parameters (86M $\rightarrow$ 23.2M) and ~69% of its FLOPs (35.2G $\rightarrow$ 24.39G).

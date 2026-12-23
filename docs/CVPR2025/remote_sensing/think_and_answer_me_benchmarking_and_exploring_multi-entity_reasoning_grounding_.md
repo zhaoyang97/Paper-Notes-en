@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 59ea605a8e942327
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/remote_sensing/think_and_answer_me_benchmarking_and_exploring_multi-entity_reasoning_grounding_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/remote_sensing/think_and_answer_me_benchmarking_and_exploring_multi-entity_reasoning_grounding_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Think and Answer ME: Benchmarking and Exploring Multi-Entity Reasoning Grounding in Remote Sensing
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.12788](https://arxiv.org/abs/2603.12788)  
 **Code**: [github.com/CV-ShuchangLyu/ME-RSRG](https://github.com/CV-ShuchangLyu/ME-RSRG)  
 **Area**: Remote Sensing  
-**Keywords**: Remote sensing visual grounding, multi-entity reasoning, reinforcement learning, GRPO, vision-language models
+**Keywords**: Remote sensing visual grounding, multi-entity reasoning, reinforcement learning, GRPO, vision-language models  
+**Web**: [https://en.papernotes.org/CVPR2025/remote_sensing/think_and_answer_me_benchmarking_and_exploring_multi-entity_reasoning_grounding_/](https://en.papernotes.org/CVPR2025/remote_sensing/think_and_answer_me_benchmarking_and_exploring_multi-entity_reasoning_grounding_/)  
 
 ## TL;DR
 

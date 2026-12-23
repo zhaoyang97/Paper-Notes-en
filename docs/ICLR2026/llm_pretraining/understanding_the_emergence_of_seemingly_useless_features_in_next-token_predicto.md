@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e69c4bfdef27f5ce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/understanding_the_emergence_of_seemingly_useless_features_in_next-token_predicto/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/understanding_the_emergence_of_seemingly_useless_features_in_next-token_predicto/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding the Emergence of Seemingly Useless Features in Next-Token Predictors
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.14087](https://arxiv.org/abs/2603.14087)  
 **Code**: [https://github.com/Markfryazino/useless-features-iclr-code](https://github.com/Markfryazino/useless-features-iclr-code)  
 **Area**: LLM Pre-training  
-**Keywords**: Next-token prediction, feature emergence, pre-caching, circuit sharing, mechanistic interpretability
+**Keywords**: Next-token prediction, feature emergence, pre-caching, circuit sharing, mechanistic interpretability  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/understanding_the_emergence_of_seemingly_useless_features_in_next-token_predicto/](https://en.papernotes.org/ICLR2026/llm_pretraining/understanding_the_emergence_of_seemingly_useless_features_in_next-token_predicto/)  
 
 ## TL;DR
 By decomposing training gradient signals into three components—direct, pre-cached, and circuit sharing—this work explains why Transformers trained with NTP learn features "useless" for predicting the current next token. The explanatory power of this framework is validated on OthelloGPT, small language models, and a pre-trained LLM (Gemma 2).

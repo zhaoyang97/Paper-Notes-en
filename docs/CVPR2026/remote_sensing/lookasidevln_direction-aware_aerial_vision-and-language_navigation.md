@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d8fc99d658f282f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/lookasidevln_direction-aware_aerial_vision-and-language_navigation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/lookasidevln_direction-aware_aerial_vision-and-language_navigation/) for clean math rendering, diagrams, and cross-venue search.
+
 # LookasideVLN: Direction-Aware Aerial Vision-and-Language Navigation
 
 **Conference**: CVPR2026  
 **arXiv**: [2604.17190](https://arxiv.org/abs/2604.17190)  
 **Code**: To be confirmed  
 **Area**: Remote Sensing / Aerial Vision-and-Language Navigation (Aerial VLN)  
-**Keywords**: Aerial VLN, Directional Cues, Egocentric Graph, MLLM Navigation, Zero-shot
+**Keywords**: Aerial VLN, Directional Cues, Egocentric Graph, MLLM Navigation, Zero-shot  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/lookasidevln_direction-aware_aerial_vision-and-language_navigation/](https://en.papernotes.org/CVPR2026/remote_sensing/lookasidevln_direction-aware_aerial_vision-and-language_navigation/)  
 
 ## TL;DR
 Addressing the issues of "high ambiguity in landmark descriptions and expensive global scene graph maintenance" in UAV aerial navigation, LookasideVLN proposes a "lookaside" paradigm. It constructs a lightweight egocentric landmark graph using directional cues (left turn/right turn/ascend) naturally present in instructions. By translating candidate paths into "instruction-like" text for MLLM semantic alignment, it outperforms SOTA methods (CityNavAgent) that require global sequence lookahead, even under zero-shot and single-layer lookahead conditions.

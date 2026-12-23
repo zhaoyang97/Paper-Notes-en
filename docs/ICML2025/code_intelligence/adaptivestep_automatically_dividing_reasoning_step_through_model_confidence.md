@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eaaf345b42caabfb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/code_intelligence/adaptivestep_automatically_dividing_reasoning_step_through_model_confidence/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/code_intelligence/adaptivestep_automatically_dividing_reasoning_step_through_model_confidence/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdaptiveStep: Automatically Dividing Reasoning Step through Model Confidence
 
 **Conference**: ICML 2025  
 **arXiv**: [2502.13943](https://arxiv.org/abs/2502.13943)  
 **Code**: [https://github.com/Lux0926/ASPRM](https://github.com/Lux0926/ASPRM)  
 **Area**: LLM Reasoning / Process Reward Model  
-**Keywords**: Process Reward Model, Reasoning Step Division, Model Confidence, Token-level Value-guided Decoding, Mathematical Reasoning
+**Keywords**: Process Reward Model, Reasoning Step Division, Model Confidence, Token-level Value-guided Decoding, Mathematical Reasoning  
+**Web**: [https://en.papernotes.org/ICML2025/code_intelligence/adaptivestep_automatically_dividing_reasoning_step_through_model_confidence/](https://en.papernotes.org/ICML2025/code_intelligence/adaptivestep_automatically_dividing_reasoning_step_through_model_confidence/)  
 
 ## TL;DR
 Proposes AdaptiveStep, a method that automatically divides reasoning steps based on model prediction confidence to train a more precise Process Reward Model (ASPRM). On mathematical reasoning and code generation tasks, it surpasses existing open-source PRMs at less than 70% of the data construction cost, and further enhances reasoning performance through token-level value-guided decoding.

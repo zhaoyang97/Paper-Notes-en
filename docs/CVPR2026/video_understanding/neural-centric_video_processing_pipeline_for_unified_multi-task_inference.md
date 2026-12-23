@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: cb89c384e1363a67
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/neural-centric_video_processing_pipeline_for_unified_multi-task_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/neural-centric_video_processing_pipeline_for_unified_multi-task_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural-Centric Video Processing Pipeline for Unified Multi-Task Inference
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_Neural-Centric_Video_Processing_Pipeline_for_Unified_Multi-Task_Inference_CVPR_2026_paper.html)  
 **Area**: Video Understanding / Video Coding / Inference Efficiency  
-**Keywords**: Implicit Neural Representation, Video Coding, Multi-Task Inference, Partial Decoding, Feature Adapter
+**Keywords**: Implicit Neural Representation, Video Coding, Multi-Task Inference, Partial Decoding, Feature Adapter  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/neural-centric_video_processing_pipeline_for_unified_multi-task_inference/](https://en.papernotes.org/CVPR2026/video_understanding/neural-centric_video_processing_pipeline_for_unified_multi-task_inference/)  
 
 ## TL;DR
 This work encodes videos directly into Implicit Neural Representations (INR/NeRV). It utilizes Centered Kernel Alignment (CKA) to identify optimal "INR intermediate layer ↔ downstream backbone injection point" pairs and trains ultra-lightweight 1×1 convolutional Micro Adapters for feature conversion. During inference, it **only decodes up to the required intermediate layer**, skipping pixel reconstruction and early backbone layers. This unified representation serves multiple tasks (classification, detection, action recognition, captioning) simultaneously, reducing end-to-end latency by up to 89.5% and inference FLOPs by up to 29.9%.

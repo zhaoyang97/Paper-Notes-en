@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5b67018c102126d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/an_iterative_utility_judgment_framework_inspired_by_philosophical_relevance_via_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/an_iterative_utility_judgment_framework_inspired_by_philosophical_relevance_via_/) for clean math rendering, diagrams, and cross-venue search.
+
 # An Iterative Utility Judgment Framework Inspired by Philosophical Relevance via LLMs
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2406.11290](https://arxiv.org/abs/2406.11290)  
 **Code**: [GitHub](https://github.com/Trustworthy-Information-Access/ITEM)  
 **Area**: Information Retrieval / RAG  
-**Keywords**: Utility Judgment, Philosophical Relevance Theory, Iterative Framework, RAG Optimization, LLM Reasoning
+**Keywords**: Utility Judgment, Philosophical Relevance Theory, Iterative Framework, RAG Optimization, LLM Reasoning  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/an_iterative_utility_judgment_framework_inspired_by_philosophical_relevance_via_/](https://en.papernotes.org/ACL2026/information_retrieval/an_iterative_utility_judgment_framework_inspired_by_philosophical_relevance_via_/)  
 
 ## TL;DR
 

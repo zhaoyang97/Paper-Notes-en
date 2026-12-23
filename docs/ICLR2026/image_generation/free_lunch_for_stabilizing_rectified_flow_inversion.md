@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 048d497ed746ca34
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/free_lunch_for_stabilizing_rectified_flow_inversion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/free_lunch_for_stabilizing_rectified_flow_inversion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Free Lunch for Stabilizing Rectified Flow Inversion
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.11850](https://arxiv.org/abs/2602.11850)  
 **Code**: None  
 **Area**: Diffusion Models/Image Editing  
-**Keywords**: Rectified Flow, Inversion Stability, Proximal-Mean Inversion, Image Editing, Velocity Field Correction
+**Keywords**: Rectified Flow, Inversion Stability, Proximal-Mean Inversion, Image Editing, Velocity Field Correction  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/free_lunch_for_stabilizing_rectified_flow_inversion/](https://en.papernotes.org/ICLR2026/image_generation/free_lunch_for_stabilizing_rectified_flow_inversion/)  
 
 ## TL;DR
 Two training-free methods, PMI (Proximal-Mean Inversion) and mimic-CFG, are proposed to stabilize Rectified Flow inversion by performing proximal gradient correction of the velocity field toward its historical mean, achieving SOTA reconstruction and editing quality with fewer NFE on PIE-Bench.

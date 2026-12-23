@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f95c5f4f7eef1662
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/code_intelligence/pat_planning-after-trial_for_efficient_test-time_code_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/code_intelligence/pat_planning-after-trial_for_efficient_test-time_code_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # PaT: Planning-after-Trial for Efficient Test-Time Code Generation
 
 **Conference**: ACL2026  
 **arXiv**: [2605.07248](https://arxiv.org/abs/2605.07248)  
 **Code**: No public code (not provided in the paper)  
 **Area**: Code Intelligence  
-**Keywords**: Test-time computation, code generation, adaptive planning, execution verification, heterogeneous models
+**Keywords**: Test-time computation, code generation, adaptive planning, execution verification, heterogeneous models  
+**Web**: [https://en.papernotes.org/ACL2026/code_intelligence/pat_planning-after-trial_for_efficient_test-time_code_generation/](https://en.papernotes.org/ACL2026/code_intelligence/pat_planning-after-trial_for_efficient_test-time_code_generation/)  
 
 ## TL;DR
 PaT shifts the paradigm from "planning before trial" to "planning after trial (and failure)." It uses execution feedback to trigger expensive decomposition steps and significantly improves the trade-off between Pass@1 and inference cost through a heterogeneous configuration consisting of small-model generation and large-model planning.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9f6ccb0c03a4ebf8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/posterior_sampling_by_combining_diffusion_models_with_annealed_langevin_dynamics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/posterior_sampling_by_combining_diffusion_models_with_annealed_langevin_dynamics/) for clean math rendering, diagrams, and cross-venue search.
+
 # Posterior Sampling by Combining Diffusion Models with Annealed Langevin Dynamics
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.26324](https://arxiv.org/abs/2510.26324)  
 **Code**: N/A  
 **Area**: Medical Imaging
-**Keywords**: posterior sampling, diffusion models, Langevin dynamics, inverse problems, compressed sensing
+**Keywords**: posterior sampling, diffusion models, Langevin dynamics, inverse problems, compressed sensing  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/posterior_sampling_by_combining_diffusion_models_with_annealed_langevin_dynamics/](https://en.papernotes.org/NeurIPS2025/medical_imaging/posterior_sampling_by_combining_diffusion_models_with_annealed_langevin_dynamics/)  
 
 ## TL;DR
 

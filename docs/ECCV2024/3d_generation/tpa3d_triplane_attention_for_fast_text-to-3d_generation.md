@@ -10,12 +10,16 @@ date: 2026-05-08
 content_hash: 1324ba69ec8790ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_generation/tpa3d_triplane_attention_for_fast_text-to-3d_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_generation/tpa3d_triplane_attention_for_fast_text-to-3d_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # TPA3D: Triplane Attention for Fast Text-to-3D Generation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2312.02647](https://arxiv.org/abs/2312.02647)  
 **Code**: None  
 **Area**: 3D Generation & Editing  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_generation/tpa3d_triplane_attention_for_fast_text-to-3d_generation/](https://en.papernotes.org/ECCV2024/3d_generation/tpa3d_triplane_attention_for_fast_text-to-3d_generation/)  
 
 ## TL;DR
 

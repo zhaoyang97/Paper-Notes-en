@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: ddcb0f9a060107ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/ghostei-bench_do_mobile_agent_resilience_to_environmental_injection_in_dynamic_o/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/ghostei-bench_do_mobile_agent_resilience_to_environmental_injection_in_dynamic_o/) for clean math rendering, diagrams, and cross-venue search.
+
 # GhostEI-Bench: Do Mobile Agents Resilience to Environmental Injection in Dynamic On-Device Environments?
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: ddcb0f9a060107ad
 **Code**: [https://github.com/cyChen2003/Ghost-EI](https://github.com/cyChen2003/Ghost-EI)  
 **Area**: LLM Security / Mobile GUI Agent / Adversarial Robustness Benchmark  
 **Keywords**: Environmental Injection, Mobile Agents, VLM Security, Dynamic Adversarial, Android Emulator, Vulnerability Rate  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/ghostei-bench_do_mobile_agent_resilience_to_environmental_injection_in_dynamic_o/](https://en.papernotes.org/ICLR2026/llm_safety/ghostei-bench_do_mobile_agent_resilience_to_environmental_injection_in_dynamic_o/)  
 
 ## TL;DR
 This paper proposes **GhostEI-Bench**, the first benchmark that evaluates mobile VLM agent security by dynamically injecting adversarial UIs (pop-up masks/fake SMS) within an executable Android emulator at runtime. Accompanied by a Judge LLM protocol that analyzes "action trajectories + screenshot sequences," it reveals that 40%–55% of tasks successfully completed by current SOTA agents can be hijacked by environmental injections.

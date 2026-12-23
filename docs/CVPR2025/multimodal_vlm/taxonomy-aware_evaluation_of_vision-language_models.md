@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1d1423928e1b3baf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/taxonomy-aware_evaluation_of_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/taxonomy-aware_evaluation_of_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Taxonomy-Aware Evaluation of Vision-Language Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.05457](https://arxiv.org/abs/2504.05457)  
 **Code**: [https://github.com/vesteinn/vlm-eval](https://github.com/vesteinn/vlm-eval)  
 **Area**: Multimodal VLM  
-**Keywords**: VLM Evaluation, Fine-Grained Visual Classification, Hierarchical Metrics, Taxonomy Mapping, Text-Taxonomy Alignment
+**Keywords**: VLM Evaluation, Fine-Grained Visual Classification, Hierarchical Metrics, Taxonomy Mapping, Text-Taxonomy Alignment  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/taxonomy-aware_evaluation_of_vision-language_models/](https://en.papernotes.org/CVPR2025/multimodal_vlm/taxonomy-aware_evaluation_of_vision-language_models/)  
 
 ## TL;DR
 Proposes a taxonomy-aware VLM evaluation framework. By mapping the free-text output of VLMs onto a taxonomic tree, it utilizes **hierarchical precision (hP)** and **hierarchical recall (hR)** to quantify the correctness and specificity of predictions, solving the problem where traditional exact match and text similarity metrics fail to score "partially correct" answers.

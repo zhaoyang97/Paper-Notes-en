@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5e1fbd026b515822
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/vlm_reasoning/drift_transferring_reasoning_priors_for_efficient_mllm_fine-tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/vlm_reasoning/drift_transferring_reasoning_priors_for_efficient_mllm_fine-tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # DRIFT: Transferring Reasoning Priors for Efficient MLLM Fine-Tuning
 
 **Conference**: ACL 2026  
 **arXiv**: [2510.15050](https://arxiv.org/abs/2510.15050)  
 **Code**: https://wikichao.github.io/DRIFT/ (Project Page available)  
 **Area**: Multimodal VLM / Fine-tuning / Reasoning Transfer  
-**Keywords**: MLLM, reasoning transfer, gradient prior, SFT, model merging
+**Keywords**: MLLM, reasoning transfer, gradient prior, SFT, model merging  
+**Web**: [https://en.papernotes.org/ACL2026/vlm_reasoning/drift_transferring_reasoning_priors_for_efficient_mllm_fine-tuning/](https://en.papernotes.org/ACL2026/vlm_reasoning/drift_transferring_reasoning_priors_for_efficient_mllm_fine-tuning/)  
 
 ## TL;DR
 DRIFT treats the "parameter difference between a text reasoning expert and a multimodal model" as a directional prior. During multimodal SFT backpropagation, it applies a lightweight bias to gradients (without modifying weights). Using only 4K multimodal CoT data and approximately 2 hours of training, it consistently pushes Qwen2.5-VL-7B performance on benchmarks like MathVista, MathVerse, and WeMath beyond parameter merging baselines and heavy SFT/RL methods.

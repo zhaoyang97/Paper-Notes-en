@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cb73a3657130ee38
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/videofusion_a_spatio-temporal_collaborative_network_for_multi-modal_video_fusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/videofusion_a_spatio-temporal_collaborative_network_for_multi-modal_video_fusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # VideoFusion: A Spatio-Temporal Collaborative Network for Multi-modal Video Fusion
 
 **Conference**: CVPR2026  
 **arXiv**: [2503.23359](https://arxiv.org/abs/2503.23359)  
 **Code**: [https://github.com/Linfeng-Tang/VideoFusion](https://github.com/Linfeng-Tang/VideoFusion)  
 **Area**: Multi-modal VLM  
-**Keywords**: multi-modal video fusion, infrared-visible fusion, temporal consistency, cross-modal attention, video dataset
+**Keywords**: multi-modal video fusion, infrared-visible fusion, temporal consistency, cross-modal attention, video dataset  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/videofusion_a_spatio-temporal_collaborative_network_for_multi-modal_video_fusion/](https://en.papernotes.org/CVPR2026/multimodal_vlm/videofusion_a_spatio-temporal_collaborative_network_for_multi-modal_video_fusion/)  
 
 ## TL;DR
 

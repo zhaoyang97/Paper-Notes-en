@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 32bf7fea52f4ea2d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/centurio_multilingual_vlm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/centurio_multilingual_vlm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Centurio: On Drivers of Multilingual Ability of Large Vision-Language Model
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 32bf7fea52f4ea2d
 **Code**: [gregor-ge.github.io/Centurio](https://gregor-ge.github.io/Centurio)  
 **Area**: Multimodal VLM  
 **Keywords**: multilingual LVLM, vision-language, training data distribution, OCR, language fidelity  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/centurio_multilingual_vlm/](https://en.papernotes.org/ACL2025/multimodal_vlm/centurio_multilingual_vlm/)  
 
 ## TL;DR
 

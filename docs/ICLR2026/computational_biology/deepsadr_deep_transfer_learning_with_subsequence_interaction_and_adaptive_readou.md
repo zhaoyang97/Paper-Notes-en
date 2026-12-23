@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 37e700b969e43d52
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/deepsadr_deep_transfer_learning_with_subsequence_interaction_and_adaptive_readou/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/deepsadr_deep_transfer_learning_with_subsequence_interaction_and_adaptive_readou/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeepSADR: Deep Transfer Learning with Subsequence Interaction and Adaptive Readout for Cancer Drug Response Prediction
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 37e700b969e43d52
 **Code**: https://github.com/ZYPssss/DeepSADR  
 **Area**: Computational Biology / Cancer Drug Response Prediction  
 **Keywords**: Cancer Drug Response Prediction, Transfer Learning, Subsequence Interaction Graph, Adaptive Readout, Cell Line to Patient Transfer  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/deepsadr_deep_transfer_learning_with_subsequence_interaction_and_adaptive_readou/](https://en.papernotes.org/ICLR2026/computational_biology/deepsadr_deep_transfer_learning_with_subsequence_interaction_and_adaptive_readou/)  
 
 ## TL;DR
 DeepSADR models "drug-patient response" as a bipartite interaction graph between drug substructures and gene functional subsequences. It employs Graph Autoencoders and Adaptive Readout via Set Transformers to transfer rich response knowledge from cell lines to label-scarce clinical patient data, achieving an average AUC of 0.856 and AUPR of 0.862 across 5 clinical drugs.

@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 9d89694a30b20ea5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/evocua_evolving_computer_use_agents_via_learning_from_scalable_synthetic_experie/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/evocua_evolving_computer_use_agents_via_learning_from_scalable_synthetic_experie/) for clean math rendering, diagrams, and cross-venue search.
+
 # EvoCUA: Evolving Computer Use Agents via Learning from Scalable Synthetic Experience
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 9d89694a30b20ea5
 **OpenReview**: [https://openreview.net/forum?id=MpUzZIp5jZ](https://openreview.net/forum?id=MpUzZIp5jZ)  
 **Code**: [https://github.com/meituan/EvoCUA](https://github.com/meituan/EvoCUA)  
 **Area**: LLM Agent  
-**Keywords**: Computer Use Agent, Embodied Interaction, Verifiable Data Synthesis, Rejection Sampling Fine-Tuning, Step-Level Reinforcement Learning
+**Keywords**: Computer Use Agent, Embodied Interaction, Verifiable Data Synthesis, Rejection Sampling Fine-Tuning, Step-Level Reinforcement Learning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/evocua_evolving_computer_use_agents_via_learning_from_scalable_synthetic_experie/](https://en.papernotes.org/NeurIPS2026/llm_agent/evocua_evolving_computer_use_agents_via_learning_from_scalable_synthetic_experie/)  
 
 ## TL;DR
 EvoCUA overcomes the scalability bottlenecks and causal feedback deficit of static training data in native Computer Use Agents by integrating a verifiable synthesis engine, a high-concurrency sandbox infrastructure, and an evolving experience learning cycle, achieving an open-source state-of-the-art 56.7% success rate on the OSWorld benchmark.

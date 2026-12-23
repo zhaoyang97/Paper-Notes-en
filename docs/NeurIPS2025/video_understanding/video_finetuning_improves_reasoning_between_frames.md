@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9f492b725e4a3912
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_understanding/video_finetuning_improves_reasoning_between_frames/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_understanding/video_finetuning_improves_reasoning_between_frames/) for clean math rendering, diagrams, and cross-venue search.
+
 # Video Finetuning Improves Reasoning Between Frames
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.12868](https://arxiv.org/abs/2511.12868)  
 **Code**: None  
 **Area**: Video Understanding
-**Keywords**: video finetuning, multimodal large language models, inter-frame reasoning, visual chain-of-thought, temporal understanding
+**Keywords**: video finetuning, multimodal large language models, inter-frame reasoning, visual chain-of-thought, temporal understanding  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_understanding/video_finetuning_improves_reasoning_between_frames/](https://en.papernotes.org/NeurIPS2025/video_understanding/video_finetuning_improves_reasoning_between_frames/)  
 
 ## TL;DR
 

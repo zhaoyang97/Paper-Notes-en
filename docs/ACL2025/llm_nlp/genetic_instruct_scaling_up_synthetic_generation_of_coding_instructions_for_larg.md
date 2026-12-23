@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6b46d56ac3dcf061
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/genetic_instruct_scaling_up_synthetic_generation_of_coding_instructions_for_larg/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/genetic_instruct_scaling_up_synthetic_generation_of_coding_instructions_for_larg/) for clean math rendering, diagrams, and cross-venue search.
+
 # Genetic Instruct: Scaling up Synthetic Generation of Coding Instructions for Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2407.21077](https://arxiv.org/abs/2407.21077)  
 **Code**: [https://huggingface.co/datasets/nvidia/OpenCodeGeneticInstruct](https://huggingface.co/datasets/nvidia/OpenCodeGeneticInstruct)  
 **Area**: LLM/NLP  
-**Keywords**: Synthetic data, code generation, evolutionary algorithm, instruction tuning, scalability
+**Keywords**: Synthetic data, code generation, evolutionary algorithm, instruction tuning, scalability  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/genetic_instruct_scaling_up_synthetic_generation_of_coding_instructions_for_larg/](https://en.papernotes.org/ACL2025/llm_nlp/genetic_instruct_scaling_up_synthetic_generation_of_coding_instructions_for_larg/)  
 
 ## TL;DR
 This paper proposes the Genetic-Instruct algorithm, which draws inspiration from the crossover and mutation operations of evolutionary algorithms to scale 512 seed instructions into over 7.5 million high-quality coding instructions. Implementing a three-role pipeline consisting of Instructor-LLM, Coder-LLM, and Judge-LLM, the trained models outperform Self-Instruct and Evol-Instruct on code generation benchmarks.

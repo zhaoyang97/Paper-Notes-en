@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cc90a8e9f22639ba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/revisiting_audio-visual_segmentation_with_vision-centric_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/revisiting_audio-visual_segmentation_with_vision-centric_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting Audio-Visual Segmentation with Vision-Centric Transformer
 
 **Conference**: CVPR 2025  
 **arXiv**: [2506.23623](https://arxiv.org/abs/2506.23623)  
 **Code**: [https://github.com/spyflying/VCT_AVS](https://github.com/spyflying/VCT_AVS)  
 **Area**: Image Segmentation / Multimodal  
-**Keywords**: Audio-Visual Segmentation, Vision-Centric Transformer, Prototype Prompting, Query Design, Sounding Object Segmentation
+**Keywords**: Audio-Visual Segmentation, Vision-Centric Transformer, Prototype Prompting, Query Design, Sounding Object Segmentation  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/revisiting_audio-visual_segmentation_with_vision-centric_transformer/](https://en.papernotes.org/CVPR2025/segmentation/revisiting_audio-visual_segmentation_with_vision-centric_transformer/)  
 
 ## TL;DR
 

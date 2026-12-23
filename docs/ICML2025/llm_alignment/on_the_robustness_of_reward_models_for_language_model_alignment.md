@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 32bff8832674042c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_alignment/on_the_robustness_of_reward_models_for_language_model_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_alignment/on_the_robustness_of_reward_models_for_language_model_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Robustness of Reward Models for Language Model Alignment
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.07271](https://arxiv.org/abs/2505.07271)  
 **Code**: [LinkedIn-XFACT/RM-Robustness](https://github.com/LinkedIn-XFACT/RM-Robustness)  
 **Area**: LLM Alignment/RLHF  
-**Keywords**: Reward Model Robustness, Over-optimization, Bradley-Terry Model, Regularization, RLHF
+**Keywords**: Reward Model Robustness, Over-optimization, Bradley-Terry Model, Regularization, RLHF  
+**Web**: [https://en.papernotes.org/ICML2025/llm_alignment/on_the_robustness_of_reward_models_for_language_model_alignment/](https://en.papernotes.org/ICML2025/llm_alignment/on_the_robustness_of_reward_models_for_language_model_alignment/)  
 
 ## TL;DR
 

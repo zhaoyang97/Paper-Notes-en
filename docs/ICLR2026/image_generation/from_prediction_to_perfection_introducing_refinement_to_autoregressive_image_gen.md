@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0799afc20757022d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/from_prediction_to_perfection_introducing_refinement_to_autoregressive_image_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/from_prediction_to_perfection_introducing_refinement_to_autoregressive_image_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Prediction to Perfection: Introducing Refinement to Autoregressive Image Generation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.16324](https://arxiv.org/abs/2505.16324)  
 **Code**: None  
 **Area**: Image Generation / Autoregressive Models  
-**Keywords**: Autoregressive Image Generation, next-tensor prediction, discrete diffusion noise, iterative refinement, plug-and-play
+**Keywords**: Autoregressive Image Generation, next-tensor prediction, discrete diffusion noise, iterative refinement, plug-and-play  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/from_prediction_to_perfection_introducing_refinement_to_autoregressive_image_gen/](https://en.papernotes.org/ICLR2026/image_generation/from_prediction_to_perfection_introducing_refinement_to_autoregressive_image_gen/)  
 
 ## TL;DR
 

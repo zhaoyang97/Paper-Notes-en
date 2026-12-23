@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e62cd43614cd6eee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/unified_generation_and_self-verification_for_vision-language_models_via_advantag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/unified_generation_and_self-verification_for_vision-language_models_via_advantag/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unified Generation and Self-Verification for Vision-Language Models via Advantage Decoupled Preference Optimization
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Qiu_Unified_Generation_and_Self-Verification_for_Vision-Language_Models_via_Advantage_Decoupled_CVPR_2026_paper.html)  
 **Code**: https://github.com/ZJUSCL/ADPO  
 **Area**: Multimodal VLM  
-**Keywords**: Test-time scaling, self-verification, preference optimization, GRPO, best-of-N
+**Keywords**: Test-time scaling, self-verification, preference optimization, GRPO, best-of-N  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/unified_generation_and_self-verification_for_vision-language_models_via_advantag/](https://en.papernotes.org/CVPR2026/vlm_reasoning/unified_generation_and_self-verification_for_vision-language_models_via_advantag/)  
 
 ## TL;DR
 ADPO employs a reinforcement learning objective to enable the **same VLM to both generate answers and provide self-verification scores**. By using a "preference verification reward" to address class imbalance and "advantage decoupled optimization" to prevent reward hacking, this single-model best-of-N selection outperforms traditional dual-model "generator + verifier" setups across mathematics, visual grounding, and mobile agent tasks, while reducing inference latency by up to $53.5\%$.

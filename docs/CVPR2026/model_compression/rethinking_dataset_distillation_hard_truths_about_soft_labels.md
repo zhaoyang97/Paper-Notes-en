@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ba5e38b6ae57e974
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/rethinking_dataset_distillation_hard_truths_about_soft_labels/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/rethinking_dataset_distillation_hard_truths_about_soft_labels/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Dataset Distillation: Hard Truths about Soft Labels
 
 **Conference**: CVPR 2026 (Oral)  
 **arXiv**: [2604.18811](https://arxiv.org/abs/2604.18811)  
 **Code**: None (at the time of writing, not provided in the abstract)  
 **Area**: Model Compression / Dataset Distillation  
-**Keywords**: Dataset Distillation, Soft Labels, coreset, compute budget, difficulty pruning
+**Keywords**: Dataset Distillation, Soft Labels, coreset, compute budget, difficulty pruning  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/rethinking_dataset_distillation_hard_truths_about_soft_labels/](https://en.papernotes.org/CVPR2026/model_compression/rethinking_dataset_distillation_hard_truths_about_soft_labels/)  
 
 > ⚠️ The full HTML version of this arXiv paper is not yet released (`/html/` returns 404); this note is a **best-effort reconstruction** based on the abstract and public information. Please refer to the original paper for specific numbers/implementation details marked with ⚠️.
 

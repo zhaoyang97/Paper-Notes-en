@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9c182dc6cacac9eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/atlas_adaptive_trading_with_llm_agents_through_dynamic_prompt_optimization_and_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/atlas_adaptive_trading_with_llm_agents_through_dynamic_prompt_optimization_and_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # ATLAS: Adaptive Trading with LLM AgentS Through Dynamic Prompt Optimization and Multi-Agent Coordination
 
 **Conference**: ACL 2026  
 **arXiv**: [2510.15949](https://arxiv.org/abs/2510.15949)  
 **Code**: To be released  
 **Area**: LLM Agent  
-**Keywords**: LLM Trading Agent, Prompt Optimization, Multi-Agent Collaboration, Financial Decision Making, Adaptive Strategy
+**Keywords**: LLM Trading Agent, Prompt Optimization, Multi-Agent Collaboration, Financial Decision Making, Adaptive Strategy  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/atlas_adaptive_trading_with_llm_agents_through_dynamic_prompt_optimization_and_m/](https://en.papernotes.org/ACL2026/llm_agent/atlas_adaptive_trading_with_llm_agents_through_dynamic_prompt_optimization_and_m/)  
 
 ## TL;DR
 

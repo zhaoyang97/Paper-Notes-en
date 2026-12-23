@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 6ec20d9f2e66ca33
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/others/automated_knowledge_component_generation_for_interpretable_knowledge_tracing_in_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/others/automated_knowledge_component_generation_for_interpretable_knowledge_tracing_in_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Automated Knowledge Component Generation and Interpretable Knowledge Tracing in Coding Problems
 
 **Conference**: ACL2026 Findings  
 **arXiv**: [2502.18632](https://arxiv.org/abs/2502.18632)  
 **Code**: https://github.com/umass-ml4ed/kcgen-kt  
 **Area**: AI in Education / Knowledge Tracing  
-**Keywords**: Knowledge Component, Knowledge Tracing, Programming Education, LLM, Interpretable Student Modeling
+**Keywords**: Knowledge Component, Knowledge Tracing, Programming Education, LLM, Interpretable Student Modeling  
+**Web**: [https://en.papernotes.org/ACL2026/others/automated_knowledge_component_generation_for_interpretable_knowledge_tracing_in_/](https://en.papernotes.org/ACL2026/others/automated_knowledge_component_generation_for_interpretable_knowledge_tracing_in_/)  
 
 ## TL;DR
 This paper utilizes LLMs to automatically generate and cluster Knowledge Components (KCs) for open-ended programming problems. It proposes KCGen-KT, which converts student mastery of each KC into soft tokens as input for Llama 3, improving both correctness prediction and student code generation performance on CodeWorkout and FalconCode.

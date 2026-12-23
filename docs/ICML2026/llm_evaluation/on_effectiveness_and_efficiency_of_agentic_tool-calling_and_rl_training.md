@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 993aeffc35f17974
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_evaluation/on_effectiveness_and_efficiency_of_agentic_tool-calling_and_rl_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_evaluation/on_effectiveness_and_efficiency_of_agentic_tool-calling_and_rl_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # On Effectiveness and Efficiency of Agentic Tool-calling and RL Training
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.00135](https://arxiv.org/abs/2606.00135)  
 **Code**: To be confirmed  
 **Area**: LLM Agent / Tool-calling / Reinforcement Learning  
-**Keywords**: Tool-calling, BFCL, GRPO, Evaluation Reproducibility, RL Efficiency
+**Keywords**: Tool-calling, BFCL, GRPO, Evaluation Reproducibility, RL Efficiency  
+**Web**: [https://en.papernotes.org/ICML2026/llm_evaluation/on_effectiveness_and_efficiency_of_agentic_tool-calling_and_rl_training/](https://en.papernotes.org/ICML2026/llm_evaluation/on_effectiveness_and_efficiency_of_agentic_tool-calling_and_rl_training/)  
 
 ## TL;DR
 The authors systematically examine LLM tool-calling through two dimensions: "evaluation effectiveness" and "training efficiency." Using BFCL as a case study, they demonstrate that "small details" such as random seeds, multi-turn templates, thought history, and system prompts can cause significant drift in leaderboard scores, making cross-paper comparisons unreliable. On the efficiency side, they identify waste in the rollout and policy update stages of RL (GRPO) training and propose a dual-solution: "online pre-rollout filtering + max-variance rollout subsampling." This achieves 1.7× and 2.6× end-to-end speedups in single-turn and multi-turn tool-calling, respectively, without performance degradation.

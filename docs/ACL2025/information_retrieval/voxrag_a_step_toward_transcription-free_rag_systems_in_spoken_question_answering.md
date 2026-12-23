@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 73a369e6d6145391
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/voxrag_a_step_toward_transcription-free_rag_systems_in_spoken_question_answering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/voxrag_a_step_toward_transcription-free_rag_systems_in_spoken_question_answering/) for clean math rendering, diagrams, and cross-venue search.
+
 # VoxRAG: A Step Toward Transcription-Free RAG Systems in Spoken Question Answering
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.17326](https://arxiv.org/abs/2505.17326)  
 **Code**: None  
 **Area**: Spoken Question Answering / Retrieval-Augmented Generation  
-**Keywords**: Spoken Retrieval, Transcription-Free RAG, CLAP Embeddings, Podcast QA, Speech-to-Speech
+**Keywords**: Spoken Retrieval, Transcription-Free RAG, CLAP Embeddings, Podcast QA, Speech-to-Speech  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/voxrag_a_step_toward_transcription-free_rag_systems_in_spoken_question_answering/](https://en.papernotes.org/ACL2025/information_retrieval/voxrag_a_step_toward_transcription-free_rag_systems_in_spoken_question_answering/)  
 
 ## TL;DR
 

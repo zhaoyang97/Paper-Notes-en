@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f4b4650cbc819a4f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/computer_vision_with_a_superpixelation_camera/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/computer_vision_with_a_superpixelation_camera/) for clean math rendering, diagrams, and cross-venue search.
+
 # Computer Vision with a Superpixelation Camera
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mahalingam_Computer_Vision_with_a_Superpixelation_Camera_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Computational Photography / Sensors  
-**Keywords**: Superpixel Camera, SPAD Single-Photon Sensors, On-chip Compression, Edge Vision, Resource-Constrained Inference
+**Keywords**: Superpixel Camera, SPAD Single-Photon Sensors, On-chip Compression, Edge Vision, Resource-Constrained Inference  
+**Web**: [https://en.papernotes.org/CVPR2026/others/computer_vision_with_a_superpixelation_camera/](https://en.papernotes.org/CVPR2026/others/computer_vision_with_a_superpixelation_camera/)  
 
 ## TL;DR
 The authors propose "SuperCam," a superpixelation camera where the sensor generates superpixel maps directly on-chip through sparse sampling. It avoids storing full high-resolution images entirely, driving segmentation, detection, and depth estimation with memory requirements one to two orders of magnitude lower than conventional images. Under the same memory budget, its segmentation error is at least twice as good as a constrained version of SNIC.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f9a4eb8c934d1361
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/steering_when_necessary_flexible_steering_large_language_models_with_backtrackin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/steering_when_necessary_flexible_steering_large_language_models_with_backtrackin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Steering When Necessary: Flexible Steering Large Language Models with Backtracking
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2508.17621](https://arxiv.org/abs/2508.17621)  
 **Code**: [https://github.com/gjw185/FASB](https://github.com/gjw185/FASB)  
 **Area**: Video Understanding / LLM Alignment
-**Keywords**: activation steering, representation engineering, backtracking mechanism, truthfulness, dynamic intervention
+**Keywords**: activation steering, representation engineering, backtracking mechanism, truthfulness, dynamic intervention  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/steering_when_necessary_flexible_steering_large_language_models_with_backtrackin/](https://en.papernotes.org/NeurIPS2025/llm_safety/steering_when_necessary_flexible_steering_large_language_models_with_backtrackin/)  
 
 ## TL;DR
 

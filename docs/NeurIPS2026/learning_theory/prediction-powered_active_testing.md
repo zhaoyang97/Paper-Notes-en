@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: b871239c4a01e523
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/learning_theory/prediction-powered_active_testing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/learning_theory/prediction-powered_active_testing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prediction-Powered Active Testing
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2607.08347](https://arxiv.org/abs/2607.08347)  
 **OpenReview**: [https://openreview.net/forum?id=7YBe8ZysCG](https://openreview.net/forum?id=7YBe8ZysCG)  
 **Area**: Learning Theory  
-**Keywords**: Active Testing, Prediction-Powered Inference, Control Variates, Risk Estimation, Confidence Intervals
+**Keywords**: Active Testing, Prediction-Powered Inference, Control Variates, Risk Estimation, Confidence Intervals  
+**Web**: [https://en.papernotes.org/NeurIPS2026/learning_theory/prediction-powered_active_testing/](https://en.papernotes.org/NeurIPS2026/learning_theory/prediction-powered_active_testing/)  
 
 ## TL;DR
 This paper introduces Prediction-Powered Active Testing (PPAT), a label-efficient evaluation framework that combines the unbiased LURE estimator with cheap black-box control variates to residualise the loss and reduce sampling variance, while establishing the first asymptotically valid confidence intervals for active testing.

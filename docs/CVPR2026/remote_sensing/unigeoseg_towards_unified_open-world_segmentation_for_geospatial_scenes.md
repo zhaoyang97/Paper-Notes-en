@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 491fd3f3df291a63
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/unigeoseg_towards_unified_open-world_segmentation_for_geospatial_scenes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/unigeoseg_towards_unified_open-world_segmentation_for_geospatial_scenes/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniGeoSeg: Towards Unified Open-World Segmentation for Geospatial Scenes
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.23332](https://arxiv.org/abs/2511.23332)  
 **Code**: https://github.com/MiliLab/UniGeoSeg (Available)  
 **Area**: Remote Sensing / Instruction-driven Segmentation / Multimodal  
-**Keywords**: Remote sensing segmentation, Instruction-driven segmentation, Reasoning segmentation, Million-scale dataset, Unified multi-task framework
+**Keywords**: Remote sensing segmentation, Instruction-driven segmentation, Reasoning segmentation, Million-scale dataset, Unified multi-task framework  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/unigeoseg_towards_unified_open-world_segmentation_for_geospatial_scenes/](https://en.papernotes.org/CVPR2026/remote_sensing/unigeoseg_towards_unified_open-world_segmentation_for_geospatial_scenes/)  
 
 ## TL;DR
 The authors construct the first million-scale remote sensing instruction segmentation dataset, GeoSeg-1M (590K images, 117 categories, 1.1M triplets), along with the companion GeoSeg-Bench. They propose a unified framework, UniGeoSeg, which integrates referring, interactive, and reasoning segmentation into a single model using Task-Adaptive Text Enhancement (TATE), Latent Knowledge Memory (LKM), and Progressive Task Scheduling (PTS). It achieves state-of-the-art (SOTA) performance on GeoSeg-Bench and multiple public benchmarks with strong zero-shot generalization.

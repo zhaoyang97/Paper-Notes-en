@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 700324eeaf57f27a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/z-order_transformer_for_feed-forward_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/z-order_transformer_for_feed-forward_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Z-Order Transformer for Feed-Forward Gaussian Splatting
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.13465](https://arxiv.org/abs/2605.13465)  
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Feed-Forward Gaussian Splatting, Z-order curve, Sparse Attention, Novel View Synthesis, Gaussian Compression
+**Keywords**: Feed-Forward Gaussian Splatting, Z-order curve, Sparse Attention, Novel View Synthesis, Gaussian Compression  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/z-order_transformer_for_feed-forward_gaussian_splatting/](https://en.papernotes.org/CVPR2026/3d_reconstruction/z-order_transformer_for_feed-forward_gaussian_splatting/)  
 
 ## TL;DR
 The method utilizes Z-order (Morton) space-filling curves to rearrange cluttered per-pixel Gaussians into 1D sequences that maintain spatial locality. Combined with a sparse Transformer employing "group attention + top-k attention" and Z-order pooling, it predicts high-quality 3D Gaussians in a single feed-forward pass. This reduces the number of Gaussians to 1/2–1/3 of DepthSplat/AnySplat, while inference is approximately 1000x faster than per-scene optimized 3DGS.

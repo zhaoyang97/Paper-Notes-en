@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 0dda7fb64672b05f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_alignment/exploring_the_effects_of_alignment_on_numerical_bias_in_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_alignment/exploring_the_effects_of_alignment_on_numerical_bias_in_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring the Effects of Alignment on Numerical Bias in Large Language Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.16444](https://arxiv.org/abs/2601.16444)  
 **Code**: Not available  
 **Area**: LLM Alignment / LLM Evaluation
-**Keywords**: Numerical Bias, LLM-as-a-Judge, Alignment Side Effects, Kurtosis Analysis, Evaluation Robustness, Score Range Adjustment
+**Keywords**: Numerical Bias, LLM-as-a-Judge, Alignment Side Effects, Kurtosis Analysis, Evaluation Robustness, Score Range Adjustment  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_alignment/exploring_the_effects_of_alignment_on_numerical_bias_in_large_language_models/](https://en.papernotes.org/AAAI2026/llm_alignment/exploring_the_effects_of_alignment_on_numerical_bias_in_large_language_models/)  
 
 ## TL;DR
 

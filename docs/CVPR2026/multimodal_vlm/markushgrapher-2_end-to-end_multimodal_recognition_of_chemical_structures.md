@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 84d0d95378aa6f91
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/markushgrapher-2_end-to-end_multimodal_recognition_of_chemical_structures/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/markushgrapher-2_end-to-end_multimodal_recognition_of_chemical_structures/) for clean math rendering, diagrams, and cross-venue search.
+
 # MarkushGrapher-2: End-to-end Multimodal Recognition of Chemical Structures
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.28550](https://arxiv.org/abs/2603.28550)  
 **Code**: [https://github.com/DS4SD/MarkushGrapher](https://github.com/DS4SD/MarkushGrapher)  
 **Area**: Multimodal VLM / Document Understanding  
-**Keywords**: Chemical structure recognition, Markush structures, multimodal encoding, patent document analysis, OCR
+**Keywords**: Chemical structure recognition, Markush structures, multimodal encoding, patent document analysis, OCR  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/markushgrapher-2_end-to-end_multimodal_recognition_of_chemical_structures/](https://en.papernotes.org/CVPR2026/multimodal_vlm/markushgrapher-2_end-to-end_multimodal_recognition_of_chemical_structures/)  
 
 ## TL;DR
 

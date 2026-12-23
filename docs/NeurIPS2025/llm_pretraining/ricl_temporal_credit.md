@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6164933f7de52e55
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_pretraining/ricl_temporal_credit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_pretraining/ricl_temporal_credit/) for clean math rendering, diagrams, and cross-venue search.
+
 # Retrospective In-Context Learning for Temporal Credit Assignment with Large Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2602.17497](https://arxiv.org/abs/2602.17497)  
 **Code**: N/A  
 **Area**: LLM Pre-training
-**Keywords**: temporal credit assignment, in-context learning, advantage function estimation, sparse rewards, online learning
+**Keywords**: temporal credit assignment, in-context learning, advantage function estimation, sparse rewards, online learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_pretraining/ricl_temporal_credit/](https://en.papernotes.org/NeurIPS2025/llm_pretraining/ricl_temporal_credit/)  
 
 ## TL;DR
 This paper proposes RICL (Retrospective In-Context Learning), which estimates the advantage function by comparing the log-probability difference of an LLM policy before and after an in-context update. This approach converts sparse environment feedback into dense training signals, enabling efficient temporal credit assignment, and achieves comparable convergence performance to traditional RL methods on BabyAI tasks with substantially higher sample efficiency.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 875427b48d4bb478
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/adapter_merging_with_centroid_prototype_mapping_for_scalable_class-incremental_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/adapter_merging_with_centroid_prototype_mapping_for_scalable_class-incremental_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adapter Merging with Centroid Prototype Mapping for Scalable Class-Incremental Learning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.18219](https://arxiv.org/abs/2412.18219)  
 **Code**: [https://github.com/tf63/ACMap](https://github.com/tf63/ACMap)  
 **Area**: Model Compression / Continual Learning  
-**Keywords**: Class-Incremental Learning, Adapter Merging, Prototype Mapping, Exemplar-Free, Scalable Inference
+**Keywords**: Class-Incremental Learning, Adapter Merging, Prototype Mapping, Exemplar-Free, Scalable Inference  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/adapter_merging_with_centroid_prototype_mapping_for_scalable_class-incremental_l/](https://en.papernotes.org/CVPR2025/model_compression/adapter_merging_with_centroid_prototype_mapping_for_scalable_class-incremental_l/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 14a72126e8fe9427
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/scot_teaching_3d-llms_to_think_spatially_with_million-scale_cot_annotations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/scot_teaching_3d-llms_to_think_spatially_with_million-scale_cot_annotations/) for clean math rendering, diagrams, and cross-venue search.
+
 # SCoT: Teaching 3D-LLMs to Think Spatially with Million-scale CoT Annotations
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 14a72126e8fe9427
 **Code**: https://github.com/WHU-USI3DV/SCoT  
 **Area**: VLM Reasoning / 3D-LLM Spatial Reasoning  
 **Keywords**: 3D-LLM, Spatial Reasoning, Chain-of-Thought, Scene Understanding, Embodied Planning  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/scot_teaching_3d-llms_to_think_spatially_with_million-scale_cot_annotations/](https://en.papernotes.org/ICLR2026/vlm_reasoning/scot_teaching_3d-llms_to_think_spatially_with_million-scale_cot_annotations/)  
 
 ## TL;DR
 SCoT constructs a 1.1 million-scale 3D scene Chain-of-Thought dataset, categorizing tasks into three levels: perception, analysis, and planning. By constraining the reasoning chain with scene evidence markers (`<SI>`), it makes 3D-LLMs more interpretable and faithful in complex spatial analysis and planning, while also cautioning that CoT should not be overused for simple perception tasks.

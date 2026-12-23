@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7458ca6d109bf9c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/efficient_verified_machine_unlearning_for_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/efficient_verified_machine_unlearning_for_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Verified Machine Unlearning for Distillation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.22539](https://arxiv.org/abs/2503.22539)  
 **Code**: N/A  
 **Area**: Safety  
-**Keywords**: machine unlearning, knowledge distillation, SISA, data privacy, ensemble learning
+**Keywords**: machine unlearning, knowledge distillation, SISA, data privacy, ensemble learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/efficient_verified_machine_unlearning_for_distillation/](https://en.papernotes.org/NeurIPS2025/llm_safety/efficient_verified_machine_unlearning_for_distillation/)  
 
 ## TL;DR
 This paper proposes PURGE, a framework that extends verified unlearning under SISA to the knowledge distillation (KD) setting via teacher–student constituent mapping and an incremental multi-teacher distillation strategy. When a teacher-side unlearning request is issued, only a subset of student constituents requires retraining, achieving at least $N\times$ speedup.

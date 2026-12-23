@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 3b7225d995e82935
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/ficgen_frequency-inspired_contextual_disentanglement_for_layout-driven_degraded_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/ficgen_frequency-inspired_contextual_disentanglement_for_layout-driven_degraded_/) for clean math rendering, diagrams, and cross-venue search.
+
 # FICGen: Frequency-Inspired Contextual Disentanglement for Layout-driven Degraded Image Generation
 
 **Conference**: ICCV 2025
 **arXiv**: [2509.01107](https://arxiv.org/abs/2509.01107)  
 **Code**: None (not mentioned)  
 **Area**: Image Generation / Layout-to-Image / Degraded Scene Synthesis
-**Keywords**: Layout-to-Image, Degraded Image Generation, Frequency Disentanglement, Low-light, Remote Sensing, Underwater
+**Keywords**: Layout-to-Image, Degraded Image Generation, Frequency Disentanglement, Low-light, Remote Sensing, Underwater  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/ficgen_frequency-inspired_contextual_disentanglement_for_layout-driven_degraded_/](https://en.papernotes.org/ICCV2025/image_generation/ficgen_frequency-inspired_contextual_disentanglement_for_layout-driven_degraded_/)  
 
 ## TL;DR
 FICGen is proposed as the first method to address the "contextual illusion dilemma" in Layout-to-Image (L2I) generation for degraded scenes (low-light, underwater, remote sensing, adverse weather, etc.). It extracts high- and low-frequency prototypes of degraded scenes via a learnable dual-query mechanism, injects them into the latent diffusion space through visual-frequency enhanced attention, and achieves foreground-background disentanglement using instance consistency maps and spatial-frequency adaptive aggregation. FICGen comprehensively outperforms existing L2I methods across five degraded-scene datasets.

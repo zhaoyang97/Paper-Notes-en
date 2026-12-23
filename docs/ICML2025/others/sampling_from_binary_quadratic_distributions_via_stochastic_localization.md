@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b16dc29610415da7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/sampling_from_binary_quadratic_distributions_via_stochastic_localization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/sampling_from_binary_quadratic_distributions_via_stochastic_localization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sampling from Binary Quadratic Distributions via Stochastic Localization
 
 **Conference**: ICML2025  
 **arXiv**: [2505.19438](https://arxiv.org/abs/2505.19438)  
 **Code**: To be confirmed  
 **Area**: Others/Sampling  
-**Keywords**: Stochastic Localization, Binary Quadratic Distribution, Discrete MCMC, Poincaré Inequality, Combinatorial Optimization, Gibbs Sampling
+**Keywords**: Stochastic Localization, Binary Quadratic Distribution, Discrete MCMC, Poincaré Inequality, Combinatorial Optimization, Gibbs Sampling  
+**Web**: [https://en.papernotes.org/ICML2025/others/sampling_from_binary_quadratic_distributions_via_stochastic_localization/](https://en.papernotes.org/ICML2025/others/sampling_from_binary_quadratic_distributions_via_stochastic_localization/)  
 
 ## TL;DR
 

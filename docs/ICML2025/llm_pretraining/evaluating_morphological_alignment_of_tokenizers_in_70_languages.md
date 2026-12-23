@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f6d39eeac62027f4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_pretraining/evaluating_morphological_alignment_of_tokenizers_in_70_languages/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_pretraining/evaluating_morphological_alignment_of_tokenizers_in_70_languages/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluating Morphological Alignment of Tokenizers in 70 Languages
 
 **Conference**: ICML 2025  
 **arXiv**: [2507.06378](https://arxiv.org/abs/2507.06378)  
 **Code**: [GitHub](https://github.com/catherinearnett/morphscore)  
 **Area**: LLM Pre-training  
-**Keywords**: Tokenizer Evaluation, Morphological Alignment, Multilingual NLP, MorphScore, BPE, Language Model Performance
+**Keywords**: Tokenizer Evaluation, Morphological Alignment, Multilingual NLP, MorphScore, BPE, Language Model Performance  
+**Web**: [https://en.papernotes.org/ICML2025/llm_pretraining/evaluating_morphological_alignment_of_tokenizers_in_70_languages/](https://en.papernotes.org/ICML2025/llm_pretraining/evaluating_morphological_alignment_of_tokenizers_in_70_languages/)  
 
 ## TL;DR
 

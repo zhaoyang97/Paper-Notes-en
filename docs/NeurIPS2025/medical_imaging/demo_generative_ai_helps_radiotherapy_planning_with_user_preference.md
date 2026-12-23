@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 030df21a0787052a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/demo_generative_ai_helps_radiotherapy_planning_with_user_preference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/demo_generative_ai_helps_radiotherapy_planning_with_user_preference/) for clean math rendering, diagrams, and cross-venue search.
+
 # Demo: Generative AI helps Radiotherapy Planning with User Preference
 
 **Conference**: NeurIPS 2025 (GenAI for Health Workshop) Best Paper  
 **arXiv**: [2512.08996](https://arxiv.org/abs/2512.08996)  
 **Code**: [Demo Video](https://huggingface.co/Jungle15/DoseProposerDemo)  
 **Area**: Medical Imaging  
-**Keywords**: radiotherapy planning, dose prediction, user preference interaction, VQ-VAE, generative AI
+**Keywords**: radiotherapy planning, dose prediction, user preference interaction, VQ-VAE, generative AI  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/demo_generative_ai_helps_radiotherapy_planning_with_user_preference/](https://en.papernotes.org/NeurIPS2025/medical_imaging/demo_generative_ai_helps_radiotherapy_planning_with_user_preference/)  
 
 ## TL;DR
 This paper proposes the Flexible Dose Proposer (FDP), a two-stage training framework (VQ-VAE pretraining + multi-condition encoding) that enables slider-based interactive 3D dose distribution prediction incorporating user preferences. The system is integrated into the Eclipse clinical treatment planning system and outperforms Varian RapidPlan in head-and-neck cancer radiotherapy scenarios.

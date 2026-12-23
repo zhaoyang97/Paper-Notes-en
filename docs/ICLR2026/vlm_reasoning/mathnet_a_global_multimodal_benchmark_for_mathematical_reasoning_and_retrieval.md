@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 70a9e53b36e94c34
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/mathnet_a_global_multimodal_benchmark_for_mathematical_reasoning_and_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/mathnet_a_global_multimodal_benchmark_for_mathematical_reasoning_and_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # MathNet: A Global Multimodal Benchmark for Mathematical Reasoning and Retrieval
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 70a9e53b36e94c34
 **Code**: [mathnet.mit.edu](https://mathnet.mit.edu)  
 **Area**: Multimodal Mathematical Reasoning / Mathematical Retrieval / Evaluation Benchmark  
 **Keywords**: Olympiad Math, Multilingual, Math-Aware Retrieval, RAG, Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/mathnet_a_global_multimodal_benchmark_for_mathematical_reasoning_and_retrieval/](https://en.papernotes.org/ICLR2026/vlm_reasoning/mathnet_a_global_multimodal_benchmark_for_mathematical_reasoning_and_retrieval/)  
 
 ## TL;DR
 MathNet constructs the largest Olympiad-level math problem database to date (30K+ problems, 47 countries, 17 languages, spanning 40 years of official exams). It introduces "math-aware retrieval" as an independent task and provides benchmarks for problem-solving, retrieval, and retrieval-augmented generation (RAG), revealing that frontier models remain severely limited in geometry, discrete mathematics, and identifying mathematical equivalence.

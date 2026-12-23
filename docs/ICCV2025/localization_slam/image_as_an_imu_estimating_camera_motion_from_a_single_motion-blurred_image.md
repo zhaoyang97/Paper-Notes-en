@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 66f6c8e9c687ab01
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/localization_slam/image_as_an_imu_estimating_camera_motion_from_a_single_motion-blurred_image/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/localization_slam/image_as_an_imu_estimating_camera_motion_from_a_single_motion-blurred_image/) for clean math rendering, diagrams, and cross-venue search.
+
 # Image as an IMU: Estimating Camera Motion from a Single Motion-Blurred Image
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.17358](https://arxiv.org/abs/2503.17358)  
 **Code**: None  
 **Area**: Geometric Matching & Localization  
-**Keywords**: motion blur, camera motion estimation, 6DoF velocity estimation, single-image motion estimation, IMU alternative
+**Keywords**: motion blur, camera motion estimation, 6DoF velocity estimation, single-image motion estimation, IMU alternative  
+**Web**: [https://en.papernotes.org/ICCV2025/localization_slam/image_as_an_imu_estimating_camera_motion_from_a_single_motion-blurred_image/](https://en.papernotes.org/ICCV2025/localization_slam/image_as_an_imu_estimating_camera_motion_from_a_single_motion-blurred_image/)  
 
 ## TL;DR
 

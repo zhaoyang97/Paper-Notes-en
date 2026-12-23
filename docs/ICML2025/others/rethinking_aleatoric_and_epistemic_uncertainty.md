@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: b5bfc524037ac8a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/rethinking_aleatoric_and_epistemic_uncertainty/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/rethinking_aleatoric_and_epistemic_uncertainty/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Aleatoric and Epistemic Uncertainty
 
 **Conference**: ICML 2025  
 **arXiv**: [2412.20892](https://arxiv.org/abs/2412.20892)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: aleatoric uncertainty, epistemic uncertainty, decision theory, BALD, uncertainty decomposition
+**Keywords**: aleatoric uncertainty, epistemic uncertainty, decision theory, BALD, uncertainty decomposition  
+**Web**: [https://en.papernotes.org/ICML2025/others/rethinking_aleatoric_and_epistemic_uncertainty/](https://en.papernotes.org/ICML2025/others/rethinking_aleatoric_and_epistemic_uncertainty/)  
 
 ## TL;DR
 

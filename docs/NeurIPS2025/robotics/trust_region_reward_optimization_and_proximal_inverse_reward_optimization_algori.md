@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a09a621d697e5628
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/trust_region_reward_optimization_and_proximal_inverse_reward_optimization_algori/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/trust_region_reward_optimization_and_proximal_inverse_reward_optimization_algori/) for clean math rendering, diagrams, and cross-venue search.
+
 # Trust Region Reward Optimization and Proximal Inverse Reward Optimization Algorithm
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.23135](https://arxiv.org/abs/2509.23135)  
 **Code**: [Available](https://github.com/PolynomialTime/PIRO)  
 **Area**: Reinforcement Learning
-**Keywords**: Inverse Reinforcement Learning, Trust Region, Reward Learning, Non-Adversarial IRL, Monotonic Improvement
+**Keywords**: Inverse Reinforcement Learning, Trust Region, Reward Learning, Non-Adversarial IRL, Monotonic Improvement  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/trust_region_reward_optimization_and_proximal_inverse_reward_optimization_algori/](https://en.papernotes.org/NeurIPS2025/robotics/trust_region_reward_optimization_and_proximal_inverse_reward_optimization_algori/)  
 
 ## TL;DR
 

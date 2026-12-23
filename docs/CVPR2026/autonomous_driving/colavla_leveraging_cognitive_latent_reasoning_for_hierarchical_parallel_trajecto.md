@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0fb77bb5f28dac87
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/colavla_leveraging_cognitive_latent_reasoning_for_hierarchical_parallel_trajecto/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/colavla_leveraging_cognitive_latent_reasoning_for_hierarchical_parallel_trajecto/) for clean math rendering, diagrams, and cross-venue search.
+
 # ColaVLA: Leveraging Cognitive Latent Reasoning for Hierarchical Parallel Trajectory Planning in Autonomous Driving
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.22939](https://arxiv.org/abs/2512.22939)  
 **Code**: [Yes](https://github.com/pqh22/ColaVLA)  
 **Area**: Autonomous Driving  
-**Keywords**: End-to-end Autonomous Driving, VLM Reasoning, Latent Space Reasoning, Multi-scale Trajectory Planning, Vision-Language-Action
+**Keywords**: End-to-end Autonomous Driving, VLM Reasoning, Latent Space Reasoning, Multi-scale Trajectory Planning, Vision-Language-Action  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/colavla_leveraging_cognitive_latent_reasoning_for_hierarchical_parallel_trajecto/](https://en.papernotes.org/CVPR2026/autonomous_driving/colavla_leveraging_cognitive_latent_reasoning_for_hierarchical_parallel_trajecto/)  
 
 ## TL;DR
 

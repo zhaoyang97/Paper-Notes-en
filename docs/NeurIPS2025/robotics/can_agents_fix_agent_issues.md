@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ed1c44ffdab92d7e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/can_agents_fix_agent_issues/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/can_agents_fix_agent_issues/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can Agents Fix Agent Issues?
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.20749](https://arxiv.org/abs/2505.20749)  
 **Code**: [https://github.com/alfin06/AgentIssue-Bench](https://github.com/alfin06/AgentIssue-Bench)  
 **Area**: Robotics
-**Keywords**: Agent system maintenance, automated issue resolution, software engineering agents, bug taxonomy, benchmark
+**Keywords**: Agent system maintenance, automated issue resolution, software engineering agents, bug taxonomy, benchmark  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/can_agents_fix_agent_issues/](https://en.papernotes.org/NeurIPS2025/robotics/can_agents_fix_agent_issues/)  
 
 ## TL;DR
 

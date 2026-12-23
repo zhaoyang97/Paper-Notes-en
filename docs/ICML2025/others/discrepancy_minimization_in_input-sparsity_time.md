@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: c581f19f400dddd6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/discrepancy_minimization_in_input-sparsity_time/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/discrepancy_minimization_in_input-sparsity_time/) for clean math rendering, diagrams, and cross-venue search.
+
 # Discrepancy Minimization in Input-Sparsity Time
 
 **Conference**: ICML2025  
 **arXiv**: [2210.12468](https://arxiv.org/abs/2210.12468)  
 **Code**: None (purely theoretical work)  
 **Area**: Other/Theory (Combinatorial Optimization, Randomized Linear Algebra)  
-**Keywords**: discrepancy minimization, input-sparsity time, leverage score sampling, sketching, Edge-Walk, partial coloring, fast matrix multiplication
+**Keywords**: discrepancy minimization, input-sparsity time, leverage score sampling, sketching, Edge-Walk, partial coloring, fast matrix multiplication  
+**Web**: [https://en.papernotes.org/ICML2025/others/discrepancy_minimization_in_input-sparsity_time/](https://en.papernotes.org/ICML2025/others/discrepancy_minimization_in_input-sparsity_time/)  
 
 ## TL;DR
 

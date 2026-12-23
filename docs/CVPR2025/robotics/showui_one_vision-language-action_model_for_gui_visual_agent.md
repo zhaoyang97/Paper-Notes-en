@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2b5a7e0d7b0831b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/robotics/showui_one_vision-language-action_model_for_gui_visual_agent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/robotics/showui_one_vision-language-action_model_for_gui_visual_agent/) for clean math rendering, diagrams, and cross-venue search.
+
 # ShowUI: One Vision-Language-Action Model for GUI Visual Agent
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.17465](https://arxiv.org/abs/2411.17465)  
 **Code**: [https://github.com/showlab/ShowUI](https://github.com/showlab/ShowUI) (Open Source)  
 **Area**: Robotics  
-**Keywords**: GUI Visual Agent, Visual Token Selection, Interleaved VLA Streaming, UI Connected Graph, Lightweight Model
+**Keywords**: GUI Visual Agent, Visual Token Selection, Interleaved VLA Streaming, UI Connected Graph, Lightweight Model  
+**Web**: [https://en.papernotes.org/CVPR2025/robotics/showui_one_vision-language-action_model_for_gui_visual_agent/](https://en.papernotes.org/CVPR2025/robotics/showui_one_vision-language-action_model_for_gui_visual_agent/)  
 
 ## TL;DR
 Based on Qwen2-VL-2B, ShowUI reduces redundant tokens by 33% and achieves a 1.4x speedup through UI-connected-graph-guided visual token selection. Combined with interleaved vision-language-action streaming and a curated 256K training dataset, it achieves state-of-the-art (SOTA) zero-shot accuracy of 75.1% on ScreenSpot with only 2B parameters.

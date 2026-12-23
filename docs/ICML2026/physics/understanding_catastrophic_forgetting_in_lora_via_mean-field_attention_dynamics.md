@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 950401af6680505f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/physics/understanding_catastrophic_forgetting_in_lora_via_mean-field_attention_dynamics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/physics/understanding_catastrophic_forgetting_in_lora_via_mean-field_attention_dynamics/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding Catastrophic Forgetting In LoRA via Mean-Field Attention Dynamics
 
 **Conference**: ICML 2026  
 **arXiv**: [2402.15415](https://arxiv.org/abs/2402.15415)  
 **Code**: None  
 **Area**: Scientific Computing / LoRA Theory / Mean-Field Transformer  
-**Keywords**: LoRA, Catastrophic Forgetting, Mean-Field Attention, Phase Transition, Spectral Stability
+**Keywords**: LoRA, Catastrophic Forgetting, Mean-Field Attention, Phase Transition, Spectral Stability  
+**Web**: [https://en.papernotes.org/ICML2026/physics/understanding_catastrophic_forgetting_in_lora_via_mean-field_attention_dynamics/](https://en.papernotes.org/ICML2026/physics/understanding_catastrophic_forgetting_in_lora_via_mean-field_attention_dynamics/)  
 
 ## TL;DR
 The authors formulate the Transformer self-attention as a mean-field particle system of interacting tokens and treat LoRA as a low-rank perturbation. They prove that forgetting is associated with two phase transition curves—"perturbation magnitude" and "network depth"—and provide a long-term stability condition controlled by the eigenvalue gap of $V$.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 38bb535d975db407
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/deploying_models_to_non-participating_clients_in_federated_learning_without_fine/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/deploying_models_to_non-participating_clients_in_federated_learning_without_fine/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deploying Models to Non-participating Clients in Federated Learning without Fine-tuning: A Hypernetwork-based Approach
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=9XkmuBR0r1](https://openreview.net/forum?id=9XkmuBR0r1)  
 **Code**: https://github.com/Soptq/hyperfedzero-public  
 **Area**: Federated Learning / Distributional Generalization  
-**Keywords**: Federated Learning, Hypernetwork, Zero-shot Personalization, Intra-domain Distribution Shift, Non-participating Clients
+**Keywords**: Federated Learning, Hypernetwork, Zero-shot Personalization, Intra-domain Distribution Shift, Non-participating Clients  
+**Web**: [https://en.papernotes.org/ICLR2026/others/deploying_models_to_non-participating_clients_in_federated_learning_without_fine/](https://en.papernotes.org/ICLR2026/others/deploying_models_to_non-participating_clients_in_federated_learning_without_fine/)  
 
 ## TL;DR
 HyperFedZero utilizes a hypernetwork conditioned on "distribution embeddings" to **dynamically generate classifier parameters** for new, non-participating clients with intra-domain distribution shifts. It achieves localized personalization with zero fine-tuning and minimal overhead, consistently outperforming existing methods across 7 datasets and 5 models.

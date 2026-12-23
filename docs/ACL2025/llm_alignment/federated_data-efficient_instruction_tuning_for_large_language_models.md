@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 3b5397e918c9f45e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/federated_data-efficient_instruction_tuning_for_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/federated_data-efficient_instruction_tuning_for_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Federated Data-Efficient Instruction Tuning for Large Language Models
 
 **Conference**: ACL 2025 (Findings)  
 **arXiv**: [2410.10926](https://arxiv.org/abs/2410.10926)  
 **Code**: [GitHub](https://github.com/zhenqincn/FedHDS)  
 **Area**: LLM Alignment  
-**Keywords**: Federated Learning, Data-Efficient, Instruction Tuning, Inter-layer Feature Fusion, Hierarchical Data Selection, Coreset, HDBSCAN
+**Keywords**: Federated Learning, Data-Efficient, Instruction Tuning, Inter-layer Feature Fusion, Hierarchical Data Selection, Coreset, HDBSCAN  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/federated_data-efficient_instruction_tuning_for_large_language_models/](https://en.papernotes.org/ACL2025/llm_alignment/federated_data-efficient_instruction_tuning_for_large_language_models/)  
 
 ## TL;DR
 

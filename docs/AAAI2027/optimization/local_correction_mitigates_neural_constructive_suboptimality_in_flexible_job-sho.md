@@ -11,12 +11,17 @@ tags:
   - Process supervision
 content_hash: 460c7fdd924c0c13
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/optimization/local_correction_mitigates_neural_constructive_suboptimality_in_flexible_job-sho/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/optimization/local_correction_mitigates_neural_constructive_suboptimality_in_flexible_job-sho/) for clean math rendering, diagrams, and cross-venue search.
+
 # Local Correction Mitigates Neural Constructive Suboptimality in Flexible Job-Shop Scheduling
 
 **Conference**: AAAI 2027 (acceptance reported by the authors only)  
 **arXiv**: [2612.11039](https://arxiv.org/abs/2612.11039)  
 **Area**: Optimization  
 **Keywords**: flexible job-shop scheduling, combinatorial optimization, local correction, process supervision, potential function  
+**Web**: [https://en.papernotes.org/AAAI2027/optimization/local_correction_mitigates_neural_constructive_suboptimality_in_flexible_job-sho/](https://en.papernotes.org/AAAI2027/optimization/local_correction_mitigates_neural_constructive_suboptimality_in_flexible_job-sho/)  
 
 ## TL;DR
 

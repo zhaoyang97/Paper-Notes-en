@@ -15,13 +15,17 @@ content_hash: 2532a5d79df21b16
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/learning_theory/beyond_point_predictions_distribution-informed_prediction-powered_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/learning_theory/beyond_point_predictions_distribution-informed_prediction-powered_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Point Predictions: Distribution-Informed Prediction-Powered Inference
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.32006](https://arxiv.org/abs/2609.32006)  
 **OpenReview**: [https://openreview.net/forum?id=vRGJ2l85DH](https://openreview.net/forum?id=vRGJ2l85DH)  
 **Area**: Learning Theory  
-**Keywords**: prediction-powered inference, predictive distributions, estimating equations, matrix calibration, cross-fitting
+**Keywords**: prediction-powered inference, predictive distributions, estimating equations, matrix calibration, cross-fitting  
+**Web**: [https://en.papernotes.org/ICLR2027/learning_theory/beyond_point_predictions_distribution-informed_prediction-powered_inference/](https://en.papernotes.org/ICLR2027/learning_theory/beyond_point_predictions_distribution-informed_prediction-powered_inference/)  
 
 ## TL;DR
 This paper introduces Distribution-Informed Prediction-Powered Inference (DiPPI), a general estimating-equation framework that leverages full predictive distributions rather than scalar point predictions via finite-dimensional distributional features, three-fold cross-fitting, and matrix calibration, tightening confidence intervals while guaranteeing asymptotic validity and no efficiency loss over labeled-only inference.

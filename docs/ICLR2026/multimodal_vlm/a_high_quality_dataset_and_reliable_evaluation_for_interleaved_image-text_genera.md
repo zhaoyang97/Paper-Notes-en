@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a120471108428b36
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/a_high_quality_dataset_and_reliable_evaluation_for_interleaved_image-text_genera/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/a_high_quality_dataset_and_reliable_evaluation_for_interleaved_image-text_genera/) for clean math rendering, diagrams, and cross-venue search.
+
 # A High Quality Dataset and Reliable Evaluation for Interleaved Image-Text Generation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qBORZkk28r](https://openreview.net/forum?id=qBORZkk28r)  
 **Code**: TBD  
 **Area**: Multimodal VLM / Interleaved Image-Text Generation / Datasets and Evaluation  
-**Keywords**: Interleaved image-text generation, InterSyn, SEIR, SynJudge, Image-text synergy
+**Keywords**: Interleaved image-text generation, InterSyn, SEIR, SynJudge, Image-text synergy  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/a_high_quality_dataset_and_reliable_evaluation_for_interleaved_image-text_genera/](https://en.papernotes.org/ICLR2026/multimodal_vlm/a_high_quality_dataset_and_reliable_evaluation_for_interleaved_image-text_genera/)  
 
 ## TL;DR
 Addressing the pain points of scarce training data and unreliable evaluation for interleaved image-text generation in unified Large Multimodal Models (LMMs), this paper introduces InterSyn, a large-scale dataset with 1.8 million samples and 3,500 topics featuring automated quality control (SEIR iterative refinement). It also presents SynJudge, an evaluation model providing four-dimensional interpretable scores highly aligned with human judgment (95.4% A@1). Experiments show that fine-tuning with InterSyn significantly improves interleaved generation capabilities with only 25K–50K samples.

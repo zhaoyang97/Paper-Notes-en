@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 58f87597ce21b79b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/synworld_agentic_action_knowledge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/synworld_agentic_action_knowledge/) for clean math rendering, diagrams, and cross-venue search.
+
 # SynWorld: Virtual Scenario Synthesis for Agentic Action Knowledge Refinement
 
 **Conference**: ACL 2025  
 **arXiv**: [2504.03561](https://arxiv.org/abs/2504.03561)  
 **Code**: [https://github.com/zjunlp/SynWorld](https://github.com/zjunlp/SynWorld)  
 **Area**: LLM Agent / Tool Learning  
-**Keywords**: action knowledge, MCTS, scenario synthesis, tool learning, agent exploration
+**Keywords**: action knowledge, MCTS, scenario synthesis, tool learning, agent exploration  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/synworld_agentic_action_knowledge/](https://en.papernotes.org/ACL2025/llm_agent/synworld_agentic_action_knowledge/)  
 
 ## TL;DR
 SynWorld proposes enabling agents to explore and refine action knowledge (tool descriptions and workflows) through Monte Carlo Tree Search (MCTS) in synthesized virtual scenarios. This allows agents to autonomously adapt to tool usage in new environments, achieving approximately a 9% improvement over the ReAct baseline on ToolBench.

@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: b772c9f014c84e3b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/3d_understanding/real-time_3d_object_detection_with_inference-aligned_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/3d_understanding/real-time_3d_object_detection_with_inference-aligned_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Real-Time 3D Object Detection with Inference-Aligned Learning
 
 **Conference**: AAAI2026  
 **arXiv**: [2511.16140](https://arxiv.org/abs/2511.16140)  
 **Code**: [GitHub](https://github.com/zhaocy-ai/sr3d)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Object Detection, Point Cloud, indoor scene, Optimal Transport, label assignment, self-distillation, real-time
+**Keywords**: 3D Object Detection, Point Cloud, indoor scene, Optimal Transport, label assignment, self-distillation, real-time  
+**Web**: [https://en.papernotes.org/AAAI2026/3d_understanding/real-time_3d_object_detection_with_inference-aligned_learning/](https://en.papernotes.org/AAAI2026/3d_understanding/real-time_3d_object_detection_with_inference-aligned_learning/)  
 
 ## TL;DR
 

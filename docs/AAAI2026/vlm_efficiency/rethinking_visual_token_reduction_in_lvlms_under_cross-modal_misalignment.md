@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 794443112c82ae02
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/vlm_efficiency/rethinking_visual_token_reduction_in_lvlms_under_cross-modal_misalignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/vlm_efficiency/rethinking_visual_token_reduction_in_lvlms_under_cross-modal_misalignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Visual Token Reduction in LVLMs under Cross-Modal Misalignment
 
 - **Conference**: AAAI 2026
@@ -16,6 +19,7 @@ content_hash: 794443112c82ae02
 - **Code**: [https://github.com/Ruixxxx/VisionDrop](https://github.com/Ruixxxx/VisionDrop)
 - **Area**: Multimodal VLM
 - **Keywords**: visual token compression, cross-modal alignment misalignment, training-free pruning, attention scoring, large vision-language models
+- **Web**: [https://en.papernotes.org/AAAI2026/vlm_efficiency/rethinking_visual_token_reduction_in_lvlms_under_cross-modal_misalignment/](https://en.papernotes.org/AAAI2026/vlm_efficiency/rethinking_visual_token_reduction_in_lvlms_under_cross-modal_misalignment/)
 
 ## TL;DR
 

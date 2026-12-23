@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d677ac0eb001acd7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/dreamomni_unified_image_generation_and_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/dreamomni_unified_image_generation_and_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # DreamOmni: Unified Image Generation and Editing
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.17098](https://arxiv.org/abs/2412.17098)  
 **Code**: [https://zj-binxia.github.io/DreamOmni-ProjectPage/](https://zj-binxia.github.io/DreamOmni-ProjectPage/)  
 **Area**: Image Generation  
-**Keywords**: Unified Generation and Editing, DiT Architecture, Synthetic Data, VLM Encoder, Multi-Task Model
+**Keywords**: Unified Generation and Editing, DiT Architecture, Synthetic Data, VLM Encoder, Multi-Task Model  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/dreamomni_unified_image_generation_and_editing/](https://en.papernotes.org/CVPR2025/image_generation/dreamomni_unified_image_generation_and_editing/)  
 
 ## TL;DR
 This work builds a unified 2.5B DiT model for text-to-image (T2I) generation and various editing tasks (instruction-based editing, inpainting, drag editing, and reference-based generation). It replaces the text encoder with Qwen2-VL to achieve unified vision-language prompt understanding and constructs a synthetic sticker data pipeline to efficiently create editing training data, achieving SOTA results in both generation and editing.

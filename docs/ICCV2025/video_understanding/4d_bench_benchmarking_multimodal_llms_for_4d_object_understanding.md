@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 998dc6653a381464
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_understanding/4d_bench_benchmarking_multimodal_llms_for_4d_object_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_understanding/4d_bench_benchmarking_multimodal_llms_for_4d_object_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # 4D-Bench: Benchmarking Multi-modal Large Language Models for 4D Object Understanding
 
 **Conference**: ICCV 2025
 **Code**: [https://4dbench.github.io/](https://4dbench.github.io/)  
 **Area**: Video Understanding
-**Keywords**: 4D understanding, MLLM evaluation, spatiotemporal reasoning, benchmark, video question answering
+**Keywords**: 4D understanding, MLLM evaluation, spatiotemporal reasoning, benchmark, video question answering  
+**Web**: [https://en.papernotes.org/ICCV2025/video_understanding/4d_bench_benchmarking_multimodal_llms_for_4d_object_understanding/](https://en.papernotes.org/ICCV2025/video_understanding/4d_bench_benchmarking_multimodal_llms_for_4d_object_understanding/)  
 
 ## TL;DR
 

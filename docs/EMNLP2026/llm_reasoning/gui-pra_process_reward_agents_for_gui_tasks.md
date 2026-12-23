@@ -10,6 +10,9 @@ date: 2026-11-10
 content_hash: 8dc855a78ee81fc1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/gui-pra_process_reward_agents_for_gui_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/gui-pra_process_reward_agents_for_gui_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # GUI-PRA: Process Reward Agents for GUI Tasks
 
 **Conference**: EMNLP 2026  
@@ -17,6 +20,7 @@ content_hash: 8dc855a78ee81fc1
 **Code**: [https://github.com/YuanDaoze/GUI-PRA/](https://github.com/YuanDaoze/GUI-PRA/)  
 **Area**: Reasoning  
 **Keywords**: GUI Agent, Process Reward Model, Experience Injection, Autoregressive Active Perception, Step-Level Verification  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/gui-pra_process_reward_agents_for_gui_tasks/](https://en.papernotes.org/EMNLP2026/llm_reasoning/gui-pra_process_reward_agents_for_gui_tasks/)  
 
 ## TL;DR
 GUI-PRA reformulates GUI process-level reward modeling from passive single-pass scoring into an active investigation agent, decoupling "what to verify" via experience-injected criterion synthesis from "how to verify" via criterion-guided autoregressive visual tool invocation, substantially boosting online execution success rates on AndroidWorld and Mobile-MiniWoB++.

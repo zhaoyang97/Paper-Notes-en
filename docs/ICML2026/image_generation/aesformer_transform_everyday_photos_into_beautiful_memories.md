@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 675611f2917a9156
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/aesformer_transform_everyday_photos_into_beautiful_memories/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/aesformer_transform_everyday_photos_into_beautiful_memories/) for clean math rendering, diagrams, and cross-venue search.
+
 # AesFormer: Transform Everyday Photos into Beautiful Memories
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 675611f2917a9156
 **Code**: https://github.com/PKU-ICST-MIPL/AesFormer_ICML2026  
 **Area**: Image Generation / Image Editing  
 **Keywords**: Aesthetic Photo Reconstruction, Image Editing, Structural Reconstruction, GRPO-A, AesRecon  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/aesformer_transform_everyday_photos_into_beautiful_memories/](https://en.papernotes.org/ICML2026/image_generation/aesformer_transform_everyday_photos_into_beautiful_memories/)  
 
 ## TL;DR
 AesFormer defines aesthetic photo enhancement as Aesthetic Photo Reconstruction (APR). It introduces a two-stage framework that first generates a photography action plan and then executes structural editing, transforming errors in composition, perspective, and pose into executable edits. It significantly outperforms open-source editors on AesRecon and approaches the performance of Nano Banana Pro.

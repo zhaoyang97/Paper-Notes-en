@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ec1cad456f78afbd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/reinforcement_learning/maporl_multi-agent_post-co-training_for_collaborative_large_language_models_with/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/reinforcement_learning/maporl_multi-agent_post-co-training_for_collaborative_large_language_models_with/) for clean math rendering, diagrams, and cross-venue search.
+
 # MAPoRL: Multi-Agent Post-Co-Training for Collaborative Large Language Models with Reinforcement Learning
 
 **Conference**: ACL 2025  
@@ -23,7 +26,8 @@ content_hash: ec1cad456f78afbd
 **Authors**: Chanwoo Park, Seungju Han, Xingzhi Guo, Asuman Ozdaglar, Kaiqing Zhang, Joo-Kyung Kim  
 **Institutions**: MIT, Stanford, Amazon, UMD  
 **Area**: Reinforcement Learning / Multi-Agent Collaboration  
-**Keywords**: Multi-Agent RL, LLM Collaboration, Post-Training, Multi-Turn Debate, Collaborative Reward Shaping
+**Keywords**: Multi-Agent RL, LLM Collaboration, Post-Training, Multi-Turn Debate, Collaborative Reward Shaping  
+**Web**: [https://en.papernotes.org/ACL2025/reinforcement_learning/maporl_multi-agent_post-co-training_for_collaborative_large_language_models_with/](https://en.papernotes.org/ACL2025/reinforcement_learning/maporl_multi-agent_post-co-training_for_collaborative_large_language_models_with/)  
 
 ## TL;DR
 

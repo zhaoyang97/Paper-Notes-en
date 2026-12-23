@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9ef3eb0531403849
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/unlocking_the_power_of_multi-agent_llm_for_reasoning_from_lazy_agents_to_deliber/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/unlocking_the_power_of_multi-agent_llm_for_reasoning_from_lazy_agents_to_deliber/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unlocking the Power of Multi-Agent LLM for Reasoning: From Lazy Agents to Deliberation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5J6u03ObRZ](https://openreview.net/forum?id=5J6u03ObRZ)  
 **Code**: None  
 **Area**: LLM Agent  
-**Keywords**: Multi-agent reasoning, lazy agents, multi-turn GRPO, causal influence, verifiable reward
+**Keywords**: Multi-agent reasoning, lazy agents, multi-turn GRPO, causal influence, verifiable reward  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/unlocking_the_power_of_multi-agent_llm_for_reasoning_from_lazy_agents_to_deliber/](https://en.papernotes.org/ICLR2026/llm_agent/unlocking_the_power_of_multi-agent_llm_for_reasoning_from_lazy_agents_to_deliber/)  
 
 ## TL;DR
 This paper identifies the "lazy agent" phenomenon in multi-agent LLM reasoning frameworks (ReMA)—where one agent performs nearly all reasoning while the other merely repeats. It theoretically identifies the root cause as the $1/T$ normalization term in the multi-turn GRPO loss, which biases towards fewer turns. The authors propose Dr. MAMR: removing this normalization + Shapley-style causal influence measurement + verifiable rewards for `<restart>`, elevating multi-agent systems from underperforming single-agent GRPO to comprehensive superiority (7B average 51.97→58.43).

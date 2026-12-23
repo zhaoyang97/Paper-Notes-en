@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: 19156d031292e13c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/optimality_in_decentralized_optimization_under_bandwidth_constraints/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/optimality_in_decentralized_optimization_under_bandwidth_constraints/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optimality in Decentralized Optimization under Bandwidth Constraints
 
 **Conference**: ICLR 2027  
 **arXiv**: [2603.20735](https://arxiv.org/abs/2603.20735)  
 **OpenReview**: [https://openreview.net/forum?id=BiaD9zBnSY](https://openreview.net/forum?id=BiaD9zBnSY)  
 **Area**: Optimization & Theory  
-**Keywords**: Decentralized Optimization, Bandwidth-Constrained Communication, Optimal Time Complexity, Gomory-Hu Trees, Steiner Tree Packing
+**Keywords**: Decentralized Optimization, Bandwidth-Constrained Communication, Optimal Time Complexity, Gomory-Hu Trees, Steiner Tree Packing  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/optimality_in_decentralized_optimization_under_bandwidth_constraints/](https://en.papernotes.org/ICLR2027/optimization/optimality_in_decentralized_optimization_under_bandwidth_constraints/)  
 
 ## TL;DR
 Under a realistic graph-bandwidth communication model for decentralized nonconvex stochastic optimization, this paper introduces Grace SGD (homogeneous) and Leon SGD (heterogeneous) using Gomory-Hu trees and Steiner Tree Packing, proving matching minimax time-complexity lower bounds up to logarithmic factors.

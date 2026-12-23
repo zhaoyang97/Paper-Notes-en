@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f46430e08fc6106d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/longstream_long-sequence_streaming_autoregressive_visual_geometry/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/longstream_long-sequence_streaming_autoregressive_visual_geometry/) for clean math rendering, diagrams, and cross-venue search.
+
 # LongStream: Long-Sequence Streaming Autoregressive Visual Geometry
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.13172](https://arxiv.org/abs/2602.13172)  
 **Code**: [Project Page](https://3dagentworld.github.io/longstream/)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Streaming 3D Reconstruction, Autoregressive Models, Pose Estimation, KV Cache, Long Sequence
+**Keywords**: Streaming 3D Reconstruction, Autoregressive Models, Pose Estimation, KV Cache, Long Sequence  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/longstream_long-sequence_streaming_autoregressive_visual_geometry/](https://en.papernotes.org/CVPR2026/localization_slam/longstream_long-sequence_streaming_autoregressive_visual_geometry/)  
 
 ## TL;DR
 

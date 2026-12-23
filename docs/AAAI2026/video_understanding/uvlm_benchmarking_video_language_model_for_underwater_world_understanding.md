@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: b233a95c9a96780f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/video_understanding/uvlm_benchmarking_video_language_model_for_underwater_world_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/video_understanding/uvlm_benchmarking_video_language_model_for_underwater_world_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # UVLM: Benchmarking Video Language Model for Underwater World Understanding
 
 **Conference**: AAAI 2026
 **arXiv**: [2507.02373](https://arxiv.org/abs/2507.02373)  
 **Code**: [GitHub](https://github.com/Cecilia-xue/UVLM-Benchmark)  
 **Area**: Video-Language Understanding / Underwater Vision
-**Keywords**: underwater video, VidLM, benchmark, marine biology, fine-grained recognition, human-AI annotation
+**Keywords**: underwater video, VidLM, benchmark, marine biology, fine-grained recognition, human-AI annotation  
+**Web**: [https://en.papernotes.org/AAAI2026/video_understanding/uvlm_benchmarking_video_language_model_for_underwater_world_understanding/](https://en.papernotes.org/AAAI2026/video_understanding/uvlm_benchmarking_video_language_model_for_underwater_world_understanding/)  
 
 ## TL;DR
 

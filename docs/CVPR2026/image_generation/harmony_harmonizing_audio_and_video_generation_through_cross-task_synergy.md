@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2020b7e7fb9dc565
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/harmony_harmonizing_audio_and_video_generation_through_cross-task_synergy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/harmony_harmonizing_audio_and_video_generation_through_cross-task_synergy/) for clean math rendering, diagrams, and cross-venue search.
+
 # Harmony: Harmonizing Audio and Video Generation through Cross-Task Synergy
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 2020b7e7fb9dc565
 **Code**: [Project Page](https://sjtuplayer.github.io/projects/Harmony) (Code not yet open-sourced)  
 **Area**: Diffusion Models / Video Generation / Joint Audio-Video Generation  
 **Keywords**: Joint audio-video generation, cross-task synergy, audio-visual synchronization, decoupled attention, Classifier-Free Guidance  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/harmony_harmonizing_audio_and_video_generation_through_cross-task_synergy/](https://en.papernotes.org/CVPR2026/image_generation/harmony_harmonizing_audio_and_video_generation_through_cross-task_synergy/)  
 
 ## TL;DR
 Harmony co-trains the joint generation task with two unidirectional auxiliary tasks using **clean signals** (audio-driven video and video-driven audio). By incorporating a decoupled interaction module that separates coarse style from fine-grained temporal alignment, alongside SyncCFG—which utilizes "silence/stillness" as negative anchors to amplify synchronization signals—Harmony achieves the first stable open-source breakthrough in precise lip-sync and motion-sound correspondence, outperforming Ovi and UniVerse-1.

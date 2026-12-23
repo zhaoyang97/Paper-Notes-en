@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4350bbe0c01100ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/mitigating_objectness_bias_and_region-to-text_misalignment_for_open-vocabulary_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/mitigating_objectness_bias_and_region-to-text_misalignment_for_open-vocabulary_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mitigating Objectness Bias and Region-to-Text Misalignment for Open-Vocabulary Panoptic Segmentation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kormushev_Mitigating_Objectness_Bias_and_Region-to-Text_Misalignment_for_Open-Vocabulary_Panoptic_Segmentation_CVPR_2026_paper.html)  
 **Code**: Available (The paper claims it is open-sourced; repository address not provided in original text, ⚠️ refer to original paper)  
 **Area**: Open-Vocabulary Panoptic Segmentation / Vision-Language Models  
-**Keywords**: Open-vocabulary panoptic segmentation, objectness bias, CLIP, mask-to-text alignment, FC-CLIP
+**Keywords**: Open-vocabulary panoptic segmentation, objectness bias, CLIP, mask-to-text alignment, FC-CLIP  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/mitigating_objectness_bias_and_region-to-text_misalignment_for_open-vocabulary_p/](https://en.papernotes.org/CVPR2026/segmentation/mitigating_objectness_bias_and_region-to-text_misalignment_for_open-vocabulary_p/)  
 
 ## TL;DR
 OVRCOAT addresses the issues in open-vocabulary panoptic segmentation where "unseen objects are discarded as background" and "CLIP regional features misalign with categories." It introduces a lightweight "CLIP-conditioned objectness adjustment via COAT" and "mask-level image-text alignment fine-tuning (OVR)." This approach pushes Panoptic Quality (PQ) to a new SOTA on ADE20K (relative +5.5%) while being more memory-efficient than previous full fine-tuning schemes.

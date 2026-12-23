@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6e0f4a83e52c9305
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/distribution_alignment_for_one-shot_federated_learning_via_optimal_transport/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/distribution_alignment_for_one-shot_federated_learning_via_optimal_transport/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distribution Alignment for One-Shot Federated Learning via Optimal Transport
 
 **Conference**: ICML2026  
 **arXiv**: [2606.16655](https://arxiv.org/abs/2606.16655)  
 **Code**: https://github.com/daniebera/SLOT-Align  
 **Area**: Federated Learning / Optimal Transport / Distribution Alignment  
-**Keywords**: One-Shot Federated Learning, Distribution Alignment, Domain Shift, Label Shift, Optimal Transport
+**Keywords**: One-Shot Federated Learning, Distribution Alignment, Domain Shift, Label Shift, Optimal Transport  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/distribution_alignment_for_one-shot_federated_learning_via_optimal_transport/](https://en.papernotes.org/ICML2026/optimization/distribution_alignment_for_one-shot_federated_learning_via_optimal_transport/)  
 
 ## TL;DR
 This paper proposes SLOT-Align, a training-free, single-round federated feature alignment framework. Each client computes the first and second-order statistics of features using a shared frozen encoder. The server aggregates these into a global reference via a Bures–Wasserstein barycenter. Clients then align local features to this reference using closed-form Optimal Transport (OT) mappings between Gaussians. This approach consistently improves accuracy in extreme one-shot federated scenarios where domain shift is coupled with label shift.

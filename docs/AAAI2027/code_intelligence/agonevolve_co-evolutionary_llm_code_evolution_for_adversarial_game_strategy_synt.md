@@ -13,12 +13,16 @@ date: 2026-12-09
 content_hash: 557fe46b8bc11700
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/code_intelligence/agonevolve_co-evolutionary_llm_code_evolution_for_adversarial_game_strategy_synt/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/code_intelligence/agonevolve_co-evolutionary_llm_code_evolution_for_adversarial_game_strategy_synt/) for clean math rendering, diagrams, and cross-venue search.
+
 # AgonEvolve: Co-Evolutionary LLM Code Evolution for Adversarial Game Strategy Synthesis
 
 **Conference**: AAAI 2027 (acceptance self-reported in the preprint; not independently verified)  
 **arXiv**: [2606.10389](https://arxiv.org/abs/2606.10389)  
 **Area**: Code Intelligence  
 **Keywords**: program synthesis, code evolution, co-evolution, game strategy  
+**Web**: [https://en.papernotes.org/AAAI2027/code_intelligence/agonevolve_co-evolutionary_llm_code_evolution_for_adversarial_game_strategy_synt/](https://en.papernotes.org/AAAI2027/code_intelligence/agonevolve_co-evolutionary_llm_code_evolution_for_adversarial_game_strategy_synt/)  
 
 ## TL;DR
 

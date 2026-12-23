@@ -19,6 +19,9 @@ date: 2026-05-08
 content_hash: a8543f774a1ab87a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/from_neural_networks_to_logical_theories_the_correspondence_between_fibring_moda/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/from_neural_networks_to_logical_theories_the_correspondence_between_fibring_moda/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Neural Networks to Logical Theories: The Correspondence between Fibring Modal Logics and Fibring Neural Networks
 
 **Conference**: ICLR 2026  
@@ -26,6 +29,7 @@ content_hash: a8543f774a1ab87a
 **Code**: To be confirmed  
 **Area**: Learning Theory / Neuro-symbolic AI (Logical Expressivity)  
 **Keywords**: fibring, modal logic, Kripke models, GNN, GAT, Transformer encoder, non-uniform expressivity, neuro-symbolic AI  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/from_neural_networks_to_logical_theories_the_correspondence_between_fibring_moda/](https://en.papernotes.org/ICLR2026/learning_theory/from_neural_networks_to_logical_theories_the_correspondence_between_fibring_moda/)  
 
 ## TL;DR
 This paper establishes a **precise correspondence** between fibring neural networks (where pre-activations of a parent network are fed into a fibring function to generate weights and inputs for a sub-network, which then injects its output back) and fibring modal logics for the first time. Based on this, it unifies GNNs, GATs, and Transformer encoders as fragments of fibred modal logic formulas and provides their **non-uniform logical expressivity** results.

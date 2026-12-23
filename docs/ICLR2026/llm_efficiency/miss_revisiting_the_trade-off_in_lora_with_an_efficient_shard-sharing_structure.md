@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: ee4db5097616c2d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/miss_revisiting_the_trade-off_in_lora_with_an_efficient_shard-sharing_structure/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/miss_revisiting_the_trade-off_in_lora_with_an_efficient_shard-sharing_structure/) for clean math rendering, diagrams, and cross-venue search.
+
 # MiSS: Revisiting the Trade-off in LoRA with an Efficient Shard-Sharing Structure
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: ee4db5097616c2d1
 **Code**: [https://github.com/Joluck/MiSS](https://github.com/Joluck/MiSS)  
 **Area**: Efficient LLM Fine-tuning (PEFT / LoRA)  
 **Keywords**: LoRA, Parameter-Efficient Fine-tuning, Single Matrix, Shard-sharing, Convergence, Pareto Frontier  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/miss_revisiting_the_trade-off_in_lora_with_an_efficient_shard-sharing_structure/](https://en.papernotes.org/ICLR2026/llm_efficiency/miss_revisiting_the_trade-off_in_lora_with_an_efficient_shard-sharing_structure/)  
 
 ## TL;DR
 MiSS replaces the dual-matrix $BA$ update of LoRA with a shard-sharing structure "expanded" from a single zero-initialized small matrix $D$. This approach accelerates convergence while simultaneously excelling in memory and computational efficiency, thereby achieving a superior trade-off in the performance–memory–efficiency triangle.

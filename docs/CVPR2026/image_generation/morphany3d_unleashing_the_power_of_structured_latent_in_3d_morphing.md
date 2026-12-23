@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 21cb6043ae7d9e04
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/morphany3d_unleashing_the_power_of_structured_latent_in_3d_morphing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/morphany3d_unleashing_the_power_of_structured_latent_in_3d_morphing/) for clean math rendering, diagrams, and cross-venue search.
+
 # MorphAny3D: Unleashing the Power of Structured Latent in 3D Morphing
 
 **Conference**: CVPR 2026  
 **arXiv**: [2601.00204](https://arxiv.org/abs/2601.00204)  
 **Code**: [https://xiaokunsun.github.io/MorphAny3D.github.io/](https://xiaokunsun.github.io/MorphAny3D.github.io/)  
 **Area**: Image Generation / 3D Vision  
-**Keywords**: 3D Morphing, SLAT, Attention Mechanism, Training-free, Trellis
+**Keywords**: 3D Morphing, SLAT, Attention Mechanism, Training-free, Trellis  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/morphany3d_unleashing_the_power_of_structured_latent_in_3d_morphing/](https://en.papernotes.org/CVPR2026/image_generation/morphany3d_unleashing_the_power_of_structured_latent_in_3d_morphing/)  
 
 ## TL;DR
 MorphAny3D is proposed as the first training-free 3D morphing framework based on Structured Latent (SLAT) representation. It achieves SOTA quality in cross-category 3D morphing by integrating source/target information via Morphing Cross-Attention (MCA) to ensure structural plausibility, enhancing temporal consistency with Temporal-Fused Self-Attention (TFSA), and eliminating abrupt transitions through an orientation correction strategy.

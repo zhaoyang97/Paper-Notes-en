@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 111b034ceae85bc8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/omni-mol_multitask_molecular_model_for_any-to-any_modalities/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/omni-mol_multitask_molecular_model_for_any-to-any_modalities/) for clean math rendering, diagrams, and cross-venue search.
+
 # Omni-Mol: Multitask Molecular Model for Any-to-Any Modalities
 
 **Conference**: NeurIPS2025  
@@ -22,7 +25,8 @@ content_hash: 111b034ceae85bc8
 **Authors**: Chengxin Hu, Hao Li, Yihe Yuan, Zezheng Song, Chenyang Zhao, Haixin Wang (NUS, UMD, UCLA)
 **Code**: [Omni-Mol-Code](https://github.com/)  
 **Area**: Multimodal VLM  
-**Keywords**: Molecular large language model, multitask learning, mixture of experts, adaptive LoRA, unified instruction tuning
+**Keywords**: Molecular large language model, multitask learning, mixture of experts, adaptive LoRA, unified instruction tuning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/omni-mol_multitask_molecular_model_for_any-to-any_modalities/](https://en.papernotes.org/NeurIPS2025/computational_biology/omni-mol_multitask_molecular_model_for_any-to-any_modalities/)  
 
 ## TL;DR
 

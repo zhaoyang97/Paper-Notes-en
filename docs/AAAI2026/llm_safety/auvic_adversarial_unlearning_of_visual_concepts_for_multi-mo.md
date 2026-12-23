@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 291602e0f9fd04a3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/auvic_adversarial_unlearning_of_visual_concepts_for_multi-mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/auvic_adversarial_unlearning_of_visual_concepts_for_multi-mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # AUVIC: Adversarial Unlearning of Visual Concepts for Multi-modal Large Language Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.11299](https://arxiv.org/abs/2511.11299)  
 **Code**: Available (code link noted on arXiv page)  
 **Area**: AI Safety / Multimodal VLM / Machine Unlearning
-**Keywords**: Machine Unlearning, Adversarial Perturbation, Multimodal Large Language Models, Visual Concept Forgetting, Privacy Protection
+**Keywords**: Machine Unlearning, Adversarial Perturbation, Multimodal Large Language Models, Visual Concept Forgetting, Privacy Protection  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/auvic_adversarial_unlearning_of_visual_concepts_for_multi-mo/](https://en.papernotes.org/AAAI2026/llm_safety/auvic_adversarial_unlearning_of_visual_concepts_for_multi-mo/)  
 
 ## TL;DR
 

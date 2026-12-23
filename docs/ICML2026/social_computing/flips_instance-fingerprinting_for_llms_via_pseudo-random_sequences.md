@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 88d9fae77f7b765d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/social_computing/flips_instance-fingerprinting_for_llms_via_pseudo-random_sequences/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/social_computing/flips_instance-fingerprinting_for_llms_via_pseudo-random_sequences/) for clean math rendering, diagrams, and cross-venue search.
+
 # FLIPS: Instance-Fingerprinting for LLMs via Pseudo-Random Sequences
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.29110](https://arxiv.org/abs/2605.29110)  
 **Code**: To be confirmed  
 **Area**: LLM Security / Model Watermarking / IP Protection  
-**Keywords**: Model Fingerprinting, Pseudo-Random Sequences, Black-box Detection, Robust Fingerprinting
+**Keywords**: Model Fingerprinting, Pseudo-Random Sequences, Black-box Detection, Robust Fingerprinting  
+**Web**: [https://en.papernotes.org/ICML2026/social_computing/flips_instance-fingerprinting_for_llms_via_pseudo-random_sequences/](https://en.papernotes.org/ICML2026/social_computing/flips_instance-fingerprinting_for_llms_via_pseudo-random_sequences/)  
 
 ## TL;DR
 FLIPS generates unique model "fingerprint responses" by designing **pseudo-random seed sequences** known only to the model owner. The fingerprint remains detectable (detection rate > 99%, false positive rate < 1%) under black-box query scenarios even if the attacker fine-tunes or prunes the model.

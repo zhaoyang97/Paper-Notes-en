@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9dcf09000986e90c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/optimal_transport_unlocks_end-to-end_learning_for_single-molecule_localization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/optimal_transport_unlocks_end-to-end_learning_for_single-molecule_localization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optimal Transport Unlocks End-to-End Learning for Single-Molecule Localization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=V1i58pZmp3](https://openreview.net/forum?id=V1i58pZmp3)  
 **Code**: https://github.com/RSLLES/SHOT  
 **Area**: Computational Biology / Super-resolution Microscopy / Optimal Transport  
-**Keywords**: Single-Molecule Localization Microscopy (SMLM), Optimal Transport, Set Matching, Iterative Refinement, End-to-End Learning
+**Keywords**: Single-Molecule Localization Microscopy (SMLM), Optimal Transport, Set Matching, Iterative Refinement, End-to-End Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/optimal_transport_unlocks_end-to-end_learning_for_single-molecule_localization/](https://en.papernotes.org/ICLR2026/computational_biology/optimal_transport_unlocks_end-to-end_learning_for_single-molecule_localization/)  
 
 ## TL;DR
 To address the dependency of deep learning-based Single-Molecule Localization Microscopy (SMLM) on non-differentiable NMS in high-density scenarios, this paper reformulates the training objective as a set matching problem between "predicted emitters" and "ground truth." By utilizing entropy-regularized Optimal Transport (Sinkhorn) to construct a differentiable loss, the authors completely replace NMS. Coupled with an iterative refinement network that incorporates microscope imaging physics as feedback, the method achieves new SOTA performance on both synthetic benchmarks and real biological data in medium-to-high density regions.

@@ -13,6 +13,9 @@ date: 2026-10-29
 content_hash: 87f9d5b653c44305
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/action_images_end-to-end_policy_learning_via_multiview_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/action_images_end-to-end_policy_learning_via_multiview_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Action Images: End-to-End Policy Learning via Multiview Video Generation
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 87f9d5b653c44305
 **Paper**: [https://arxiv.org/abs/2604.06168](https://arxiv.org/abs/2604.06168)  
 **Code**: [https://ActionImages.github.io](https://ActionImages.github.io)  
 **Area**: Robotics  
-**Keywords**: World Action Models, Multiview Video Generation, Pixel-Grounded Action, Zero-Shot Policy, Embodied Manipulation
+**Keywords**: World Action Models, Multiview Video Generation, Pixel-Grounded Action, Zero-Shot Policy, Embodied Manipulation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/action_images_end-to-end_policy_learning_via_multiview_video_generation/](https://en.papernotes.org/NeurIPS2026/robotics/action_images_end-to-end_policy_learning_via_multiview_video_generation/)  
 
 ## TL;DR
 Translating 7-DoF robot actions into multi-view pixel-grounded Gaussian action images enables a unified Wan 2.2 video generative backbone to serve directly as a zero-shot manipulation policy without separate action heads.

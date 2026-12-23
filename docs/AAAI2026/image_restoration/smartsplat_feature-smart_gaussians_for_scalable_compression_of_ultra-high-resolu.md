@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b127de3ae06e61ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_restoration/smartsplat_feature-smart_gaussians_for_scalable_compression_of_ultra-high-resolu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_restoration/smartsplat_feature-smart_gaussians_for_scalable_compression_of_ultra-high-resolu/) for clean math rendering, diagrams, and cross-venue search.
+
 # SmartSplat: Feature-Smart Gaussians for Scalable Compression of Ultra-High-Resolution Images
 
 **Conference**: AAAI2026  
@@ -23,6 +26,7 @@ content_hash: b127de3ae06e61ad
 **Authors**: Linfei Li, Lin Zhang, Zhong Wang, Ying Shen  
 **Area**: Image Restoration  
 **Keywords**: 2D Gaussian Splatting, Image Compression, Ultra-High-Resolution, Feature-Guided Sampling, High Compression Ratio  
+**Web**: [https://en.papernotes.org/AAAI2026/image_restoration/smartsplat_feature-smart_gaussians_for_scalable_compression_of_ultra-high-resolu/](https://en.papernotes.org/AAAI2026/image_restoration/smartsplat_feature-smart_gaussians_for_scalable_compression_of_ultra-high-resolu/)  
 
 ## TL;DR
 

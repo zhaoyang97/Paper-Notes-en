@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4115eaeafde651fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_alignment/deepvideor1_video_reinforcement_finetuning_via_difficultyawa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_alignment/deepvideor1_video_reinforcement_finetuning_via_difficultyawa/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeepVideo-R1: Video Reinforcement Fine-Tuning via Difficulty-aware Regressive GRPO
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.07464](https://arxiv.org/abs/2506.07464)  
 **Code**: [GitHub](https://github.com/mlvlab/DeepVideoR1)  
 **Area**: LLM Alignment / Video Large Language Models
-**Keywords**: Video reasoning, reinforcement fine-tuning, GRPO, regression objective, difficulty-aware augmentation
+**Keywords**: Video reasoning, reinforcement fine-tuning, GRPO, regression objective, difficulty-aware augmentation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_alignment/deepvideor1_video_reinforcement_finetuning_via_difficultyawa/](https://en.papernotes.org/NeurIPS2025/llm_alignment/deepvideor1_video_reinforcement_finetuning_via_difficultyawa/)  
 
 ## TL;DR
 

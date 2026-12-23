@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f38255f79ad7119b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/entity_framing_and_role_portrayal_in_the_news/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/entity_framing_and_role_portrayal_in_the_news/) for clean math rendering, diagrams, and cross-venue search.
+
 # Entity Framing and Role Portrayal in the News
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.14718](https://arxiv.org/abs/2502.14718)  
 **Code**: [Dataset Page](https://mbzuai-nlp.github.io/entity-framing/)  
 **Area**: Other  
-**Keywords**: Entity framing, narrative roles, multilingual annotation, hierarchical classification, zero-shot learning
+**Keywords**: Entity framing, narrative roles, multilingual annotation, hierarchical classification, zero-shot learning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/entity_framing_and_role_portrayal_in_the_news/](https://en.papernotes.org/ACL2025/llm_nlp/entity_framing_and_role_portrayal_in_the_news/)  
 
 ## TL;DR
 

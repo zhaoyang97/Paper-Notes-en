@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7a30db11d539d1d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/robust_fine-tuning_from_non-robust_pretrained_models_mitigating_suboptimal_trans/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/robust_fine-tuning_from_non-robust_pretrained_models_mitigating_suboptimal_trans/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust Fine-Tuning from Non-Robust Pretrained Models: Mitigating Suboptimal Transfer with Epsilon-Scheduling
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aIBFTh2ThF](https://openreview.net/forum?id=aIBFTh2ThF)  
 **Code**: https://github.com/ngnawejonas/EpsilonScheduling  
 **Area**: Safety  
-**Keywords**: Robust Fine-Tuning, Adversarial Training, Suboptimal Transfer, Perturbation Scheduling, Expected Robustness
+**Keywords**: Robust Fine-Tuning, Adversarial Training, Suboptimal Transfer, Perturbation Scheduling, Expected Robustness  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/robust_fine-tuning_from_non-robust_pretrained_models_mitigating_suboptimal_trans/](https://en.papernotes.org/ICLR2026/llm_safety/robust_fine-tuning_from_non-robust_pretrained_models_mitigating_suboptimal_trans/)  
 
 ## TL;DR
 This paper identifies that Robust Fine-Tuning (RFT) from **non-robust pretrained models** suffers from "suboptimal transfer"—where clean accuracy drops drastically below standard fine-tuning or even nears random levels, even with small adversarial perturbations. The authors attribute the root cause to "delayed task adaptation" and propose **Epsilon-Scheduling** (a two-stage hinge schedule that starts at 0 and linearly ramps up to the target $\varepsilon_g$) to allow the model to adapt to the task before imposing robustness constraints. They also propose an **Expected Robustness** metric for a more comprehensive characterization of the accuracy-robustness trade-off, demonstrating consistent improvements across 6 backbones and 5 datasets.

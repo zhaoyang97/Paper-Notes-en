@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e24cd1c14f8b35eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/earth-adapter_bridge_the_geospatial_domain_gaps_with_mixture_of_frequency_adapta/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/earth-adapter_bridge_the_geospatial_domain_gaps_with_mixture_of_frequency_adapta/) for clean math rendering, diagrams, and cross-venue search.
+
 # Earth-Adapter: Bridge Geospatial Domain Gaps with Mixture of Frequency Adaptation
 
 **Conference**: AAAI 2026
 **arXiv**: [2504.06220](https://arxiv.org/abs/2504.06220)  
 **Code**: [Available](https://github.com/VisionXLab/Earth-Adapter)  
 **Area**: Model Compression
-**Keywords**: Remote sensing semantic segmentation, parameter-efficient fine-tuning, frequency-domain decomposition, mixture of adapters, artifact mitigation
+**Keywords**: Remote sensing semantic segmentation, parameter-efficient fine-tuning, frequency-domain decomposition, mixture of adapters, artifact mitigation  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/earth-adapter_bridge_the_geospatial_domain_gaps_with_mixture_of_frequency_adapta/](https://en.papernotes.org/AAAI2026/model_compression/earth-adapter_bridge_the_geospatial_domain_gaps_with_mixture_of_frequency_adapta/)  
 
 ## TL;DR
 

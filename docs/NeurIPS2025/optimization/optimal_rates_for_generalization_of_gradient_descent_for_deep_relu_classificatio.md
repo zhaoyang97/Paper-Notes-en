@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ac3321fec6fce704
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/optimal_rates_for_generalization_of_gradient_descent_for_deep_relu_classificatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/optimal_rates_for_generalization_of_gradient_descent_for_deep_relu_classificatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optimal Rates for Generalization of Gradient Descent for Deep ReLU Classification
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.02779](https://arxiv.org/abs/2510.02779)  
 **Code**: None  
 **Area**: Optimization
-**Keywords**: Deep ReLU networks, generalization bounds, Rademacher complexity, NTK separability, gradient descent
+**Keywords**: Deep ReLU networks, generalization bounds, Rademacher complexity, NTK separability, gradient descent  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/optimal_rates_for_generalization_of_gradient_descent_for_deep_relu_classificatio/](https://en.papernotes.org/NeurIPS2025/optimization/optimal_rates_for_generalization_of_gradient_descent_for_deep_relu_classificatio/)  
 
 ## TL;DR
 

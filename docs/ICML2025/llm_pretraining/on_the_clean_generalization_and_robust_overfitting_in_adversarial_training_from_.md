@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 77fd5089399714d8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_pretraining/on_the_clean_generalization_and_robust_overfitting_in_adversarial_training_from_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_pretraining/on_the_clean_generalization_and_robust_overfitting_in_adversarial_training_from_/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Clean Generalization and Robust Overfitting in Adversarial Training from Two Theoretical Views: Representation Complexity and Training Dynamics
 
 **Conference**: ICML2025  
 **arXiv**: [2306.01271](https://arxiv.org/abs/2306.01271)  
 **Code**: None  
 **Area**: LLM Pre-training  
-**Keywords**: Adversarial Training, Robust Overfitting, Clean Generalization, Representation Complexity, Training Dynamics, Feature Learning
+**Keywords**: Adversarial Training, Robust Overfitting, Clean Generalization, Representation Complexity, Training Dynamics, Feature Learning  
+**Web**: [https://en.papernotes.org/ICML2025/llm_pretraining/on_the_clean_generalization_and_robust_overfitting_in_adversarial_training_from_/](https://en.papernotes.org/ICML2025/llm_pretraining/on_the_clean_generalization_and_robust_overfitting_in_adversarial_training_from_/)  
 
 ## TL;DR
 

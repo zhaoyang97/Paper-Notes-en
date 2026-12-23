@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2833bf0735eeb2c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/unsupervised_multi-parameter_inverse_solving_for_reducing_ring_artifacts_in_3d_x/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/unsupervised_multi-parameter_inverse_solving_for_reducing_ring_artifacts_in_3d_x/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unsupervised Multi-Parameter Inverse Solving for Reducing Ring Artifacts in 3D X-Ray CBCT
 
 **Conference**: AAAI 2026
 **arXiv**: [2412.05853](https://arxiv.org/abs/2412.05853)  
 **Code**: [https://github.com/iwuqing/Riner](https://github.com/iwuqing/Riner)  
 **Area**: Medical Imaging
-**Keywords**: CT ring artifact removal, implicit neural representation, unsupervised learning, multi-parameter inverse problem, CBCT reconstruction
+**Keywords**: CT ring artifact removal, implicit neural representation, unsupervised learning, multi-parameter inverse problem, CBCT reconstruction  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/unsupervised_multi-parameter_inverse_solving_for_reducing_ring_artifacts_in_3d_x/](https://en.papernotes.org/AAAI2026/medical_imaging/unsupervised_multi-parameter_inverse_solving_for_reducing_ring_artifacts_in_3d_x/)  
 
 ## TL;DR
 

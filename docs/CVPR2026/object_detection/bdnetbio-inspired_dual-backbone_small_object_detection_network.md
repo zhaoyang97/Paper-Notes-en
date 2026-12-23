@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3cda2d36924b50ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/bdnetbio-inspired_dual-backbone_small_object_detection_network/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/bdnetbio-inspired_dual-backbone_small_object_detection_network/) for clean math rendering, diagrams, and cross-venue search.
+
 # BDNet: Bio-Inspired Dual-Backbone Small Object Detection Network
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Guan_BDNetBio-Inspired_Dual-Backbone_Small_Object_Detection_Network_CVPR_2026_paper.html)  
 **Code**: Not available  
 **Area**: Object Detection / Small Object Detection / Remote Sensing  
-**Keywords**: Small Object Detection, Remote Sensing, Dual-Backbone Network, Bio-inspired Vision, Color Antagonism
+**Keywords**: Small Object Detection, Remote Sensing, Dual-Backbone Network, Bio-inspired Vision, Color Antagonism  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/bdnetbio-inspired_dual-backbone_small_object_detection_network/](https://en.papernotes.org/CVPR2026/object_detection/bdnetbio-inspired_dual-backbone_small_object_detection_network/)  
 
 ## TL;DR
 BDNet mimics the LGN/V1–V2–V4 color pathway and the V1–V4 edge pathway of the human visual system to construct a dual-backbone detection network featuring "color enhancement + edge strengthening + hierarchical fusion." Designed to remedy the insufficient feature extraction caused by low color contrast and blurred edges of small objects in remote sensing, it achieves SOTA results on VisDrone2019, NWPU VHR-10, and AI-TODv2 datasets with only 2.59M parameters.

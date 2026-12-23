@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c8f38272636307d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/medical_nlp/autoformulation_of_mathematical_optimization_models_using_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/medical_nlp/autoformulation_of_mathematical_optimization_models_using_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Autoformulation of Mathematical Optimization Models Using LLMs
 
 **Conference**: ICML 2025  
 **arXiv**: [2411.01679](https://arxiv.org/abs/2411.01679)  
 **Code**: None  
 **Area**: Optimization  
-**Keywords**: autoformulation, LLM, Monte-Carlo Tree Search, mathematical optimization, symbolic pruning
+**Keywords**: autoformulation, LLM, Monte-Carlo Tree Search, mathematical optimization, symbolic pruning  
+**Web**: [https://en.papernotes.org/ICML2025/medical_nlp/autoformulation_of_mathematical_optimization_models_using_llms/](https://en.papernotes.org/ICML2025/medical_nlp/autoformulation_of_mathematical_optimization_models_using_llms/)  
 
 ## TL;DR
 This paper proposes a method that combines Large Language Models (LLMs) with Monte-Carlo Tree Search (MCTS) to automatically convert optimization problems described in natural language into mathematical programming models solvable by solvers, significantly improving search efficiency through symbolic pruning and LLM-based value estimation.

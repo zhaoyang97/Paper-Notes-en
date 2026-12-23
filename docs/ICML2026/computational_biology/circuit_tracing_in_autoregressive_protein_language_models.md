@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fe5ac285c9fe0388
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/computational_biology/circuit_tracing_in_autoregressive_protein_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/computational_biology/circuit_tracing_in_autoregressive_protein_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Circuit Tracing in Autoregressive Protein Language Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.16044](https://arxiv.org/abs/2606.16044)  
 **Code**: https://github.com/amirgroup-codes/ProGenMech (Visualizer: https://protmech.github.io/)  
 **Area**: Computational Biology / Mechanistic Interpretability / Protein Language Models  
-**Keywords**: Cross-Layer Transcoder, Circuit Discovery, ProGen3, Sparse MoE, Biological Motifs
+**Keywords**: Cross-Layer Transcoder, Circuit Discovery, ProGen3, Sparse MoE, Biological Motifs  
+**Web**: [https://en.papernotes.org/ICML2026/computational_biology/circuit_tracing_in_autoregressive_protein_language_models/](https://en.papernotes.org/ICML2026/computational_biology/circuit_tracing_in_autoregressive_protein_language_models/)  
 
 ## TL;DR
 ProGenMech introduces "Cross-Layer Transcoders (CLT)" to the **autoregressive** protein language model ProGen3. Using a zero-shot circuit discovery algorithm, it identifies sparse latent circuits (less than 2%) that faithfully replicate generative probability distributions and zero-shot fitness scores while mapping to biologically conserved motifs such as the HRD/DFG motifs in kinases.

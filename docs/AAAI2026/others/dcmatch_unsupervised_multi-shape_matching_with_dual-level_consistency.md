@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: c0cee1a88e4d74a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/dcmatch_unsupervised_multi-shape_matching_with_dual-level_consistency/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/dcmatch_unsupervised_multi-shape_matching_with_dual-level_consistency/) for clean math rendering, diagrams, and cross-venue search.
+
 # DcMatch: Unsupervised Multi-Shape Matching with Dual-Level Consistency
 
 **Conference**: AAAI 2026  
 **arXiv**: [2509.01204](https://arxiv.org/abs/2509.01204)  
 **Code**: [YeTianwei/DcMatch](https://github.com/YeTianwei/DcMatch)  
 **Area**: LLM Evaluation  
-**Keywords**: multi-shape matching, functional maps, cycle consistency, graph attention network, unsupervised learning
+**Keywords**: multi-shape matching, functional maps, cycle consistency, graph attention network, unsupervised learning  
+**Web**: [https://en.papernotes.org/AAAI2026/others/dcmatch_unsupervised_multi-shape_matching_with_dual-level_consistency/](https://en.papernotes.org/AAAI2026/others/dcmatch_unsupervised_multi-shape_matching_with_dual-level_consistency/)  
 
 ## TL;DR
 

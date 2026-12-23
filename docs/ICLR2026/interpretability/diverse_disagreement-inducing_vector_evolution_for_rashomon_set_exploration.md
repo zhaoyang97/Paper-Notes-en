@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 50a2917e5ad6da69
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/diverse_disagreement-inducing_vector_evolution_for_rashomon_set_exploration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/diverse_disagreement-inducing_vector_evolution_for_rashomon_set_exploration/) for clean math rendering, diagrams, and cross-venue search.
+
 # DIVERSE: Disagreement-Inducing Vector Evolution for Rashomon Set Exploration
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 50a2917e5ad6da69
 **Code**: To be confirmed  
 **Area**: Interpretability / Model Multiplicity (Rashomon Set)  
 **Keywords**: Rashomon Set, Predictive Multiplicity, FiLM, CMA-ES, Gradient-free search, Model diversity  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/diverse_disagreement-inducing_vector_evolution_for_rashomon_set_exploration/](https://en.papernotes.org/ICLR2026/interpretability/diverse_disagreement-inducing_vector_evolution_for_rashomon_set_exploration/)  
 
 ## TL;DR
 A frozen FiLM modulation layer is attached to a pre-trained network. CMA-ES is then used to perform a gradient-free search in a low-dimensional latent space for variants that are as accurate as the reference model but exhibit different predictive behaviors. This enables the systematic exploration of the Rashomon set of deep networks without retraining.

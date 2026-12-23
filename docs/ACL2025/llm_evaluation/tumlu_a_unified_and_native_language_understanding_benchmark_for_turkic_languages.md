@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0e3299b5be8cbe8b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/tumlu_a_unified_and_native_language_understanding_benchmark_for_turkic_languages/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/tumlu_a_unified_and_native_language_understanding_benchmark_for_turkic_languages/) for clean math rendering, diagrams, and cross-venue search.
+
 # TUMLU: A Unified and Native Language Understanding Benchmark for Turkic Languages
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.11020](https://arxiv.org/abs/2502.11020)  
 **Code**: [ceferisbarov/TUMLU](https://github.com/ceferisbarov/TUMLU)  
 **Area**: NLP / Multilingual NLU / Benchmark Evaluation  
-**Keywords**: MMLU, Turkic languages, multilingual benchmark, native language evaluation, low-resource languages
+**Keywords**: MMLU, Turkic languages, multilingual benchmark, native language evaluation, low-resource languages  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/tumlu_a_unified_and_native_language_understanding_benchmark_for_turkic_languages/](https://en.papernotes.org/ACL2025/llm_evaluation/tumlu_a_unified_and_native_language_understanding_benchmark_for_turkic_languages/)  
 
 ## TL;DR
 

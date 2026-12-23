@@ -13,13 +13,17 @@ tags:
   - "Zero Inference Overhead"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_alignment/inspo_unlocking_intrinsic_self-reflection_for_llm_preference_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_alignment/inspo_unlocking_intrinsic_self-reflection_for_llm_preference_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # InSPO: Unlocking Intrinsic Self-Reflection for LLM Preference Optimization
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2512.23126](https://arxiv.org/abs/2512.23126)  
 **Code**: [https://github.com/Skylanding/InSPO](https://github.com/Skylanding/InSPO)  
 **Area**: LLM Alignment  
-**Keywords**: Preference Optimization, Self-Reflection, Direct Preference Optimization, Learning Using Privileged Information, Zero Inference Overhead
+**Keywords**: Preference Optimization, Self-Reflection, Direct Preference Optimization, Learning Using Privileged Information, Zero Inference Overhead  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_alignment/inspo_unlocking_intrinsic_self-reflection_for_llm_preference_optimization/](https://en.papernotes.org/NeurIPS2026/llm_alignment/inspo_unlocking_intrinsic_self-reflection_for_llm_preference_optimization/)  
 
 ## TL;DR
 This paper introduces Intrinsic Self-reflective Preference Optimization (InSPO), which leverages the alternative response in preference pairs as privileged information during training via symmetric cross-conditioning, fundamentally overcoming the lack of invariance and suboptimal contrast exploitation in DPO-family algorithms while maintaining zero extra inference overhead.

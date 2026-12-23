@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 54e8e0e10bbe083d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/know_your_attention_maps_class-specific_token_masking_for_weakly_supervised_sema/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/know_your_attention_maps_class-specific_token_masking_for_weakly_supervised_sema/) for clean math rendering, diagrams, and cross-venue search.
+
 # Know Your Attention Maps: Class-specific Token Masking for Weakly Supervised Semantic Segmentation
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.06848](https://arxiv.org/abs/2507.06848)  
 **Code**: [github.com/HSG-AIML/TokenMasking-WSSS](https://github.com/HSG-AIML/TokenMasking-WSSS)  
 **Area**: Semantic Segmentation (Weakly Supervised)
-**Keywords**: Weakly Supervised Semantic Segmentation, Vision Transformer, Attention Maps, CLS Token, Attention Head Pruning
+**Keywords**: Weakly Supervised Semantic Segmentation, Vision Transformer, Attention Maps, CLS Token, Attention Head Pruning  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/know_your_attention_maps_class-specific_token_masking_for_weakly_supervised_sema/](https://en.papernotes.org/ICCV2025/segmentation/know_your_attention_maps_class-specific_token_masking_for_weakly_supervised_sema/)  
 
 ## TL;DR
 

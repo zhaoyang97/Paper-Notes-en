@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 739f641214063e78
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_reasoning/beyond_react_a_planner-centric_framework_for_complex_tool-au/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_reasoning/beyond_react_a_planner-centric_framework_for_complex_tool-au/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond ReAct: A Planner-Centric Framework for Complex Tool-Augmented LLM Reasoning
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.10037](https://arxiv.org/abs/2511.10037)  
 **Code**: [https://github.com/weixiaolong94-hub/Beyond-React](https://github.com/weixiaolong94-hub/Beyond-React)  
 **Area**: Agent / LLM
-**Keywords**: Tool-augmented LLM, DAG planning, Plan-Execute paradigm, GRPO reinforcement learning, multi-tool orchestration
+**Keywords**: Tool-augmented LLM, DAG planning, Plan-Execute paradigm, GRPO reinforcement learning, multi-tool orchestration  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_reasoning/beyond_react_a_planner-centric_framework_for_complex_tool-au/](https://en.papernotes.org/AAAI2026/llm_reasoning/beyond_react_a_planner-centric_framework_for_complex_tool-au/)  
 
 ## TL;DR
 This paper proposes a Planner-centric Plan-Execute framework that transforms complex queries into DAG-based execution plans. Through two-stage SFT+GRPO training of a dedicated Planner model, the approach surpasses reactive methods such as ReAct on ComplexTool-Plan and StableToolBench, achieving higher success rates with fewer inference steps.

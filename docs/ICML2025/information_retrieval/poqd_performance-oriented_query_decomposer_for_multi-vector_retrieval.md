@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5b66c7d7d6f17928
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/information_retrieval/poqd_performance-oriented_query_decomposer_for_multi-vector_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/information_retrieval/poqd_performance-oriented_query_decomposer_for_multi-vector_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # POQD: Performance-Oriented Query Decomposer for Multi-Vector Retrieval
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.19189](https://arxiv.org/abs/2505.19189)  
 **Code**: [PKU-SDS-lab/POQD-ICML25](https://github.com/PKU-SDS-lab/POQD-ICML25)  
 **Area**: Information Retrieval  
-**Keywords**: Multi-Vector Retrieval, Query Decomposition, RAG, Prompt Optimization, LLM-based Optimizer
+**Keywords**: Multi-Vector Retrieval, Query Decomposition, RAG, Prompt Optimization, LLM-based Optimizer  
+**Web**: [https://en.papernotes.org/ICML2025/information_retrieval/poqd_performance-oriented_query_decomposer_for_multi-vector_retrieval/](https://en.papernotes.org/ICML2025/information_retrieval/poqd_performance-oriented_query_decomposer_for_multi-vector_retrieval/)  
 
 ## TL;DR
 

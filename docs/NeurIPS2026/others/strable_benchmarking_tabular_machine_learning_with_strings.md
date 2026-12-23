@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: b1e5f8a024c9d713
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/others/strable_benchmarking_tabular_machine_learning_with_strings/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/others/strable_benchmarking_tabular_machine_learning_with_strings/) for clean math rendering, diagrams, and cross-venue search.
+
 # STRABLE: Benchmarking Tabular Machine Learning with Strings
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: b1e5f8a024c9d713
 **OpenReview**: [https://openreview.net/forum?id=RIVxz1UYR5](https://openreview.net/forum?id=RIVxz1UYR5)  
 **Code**: [https://soda-inria.github.io/strable/](https://soda-inria.github.io/strable/)  
 **Area**: Others  
-**Keywords**: tabular learning, string features, benchmarking, embedding post-processing, foundation models
+**Keywords**: tabular learning, string features, benchmarking, embedding post-processing, foundation models  
+**Web**: [https://en.papernotes.org/NeurIPS2026/others/strable_benchmarking_tabular_machine_learning_with_strings/](https://en.papernotes.org/NeurIPS2026/others/strable_benchmarking_tabular_machine_learning_with_strings/)  
 
 ## TL;DR
 STRABLE addresses the severe lack of real-world string-heavy evaluations in tabular machine learning by assembling 108 uncurated datasets across diverse domains, evaluating 445 pipelines to establish that modular pipelines dominate the Pareto frontier while revealing why decoder-only LLM embeddings require variance-normalizing post-processing before dimensionality reduction.

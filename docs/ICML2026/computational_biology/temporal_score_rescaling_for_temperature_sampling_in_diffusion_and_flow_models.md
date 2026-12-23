@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: fbc98632cdd0918f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/computational_biology/temporal_score_rescaling_for_temperature_sampling_in_diffusion_and_flow_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/computational_biology/temporal_score_rescaling_for_temperature_sampling_in_diffusion_and_flow_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Temporal Score Rescaling for Temperature Sampling in Diffusion and Flow Models
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: fbc98632cdd0918f
 **Code**: https://temporalscorerescaling.github.io  
 **Area**: Computational Biology  
 **Keywords**: temperature sampling, score rescaling, diffusion, flow matching, training-free  
+**Web**: [https://en.papernotes.org/ICML2026/computational_biology/temporal_score_rescaling_for_temperature_sampling_in_diffusion_and_flow_models/](https://en.papernotes.org/ICML2026/computational_biology/temporal_score_rescaling_for_temperature_sampling_in_diffusion_and_flow_models/)  
 
 ## TL;DR
 By multiplying the score output of pre-trained diffusion/flow models by an analytical rescaling factor $r_t$, which depends only on the timestep, variable $k$, and $\sigma$, the sampling distribution can be made "locally" sharper or flatter during the inference stage without any fine-tuning. This method is fully compatible with deterministic samplers such as DDIM.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 26b763b26652a2cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/focus_on_background_exploring_sams_potential_in_few-shot_medical_image_segmentat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/focus_on_background_exploring_sams_potential_in_few-shot_medical_image_segmentat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Focus on Background: Exploring SAM's Potential in Few-shot Medical Image Segmentation with Background-centric Prompting
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bo_Focus_on_Background_Exploring_SAMs_Potential_in_Few-shot_Medical_Image_CVPR_2026_paper.html)  
 **Code**: https://github.com/primebo1/FoB_SAM  
 **Area**: Medical Imaging  
-**Keywords**: SAM, Few-shot Medical Image Segmentation, Background Prompting, Prompt Localization, Structural Prior
+**Keywords**: SAM, Few-shot Medical Image Segmentation, Background Prompting, Prompt Localization, Structural Prior  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/focus_on_background_exploring_sams_potential_in_few-shot_medical_image_segmentat/](https://en.papernotes.org/CVPR2026/medical_imaging/focus_on_background_exploring_sams_potential_in_few-shot_medical_image_segmentat/)  
 
 ## TL;DR
 This work redefines "Few-Shot Medical Image Segmentation (FSMIS) using SAM" as a **background point prompt localization problem**. It proposes FoB, a plug-and-play prompt generator that generates accurate background prompt points outside foreground boundaries through background prototype construction, background-centric contextual modeling, and structure-guided iterative refinement. This constrains SAM's over-segmentation and significantly advances the SOTA in FSMIS across three medical datasets.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 31f77f1fdcd380da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/time_series/foundation_models_for_clinical_records_at_health_system_scale/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/time_series/foundation_models_for_clinical_records_at_health_system_scale/) for clean math rendering, diagrams, and cross-venue search.
+
 # Foundation Models for Clinical Records at Health System Scale
 
 **Conference**: ICML2025  
@@ -24,6 +27,7 @@ content_hash: 31f77f1fdcd380da
 **Code**: Not publicly available  
 **Area**: Medical Imaging  
 **Keywords**: Electronic Health Records, Foundation Models, Generative Pre-training, Zero-shot Prediction, Disease Prediction, Transformer  
+**Web**: [https://en.papernotes.org/ICML2025/time_series/foundation_models_for_clinical_records_at_health_system_scale/](https://en.papernotes.org/ICML2025/time_series/foundation_models_for_clinical_records_at_health_system_scale/)  
 
 ## TL;DR
 

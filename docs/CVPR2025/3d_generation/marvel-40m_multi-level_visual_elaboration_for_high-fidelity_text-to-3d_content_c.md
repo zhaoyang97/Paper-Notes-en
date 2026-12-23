@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1060e267971f8b0e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_generation/marvel-40m_multi-level_visual_elaboration_for_high-fidelity_text-to-3d_content_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_generation/marvel-40m_multi-level_visual_elaboration_for_high-fidelity_text-to-3d_content_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # MARVEL-40M+: Multi-Level Visual Elaboration for High-Fidelity Text-to-3D Content Creation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.17945](https://arxiv.org/abs/2411.17945)  
 **Code**: [https://sankalpsinha-cmos.github.io/MARVEL/](https://sankalpsinha-cmos.github.io/MARVEL/)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Text-to-3D, 3D Annotation, Dataset, Multi-Level Description, Stable Diffusion
+**Keywords**: Text-to-3D, 3D Annotation, Dataset, Multi-Level Description, Stable Diffusion  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_generation/marvel-40m_multi-level_visual_elaboration_for_high-fidelity_text-to-3d_content_c/](https://en.papernotes.org/CVPR2025/3d_generation/marvel-40m_multi-level_visual_elaboration_for_high-fidelity_text-to-3d_content_c/)  
 
 ## TL;DR
 

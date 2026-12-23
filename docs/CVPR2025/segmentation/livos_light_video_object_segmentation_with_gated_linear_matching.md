@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d159f12a44b79789
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/livos_light_video_object_segmentation_with_gated_linear_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/livos_light_video_object_segmentation_with_gated_linear_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # LiVOS: Light Video Object Segmentation with Gated Linear Matching
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.02818](https://arxiv.org/abs/2411.02818)  
 **Code**: [uncbiag/LiVOS](https://github.com/uncbiag/LiVOS)  
 **Area**: Image Segmentation  
-**Keywords**: video object segmentation, linear attention, gated linear matching, memory network, 4096p inference
+**Keywords**: video object segmentation, linear attention, gated linear matching, memory network, 4096p inference  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/livos_light_video_object_segmentation_with_gated_linear_matching/](https://en.papernotes.org/CVPR2025/segmentation/livos_light_video_object_segmentation_with_gated_linear_matching/)  
 
 ## TL;DR
 

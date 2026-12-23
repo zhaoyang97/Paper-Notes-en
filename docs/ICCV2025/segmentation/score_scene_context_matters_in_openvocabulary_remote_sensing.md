@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6a93ea590c54ae58
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/score_scene_context_matters_in_openvocabulary_remote_sensing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/score_scene_context_matters_in_openvocabulary_remote_sensing/) for clean math rendering, diagrams, and cross-venue search.
+
 # SCORE: Scene Context Matters in Open-Vocabulary Remote Sensing Instance Segmentation
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.12857](https://arxiv.org/abs/2507.12857)  
 **Code**: [https://github.com/HuangShiqi128/SCORE](https://github.com/HuangShiqi128/SCORE)  
 **Area**: Image Segmentation
-**Keywords**: Open-vocabulary instance segmentation, remote sensing, scene context, vision-language models, cross-dataset generalization
+**Keywords**: Open-vocabulary instance segmentation, remote sensing, scene context, vision-language models, cross-dataset generalization  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/score_scene_context_matters_in_openvocabulary_remote_sensing/](https://en.papernotes.org/ICCV2025/segmentation/score_scene_context_matters_in_openvocabulary_remote_sensing/)  
 
 ## TL;DR
 This paper proposes SCORE, a framework that injects multi-granularity scene knowledge from a remote sensing-specific CLIP into an open-vocabulary instance segmentation pipeline via two modules — Region-Aware Integration (RAI) and Global Context Adaptation (GCA) — achieving an average mAP improvement of 5.53% over the previous state of the art in cross-dataset evaluation across multiple remote sensing benchmarks.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 985f7beef7a28850
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/one_model_for_all_tasks_leveraging_efficient_world_models_in_multi-task_planning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/one_model_for_all_tasks_leveraging_efficient_world_models_in_multi-task_planning/) for clean math rendering, diagrams, and cross-venue search.
+
 # One Model for All Tasks: Leveraging Efficient World Models in Multi-Task Planning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.07945](https://arxiv.org/abs/2509.07945)  
 **Code**: [https://github.com/opendilab/LightZero](https://github.com/opendilab/LightZero)  
 **Area**: Multi-task Reinforcement Learning / World Models  
-**Keywords**: multitask RL, world model, MoE, MCTS, plasticity collapse, dynamic parameter scaling
+**Keywords**: multitask RL, world model, MoE, MCTS, plasticity collapse, dynamic parameter scaling  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/one_model_for_all_tasks_leveraging_efficient_world_models_in_multi-task_planning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/one_model_for_all_tasks_leveraging_efficient_world_models_in_multi-task_planning/)  
 
 ## TL;DR
 ScaleZero is proposed to address gradient conflict and plasticity collapse in multi-task learning by introducing a Mixture-of-Experts (MoE) architecture into a unified world model. Combined with a Dynamic Parameter Scaling (DPS) strategy for adaptive model capacity allocation, a single multi-task model achieves performance comparable to single-task expert models across Atari, DMC, and Jericho benchmarks while reducing environmental interactions by approximately 28.5%.

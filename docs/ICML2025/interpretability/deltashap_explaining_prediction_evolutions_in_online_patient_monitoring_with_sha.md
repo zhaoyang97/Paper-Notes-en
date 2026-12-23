@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 3a414f6fe6cbd308
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/interpretability/deltashap_explaining_prediction_evolutions_in_online_patient_monitoring_with_sha/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/interpretability/deltashap_explaining_prediction_evolutions_in_online_patient_monitoring_with_sha/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeltaSHAP: Explaining Prediction Evolutions in Online Patient Monitoring with Shapley Values
 
 - **Conference**: ICML 2025
@@ -16,6 +19,7 @@ content_hash: 3a414f6fe6cbd308
 - **Code**: [https://github.com/AITRICS/DeltaSHAP](https://github.com/AITRICS/DeltaSHAP)
 - **Area**: Medical XAI / Online Patient Monitoring
 - **Keywords**: Shapley values, Explainable AI, Online patient monitoring, Time-series attribution, Clinical decision support
+- **Web**: [https://en.papernotes.org/ICML2025/interpretability/deltashap_explaining_prediction_evolutions_in_online_patient_monitoring_with_sha/](https://en.papernotes.org/ICML2025/interpretability/deltashap_explaining_prediction_evolutions_in_online_patient_monitoring_with_sha/)
 
 ## TL;DR
 

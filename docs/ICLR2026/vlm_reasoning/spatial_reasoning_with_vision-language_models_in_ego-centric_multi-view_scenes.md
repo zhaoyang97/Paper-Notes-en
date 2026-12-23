@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7f282ed5c2c8faf3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/spatial_reasoning_with_vision-language_models_in_ego-centric_multi-view_scenes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/spatial_reasoning_with_vision-language_models_in_ego-centric_multi-view_scenes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spatial Reasoning with Vision-Language Models in Ego-Centric Multi-View Scenes
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fqehqG4WvL](https://openreview.net/forum?id=fqehqG4WvL)  
 **Code**: Available (Project page / Supplementary materials)  
 **Area**: Multimodal VLM / Spatial Reasoning / Embodied AI  
-**Keywords**: Ego-centric Multi-view, 3D Spatial Reasoning, Cognitive Map, Training-free, VLM benchmark
+**Keywords**: Ego-centric Multi-view, 3D Spatial Reasoning, Cognitive Map, Training-free, VLM benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/spatial_reasoning_with_vision-language_models_in_ego-centric_multi-view_scenes/](https://en.papernotes.org/ICLR2026/vlm_reasoning/spatial_reasoning_with_vision-language_models_in_ego-centric_multi-view_scenes/)  
 
 ## TL;DR
 Addressing ego-centric multi-view scenarios (e.g., autonomous driving/robotics) where cameras simultaneously cover front, rear, left, and right views, this paper establishes the first outdoor 3D spatial reasoning benchmark, Ego3D-Bench (8.6K QA). It proposes **Ego3D-VLM**, a **training-free, plug-and-play** framework that localizes queried objects in 3D global coordinates to generate a compact "textual cognitive map." Feeding this map into any VLM improves MCQA accuracy by an average of 12% and reduces absolute distance RMSE by an average of 56%.

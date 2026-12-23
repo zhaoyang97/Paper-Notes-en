@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6da11238c9691f49
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/gdr-learners_orthogonal_learning_of_generative_models_for_potential_outcomes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/gdr-learners_orthogonal_learning_of_generative_models_for_potential_outcomes/) for clean math rendering, diagrams, and cross-venue search.
+
 # GDR-learners: Orthogonal Learning of Generative Models for Potential Outcomes
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 6da11238c9691f49
 **Code**: [https://github.com/Valentyn1997/gdr-learners](https://github.com/Valentyn1997/gdr-learners)  
 **Area**: Causal Inference / Generative Models / Potential Outcome Distributions  
 **Keywords**: Conditional Distribution of Potential Outcomes (CDPO), Neyman-orthogonality, Doubly Robust, quasi-oracle efficiency, conditional generative models  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/gdr-learners_orthogonal_learning_of_generative_models_for_potential_outcomes/](https://en.papernotes.org/ICLR2026/causal_inference/gdr-learners_orthogonal_learning_of_generative_models_for_potential_outcomes/)  
 
 ## TL;DR
 This paper proposes a suite of universal **Neyman-orthogonal (doubly robust) generative learners, GDR-learners**. These learners integrate any SOTA conditional generative model (NF / GAN / VAE / Diffusion) into a two-stage objective loss that is first-order insensitive to nuisance estimation errors. This allows for estimating the **entire conditional distribution** of potential outcomes (rather than just the expectation) with "quasi-oracle efficiency + rate double robustness."

@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 61a147d2028cff21
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/interpretability/to_steer_or_not_to_steer_mechanistic_error_reduction_with_abstention_for_languag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/interpretability/to_steer_or_not_to_steer_mechanistic_error_reduction_with_abstention_for_languag/) for clean math rendering, diagrams, and cross-venue search.
+
 # To Steer or Not to Steer? Mechanistic Error Reduction with Abstention for Language Models
 
 **Conference**: ICML2025  
 **arXiv**: [2510.13290](https://arxiv.org/abs/2510.13290)  
 **Code**: Not provided  
 **Area**: Interpretability  
-**Keywords**: activation steering, mechanistic intervention, error mitigation, hallucination, language models, abstention, probe-based steering
+**Keywords**: activation steering, mechanistic intervention, error mitigation, hallucination, language models, abstention, probe-based steering  
+**Web**: [https://en.papernotes.org/ICML2025/interpretability/to_steer_or_not_to_steer_mechanistic_error_reduction_with_abstention_for_languag/](https://en.papernotes.org/ICML2025/interpretability/to_steer_or_not_to_steer_mechanistic_error_reduction_with_abstention_for_languag/)  
 
 ## TL;DR
 

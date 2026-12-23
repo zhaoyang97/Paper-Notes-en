@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 12c4089f4fca0ee7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/multimodal_distribution_matching_for_vision-language_dataset_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/multimodal_distribution_matching_for_vision-language_dataset_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multimodal Distribution Matching for Vision-Language Dataset Distillation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.23482](https://arxiv.org/abs/2605.23482)  
 **Code**: Yes (Project Page)  
 **Area**: Multimodal VLM / Dataset Distillation  
-**Keywords**: Dataset Distillation, Distribution Matching, Image-Text Retrieval, Geometry-Aware, Cross-Architecture Generalization
+**Keywords**: Dataset Distillation, Distribution Matching, Image-Text Retrieval, Geometry-Aware, Cross-Architecture Generalization  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/multimodal_distribution_matching_for_vision-language_dataset_distillation/](https://en.papernotes.org/CVPR2026/multimodal_vlm/multimodal_distribution_matching_for_vision-language_dataset_distillation/)  
 
 ## TL;DR
 This paper proposes MDM (Multimodal Distribution Matching), a geometry-aware distribution matching framework for image-text dataset distillation. By intervening simultaneously at the data, model, and loss levels (joint space clustering initialization + angle-guided weight interpolation + geodesic kernel energy matching on the unit hypersphere), it directly aligns the joint distribution of real and synthetic data via single-level optimization. This reduces distillation costs by up to 98% compared to the trajectory-matching SOTA (LoRS) while outperforming baselines in cross-architecture generalization.

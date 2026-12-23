@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3b87ad983845e101
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/context_parroting_a_simple_but_tough-to-beat_baseline_for_foundation_models_in_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/context_parroting_a_simple_but_tough-to-beat_baseline_for_foundation_models_in_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # Context parroting: A simple but tough-to-beat baseline for foundation models in scientific machine learning
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=EUAXc9Hlvm](https://openreview.net/forum?id=EUAXc9Hlvm)  
 **Code**: https://github.com/y-z-zhang/parroting  
 **Area**: Time-series Foundation Models / Chaotic Systems / Scientific Machine Learning  
-**Keywords**: Context Parroting, Zero-shot Forecasting, Chaotic Dynamical Systems, Time-series Foundation Models, In-context Scaling Law
+**Keywords**: Context Parroting, Zero-shot Forecasting, Chaotic Dynamical Systems, Time-series Foundation Models, In-context Scaling Law  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/context_parroting_a_simple_but_tough-to-beat_baseline_for_foundation_models_in_s/](https://en.papernotes.org/ICLR2026/time_series/context_parroting_a_simple_but_tough-to-beat_baseline_for_foundation_models_in_s/)  
 
 ## TL;DR
 The authors propose a minimalist baseline called "context parroting"—which simply identifies the most similar segment in historical trajectories and copies the subsequent evolution as the prediction. On zero-shot forecasting of low-dimensional chaos, turbulence, coupled oscillators, and ECG signals, this method **outperforms leading foundation models like Chronos, TimesFM, Time-MoE, Moirai, and DynaMix in both accuracy and long-term attractor reconstruction, while being six orders of magnitude cheaper in inference**, thereby exposing that current foundation models have not truly "learned physics."

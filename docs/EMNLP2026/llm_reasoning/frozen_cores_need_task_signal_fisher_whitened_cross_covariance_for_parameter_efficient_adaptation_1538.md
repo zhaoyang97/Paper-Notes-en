@@ -16,12 +16,16 @@ date: 2026-11-10
 content_hash: f4b479234ab4e94d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/frozen_cores_need_task_signal_fisher_whitened_cross_covariance_for_parameter_efficient_adaptation_1538/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/frozen_cores_need_task_signal_fisher_whitened_cross_covariance_for_parameter_efficient_adaptation_1538/) for clean math rendering, diagrams, and cross-venue search.
+
 # Frozen Cores Need Task Signal: Fisher-Whitened Cross-Covariance for Parameter-Efficient Adaptation
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1538/)  
 **Area**: LLM Reasoning  
-**Keywords**: Parameter-Efficient Fine-Tuning, Low-Rank Adaptation, Fisher Whitening, Frozen Subspace, Cross-Covariance
+**Keywords**: Parameter-Efficient Fine-Tuning, Low-Rank Adaptation, Fisher Whitening, Frozen Subspace, Cross-Covariance  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/frozen_cores_need_task_signal_fisher_whitened_cross_covariance_for_parameter_efficient_adaptation_1538/](https://en.papernotes.org/EMNLP2026/llm_reasoning/frozen_cores_need_task_signal_fisher_whitened_cross_covariance_for_parameter_efficient_adaptation_1538/)  
 
 ## TL;DR
 Addressing the challenge that low-rank adaptation methods obscure initial subspace quality due to movable factors, FCCA estimates signed input-error cross-covariance and diagonal Fisher moments during calibration, truncates singular directions in the local Fisher metric, and applies thin QR to construct rigid orthonormal bases, allowing fine-tuning of only an $r \times r$ core with 36.9K parameters (roughly $200\times$ fewer than LoRA) while matching full trainable adapter accuracy.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 99006d957ac715f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/calibration_of_structured_ignorance_certificates_for_diagnosing_unknown_unknowns/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/calibration_of_structured_ignorance_certificates_for_diagnosing_unknown_unknowns/) for clean math rendering, diagrams, and cross-venue search.
+
 # Calibration of Structured Ignorance Certificates for Diagnosing Unknown Unknowns in Reasoning Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.08571](https://arxiv.org/abs/2606.08571)  
 **Code**: TBD  
 **Area**: LLM Reasoning / Uncertainty Calibration  
-**Keywords**: Epistemic Uncertainty, Unknown Unknowns, GRPO, Structured Generation, Retrieval Planning
+**Keywords**: Epistemic Uncertainty, Unknown Unknowns, GRPO, Structured Generation, Retrieval Planning  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/calibration_of_structured_ignorance_certificates_for_diagnosing_unknown_unknowns/](https://en.papernotes.org/ICML2026/llm_reasoning/calibration_of_structured_ignorance_certificates_for_diagnosing_unknown_unknowns/)  
 
 ## TL;DR
 This paper proposes the **Structured Ignorance Certificate (SIC)**—an output format that mandates models, when encountering cross-domain problems exceeding their knowledge boundaries, to explicitly state via JSON "which two domains' intersection is missing, which concepts are required, and what should be retrieved" instead of hallucinating answers. Through a dataset of 7,347 automatically synthesized "Unknown Unknown" (UU) cross-domain problems and Group Relative Policy Optimization (GRPO) reinforcement fine-tuning, a 14B model learns to stably produce these certificates (99.46% JSON validity, 0.967 concept specificity).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ed48ece81255b35c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/code_intelligence/embedding_alignment_in_code_generation_for_audio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/code_intelligence/embedding_alignment_in_code_generation_for_audio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Embedding Alignment in Code Generation for Audio
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2508.05473](https://arxiv.org/abs/2508.05473)  
 **Code**: None  
 **Area**: Code Intelligence
-**Keywords**: code generation, audio embedding, contrastive learning, cross-modal alignment, live-coding
+**Keywords**: code generation, audio embedding, contrastive learning, cross-modal alignment, live-coding  
+**Web**: [https://en.papernotes.org/NeurIPS2025/code_intelligence/embedding_alignment_in_code_generation_for_audio/](https://en.papernotes.org/NeurIPS2025/code_intelligence/embedding_alignment_in_code_generation_for_audio/)  
 
 ## TL;DR
 

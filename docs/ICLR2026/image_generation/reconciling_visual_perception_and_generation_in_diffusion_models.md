@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b6ceffb359d8546f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/reconciling_visual_perception_and_generation_in_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/reconciling_visual_perception_and_generation_in_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reconciling Visual Perception and Generation in Diffusion Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yKC3CaFg8K](https://openreview.net/forum?id=yKC3CaFg8K)  
 **Code**: Open-sourced (labeled as GenRep in the paper, refer to the original text for links)  
 **Area**: Diffusion Models / Unified Perception and Generation  
-**Keywords**: Diffusion Models, Unified Perception and Generation, Monte Carlo Approximation, Gradient Alignment, Representation Learning
+**Keywords**: Diffusion Models, Unified Perception and Generation, Monte Carlo Approximation, Gradient Alignment, Representation Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/reconciling_visual_perception_and_generation_in_diffusion_models/](https://en.papernotes.org/ICLR2026/image_generation/reconciling_visual_perception_and_generation_in_diffusion_models/)  
 
 ## TL;DR
 GenRep performs discriminative perception and generative modeling simultaneously within a single diffusion model. It uses Monte Carlo methods to distill distribution knowledge from the diffusion model to perception tasks and conversely utilizes high-level semantics learned by perception to guide the generative denoising process. By employing gradient alignment to coordinate the two objectives, GenRep achieves leading performance across both perception and generation benchmarks.

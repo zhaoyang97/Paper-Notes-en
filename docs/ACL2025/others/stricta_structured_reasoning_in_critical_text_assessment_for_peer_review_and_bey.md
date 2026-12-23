@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 2d1022893b15be5d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/stricta_structured_reasoning_in_critical_text_assessment_for_peer_review_and_bey/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/stricta_structured_reasoning_in_critical_text_assessment_for_peer_review_and_bey/) for clean math rendering, diagrams, and cross-venue search.
+
 # STRICTA: Structured Reasoning in Critical Text Assessment for Peer Review and Beyond
 
 **Conference**: ACL 2025  
 **arXiv**: [2409.05367](https://arxiv.org/abs/2409.05367)  
 **Code**: [GitHub](https://github.com/UKPLab/acl2025-stricta)  
 **Area**: Others  
-**Keywords**: structured reasoning, peer review, causal model, text assessment, human-AI collaboration
+**Keywords**: structured reasoning, peer review, causal model, text assessment, human-AI collaboration  
+**Web**: [https://en.papernotes.org/ACL2025/others/stricta_structured_reasoning_in_critical_text_assessment_for_peer_review_and_bey/](https://en.papernotes.org/ACL2025/others/stricta_structured_reasoning_in_critical_text_assessment_for_peer_review_and_bey/)  
 
 ## TL;DR
 This paper proposes the STRICTA framework, which models text assessment as an explicit, step-by-step reasoning graph (workflow) based on Structured Causal Models (SCMs). By collecting a dataset of over 4,000 reasoning steps from more than 40 experts reviewing biomedical papers, the study finds that differences in prior knowledge are the primary cause of expert disagreement, and writing style has a causal impact on the final evaluation. Furthermore, while LLMs suffer from error propagation, this can be effectively mitigated with human supervision.

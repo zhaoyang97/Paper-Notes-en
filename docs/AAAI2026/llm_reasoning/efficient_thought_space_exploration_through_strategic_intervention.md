@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ca16263b8161645f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_reasoning/efficient_thought_space_exploration_through_strategic_intervention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_reasoning/efficient_thought_space_exploration_through_strategic_intervention/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Thought Space Exploration Through Strategic Intervention
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.10038](https://arxiv.org/abs/2511.10038)  
 **Code**: None  
 **Area**: LLM Reasoning
-**Keywords**: Reasoning Efficiency, Large-Small Model Collaboration, Thought Space Exploration, Distributional Inconsistency, Tree-Structured Reasoning
+**Keywords**: Reasoning Efficiency, Large-Small Model Collaboration, Thought Space Exploration, Distributional Inconsistency, Tree-Structured Reasoning  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_reasoning/efficient_thought_space_exploration_through_strategic_intervention/](https://en.papernotes.org/AAAI2026/llm_reasoning/efficient_thought_space_exploration_through_strategic_intervention/)  
 
 ## TL;DR
 This paper proposes the Hint-Practice Reasoning (HPR) framework, in which a large model (hinter) provides short hints at sparse critical tokens while a small model (practitioner) handles the majority of the reasoning. HPR achieves performance comparable to the self-consistency baseline using only 1/5 of the tokens, and improves accuracy by up to 5.1% under the same FLOPs budget.

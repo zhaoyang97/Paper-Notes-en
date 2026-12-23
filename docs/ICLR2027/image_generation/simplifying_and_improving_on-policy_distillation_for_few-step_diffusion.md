@@ -14,13 +14,17 @@ content_hash: 0b3304fa8a9a8582
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/image_generation/simplifying_and_improving_on-policy_distillation_for_few-step_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/image_generation/simplifying_and_improving_on-policy_distillation_for_few-step_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Simplifying and Improving On-Policy Distillation for Few-Step Diffusion
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.18472](https://arxiv.org/abs/2610.18472)  
 **OpenReview**: [https://openreview.net/forum?id=Gw5ySwdrU1](https://openreview.net/forum?id=Gw5ySwdrU1)  
 **Area**: Image Generation  
-**Keywords**: few-step diffusion distillation, on-policy distillation, velocity matching, proxy path, teacher repulsion
+**Keywords**: few-step diffusion distillation, on-policy distillation, velocity matching, proxy path, teacher repulsion  
+**Web**: [https://en.papernotes.org/ICLR2027/image_generation/simplifying_and_improving_on-policy_distillation_for_few-step_diffusion/](https://en.papernotes.org/ICLR2027/image_generation/simplifying_and_improving_on-policy_distillation_for_few-step_diffusion/)  
 
 ## TL;DR
 This paper introduces Simplified Matching Distillation (SMD), a purely regression-based on-policy distillation framework that augments simple velocity matching with a training-only zero-integral residual proxy (Pivot) and weak-teacher repulsion, achieving strong 4-NFE generation across image, editing, 3D, video, and 33B joint audio-video models without modifying the deployed student.

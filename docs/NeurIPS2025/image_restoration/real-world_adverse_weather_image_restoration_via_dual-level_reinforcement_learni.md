@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9091f55b202aecf2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_restoration/real-world_adverse_weather_image_restoration_via_dual-level_reinforcement_learni/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_restoration/real-world_adverse_weather_image_restoration_via_dual-level_reinforcement_learni/) for clean math rendering, diagrams, and cross-venue search.
+
 # Real-World Adverse Weather Image Restoration via Dual-Level Reinforcement Learning with High-Quality Cold Start
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.05095](https://arxiv.org/abs/2511.05095)  
 **Code**: [Available](https://github.com/xxclfy/AgentRL-Real-Weather)  
 **Area**: Image Restoration / Adverse Weather
-**Keywords**: adverse weather image restoration, reinforcement learning, GRPO, multi-agent system, no-reference image quality assessment
+**Keywords**: adverse weather image restoration, reinforcement learning, GRPO, multi-agent system, no-reference image quality assessment  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_restoration/real-world_adverse_weather_image_restoration_via_dual-level_reinforcement_learni/](https://en.papernotes.org/NeurIPS2025/image_restoration/real-world_adverse_weather_image_restoration_via_dual-level_reinforcement_learni/)  
 
 ## TL;DR
 This paper proposes a Dual-level Reinforcement Learning (DRL) framework that combines a physics-driven million-scale synthetic weather dataset, HFLS-Weather, for high-quality cold-start training, and achieves adaptive real-world adverse weather image restoration through Perturbation-driven Image Quality Optimization (PIQO) at the local level and global meta-controller multi-agent collaboration.

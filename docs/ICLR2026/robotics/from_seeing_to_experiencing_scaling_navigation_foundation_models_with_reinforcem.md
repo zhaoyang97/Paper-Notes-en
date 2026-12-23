@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e2c848935f621513
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/from_seeing_to_experiencing_scaling_navigation_foundation_models_with_reinforcem/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/from_seeing_to_experiencing_scaling_navigation_foundation_models_with_reinforcem/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Seeing to Experiencing: Scaling Navigation Foundation Models with Reinforcement Learning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: e2c848935f621513
 **Code**: [https://vail-ucla.github.io/S2E](https://vail-ucla.github.io/S2E) (Project homepage, code to be open-sourced)  
 **Area**: Robotics / Embodied Navigation / Navigation Foundation Models  
 **Keywords**: Navigation Foundation Models, Reinforcement Learning Post-training, Residual Attention, Anchor Distribution Matching, 3DGS Simulation Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/from_seeing_to_experiencing_scaling_navigation_foundation_models_with_reinforcem/](https://en.papernotes.org/ICLR2026/robotics/from_seeing_to_experiencing_scaling_navigation_foundation_models_with_reinforcem/)  
 
 ## TL;DR
 S2E proposes a hybrid learning framework "from seeing to experiencing": initial pre-training using anchor-guided Gaussian mixture distributions on 100 hours of real navigation videos, followed by RL post-training in simulation with a zero-initialized Residual Attention Module (RAM). By updating only the cross-attention branches, reactive capabilities for obstacle and pedestrian avoidance are injected, allowing navigation foundation models to break through the scaling ceiling of purely offline data and achieve zero-shot transfer to real wheeled and quadruped robots.

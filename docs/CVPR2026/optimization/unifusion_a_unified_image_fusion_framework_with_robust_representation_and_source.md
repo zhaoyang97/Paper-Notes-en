@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 91b6f5cc82681918
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/optimization/unifusion_a_unified_image_fusion_framework_with_robust_representation_and_source/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/optimization/unifusion_a_unified_image_fusion_framework_with_robust_representation_and_source/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniFusion: A Unified Image Fusion Framework with Robust Representation and Source-Aware Preservation
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.14214](https://arxiv.org/abs/2603.14214)  
 **Code**: [dusongcheng/UniFusion](https://github.com/dusongcheng/UniFusion)  
 **Area**: Optimization  
-**Keywords**: unified image fusion, DINOv3, bilevel optimization, reconstruction alignment, cross-task generalization
+**Keywords**: unified image fusion, DINOv3, bilevel optimization, reconstruction alignment, cross-task generalization  
+**Web**: [https://en.papernotes.org/CVPR2026/optimization/unifusion_a_unified_image_fusion_framework_with_robust_representation_and_source/](https://en.papernotes.org/CVPR2026/optimization/unifusion_a_unified_image_fusion_framework_with_robust_representation_and_source/)  
 
 ## TL;DR
 

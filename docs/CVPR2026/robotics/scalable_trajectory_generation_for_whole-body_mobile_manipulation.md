@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 268d764c95f8024d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/scalable_trajectory_generation_for_whole-body_mobile_manipulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/scalable_trajectory_generation_for_whole-body_mobile_manipulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scalable Trajectory Generation for Whole-Body Mobile Manipulation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Niu_Scalable_Trajectory_Generation_for_Whole-Body_Mobile_Manipulation_CVPR_2026_paper.html)  
 **Code**: https://automoma.pages.dev/ (Project Page)  
 **Area**: Robotics / Embodied AI  
-**Keywords**: Whole-body mobile manipulation, trajectory generation, GPU-accelerated motion planning, augmented kinematic representation, imitation learning
+**Keywords**: Whole-body mobile manipulation, trajectory generation, GPU-accelerated motion planning, augmented kinematic representation, imitation learning  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/scalable_trajectory_generation_for_whole-body_mobile_manipulation/](https://en.papernotes.org/CVPR2026/robotics/scalable_trajectory_generation_for_whole-body_mobile_manipulation/)  
 
 ## TL;DR
 AutoMoMa unifies the mobile base, robotic arm, and the manipulated object into a single "Augmented Kinematic Representation (AKR)," then offloads trajectory optimization and collision detection to the GPU for batch parallelism. This enables the automatic synthesis of 500,000 physically feasible whole-body coordinated trajectories at a rate of 5,000 per GPU-hour (approximately 80x faster than CPU baselines), proving that the fundamental bottleneck previously hindering whole-body mobile manipulation policy learning was data scale rather than algorithms.

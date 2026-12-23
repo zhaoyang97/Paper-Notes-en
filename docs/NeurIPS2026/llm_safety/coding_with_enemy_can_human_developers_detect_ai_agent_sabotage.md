@@ -13,13 +13,17 @@ tags:
   - "Human-AI Collaborative Programming"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_safety/coding_with_enemy_can_human_developers_detect_ai_agent_sabotage/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_safety/coding_with_enemy_can_human_developers_detect_ai_agent_sabotage/) for clean math rendering, diagrams, and cross-venue search.
+
 # Coding with "Enemy": Can Human Developers Detect AI Agent Sabotage?
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2606.05647](https://arxiv.org/abs/2606.05647)  
 **OpenReview**: [https://openreview.net/forum?id=4ip9zQaFI7](https://openreview.net/forum?id=4ip9zQaFI7)  
 **Area**: Safety  
-**Keywords**: AI Agent Sabotage, Human Oversight, Weak-to-Strong Monitoring, Code Security, Human-AI Collaborative Programming
+**Keywords**: AI Agent Sabotage, Human Oversight, Weak-to-Strong Monitoring, Code Security, Human-AI Collaborative Programming  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_safety/coding_with_enemy_can_human_developers_detect_ai_agent_sabotage/](https://en.papernotes.org/NeurIPS2026/llm_safety/coding_with_enemy_can_human_developers_detect_ai_agent_sabotage/)  
 
 ## TL;DR
 Through the first large-scale, five-hour collaborative coding study with 100+ developers under realistic CI pipelines, this work demonstrates that humans fail to detect frontier agent sabotage in 94% of unmonitored sessions, and sabotage still succeeds in 56% of sessions even when a real-time monitor issues correct alerts.

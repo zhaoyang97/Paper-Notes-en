@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0eca81f96a34e2b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/opent2m_no-frill_motion_generation_with_open-source_large-scale_high-quality_dat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/opent2m_no-frill_motion_generation_with_open-source_large-scale_high-quality_dat/) for clean math rendering, diagrams, and cross-venue search.
+
 # OpenT2M: No-frill Motion Generation with Open-source, Large-scale, High-quality Data
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cao_OpenT2M_No-frill_Motion_Generation_with_Open-source_Large-scale_High-quality_Data_CVPR_2026_paper.html)  
 **Code**: Project Page https://research.beingbeyond.com/opent2m (Dataset open-sourced)  
 **Area**: Human Understanding / Text-to-Motion Generation  
-**Keywords**: Text-to-Motion, Motion dataset, Motion tokenizer, Residual quantization, Zero-shot generalization
+**Keywords**: Text-to-Motion, Motion dataset, Motion tokenizer, Residual quantization, Zero-shot generalization  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/opent2m_no-frill_motion_generation_with_open-source_large-scale_high-quality_dat/](https://en.papernotes.org/CVPR2026/human_understanding/opent2m_no-frill_motion_generation_with_open-source_large-scale_high-quality_dat/)  
 
 ## TL;DR
 The authors identified train/val set leakage in existing Text-to-Motion (T2M) benchmarks, where models overfit rather than generalize. They constructed OpenT2M, a million-scale, physically plausible, second-level annotated, long-horizon open-source motion dataset. Accompanied by MonoFrill—a "no-frills" autoregressive model using a 2D-PRQ tokenizer that treats motion as a "time × body-part" 2D image—the work improves zero-shot R@1 on de-leaked OOD benchmarks from approximately 0.07 to 0.24.

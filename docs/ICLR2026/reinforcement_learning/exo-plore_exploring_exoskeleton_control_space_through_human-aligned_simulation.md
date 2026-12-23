@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6c75e71452c2081a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/exo-plore_exploring_exoskeleton_control_space_through_human-aligned_simulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/exo-plore_exploring_exoskeleton_control_space_through_human-aligned_simulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exo-Plore: Exploring Exoskeleton Control Space through Human-Aligned Simulation
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 6c75e71452c2081a
 **Code**: [Project Page](https://daebangstn.github.io/exo-plore/)  
 **Area**: Reinforcement Learning  
 **Keywords**: exoskeleton optimization, neuromechanical simulation, deep reinforcement learning, human-in-the-loop, surrogate optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/exo-plore_exploring_exoskeleton_control_space_through_human-aligned_simulation/](https://en.papernotes.org/ICLR2026/reinforcement_learning/exo-plore_exploring_exoskeleton_control_space_through_human-aligned_simulation/)  
 
 ## TL;DR
 

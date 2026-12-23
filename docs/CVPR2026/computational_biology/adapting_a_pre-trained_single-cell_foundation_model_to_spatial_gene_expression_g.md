@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2d1a44772ebe40c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/computational_biology/adapting_a_pre-trained_single-cell_foundation_model_to_spatial_gene_expression_g/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/computational_biology/adapting_a_pre-trained_single-cell_foundation_model_to_spatial_gene_expression_g/) for clean math rendering, diagrams, and cross-venue search.
+
 # HINGE: Adapting a Pre-trained Single-Cell Foundation Model to Spatial Gene Expression Generation from Histology Images
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.19766](https://arxiv.org/abs/2603.19766)  
 **Code**: [https://github.com/donghaifang/HINGE](https://github.com/donghaifang/HINGE)  
 **Area**: Biomedical Images / Generative Models  
-**Keywords**: Spatial Transcriptomics, Single-cell Foundation Models, Masked Diffusion, Histology-conditioned Generation, SoftAdaLN
+**Keywords**: Spatial Transcriptomics, Single-cell Foundation Models, Masked Diffusion, Histology-conditioned Generation, SoftAdaLN  
+**Web**: [https://en.papernotes.org/CVPR2026/computational_biology/adapting_a_pre-trained_single-cell_foundation_model_to_spatial_gene_expression_g/](https://en.papernotes.org/CVPR2026/computational_biology/adapting_a_pre-trained_single-cell_foundation_model_to_spatial_gene_expression_g/)  
 
 ## TL;DR
 The HINGE framework is proposed to adapt a pre-trained expression-space single-cell foundation model (sc-FM, CellFM) into a histology image-conditioned spatial gene expression generator. This is achieved by lightweight injection of visual context via identity-initialized SoftAdaLN modulation, alignment with pre-training objectives through an expression-space masked diffusion process, and training stabilization via a warm-start curriculum. It achieves SOTA results across three ST datasets while maintaining superior gene co-expression consistency.

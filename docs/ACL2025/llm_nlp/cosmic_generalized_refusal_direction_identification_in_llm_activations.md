@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e4b5b425efdf7b25
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/cosmic_generalized_refusal_direction_identification_in_llm_activations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/cosmic_generalized_refusal_direction_identification_in_llm_activations/) for clean math rendering, diagrams, and cross-venue search.
+
 # COSMIC: Generalized Refusal Direction Identification in LLM Activations
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.00085](https://arxiv.org/abs/2506.00085)  
 **Code**: [https://github.com/wang-research-lab/COSMIC](https://github.com/wang-research-lab/COSMIC)  
 **Area**: LLM/NLP / Interpretability / LLM Safety  
-**Keywords**: Refusal direction, Cosine similarity, Activation space intervention, Direction selection, Adversarial robustness
+**Keywords**: Refusal direction, Cosine similarity, Activation space intervention, Direction selection, Adversarial robustness  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/cosmic_generalized_refusal_direction_identification_in_llm_activations/](https://en.papernotes.org/ACL2025/llm_nlp/cosmic_generalized_refusal_direction_identification_in_llm_activations/)  
 
 ## TL;DR
 

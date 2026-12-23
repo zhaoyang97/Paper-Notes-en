@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 20dc433084302967
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/the_tutor-pupil_augmentation_enhancing_learning_and_interpretability_via_input_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/the_tutor-pupil_augmentation_enhancing_learning_and_interpretability_via_input_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Tutor-Pupil Augmentation: Enhancing Learning and Interpretability via Input Corrections
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TvP90DWijM](https://openreview.net/forum?id=TvP90DWijM)  
 **Code**: None  
 **Area**: Interpretability  
-**Keywords**: Model Augmentation, Interpretability, Input Correction, Residual Modeling, Diagnostic Tools
+**Keywords**: Model Augmentation, Interpretability, Input Correction, Residual Modeling, Diagnostic Tools  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/the_tutor-pupil_augmentation_enhancing_learning_and_interpretability_via_input_c/](https://en.papernotes.org/ICLR2026/interpretability/the_tutor-pupil_augmentation_enhancing_learning_and_interpretability_via_input_c/)  
 
 ## TL;DR
 This paper proposes the Tutor-Pupil augmentation framework: maintaining a fixed, interpretable "Pupil" model for the primary task, while training a flexible "Tutor" model to apply a minimal perturbation $\epsilon$ in the **input space** to "correct" samples the Pupil fails on. Since corrections occur at the input level and are constrained to be minimal, these corrections serve as a diagnostic map that reveals where and why the Pupil fails, simultaneously achieving performance gains and interpretability.

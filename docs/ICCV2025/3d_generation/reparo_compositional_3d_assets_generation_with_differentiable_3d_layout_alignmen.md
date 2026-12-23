@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b99dcdea5bea2c38
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_generation/reparo_compositional_3d_assets_generation_with_differentiable_3d_layout_alignmen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_generation/reparo_compositional_3d_assets_generation_with_differentiable_3d_layout_alignmen/) for clean math rendering, diagrams, and cross-venue search.
+
 # REPARO: Compositional 3D Assets Generation with Differentiable 3D Layout Alignment
 
 **Conference**: ICCV 2025
 **arXiv**: [2405.18525](https://arxiv.org/abs/2405.18525)  
 **Code**: [Project Page](https://reparo-3d.github.io/)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Compositional 3D Generation, Differentiable Rendering, Optimal Transport, Layout Alignment, Multi-Object Scene
+**Keywords**: Compositional 3D Generation, Differentiable Rendering, Optimal Transport, Layout Alignment, Multi-Object Scene  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_generation/reparo_compositional_3d_assets_generation_with_differentiable_3d_layout_alignmen/](https://en.papernotes.org/ICCV2025/3d_generation/reparo_compositional_3d_assets_generation_with_differentiable_3d_layout_alignmen/)  
 
 ## TL;DR
 

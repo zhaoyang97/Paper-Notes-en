@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2308c5420737b133
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/self_supervised/adaptive_multihead_contrastive_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/self_supervised/adaptive_multihead_contrastive_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Multi-head Contrastive Learning
 
 **Conference**: ECCV 2024  
 **arXiv**: [2310.05615](https://arxiv.org/abs/2310.05615)  
 **Code**: Yes  
 **Area**: Object Detection  
-**Keywords**: Contrastive Learning, Multi-head Projection, Adaptive Temperature, Similarity Modeling, Data Augmentation
+**Keywords**: Contrastive Learning, Multi-head Projection, Adaptive Temperature, Similarity Modeling, Data Augmentation  
+**Web**: [https://en.papernotes.org/ECCV2024/self_supervised/adaptive_multihead_contrastive_learning/](https://en.papernotes.org/ECCV2024/self_supervised/adaptive_multihead_contrastive_learning/)  
 
 ## TL;DR
 This paper proposes Adaptive Multi-head Contrastive Learning (AMCL), which generates different feature perspectives through multiple projection heads and independently weights each sample pair using an adaptive temperature mechanism derived from Maximum Likelihood Estimation (MLE). This effectively resolves the overlap in similarity distributions of positive and negative samples under diverse data augmentations, consistently improving the performance of SimCLR, MoCo, and Barlow Twins.

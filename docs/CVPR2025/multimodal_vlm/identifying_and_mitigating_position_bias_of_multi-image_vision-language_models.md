@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3ed30a7d32d34cb3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/identifying_and_mitigating_position_bias_of_multi-image_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/identifying_and_mitigating_position_bias_of_multi-image_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Identifying and Mitigating Position Bias of Multi-image Vision-Language Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.13792](https://arxiv.org/abs/2503.13792)  
 **Code**: [https://github.com/xytian1008/sofa](https://github.com/xytian1008/sofa)  
 **Area**: Multimodal VLM  
-**Keywords**: Multi-image Reasoning, Position Bias, Attention Mechanism, Large Vision-Language Models, Training-free Method
+**Keywords**: Multi-image Reasoning, Position Bias, Attention Mechanism, Large Vision-Language Models, Training-free Method  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/identifying_and_mitigating_position_bias_of_multi-image_vision-language_models/](https://en.papernotes.org/CVPR2025/multimodal_vlm/identifying_and_mitigating_position_bias_of_multi-image_vision-language_models/)  
 
 ## TL;DR
 

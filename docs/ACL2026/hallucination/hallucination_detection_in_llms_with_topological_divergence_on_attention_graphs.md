@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e2d59a95a5bb090e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/hallucination/hallucination_detection_in_llms_with_topological_divergence_on_attention_graphs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/hallucination/hallucination_detection_in_llms_with_topological_divergence_on_attention_graphs/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hallucination Detection in LLMs with Topological Divergence on Attention Graphs
 
 **Conference**: ACL 2026  
 **arXiv**: [2504.10063](https://arxiv.org/abs/2504.10063)  
 **Code**: https://github.com/sb-ai-lab/TOHA  
 **Area**: Hallucination Detection  
-**Keywords**: TDA, Attention Graphs, Manifold Topology Divergence, Hallucination-aware Heads, Training-free
+**Keywords**: TDA, Attention Graphs, Manifold Topology Divergence, Hallucination-aware Heads, Training-free  
+**Web**: [https://en.papernotes.org/ACL2026/hallucination/hallucination_detection_in_llms_with_topological_divergence_on_attention_graphs/](https://en.papernotes.org/ACL2026/hallucination/hallucination_detection_in_llms_with_topological_divergence_on_attention_graphs/)  
 
 ## TL;DR
 TOHA treats the LLM attention matrix as a weighted graph, utilizes Manifold Topology Divergence from topological data analysis (TDA) to measure the "topological novelty of the response subgraph relative to the prompt subgraph," and discovers "hallucination-aware heads" that are stable across datasets. Averaging only 10 such heads achieves a training-free solution in RAG scenarios that is 70× faster than SelfCheckGPT with significantly leading ROC-AUC.

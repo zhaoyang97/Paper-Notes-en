@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9883dab8aab22d4e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/recommender/rethinking_contrastive_learning_for_graph_collaborative_filtering_limitations_an/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/recommender/rethinking_contrastive_learning_for_graph_collaborative_filtering_limitations_an/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Contrastive Learning for Graph Collaborative Filtering: Limitations and a Simple Remedy
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.24015](https://arxiv.org/abs/2605.24015)  
 **Code**: https://github.com/geon0325/NT-SSM  
 **Area**: Recommender Systems / Graph Collaborative Filtering  
-**Keywords**: Graph Collaborative Filtering, Contrastive Learning, Sampled Softmax, Multi-hop Neighbors, Type-aware
+**Keywords**: Graph Collaborative Filtering, Contrastive Learning, Sampled Softmax, Multi-hop Neighbors, Type-aware  
+**Web**: [https://en.papernotes.org/ICML2026/recommender/rethinking_contrastive_learning_for_graph_collaborative_filtering_limitations_an/](https://en.papernotes.org/ICML2026/recommender/rethinking_contrastive_learning_for_graph_collaborative_filtering_limitations_an/)  
 
 ## TL;DR
 The authors decompose the forward prediction of LightGCN into a "sum of learnable weights of multi-hop neighbor pairs." They find that the Sampled Softmax (SSM) loss only weights based on the structural similarity of the item-side neighbors and treats all four types of neighbor pairs (UU/II/UI/IU) indiscriminately. Consequently, they propose NT-SSM, which incorporates user-side structural similarity into the gradient and calibrates weighting strategies according to neighbor pair types, consistently outperforming SSM across four datasets and various GCF backbones.

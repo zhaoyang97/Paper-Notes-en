@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2de4c29e3e0dc395
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/movis_enhancing_multi-object_novel_view_synthesis_for_indoor_scenes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/movis_enhancing_multi-object_novel_view_synthesis_for_indoor_scenes/) for clean math rendering, diagrams, and cross-venue search.
+
 # MOVIS: Enhancing Multi-Object Novel View Synthesis for Indoor Scenes
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.11457](https://arxiv.org/abs/2412.11457)  
 **Code**: [Project Page](https://jason-aplp.github.io/MOVIS/)  
 **Area**: Image Generation  
-**Keywords**: novel view synthesis, multi-object, structure-aware diffusion, timestep scheduling, cross-view consistency
+**Keywords**: novel view synthesis, multi-object, structure-aware diffusion, timestep scheduling, cross-view consistency  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/movis_enhancing_multi-object_novel_view_synthesis_for_indoor_scenes/](https://en.papernotes.org/CVPR2025/image_generation/movis_enhancing_multi-object_novel_view_synthesis_for_indoor_scenes/)  
 
 ## TL;DR
 

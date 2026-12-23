@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8ca729a57459ba0d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/depth_stereo/video_depth_without_video_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/depth_stereo/video_depth_without_video_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Video Depth Without Video Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.19189](https://arxiv.org/abs/2411.19189)  
 **Code**: [https://rollingdepth.github.io](https://rollingdepth.github.io)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Video Depth Estimation, Monocular Depth, Latent Diffusion Models, Temporal Consistency, Rolling Inference
+**Keywords**: Video Depth Estimation, Monocular Depth, Latent Diffusion Models, Temporal Consistency, Rolling Inference  
+**Web**: [https://en.papernotes.org/CVPR2025/depth_stereo/video_depth_without_video_models/](https://en.papernotes.org/CVPR2025/depth_stereo/video_depth_without_video_models/)  
 
 ## TL;DR
 

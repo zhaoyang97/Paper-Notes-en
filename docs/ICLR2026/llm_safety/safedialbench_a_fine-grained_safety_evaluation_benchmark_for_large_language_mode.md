@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9ace2adac5f86c2f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/safedialbench_a_fine-grained_safety_evaluation_benchmark_for_large_language_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/safedialbench_a_fine-grained_safety_evaluation_benchmark_for_large_language_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # SafeDialBench: A Fine-grained Safety Evaluation Benchmark for LLMs in Multi-turn Dialogues and Diverse Jailbreak Attacks
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KFjtRqVnKH](https://openreview.net/forum?id=KFjtRqVnKH)  
 **Project Page**: https://safedialbench.github.io/  
 **Area**: LLM Safety / Safety Evaluation Benchmark  
-**Keywords**: Multi-turn Dialogue Safety, Jailbreak Attack, Safety Taxonomy, Fine-grained Evaluation, Bilingual Benchmark
+**Keywords**: Multi-turn Dialogue Safety, Jailbreak Attack, Safety Taxonomy, Fine-grained Evaluation, Bilingual Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/safedialbench_a_fine-grained_safety_evaluation_benchmark_for_large_language_mode/](https://en.papernotes.org/ICLR2026/llm_safety/safedialbench_a_fine-grained_safety_evaluation_benchmark_for_large_language_mode/)  
 
 ## TL;DR
 This paper introduces SafeDialBench—a safety evaluation benchmark covering 6 safety dimensions, 7 jailbreak attacks, 22 dialogue scenarios, and 4,053 bilingual (Chinese-English) multi-turn dialogues. It is accompanied by a fine-grained evaluation framework that decomposes "safety" into three capabilities: risk identification, handling unsafe information, and maintaining consistency. This approach allows for a more precise characterization of the safety weaknesses in 19 LLMs compared to traditional "single-turn + single-attack" benchmarks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 736c52a51cf0faae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/dynamic_multi-sample_mixup_with_gradient_exploration_for_open-set_graph_anomaly_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/dynamic_multi-sample_mixup_with_gradient_exploration_for_open-set_graph_anomaly_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic Multi-sample Mixup with Gradient Exploration for Open-set Graph Anomaly Detection
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=zefuSJ3nOg](https://openreview.net/forum?id=zefuSJ3nOg)  
 **Code**: https://github.com/yucy324/DEMO  
 **Area**: Graph Learning / Graph Anomaly Detection  
-**Keywords**: Open-set Graph Anomaly Detection, Multi-sample Mixup, Energy Gradient, Pseudo-labeling, Memory Bank
+**Keywords**: Open-set Graph Anomaly Detection, Multi-sample Mixup, Energy Gradient, Pseudo-labeling, Memory Bank  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/dynamic_multi-sample_mixup_with_gradient_exploration_for_open-set_graph_anomaly_/](https://en.papernotes.org/ICLR2026/graph_learning/dynamic_multi-sample_mixup_with_gradient_exploration_for_open-set_graph_anomaly_/)  
 
 ## TL;DR
 Addressing the challenge of open-set graph anomaly detection (GAD)—where models only see a few anomaly types during training but must detect never-before-seen anomalies during inference—this paper proposes DEMO. It uses dynamic multi-sample Mixup to fuse seen anomalies into diverse synthetic anomalies to expand decision boundaries, employs energy gradient feedback to dynamically reweight samples, and utilizes memory-guided class-adaptive thresholds for reliable pseudo-labeling. DEMO consistently outperforms various GAD baselines across six graph datasets.

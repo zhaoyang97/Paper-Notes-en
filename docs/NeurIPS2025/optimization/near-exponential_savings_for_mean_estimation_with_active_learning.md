@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f834a71f44fda524
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/near-exponential_savings_for_mean_estimation_with_active_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/near-exponential_savings_for_mean_estimation_with_active_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Near-Exponential Savings for Mean Estimation with Active Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.05736](https://arxiv.org/abs/2511.05736)  
 **Code**: [R Package: PartiBandits](https://cran.r-project.org/)  
 **Area**: Optimization
-**Keywords**: Active Learning, Mean Estimation, Stratified Sampling, UCB Algorithm, Minimax Optimality
+**Keywords**: Active Learning, Mean Estimation, Stratified Sampling, UCB Algorithm, Minimax Optimality  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/near-exponential_savings_for_mean_estimation_with_active_learning/](https://en.papernotes.org/NeurIPS2025/optimization/near-exponential_savings_for_mean_estimation_with_active_learning/)  
 
 ## TL;DR
 

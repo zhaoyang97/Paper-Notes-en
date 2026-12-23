@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 96e55f00780936f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/computational_biology/advancing_cancer_prognosis_with_hierarchical_fusion_of_genomic_proteomic_and_pat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/computational_biology/advancing_cancer_prognosis_with_hierarchical_fusion_of_genomic_proteomic_and_pat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Advancing Cancer Prognosis with Hierarchical Fusion of Genomic, Proteomic and Pathology Imaging Data from a Systems Biology Perspective
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 96e55f00780936f5
 **Code**: None  
 **Area**: Computational Biology / Multimodal Survival Prediction  
 **Keywords**: Cancer Prognosis, Multi-omics Fusion, Proteome, Hypergraph Learning, Whole Slide Imaging  
+**Web**: [https://en.papernotes.org/CVPR2026/computational_biology/advancing_cancer_prognosis_with_hierarchical_fusion_of_genomic_proteomic_and_pat/](https://en.papernotes.org/CVPR2026/computational_biology/advancing_cancer_prognosis_with_hierarchical_fusion_of_genomic_proteomic_and_pat/)  
 
 ## TL;DR
 HFGPI explicitly models the "gene → protein → tissue morphology" systems biology cascade as a hierarchical fusion pipeline. It utilizes graph-aware cross-attention to characterize gene-to-protein regulation and hypergraphs to link proteins to pathology patches. On 5 TCGA cohorts, it achieves an average C-index of 0.753 for survival prediction, outperforming all Prev. SOTA.

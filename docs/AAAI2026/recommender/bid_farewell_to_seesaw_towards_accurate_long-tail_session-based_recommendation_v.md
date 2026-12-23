@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7cbb2ff6d53c0f59
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/recommender/bid_farewell_to_seesaw_towards_accurate_long-tail_session-based_recommendation_v/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/recommender/bid_farewell_to_seesaw_towards_accurate_long-tail_session-based_recommendation_v/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bid Farewell to Seesaw: Towards Accurate Long-tail Session-based Recommendation via Dual Constraints of Hybrid Intents
 
 **Conference**: AAAI 2026 Oral  
@@ -22,7 +25,8 @@ content_hash: 7cbb2ff6d53c0f59
 **Authors**: Xiao Wang, Ke Qin, Dongyang Zhang, Xiurui Xie, Shuang Liang
 **Code**: Not released  
 **Area**: Recommender Systems
-**Keywords**: Session-based recommendation, long-tail distribution, hybrid intents, spectral clustering, contrastive learning
+**Keywords**: Session-based recommendation, long-tail distribution, hybrid intents, spectral clustering, contrastive learning  
+**Web**: [https://en.papernotes.org/AAAI2026/recommender/bid_farewell_to_seesaw_towards_accurate_long-tail_session-based_recommendation_v/](https://en.papernotes.org/AAAI2026/recommender/bid_farewell_to_seesaw_towards_accurate_long-tail_session-based_recommendation_v/)  
 
 ## TL;DR
 

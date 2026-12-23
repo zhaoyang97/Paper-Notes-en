@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5131fd38b02ba9dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/prismm-bench_a_benchmark_of_peer-review_grounded_multimodal_inconsistencies/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/prismm-bench_a_benchmark_of_peer-review_grounded_multimodal_inconsistencies/) for clean math rendering, diagrams, and cross-venue search.
+
 # PRISMM-Bench: A Benchmark of Peer-Review Grounded Multimodal Inconsistencies
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.16505](https://arxiv.org/abs/2510.16505)  
 **Code**: [Project Page](https://da-luggas.github.io/prismm-bench/)  
 **Area**: Multimodal Evaluation / Scientific Documents  
-**Keywords**: Multimodal Consistency, Peer Review, Scientific Papers, LMM Benchmark, JSON Debiasing
+**Keywords**: Multimodal Consistency, Peer Review, Scientific Papers, LMM Benchmark, JSON Debiasing  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/prismm-bench_a_benchmark_of_peer-review_grounded_multimodal_inconsistencies/](https://en.papernotes.org/ICLR2026/multimodal_vlm/prismm-bench_a_benchmark_of_peer-review_grounded_multimodal_inconsistencies/)  
 
 ## TL;DR
 

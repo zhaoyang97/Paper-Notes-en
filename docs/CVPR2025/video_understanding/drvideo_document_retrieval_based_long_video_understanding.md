@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a566c4bf35eaad4e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/drvideo_document_retrieval_based_long_video_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/drvideo_document_retrieval_based_long_video_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # DrVideo: Document Retrieval Based Long Video Understanding
 
 **Conference**: CVPR 2025  
 **arXiv**: [2406.12846](https://arxiv.org/abs/2406.12846)  
 **Code**: None  
 **Area**: Video Understanding  
-**Keywords**: Long Video Understanding, Document Retrieval, LLM Agent, Information Augmentation, Chain-of-Thought
+**Keywords**: Long Video Understanding, Document Retrieval, LLM Agent, Information Augmentation, Chain-of-Thought  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/drvideo_document_retrieval_based_long_video_understanding/](https://en.papernotes.org/CVPR2025/video_understanding/drvideo_document_retrieval_based_long_video_understanding/)  
 
 ## TL;DR
 

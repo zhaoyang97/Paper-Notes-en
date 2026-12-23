@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 39b439105902989b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/openpros_a_large-scale_dataset_for_limited_view_prostate_ultrasound_computed_tom/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/openpros_a_large-scale_dataset_for_limited_view_prostate_ultrasound_computed_tom/) for clean math rendering, diagrams, and cross-venue search.
+
 # OpenPros: A Large-Scale Dataset for Limited View Prostate Ultrasound Computed Tomography
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kcFEpBagea](https://openreview.net/forum?id=kcFEpBagea)  
 **Code**: https://open-pros.github.io/ (Dataset and solver open-sourced)  
 **Area**: Medical Imaging / Datasets & Benchmarks  
-**Keywords**: Prostate USCT, Limited-view reconstruction, Speed-of-Sound inversion, Full-waveform simulation, Inverse problem benchmark
+**Keywords**: Prostate USCT, Limited-view reconstruction, Speed-of-Sound inversion, Full-waveform simulation, Inverse problem benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/openpros_a_large-scale_dataset_for_limited_view_prostate_ultrasound_computed_tom/](https://en.papernotes.org/ICLR2026/medical_imaging/openpros_a_large-scale_dataset_for_limited_view_prostate_ultrasound_computed_tom/)  
 
 ## TL;DR
 This paper constructs OpenPros, the first large-scale dataset for limited-view prostate Ultrasound Computed Tomography (USCT). By synthesizing anatomically realistic 3D Speed-of-Sound (SOS) volumes based on clinical MRI/CT and ex-vivo measurements, the authors generate 280,000 pairs of 2D SOS maps and full-waveform ultrasound data. Accompanied by an open-source FDTD solver and a physics/deep learning inversion benchmark, the work reveals that while deep learning models are fast and accurate, they still fail to resolve internal prostate micro-structures and struggle with cross-patient generalization.

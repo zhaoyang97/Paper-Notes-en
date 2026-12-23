@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fc7d3bbd567e5007
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/offline_multi-agent_reinforcement_learning_via_sequential_score_decomposition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/offline_multi-agent_reinforcement_learning_via_sequential_score_decomposition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Offline Multi-agent Reinforcement Learning via Sequential Score Decomposition
 
 **Conference**: ICML 2026  
 **arXiv**: [2505.05968](https://arxiv.org/abs/2505.05968)  
 **Code**: https://github.com/qiaodan-cuhk/OMSD  
 **Area**: Multi-Agent Reinforcement Learning / Offline RL / Diffusion Models  
-**Keywords**: Offline MARL, Multi-modal Behavior Policy, Sequential Decomposition, Diffusion Score, CTDE
+**Keywords**: Offline MARL, Multi-modal Behavior Policy, Sequential Decomposition, Diffusion Score, CTDE  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/offline_multi-agent_reinforcement_learning_via_sequential_score_decomposition/](https://en.papernotes.org/ICML2026/image_generation/offline_multi-agent_reinforcement_learning_via_sequential_score_decomposition/)  
 
 ## TL;DR
 OMSD replaces the traditional "independent marginal regression" behavioral constraint in offline MARL with a "chain conditional decomposition + one conditional diffusion model per agent" approach. By regularizing each agent's policy conditioned on the actions already selected by prefix agents, it avoids Out-of-Distribution (OOD) mismatches caused by "aligned marginals but misaligned joints" under multimodal joint behavior distributions. It improves average returns by +33% to +74% over existing SOTA on multiple MPE and MaMuJoCo datasets.

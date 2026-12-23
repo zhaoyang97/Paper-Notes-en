@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2f709f979fc100f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/information_retrieval/cog-rag_cognitive-inspired_dual-hypergraph_with_theme_alignment_retrieval-augmen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/information_retrieval/cog-rag_cognitive-inspired_dual-hypergraph_with_theme_alignment_retrieval-augmen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cog-RAG: Cognitive-Inspired Dual-Hypergraph with Theme Alignment Retrieval-Augmented Generation
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.13201](https://arxiv.org/abs/2511.13201)  
 **Code**: None  
 **Area**: Retrieval-Augmented Generation (RAG)
-**Keywords**: Hypergraph, Dual-Hypergraph Indexing, Theme Alignment, Cognitive-Inspired Retrieval, RAG
+**Keywords**: Hypergraph, Dual-Hypergraph Indexing, Theme Alignment, Cognitive-Inspired Retrieval, RAG  
+**Web**: [https://en.papernotes.org/AAAI2026/information_retrieval/cog-rag_cognitive-inspired_dual-hypergraph_with_theme_alignment_retrieval-augmen/](https://en.papernotes.org/AAAI2026/information_retrieval/cog-rag_cognitive-inspired_dual-hypergraph_with_theme_alignment_retrieval-augmen/)  
 
 ## TL;DR
 This paper proposes Cog-RAG, which constructs a dual-hypergraph index comprising a theme hypergraph and an entity hypergraph to simulate the human "top-down" cognitive process via a two-stage retrieval strategy (theme first, then details), achieving global-to-local semantic alignment for generation.

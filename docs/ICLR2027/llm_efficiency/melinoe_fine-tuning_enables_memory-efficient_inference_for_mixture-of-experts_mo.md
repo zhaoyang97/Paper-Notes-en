@@ -14,13 +14,17 @@ content_hash: 8ba894fe30f466e9
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_efficiency/melinoe_fine-tuning_enables_memory-efficient_inference_for_mixture-of-experts_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_efficiency/melinoe_fine-tuning_enables_memory-efficient_inference_for_mixture-of-experts_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # MELINOE: Fine-Tuning Enables Memory-Efficient Inference for Mixture-of-Experts Models
 
 **Conference**: ICLR 2027  
 **arXiv**: [2602.11192](https://arxiv.org/abs/2602.11192)  
 **OpenReview**: [https://openreview.net/forum?id=j2MT0hGQPt](https://openreview.net/forum?id=j2MT0hGQPt)  
 **Area**: LLM Efficiency  
-**Keywords**: Mixture-of-Experts, Expert Offloading, Routing Locality, Memory-Efficient Inference, Cache Simulation Loss
+**Keywords**: Mixture-of-Experts, Expert Offloading, Routing Locality, Memory-Efficient Inference, Cache Simulation Loss  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_efficiency/melinoe_fine-tuning_enables_memory-efficient_inference_for_mixture-of-experts_mo/](https://en.papernotes.org/ICLR2027/llm_efficiency/melinoe_fine-tuning_enables_memory-efficient_inference_for_mixture-of-experts_mo/)  
 
 ## TL;DR
 MELINOE fine-tunes MoE routers before deployment using a differentiable cache simulation loss and a rank matching loss, then pairs the reshaped model with a lightweight prompt-conditioned activation predictor and INT4 GPU-resident caching to concentrate per-sequence expert usage, achieving 1.2–3× higher throughput than efficient offloading baselines and up to 14.7× over transfer-heavy baselines while matching or improving downstream accuracy.

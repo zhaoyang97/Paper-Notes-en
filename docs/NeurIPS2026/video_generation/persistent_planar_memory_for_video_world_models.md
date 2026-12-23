@@ -13,6 +13,9 @@ date: 2026-10-31
 content_hash: 76f92a4e8c1b3d5a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/video_generation/persistent_planar_memory_for_video_world_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/video_generation/persistent_planar_memory_for_video_world_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Persistent Planar Memory for Video World Models
 
 **Conference**: NeurIPS 2026  
@@ -21,6 +24,7 @@ content_hash: 76f92a4e8c1b3d5a
 **Paper**: [https://arxiv.org/abs/2610.23795](https://arxiv.org/abs/2610.23795)  
 **Area**: Video Generation  
 **Keywords**: Video World Models, Planar Primitives, Persistent 3D Memory, Video Diffusion Transformers, Depth Token Fusion  
+**Web**: [https://en.papernotes.org/NeurIPS2026/video_generation/persistent_planar_memory_for_video_world_models/](https://en.papernotes.org/NeurIPS2026/video_generation/persistent_planar_memory_for_video_world_models/)  
 
 ## TL;DR
 PPMem adopts compact parametric plane primitives as persistent 3D spatial memory for video world models, jointly predicting video and metric planar geometry in an autoregressive chunked diffusion framework and conditioning future chunks via forward-rendered depth, maintaining cross-view visual and geometric coherence across hundreds of frames with under 5 MB of 3D memory.

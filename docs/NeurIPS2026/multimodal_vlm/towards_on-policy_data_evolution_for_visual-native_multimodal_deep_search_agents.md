@@ -14,13 +14,17 @@ date: 2026-10-30
 content_hash: 72e160641e346600
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/towards_on-policy_data_evolution_for_visual-native_multimodal_deep_search_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/towards_on-policy_data_evolution_for_visual-native_multimodal_deep_search_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards On-Policy Data Evolution for Visual-Native Multimodal Deep Search Agents
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.10832](https://arxiv.org/abs/2605.10832)  
 **Code**: [https://github.com/JoeYing1019/ODE](https://github.com/JoeYing1019/ODE)  
 **Area**: Multimodal VLM  
-**Keywords**: multimodal deep search, agent tool use, persistent visual state, on-policy data evolution, reinforcement learning
+**Keywords**: multimodal deep search, agent tool use, persistent visual state, on-policy data evolution, reinforcement learning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/multimodal_vlm/towards_on-policy_data_evolution_for_visual-native_multimodal_deep_search_agents/](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/towards_on-policy_data_evolution_for_visual-native_multimodal_deep_search_agents/)  
 
 ## TL;DR
 This paper introduces a visual-native agent harness supporting persistent intermediate visual state reuse and an On-policy Data Evolution (ODE) closed-loop data generation framework, enabling tools to consume intermediate visual outputs while steering task synthesis with policy rollout feedback, boosting Qwen3-VL across 8 deep search benchmarks and outperforming Gemini-2.5 Pro.

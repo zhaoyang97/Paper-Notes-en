@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 12e1d70ba860fff5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/rei-bench_can_embodied_agents_understand_vague_human_instructions_in_task_planni/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/rei-bench_can_embodied_agents_understand_vague_human_instructions_in_task_planni/) for clean math rendering, diagrams, and cross-venue search.
+
 # REI-Bench: Can Embodied Agents Understand Vague Human Instructions in Task Planning?
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.10872](https://arxiv.org/abs/2505.10872)  
 **Code**: [Project Page](https://jcx0110.github.io/rei-bench-project)  
 **Area**: Embodied AI/Task Planning  
-**Keywords**: Referring Expressions, Vague Instructions, LLM Planning, Coreference Resolution, Robustness
+**Keywords**: Referring Expressions, Vague Instructions, LLM Planning, Coreference Resolution, Robustness  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/rei-bench_can_embodied_agents_understand_vague_human_instructions_in_task_planni/](https://en.papernotes.org/ICLR2026/robotics/rei-bench_can_embodied_agents_understand_vague_human_instructions_in_task_planni/)  
 
 ## TL;DR
 

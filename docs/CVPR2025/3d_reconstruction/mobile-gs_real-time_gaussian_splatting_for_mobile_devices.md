@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d997c7cdbfb68a42
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/mobile-gs_real-time_gaussian_splatting_for_mobile_devices/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/mobile-gs_real-time_gaussian_splatting_for_mobile_devices/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mobile-GS: Real-time Gaussian Splatting for Mobile Devices
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.11531](https://arxiv.org/abs/2603.11531)  
 **Code**: [https://xiaobiaodu.github.io/mobile-gs-project/](https://xiaobiaodu.github.io/mobile-gs-project/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Real-time Rendering, Mobile Deployment, Order-independent Rendering, Model Compression
+**Keywords**: 3D Gaussian Splatting, Real-time Rendering, Mobile Deployment, Order-independent Rendering, Model Compression  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/mobile-gs_real-time_gaussian_splatting_for_mobile_devices/](https://en.papernotes.org/CVPR2025/3d_reconstruction/mobile-gs_real-time_gaussian_splatting_for_mobile_devices/)  
 
 ## TL;DR
 This paper proposes Mobile-GS, which achieves 116 FPS real-time Gaussian Splatting rendering on a Snapdragon 8 Gen 3 mobile GPU for the first time, with only 4.6MB of storage and visual quality comparable to the original 3DGS. This is accomplished through depth-aware order-independent rendering (eliminating sorting bottlenecks), neural view-dependent enhancement, first-order SH distillation, neural vector quantization, and contribution-based pruning.

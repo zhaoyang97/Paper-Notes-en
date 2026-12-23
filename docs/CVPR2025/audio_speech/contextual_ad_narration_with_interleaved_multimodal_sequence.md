@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 465d5573ae634ab4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/audio_speech/contextual_ad_narration_with_interleaved_multimodal_sequence/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/audio_speech/contextual_ad_narration_with_interleaved_multimodal_sequence/) for clean math rendering, diagrams, and cross-venue search.
+
 # Contextual AD Narration with Interleaved Multimodal Sequence
 
 **Conference**: CVPR 2025  
 **arXiv**: [2403.12922](https://arxiv.org/abs/2403.12922)  
 **Code**: [GitHub](https://github.com/ant-research/UniAD)  
 **Area**: Audio-Visual Language  
-**Keywords**: audio description, interleaved multimodal, character refinement, contrastive loss, movie understanding
+**Keywords**: audio description, interleaved multimodal, character refinement, contrastive loss, movie understanding  
+**Web**: [https://en.papernotes.org/CVPR2025/audio_speech/contextual_ad_narration_with_interleaved_multimodal_sequence/](https://en.papernotes.org/CVPR2025/audio_speech/contextual_ad_narration_with_interleaved_multimodal_sequence/)  
 
 ## TL;DR
 A unified framework named Uni-AD is proposed. It takes interleaved multimodal sequences (video features + text + character bank + context) as input. By aligning features through a visual mapping network, identifying main characters via a character-refinement module, and enhancing contextual consistency with a contrastive loss, it achieves SOTA performance on MAD-eval-Named.

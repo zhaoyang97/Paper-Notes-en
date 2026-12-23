@@ -12,12 +12,16 @@ tags:
 content_hash: 27a1412b87042366
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/audio_speech/p-muse_prompt-midi-optional_model_for_unified_instrumental_music_synthesis_and_e/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/audio_speech/p-muse_prompt-midi-optional_model_for_unified_instrumental_music_synthesis_and_e/) for clean math rendering, diagrams, and cross-venue search.
+
 # P-MUSE: Prompt-MIDI-Optional Model for Unified Instrumental Music Synthesis and Editing
 
 **Conference**: AAAI 2027 (acceptance reported by the authors; not independently verified)  
 **arXiv**: [2608.01920](https://arxiv.org/abs/2608.01920)  
 **Area**: Audio & Speech  
 **Keywords**: MIDI-to-music, instrument timbre, local audio editing, flow matching, classifier-free guidance  
+**Web**: [https://en.papernotes.org/AAAI2027/audio_speech/p-muse_prompt-midi-optional_model_for_unified_instrumental_music_synthesis_and_e/](https://en.papernotes.org/AAAI2027/audio_speech/p-muse_prompt-midi-optional_model_for_unified_instrumental_music_synthesis_and_e/)  
 
 ## TL;DR
 

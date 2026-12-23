@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 08fdaedb1eed9a84
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_understanding/hierarchical_event_memory_for_accurate_and_low-latency_online_video_temporal_gro/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_understanding/hierarchical_event_memory_for_accurate_and_low-latency_online_video_temporal_gro/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchical Event Memory for Accurate and Low-latency Online Video Temporal Grounding
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.04546](https://arxiv.org/abs/2508.04546)  
 **Code**: [https://github.com/minghangz/OnVTG](https://github.com/minghangz/OnVTG)  
 **Area**: Video Understanding
-**Keywords**: Online Video Temporal Grounding, Hierarchical Event Memory, Event Proposal, Future Prediction, Low Latency
+**Keywords**: Online Video Temporal Grounding, Hierarchical Event Memory, Event Proposal, Future Prediction, Low Latency  
+**Web**: [https://en.papernotes.org/ICCV2025/video_understanding/hierarchical_event_memory_for_accurate_and_low-latency_online_video_temporal_gro/](https://en.papernotes.org/ICCV2025/video_understanding/hierarchical_event_memory_for_accurate_and_low-latency_online_video_temporal_gro/)  
 
 ## TL;DR
 

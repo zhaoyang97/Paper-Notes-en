@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1eaf6acf1acf6c04
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_nlp/tabflex_scaling_tabular_learning_to_millions_with_linear_attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_nlp/tabflex_scaling_tabular_learning_to_millions_with_linear_attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # TabFlex: Scaling Tabular Learning to Millions with Linear Attention
 
 **Conference**: ICML2025  
 **arXiv**: [2506.05584](https://arxiv.org/abs/2506.05584)  
 **Code**: [microsoft/ticl](https://github.com/microsoft/ticl)  
 **Area**: Tabular Learning  
-**Keywords**: Linear Attention, In-Context Learning, TabPFN, Tabular Classification, Scalability
+**Keywords**: Linear Attention, In-Context Learning, TabPFN, Tabular Classification, Scalability  
+**Web**: [https://en.papernotes.org/ICML2025/llm_nlp/tabflex_scaling_tabular_learning_to_millions_with_linear_attention/](https://en.papernotes.org/ICML2025/llm_nlp/tabflex_scaling_tabular_learning_to_millions_with_linear_attention/)  
 
 ## TL;DR
 

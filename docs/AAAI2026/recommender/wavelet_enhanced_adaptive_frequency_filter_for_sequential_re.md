@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 006c6de501c1b454
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/recommender/wavelet_enhanced_adaptive_frequency_filter_for_sequential_re/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/recommender/wavelet_enhanced_adaptive_frequency_filter_for_sequential_re/) for clean math rendering, diagrams, and cross-venue search.
+
 # Wavelet Enhanced Adaptive Frequency Filter for Sequential Recommendation
 
 **Conference**: AAAI2026
 **arXiv**: [2511.07028](https://arxiv.org/abs/2511.07028)  
 **Code**: [GitHub](https://github.com/xhy963319431/WEARec)  
 **Area**: Sequential Recommendation / Frequency-Domain Signal Processing
-**Keywords**: sequential recommendation, frequency-domain filtering, wavelet transform, dynamic filter, personalized recommendation
+**Keywords**: sequential recommendation, frequency-domain filtering, wavelet transform, dynamic filter, personalized recommendation  
+**Web**: [https://en.papernotes.org/AAAI2026/recommender/wavelet_enhanced_adaptive_frequency_filter_for_sequential_re/](https://en.papernotes.org/AAAI2026/recommender/wavelet_enhanced_adaptive_frequency_filter_for_sequential_re/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f2bd78804afd8d6e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/mum_multi-view_masked_image_modeling_for_3d_vision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/mum_multi-view_masked_image_modeling_for_3d_vision/) for clean math rendering, diagrams, and cross-venue search.
+
 # MuM: Multi-View Masked Image Modeling for 3D Vision
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Nordstrom_MuM_Multi-View_Masked_Image_Modeling_for_3D_Vision_CVPR_2026_paper.html)  
 **Code**: https://github.com/davnords/mum  
 **Area**: Self-Supervised Learning  
-**Keywords**: Masked Image Modeling, Multi-view Self-supervision, 3D Feature Learning, MAE, CroCo
+**Keywords**: Masked Image Modeling, Multi-view Self-supervision, 3D Feature Learning, MAE, CroCo  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/mum_multi-view_masked_image_modeling_for_3d_vision/](https://en.papernotes.org/CVPR2026/self_supervised/mum_multi-view_masked_image_modeling_for_3d_vision/)  
 
 ## TL;DR
 MuM generalizes the "mask-and-reconstruct" objective of MAE from single images to arbitrary multi-view sequences (up to 24 views) of the same scene. By utilizing a lightweight multi-view decoder with alternating cross-frame attention, it pre-trains geometric-aware feature encoders. MuM outperforms DINOv3 and CroCo v2 on 3D tasks such as feed-forward reconstruction, dense matching, and relative pose estimation while using approximately 1/30 of the training compute.

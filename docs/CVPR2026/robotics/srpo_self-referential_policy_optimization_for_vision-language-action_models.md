@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3d6e0e64cc3c8f32
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/srpo_self-referential_policy_optimization_for_vision-language-action_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/srpo_self-referential_policy_optimization_for_vision-language-action_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # SRPO: Self-Referential Policy Optimization for Vision-Language-Action Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fei_SRPO_Self-Referential_Policy_Optimization_for_Vision-Language-Action_Models_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Robotics / Embodied AI / Reinforcement Learning  
-**Keywords**: VLA, RL, Sparse Reward, World Model, Process Reward
+**Keywords**: VLA, RL, Sparse Reward, World Model, Process Reward  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/srpo_self-referential_policy_optimization_for_vision-language-action_models/](https://en.papernotes.org/CVPR2026/robotics/srpo_self-referential_policy_optimization_for_vision-language-action_models/)  
 
 ## TL;DR
 SRPO uses **self-generated successful trajectories** within the same training batch as references and measures "how close a failed trajectory is to success" via world model latent representations. This converts the 0/1 sparse rewards of GRPO into dense process rewards without extra demonstrations or manual reward engineering, improving OpenVLA* on LIBERO from 48.9% to 99.2% (within 200 steps).

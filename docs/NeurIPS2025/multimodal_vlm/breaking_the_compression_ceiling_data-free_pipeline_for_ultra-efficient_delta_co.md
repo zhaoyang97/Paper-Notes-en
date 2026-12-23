@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d9e706c314adfde1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/breaking_the_compression_ceiling_data-free_pipeline_for_ultra-efficient_delta_co/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/breaking_the_compression_ceiling_data-free_pipeline_for_ultra-efficient_delta_co/) for clean math rendering, diagrams, and cross-venue search.
+
 # Breaking the Compression Ceiling: Data-Free Pipeline for Ultra-Efficient Delta Compression
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.13563](https://arxiv.org/abs/2505.13563)  
 **Code**: [xiaohuiwang000/UltraDelta](https://github.com/xiaohuiwang000/UltraDelta)  
 **Area**: Multimodal VLM
-**Keywords**: delta compression, model pruning, quantization, data-free compression, multi-task deployment
+**Keywords**: delta compression, model pruning, quantization, data-free compression, multi-task deployment  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/breaking_the_compression_ceiling_data-free_pipeline_for_ultra-efficient_delta_co/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/breaking_the_compression_ceiling_data-free_pipeline_for_ultra-efficient_delta_co/)  
 
 ## TL;DR
 

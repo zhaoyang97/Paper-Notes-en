@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 96c3ac0005e9adfb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/phygap_physically-grounded_gaussians_with_polarization_cues/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/phygap_physically-grounded_gaussians_with_polarization_cues/) for clean math rendering, diagrams, and cross-venue search.
+
 # PhyGaP: Physically-Grounded Gaussians with Polarization Cues
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.14001](https://arxiv.org/abs/2603.14001)  
 **Code**: Coming soon  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Polarization Imaging, Inverse Rendering, Relighting, Reflection Decomposition, pBRDF, Environment Lighting
+**Keywords**: 3D Gaussian Splatting, Polarization Imaging, Inverse Rendering, Relighting, Reflection Decomposition, pBRDF, Environment Lighting  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/phygap_physically-grounded_gaussians_with_polarization_cues/](https://en.papernotes.org/CVPR2026/3d_reconstruction/phygap_physically-grounded_gaussians_with_polarization_cues/)  
 
 ## TL;DR
 

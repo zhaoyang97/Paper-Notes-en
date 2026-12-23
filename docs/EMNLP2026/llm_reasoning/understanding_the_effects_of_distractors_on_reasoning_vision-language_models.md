@@ -16,13 +16,17 @@ date: 2026-11-10
 content_hash: 57d411bda0c8bd27
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/understanding_the_effects_of_distractors_on_reasoning_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/understanding_the_effects_of_distractors_on_reasoning_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding the Effects of Distractors on Reasoning Vision-Language Models
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1114/)  
 **Code**: [https://github.com/effl-lab/Idis](https://github.com/effl-lab/Idis)  
 **Area**: LLM Reasoning  
-**Keywords**: Vision-Language Models, Test-Time Scaling, Inverse Scaling, Distractor Robustness, Attribute Attribution
+**Keywords**: Vision-Language Models, Test-Time Scaling, Inverse Scaling, Distractor Robustness, Attribute Attribution  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/understanding_the_effects_of_distractors_on_reasoning_vision-language_models/](https://en.papernotes.org/EMNLP2026/llm_reasoning/understanding_the_effects_of_distractors_on_reasoning_vision-language_models/)  
 
 ## TL;DR
 

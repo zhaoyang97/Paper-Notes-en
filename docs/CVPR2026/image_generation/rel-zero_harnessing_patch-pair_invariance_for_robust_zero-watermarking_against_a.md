@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 49203c98aa6ec934
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/rel-zero_harnessing_patch-pair_invariance_for_robust_zero-watermarking_against_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/rel-zero_harnessing_patch-pair_invariance_for_robust_zero-watermarking_against_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rel-Zero: Harnessing Patch-Pair Invariance for Robust Zero-Watermarking Against AI Editing
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.17531](https://arxiv.org/abs/2603.17531)  
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: Zero-watermarking, Image editing robustness, patch relationship invariance, content authentication, diffusion models
+**Keywords**: Zero-watermarking, Image editing robustness, patch relationship invariance, content authentication, diffusion models  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/rel-zero_harnessing_patch-pair_invariance_for_robust_zero-watermarking_against_a/](https://en.papernotes.org/CVPR2026/image_generation/rel-zero_harnessing_patch-pair_invariance_for_robust_zero-watermarking_against_a/)  
 
 ## TL;DR
 This paper discovers that the relational distance between image patch pairs remains invariant after AI editing. It leverages this invariance to construct Rel-Zero, a zero-watermarking framework that achieves robust content authentication against various generative edits without modifying the original image.

@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 09a493e7baff1c72
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/comprehensive_ai_governance_requires_addressing_non-model_gains/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/comprehensive_ai_governance_requires_addressing_non-model_gains/) for clean math rendering, diagrams, and cross-venue search.
+
 # Comprehensive AI Governance Requires Addressing Non-Model Gains
 
 **Conference**: ICML2026  
@@ -21,6 +24,7 @@ content_hash: 09a493e7baff1c72
 **Code**: None  
 **Area**: AI Safety  
 **Keywords**: AI Governance, non-model gains, frontier AI safety, inference scaling, multi-layered governance  
+**Web**: [https://en.papernotes.org/ICML2026/others/comprehensive_ai_governance_requires_addressing_non-model_gains/](https://en.papernotes.org/ICML2026/others/comprehensive_ai_governance_requires_addressing_non-model_gains/)  
 
 ## TL;DR
 This position paper argues that the current model-centric AI governance paradigm is experiencing diminishing effectiveness as "non-model gains" (inference gains, systems gains, and asset gains) become increasingly significant. It calls for a multi-layered complementary governance framework—including system, entity, agent, and cloud governance—to fill existing regulatory gaps.

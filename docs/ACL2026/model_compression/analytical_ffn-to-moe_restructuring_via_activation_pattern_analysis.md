@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ab1ab106d463ad92
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/analytical_ffn-to-moe_restructuring_via_activation_pattern_analysis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/analytical_ffn-to-moe_restructuring_via_activation_pattern_analysis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Analytical FFN-to-MoE Restructuring via Activation Pattern Analysis
 
 **Conference**: ACL 2026  
 **arXiv**: [2502.04416](https://arxiv.org/abs/2502.04416)  
 **Code**: [GitHub](https://github.com/JarvisPei/CMoE)  
 **Area**: Model Compression / MoE  
-**Keywords**: FFN-to-MoE, Activation Pattern Analysis, Shared Experts, Analytical Routing, Post-training Compression
+**Keywords**: FFN-to-MoE, Activation Pattern Analysis, Shared Experts, Analytical Routing, Post-training Compression  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/analytical_ffn-to-moe_restructuring_via_activation_pattern_analysis/](https://en.papernotes.org/ACL2026/model_compression/analytical_ffn-to-moe_restructuring_via_activation_pattern_analysis/)  
 
 ## TL;DR
 

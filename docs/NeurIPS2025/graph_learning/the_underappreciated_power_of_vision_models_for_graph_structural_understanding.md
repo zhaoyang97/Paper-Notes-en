@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3a5282dd6cc4ac76
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/graph_learning/the_underappreciated_power_of_vision_models_for_graph_structural_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/graph_learning/the_underappreciated_power_of_vision_models_for_graph_structural_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Underappreciated Power of Vision Models for Graph Structural Understanding
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.24788](https://arxiv.org/abs/2510.24788)  
 **Code**: [GitHub](https://github.com/LOGO-CUHKSZ/GraphAbstract)  
 **Area**: Graph Learning
-**Keywords**: vision models, graph neural networks, graph structural understanding, benchmark, scale invariance
+**Keywords**: vision models, graph neural networks, graph structural understanding, benchmark, scale invariance  
+**Web**: [https://en.papernotes.org/NeurIPS2025/graph_learning/the_underappreciated_power_of_vision_models_for_graph_structural_understanding/](https://en.papernotes.org/NeurIPS2025/graph_learning/the_underappreciated_power_of_vision_models_for_graph_structural_understanding/)  
 
 ## TL;DR
 

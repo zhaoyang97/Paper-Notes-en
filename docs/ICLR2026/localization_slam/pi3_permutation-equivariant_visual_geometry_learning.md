@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d8a0494ce60f7ea9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/localization_slam/pi3_permutation-equivariant_visual_geometry_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/localization_slam/pi3_permutation-equivariant_visual_geometry_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # $\pi^3$: Permutation-Equivariant Visual Geometry Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DTQIjngDta](https://openreview.net/forum?id=DTQIjngDta)  
 **Code**: https://github.com/yyfz/Pi3  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Visual geometry reconstruction, Permutation-equivariant, Feed-forward 3D reconstruction, Camera pose estimation, Point cloud reconstruction
+**Keywords**: Visual geometry reconstruction, Permutation-equivariant, Feed-forward 3D reconstruction, Camera pose estimation, Point cloud reconstruction  
+**Web**: [https://en.papernotes.org/ICLR2026/localization_slam/pi3_permutation-equivariant_visual_geometry_learning/](https://en.papernotes.org/ICLR2026/localization_slam/pi3_permutation-equivariant_visual_geometry_learning/)  
 
 ## TL;DR
 $\pi^3$ proposes a fully permutation-equivariant feed-forward network that completely discards the "fixed reference view" inductive bias inherited from traditional SfM. Instead, it predicts "affine-invariant camera poses + scale-invariant local pointmaps" in each frame's own coordinate system. This approach is naturally robust to input order and sets new SOTA records across tasks like camera pose estimation, monocular/video depth, and dense pointmaps, while achieving 57.4 FPS.

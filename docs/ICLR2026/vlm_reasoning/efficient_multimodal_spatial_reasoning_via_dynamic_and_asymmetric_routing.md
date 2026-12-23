@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 942f05f8898b6376
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/efficient_multimodal_spatial_reasoning_via_dynamic_and_asymmetric_routing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/efficient_multimodal_spatial_reasoning_via_dynamic_and_asymmetric_routing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Multimodal Spatial Reasoning via Dynamic and Asymmetric Routing
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BQASoLmREU](https://openreview.net/forum?id=BQASoLmREU)  
 **Code**: None (No public repository link provided in the main text)  
 **Area**: Multimodal VLM / Spatial Reasoning / Inference Acceleration  
-**Keywords**: Dynamic Routing, Asymmetric Pruning, Multi-hop Reasoning, KV-cache Compression, Multimodal Spatial Reasoning
+**Keywords**: Dynamic Routing, Asymmetric Pruning, Multi-hop Reasoning, KV-cache Compression, Multimodal Spatial Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/efficient_multimodal_spatial_reasoning_via_dynamic_and_asymmetric_routing/](https://en.papernotes.org/ICLR2026/vlm_reasoning/efficient_multimodal_spatial_reasoning_via_dynamic_and_asymmetric_routing/)  
 
 ## TL;DR
 This paper proposes DARE, which utilizes "differentiable dynamic routing across layers and hops" for asymmetric preservation of vision and text tokens. On multimodal spatial reasoning tasks, it reduces FLOPs by an average of 40.37% and KV-cache by 46.07%, while accuracy in most tasks actually improves.

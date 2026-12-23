@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 63253ef1e3ae4a0d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_efficiency/mozart_modularized_and_efficient_moe_training_on_35d_wafer-scale_chiplet_archite/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_efficiency/mozart_modularized_and_efficient_moe_training_on_35d_wafer-scale_chiplet_archite/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mozart: Modularized and Efficient MoE Training on 3.5D Wafer-Scale Chiplet Architectures
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2603.07006](https://arxiv.org/abs/2603.07006)  
 **Code**: None  
 **Area**: LLM Efficiency / Hardware-Algorithm Co-design
-**Keywords**: MoE, chiplet architecture, expert parallelism, wafer-scale, algorithm-hardware co-design
+**Keywords**: MoE, chiplet architecture, expert parallelism, wafer-scale, algorithm-hardware co-design  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_efficiency/mozart_modularized_and_efficient_moe_training_on_35d_wafer-scale_chiplet_archite/](https://en.papernotes.org/NeurIPS2025/llm_efficiency/mozart_modularized_and_efficient_moe_training_on_35d_wafer-scale_chiplet_archite/)  
 
 ## TL;DR
 Mozart is an algorithm-hardware co-design framework that achieves over 1.9× training speedup on three MoE-LLMs via expert clustering and allocation, fine-grained streaming scheduling, and a 3.5D chiplet architecture (NoP-Tree + hierarchical memory).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 33350e292f84fb8f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/a_block_coordinate_descent_method_for_nonsmooth_composite_optimization_under_ort/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/a_block_coordinate_descent_method_for_nonsmooth_composite_optimization_under_ort/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Block Coordinate Descent Method for Nonsmooth Composite Optimization under Orthogonality Constraints
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=L3Or2mhuCH](https://openreview.net/forum?id=L3Or2mhuCH)  
 **Code**: To be confirmed  
 **Area**: optimization  
-**Keywords**: Orthogonality constraints, Stiefel manifold, Block Coordinate Descent, Nonsmooth composite optimization, Sparse PCA
+**Keywords**: Orthogonality constraints, Stiefel manifold, Block Coordinate Descent, Nonsmooth composite optimization, Sparse PCA  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/a_block_coordinate_descent_method_for_nonsmooth_composite_optimization_under_ort/](https://en.papernotes.org/ICLR2026/optimization/a_block_coordinate_descent_method_for_nonsmooth_composite_optimization_under_ort/)  
 
 ## TL;DR
 OBCD is proposed as a block coordinate descent algorithm for solving "smooth + nonsmooth" composite optimization under orthogonality constraints (Stiefel manifold). By updating only $k\ge 2$ rows of the solution matrix and reducing the problem to a small-scale $k\times k$ orthogonal subproblem for exact solution, the method ensures strict feasibility and low per-iteration cost. It establishes "block-$k$ stationarity," a stronger optimality guarantee than classic critical points, alongside an $O(1/\epsilon)$ iteration complexity and last-iterate convergence rates under KL conditions.

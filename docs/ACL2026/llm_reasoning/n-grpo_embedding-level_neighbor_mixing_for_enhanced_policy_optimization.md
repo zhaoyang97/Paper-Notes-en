@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 33fdeaf90868f07e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/n-grpo_embedding-level_neighbor_mixing_for_enhanced_policy_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/n-grpo_embedding-level_neighbor_mixing_for_enhanced_policy_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # N-GRPO: Embedding-Level Neighbor Mixing for Enhanced Policy Optimization
 
 **Conference**: ACL 2026  
 **arXiv**: [2606.10768](https://arxiv.org/abs/2606.10768)  
 **Code**: To be confirmed  
 **Area**: LLM Reasoning / Reinforcement Learning Policy Optimization  
-**Keywords**: GRPO, mathematical reasoning, embedding-level exploration, semantic neighbor mixing, rollout diversity
+**Keywords**: GRPO, mathematical reasoning, embedding-level exploration, semantic neighbor mixing, rollout diversity  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/n-grpo_embedding-level_neighbor_mixing_for_enhanced_policy_optimization/](https://en.papernotes.org/ACL2026/llm_reasoning/n-grpo_embedding-level_neighbor_mixing_for_enhanced_policy_optimization/)  
 
 ## TL;DR
 N-GRPO replaces "sampling a token then looking up its embedding" with a "weighted mixture of the anchor token and its semantic neighbors' embeddings" during the GRPO rollout phase. It injects exploration diversity via controlled embedding-level perturbations without deviating from the semantic manifold, consistently outperforming GRPO and Gaussian noise baselines on Pass@16/Pass@32 across multiple backbones such as DeepSeek-R1-Distill-Qwen.

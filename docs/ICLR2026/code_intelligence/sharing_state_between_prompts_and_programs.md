@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c4c47fca44dbf177
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/sharing_state_between_prompts_and_programs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/sharing_state_between_prompts_and_programs/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sharing State Between Prompts and Programs
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: c4c47fca44dbf177
 **Code**: [https://github.com/psg-mit/nightjarpy](https://github.com/psg-mit/nightjarpy)  
 **Area**: Programming Languages / LLM Programming  
 **Keywords**: Shared program state, Natural language programming, prompt-program interoperability, Nightjar, Programming abstractions  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/sharing_state_between_prompts_and_programs/](https://en.papernotes.org/ICLR2026/code_intelligence/sharing_state_between_prompts_and_programs/)  
 
 ## TL;DR
 The authors propose the abstraction of shared program state, allowing prompts to directly read/write program variables, manipulate heap objects, and control program flow. This is implemented as the Nightjar system (Python + prompt mixed programming), which reduces code volume by 39.6% while maintaining or improving accuracy (+4-19%).

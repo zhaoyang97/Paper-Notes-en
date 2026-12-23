@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 022d078ff7c33c64
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/event-based_motion_deblurring_using_task-oriented_3d_gaussian_event_representati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/event-based_motion_deblurring_using_task-oriented_3d_gaussian_event_representati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Event-Based Motion Deblurring Using Task-Oriented 3D Gaussian Event Representations
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 022d078ff7c33c64
 **Code**: Not disclosed  
 **Area**: Image Restoration / Event-based Deblurring  
 **Keywords**: Event camera, motion deblurring, learnable event representation, 3D Gaussian kernel, bidirectional attention fusion  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/event-based_motion_deblurring_using_task-oriented_3d_gaussian_event_representati/](https://en.papernotes.org/CVPR2026/image_restoration/event-based_motion_deblurring_using_task-oriented_3d_gaussian_event_representati/)  
 
 ## TL;DR
 To address the pervasive issue in existing event-based deblurring where "fixed-weight kernels" are used to aggregate sparse events into event frames, failing to adapt to local motion variations, this paper proposes a **learnable 3D Gaussian event representation**. It adaptively samples spatiotemporal coordinates based on blurry image content and event density, aggregates events using 3D Gaussian kernels, and employs a two-stage fusion network (local detail enhancement + 1D Gaussian global alignment). The method consistently outperforms SOTA on GoPro, HS-ERGB, and REBlur datasets in terms of PSNR.

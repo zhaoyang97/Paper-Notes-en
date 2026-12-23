@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 90f05762c11b7458
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/tabxeval_why_this_is_a_bad_table_an_exhaustive_rubric_for_table_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/tabxeval_why_this_is_a_bad_table_an_exhaustive_rubric_for_table_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # TabXEval: Why this is a Bad Table? An eXhaustive Rubric for Table Evaluation
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.22176](https://arxiv.org/abs/2505.22176)  
 **Code**: Available ([https://coral-lab-asu.github.io/tabxeval/](https://coral-lab-asu.github.io/tabxeval/))  
 **Area**: NLP / Table Evaluation  
-**Keywords**: Table evaluation, rubric, structural alignment, semantic comparison, LLM-as-Judge
+**Keywords**: Table evaluation, rubric, structural alignment, semantic comparison, LLM-as-Judge  
+**Web**: [https://en.papernotes.org/ACL2025/others/tabxeval_why_this_is_a_bad_table_an_exhaustive_rubric_for_table_evaluation/](https://en.papernotes.org/ACL2025/others/tabxeval_why_this_is_a_bad_table_an_exhaustive_rubric_for_table_evaluation/)  
 
 ## TL;DR
 

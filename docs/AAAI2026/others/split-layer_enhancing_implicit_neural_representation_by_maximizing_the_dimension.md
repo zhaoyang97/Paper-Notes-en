@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a0ae5f4a117f503e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/split-layer_enhancing_implicit_neural_representation_by_maximizing_the_dimension/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/split-layer_enhancing_implicit_neural_representation_by_maximizing_the_dimension/) for clean math rendering, diagrams, and cross-venue search.
+
 # Split-Layer: Enhancing Implicit Neural Representation by Maximizing the Dimensionality of Feature Space
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.10142](https://arxiv.org/abs/2511.10142)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Implicit Neural Representation, Feature Space, MLP Reconstruction, Hadamard Product, Multi-tasking
+**Keywords**: Implicit Neural Representation, Feature Space, MLP Reconstruction, Hadamard Product, Multi-tasking  
+**Web**: [https://en.papernotes.org/AAAI2026/others/split-layer_enhancing_implicit_neural_representation_by_maximizing_the_dimension/](https://en.papernotes.org/AAAI2026/others/split-layer_enhancing_implicit_neural_representation_by_maximizing_the_dimension/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f1b2f251e32863d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/interpretability/hypothesis_generation_via_llm-automated_language_bias_for_ilp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/interpretability/hypothesis_generation_via_llm-automated_language_bias_for_ilp/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hypothesis Generation via LLM-Automated Language Bias for ILP
 
 **Conference**: AAAI 2026
 **arXiv**: [2505.21486](https://arxiv.org/abs/2505.21486)  
 **Code**: None  
 **Area**: Interpretability
-**Keywords**: Inductive Logic Programming, Language Bias, Multi-Agent, Prolog, Interpretability
+**Keywords**: Inductive Logic Programming, Language Bias, Multi-Agent, Prolog, Interpretability  
+**Web**: [https://en.papernotes.org/AAAI2026/interpretability/hypothesis_generation_via_llm-automated_language_bias_for_ilp/](https://en.papernotes.org/AAAI2026/interpretability/hypothesis_generation_via_llm-automated_language_bias_for_ilp/)  
 
 ## TL;DR
 This paper proposes the first end-to-end framework in which a multi-agent LLM system (Actor/Critic) automatically constructs ILP language bias (predicate system, type declarations, and mode constraints) from raw text. A Translator agent converts text into Prolog facts, and the MAXSYNTH solver then induces a globally optimal rule set based on the MDL principle. The framework achieves 88.3% and 81.3% accuracy on the SHOES and ZENDO tasks, respectively, with variance below 5% across four LLMs.

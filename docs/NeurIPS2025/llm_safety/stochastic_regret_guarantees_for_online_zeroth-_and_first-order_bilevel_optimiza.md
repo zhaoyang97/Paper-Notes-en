@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 391fbdc4be15f451
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/stochastic_regret_guarantees_for_online_zeroth-_and_first-order_bilevel_optimiza/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/stochastic_regret_guarantees_for_online_zeroth-_and_first-order_bilevel_optimiza/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stochastic Regret Guarantees for Online Zeroth- and First-Order Bilevel Optimization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.01126](https://arxiv.org/abs/2511.01126)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Bilevel Optimization, Online Learning, Zeroth-Order Optimization, Stochastic Regret, Hypergradient Estimation
+**Keywords**: Bilevel Optimization, Online Learning, Zeroth-Order Optimization, Stochastic Regret, Hypergradient Estimation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/stochastic_regret_guarantees_for_online_zeroth-_and_first-order_bilevel_optimiza/](https://en.papernotes.org/NeurIPS2025/llm_safety/stochastic_regret_guarantees_for_online_zeroth-_and_first-order_bilevel_optimiza/)  
 
 ## TL;DR
 

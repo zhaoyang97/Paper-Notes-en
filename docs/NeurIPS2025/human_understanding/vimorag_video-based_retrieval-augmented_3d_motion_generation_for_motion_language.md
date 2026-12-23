@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 06c6729d98693a9e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/human_understanding/vimorag_video-based_retrieval-augmented_3d_motion_generation_for_motion_language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/human_understanding/vimorag_video-based_retrieval-augmented_3d_motion_generation_for_motion_language/) for clean math rendering, diagrams, and cross-venue search.
+
 # VimoRAG: Video-based Retrieval-augmented 3D Motion Generation for Motion Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2508.12081](https://arxiv.org/abs/2508.12081)  
 **Code**: [GitHub](https://walkermitty.github.io/VimoRAG/)  
 **Area**: Human Understanding / Human-Computer Interaction
-**Keywords**: Motion Generation, Retrieval-Augmented Generation, Video Priors, Motion Language Model, DPO
+**Keywords**: Motion Generation, Retrieval-Augmented Generation, Video Priors, Motion Language Model, DPO  
+**Web**: [https://en.papernotes.org/NeurIPS2025/human_understanding/vimorag_video-based_retrieval-augmented_3d_motion_generation_for_motion_language/](https://en.papernotes.org/NeurIPS2025/human_understanding/vimorag_video-based_retrieval-augmented_3d_motion_generation_for_motion_language/)  
 
 ## TL;DR
 

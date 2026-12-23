@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 80dab9ad33fae2f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/object_detection/rexo_indoor_multi-view_radar_object_detection_via_3d_bounding_box_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/object_detection/rexo_indoor_multi-view_radar_object_detection_via_3d_bounding_box_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # REXO: Indoor Multi-View Radar Object Detection via 3D Bounding Box Diffusion
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.17806](https://arxiv.org/abs/2511.17806)  
 **Code**: [https://github.com/merlresearch/radar-bbox-diffusion](https://github.com/merlresearch/radar-bbox-diffusion)  
 **Area**: Object Detection
-**Keywords**: Radar Perception, Multi-View Fusion, Diffusion Model, 3D Object Detection, Indoor Human Detection, Cross-View Feature Association
+**Keywords**: Radar Perception, Multi-View Fusion, Diffusion Model, 3D Object Detection, Indoor Human Detection, Cross-View Feature Association  
+**Web**: [https://en.papernotes.org/AAAI2026/object_detection/rexo_indoor_multi-view_radar_object_detection_via_3d_bounding_box_diffusion/](https://en.papernotes.org/AAAI2026/object_detection/rexo_indoor_multi-view_radar_object_detection_via_3d_bounding_box_diffusion/)  
 
 ## TL;DR
 

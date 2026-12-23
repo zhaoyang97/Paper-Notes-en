@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: d0ac6b64212734b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/boosting_for_predictive_sufficiency/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/boosting_for_predictive_sufficiency/) for clean math rendering, diagrams, and cross-venue search.
+
 # Boosting for Predictive Sufficiency
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: d0ac6b64212734b6
 **Code**: [https://github.com/gautam0707/Boosting_for_predictive_sufficiency](https://github.com/gautam0707/Boosting_for_predictive_sufficiency)  
 **Area**: learning theory / OOD generalization  
 **Keywords**: Out-of-Distribution Generalization, Hidden Confounding Shift, Information Theory, Gradient Boosting, Predictive Sufficiency, Reference Classes  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/boosting_for_predictive_sufficiency/](https://en.papernotes.org/ICLR2026/learning_theory/boosting_for_predictive_sufficiency/)  
 
 ## TL;DR
 This paper introduces the information-theoretic concept of **$\alpha$-predictive sufficiency**. It theoretically demonstrates that boosting outperforms specialized methods in tabular OOD tasks under hidden confounding shifts because it **implicitly partitions data into "reference classes/environments" aligned with hidden confounders**, maximizing predictive information within each environment.

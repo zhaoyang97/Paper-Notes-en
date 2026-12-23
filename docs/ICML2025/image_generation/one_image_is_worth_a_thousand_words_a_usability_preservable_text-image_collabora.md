@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 556203fc314f0358
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/one_image_is_worth_a_thousand_words_a_usability_preservable_text-image_collabora/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/one_image_is_worth_a_thousand_words_a_usability_preservable_text-image_collabora/) for clean math rendering, diagrams, and cross-venue search.
+
 # One Image is Worth a Thousand Words: A Usability Preservable Text-Image Collaborative Erasing Framework
 
 **Conference**: ICML2025  
 **arXiv**: [2505.11131](https://arxiv.org/abs/2505.11131)  
 **Code**: [Ferry-Li/Co-Erasing](https://github.com/Ferry-Li/Co-Erasing)  
 **Area**: Diffusion Model Safety / Concept Erasing  
-**Keywords**: Concept Erasing, Diffusion Model Safety, Text-Image Collaboration, Negative Guidance, Cross-Attention
+**Keywords**: Concept Erasing, Diffusion Model Safety, Text-Image Collaboration, Negative Guidance, Cross-Attention  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/one_image_is_worth_a_thousand_words_a_usability_preservable_text-image_collabora/](https://en.papernotes.org/ICML2025/image_generation/one_image_is_worth_a_thousand_words_a_usability_preservable_text-image_collabora/)  
 
 ## TL;DR
 

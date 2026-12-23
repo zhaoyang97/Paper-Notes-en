@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9bd75abe45c39141
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/aigc_detection/common_inpainted_objects_in-n-out_of_context/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/aigc_detection/common_inpainted_objects_in-n-out_of_context/) for clean math rendering, diagrams, and cross-venue search.
+
 # Common Inpainted Objects In-N-Out of Context
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Common_Inpainted_Objects_In-N-Out_of_Context_CVPR_2026_paper.html)  
 **Code**: https://co-in-co.github.io/  
 **Area**: AIGC Detection / Image Forensics / Contextual Reasoning  
-**Keywords**: Contextual Reasoning, Diffusion Inpainting, Forgery Detection, Dataset, COCO
+**Keywords**: Contextual Reasoning, Diffusion Inpainting, Forgery Detection, Dataset, COCO  
+**Web**: [https://en.papernotes.org/CVPR2026/aigc_detection/common_inpainted_objects_in-n-out_of_context/](https://en.papernotes.org/CVPR2026/aigc_detection/common_inpainted_objects_in-n-out_of_context/)  
 
 ## TL;DR
 The authors systematically replace objects in COCO images using Stable Diffusion inpainting to generate 97k "in-context / out-of-context" images of the exact same object. They then employ three 72B multimodal large models for consensus annotation of three-dimensional contextual labels ("location / size / co-occurrence"), building COinCO—the first inpainted forgery dataset with complete contextual annotations. Finally, they demonstrate three downstream tasks: fine-grained contextual classification, inferring objects from context, and training-free enhancement of SOTA forgery localization.

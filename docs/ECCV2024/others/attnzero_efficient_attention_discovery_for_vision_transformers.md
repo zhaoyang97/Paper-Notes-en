@@ -14,12 +14,16 @@ date: 2026-05-08
 content_hash: 86f22fdee8d060f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/others/attnzero_efficient_attention_discovery_for_vision_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/others/attnzero_efficient_attention_discovery_for_vision_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # AttnZero: Efficient Attention Discovery for Vision Transformers
 
 **Conference**: ECCV 2024  
 **Code**: [https://github.com/lliai/AttnZero](https://github.com/lliai/AttnZero)  
 **Area**: Model Efficiency / Neural Architecture Search  
-**Keywords**: Linear Attention, Attention Mechanism Search, Vision Transformer, Evolutionary Algorithm, Attention Benchmark
+**Keywords**: Linear Attention, Attention Mechanism Search, Vision Transformer, Evolutionary Algorithm, Attention Benchmark  
+**Web**: [https://en.papernotes.org/ECCV2024/others/attnzero_efficient_attention_discovery_for_vision_transformers/](https://en.papernotes.org/ECCV2024/others/attnzero_efficient_attention_discovery_for_vision_transformers/)  
 
 ## TL;DR
 

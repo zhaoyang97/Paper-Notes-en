@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 911265ce30ca9e42
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_alignment/do_we_really_need_curated_malicious_data_for_safety_alignment_in_multi-modal_lar/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_alignment/do_we_really_need_curated_malicious_data_for_safety_alignment_in_multi-modal_lar/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do We Really Need Curated Malicious Data for Safety Alignment in Multi-Modal LLMs?
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.10000](https://arxiv.org/abs/2504.10000)  
 **Code**: None  
 **Area**: LLM Alignment / Multimodal Safety  
-**Keywords**: safety alignment, multi-modal LLM, malicious data curation, MLLM safety
+**Keywords**: safety alignment, multi-modal LLM, malicious data curation, MLLM safety  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_alignment/do_we_really_need_curated_malicious_data_for_safety_alignment_in_multi-modal_lar/](https://en.papernotes.org/CVPR2025/llm_alignment/do_we_really_need_curated_malicious_data_for_safety_alignment_in_multi-modal_lar/)  
 
 ## TL;DR
 This work investigates whether safety alignment in multimodal large language models genuinely requires meticulously curated malicious data. It demonstrates that effective safety alignment can be achieved by leveraging existing benign data combined with simple safety fine-tuning strategies, thereby significantly reducing the data curation cost associated with safety alignment.

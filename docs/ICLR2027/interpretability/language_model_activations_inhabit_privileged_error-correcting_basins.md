@@ -14,13 +14,17 @@ content_hash: a42c19190827cc53
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/interpretability/language_model_activations_inhabit_privileged_error-correcting_basins/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/interpretability/language_model_activations_inhabit_privileged_error-correcting_basins/) for clean math rendering, diagrams, and cross-venue search.
+
 # Language Model Activations Inhabit Privileged Error-Correcting Basins
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.04183](https://arxiv.org/abs/2610.04183)  
 **OpenReview**: [https://openreview.net/forum?id=5hAlvsyzZh](https://openreview.net/forum?id=5hAlvsyzZh)  
 **Area**: Interpretability  
-**Keywords**: activation space geometry, attracting basins, error-correcting dynamics, linear steering, mechanistic interpretability
+**Keywords**: activation space geometry, attracting basins, error-correcting dynamics, linear steering, mechanistic interpretability  
+**Web**: [https://en.papernotes.org/ICLR2027/interpretability/language_model_activations_inhabit_privileged_error-correcting_basins/](https://en.papernotes.org/ICLR2027/interpretability/language_model_activations_inhabit_privileged_error-correcting_basins/)  
 
 ## TL;DR
 This paper uses spherical probes to map the geometry of LLM activation space, showing that natural activations inhabit error-correcting attracting basins separated by velocity barriers, and leverages this geometry for parameter-free adaptive steering that lands activations in target feature basins.

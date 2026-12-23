@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e7271093fcc77d12
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/catok_taming_mean_flows_for_one-dimensional_causal_image_tokenization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/catok_taming_mean_flows_for_one-dimensional_causal_image_tokenization/) for clean math rendering, diagrams, and cross-venue search.
+
 # CaTok: Taming Mean Flows for One-Dimensional Causal Image Tokenization
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: e7271093fcc77d12
 **Code**: https://sharelab-sii.github.io/catok-web (Project Page)  
 **Area**: Image Generation / Diffusion Models  
 **Keywords**: Causal image tokenizer, 1D token, MeanFlow, Diffusion autoencoder, Autoregressive generation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/catok_taming_mean_flows_for_one-dimensional_causal_image_tokenization/](https://en.papernotes.org/CVPR2026/image_generation/catok_taming_mean_flows_for_one-dimensional_causal_image_tokenization/)  
 
 ## TL;DR
 CaTok trains a diffusion autoencoder by binding "selecting 1D tokens within the time interval $[r,t]$" with the "MeanFlow average velocity field objective." This ensures that the compressed 1D visual tokens possess both causality and balance, supporting both fast one-step generation and high-fidelity multi-step reconstruction. It achieves 0.75 rFID / 22.53 PSNR / 0.674 SSIM on ImageNet reconstruction with fewer training epochs.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: d34843d2954bd97c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/causal_inference/a_principle_of_targeted_intervention_for_multi-agent_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/causal_inference/a_principle_of_targeted_intervention_for_multi-agent_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Principle of Targeted Intervention for Multi-Agent Reinforcement Learning
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2510.17697](https://arxiv.org/abs/2510.17697)  
 **Code**: [github.com/iamlilAJ/Pre-Strategy-Intervention](https://github.com/iamlilAJ/Pre-Strategy-Intervention)  
 **Area**: Causal Inference  
-**Keywords**: Multi-Agent Reinforcement Learning, Causal Inference, Multi-Agent Influence Diagrams, Targeted Intervention, Nash Equilibrium Selection
+**Keywords**: Multi-Agent Reinforcement Learning, Causal Inference, Multi-Agent Influence Diagrams, Targeted Intervention, Nash Equilibrium Selection  
+**Web**: [https://en.papernotes.org/NeurIPS2025/causal_inference/a_principle_of_targeted_intervention_for_multi-agent_reinforcement_learning/](https://en.papernotes.org/NeurIPS2025/causal_inference/a_principle_of_targeted_intervention_for_multi-agent_reinforcement_learning/)  
 
 ## TL;DR
 

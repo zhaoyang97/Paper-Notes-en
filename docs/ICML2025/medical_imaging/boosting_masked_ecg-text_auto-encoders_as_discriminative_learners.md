@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ce0132b55ac1b8e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/medical_imaging/boosting_masked_ecg-text_auto-encoders_as_discriminative_learners/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/medical_imaging/boosting_masked_ecg-text_auto-encoders_as_discriminative_learners/) for clean math rendering, diagrams, and cross-venue search.
+
 # Boosting Masked ECG-Text Auto-Encoders as Discriminative Learners (D-BETA)
 
 **Conference**: ICML 2025  
 **arXiv**: [2410.02131](https://arxiv.org/abs/2410.02131)  
 **Code**: [https://github.com/manhph2211/D-BETA](https://github.com/manhph2211/D-BETA)  
 **Area**: Medical Imaging  
-**Keywords**: ECG signal interpretation, multimodal representation learning, contrastive masked autoencoders, zero-shot classification, cardiovascular diagnosis
+**Keywords**: ECG signal interpretation, multimodal representation learning, contrastive masked autoencoders, zero-shot classification, cardiovascular diagnosis  
+**Web**: [https://en.papernotes.org/ICML2025/medical_imaging/boosting_masked_ecg-text_auto-encoders_as_discriminative_learners/](https://en.papernotes.org/ICML2025/medical_imaging/boosting_masked_ecg-text_auto-encoders_as_discriminative_learners/)  
 
 ## TL;DR
 

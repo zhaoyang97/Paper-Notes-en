@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c2cd767f762389f3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/collaborative_multi-mode_pruning_for_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/collaborative_multi-mode_pruning_for_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Collaborative Multi-Mode Pruning for Vision-Language Models
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: c2cd767f762389f3
 **Code**: https://github.com/Wuzimeng/CoMP.git  
 **Area**: Model Compression  
 **Keywords**: VLM Pruning, Parameter Pruning, Token Pruning, Joint Pruning, Progressive Compression  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/collaborative_multi-mode_pruning_for_vision-language_models/](https://en.papernotes.org/CVPR2026/model_compression/collaborative_multi-mode_pruning_for_vision-language_models/)  
 
 ## TL;DR
 Addressing the simultaneous "parameter redundancy" and "token redundancy" in VLMs, CoMP introduces a Collaborative Importance Measure (CIM, eliminating interference between parameter and token pruning) and a Multi-mode Pruning Strategy (MPS, adaptively selecting the most cost-effective pruning mode at each step). It significantly outperforms single-mode methods at high pruning rates (e.g., leading by 3.51% in test accuracy on NLVR2 at a 0.85 pruning rate).

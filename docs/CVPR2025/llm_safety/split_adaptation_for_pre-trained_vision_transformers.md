@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8fd05de719f93dc4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_safety/split_adaptation_for_pre-trained_vision_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_safety/split_adaptation_for_pre-trained_vision_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Split Adaptation for Pre-trained Vision Transformers
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.00441](https://arxiv.org/abs/2503.00441)  
 **Code**: [https://github.com/conditionWang/Split_Adaptation](https://github.com/conditionWang/Split_Adaptation)  
 **Area**: Safety  
-**Keywords**: Privacy Protection, Vision Transformer, Split Learning, Few-shot Adaptation, Model Intellectual Property
+**Keywords**: Privacy Protection, Vision Transformer, Split Learning, Few-shot Adaptation, Model Intellectual Property  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_safety/split_adaptation_for_pre-trained_vision_transformers/](https://en.papernotes.org/CVPR2025/llm_safety/split_adaptation_for_pre-trained_vision_transformers/)  
 
 ## TL;DR
 This paper proposes Split Adaptation (SA), which splits a pre-trained ViT into a front-end (quantized and sent to clients) and a back-end (retained on the server). It protects data privacy via bi-level noise injection, and mitigates noise degradation and overfitting through OOD augmentation and patch retrieval augmentation, achieving efficient few-shot downstream adaptation while securing both the model and the data.

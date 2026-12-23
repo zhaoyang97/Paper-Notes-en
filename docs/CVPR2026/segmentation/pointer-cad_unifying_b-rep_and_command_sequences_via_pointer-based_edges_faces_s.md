@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 262c6486c969349c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/pointer-cad_unifying_b-rep_and_command_sequences_via_pointer-based_edges_faces_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/pointer-cad_unifying_b-rep_and_command_sequences_via_pointer-based_edges_faces_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pointer-CAD: Unifying B-Rep and Command Sequences via Pointer-based Edges & Faces Selection
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.04337](https://arxiv.org/abs/2603.04337)  
 **Code**: [Snitro/Pointer-CAD](https://github.com/Snitro/Pointer-CAD)  
 **Area**: 3D CAD Generation  
-**Keywords**: CAD Generation, B-Rep, Pointer Network, Command Sequence, LLM, Graph Neural Network, Chamfer/Fillet
+**Keywords**: CAD Generation, B-Rep, Pointer Network, Command Sequence, LLM, Graph Neural Network, Chamfer/Fillet  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/pointer-cad_unifying_b-rep_and_command_sequences_via_pointer-based_edges_faces_s/](https://en.papernotes.org/CVPR2026/segmentation/pointer-cad_unifying_b-rep_and_command_sequences_via_pointer-based_edges_faces_s/)  
 
 ## TL;DR
 

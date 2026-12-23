@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 022b487dc205efc7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/mesh_splatting_for_end-to-end_multiview_surface_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/mesh_splatting_for_end-to-end_multiview_surface_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mesh Splatting for End-to-end Multiview Surface Reconstruction
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 022b487dc205efc7
 **Code**: To be confirmed  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: Surface reconstruction, mesh optimization, differentiable rendering, volume rendering, Mesh Splatting, topology control  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/mesh_splatting_for_end-to-end_multiview_surface_reconstruction/](https://en.papernotes.org/ICLR2026/3d_reconstruction/mesh_splatting_for_end-to-end_multiview_surface_reconstruction/)  
 
 ## TL;DR
 The authors "soften" a mesh into multiple semi-transparent shells along its normals and make these layers differentiable with respect to the base mesh. This allows for end-to-end optimization of the mesh surface using volume rendering, reconstructing high-quality meshes with minimal vertices within 20 minutes.

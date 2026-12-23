@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6cc8167d7c5c973d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/selective_contrastive_learning_for_gloss_free_sign_language_translation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/selective_contrastive_learning_for_gloss_free_sign_language_translation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Selective Contrastive Learning For Gloss Free Sign Language Translation
 
 **Conference**: ACL2026  
 **arXiv**: [2604.22374](https://arxiv.org/abs/2604.22374)  
 **Code**: Not publicly available  
 **Area**: Multimodal VLM / Sign Language Translation  
-**Keywords**: Gloss-Free Sign Language Translation, Selective Contrastive Learning, Negative Sample Selection, Curriculum Learning, Cross-modal Alignment
+**Keywords**: Gloss-Free Sign Language Translation, Selective Contrastive Learning, Negative Sample Selection, Curriculum Learning, Cross-modal Alignment  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/selective_contrastive_learning_for_gloss_free_sign_language_translation/](https://en.papernotes.org/ACL2026/multilingual_mt/selective_contrastive_learning_for_gloss_free_sign_language_translation/)  
 
 ## TL;DR
 This paper discovers that random in-batch negative samples in sign language translation often serve as unreliable or semantically conflicting supervision signals. Consequently, it utilizes similarity trajectories from a reference model to filter more informative negative samples and improves gloss-free sign language translation quality through a curriculum-based contrastive learning approach from easy to hard.

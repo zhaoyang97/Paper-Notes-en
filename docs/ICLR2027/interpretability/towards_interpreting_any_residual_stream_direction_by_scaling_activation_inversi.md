@@ -13,6 +13,9 @@ date: 2026-12-19
 content_hash: f33405e76e0742bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/interpretability/towards_interpreting_any_residual_stream_direction_by_scaling_activation_inversi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/interpretability/towards_interpreting_any_residual_stream_direction_by_scaling_activation_inversi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards interpreting any residual stream direction by scaling activation inversion
 
 **Conference**: ICLR 2027  
@@ -20,7 +23,8 @@ content_hash: f33405e76e0742bf
 **OpenReview**: [https://openreview.net/forum?id=zYteQwPojW](https://openreview.net/forum?id=zYteQwPojW)  
 **Code**: [https://github.com/ceselder/maem](https://github.com/ceselder/maem)  
 **Area**: Interpretability  
-**Keywords**: interpretability, residual stream directions, activation inversion, metamodels, reinforcement learning
+**Keywords**: interpretability, residual stream directions, activation inversion, metamodels, reinforcement learning  
+**Web**: [https://en.papernotes.org/ICLR2027/interpretability/towards_interpreting_any_residual_stream_direction_by_scaling_activation_inversi/](https://en.papernotes.org/ICLR2027/interpretability/towards_interpreting_any_residual_stream_direction_by_scaling_activation_inversi/)  
 
 ## TL;DR
 This paper introduces Maximally-Activating Example Metamodels (MAEMs), which map arbitrary residual stream directions into fluent, strongly activating text exemplars via SFT and label-free RL rewarded by the frozen subject model's own cosine similarity, outperforming 10M-token corpus search on held-out inversion (0.822 vs. 0.572) and generalizing zero-shot to steering vectors, rank-1 LoRA backdoor payloads, global workspace readouts, and SAE features.

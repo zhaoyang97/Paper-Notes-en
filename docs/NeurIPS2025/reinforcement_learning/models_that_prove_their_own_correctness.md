@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d3c7d9da78e00800
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/models_that_prove_their_own_correctness/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/models_that_prove_their_own_correctness/) for clean math rendering, diagrams, and cross-venue search.
+
 # Models That Prove Their Own Correctness
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2405.15722](https://arxiv.org/abs/2405.15722)  
 **Code**: [https://github.com/orrp/self-proving-models](https://github.com/orrp/self-proving-models)  
 **Area**: Reinforcement Learning
-**Keywords**: self-proving models, interactive proofs, reinforcement learning from verifier feedback, formal verification, LLM reliability
+**Keywords**: self-proving models, interactive proofs, reinforcement learning from verifier feedback, formal verification, LLM reliability  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/models_that_prove_their_own_correctness/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/models_that_prove_their_own_correctness/)  
 
 ## TL;DR
 This paper proposes the Self-Proving Models framework, in which a model proves the correctness of its outputs to a verifier algorithm via an interactive proof system. Two learning algorithms are introduced—Transcript Learning (TL) and Reinforcement Learning from Verifier Feedback (RLVF)—and experiments on the GCD computation task demonstrate that Annotated TL achieves 96% Verifiability.

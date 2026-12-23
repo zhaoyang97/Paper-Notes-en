@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: 0df3060e408b36bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/recommender/generalization_bounds_for_semi-supervised_matrix_completion_with_distributional_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/recommender/generalization_bounds_for_semi-supervised_matrix_completion_with_distributional_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generalization Bounds for Semi-supervised Matrix Completion with Distributional Side Information
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.13049](https://arxiv.org/abs/2511.13049)  
 **Area**: Matrix Completion Theory / Recommender Systems
-**Keywords**: Semi-supervised matrix completion, generalization bounds, low-rank subspace, implicit feedback, explicit feedback, nuclear norm constraint
+**Keywords**: Semi-supervised matrix completion, generalization bounds, low-rank subspace, implicit feedback, explicit feedback, nuclear norm constraint  
+**Web**: [https://en.papernotes.org/AAAI2026/recommender/generalization_bounds_for_semi-supervised_matrix_completion_with_distributional_/](https://en.papernotes.org/AAAI2026/recommender/generalization_bounds_for_semi-supervised_matrix_completion_with_distributional_/)  
 
 ## TL;DR
 

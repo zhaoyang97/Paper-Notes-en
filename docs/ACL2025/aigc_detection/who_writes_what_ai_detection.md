@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 01ea1995c2a4e58f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/aigc_detection/who_writes_what_ai_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/aigc_detection/who_writes_what_ai_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Who Writes What: Unveiling the Impact of Author Roles on AI-generated Text Detection
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 01ea1995c2a4e58f
 **Code**: [https://github.com/leejamesss/AuthorAwareDetection](https://github.com/leejamesss/AuthorAwareDetection)  
 **Area**: AIGC Detection  
 **Keywords**: AI Text Detection, Sociolinguistic Bias, Author Attributes, ANOVA, Fairness  
+**Web**: [https://en.papernotes.org/ACL2025/aigc_detection/who_writes_what_ai_detection/](https://en.papernotes.org/ACL2025/aigc_detection/who_writes_what_ai_detection/)  
 
 ## TL;DR
 Reveals that authors' sociolinguistic attributes (gender, CEFR level, academic discipline, language environment) systematically affect the accuracy of AI-generated text detectors, with language proficiency and environment causing the most prominent and consistent biases. A multi-factor WLS+ANOVA bias quantification framework is proposed.

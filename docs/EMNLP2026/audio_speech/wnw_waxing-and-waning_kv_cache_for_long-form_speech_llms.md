@@ -14,13 +14,17 @@ date: 2026-11-19
 content_hash: 062d581083eca5ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/audio_speech/wnw_waxing-and-waning_kv_cache_for_long-form_speech_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/audio_speech/wnw_waxing-and-waning_kv_cache_for_long-form_speech_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # WnW: Waxing-and-Waning KV Cache for Long-Form Speech LLMs
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1076/)  
 **Code**: [https://github.com/XMUDeepLIT/WnW](https://github.com/XMUDeepLIT/WnW)  
 **Area**: Audio & Speech  
-**Keywords**: Speech LLMs, KV Cache Compression, Long-Form Audio, Dynamic Memory Hierarchy, Attention Mismatch
+**Keywords**: Speech LLMs, KV Cache Compression, Long-Form Audio, Dynamic Memory Hierarchy, Attention Mismatch  
+**Web**: [https://en.papernotes.org/EMNLP2026/audio_speech/wnw_waxing-and-waning_kv_cache_for_long-form_speech_llms/](https://en.papernotes.org/EMNLP2026/audio_speech/wnw_waxing-and-waning_kv_cache_for_long-form_speech_llms/)  
 
 ## TL;DR
 Addressing the severe attention mismatch between prefill and decode phases in long-form speech LLMs, WnW introduces a reversible hierarchical KV cache framework that partitions KV heads into anchor, tidal, and fixed roles via offline calibration, achieving near-full-cache transcription accuracy while retaining only 20% audio KV on GPU.

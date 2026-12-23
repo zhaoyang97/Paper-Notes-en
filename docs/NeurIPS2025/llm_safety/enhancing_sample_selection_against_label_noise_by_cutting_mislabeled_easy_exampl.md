@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 60b120bd47a2fb7a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/enhancing_sample_selection_against_label_noise_by_cutting_mislabeled_easy_exampl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/enhancing_sample_selection_against_label_noise_by_cutting_mislabeled_easy_exampl/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Sample Selection Against Label Noise by Cutting Mislabeled Easy Examples
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.08227](https://arxiv.org/abs/2502.08227)  
 **Code**: [tmllab/2025_NeurIPS_MEE](https://github.com/tmllab/2025_NeurIPS_MEE)  
 **Area**: Robust Learning / Noisy Labels
-**Keywords**: noisy labels, sample selection, mislabeled easy examples, Early Cutting, robust training
+**Keywords**: noisy labels, sample selection, mislabeled easy examples, Early Cutting, robust training  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/enhancing_sample_selection_against_label_noise_by_cutting_mislabeled_easy_exampl/](https://en.papernotes.org/NeurIPS2025/llm_safety/enhancing_sample_selection_against_label_noise_by_cutting_mislabeled_easy_exampl/)  
 
 ## TL;DR
 

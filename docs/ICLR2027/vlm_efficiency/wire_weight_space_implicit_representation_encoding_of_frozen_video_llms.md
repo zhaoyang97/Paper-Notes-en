@@ -14,13 +14,17 @@ content_hash: e01b77d73786fafd
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/vlm_efficiency/wire_weight_space_implicit_representation_encoding_of_frozen_video_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/vlm_efficiency/wire_weight_space_implicit_representation_encoding_of_frozen_video_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # WIRE: Weight Space Implicit Representation Encoding of Frozen Video LLMs
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.17355](https://arxiv.org/abs/2610.17355)  
 **OpenReview**: [https://openreview.net/forum?id=rf7VAHwOvJ](https://openreview.net/forum?id=rf7VAHwOvJ)  
 **Area**: Multimodal Efficiency  
-**Keywords**: Video LLM, Visual Token Compression, Hypernetwork, Dynamic LoRA, Inference Acceleration
+**Keywords**: Video LLM, Visual Token Compression, Hypernetwork, Dynamic LoRA, Inference Acceleration  
+**Web**: [https://en.papernotes.org/ICLR2027/vlm_efficiency/wire_weight_space_implicit_representation_encoding_of_frozen_video_llms/](https://en.papernotes.org/ICLR2027/vlm_efficiency/wire_weight_space_implicit_representation_encoding_of_frozen_video_llms/)  
 
 ## TL;DR
 WIRE physically contracts visual token sequences before a frozen Video LLM and uses hypernetworks to encode discarded full-resolution visual evidence into temporary low-rank weight updates (LoRA) merged after prefill, achieving $3.5\times$ visual compression, up to $4.14\times$ prefill speedup, and the highest average accuracy among evaluated efficient Video LLMs across nine 256-frame benchmark settings.

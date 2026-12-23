@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 19b2f74e59472042
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_agent/gui-ceval_a_hierarchical_and_comprehensive_chinese_benchmark_for_mobile_gui_agen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_agent/gui-ceval_a_hierarchical_and_comprehensive_chinese_benchmark_for_mobile_gui_agen/) for clean math rendering, diagrams, and cross-venue search.
+
 # GUI-CEval: A Hierarchical and Comprehensive Chinese Benchmark for Mobile GUI Agents
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.15039](https://arxiv.org/abs/2603.15039)  
 **Code**: TBD  
 **Area**: LLM Agent  
-**Keywords**: GUI Agent, Chinese mobile benchmark, multimodal evaluation, hierarchical diagnosis, mobile interaction
+**Keywords**: GUI Agent, Chinese mobile benchmark, multimodal evaluation, hierarchical diagnosis, mobile interaction  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_agent/gui-ceval_a_hierarchical_and_comprehensive_chinese_benchmark_for_mobile_gui_agen/](https://en.papernotes.org/CVPR2026/llm_agent/gui-ceval_a_hierarchical_and_comprehensive_chinese_benchmark_for_mobile_gui_agen/)  
 
 ## TL;DR
 This work proposes GUI-CEval, the first comprehensive benchmark for Chinese mobile GUI Agents. It covers 201 mainstream Chinese Apps across 4 device types, utilizing a "Foundation + Application" two-layer structure to conduct fine-grained diagnosis across five dimensions: perception, planning, reflection, execution, and evaluation. Experiments on 20 representative models reveal that current models still exhibit significant weaknesses in reflection and self-evaluation.

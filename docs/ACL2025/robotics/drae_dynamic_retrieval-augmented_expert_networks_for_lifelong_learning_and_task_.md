@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: a619f078b7fae11b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/robotics/drae_dynamic_retrieval-augmented_expert_networks_for_lifelong_learning_and_task_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/robotics/drae_dynamic_retrieval-augmented_expert_networks_for_lifelong_learning_and_task_/) for clean math rendering, diagrams, and cross-venue search.
+
 # DRAE: Dynamic Retrieval-Augmented Expert Networks for Lifelong Learning and Task Adaptation in Robotics
 
 **Conference**: ACL 2025  
 **arXiv**: [2507.04661](https://arxiv.org/abs/2507.04661)  
 **Code**: None  
 **Area**: Robotics / Lifelong Learning  
-**Keywords**: Lifelong learning, MoE, RAG, Hierarchical RL, Catastrophic forgetting, DPMM
+**Keywords**: Lifelong learning, MoE, RAG, Hierarchical RL, Catastrophic forgetting, DPMM  
+**Web**: [https://en.papernotes.org/ACL2025/robotics/drae_dynamic_retrieval-augmented_expert_networks_for_lifelong_learning_and_task_/](https://en.papernotes.org/ACL2025/robotics/drae_dynamic_retrieval-augmented_expert_networks_for_lifelong_learning_and_task_/)  
 
 ## TL;DR
 This paper proposes the DRAE framework, which integrates dynamic MoE routing, parametric RAG (P-RAG), a three-layer cognitive control architecture (ReflexNet-SchemaPlanner-HyperOptima), and DPMM lifelong knowledge retention. It achieves an average success rate of 82.5% on robotic manipulation and autonomous driving tasks, effectively mitigating catastrophic forgetting.

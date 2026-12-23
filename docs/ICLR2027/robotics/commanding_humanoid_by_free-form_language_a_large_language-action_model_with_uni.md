@@ -13,6 +13,9 @@ date: 2026-12-19
 content_hash: 9bd8d55bea395f68
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/robotics/commanding_humanoid_by_free-form_language_a_large_language-action_model_with_uni/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/robotics/commanding_humanoid_by_free-form_language_a_large_language-action_model_with_uni/) for clean math rendering, diagrams, and cross-venue search.
+
 # Commanding Humanoid by Free-form Language: A Large Language-Action Model with Unified Motion Vocabulary
 
 **Conference**: ICLR 2027  
@@ -20,7 +23,8 @@ content_hash: 9bd8d55bea395f68
 **OpenReview**: [https://openreview.net/forum?id=MAiXYYMfGy](https://openreview.net/forum?id=MAiXYYMfGy)  
 **Paper**: [Project Page](https://humanoidlla.github.io/)  
 **Area**: Robotics & Embodied AI  
-**Keywords**: Humanoid Whole-Body Control, Large Language-Action Model, Unified Motion Vocabulary, Motion Chain-of-Thought, Physics-Feedback RL
+**Keywords**: Humanoid Whole-Body Control, Large Language-Action Model, Unified Motion Vocabulary, Motion Chain-of-Thought, Physics-Feedback RL  
+**Web**: [https://en.papernotes.org/ICLR2027/robotics/commanding_humanoid_by_free-form_language_a_large_language-action_model_with_uni/](https://en.papernotes.org/ICLR2027/robotics/commanding_humanoid_by_free-form_language_a_large_language-action_model_with_uni/)  
 
 ## TL;DR
 Humanoid-LLA is a Large Language-Action Model that translates unconstrained natural language directly into physically executable whole-body humanoid motions by combining a unified human-humanoid discrete motion vocabulary, a distilled vocabulary-directed controller, and two-stage fine-tuning with VLM-augmented motion Chain-of-Thought SFT and simulation-grounded GRPO, achieving substantial gains in both motion quality and physical fidelity across simulation and real-world humanoids.

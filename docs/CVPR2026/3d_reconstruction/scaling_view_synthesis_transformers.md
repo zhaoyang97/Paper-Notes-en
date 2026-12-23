@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 1810d983be94a090
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/scaling_view_synthesis_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/scaling_view_synthesis_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling View Synthesis Transformers (SVSM)
 
 **Conference**: CVPR 2026  
@@ -23,6 +26,7 @@ content_hash: 1810d983be94a090
 **Code**: [https://www.evn.kim/research/svsm](https://www.evn.kim/research/svsm)  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: Novel View Synthesis, Scaling Laws, Transformer, encoder-decoder, Computational Efficiency, PRoPE  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/scaling_view_synthesis_transformers/](https://en.papernotes.org/CVPR2026/3d_reconstruction/scaling_view_synthesis_transformers/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c629c696c08893b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/csf_black-box_fingerprinting_via_compositional_semantics_for_text-to-image_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/csf_black-box_fingerprinting_via_compositional_semantics_for_text-to-image_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # CSF: Black-box Fingerprinting via Compositional Semantics for Text-to-Image Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.16363](https://arxiv.org/abs/2604.16363)  
 **Code**: None  
 **Area**: Diffusion Models / Model Copyright / Black-box Fingerprinting  
-**Keywords**: Text-to-Image, Model Lineage, Black-box Fingerprinting, Compositional Semantics, Bayesian Attribution
+**Keywords**: Text-to-Image, Model Lineage, Black-box Fingerprinting, Compositional Semantics, Bayesian Attribution  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/csf_black-box_fingerprinting_via_compositional_semantics_for_text-to-image_model/](https://en.papernotes.org/CVPR2026/image_generation/csf_black-box_fingerprinting_via_compositional_semantics_for_text-to-image_model/)  
 
 ## TL;DR
 CSF treats text-to-image (T2I) models as "semantic category generators." It samples repeatedly using a batch of **compositional semantic prompts** that are extremely rare in fine-tuning data (e.g., "a dangerous urban nocturnal animal") to extract the model's category distribution for ambiguous prompts as a fingerprint. Using Wasserstein distance and Bayesian attribution, it identifies the protected base family of a suspect model accessible only via API—passing the "dominance" criterion across 6 base families and 13 fine-tuned variants.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 9a2cecd8a1d9f538
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/detonation_decoupled_torch_network-aware_training_on_interlinked_online_nodes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/detonation_decoupled_torch_network-aware_training_on_interlinked_online_nodes/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeToNATION: Decoupled Torch Network-Aware Training on Interlinked Online Nodes
 
 **Conference**: AAAI 2026  
 **arXiv**: [2502.06728](https://arxiv.org/abs/2502.06728)  
 **Code**: [github.com/schneiderkamplab/DeToNATION](https://github.com/schneiderkamplab/DeToNATION)  
 **Area**: Other (Distributed Training / Systems Optimization)  
-**Keywords**: distributed training, decoupled momentum, FSDP, gradient compression, large language models
+**Keywords**: distributed training, decoupled momentum, FSDP, gradient compression, large language models  
+**Web**: [https://en.papernotes.org/AAAI2026/others/detonation_decoupled_torch_network-aware_training_on_interlinked_online_nodes/](https://en.papernotes.org/AAAI2026/others/detonation_decoupled_torch_network-aware_training_on_interlinked_online_nodes/)  
 
 ## TL;DR
 

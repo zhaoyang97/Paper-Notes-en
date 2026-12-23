@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: cf635b0ca3cc39cd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/front-loading_reasoning_the_synergy_between_pretraining_and_post-training_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/front-loading_reasoning_the_synergy_between_pretraining_and_post-training_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Front-Loading Reasoning: The Synergy between Pretraining and Post-Training Data
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: cf635b0ca3cc39cd
 **Code**: To be confirmed  
 **Area**: LLM Reasoning / Training Data Configuration  
 **Keywords**: Reasoning data, Pre-training, Supervised Fine-Tuning, Data scaling, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/front-loading_reasoning_the_synergy_between_pretraining_and_post-training_data/](https://en.papernotes.org/ICLR2026/llm_reasoning/front-loading_reasoning_the_synergy_between_pretraining_and_post-training_data/)  
 
 ## TL;DR
 Under a fixed reasoning token budget, this study systematically decomposes whether "reasoning data should be placed in pre-training or post-training." It finds that front-loading reasoning data into **pre-training** builds a persistent advantage that SFT cannot compensate for and proposes an asymmetric data allocation principle: "diversity for pre-training, quality for SFT."

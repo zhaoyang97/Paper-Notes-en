@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 63f4e12b45dbbe43
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/discovering_a_shared_logical_subspace_steering_llm_logical_reasoning_via_alignme/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/discovering_a_shared_logical_subspace_steering_llm_logical_reasoning_via_alignme/) for clean math rendering, diagrams, and cross-venue search.
+
 # Discovering a Shared Logical Subspace: Steering LLM Logical Reasoning via Alignment of Natural-Language and Symbolic Views
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.19716](https://arxiv.org/abs/2604.19716)  
 **Code**: [https://github.com/lei-nlp-lab/logical_subspace_acl_2026](https://github.com/lei-nlp-lab/logical_subspace_acl_2026)  
 **Area**: Human Understanding / LLM Reasoning  
-**Keywords**: Logical Reasoning, Multi-view Subspace, Activation Steering, CCA Alignment, Training-free Inference
+**Keywords**: Logical Reasoning, Multi-view Subspace, Activation Steering, CCA Alignment, Training-free Inference  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/discovering_a_shared_logical_subspace_steering_llm_logical_reasoning_via_alignme/](https://en.papernotes.org/ACL2026/llm_reasoning/discovering_a_shared_logical_subspace_steering_llm_logical_reasoning_via_alignme/)  
 
 ## TL;DR
 

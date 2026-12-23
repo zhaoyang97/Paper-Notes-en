@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8e33044dc809ce78
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/seeing_the_scene_matters_revealing_forgetting_in_video_understanding_models_with/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/seeing_the_scene_matters_revealing_forgetting_in_video_understanding_models_with/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seeing the Scene Matters: Revealing Forgetting in Video Understanding Models with a Scene-Aware Long-Video Benchmark
 
 **Conference**: CVPR 2026 (Highlight)  
 **arXiv**: [2603.27259](https://arxiv.org/abs/2603.27259)  
 **Code**: To be confirmed  
 **Area**: Video Understanding  
-**Keywords**: Long video understanding, scene-level benchmark, context forgetting, retrieval-augmented generation, vision-language models
+**Keywords**: Long video understanding, scene-level benchmark, context forgetting, retrieval-augmented generation, vision-language models  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/seeing_the_scene_matters_revealing_forgetting_in_video_understanding_models_with/](https://en.papernotes.org/CVPR2026/video_understanding/seeing_the_scene_matters_revealing_forgetting_in_video_understanding_models_with/)  
 
 > ⚠️ This note is written based on the arXiv abstract (full HTML was not open at the time of submission); please refer to the original text for specific details of methods and experiments marked with ⚠️.
 

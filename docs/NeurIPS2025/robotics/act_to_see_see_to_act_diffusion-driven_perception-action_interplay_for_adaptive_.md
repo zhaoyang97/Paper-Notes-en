@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1ce9752505163796
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/act_to_see_see_to_act_diffusion-driven_perception-action_interplay_for_adaptive_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/act_to_see_see_to_act_diffusion-driven_perception-action_interplay_for_adaptive_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Act to See, See to Act: Diffusion-Driven Perception-Action Interplay for Adaptive Policies
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.25822](https://arxiv.org/abs/2509.25822)  
 **Code**: [Project Page](https://jingwang18.github.io/dp-ag.github.io/)  
 **Area**: Diffusion Models / Robot Learning / Imitation Learning
-**Keywords**: diffusion policy, perception-action loop, VJP, variational inference, imitation learning
+**Keywords**: diffusion policy, perception-action loop, VJP, variational inference, imitation learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/act_to_see_see_to_act_diffusion-driven_perception-action_interplay_for_adaptive_/](https://en.papernotes.org/NeurIPS2025/robotics/act_to_see_see_to_act_diffusion-driven_perception-action_interplay_for_adaptive_/)  
 
 ## TL;DR
 This paper proposes DP-AG (Action-Guided Diffusion Policy), which uses the Vector-Jacobian Product (VJP) of a diffusion policy's noise prediction as a structured stochastic force to drive dynamic evolution of latent observation features across diffusion steps, and closes the perception-action loop via a cycle-consistent contrastive loss. DP-AG achieves +6% on Push-T, +13% on Dynamic Push-T, and +23%+ success rate on a real UR5 robot.

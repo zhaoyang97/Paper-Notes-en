@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ad8e4e56e5706640
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/channel-wise_noise_scheduled_diffusion_for_inverse_rendering_in_indoor_scenes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/channel-wise_noise_scheduled_diffusion_for_inverse_rendering_in_indoor_scenes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Channel-wise Noise Scheduled Diffusion for Inverse Rendering in Indoor Scenes
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.09993](https://arxiv.org/abs/2503.09993)  
 **Code**: None (not mentioned)  
 **Area**: Diffusion Models / 3D Vision  
-**Keywords**: Inverse Rendering, Channel-wise Noise Scheduling, Diffusion Models, Pixel-wise Lighting, Indoor Scenes
+**Keywords**: Inverse Rendering, Channel-wise Noise Scheduling, Diffusion Models, Pixel-wise Lighting, Indoor Scenes  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/channel-wise_noise_scheduled_diffusion_for_inverse_rendering_in_indoor_scenes/](https://en.papernotes.org/CVPR2025/image_generation/channel-wise_noise_scheduled_diffusion_for_inverse_rendering_in_indoor_scenes/)  
 
 ## TL;DR
 Proposed a channel-wise noise scheduling method that enables a single diffusion model architecture to achieve two inverse rendering modes: accuracy-first (SDM, $T=4$) and diversity-first (PDM, $T=1000$) through different noise schedules. Concurrently, an implicit lighting representation (ILR) is introduced to support pixel-wise environment map reasoning and real object insertion.

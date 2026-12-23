@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a17c8034096a9ebc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/apex_a_decoupled_memory-based_explorer_for_asynchronous_aerial_object_goal_navig/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/apex_a_decoupled_memory-based_explorer_for_asynchronous_aerial_object_goal_navig/) for clean math rendering, diagrams, and cross-venue search.
+
 # APEX: A Decoupled Memory-based Explorer for Asynchronous Aerial Object Goal Navigation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_APEX_A_Decoupled_Memory-based_Explorer_for_Asynchronous_Aerial_Object_Goal_CVPR_2026_paper.html)  
 **Code**: Available (The paper states that the source code has been open-sourced on GitHub, though no specific URL is provided)  
 **Area**: Aerial Embodied Navigation / Remote Sensing UAV  
-**Keywords**: Aerial Object Navigation, UAV, 3D Spatio-Temporal Semantic Map, Reinforcement Learning, Asynchronous Parallel Framework
+**Keywords**: Aerial Object Navigation, UAV, 3D Spatio-Temporal Semantic Map, Reinforcement Learning, Asynchronous Parallel Framework  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/apex_a_decoupled_memory-based_explorer_for_asynchronous_aerial_object_goal_navig/](https://en.papernotes.org/CVPR2026/remote_sensing/apex_a_decoupled_memory-based_explorer_for_asynchronous_aerial_object_goal_navig/)  
 
 ## TL;DR
 APEX decomposes the "UAV target search" task into three decoupled modules—using MLLMs to dynamically construct 3D spatio-temporal semantic maps as memory, PPO-based reinforcement learning to translate maps into actions, and an open-vocabulary detector for final target confirmation. These modules run at different frequencies via an asynchronous parallel framework to bypass the inference latency of large models, achieving a $+4.2\%$ SR and $+2.8\%$ SPL improvement over the Prev. SOTA on the UAV-ON benchmark.

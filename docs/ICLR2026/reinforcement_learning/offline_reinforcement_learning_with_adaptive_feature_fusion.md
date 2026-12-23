@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d7673d69a589b788
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/offline_reinforcement_learning_with_adaptive_feature_fusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/offline_reinforcement_learning_with_adaptive_feature_fusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Offline Reinforcement Learning with Adaptive Feature Fusion
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uD9UT0gHLH](https://openreview.net/forum?id=uD9UT0gHLH)  
 **Code**: https://github.com/wangtieru2/QDFFDT (Available)  
 **Area**: Offline Reinforcement Learning / Sequence Modeling / Decision Transformer  
-**Keywords**: Offline RL, RCSL, Decision Transformer, Feature Fusion, Trajectory Stitching
+**Keywords**: Offline RL, RCSL, Decision Transformer, Feature Fusion, Trajectory Stitching  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/offline_reinforcement_learning_with_adaptive_feature_fusion/](https://en.papernotes.org/ICLR2026/reinforcement_learning/offline_reinforcement_learning_with_adaptive_feature_fusion/)  
 
 ## TL;DR
 Addressing the issue where Decision Transformer-style "RL as sequence modeling" methods overfit historical sub-optimal sub-trajectories and fail to stitch superior trajectories, this paper proposes QDFFDT. It utilizes a learnable, state-dependent fusion coefficient to adaptively weight and fuse "global sequence features" and "local single-step Markov features," combined with a Q-learning module for value guidance, achieving SOTA on D4RL benchmarks.

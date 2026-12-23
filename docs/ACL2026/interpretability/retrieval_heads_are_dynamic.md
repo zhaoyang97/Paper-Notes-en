@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d40aaf88e7782af6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/retrieval_heads_are_dynamic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/retrieval_heads_are_dynamic/) for clean math rendering, diagrams, and cross-venue search.
+
 # Retrieval Heads are Dynamic
 
 **Conference**: ACL2026  
 **arXiv**: [2602.11162](https://arxiv.org/abs/2602.11162)  
 **Code**: No public code  
 **Area**: Information Retrieval / Mechanistic Interpretability / Dynamic RAG  
-**Keywords**: retrieval heads, dynamic attention heads, long context, HotpotQA, dynamic RAG
+**Keywords**: retrieval heads, dynamic attention heads, long context, HotpotQA, dynamic RAG  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/retrieval_heads_are_dynamic/](https://en.papernotes.org/ACL2026/interpretability/retrieval_heads_are_dynamic/)  
 
 ## TL;DR
 This paper demonstrates that the retrieval heads in LLMs responsible for extracting information from the context are not a fixed set but change dynamically across generation steps. They cannot be replaced by static heads and can be predicted from hidden states, which can enhance the retrieval performance of dynamic RAG.

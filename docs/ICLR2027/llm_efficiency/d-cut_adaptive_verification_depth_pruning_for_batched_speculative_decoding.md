@@ -13,6 +13,9 @@ date: 2026-12-19
 content_hash: 133fbe3e62432cf5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_efficiency/d-cut_adaptive_verification_depth_pruning_for_batched_speculative_decoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_efficiency/d-cut_adaptive_verification_depth_pruning_for_batched_speculative_decoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # D-cut: Adaptive Verification Depth Pruning for Batched Speculative Decoding
 
 **Conference**: ICLR 2027  
@@ -20,7 +23,8 @@ content_hash: 133fbe3e62432cf5
 **OpenReview**: [https://openreview.net/forum?id=CacgTMv4l5](https://openreview.net/forum?id=CacgTMv4l5)  
 **Code**: [https://github.com/vllm-project/vllm/pull/47131](https://github.com/vllm-project/vllm/pull/47131)  
 **Area**: LLM Efficiency  
-**Keywords**: speculative decoding, batched serving, verification depth pruning, block-parallel drafter, runtime-adaptive scheduling
+**Keywords**: speculative decoding, batched serving, verification depth pruning, block-parallel drafter, runtime-adaptive scheduling  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_efficiency/d-cut_adaptive_verification_depth_pruning_for_batched_speculative_decoding/](https://en.papernotes.org/ICLR2027/llm_efficiency/d-cut_adaptive_verification_depth_pruning_for_batched_speculative_decoding/)  
 
 ## TL;DR
 D-cut is a training-free, lossless pruning strategy for batched block-parallel speculative decoding that ranks draft positions across requests by prefix-product confidence and selects a runtime-adaptive verification budget from a startup latency table, lifting average high-concurrency speedup on DFlash (block 16) from $1.26\times$ to $1.65\times$ and reaching up to $3.04\times$ on MoE models.

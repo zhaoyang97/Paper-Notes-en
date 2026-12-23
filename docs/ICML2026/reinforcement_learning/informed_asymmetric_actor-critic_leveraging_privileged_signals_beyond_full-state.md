@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0cc6bd71aa8414a3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/informed_asymmetric_actor-critic_leveraging_privileged_signals_beyond_full-state/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/informed_asymmetric_actor-critic_leveraging_privileged_signals_beyond_full-state/) for clean math rendering, diagrams, and cross-venue search.
+
 # Informed Asymmetric Actor-Critic: Leveraging Privileged Signals Beyond Full-State Access
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 0cc6bd71aa8414a3
 **Code**: https://github.com/EbiDa/informed-asymmetric-a2c  
 **Area**: Reinforcement Learning / Partial Observability / Actor-Critic  
 **Keywords**: Asymmetric actor-critic, privileged information, POMDP, unbiased policy gradient, informativeness criteria  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/informed_asymmetric_actor-critic_leveraging_privileged_signals_beyond_full-state/](https://en.papernotes.org/ICML2026/reinforcement_learning/informed_asymmetric_actor-critic_leveraging_privileged_signals_beyond_full-state/)  
 
 ## TL;DR
 This paper relaxes the "asymmetric actor-critic" requirement from "the critic must observe the full environment state" to "the critic can observe any state-dependent privileged signals." It proves that any such signals yield unbiased policy gradients and proposes two informativeness tests to identify the most useful signals. Experiments demonstrate that carefully selected partial privileged signals can match or even outperform full-state asymmetric baselines while using less state information.

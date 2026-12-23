@@ -14,13 +14,17 @@ content_hash: 2d37f0f81c35ad58
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/stochastic_non-smooth_convex_optimization_with_unbounded_gradients/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/stochastic_non-smooth_convex_optimization_with_unbounded_gradients/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stochastic Non-Smooth Convex Optimization with Unbounded Gradients
 
 **Conference**: ICLR 2027  
 **arXiv**: [2605.15522](https://arxiv.org/abs/2605.15522)  
 **OpenReview**: [https://openreview.net/forum?id=wDgx4gxcxR](https://openreview.net/forum?id=wDgx4gxcxR)  
 **Area**: Optimization & Theory  
-**Keywords**: Generalized Lipschitz Optimization, Non-Smooth Convex Optimization, Clipped AdamW, Exponential Decay, Lower Complexity Bounds
+**Keywords**: Generalized Lipschitz Optimization, Non-Smooth Convex Optimization, Clipped AdamW, Exponential Decay, Lower Complexity Bounds  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/stochastic_non-smooth_convex_optimization_with_unbounded_gradients/](https://en.papernotes.org/ICLR2027/optimization/stochastic_non-smooth_convex_optimization_with_unbounded_gradients/)  
 
 ## TL;DR
 This paper introduces the class of $(M_0, M_1)$-generalized Lipschitz non-smooth functions whose gradient norms are affinely bounded by the optimality gap, and proves that scalar-stepsize clipped AdamW with exponential decay eliminates the exponential complexity factors unavoidable for SGD and AdaGrad, while extending naturally to generalized Hölder smoothness, quasar-convexity, and diagonal/matrix preconditioners.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b0df05680d5c8bc4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/unlocking_the_potential_of_diffusion_language_models_through_template_infilling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/unlocking_the_potential_of_diffusion_language_models_through_template_infilling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unlocking the Potential of Diffusion Language Models through Template Infilling
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: b0df05680d5c8bc4
 **Code**: None  
 **Area**: Code Intelligence  
 **Keywords**: Diffusion Language Models, template infilling, structured generation, dynamic span allocation, code generation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/unlocking_the_potential_of_diffusion_language_models_through_template_infilling/](https://en.papernotes.org/ACL2026/llm_nlp/unlocking_the_potential_of_diffusion_language_models_through_template_infilling/)  
 
 ## TL;DR
 This paper proposes Template Infilling, which transforms the generation constraints of Diffusion Language Models (DLMs) from a single prefix into structural anchors distributed throughout the output. By utilizing dynamic span allocation to reserve space for complex reasoning, the method significantly stabilizes and enhances parallel generation quality in mathematical reasoning, code generation, and global planning tasks.

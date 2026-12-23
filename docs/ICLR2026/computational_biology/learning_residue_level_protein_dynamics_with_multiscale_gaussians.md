@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 75ddb153bec28247
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/learning_residue_level_protein_dynamics_with_multiscale_gaussians/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/learning_residue_level_protein_dynamics_with_multiscale_gaussians/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Residue Level Protein Dynamics with Multiscale Gaussians
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 75ddb153bec28247
 **Code**: To be confirmed  
 **Area**: Computational Biology / Protein Dynamics Prediction  
 **Keywords**: Protein Dynamics, Multivariate Gaussian, RMSF, SE(3) Invariant, Covariance Prediction, Conformational Ensemble Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/learning_residue_level_protein_dynamics_with_multiscale_gaussians/](https://en.papernotes.org/ICLR2026/computational_biology/learning_residue_level_protein_dynamics_with_multiscale_gaussians/)  
 
 ## TL;DR
 DYNAPROT models protein dynamics as a "multivariate Gaussian distribution over Cα coordinates on a static structure." It utilizes a lightweight SE(3)-invariant network to directly predict per-residue 3×3 marginal covariances and residue-pair N×N scalar couplings from a single static structure. A heuristic then assembles the full 3N×3N joint covariance, achieving fast and interpretable flexibility prediction and conformational ensemble sampling with three orders of magnitude fewer parameters.

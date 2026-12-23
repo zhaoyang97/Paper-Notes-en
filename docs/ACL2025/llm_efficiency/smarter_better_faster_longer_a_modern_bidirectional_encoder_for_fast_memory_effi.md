@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: e3ffccd76559ba5b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_efficiency/smarter_better_faster_longer_a_modern_bidirectional_encoder_for_fast_memory_effi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_efficiency/smarter_better_faster_longer_a_modern_bidirectional_encoder_for_fast_memory_effi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Smarter, Better, Faster, Longer: A Modern Bidirectional Encoder for Fast, Memory Efficient, and Long Context Finetuning and Inference
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.13663](https://arxiv.org/abs/2412.13663)  
 **Code**: [AnswerDotAI/ModernBERT](https://github.com/AnswerDotAI/ModernBERT)  
 **Area**: LLM Efficiency  
-**Keywords**: encoder-only, BERT, inference efficiency, long context, information retrieval, Flash Attention, RoPE
+**Keywords**: encoder-only, BERT, inference efficiency, long context, information retrieval, Flash Attention, RoPE  
+**Web**: [https://en.papernotes.org/ACL2025/llm_efficiency/smarter_better_faster_longer_a_modern_bidirectional_encoder_for_fast_memory_effi/](https://en.papernotes.org/ACL2025/llm_efficiency/smarter_better_faster_longer_a_modern_bidirectional_encoder_for_fast_memory_effi/)  
 
 ## TL;DR
 

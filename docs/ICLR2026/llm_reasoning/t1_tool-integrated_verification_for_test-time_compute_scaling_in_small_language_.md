@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 35fb42cee46f1c5a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/t1_tool-integrated_verification_for_test-time_compute_scaling_in_small_language_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/t1_tool-integrated_verification_for_test-time_compute_scaling_in_small_language_/) for clean math rendering, diagrams, and cross-venue search.
+
 # T1: Tool-Integrated Verification for Test-Time Compute Scaling in Small Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tBkLWfmugI](https://openreview.net/forum?id=tBkLWfmugI)  
 **Area**: LLM Inference  
-**Keywords**: Test-time compute scaling, Small Language Models, Verifier, Tool use, Best-of-N
+**Keywords**: Test-time compute scaling, Small Language Models, Verifier, Tool use, Best-of-N  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/t1_tool-integrated_verification_for_test-time_compute_scaling_in_small_language_/](https://en.papernotes.org/ICLR2026/llm_reasoning/t1_tool-integrated_verification_for_test-time_compute_scaling_in_small_language_/)  
 
 ## TL;DR
 When small models serve as verifiers in test-time scaling, they often misjudge due to an inability to memorize arithmetic or facts. T1 introduces a two-stage verification process: first, an external tool like a code interpreter filters out candidates with calculation errors; then, a reward model scores the remaining ones. By outsourcing memory-intensive tasks to tools, Llama-3.2-1B outperforms Llama-3.1-8B on the MATH dataset.

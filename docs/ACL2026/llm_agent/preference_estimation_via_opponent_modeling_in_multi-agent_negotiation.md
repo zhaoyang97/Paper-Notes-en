@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 54c617d2d919cc8c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/preference_estimation_via_opponent_modeling_in_multi-agent_negotiation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/preference_estimation_via_opponent_modeling_in_multi-agent_negotiation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Preference Estimation via Opponent Modeling in Multi-Agent Negotiation
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.15687](https://arxiv.org/abs/2604.15687)  
 **Code**: None  
 **Area**: LLM Agent  
-**Keywords**: Opponent modeling, Bayesian inference, preference estimation, multi-party negotiation, LLM linguistic signals
+**Keywords**: Opponent modeling, Bayesian inference, preference estimation, multi-party negotiation, LLM linguistic signals  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/preference_estimation_via_opponent_modeling_in_multi-agent_negotiation/](https://en.papernotes.org/ACL2026/llm_agent/preference_estimation_via_opponent_modeling_in_multi-agent_negotiation/)  
 
 ## TL;DR
 

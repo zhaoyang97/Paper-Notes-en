@@ -14,6 +14,9 @@ content_hash: beca9cb3b9fb6ea0
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/autonomous_driving/geowam_visual_geometry_world_action_models_for_autonomous_driving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/autonomous_driving/geowam_visual_geometry_world_action_models_for_autonomous_driving/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeoWAM: Visual Geometry World Action Models for Autonomous Driving
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=gIBoM6mOIQ](https://openreview.net/forum?id=gIBoM6mOIQ)  
 **Paper**: [Project Page](https://yiren-lu.com/project_pages/geowam/)  
 **Area**: Autonomous Driving  
-**Keywords**: World Action Models, Visual Geometry, End-to-End Planning, Future Point-Map Forecasting, Geometry Pretraining
+**Keywords**: World Action Models, Visual Geometry, End-to-End Planning, Future Point-Map Forecasting, Geometry Pretraining  
+**Web**: [https://en.papernotes.org/ICLR2027/autonomous_driving/geowam_visual_geometry_world_action_models_for_autonomous_driving/](https://en.papernotes.org/ICLR2027/autonomous_driving/geowam_visual_geometry_world_action_models_for_autonomous_driving/)  
 
 ## TL;DR
 GeoWAM shifts autonomous driving world action models from pixel space to explicit 3D metric point maps, pretraining on unlabeled multiview driving videos to forecast future scene geometry and conditioning an inverse-dynamics-like action head on the predicted dynamics to achieve 39.6 EPDMS on navhard and a 0.12% zero-shot collision rate on nuScenes.

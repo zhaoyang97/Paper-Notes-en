@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8d851ed8ac6bebdb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/video_understanding/plugtrack_multi-perceptive_motion_analysis_for_adaptive_fusion_in_multi-object_t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/video_understanding/plugtrack_multi-perceptive_motion_analysis_for_adaptive_fusion_in_multi-object_t/) for clean math rendering, diagrams, and cross-venue search.
+
 # PlugTrack: Multi-Perceptive Motion Analysis for Adaptive Fusion in Multi-Object Tracking
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.13105](https://arxiv.org/abs/2511.13105)  
 **Code**: [https://github.com/VisualScienceLab-KHU/PlugTrack](https://github.com/VisualScienceLab-KHU/PlugTrack)  
 **Area**: Video Understanding
-**Keywords**: Multi-Object Tracking, Kalman Filter, Adaptive Fusion, Motion Prediction, Plug-and-Play
+**Keywords**: Multi-Object Tracking, Kalman Filter, Adaptive Fusion, Motion Prediction, Plug-and-Play  
+**Web**: [https://en.papernotes.org/AAAI2026/video_understanding/plugtrack_multi-perceptive_motion_analysis_for_adaptive_fusion_in_multi-object_t/](https://en.papernotes.org/AAAI2026/video_understanding/plugtrack_multi-perceptive_motion_analysis_for_adaptive_fusion_in_multi-object_t/)  
 
 ## TL;DR
 

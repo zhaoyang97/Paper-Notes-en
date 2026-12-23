@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 9d84df65b5652b25
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/modeling_cross-vision_synergy_for_unified_large_vision_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/modeling_cross-vision_synergy_for_unified_large_vision_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Modeling Cross-vision Synergy for Unified Large Vision Model
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Modeling_Cross_vision_Synergy_for_Unified_Large_Vision_Model_CVPR_2026_paper.html)  
 **Area**: Multimodal VLM  
-**Keywords**: Unified Large Vision Model, Cross-vision Synergy, Sparse MoE, Knowledge Distillation, Scene Graph Alignment
+**Keywords**: Unified Large Vision Model, Cross-vision Synergy, Sparse MoE, Knowledge Distillation, Scene Graph Alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/modeling_cross-vision_synergy_for_unified_large_vision_model/](https://en.papernotes.org/CVPR2026/multimodal_vlm/modeling_cross-vision_synergy_for_unified_large_vision_model/)  
 
 ## TL;DR
 PolyV integrates image, video, and 3D modalities into a unified large vision model using "Dynamic Routing Sparse MoE + Synergy-aware Training." This enables the model to perform "synesthetic" inference, where temporal priors from video and geometric priors from 3D are transferred to complement static image reasoning. It achieves an average improvement of over 10% across 10 benchmarks relative to the Qwen2.5-VL-7B backbone.

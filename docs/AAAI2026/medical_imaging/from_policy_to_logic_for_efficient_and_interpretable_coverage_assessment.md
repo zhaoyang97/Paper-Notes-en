@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: db0e239b260a07aa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/from_policy_to_logic_for_efficient_and_interpretable_coverage_assessment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/from_policy_to_logic_for_efficient_and_interpretable_coverage_assessment/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Policy to Logic for Efficient and Interpretable Coverage Assessment
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.01266](https://arxiv.org/abs/2601.01266)  
 **Code**: None  
 **Area**: Medical Imaging
-**Keywords**: Neuro-symbolic reasoning, coverage policy, rule engine, retrieval augmentation, explainable AI
+**Keywords**: Neuro-symbolic reasoning, coverage policy, rule engine, retrieval augmentation, explainable AI  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/from_policy_to_logic_for_efficient_and_interpretable_coverage_assessment/](https://en.papernotes.org/AAAI2026/medical_imaging/from_policy_to_logic_for_efficient_and_interpretable_coverage_assessment/)  
 
 ## TL;DR
 

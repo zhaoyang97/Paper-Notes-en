@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: d64bf81ed05e6140
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/boolean_satisfiability_via_imitation_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/boolean_satisfiability_via_imitation_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Boolean Satisfiability via Imitation Learning
 
 **Conference**: ICLR2026  
@@ -23,6 +26,7 @@ content_hash: d64bf81ed05e6140
 **Code**: [https://github.com/zewei-Zhang/ImitSAT](https://github.com/zewei-Zhang/ImitSAT)  
 **Area**: Reinforcement Learning  
 **Keywords**: SAT, Imitation Learning, CDCL, Branching Strategy, Autoregressive, Transformer  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/boolean_satisfiability_via_imitation_learning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/boolean_satisfiability_via_imitation_learning/)  
 
 ## TL;DR
 ImitSAT is proposed as the first CDCL solver branching strategy based on imitation learning. By compressing solver runs into conflict-free KeyTrace expert sequences, branching decisions are modeled as an autoregressive prediction task conditioned on prefixes. This approach significantly reduces the number of propagations and solving time with a small query budget, while demonstrating strong generalization capabilities on structured SAT problems.

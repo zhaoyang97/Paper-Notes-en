@@ -14,12 +14,16 @@ date: 2026-05-08
 content_hash: 83483b8528b8c8e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/energy-oriented_diffusion_bridge_for_image_restoration_with_foundational_diffusi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/energy-oriented_diffusion_bridge_for_image_restoration_with_foundational_diffusi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Energy-oriented Diffusion Bridge for Image Restoration with Foundational Diffusion Models
 
 **Conference**: ICLR 2026  
 **Code**: https://jinnh.github.io/E-Bridge/  
 **Area**: image_restoration  
-**Keywords**: diffusion bridge, image restoration, geodesic trajectory, consistency model, single-step inference
+**Keywords**: diffusion bridge, image restoration, geodesic trajectory, consistency model, single-step inference  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/energy-oriented_diffusion_bridge_for_image_restoration_with_foundational_diffusi/](https://en.papernotes.org/ICLR2026/image_restoration/energy-oriented_diffusion_bridge_for_image_restoration_with_foundational_diffusi/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b6a3b19f8d42dabf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/cluster-aware_neural_collapse_prompt_tuning_for_long-tailed_generalization_of_vi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/cluster-aware_neural_collapse_prompt_tuning_for_long-tailed_generalization_of_vi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cluster-Aware Neural Collapse Prompt Tuning for Long-Tailed Generalization of Vision-Language Models
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: b6a3b19f8d42dabf
 **Code**: None  
 **Area**: Multimodal VLM  
 **Keywords**: Prompt tuning, Neural Collapse, Long-tail recognition, ETF, Semantic clustering  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/cluster-aware_neural_collapse_prompt_tuning_for_long-tailed_generalization_of_vi/](https://en.papernotes.org/CVPR2026/multimodal_vlm/cluster-aware_neural_collapse_prompt_tuning_for_long-tailed_generalization_of_vi/)  
 
 ## TL;DR
 CPT constrains the "Neural Collapse / ETF equiangular separation" from **all global classes** to the **internal semantic clusters** inherent in pre-trained VLMs. By incorporating a rotation stability loss that anchors learnable text prototypes to frozen ones, it enhances tail-class separability in long-tailed prompt tuning without destroying CLIP's global semantic hierarchy—outperforming SOTAs like DPC/DeKg/NPT across 11 datasets.

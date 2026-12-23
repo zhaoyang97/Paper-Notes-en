@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 94b7f519d9ea8f13
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/vlm_reasoning/a_survey_of_multimodal_mathematical_reasoning_from_perception_alignment_to_reaso/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/vlm_reasoning/a_survey_of_multimodal_mathematical_reasoning_from_perception_alignment_to_reaso/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Survey of Multimodal Mathematical Reasoning: From Perception, Alignment to Reasoning
 
 **Conference**: ACL 2026  
 **arXiv**: [2603.08291](https://arxiv.org/abs/2603.08291)  
 **Code**: Awesome Multimodal Mathematical Reasoning (GitHub repository, link provided in the paper)  
 **Area**: Multimodal VLM / Multimodal Mathematical Reasoning / Survey  
-**Keywords**: PAR framework, APE evaluation, geometric reasoning, chart/table reasoning, executable intermediate
+**Keywords**: PAR framework, APE evaluation, geometric reasoning, chart/table reasoning, executable intermediate  
+**Web**: [https://en.papernotes.org/ACL2026/vlm_reasoning/a_survey_of_multimodal_mathematical_reasoning_from_perception_alignment_to_reaso/](https://en.papernotes.org/ACL2026/vlm_reasoning/a_survey_of_multimodal_mathematical_reasoning_from_perception_alignment_to_reaso/)  
 
 ## TL;DR
 This survey proposes a complementary perspective consisting of the Perception–Alignment–Reasoning (PAR) process framework and the Answer–Process–Executable (APE) evaluation framework. It systematically organizes three task families—geometry, chart/table, and visual word problems—mapping existing methods and benchmarks onto these two coordinate axes. It represents the first process-centric survey on multimodal mathematical reasoning.

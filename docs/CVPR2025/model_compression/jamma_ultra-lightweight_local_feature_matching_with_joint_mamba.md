@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: de7d64e785d223ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/jamma_ultra-lightweight_local_feature_matching_with_joint_mamba/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/jamma_ultra-lightweight_local_feature_matching_with_joint_mamba/) for clean math rendering, diagrams, and cross-venue search.
+
 # JamMa: Ultra-lightweight Local Feature Matching with Joint Mamba
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.03437](https://arxiv.org/abs/2503.03437)  
 **Code**: [https://leoluxxx.github.io/JamMa-page/](https://leoluxxx.github.io/JamMa-page/)  
 **Area**: Model Compression  
-**Keywords**: Feature Matching, Mamba, State Space Models, Lightweight, Semi-dense Matching
+**Keywords**: Feature Matching, Mamba, State Space Models, Lightweight, Semi-dense Matching  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/jamma_ultra-lightweight_local_feature_matching_with_joint_mamba/](https://en.papernotes.org/CVPR2025/model_compression/jamma_ultra-lightweight_local_feature_matching_with_joint_mamba/)  
 
 ## TL;DR
 JamMa proposes an ultra-lightweight semi-dense feature matcher based on Joint Mamba. Through the JEGO scan-and-merge strategy, it achieves cross-view joint scanning, efficient four-way scanning, global receptive fields, and omnidirectional feature representation, achieving a superior performance-efficiency tradeoff compared to Transformer-based matchers with less than 50% of the parameters and FLOPs.

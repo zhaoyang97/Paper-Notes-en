@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 61f1eeeaac00beec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/medical_nlp/march_multi-agent_radiology_clinical_hierarchy_for_ct_report_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/medical_nlp/march_multi-agent_radiology_clinical_hierarchy_for_ct_report_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # MARCH: Multi-Agent Radiology Clinical Hierarchy for CT Report Generation
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.16175](https://arxiv.org/abs/2604.16175)  
 **Code**: None  
 **Area**: Medical NLP  
-**Keywords**: Multi-agent, Radiology report generation, Consensus-driven, Retrieval-augmented, 3D CT
+**Keywords**: Multi-agent, Radiology report generation, Consensus-driven, Retrieval-augmented, 3D CT  
+**Web**: [https://en.papernotes.org/ACL2026/medical_nlp/march_multi-agent_radiology_clinical_hierarchy_for_ct_report_generation/](https://en.papernotes.org/ACL2026/medical_nlp/march_multi-agent_radiology_clinical_hierarchy_for_ct_report_generation/)  
 
 ## TL;DR
 

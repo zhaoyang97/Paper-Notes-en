@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2e7fde9ca0e97a33
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/llm_agent_communication_protocol_lacp_requires_urgent_standardization_a_telecom-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/llm_agent_communication_protocol_lacp_requires_urgent_standardization_a_telecom-/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM Agent Communication Protocol (LACP) Requires Urgent Standardization: A Telecom-Inspired Protocol is Necessary
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.13821](https://arxiv.org/abs/2510.13821)  
 **Code**: To be confirmed  
 **Area**: LLM Agent
-**Keywords**: multi-agent communication, protocol standardization, agent interoperability, telecom-inspired design, security-by-design
+**Keywords**: multi-agent communication, protocol standardization, agent interoperability, telecom-inspired design, security-by-design  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/llm_agent_communication_protocol_lacp_requires_urgent_standardization_a_telecom-/](https://en.papernotes.org/NeurIPS2025/llm_agent/llm_agent_communication_protocol_lacp_requires_urgent_standardization_a_telecom-/)  
 
 ## TL;DR
 This position paper argues that the fragmented ecosystem of current LLM Agent communication mirrors the "protocol wars" of the early networking era. It proposes LACP, a three-layer protocol (Semantic, Transactional, and Transport layers) inspired by telecom standardization, and contends that security-by-design, transactional integrity, and semantic interoperability are critical for multi-agent systems.

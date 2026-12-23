@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: aba2eb08d5d69ef8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/mmvip_a_visible-infrared_paired_dataset_for_multi-weather_marine_vision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/mmvip_a_visible-infrared_paired_dataset_for_multi-weather_marine_vision/) for clean math rendering, diagrams, and cross-venue search.
+
 # MMVIP: A Visible-infrared Paired Dataset for Multi-weather Marine Vision
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yin_MMVIP_A_Visible-infrared_Paired_Dataset_for_Multi-weather_Marine_Vision_CVPR_2026_paper.html)  
 **Code**: https://github.com/yyppptjr/MMVIP  
 **Area**: Multimodal Dataset / Visible-Infrared Registration and Fusion / Marine Visual Perception  
-**Keywords**: Visible-infrared pairing, marine vision, multi-weather, image registration, cross-modal fusion
+**Keywords**: Visible-infrared pairing, marine vision, multi-weather, image registration, cross-modal fusion  
+**Web**: [https://en.papernotes.org/CVPR2026/others/mmvip_a_visible-infrared_paired_dataset_for_multi-weather_marine_vision/](https://en.papernotes.org/CVPR2026/others/mmvip_a_visible-infrared_paired_dataset_for_multi-weather_marine_vision/)  
 
 ## TL;DR
 MMVIP is the first large-scale, realistically collected visible-infrared paired dataset for marine vision. Utilizing multi-platform photoelectric pods, it captures 128k strictly spatially-temporally aligned image pairs and 50 videos across 7 harsh sea conditions. It is accompanied by an alignment pipeline featuring "intrinsic/extrinsic calibration + multi-scene adaptive homography calibration." SOTA methods are systematically evaluated across four tasks: registration, fusion, detection, and cross-modal translation, revealing that existing algorithms generally suffer performance degradation under marine conditions such as low texture, strong reflection, and low illumination.

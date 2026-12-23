@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e7ef0011ab971589
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/semantic_router_on_the_feasibility_of_hijacking_mllms_via_a_single_adversarial_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/semantic_router_on_the_feasibility_of_hijacking_mllms_via_a_single_adversarial_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semantic Router: On the Feasibility of Hijacking MLLMs via a Single Adversarial Perturbation
 
 **Conference**: ICML2026  
 **arXiv**: [2511.20002](https://arxiv.org/abs/2511.20002)  
 **Code**: https://github.com/lcycode/semantic-router  
 **Area**: Safety  
-**Keywords**: Image Hijacking, Universal Adversarial Perturbation, MLLM Security, Semantic Routing, Stateless Decision-Making
+**Keywords**: Image Hijacking, Universal Adversarial Perturbation, MLLM Security, Semantic Routing, Stateless Decision-Making  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/semantic_router_on_the_feasibility_of_hijacking_mllms_via_a_single_adversarial_p/](https://en.papernotes.org/ICML2026/llm_safety/semantic_router_on_the_feasibility_of_hijacking_mllms_via_a_single_adversarial_p/)  
 
 ## TL;DR
 This paper introduces a new threat—semantic-aware hijacking: using a **single** universal adversarial perturbation as a "semantic router" to steer the same MLLM toward different attacker-predefined outputs based on the visual semantics of the current frame. The feasibility boundary is derived through theoretical analysis of latent space geometric properties, and the SORT optimization algorithm is developed to generate such perturbations, achieving a 66% attack success rate against five targets on Qwen using one frame.

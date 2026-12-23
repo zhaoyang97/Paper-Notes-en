@@ -13,13 +13,17 @@ date: 2026-12-18
 content_hash: 8e9d2798ec8b1924
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/interacting_particle_guidance_for_sampling_reward-tilted_generative_priors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/interacting_particle_guidance_for_sampling_reward-tilted_generative_priors/) for clean math rendering, diagrams, and cross-venue search.
+
 # Interacting Particle Guidance for Sampling Reward-tilted Generative Priors
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.37227](https://arxiv.org/abs/2609.37227)  
 **OpenReview**: [https://openreview.net/forum?id=uVnBtqEgSk](https://openreview.net/forum?id=uVnBtqEgSk)  
 **Area**: Optimization & Theory  
-**Keywords**: Interacting Particle Guidance, Reward-tilted Generative Prior, Diffusion and Flow Models, Feynman-Kac PDE, Reproducing Kernel Hilbert Space
+**Keywords**: Interacting Particle Guidance, Reward-tilted Generative Prior, Diffusion and Flow Models, Feynman-Kac PDE, Reproducing Kernel Hilbert Space  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/interacting_particle_guidance_for_sampling_reward-tilted_generative_priors/](https://en.papernotes.org/ICLR2027/optimization/interacting_particle_guidance_for_sampling_reward-tilted_generative_priors/)  
 
 ## TL;DR
 This paper introduces Interacting Particle Guidance (IPG), a training-free inference-time steering method that solves for an interacting corrective drift in a reproducing kernel Hilbert space (RKHS) in closed form to cancel the Feynman-Kac PDE reweighting term, replacing SMC resampling with unweighted particle transport to eliminate particle collapse at negligible runtime overhead.

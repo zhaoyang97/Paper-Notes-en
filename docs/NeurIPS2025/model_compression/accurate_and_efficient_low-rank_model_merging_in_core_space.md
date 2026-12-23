@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e88cda84573b532c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/accurate_and_efficient_low-rank_model_merging_in_core_space/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/accurate_and_efficient_low-rank_model_merging_in_core_space/) for clean math rendering, diagrams, and cross-venue search.
+
 # Accurate and Efficient Low-Rank Model Merging in Core Space
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.17786](https://arxiv.org/abs/2509.17786)  
 **Code**: [GitHub](https://github.com/apanariello4/core-space-merging)  
 **Area**: Model Compression / LLM Efficiency
-**Keywords**: Model Merging, LoRA, Low-Rank Projection, Parameter-Efficient Fine-Tuning, Core Space
+**Keywords**: Model Merging, LoRA, Low-Rank Projection, Parameter-Efficient Fine-Tuning, Core Space  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/accurate_and_efficient_low-rank_model_merging_in_core_space/](https://en.papernotes.org/NeurIPS2025/model_compression/accurate_and_efficient_low-rank_model_merging_in_core_space/)  
 
 ## TL;DR
 This paper proposes the Core Space Merging framework, which performs model merging within a common reference basis space constructed from low-rank LoRA matrices. This approach **losslessly** reduces the merging operation from the full $m \times n$ space to a compact $Tr \times Tr$ space (where $T$ is the number of tasks and $r$ is the LoRA rank), achieving state-of-the-art merging accuracy on Llama 3 8B while reducing computational cost by several orders of magnitude.

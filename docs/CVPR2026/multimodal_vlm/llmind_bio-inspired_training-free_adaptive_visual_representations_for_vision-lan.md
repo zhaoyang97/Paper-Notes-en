@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 72f16e5e771b0fac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/llmind_bio-inspired_training-free_adaptive_visual_representations_for_vision-lan/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/llmind_bio-inspired_training-free_adaptive_visual_representations_for_vision-lan/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLMind: Bio-inspired Training-free Adaptive Visual Representations for Vision-Language Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.14882](https://arxiv.org/abs/2603.14882)  
 **Code**: [https://empactlab.github.io/LLMind-CVPR-2026/](https://empactlab.github.io/LLMind-CVPR-2026/)  
 **Area**: Multimodal VLM  
-**Keywords**: Bio-inspired visual sampling, Möbius transformation, training-free, pixel budget, VQA
+**Keywords**: Bio-inspired visual sampling, Möbius transformation, training-free, pixel budget, VQA  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/llmind_bio-inspired_training-free_adaptive_visual_representations_for_vision-lan/](https://en.papernotes.org/CVPR2026/multimodal_vlm/llmind_bio-inspired_training-free_adaptive_visual_representations_for_vision-lan/)  
 
 ## TL;DR
 Inspired by human foveal encoding and cortical magnification mechanisms, this paper proposes LLMind, a training-free adaptive sampling framework. It implements non-uniform pixel allocation via Möbius transformations and utilizes closed-loop semantic feedback to optimize sampling parameters at test-time, significantly outperforming uniform sampling under tight budgets of only 1%-5% pixels.

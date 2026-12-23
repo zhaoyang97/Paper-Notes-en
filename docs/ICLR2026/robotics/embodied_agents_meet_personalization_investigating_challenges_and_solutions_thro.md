@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 66f327b2aeb77093
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/embodied_agents_meet_personalization_investigating_challenges_and_solutions_thro/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/embodied_agents_meet_personalization_investigating_challenges_and_solutions_thro/) for clean math rendering, diagrams, and cross-venue search.
+
 # Embodied Agents Meet Personalization: Investigating Challenges and Solutions Through the Lens of Memory Utilization
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.16348](https://arxiv.org/abs/2505.16348)  
 **Code**: [https://github.com/Connoriginal/MEMENTO](https://github.com/Connoriginal/MEMENTO)  
 **Area**: Graph Learning  
-**Keywords**: Personalized Embodied Intelligence, Memory Utilization, Episodic Memory, Knowledge Graph, LLM Agent
+**Keywords**: Personalized Embodied Intelligence, Memory Utilization, Episodic Memory, Knowledge Graph, LLM Agent  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/embodied_agents_meet_personalization_investigating_challenges_and_solutions_thro/](https://en.papernotes.org/ICLR2026/robotics/embodied_agents_meet_personalization_investigating_challenges_and_solutions_thro/)  
 
 ## TL;DR
 This paper systematically evaluates the memory utilization capabilities of LLM-driven embodied agents through the Memento framework. The study reveals that existing agents can recall simple object semantics but fail to process sequential information regarding user behavior patterns. To address this, a user profile memory module based on a hierarchical knowledge graph is proposed to effectively enhance performance in personalized assistance tasks.

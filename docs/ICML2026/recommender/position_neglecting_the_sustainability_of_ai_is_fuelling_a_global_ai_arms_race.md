@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e2c32024a0b50ee2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/recommender/position_neglecting_the_sustainability_of_ai_is_fuelling_a_global_ai_arms_race/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/recommender/position_neglecting_the_sustainability_of_ai_is_fuelling_a_global_ai_arms_race/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position: Neglecting the Sustainability of AI is Fuelling a Global AI Arms Race
 
 **Conference**: ICML 2026  
 **arXiv**: [2502.20016](https://arxiv.org/abs/2502.20016)  
 **Code**: None  
 **Area**: AI Safety / Sustainable AI / AI Governance  
-**Keywords**: Sustainable AI, Climate Awareness, Resource Awareness, AI arms race, CARAML
+**Keywords**: Sustainable AI, Climate Awareness, Resource Awareness, AI arms race, CARAML  
+**Web**: [https://en.papernotes.org/ICML2026/recommender/position_neglecting_the_sustainability_of_ai_is_fuelling_a_global_ai_arms_race/](https://en.papernotes.org/ICML2026/recommender/position_neglecting_the_sustainability_of_ai_is_fuelling_a_global_ai_arms_race/)  
 
 ## TL;DR
 Utilizing Karl Marx's "base-superstructure" framework, this position paper argues that current "sustainable AI" discussions are dominated by environmental dimensions while neglecting economic and social ones. It calls for the simultaneous elevation of both **climate awareness** and **resource awareness** axes and proposes the CARAML five-layer action framework (Individual / Community / Industry / Government / Global) to curb the escalating "global AI arms race."

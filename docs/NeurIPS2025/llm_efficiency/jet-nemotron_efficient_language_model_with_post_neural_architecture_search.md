@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3711ce1203ebb415
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_efficiency/jet-nemotron_efficient_language_model_with_post_neural_architecture_search/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_efficiency/jet-nemotron_efficient_language_model_with_post_neural_architecture_search/) for clean math rendering, diagrams, and cross-venue search.
+
 # Jet-Nemotron: Efficient Language Model with Post Neural Architecture Search
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2508.15884](https://arxiv.org/abs/2508.15884)  
 **Code**: [https://github.com/NVlabs/Jet-Nemotron](https://github.com/NVlabs/Jet-Nemotron)  
 **Area**: LLM Efficiency
-**Keywords**: hybrid attention, linear attention, neural architecture search, efficient LLM, KV cache
+**Keywords**: hybrid attention, linear attention, neural architecture search, efficient LLM, KV cache  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_efficiency/jet-nemotron_efficient_language_model_with_post_neural_architecture_search/](https://en.papernotes.org/NeurIPS2025/llm_efficiency/jet-nemotron_efficient_language_model_with_post_neural_architecture_search/)  
 
 ## TL;DR
 NVIDIA proposes the PostNAS pipeline — starting from a pretrained full-attention model, freezing MLP weights, and applying a four-step search (full-attention layer placement → linear attention block selection → novel JetBlock design → hardware-aware hyperparameter search) to yield the hybrid Jet-Nemotron architecture. The 2B model surpasses Qwen3-1.7B on MMLU-Pro while achieving 47× higher generation throughput.

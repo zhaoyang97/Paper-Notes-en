@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7bc564c3b69088a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/physics/kac_kolmogorov-arnold_classifier_for_continual_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/physics/kac_kolmogorov-arnold_classifier_for_continual_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # KAC: Kolmogorov-Arnold Classifier for Continual Learning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.21076](https://arxiv.org/abs/2503.21076)  
 **Code**: [https://github.com/Ethanhuhuhu/KAC](https://github.com/Ethanhuhuhu/KAC)  
 **Area**: LLM Evaluation  
-**Keywords**: KAN, continual learning, RBF, Kolmogorov-Arnold, classifier
+**Keywords**: KAN, continual learning, RBF, Kolmogorov-Arnold, classifier  
+**Web**: [https://en.papernotes.org/CVPR2025/physics/kac_kolmogorov-arnold_classifier_for_continual_learning/](https://en.papernotes.org/CVPR2025/physics/kac_kolmogorov-arnold_classifier_for_continual_learning/)  
 
 ## TL;DR
 First to apply Kolmogorov-Arnold Networks (KAN) to continual learning. By replacing B-splines with Radial Basis Functions (RBF) to construct the classifier KAC, consistent and significant performance gains are achieved across multiple continual learning methods (up to +20.70% on CUB200 40-step) with only 0.23M additional parameters.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 45ba401f72206ca1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/patent_analysis_survey/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/patent_analysis_survey/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Survey on Patent Analysis: From NLP to Multimodal AI
 
 **Conference**: ACL 2025  
 **arXiv**: [2404.08668](https://arxiv.org/abs/2404.08668)  
 **Code**: [GitHub](https://github.com/AI4Patents-survey)  
 **Area**: Multimodal VLM  
-**Keywords**: patent analysis, NLP, multimodal AI, PLM, LLM
+**Keywords**: patent analysis, NLP, multimodal AI, PLM, LLM  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/patent_analysis_survey/](https://en.papernotes.org/ACL2025/multimodal_vlm/patent_analysis_survey/)  
 
 ## TL;DR
 

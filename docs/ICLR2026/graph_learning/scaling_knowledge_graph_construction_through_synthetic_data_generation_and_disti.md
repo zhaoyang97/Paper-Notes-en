@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e475100d6dd71e0c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/scaling_knowledge_graph_construction_through_synthetic_data_generation_and_disti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/scaling_knowledge_graph_construction_through_synthetic_data_generation_and_disti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Knowledge Graph Construction through Synthetic Data Generation and Distillation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=VaBkEapGl5](https://openreview.net/forum?id=VaBkEapGl5)  
 **Code**: Not yet public (authors promise to open-source the 100K document-KG dataset and core code)  
 **Area**: Knowledge Graph Construction / Data Synthesis / Distillation / Retrieval-Augmented Generation  
-**Keywords**: Document-level Knowledge Graphs, Synthetic Data, Distillation, ontology-free, Graph RAG
+**Keywords**: Document-level Knowledge Graphs, Synthetic Data, Distillation, ontology-free, Graph RAG  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/scaling_knowledge_graph_construction_through_synthetic_data_generation_and_disti/](https://en.papernotes.org/ICLR2026/graph_learning/scaling_knowledge_graph_construction_through_synthetic_data_generation_and_disti/)  
 
 ## TL;DR
 Addressing the dilemma of "large models being expensive and small models being poor" in document-level Knowledge Graph (KG) construction, this paper proposes a multi-step synthetic pipeline, SynthKG (chunking → decontextualization → entity/proposition/triple extraction), to generate 100,000 high-quality document-KG training pairs. This multi-step process is distilled into an 8B small model, Distill-SynthKG, enabling single-step inference to produce KGs comparable to models eight times its size, while outperforming GraphRAG and HippoRAG in retrieval and multi-hop QA tasks.

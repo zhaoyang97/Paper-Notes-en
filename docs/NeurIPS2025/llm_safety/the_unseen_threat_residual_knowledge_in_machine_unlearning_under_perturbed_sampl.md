@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 294ab4b36cd23ac6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/the_unseen_threat_residual_knowledge_in_machine_unlearning_under_perturbed_sampl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/the_unseen_threat_residual_knowledge_in_machine_unlearning_under_perturbed_sampl/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Unseen Threat: Residual Knowledge in Machine Unlearning under Perturbed Samples
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2601.22359](https://arxiv.org/abs/2601.22359)  
 **Code**: To be confirmed  
 **Area**: Safety  
-**Keywords**: machine unlearning, residual knowledge, perturbed samples, adversarial robustness, RURK
+**Keywords**: machine unlearning, residual knowledge, perturbed samples, adversarial robustness, RURK  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/the_unseen_threat_residual_knowledge_in_machine_unlearning_under_perturbed_sampl/](https://en.papernotes.org/NeurIPS2025/llm_safety/the_unseen_threat_residual_knowledge_in_machine_unlearning_under_perturbed_sampl/)  
 
 ## TL;DR
 This paper identifies a critical security vulnerability in machine unlearning: even when an unlearned model is statistically indistinguishable from a retrained model, applying small adversarial perturbations to forgotten samples causes the unlearned model to correctly classify them while the retrained model fails — revealing a novel privacy risk termed "residual knowledge." The authors propose RURK, a fine-tuning strategy that penalizes correct predictions on perturbed forgotten samples, effectively suppressing residual knowledge across 11 unlearning methods on CIFAR-10 and ImageNet-100.

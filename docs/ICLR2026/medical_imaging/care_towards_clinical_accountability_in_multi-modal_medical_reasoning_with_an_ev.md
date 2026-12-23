@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4bc40d8bebe89e28
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/care_towards_clinical_accountability_in_multi-modal_medical_reasoning_with_an_ev/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/care_towards_clinical_accountability_in_multi-modal_medical_reasoning_with_an_ev/) for clean math rendering, diagrams, and cross-venue search.
+
 # CARE: Towards Clinical Accountability in Multi-Modal Medical Reasoning with an Evidence-Grounded Agentic Framework
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.01607](https://arxiv.org/abs/2603.01607)  
 **Code**: [https://xypb.github.io/CARE-Project-Page/](https://xypb.github.io/CARE-Project-Page/)  
 **Area**: Medical Imaging / Multi-modal VLM / Agent  
-**Keywords**: Medical VQA, Evidence-grounded reasoning, Agent framework, Referring segmentation, Clinical accountability
+**Keywords**: Medical VQA, Evidence-grounded reasoning, Agent framework, Referring segmentation, Clinical accountability  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/care_towards_clinical_accountability_in_multi-modal_medical_reasoning_with_an_ev/](https://en.papernotes.org/ICLR2026/medical_imaging/care_towards_clinical_accountability_in_multi-modal_medical_reasoning_with_an_ev/)  
 
 ## TL;DR
 The CARE framework is proposed to decompose Medical VQA into a three-stage expert pipeline: "entity proposal → referring segmentation → evidence-grounded QA." By fine-tuning VLMs with RLVR and utilizing GPT-5 as a dynamic coordinator for tool planning and CoT review, CARE achieves a 77.54% average accuracy with 10B parameters, outperforming 32B end-to-end SOTA models (72.29%) across four medical VQA benchmarks.

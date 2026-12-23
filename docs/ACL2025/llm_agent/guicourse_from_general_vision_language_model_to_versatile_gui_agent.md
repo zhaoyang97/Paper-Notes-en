@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f7b5f45c9debac0c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/guicourse_from_general_vision_language_model_to_versatile_gui_agent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/guicourse_from_general_vision_language_model_to_versatile_gui_agent/) for clean math rendering, diagrams, and cross-venue search.
+
 # GUICourse: From General Vision Language Model to Versatile GUI Agent
 
 **Conference**: ACL 2025  
 **arXiv**: [2406.11317](https://arxiv.org/abs/2406.11317)  
 **Code**: [https://github.com/RUCBM/GUICourse](https://github.com/RUCBM/GUICourse)  
 **Area**: LLM Agent  
-**Keywords**: GUI Agent, Vision Language Model, OCR and grounding, Data-driven, Web navigation
+**Keywords**: GUI Agent, Vision Language Model, OCR and grounding, Data-driven, Web navigation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/guicourse_from_general_vision_language_model_to_versatile_gui_agent/](https://en.papernotes.org/ACL2025/llm_agent/guicourse_from_general_vision_language_model_to_versatile_gui_agent/)  
 
 ## TL;DR
 This paper introduces GUICourse, a suite of datasets (GUIEnv/GUIAct/GUIChat) designed to train versatile GUI agents from general Vision-Language Models (VLMs). Through a two-stage training pipeline, it first enhances OCR and grounding capabilities, and then injects GUI-specific knowledge, enabling a small model with only 3.1B parameters to achieve effective performance on web and smartphone GUI navigation tasks.

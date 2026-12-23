@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d80751dcd393c2cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/computational_biology/protein_autoregressive_modeling_via_multiscale_structure_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/computational_biology/protein_autoregressive_modeling_via_multiscale_structure_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Protein Autoregressive Modeling via Multiscale Structure Generation
 
 **Conference**: ICML 2026 Spotlight  
 **arXiv**: [2602.04883](https://arxiv.org/abs/2602.04883)  
 **Code**: https://par-protein.github.io (Project Homepage)  
 **Area**: Scientific Computing / Protein Structure Generation / Autoregressive Generative Models  
-**Keywords**: Protein backbone generation, multiscale autoregressive, next-scale prediction, flow matching, exposure bias
+**Keywords**: Protein backbone generation, multiscale autoregressive, next-scale prediction, flow matching, exposure bias  
+**Web**: [https://en.papernotes.org/ICML2026/computational_biology/protein_autoregressive_modeling_via_multiscale_structure_generation/](https://en.papernotes.org/ICML2026/computational_biology/protein_autoregressive_modeling_via_multiscale_structure_generation/)  
 
 ## TL;DR
 PAR adapts the "next-scale prediction" concept from the visual autoregressive (VAR) domain to protein $C\alpha$ backbone generation. By using multiscale downsampling, an autoregressive Transformer, and a flow-based decoder instead of single-scale diffusion models—combined with noisy context learning and scheduled sampling to mitigate exposure bias—it achieves an unconditional FPSD of 161.0 while unlocking zero-shot point-prompt generation and motif scaffolding with a 2.5× sampling speedup.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8006d4641e78e3b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/carformer_self-driving_with_learned_object-centric_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/carformer_self-driving_with_learned_object-centric_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # CarFormer: Self-Driving with Learned Object-Centric Representations
 
 **Conference**: ECCV2024  
 **arXiv**: [2407.15843](https://arxiv.org/abs/2407.15843)  
 **Code**: [https://kuis-ai.github.io/CarFormer/](https://kuis-ai.github.io/CarFormer/)  
 **Area**: Autonomous Driving  
-**Keywords**: object-centric learning, slot attention, self-driving, bird's eye view, autoregressive transformer
+**Keywords**: object-centric learning, slot attention, self-driving, bird's eye view, autoregressive transformer  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/carformer_self-driving_with_learned_object-centric_representations/](https://en.papernotes.org/ECCV2024/autonomous_driving/carformer_self-driving_with_learned_object-centric_representations/)  
 
 ## TL;DR
 

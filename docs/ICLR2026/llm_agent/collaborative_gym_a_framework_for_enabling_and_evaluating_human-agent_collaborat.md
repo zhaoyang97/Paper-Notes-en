@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c2f18c304483245f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/collaborative_gym_a_framework_for_enabling_and_evaluating_human-agent_collaborat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/collaborative_gym_a_framework_for_enabling_and_evaluating_human-agent_collaborat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Collaborative Gym: A Framework for Enabling and Evaluating Human-Agent Collaboration
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: c2f18c304483245f
 **Code**: [https://github.com/SALT-NLP/collaborative-gym](https://github.com/SALT-NLP/collaborative-gym)  
 **Area**: llm_agent  
 **Keywords**: human-agent collaboration, dual-control environment, non-turn-taking interaction, agent evaluation, mixed-initiative systems  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/collaborative_gym_a_framework_for_enabling_and_evaluating_human-agent_collaborat/](https://en.papernotes.org/ICLR2026/llm_agent/collaborative_gym_a_framework_for_enabling_and_evaluating_human-agent_collaborat/)  
 
 ## TL;DR
 Proposes Collaborative Gym (Co-Gym)—the first open framework supporting **bidirectional communication and non-turn-taking collaboration** between humans and LM agents in shared task environments, accompanied by an evaluation suite that assesses both collaboration outcomes and processes.

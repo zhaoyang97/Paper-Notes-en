@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e8002de7b1e3a339
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/usdc_a_dataset_of_underlineuser_underlinestance_and_underlinedogmatism_in_long_u/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/usdc_a_dataset_of_underlineuser_underlinestance_and_underlinedogmatism_in_long_u/) for clean math rendering, diagrams, and cross-venue search.
+
 # USDC: A Dataset of User Stance and Dogmatism in Long Conversations
 
 **Conference**: ACL 2025 (Findings)  
 **arXiv**: [2406.16833](https://arxiv.org/abs/2406.16833)  
 **Code**: [GitHub](https://github.com/mounikamarreddy/USDC)  
 **Area**: Others  
-**Keywords**: stance detection, dogmatism, conversation, Reddit, LLM annotation, opinion dynamics
+**Keywords**: stance detection, dogmatism, conversation, Reddit, LLM annotation, opinion dynamics  
+**Web**: [https://en.papernotes.org/ACL2025/others/usdc_a_dataset_of_underlineuser_underlinestance_and_underlinedogmatism_in_long_u/](https://en.papernotes.org/ACL2025/others/usdc_a_dataset_of_underlineuser_underlinestance_and_underlinedogmatism_in_long_u/)  
 
 ## TL;DR
 This paper constructs USDC, the first user-level long-conversation dataset for stance and dogmatism, containing 764 multi-user Reddit conversations (across 22 subreddits). Using a majority voting scheme over six configurations ({Mistral Large, GPT-4} $\times$ {zero/one/few-shot}), stances are annotated on a 5-level scale and dogmatism on a 4-level scale. Baseline performances are established using fine-tuning/instruction-tuning on 7 SLMs.

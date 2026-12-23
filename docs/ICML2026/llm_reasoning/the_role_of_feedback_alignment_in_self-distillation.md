@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f7292a59a80c4fc7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/the_role_of_feedback_alignment_in_self-distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/the_role_of_feedback_alignment_in_self-distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Role of Feedback Alignment in Self-Distillation
 
 **Conference**: ICML2026  
 **arXiv**: [2606.11173](https://arxiv.org/abs/2606.11173)  
 **Code**: TBD  
 **Area**: LLM Reasoning / Self-Distillation  
-**Keywords**: Self-distillation, Feedback Alignment, Process Supervision, GRPO, Mathematical Reasoning
+**Keywords**: Self-distillation, Feedback Alignment, Process Supervision, GRPO, Mathematical Reasoning  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/the_role_of_feedback_alignment_in_self-distillation/](https://en.papernotes.org/ICML2026/llm_reasoning/the_role_of_feedback_alignment_in_self-distillation/)  
 
 ## TL;DR
 This paper systematically investigates the design of context in "self-distillation." By comparing three feedback forms within a solver–critic framework, it is found that corrective feedback **step-aligned** with the solver's own reasoning trajectory (StepAlignFB) significantly outperforms binary rewards (GRPO, +16.11 points) and reference solutions (RefSol, +5.27 points Avg@12). This is because it concentrates distillation signals on the solver's actual erroneous tokens while bypassing correct steps, thereby implicitly achieving process-level supervision (PRM-style signals) without training a reward model.

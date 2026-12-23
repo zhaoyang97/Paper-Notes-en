@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1a64c58fe152be8f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/a_probabilityguided_sampler_for_neural_implicit_surface_rend/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/a_probabilityguided_sampler_for_neural_implicit_surface_rend/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Probability-guided Sampler for Neural Implicit Surface Rendering
 
 **Conference**: ECCV 2024  
@@ -22,6 +25,7 @@ content_hash: 1a64c58fe152be8f
 **Code**: No public code  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: Neural Implicit Surfaces, Probability Sampling, Volume Rendering, SDF, Surface Reconstruction  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/a_probabilityguided_sampler_for_neural_implicit_surface_rend/](https://en.papernotes.org/ECCV2024/3d_reconstruction/a_probabilityguided_sampler_for_neural_implicit_surface_rend/)  
 
 ## TL;DR
 This paper proposes a probability-guided ray sampler (Probability-guided Sampler) that models a probability density function in a 3D image projection space to guide ray sampling toward regions of interest. Simultaneously, a novel surface reconstruction loss comprising near-to-surface and empty space components is designed. This sampler can be integrated as a plug-and-play module into existing neural implicit surface renderers, significantly improving reconstruction accuracy and rendering quality.

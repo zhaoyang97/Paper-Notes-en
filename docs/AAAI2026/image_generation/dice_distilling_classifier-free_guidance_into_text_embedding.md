@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 05b8d7ee4b9ef162
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/dice_distilling_classifier-free_guidance_into_text_embedding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/dice_distilling_classifier-free_guidance_into_text_embedding/) for clean math rendering, diagrams, and cross-venue search.
+
 # DICE: Distilling Classifier-Free Guidance into Text Embeddings
 
 **Conference**: AAAI 2026 **(Oral)**  
 **arXiv**: [2502.03726](https://arxiv.org/abs/2502.03726)  
 **Code**: [https://github.com/zju-pi/dice](https://github.com/zju-pi/dice)  
 **Area**: Image Generation / Diffusion Model Acceleration  
-**Keywords**: Classifier-Free Guidance, text embedding distillation, diffusion model acceleration, CFG-free sampling, text embedding sharpening
+**Keywords**: Classifier-Free Guidance, text embedding distillation, diffusion model acceleration, CFG-free sampling, text embedding sharpening  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/dice_distilling_classifier-free_guidance_into_text_embedding/](https://en.papernotes.org/AAAI2026/image_generation/dice_distilling_classifier-free_guidance_into_text_embedding/)  
 
 ## TL;DR
 

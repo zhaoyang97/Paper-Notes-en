@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d88e29ee14a36956
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/hallucination/verb_mirage_unveiling_and_assessing_verb_concept_hallucinations_in_multimodal_la/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/hallucination/verb_mirage_unveiling_and_assessing_verb_concept_hallucinations_in_multimodal_la/) for clean math rendering, diagrams, and cross-venue search.
+
 # Verb Mirage: Unveiling and Assessing Verb Concept Hallucinations in Multimodal Large Language Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2412.04939](https://arxiv.org/abs/2412.04939)  
 **Code**: [github](https://github.com/davidwang200099/Verb_Mirage)  
 **Area**: Hallucination Detection
-**Keywords**: verb hallucination, MLLM, hallucination evaluation, action understanding, fine-grained evaluation
+**Keywords**: verb hallucination, MLLM, hallucination evaluation, action understanding, fine-grained evaluation  
+**Web**: [https://en.papernotes.org/AAAI2026/hallucination/verb_mirage_unveiling_and_assessing_verb_concept_hallucinations_in_multimodal_la/](https://en.papernotes.org/AAAI2026/hallucination/verb_mirage_unveiling_and_assessing_verb_concept_hallucinations_in_multimodal_la/)  
 
 ## TL;DR
 This paper presents the first systematic study of verb concept hallucinations in multimodal large language models (MLLMs), constructs a multi-dimensional benchmark, demonstrates that existing hallucination mitigation methods are ineffective against verb hallucinations, and proposes a fine-tuning baseline enriched with verb knowledge that significantly alleviates verb hallucinations.

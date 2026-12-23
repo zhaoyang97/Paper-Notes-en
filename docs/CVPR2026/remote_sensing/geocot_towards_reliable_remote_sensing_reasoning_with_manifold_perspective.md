@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 431c97831ad53333
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/geocot_towards_reliable_remote_sensing_reasoning_with_manifold_perspective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/geocot_towards_reliable_remote_sensing_reasoning_with_manifold_perspective/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeoCoT: Towards Reliable Remote Sensing Reasoning with Manifold Perspective
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 431c97831ad53333
 **Code**: None (Paper not yet public)  
 **Area**: Remote Sensing Multimodal / MoE / Chain-of-Thought Reasoning  
 **Keywords**: RS-MLLM, Manifold MoE, Chain-of-Thought, Reinforcement Learning, Low-rank Subspace  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/geocot_towards_reliable_remote_sensing_reasoning_with_manifold_perspective/](https://en.papernotes.org/CVPR2026/remote_sensing/geocot_towards_reliable_remote_sensing_reasoning_with_manifold_perspective/)  
 
 ## TL;DR
 GeoCoT explicitly integrates the "low-dimensional manifold" prior of remote sensing (RS) images into the Mixture-of-Experts (MoE) architecture. By using spectral clustering and low-rank compression to project redundant visual tokens into low-rank subspaces, it guides sparse expert allocation via manifold structure. Combined with a multi-stage training pipeline (CPT → Cold-start → RSV-GRPO reinforcement learning) and the self-constructed RS-CoT-20k dataset, the 12B RS model outperforms current SOTA by an average of 5.27% across five RS tasks.

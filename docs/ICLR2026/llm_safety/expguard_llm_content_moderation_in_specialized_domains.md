@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 0e3c8902092fc18c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/expguard_llm_content_moderation_in_specialized_domains/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/expguard_llm_content_moderation_in_specialized_domains/) for clean math rendering, diagrams, and cross-venue search.
+
 # ExpGuard: LLM Content Moderation in Specialized Domains
 
 **Conference**: ICLR2026  
 **arXiv**: [2603.02588](https://arxiv.org/abs/2603.02588)  
 **Code**: [brightjade/ExpGuard](https://github.com/brightjade/ExpGuard)  
 **Area**: LLM Safety  
-**Keywords**: LLM safety, guardrail model, content moderation, domain-specific, financial/medical/legal
+**Keywords**: LLM safety, guardrail model, content moderation, domain-specific, financial/medical/legal  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/expguard_llm_content_moderation_in_specialized_domains/](https://en.papernotes.org/ICLR2026/llm_safety/expguard_llm_content_moderation_in_specialized_domains/)  
 
 ## TL;DR
 Ours proposes ExpGuard, a safety guardrail model oriented towards specialized domains such as finance, medicine, and law, along with the accompanying ExpGuardMix dataset (58,928 samples). On domain-specific test sets, the prompt classification F1 exceeds WildGuard by 8.9% and response classification by 15.3%, while maintaining SOTA performance on general safety benchmarks.

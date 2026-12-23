@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d662aee0d0ca0712
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/dynamic_stream_network_for_combinatorial_explosion_problem_in_deformable_medical/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/dynamic_stream_network_for_combinatorial_explosion_problem_in_deformable_medical/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic Stream Network for Combinatorial Explosion Problem in Deformable Medical Image Registration
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: d662aee0d0ca0712
 **Code**: https://github.com/ShaochenBi/DySNet  
 **Area**: Medical Imaging  
 **Keywords**: Deformable Registration, Dynamic Receptive Field, Dynamic Weights, Combinatorial Explosion, Attention Mechanism  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/dynamic_stream_network_for_combinatorial_explosion_problem_in_deformable_medical/](https://en.papernotes.org/CVPR2026/medical_imaging/dynamic_stream_network_for_combinatorial_explosion_problem_in_deformable_medical/)  
 
 ## TL;DR
 Addressing the combinatorial explosion of feature relationships in Deformable Medical Image Registration (DMIR) caused by "dual-image inputs," this paper proposes DySNet. It utilizes an AdSB module to dynamically deform the receptive field (shrinking the search space) and a DySA module to dynamically generate attention weights (calibrating the search direction). These two dynamic mechanisms are unified into a single dynamic convolution kernel. On 3D cardiac CT and 3D/2D brain MRI tasks, it achieves an average Dice of 82.0%, outperforming 8 SOTA methods.

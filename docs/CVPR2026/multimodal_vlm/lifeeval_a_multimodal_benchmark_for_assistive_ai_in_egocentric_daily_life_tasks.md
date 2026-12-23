@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 471e231ca92a35da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/lifeeval_a_multimodal_benchmark_for_assistive_ai_in_egocentric_daily_life_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/lifeeval_a_multimodal_benchmark_for_assistive_ai_in_egocentric_daily_life_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # LifeEval: A Multimodal Benchmark for Assistive AI in Egocentric Daily Life Tasks
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_LifeEval_A_Multimodal_Benchmark_for_Assistive_AI_in_Egocentric_Daily_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: Multimodal VLM / Egocentric Video / Evaluation Benchmark  
-**Keywords**: Egocentric Video, Real-time Assistant, Multimodal Evaluation, Human-AI Collaboration, MLLM
+**Keywords**: Egocentric Video, Real-time Assistant, Multimodal Evaluation, Human-AI Collaboration, MLLM  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/lifeeval_a_multimodal_benchmark_for_assistive_ai_in_egocentric_daily_life_tasks/](https://en.papernotes.org/CVPR2026/multimodal_vlm/lifeeval_a_multimodal_benchmark_for_assistive_ai_in_egocentric_daily_life_tasks/)  
 
 ## TL;DR
 LifeEval constructs the first multimodal assistant evaluation benchmark oriented toward "egocentric, real-time, and task-oriented" scenarios. Using 591 Ego4D video slices and 4,075 QA pairs with reasoning chains, it examines whether 26 mainstream MLLMs can assist humans in daily tasks in real-time like a personal assistant across six capability dimensions (Perception/Reasoning/Retrieval/Planning/Safety/Multi-turn Collaboration). The results reveal significant collective shortcomings in dynamic reasoning and goal planning.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 26121f89e5d7ee5b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/fastgrpo_accelerating_policy_optimization_via_concurrency-aware_speculative_deco/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/fastgrpo_accelerating_policy_optimization_via_concurrency-aware_speculative_deco/) for clean math rendering, diagrams, and cross-venue search.
+
 # FastGRPO: Accelerating Policy Optimization via Concurrency-aware Speculative Decoding and Online Draft Learning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.21792](https://arxiv.org/abs/2509.21792)  
 **Code**: [GitHub](https://github.com/yedaotian9/GRPO_speculative)  
 **Area**: LLM Inference  
-**Keywords**: GRPO acceleration, speculative decoding, concurrency-aware, online draft learning, RL training
+**Keywords**: GRPO acceleration, speculative decoding, concurrency-aware, online draft learning, RL training  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/fastgrpo_accelerating_policy_optimization_via_concurrency-aware_speculative_deco/](https://en.papernotes.org/ICLR2026/llm_reasoning/fastgrpo_accelerating_policy_optimization_via_concurrency-aware_speculative_deco/)  
 
 ## TL;DR
 

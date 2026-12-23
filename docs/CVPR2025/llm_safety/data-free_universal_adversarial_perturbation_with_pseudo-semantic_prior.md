@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e456ed7addcf5e78
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_safety/data-free_universal_adversarial_perturbation_with_pseudo-semantic_prior/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_safety/data-free_universal_adversarial_perturbation_with_pseudo-semantic_prior/) for clean math rendering, diagrams, and cross-venue search.
+
 # Data-free Universal Adversarial Perturbation with Pseudo-Semantic Prior
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.21048](https://arxiv.org/abs/2502.21048)  
 **Code**: [https://github.com/ChnanChan/PSP-UAP](https://github.com/ChnanChan/PSP-UAP)  
 **Area**: Safety  
-**Keywords**: UAP, adversarial perturbation, data-free, pseudo-semantic, transferability
+**Keywords**: UAP, adversarial perturbation, data-free, pseudo-semantic, transferability  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_safety/data-free_universal_adversarial_perturbation_with_pseudo-semantic_prior/](https://en.papernotes.org/CVPR2025/llm_safety/data-free_universal_adversarial_perturbation_with_pseudo-semantic_prior/)  
 
 ## TL;DR
 This paper proposes PSP-UAP, a data-free generation method for universal adversarial perturbations. By extracting pseudo-semantic priors from the UAP itself, utilizing input transformation enhancement, and applying a sample reweighting strategy, it achieves an average white-box fooling rate of 89.95% and significantly outperforms existing methods in black-box scenarios without requiring any training data.

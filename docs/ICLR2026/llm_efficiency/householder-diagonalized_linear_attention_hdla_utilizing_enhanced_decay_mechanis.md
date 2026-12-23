@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7df7d1bc5bb23dd3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/householder-diagonalized_linear_attention_hdla_utilizing_enhanced_decay_mechanis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/householder-diagonalized_linear_attention_hdla_utilizing_enhanced_decay_mechanis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Householder-Diagonalized Linear Attention (HDLA): Utilizing Rank-Enhanced Decay Mechanism for Efficient Sequence Modeling
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HVFjzaQeig](https://openreview.net/forum?id=HVFjzaQeig)  
 **Code**: https://github.com/Zhangjiefu777/HDLA-Impl  
 **Area**: LLM Efficiency  
-**Keywords**: Linear Attention, Decay Matrix, Householder Transform, Chunk-wise Parallelism, Sequence Modeling
+**Keywords**: Linear Attention, Decay Matrix, Householder Transform, Chunk-wise Parallelism, Sequence Modeling  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/householder-diagonalized_linear_attention_hdla_utilizing_enhanced_decay_mechanis/](https://en.papernotes.org/ICLR2026/llm_efficiency/householder-diagonalized_linear_attention_hdla_utilizing_enhanced_decay_mechanis/)  
 
 ## TL;DR
 HDLA utilizes generalized Householder matrices to achieve congruence diagonalization of the decay matrix in linear attention, extending the structure from the prevalent "diagonal + rank-1" to a more expressive "diagonal + rank-2" form. Combined with a chunk-wise parallel algorithm supporting arbitrary ranks, HDLA outperforms existing linear attention baselines across language modeling perplexity, MQAR/RULER retrieval, and MAD synthetic tasks with lower computational overhead.

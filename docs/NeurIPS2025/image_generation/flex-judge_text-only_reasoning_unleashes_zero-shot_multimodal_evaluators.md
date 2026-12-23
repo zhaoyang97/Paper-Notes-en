@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: a8e133ede31f2ae6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/flex-judge_text-only_reasoning_unleashes_zero-shot_multimodal_evaluators/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/flex-judge_text-only_reasoning_unleashes_zero-shot_multimodal_evaluators/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flex-Judge: Text-Only Reasoning Unleashes Zero-Shot Multimodal Evaluators
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.18601](https://arxiv.org/abs/2505.18601)  
 **Code**: [https://flex-judge.github.io](https://flex-judge.github.io)  
 **Area**: Image Generation
-**Keywords**: LLM-as-a-Judge, Multimodal Evaluation, Reasoning-Guided Training, Cross-Modal Transfer, Zero-Shot Generalization, Preference Optimization
+**Keywords**: LLM-as-a-Judge, Multimodal Evaluation, Reasoning-Guided Training, Cross-Modal Transfer, Zero-Shot Generalization, Preference Optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/flex-judge_text-only_reasoning_unleashes_zero-shot_multimodal_evaluators/](https://en.papernotes.org/NeurIPS2025/image_generation/flex-judge_text-only_reasoning_unleashes_zero-shot_multimodal_evaluators/)  
 
 ## TL;DR
 

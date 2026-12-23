@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 977d2c86a104aee2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/robotarena_infty_scalable_robot_benchmarking_via_real-to-sim_translation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/robotarena_infty_scalable_robot_benchmarking_via_real-to-sim_translation/) for clean math rendering, diagrams, and cross-venue search.
+
 # RobotArena ∞: Scalable Robot Benchmarking via Real-to-Sim Translation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OutljIofvS](https://openreview.net/forum?id=OutljIofvS)  
 **Code**: https://robotarenainf.github.io (Project page; environment and evaluation code will be open-sourced)  
 **Area**: Robotics / Embodied AI  
-**Keywords**: Robot Benchmarking, Real-to-Sim, VLA Policy, Human Preference Ranking, Differentiable Rendering
+**Keywords**: Robot Benchmarking, Real-to-Sim, VLA Policy, Human Preference Ranking, Differentiable Rendering  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/robotarena_infty_scalable_robot_benchmarking_via_real-to-sim_translation/](https://en.papernotes.org/ICLR2026/robotics/robotarena_infty_scalable_robot_benchmarking_via_real-to-sim_translation/)  
 
 ## TL;DR
 This paper proposes RobotArena ∞, a scalable evaluation framework that **automatically translates real robot demonstration videos into simulation digital twins**. It deploys VLA policies within these simulations and uses a dual-track scoring system (VLM progress scores + crowdsourced human pairwise preferences). Based on over 8,500 preference pairs, it compares 6 VLAs from global laboratories, revealing that current policies exhibit weak cross-dataset generalization and high sensitivity to perturbations.

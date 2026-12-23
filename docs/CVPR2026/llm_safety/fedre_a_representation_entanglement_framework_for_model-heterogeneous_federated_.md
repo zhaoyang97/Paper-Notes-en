@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 77726cc7c68aee92
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/fedre_a_representation_entanglement_framework_for_model-heterogeneous_federated_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/fedre_a_representation_entanglement_framework_for_model-heterogeneous_federated_/) for clean math rendering, diagrams, and cross-venue search.
+
 # FedRE: A Representation Entanglement Framework for Model-Heterogeneous Federated Learning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.22265](https://arxiv.org/abs/2511.22265)  
 **Code**: [GitHub](https://github.com/AIResearch-Group/FedRE)  
 **Area**: Safety  
-**Keywords**: Federated Learning, Model Heterogeneity, Entangled Representation, Privacy Protection, Communication Efficiency
+**Keywords**: Federated Learning, Model Heterogeneity, Entangled Representation, Privacy Protection, Communication Efficiency  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/fedre_a_representation_entanglement_framework_for_model-heterogeneous_federated_/](https://en.papernotes.org/CVPR2026/llm_safety/fedre_a_representation_entanglement_framework_for_model-heterogeneous_federated_/)  
 
 ## TL;DR
 

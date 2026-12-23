@@ -13,6 +13,9 @@ date: 2026-10-31
 content_hash: a2c842d1b8881909
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_safety/on_the_price_of_privacy_for_language_identification_and_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_safety/on_the_price_of_privacy_for_language_identification_and_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Price of Privacy for Language Identification and Generation
 
 **Conference**: NeurIPS 2026  
@@ -20,6 +23,7 @@ content_hash: a2c842d1b8881909
 **OpenReview**: [https://openreview.net/forum?id=tuVOBgviZm](https://openreview.net/forum?id=tuVOBgviZm)  
 **Area**: Safety  
 **Keywords**: Differential Privacy, Language Identification, Language Generation, Price of Privacy, Statistical Learning Theory  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_safety/on_the_price_of_privacy_for_language_identification_and_generation/](https://en.papernotes.org/NeurIPS2026/llm_safety/on_the_price_of_privacy_for_language_identification_and_generation/)  
 
 ## TL;DR
 This paper initiates the formal study of differentially private language identification and generation in the agnostic statistical setting, establishing matching upper and lower bounds that prove approximate $(\varepsilon,\delta)$-DP incurs zero asymptotic privacy cost while pure $\varepsilon$-DP incurs an optimal multiplicative penalty of $\min\{1, \varepsilon\}$ in the error exponent.

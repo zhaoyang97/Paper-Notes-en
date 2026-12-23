@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ca0bdf840986e7a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/what_is_wrong_with_synthetic_data_for_scene_text_recognition_a_strong_synthetic_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/what_is_wrong_with_synthetic_data_for_scene_text_recognition_a_strong_synthetic_/) for clean math rendering, diagrams, and cross-venue search.
+
 # What Is Wrong with Synthetic Data for Scene Text Recognition? A Strong Synthetic Engine with Diverse Simulations and Self-Evolution
 
 **Conference**: CVPR2026  
 **arXiv**: [2602.06450](https://arxiv.org/abs/2602.06450)  
 **Code**: [YesianRohn/UnionST](https://github.com/YesianRohn/UnionST)  
 **Area**: Others  
-**Keywords**: Scene Text Recognition, Synthetic Data, Data Engine, Self-Evolution Learning, Pseudo-labels
+**Keywords**: Scene Text Recognition, Synthetic Data, Data Engine, Self-Evolution Learning, Pseudo-labels  
+**Web**: [https://en.papernotes.org/CVPR2026/others/what_is_wrong_with_synthetic_data_for_scene_text_recognition_a_strong_synthetic_/](https://en.papernotes.org/CVPR2026/others/what_is_wrong_with_synthetic_data_for_scene_text_recognition_a_strong_synthetic_/)  
 
 ## TL;DR
 

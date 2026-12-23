@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8cce1158c0a95b81
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/video_motion_graphs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/video_motion_graphs/) for clean math rendering, diagrams, and cross-venue search.
+
 # Video Motion Graphs
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.20218](https://arxiv.org/abs/2503.20218)  
 **Code**: None (Adobe Research)  
 **Area**: Diffusion Models / Video Generation
-**Keywords**: Video Motion Graphs, Video Frame Interpolation, Motion Diffusion Model, Retrieval-based Video Generation, Human Motion Video
+**Keywords**: Video Motion Graphs, Video Frame Interpolation, Motion Diffusion Model, Retrieval-based Video Generation, Human Motion Video  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/video_motion_graphs/](https://en.papernotes.org/ICCV2025/image_generation/video_motion_graphs/)  
 
 ## TL;DR
 

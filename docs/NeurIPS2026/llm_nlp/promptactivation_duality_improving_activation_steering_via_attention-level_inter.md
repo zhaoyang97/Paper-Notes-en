@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 52f9b8c31e7a4b01
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_nlp/promptactivation_duality_improving_activation_steering_via_attention-level_inter/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_nlp/promptactivation_duality_improving_activation_steering_via_attention-level_inter/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prompt–Activation Duality: Improving Activation Steering via Attention-Level Interventions
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 52f9b8c31e7a4b01
 **OpenReview**: [https://openreview.net/forum?id=Fi8p6Oc5Z5](https://openreview.net/forum?id=Fi8p6Oc5Z5)  
 **Code**: [https://github.com/dianchengkang/GCAD](https://github.com/dianchengkang/GCAD)  
 **Area**: LLM (Other)  
-**Keywords**: activation steering, representation engineering, attention-level intervention, KV-cache contamination, multi-turn coherence
+**Keywords**: activation steering, representation engineering, attention-level intervention, KV-cache contamination, multi-turn coherence  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_nlp/promptactivation_duality_improving_activation_steering_via_attention-level_inter/](https://en.papernotes.org/NeurIPS2026/llm_nlp/promptactivation_duality_improving_activation_steering_via_attention-level_inter/)  
 
 ## TL;DR
 Addressing severe coherence collapse in multi-turn activation steering caused by KV-cache contamination, this paper introduces Gated Cropped Attention-Delta steering (GCAD), which injects cropped system-prompt attention signals into attention outputs with query-key compatibility gating to stabilize long-horizon trait control.

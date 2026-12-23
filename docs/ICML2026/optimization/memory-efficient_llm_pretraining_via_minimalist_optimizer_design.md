@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d3587930b9266991
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/memory-efficient_llm_pretraining_via_minimalist_optimizer_design/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/memory-efficient_llm_pretraining_via_minimalist_optimizer_design/) for clean math rendering, diagrams, and cross-venue search.
+
 # Memory-Efficient LLM Pretraining via Minimalist Optimizer Design
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: d3587930b9266991
 **Code**: Available (See "Code is available at this link" at the end of the paper)  
 **Area**: LLM Optimizer / Memory-Efficient Pretraining / Adam Alternatives  
 **Keywords**: Column-normalization, last-layer momentum, SCALE, memory-efficient, SGD vs Adam  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/memory-efficient_llm_pretraining_via_minimalist_optimizer_design/](https://en.papernotes.org/ICML2026/optimization/memory-efficient_llm_pretraining_via_minimalist_optimizer_design/)  
 
 ## TL;DR
 By "deconstructing Adam bottom-up," this paper identifies two truly essential components—per-column gradient normalization and first-order momentum restricted to the last layer—to compose the SCALE optimizer. SCALE achieves near-SGD memory (13.74 GB on LLaMA 7B) while matching Adam-level or even surpassing Muon/APOLLO in pretraining perplexity.

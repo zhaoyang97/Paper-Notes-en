@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 66c15b9ff8e91089
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/let_your_image_move_with_your_motion_--_implicit_multi-object_multi-motion_trans/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/let_your_image_move_with_your_motion_--_implicit_multi-object_multi-motion_trans/) for clean math rendering, diagrams, and cross-venue search.
+
 # Let Your Image Move with Your Motion! – Implicit Multi-Object Multi-Motion Transfer
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.01000](https://arxiv.org/abs/2603.01000)  
 **Code**: [Project Page](https://ethan-li123.github.io/FlexiMMT_page/)  
 **Area**: Video Generation  
-**Keywords**: Motion Transfer, Multi-Object Multi-Motion, Masked Attention, Video Diffusion Models, I2V Generation
+**Keywords**: Motion Transfer, Multi-Object Multi-Motion, Masked Attention, Video Diffusion Models, I2V Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/let_your_image_move_with_your_motion_--_implicit_multi-object_multi-motion_trans/](https://en.papernotes.org/CVPR2026/video_generation/let_your_image_move_with_your_motion_--_implicit_multi-object_multi-motion_trans/)  
 
 ## TL;DR
 

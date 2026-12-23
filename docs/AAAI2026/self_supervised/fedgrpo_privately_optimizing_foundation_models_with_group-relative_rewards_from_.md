@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 194ab0fa88819a94
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/self_supervised/fedgrpo_privately_optimizing_foundation_models_with_group-relative_rewards_from_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/self_supervised/fedgrpo_privately_optimizing_foundation_models_with_group-relative_rewards_from_/) for clean math rendering, diagrams, and cross-venue search.
+
 # FedGRPO: Privately Optimizing Foundation Models with Group-Relative Rewards from Domain Clients
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2602.12014](https://arxiv.org/abs/2602.12014)  
 **Code**: [https://github.com/Liar-Mask/FedGRPO](https://github.com/Liar-Mask/FedGRPO)  
 **Area**: Self-Supervised
-**Keywords**: Federated Learning, Foundation Models, GRPO, Privacy Preservation, Reinforcement Learning
+**Keywords**: Federated Learning, Foundation Models, GRPO, Privacy Preservation, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/AAAI2026/self_supervised/fedgrpo_privately_optimizing_foundation_models_with_group-relative_rewards_from_/](https://en.papernotes.org/AAAI2026/self_supervised/fedgrpo_privately_optimizing_foundation_models_with_group-relative_rewards_from_/)  
 
 ## TL;DR
 This paper proposes FedGRPO, which reformulates foundation model optimization as a reward-based evaluation process. Through competence-aware expert selection and federated group-relative policy optimization (transmitting only scalar reward signals), FedGRPO achieves privacy-preserving, communication-efficient federated foundation model optimization, approaching or surpassing centralized GRPO on mathematical reasoning and question-answering tasks.

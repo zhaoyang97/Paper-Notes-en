@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: f4b11af94803d136
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/difficultydiversity_collaborative_filtering_for_data-efficient_llm_fine-tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/difficultydiversity_collaborative_filtering_for_data-efficient_llm_fine-tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Difficulty–Diversity Collaborative Filtering for Data-Efficient LLM Fine-Tuning
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: f4b11af94803d136
 **Code**: [https://github.com/iNLP-Lab/DDCF](https://github.com/iNLP-Lab/DDCF)  
 **Area**: LLM Data-Efficient Fine-Tuning / Data Selection  
 **Keywords**: Data Selection, Collaborative Filtering, Difficulty–Diversity Trade-off, Less-is-More, Supervised Fine-Tuning, Matrix Factorization  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/difficultydiversity_collaborative_filtering_for_data-efficient_llm_fine-tuning/](https://en.papernotes.org/ICLR2026/llm_efficiency/difficultydiversity_collaborative_filtering_for_data-efficient_llm_fine-tuning/)  
 
 ## TL;DR
 This paper treats the interaction matrix of "model-question" correctness as a recommendation system rating matrix. It employs collaborative filtering to learn **personalized question difficulty for each target model**, then performs combinatorial optimization with semantic diversity. By selecting the 1000 most valuable samples from large-scale unlabeled corpora, it reduces annotation costs by 100–200x while achieving downstream performance close to full-dataset fine-tuning.

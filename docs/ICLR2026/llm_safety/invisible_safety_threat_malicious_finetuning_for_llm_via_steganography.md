@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: 067e4368d4223eff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/invisible_safety_threat_malicious_finetuning_for_llm_via_steganography/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/invisible_safety_threat_malicious_finetuning_for_llm_via_steganography/) for clean math rendering, diagrams, and cross-venue search.
+
 # Invisible Safety Threat: Malicious Finetuning for LLM via Steganography
+
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/invisible_safety_threat_malicious_finetuning_for_llm_via_steganography/](https://en.papernotes.org/ICLR2026/llm_safety/invisible_safety_threat_malicious_finetuning_for_llm_via_steganography/)  
 
 Conference: ICLR 2026  
 Code: https://github.com/bigglesworthnotacat/LLM-Steg  

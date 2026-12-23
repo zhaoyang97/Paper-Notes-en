@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 82cf9b31dd4e1ade
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/xlstm-mixer_multivariate_time_series_forecasting_by_mixing_via_scalar_memories/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/xlstm-mixer_multivariate_time_series_forecasting_by_mixing_via_scalar_memories/) for clean math rendering, diagrams, and cross-venue search.
+
 # xLSTM-Mixer: Multivariate Time Series Forecasting by Mixing via Scalar Memories
 
 **Conference**: NeurIPS2025
@@ -22,7 +25,8 @@ content_hash: 82cf9b31dd4e1ade
 **Authors**: Maurice Kraus, Felix Divo, Devendra Singh Dhami, Kristian Kersting (TU Darmstadt, TU Eindhoven)
 **Code**: [mauricekraus/xlstm-mixer](https://github.com/mauricekraus/xlstm-mixer)  
 **Area**: Time Series
-**Keywords**: Time series forecasting, xLSTM, mixer architecture, recurrent neural networks, multivariate forecasting
+**Keywords**: Time series forecasting, xLSTM, mixer architecture, recurrent neural networks, multivariate forecasting  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/xlstm-mixer_multivariate_time_series_forecasting_by_mixing_via_scalar_memories/](https://en.papernotes.org/NeurIPS2025/time_series/xlstm-mixer_multivariate_time_series_forecasting_by_mixing_via_scalar_memories/)  
 
 ## TL;DR
 This paper proposes xLSTM-Mixer, the first architecture to combine the Extended Long Short-Term Memory network (sLSTM) with a Mixer framework. Through a three-stage design comprising temporal mixing, joint temporal-variate mixing, and multi-view mixing, the model achieves state-of-the-art performance on multivariate long-term time series forecasting while maintaining an extremely low memory footprint.

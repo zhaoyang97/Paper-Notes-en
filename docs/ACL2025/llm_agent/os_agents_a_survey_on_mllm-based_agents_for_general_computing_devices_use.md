@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a5dc6c9b683d9514
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/os_agents_a_survey_on_mllm-based_agents_for_general_computing_devices_use/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/os_agents_a_survey_on_mllm-based_agents_for_general_computing_devices_use/) for clean math rendering, diagrams, and cross-venue search.
+
 # OS Agents: A Survey on MLLM-based Agents for General Computing Devices Use
 
 **Conference**: ACL 2025  
 **arXiv**: [2508.04482](https://arxiv.org/abs/2508.04482)  
 **Code**: [https://github.com/OS-Agent-Survey](https://github.com/OS-Agent-Survey) (maintained by open-source community)  
 **Area**: LLM Agent  
-**Keywords**: OS Agent, GUI automation, multimodal LLM, agent framework, reinforcement learning
+**Keywords**: OS Agent, GUI automation, multimodal LLM, agent framework, reinforcement learning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/os_agents_a_survey_on_mllm-based_agents_for_general_computing_devices_use/](https://en.papernotes.org/ACL2025/llm_agent/os_agents_a_survey_on_mllm-based_agents_for_general_computing_devices_use/)  
 
 ## TL;DR
 A comprehensive survey of Operating System Agents (OS Agents) based on Multimodal Large Language Models (MLLMs), systematically analyzing their fundamental concepts (environment/observation/action space), core capabilities (understanding/planning/grounding), construction methodology (foundation models + agent frameworks), and evaluation systems. It covers a categorical comparison of 30+ foundation models and 20+ Agent frameworks.

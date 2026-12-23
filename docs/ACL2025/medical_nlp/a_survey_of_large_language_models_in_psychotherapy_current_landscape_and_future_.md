@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b431a9d71ec23deb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/medical_nlp/a_survey_of_large_language_models_in_psychotherapy_current_landscape_and_future_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/medical_nlp/a_survey_of_large_language_models_in_psychotherapy_current_landscape_and_future_/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Survey of Large Language Models in Psychotherapy: Current Landscape and Future Directions
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.11095](https://arxiv.org/abs/2502.11095)  
 **Code**: None  
 **Area**: LLM / Medical NLP / Psychotherapy  
-**Keywords**: LLM Psychotherapy, Assessment-Diagnosis-Treatment Taxonomy, Mental Health, Dynamic Interaction, Multi-Stage Modeling
+**Keywords**: LLM Psychotherapy, Assessment-Diagnosis-Treatment Taxonomy, Mental Health, Dynamic Interaction, Multi-Stage Modeling  
+**Web**: [https://en.papernotes.org/ACL2025/medical_nlp/a_survey_of_large_language_models_in_psychotherapy_current_landscape_and_future_/](https://en.papernotes.org/ACL2025/medical_nlp/a_survey_of_large_language_models_in_psychotherapy_current_landscape_and_future_/)  
 
 ## TL;DR
 

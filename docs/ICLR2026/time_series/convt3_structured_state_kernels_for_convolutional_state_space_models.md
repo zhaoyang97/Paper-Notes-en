@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3fbac94732c9cfa1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/convt3_structured_state_kernels_for_convolutional_state_space_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/convt3_structured_state_kernels_for_convolutional_state_space_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # ConvT3: Structured State Kernels for Convolutional State Space Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=w7csRoB5CO](https://openreview.net/forum?id=w7csRoB5CO)  
 **Code**: https://github.com/voltwin-dev/ConvT3 (Available)  
 **Area**: Time Series / Dynamical Systems / State Space Models  
-**Keywords**: Convolutional State Space Models, Tridiagonal Toeplitz Tensors, 3×3 State Kernels, Parallel Scan, Spatiotemporal Modeling
+**Keywords**: Convolutional State Space Models, Tridiagonal Toeplitz Tensors, 3×3 State Kernels, Parallel Scan, Spatiotemporal Modeling  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/convt3_structured_state_kernels_for_convolutional_state_space_models/](https://en.papernotes.org/ICLR2026/time_series/convt3_structured_state_kernels_for_convolutional_state_space_models/)  
 
 ## TL;DR
 ConvT3 extends the state kernel in Convolutional State Space Models (ConvSSM), previously forced to degenerate into $1\times1$, to an equivalent $3\times3$ convolution. This is achieved by constructing the state tensor using a "diagonalizable SSM matrix + proportionally constrained tridiagonal Toeplitz tensor," enabling stronger spatial modeling capabilities while maintaining linear-time parallel scan trainability. It achieves SOTA on long-range video generation (Moving-MNIST) and physical system (PDEBench) modeling, with more stable training than ConvS5.

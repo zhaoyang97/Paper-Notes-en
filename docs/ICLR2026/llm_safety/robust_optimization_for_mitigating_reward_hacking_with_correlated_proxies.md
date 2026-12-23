@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7bcf858ad8937859
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/robust_optimization_for_mitigating_reward_hacking_with_correlated_proxies/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/robust_optimization_for_mitigating_reward_hacking_with_correlated_proxies/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust Optimization for Mitigating Reward Hacking with Correlated Proxies
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=O3shkBWM2s](https://openreview.net/forum?id=O3shkBWM2s)  
 **Code**: https://github.com/ZixuanLiu4869/reward_hacking  
 **Area**: Safety  
-**Keywords**: Reward Hacking, Correlated Proxy Rewards, Robust Optimization, Distribution Shift, Interpretable Rewards
+**Keywords**: Reward Hacking, Correlated Proxy Rewards, Robust Optimization, Distribution Shift, Interpretable Rewards  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/robust_optimization_for_mitigating_reward_hacking_with_correlated_proxies/](https://en.papernotes.org/ICLR2026/llm_safety/robust_optimization_for_mitigating_reward_hacking_with_correlated_proxies/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 18a4333e574d14bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/segmentation/what_makes_synthetic_data_effective_in_image_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/segmentation/what_makes_synthetic_data_effective_in_image_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # What Makes Synthetic Data Effective in Image Segmentation
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 18a4333e574d14bb
 **Code**: https://github.com/zhang0jhon/SENSE  
 **Area**: Semantic Segmentation / Synthetic Data  
 **Keywords**: Semantic Segmentation, Synthetic Data, Diffusion Models, Optimal Transport, Pseudo-labeling  
+**Web**: [https://en.papernotes.org/ICML2026/segmentation/what_makes_synthetic_data_effective_in_image_segmentation/](https://en.papernotes.org/ICML2026/segmentation/what_makes_synthetic_data_effective_in_image_segmentation/)  
 
 ## TL;DR
 This paper systematically analyzes two key factors that make synthetic images effective for semantic segmentation: dense composition and fine instance fidelity. It proposes SENSE, which leverages Optimal Transport (OT) to stabilize pseudo-label assignment for synthetic images, achieving consistent improvements for DPT and Mask2Former on Cityscapes, COCO, and ADE20K.

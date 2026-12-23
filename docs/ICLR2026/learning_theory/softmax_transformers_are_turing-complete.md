@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 3cea347af63b85cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/softmax_transformers_are_turing-complete/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/softmax_transformers_are_turing-complete/) for clean math rendering, diagrams, and cross-venue search.
+
 # Softmax Transformers are Turing-Complete
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FdkPOHlChS](https://openreview.net/forum?id=FdkPOHlChS)  
 **Code**: TBD  
 **Area**: Learning Theory / Transformer Expressivity / Formal Languages  
-**Keywords**: Turing completeness, softmax attention, chain-of-thought, C-RASP, counter machine
+**Keywords**: Turing completeness, softmax attention, chain-of-thought, C-RASP, counter machine  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/softmax_transformers_are_turing-complete/](https://en.papernotes.org/ICLR2026/learning_theory/softmax_transformers_are_turing-complete/)  
 
 ## TL;DR
 This paper provides the first proof that **softmax** attention Transformers with Chain-of-Thought (CoT) are Turing-complete. This construction inherits length generalization guarantees by simulating a Minsky counter machine through the intrinsic "counting" capability of softmax (via C-RASP), rather than hard-coding Turing machine tape heads. It utilizes a task-agnostic Relative Position Encoding (RPE) to encode arbitrary inputs into numerical values.

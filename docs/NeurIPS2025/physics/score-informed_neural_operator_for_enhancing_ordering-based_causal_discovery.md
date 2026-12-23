@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0e79cc6ae91c5579
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/score-informed_neural_operator_for_enhancing_ordering-based_causal_discovery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/score-informed_neural_operator_for_enhancing_ordering-based_causal_discovery/) for clean math rendering, diagrams, and cross-venue search.
+
 # Score-informed Neural Operator for Enhancing Ordering-based Causal Discovery
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2508.12650](https://arxiv.org/abs/2508.12650)  
 **Code**: N/A  
 **Area**: Image Generation
-**Keywords**: causal discovery, neural operator, score matching, Hessian diagonal, causal ordering
+**Keywords**: causal discovery, neural operator, score matching, Hessian diagonal, causal ordering  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/score-informed_neural_operator_for_enhancing_ordering-based_causal_discovery/](https://en.papernotes.org/NeurIPS2025/physics/score-informed_neural_operator_for_enhancing_ordering-based_causal_discovery/)  
 
 ## TL;DR
 This paper proposes SciNO (Score-informed Neural Operator), a probabilistic generative model designed in a smooth function space that stably approximates the log-density Hessian diagonal to improve ordering-based causal discovery, achieving a 42.7% reduction in order divergence on synthetic graphs and 31.5% on real-world data.

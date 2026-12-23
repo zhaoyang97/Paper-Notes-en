@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: a61193c8f0574bf5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/idea-bench_how_far_are_generative_models_from_professional_designing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/idea-bench_how_far_are_generative_models_from_professional_designing/) for clean math rendering, diagrams, and cross-venue search.
+
 # IDEA-Bench: How Far are Generative Models from Professional Designing?
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.11767](https://arxiv.org/abs/2412.11767)  
 **Code**: [https://github.com/ali-vilab/IDEA-Bench](https://github.com/ali-vilab/IDEA-Bench)  
 **Area**: Image Generation  
-**Keywords**: benchmark, professional design, image generation, evaluation, MLLM, visual effects, storyboard
+**Keywords**: benchmark, professional design, image generation, evaluation, MLLM, visual effects, storyboard  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/idea-bench_how_far_are_generative_models_from_professional_designing/](https://en.papernotes.org/CVPR2025/image_generation/idea-bench_how_far_are_generative_models_from_professional_designing/)  
 
 ## TL;DR
 

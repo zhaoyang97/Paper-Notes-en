@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c0ad32f6e6a7331b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/dynamic_updates_for_language_adaptation_in_visual-language_tracking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/dynamic_updates_for_language_adaptation_in_visual-language_tracking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic Updates for Language Adaptation in Visual-Language Tracking
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.06621](https://arxiv.org/abs/2503.06621)  
 **Code**: [https://github.com/GXNU-ZhongLab/DUTrack](https://github.com/GXNU-ZhongLab/DUTrack)  
 **Area**: Video Understanding  
-**Keywords**: Visual-Language Tracking, Dynamic Update, Multi-modality Reference, Large Language Model, Object Tracking
+**Keywords**: Visual-Language Tracking, Dynamic Update, Multi-modality Reference, Large Language Model, Object Tracking  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/dynamic_updates_for_language_adaptation_in_visual-language_tracking/](https://en.papernotes.org/CVPR2025/multimodal_vlm/dynamic_updates_for_language_adaptation_in_visual-language_tracking/)  
 
 ## TL;DR
 

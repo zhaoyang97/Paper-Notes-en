@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9f1a41b0a50e709e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/prune2drive_a_plug-and-play_framework_for_accelerating_vision-language_models_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/prune2drive_a_plug-and-play_framework_for_accelerating_vision-language_models_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prune2Drive: A Plug-and-Play Framework for Accelerating Vision-Language Models in Autonomous Driving
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 9f1a41b0a50e709e
 **Code**: [https://github.com/MinhaoXiong/Prune2Drive](https://github.com/MinhaoXiong/Prune2Drive)  
 **Area**: Multimodal VLM  
 **Keywords**: Multi-view VLM, Visual Token Pruning, Farthest Point Sampling, View-Adaptive, Autonomous Driving Acceleration  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/prune2drive_a_plug-and-play_framework_for_accelerating_vision-language_models_in/](https://en.papernotes.org/CVPR2026/vlm_efficiency/prune2drive_a_plug-and-play_framework_for_accelerating_vision-language_models_in/)  
 
 ## TL;DR
 

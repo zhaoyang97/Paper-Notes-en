@@ -15,13 +15,17 @@ content_hash: b95119b7b29421b4
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/computational_biology/designing_protein_structures_from_natural_language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/computational_biology/designing_protein_structures_from_natural_language/) for clean math rendering, diagrams, and cross-venue search.
+
 # Designing Protein Structures from Natural Language
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.13917](https://arxiv.org/abs/2610.13917)  
 **OpenReview**: [https://openreview.net/forum?id=25Brkn2TKR](https://openreview.net/forum?id=25Brkn2TKR)  
 **Area**: Computational Biology  
-**Keywords**: Protein Structure Design, Text-Conditioned Generation, All-Atom Flow Matching, Text-Residue Alignment, Agentic Binder Design
+**Keywords**: Protein Structure Design, Text-Conditioned Generation, All-Atom Flow Matching, Text-Residue Alignment, Agentic Binder Design  
+**Web**: [https://en.papernotes.org/ICLR2027/computational_biology/designing_protein_structures_from_natural_language/](https://en.papernotes.org/ICLR2027/computational_biology/designing_protein_structures_from_natural_language/)  
 
 ## TL;DR
 This paper introduces Prompteina-Data (1.8M structures paired with 52.4M captions) and Prompteina, the first all-atom protein structure and sequence generation model natively conditioned on natural language, outperforming baselines on 15 of 18 structural control tasks, raising agentic binder interface confidence by 14% across 20 targets, and experimentally yielding 9 binders against GM2A (strongest apparent $K_D$ of 107 nM), a target with no previously reported de novo binders.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e9997ca2912fb77d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/online_pre-training_for_offline-to-online_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/online_pre-training_for_offline-to-online_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Online Pre-Training for Offline-to-Online Reinforcement Learning
 
 **Conference**: ICML2025  
 **arXiv**: [2507.08387](https://arxiv.org/abs/2507.08387)  
 **Code**: To be confirmed  
 **Area**: Offline-to-Online RL  
-**Keywords**: offline-to-online RL, value function estimation, meta-adaptation, online pre-training, D4RL
+**Keywords**: offline-to-online RL, value function estimation, meta-adaptation, online pre-training, D4RL  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/online_pre-training_for_offline-to-online_reinforcement_learning/](https://en.papernotes.org/ICML2025/reinforcement_learning/online_pre-training_for_offline-to-online_reinforcement_learning/)  
 
 ## TL;DR
 

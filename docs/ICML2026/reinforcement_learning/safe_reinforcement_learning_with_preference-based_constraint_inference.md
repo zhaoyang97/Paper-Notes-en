@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2f32dbf306f1ff3c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/safe_reinforcement_learning_with_preference-based_constraint_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/safe_reinforcement_learning_with_preference-based_constraint_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # Safe Reinforcement Learning with Preference-Based Constraint Inference
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 2f32dbf306f1ff3c
 **Code**: None  
 **Area**: Reinforcement Learning / Safe RL / Preference Learning  
 **Keywords**: Safe RL, Preference Learning, Bradley-Terry, Dead-zone loss, SNR Regularization  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/safe_reinforcement_learning_with_preference-based_constraint_inference/](https://en.papernotes.org/ICML2026/reinforcement_learning/safe_reinforcement_learning_with_preference-based_constraint_inference/)  
 
 ## TL;DR
 This paper proposes PbCRL, which utilizes an extended Bradley-Terry preference model with a "dead-zone" to learn safety constraints from trajectory comparisons. By incorporating a signal-to-noise ratio (SNR) regularization to prevent the cost function from flattening and employing a two-stage training pipeline (offline pre-training + online sparse-label fine-tuning), the method significantly reduces costs while maintaining rewards across Safety Gymnasium, autonomous driving, and language model alignment tasks.

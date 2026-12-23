@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: f16fbf660e5f1507
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/source-guided_flow_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/source-guided_flow_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Source-Guided Flow Matching
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=p56ZAQUCUr](https://openreview.net/forum?id=p56ZAQUCUr)  
 **Area**: Diffusion Models / Generative Models / Flow Matching Guidance  
 **Keywords**: Flow Matching, Guided Generation, Optimal Transport, Source Distribution Sampling, Inverse Problems  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/source-guided_flow_matching/](https://en.papernotes.org/ICLR2026/image_generation/source-guided_flow_matching/)  
 
 ## TL;DR
 This paper proposes the SGFM framework, which reformulates the "guided generation" problem in flow matching as "sampling from a modified source distribution." By modifying only the source distribution while leaving the pre-trained vector field untouched, the method accurately recovers the target distribution, preserves the straight-line trajectories of optimal transport vector fields (enabling fast inference), and allows users to choose samplers (Importance Sampling / HMC / Optimization) as needed.

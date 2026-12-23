@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b2c372c8ec81bc9b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/adaptive_hopfield_network_rethinking_similarities_in_associative_memory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/adaptive_hopfield_network_rethinking_similarities_in_associative_memory/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Hopfield Network: Rethinking Similarities in Associative Memory
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: b2c372c8ec81bc9b
 **Code**: https://anonymous.4open.science/r/Adaptive-Hopfield-Network-C137/  
 **Area**: Learning Theory / Associative Memory / Hopfield Networks  
 **Keywords**: Associative Memory, Hopfield Networks, Adaptive Similarity, Variant Distribution, Correct Retrieval  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/adaptive_hopfield_network_rethinking_similarities_in_associative_memory/](https://en.papernotes.org/ICLR2026/learning_theory/adaptive_hopfield_network_rethinking_similarities_in_associative_memory/)  
 
 ## TL;DR
 This paper redefines associative memory retrieval from "being sufficiently close to a stored pattern" to "finding the source memory most likely to have generated the current query." By constructing an adaptive Hopfield network (A-Hop) with a learnable similarity footprint, it significantly outperforms fixed-similarity Hopfield variants on tasks involving mixed noise, occlusion, bias, and multi-class classification.

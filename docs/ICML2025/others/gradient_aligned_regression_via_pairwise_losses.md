@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: be7567c5efba9ec0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/gradient_aligned_regression_via_pairwise_losses/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/gradient_aligned_regression_via_pairwise_losses/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gradient Aligned Regression via Pairwise Losses
 
 **Conference**: ICML2025  
 **arXiv**: [2402.06104](https://arxiv.org/abs/2402.06104)  
 **Code**: [GitHub](https://github.com/DixianZhu/GAR)  
 **Area**: Regression / Robustness  
-**Keywords**: Regression Loss Functions, Pairwise Losses, Gradient Alignment, Distributionally Robust Optimization, Pearson Correlation Coefficient
+**Keywords**: Regression Loss Functions, Pairwise Losses, Gradient Alignment, Distributionally Robust Optimization, Pearson Correlation Coefficient  
+**Web**: [https://en.papernotes.org/ICML2025/others/gradient_aligned_regression_via_pairwise_losses/](https://en.papernotes.org/ICML2025/others/gradient_aligned_regression_via_pairwise_losses/)  
 
 ## TL;DR
 

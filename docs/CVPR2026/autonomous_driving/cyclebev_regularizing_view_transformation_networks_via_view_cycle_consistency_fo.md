@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eaf79c789d2741f4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/cyclebev_regularizing_view_transformation_networks_via_view_cycle_consistency_fo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/cyclebev_regularizing_view_transformation_networks_via_view_cycle_consistency_fo/) for clean math rendering, diagrams, and cross-venue search.
+
 # CycleBEV: Regularizing View Transformation Networks via View Cycle Consistency for Bird's-Eye-View Semantic Segmentation
 
 **Conference**: CVPR2026  
 **arXiv**: [2602.23575](https://arxiv.org/abs/2602.23575)  
 **Code**: [JeongbinHong/CycleBEV](https://github.com/JeongbinHong/CycleBEV)  
 **Area**: Autonomous Driving  
-**Keywords**: BEV Semantic Segmentation, View Transformation, Cycle Consistency, Inverse View Transformation, Regularization
+**Keywords**: BEV Semantic Segmentation, View Transformation, Cycle Consistency, Inverse View Transformation, Regularization  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/cyclebev_regularizing_view_transformation_networks_via_view_cycle_consistency_fo/](https://en.papernotes.org/CVPR2026/autonomous_driving/cyclebev_regularizing_view_transformation_networks_via_view_cycle_consistency_fo/)  
 
 ## TL;DR
 

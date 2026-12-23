@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1250c27e269c9ff8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/scaling_group_inference_for_diverse_and_high-quality_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/scaling_group_inference_for_diverse_and_high-quality_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Group Inference for Diverse and High-Quality Generation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IyTNxjTuWT](https://openreview.net/forum?id=IyTNxjTuWT)  
 **Code**: None (Anonymous code included in supplementary materials)  
 **Area**: Diffusion Models / Image Generation / Inference-time Scaling  
-**Keywords**: Group Inference, Diversity, Quadratic Integer Programming, Progressive Pruning, Inference-time Scaling
+**Keywords**: Group Inference, Diversity, Quadratic Integer Programming, Progressive Pruning, Inference-time Scaling  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/scaling_group_inference_for_diverse_and_high-quality_generation/](https://en.papernotes.org/ICLR2026/image_generation/scaling_group_inference_for_diverse_and_high-quality_generation/)  
 
 ## TL;DR
 Addressing the pain point where "users view a set of images (4-8) but i.i.d. sampling produces highly redundant results," this paper reformulates "generating a set of images for a prompt" as a **Quadratic Integer Programming (QIP) selection problem**. It selects a subset from a large candidate pool to simultaneously maximize individual quality (unary term) and intra-group diversity (binary term). By observing that "intermediate predictions serve as reliable previews of final images," the authors introduce **Progressive Pruning**, reducing complexity from $O(MT)$ to $O(M+KT)$. This approach consistently outperforms baselines like CFG, Interval Guidance, and Particle Guidance on the quality-diversity Pareto frontier.

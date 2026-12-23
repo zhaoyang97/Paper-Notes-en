@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9417dde8f963fd3b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/fair_dataset_distillation_via_cross-group_barycenter_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/fair_dataset_distillation_via_cross-group_barycenter_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fair Dataset Distillation via Cross-Group Barycenter Alignment
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.00185](https://arxiv.org/abs/2605.00185)  
 **Code**: No public link  
 **Area**: Safety  
-**Keywords**: Dataset Distillation, Group Fairness, Subgroup Barycenter Alignment, EOD, Representation Alignment
+**Keywords**: Dataset Distillation, Group Fairness, Subgroup Barycenter Alignment, EOD, Representation Alignment  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/fair_dataset_distillation_via_cross-group_barycenter_alignment/](https://en.papernotes.org/ICML2026/llm_safety/fair_dataset_distillation_via_cross-group_barycenter_alignment/)  
 
 ## TL;DR
 This paper reveals that Dataset Distillation (DD) amplifies biases present in the original data—a phenomenon rooted in the interaction between "subgroup size imbalance" and "subgroup representation separation." It proposes COBRA: using the (group-size independent) barycenter of each subgroup's representation as the distillation target, which simultaneously reduces EOD and improves accuracy across multiple DD frameworks.

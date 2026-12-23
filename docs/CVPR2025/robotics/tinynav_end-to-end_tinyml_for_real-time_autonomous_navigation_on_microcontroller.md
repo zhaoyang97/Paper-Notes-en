@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: f4393e9ad215a1ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/robotics/tinynav_end-to-end_tinyml_for_real-time_autonomous_navigation_on_microcontroller/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/robotics/tinynav_end-to-end_tinyml_for_real-time_autonomous_navigation_on_microcontroller/) for clean math rendering, diagrams, and cross-venue search.
+
 # TinyNav: End-to-End TinyML for Real-Time Autonomous Navigation on Microcontrollers
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.11071](https://arxiv.org/abs/2603.11071)  
 **Code**: [regularpooria/TinyNav](https://github.com/regularpooria/TinyNav)  
 **Area**: Robotics  
-**Keywords**: TinyML, Autonomous Navigation, Microcontroller, ESP32, End-to-End Learning, Model Quantization, Edge Inference
+**Keywords**: TinyML, Autonomous Navigation, Microcontroller, ESP32, End-to-End Learning, Model Quantization, Edge Inference  
+**Web**: [https://en.papernotes.org/CVPR2025/robotics/tinynav_end-to-end_tinyml_for_real-time_autonomous_navigation_on_microcontroller/](https://en.papernotes.org/CVPR2025/robotics/tinynav_end-to-end_tinyml_for_real-time_autonomous_navigation_on_microcontroller/)  
 
 ## TL;DR
 

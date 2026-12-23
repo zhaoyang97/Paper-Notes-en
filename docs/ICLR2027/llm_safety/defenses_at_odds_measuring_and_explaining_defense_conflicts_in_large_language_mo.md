@@ -14,13 +14,17 @@ content_hash: bc5948a21b8fb1cf
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_safety/defenses_at_odds_measuring_and_explaining_defense_conflicts_in_large_language_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_safety/defenses_at_odds_measuring_and_explaining_defense_conflicts_in_large_language_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Defenses at Odds: Measuring and Explaining Defense Conflicts in Large Language Models
 
 **Conference**: ICLR 2027  
 **arXiv**: [2605.14514](https://arxiv.org/abs/2605.14514)  
 **OpenReview**: [https://openreview.net/forum?id=S3yiqSxOXG](https://openreview.net/forum?id=S3yiqSxOXG)  
 **Area**: LLM Safety  
-**Keywords**: defense conflicts, sequential defense deployment, representational directional compatibility, activation intervention, machine unlearning
+**Keywords**: defense conflicts, sequential defense deployment, representational directional compatibility, activation intervention, machine unlearning  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_safety/defenses_at_odds_measuring_and_explaining_defense_conflicts_in_large_language_mo/](https://en.papernotes.org/ICLR2027/llm_safety/defenses_at_odds_measuring_and_explaining_defense_conflicts_in_large_language_mo/)  
 
 ## TL;DR
 This paper introduces ConflictEval to evaluate 144 ordered cross-risk compositions of safety, privacy, and fairness defenses across six LLMs, shows via activation interventions that representational counteraction along risk-relevant directions is a key pathway to defense conflicts, and proposes Conflict-Triggered Directional Retention (CTDR) to eliminate earlier-defense regression while preserving at least 96.9% of subsequent-defense gains across six conflict cases.

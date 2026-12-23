@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a431093b6af27e95
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/deepgb-tb_a_risk-balanced_cross-attention_gradient-boosted_convolutional_network/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/deepgb-tb_a_risk-balanced_cross-attention_gradient-boosted_convolutional_network/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeepGB-TB: A Risk-Balanced Cross-Attention Gradient-Boosted Convolutional Network for Rapid, Interpretable Tuberculosis Screening
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2508.02741](https://arxiv.org/abs/2508.02741)  
 **Code**: None  
 **Area**: Medical Imaging
-**Keywords**: tuberculosis screening, cough audio, multimodal fusion, cross-attention, imbalanced loss
+**Keywords**: tuberculosis screening, cough audio, multimodal fusion, cross-attention, imbalanced loss  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/deepgb-tb_a_risk-balanced_cross-attention_gradient-boosted_convolutional_network/](https://en.papernotes.org/AAAI2026/medical_imaging/deepgb-tb_a_risk-balanced_cross-attention_gradient-boosted_convolutional_network/)  
 
 ## TL;DR
 This paper proposes DeepGB-TB, a multimodal TB screening system combining a lightweight 1D-CNN (for cough audio) and gradient-boosted decision trees (for demographic features). A bidirectional cross-attention module (CM-BCA) fuses heterogeneous data by mimicking clinical reasoning, while a tuberculosis risk-balanced loss (TRBL) minimizes missed diagnoses. The system achieves AUROC 0.903 on a 7-country dataset and supports offline real-time inference on mobile devices.

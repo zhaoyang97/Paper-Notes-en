@@ -15,13 +15,17 @@ tags:
 content_hash: 232433775d185b2b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_nlp/hyperstyler_low_resource_authorship_style_transfer_via_context_aware_style_navig/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_nlp/hyperstyler_low_resource_authorship_style_transfer_via_context_aware_style_navig/) for clean math rendering, diagrams, and cross-venue search.
+
 # HyperStyler: Low-resource Authorship Style Transfer via Context-aware Style Navigation and Hypernetworks
 
 **Conference**: EMNLP 2026  
 **Paper**: https://aclanthology.org/2026.emnlp-main.1045/  
 **Code**: [https://github.com/JK-SHIN-PG/HyperStyler](https://github.com/JK-SHIN-PG/HyperStyler)  
 **Area**: LLM (Other)  
-**Keywords**: Authorship Style Transfer, Low-resource Style Transfer, Hypernetworks, Style Navigation, Parameter Modulation
+**Keywords**: Authorship Style Transfer, Low-resource Style Transfer, Hypernetworks, Style Navigation, Parameter Modulation  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_nlp/hyperstyler_low_resource_authorship_style_transfer_via_context_aware_style_navig/](https://en.papernotes.org/EMNLP2026/llm_nlp/hyperstyler_low_resource_authorship_style_transfer_via_context_aware_style_navig/)  
 
 ## TL;DR
 Addressing the core pitfalls of reference mode averaging and hidden-state content-style entanglement in low-resource authorship style transfer, HyperStyler explicitly decouples the task into context-aware style navigation and hypernetwork parameter modulation, outperforming LLMs and strong baselines with only 2.4% additional parameters.

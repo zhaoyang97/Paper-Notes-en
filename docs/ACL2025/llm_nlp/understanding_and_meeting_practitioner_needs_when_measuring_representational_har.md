@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 5e32a77b4fd31da4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/understanding_and_meeting_practitioner_needs_when_measuring_representational_har/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/understanding_and_meeting_practitioner_needs_when_measuring_representational_har/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding and Meeting Practitioner Needs When Measuring Representational Harms Caused by LLM-Based Systems
 
 **Conference**: ACL2025  
 **arXiv**: [2506.04482](https://arxiv.org/abs/2506.04482)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: Representational harms, LLM evaluation, measurement tools, semi-structured interviews, practitioner needs, measurement theory
+**Keywords**: Representational harms, LLM evaluation, measurement tools, semi-structured interviews, practitioner needs, measurement theory  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/understanding_and_meeting_practitioner_needs_when_measuring_representational_har/](https://en.papernotes.org/ACL2025/llm_nlp/understanding_and_meeting_practitioner_needs_when_measuring_representational_har/)  
 
 ## TL;DR
 

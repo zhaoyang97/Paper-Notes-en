@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6849d1987d97d991
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/localization_slam/geodesic_flow_matching_for_denoising_high-dimensional_structured_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/localization_slam/geodesic_flow_matching_for_denoising_high-dimensional_structured_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Geodesic Flow Matching for Denoising High-Dimensional Structured Representations
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.00248](https://arxiv.org/abs/2606.00248)  
 **Code**: https://github.com/kremHabashy/CleanupSSP  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Geodesic Flow Matching, Spatial Semantic Pointer (SSP), Clifford Torus, Neuro-symbolic Cleanup, Spiking Neural SLAM
+**Keywords**: Geodesic Flow Matching, Spatial Semantic Pointer (SSP), Clifford Torus, Neuro-symbolic Cleanup, Spiking Neural SLAM  
+**Web**: [https://en.papernotes.org/ICML2026/localization_slam/geodesic_flow_matching_for_denoising_high-dimensional_structured_representations/](https://en.papernotes.org/ICML2026/localization_slam/geodesic_flow_matching_for_denoising_high-dimensional_structured_representations/)  
 
 ## TL;DR
 Focusing on high-dimensional structured representations like Spatial Semantic Pointers (SSPs) in Vector Symbolic Architectures—which are "embedded in a Clifford torus within a unit hypersphere"—the authors observe that Euclidean linear interpolation in standard Flow Matching passes through the sphere's interior, causing amplitude collapse and phase destruction. By using Log/Exp maps to constrain the flow to the sphere via **Geodesic Flow Matching (GFM)**, they reduce path error in spiking neural SLAM by 72% and enable a 1500-neuron path integrator to match the accuracy of a 2500-neuron baseline.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4633cf6161703428
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/himo_a_new_benchmark_for_full-body_human_interacting_with_multiple_objects/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/himo_a_new_benchmark_for_full-body_human_interacting_with_multiple_objects/) for clean math rendering, diagrams, and cross-venue search.
+
 # HIMO: A New Benchmark for Full-Body Human Interacting with Multiple Objects
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.12371](https://arxiv.org/abs/2407.12371)  
 **Code**: [Project Page](https://lvxintao.github.io/himo)  
 **Area**: Image Generation  
-**Keywords**: Human-Object Interaction, Multi-Object, Motion Generation, Diffusion Model, Temporal Segmentation
+**Keywords**: Human-Object Interaction, Multi-Object, Motion Generation, Diffusion Model, Temporal Segmentation  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/himo_a_new_benchmark_for_full-body_human_interacting_with_multiple_objects/](https://en.papernotes.org/ECCV2024/image_generation/himo_a_new_benchmark_for_full-body_human_interacting_with_multiple_objects/)  
 
 ## TL;DR
 

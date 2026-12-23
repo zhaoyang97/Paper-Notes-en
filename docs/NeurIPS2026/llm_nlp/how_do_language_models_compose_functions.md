@@ -13,13 +13,17 @@ tags:
   - "embedding space geometry"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_nlp/how_do_language_models_compose_functions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_nlp/how_do_language_models_compose_functions/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Do Language Models Compose Functions?
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2510.01685](https://arxiv.org/abs/2510.01685)  
 **Code**: [https://github.com/apoorvkh/composing-functions](https://github.com/apoorvkh/composing-functions)  
 **Area**: LLM & NLP  
-**Keywords**: compositional reasoning, compositionality gap, mechanistic interpretability, logit lens, embedding space geometry
+**Keywords**: compositional reasoning, compositionality gap, mechanistic interpretability, logit lens, embedding space geometry  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_nlp/how_do_language_models_compose_functions/](https://en.papernotes.org/NeurIPS2026/llm_nlp/how_do_language_models_compose_functions/)  
 
 ## TL;DR
 This paper investigates the latent mechanisms employed by feedforward large language models when solving two-hop factual and functional compositions $g(f(x))$, revealing a duality between multi-step compositional computation and direct idiomatic retrieval that is strongly governed by linear translation geometry across embedding spaces.

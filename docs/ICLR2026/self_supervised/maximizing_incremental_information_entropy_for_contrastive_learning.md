@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4152b6883ef8fab4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/maximizing_incremental_information_entropy_for_contrastive_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/maximizing_incremental_information_entropy_for_contrastive_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Maximizing Incremental Information Entropy for Contrastive Learning
 
 **Conference**: ICLR2026  
 **arXiv**: [2603.12594](https://arxiv.org/abs/2603.12594)  
 **Code**: Pending confirmation  
 **Area**: Self-supervised  
-**Keywords**: Contrastive Learning, Information Entropy, Incremental Entropy, Information Bottleneck, Learnable Transformation
+**Keywords**: Contrastive Learning, Information Entropy, Incremental Entropy, Information Bottleneck, Learnable Transformation  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/maximizing_incremental_information_entropy_for_contrastive_learning/](https://en.papernotes.org/ICLR2026/self_supervised/maximizing_incremental_information_entropy_for_contrastive_learning/)  
 
 ## TL;DR
 The IE-CL (Incremental-Entropy Contrastive Learning) framework is proposed to explicitly optimize the entropy gain between augmented views (rather than just maximizing mutual information). By treating the encoder as an information bottleneck and jointly optimizing learnable transformations (entropy generation) with encoder regularizers (entropy preservation), it consistently improves contrastive learning performance on CIFAR-10/100, STL-10, and ImageNet under small-batch settings. The core modules can be integrated into existing frameworks as plug-and-play components.

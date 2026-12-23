@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 640e30e37236c5b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/sgmatch_semantic-guided_non-rigid_shape_matching_with_flow_regularization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/sgmatch_semantic-guided_non-rigid_shape_matching_with_flow_regularization/) for clean math rendering, diagrams, and cross-venue search.
+
 # SGMatch: Semantic-Guided Non-Rigid Shape Matching with Flow Regularization
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12937](https://arxiv.org/abs/2603.12937)  
 **Code**: None  
 **Area**: Image Generation/3D Shape  
-**Keywords**: non-rigid shape matching, functional maps, semantic guidance, conditional flow matching, cross-attention
+**Keywords**: non-rigid shape matching, functional maps, semantic guidance, conditional flow matching, cross-attention  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/sgmatch_semantic-guided_non-rigid_shape_matching_with_flow_regularization/](https://en.papernotes.org/CVPR2025/image_generation/sgmatch_semantic-guided_non-rigid_shape_matching_with_flow_regularization/)  
 
 ## TL;DR
 

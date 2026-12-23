@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ab86347d319e7498
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/product_of_experts_for_visual_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/product_of_experts_for_visual_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Product of Experts for Visual Generation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dTYbqgvZmc](https://openreview.net/forum?id=dTYbqgvZmc)  
 **Code**: [Project Page](https://product-of-experts.github.io/)  
 **Area**: Diffusion Models / Controllable Visual Generation / Inference-time Model Composition  
-**Keywords**: Product of Experts, Annealed MCMC, Sequential Monte Carlo, Heterogeneous Model Composition, Controllable Generation
+**Keywords**: Product of Experts, Annealed MCMC, Sequential Monte Carlo, Heterogeneous Model Composition, Controllable Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/product_of_experts_for_visual_generation/](https://en.papernotes.org/ICLR2026/image_generation/product_of_experts_for_visual_generation/)  
 
 ## TL;DR
 This paper unifies controllable image/video generation as a "sampling problem from a product distribution of multiple heterogeneous expert models"—treating generative models as priors, discriminative models (VLMs) as soft constraints, and physics simulators as hard constraints. By utilizing "Annealed MCMC + SMC Resampling" during inference without retraining, the approach achieves superior controllability and fidelity compared to single large-scale models.

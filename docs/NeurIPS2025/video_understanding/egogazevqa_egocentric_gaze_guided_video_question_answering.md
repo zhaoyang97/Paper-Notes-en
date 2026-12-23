@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 79129bb7d0153e7c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_understanding/egogazevqa_egocentric_gaze_guided_video_question_answering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_understanding/egogazevqa_egocentric_gaze_guided_video_question_answering/) for clean math rendering, diagrams, and cross-venue search.
+
 # EgoGazeVQA: Egocentric Gaze-Guided Video Question Answering Benchmark
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2509.07447](https://arxiv.org/abs/2509.07447)  
 **Code**: [https://taiyi98.github.io/projects/EgoGazeVQA](https://taiyi98.github.io/projects/EgoGazeVQA)  
 **Area**: Video Understanding  
-**Keywords**: Egocentric Video, Gaze Guidance, Video Question Answering, User Intent Understanding, Multimodal Large Language Models
+**Keywords**: Egocentric Video, Gaze Guidance, Video Question Answering, User Intent Understanding, Multimodal Large Language Models  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_understanding/egogazevqa_egocentric_gaze_guided_video_question_answering/](https://en.papernotes.org/NeurIPS2025/video_understanding/egogazevqa_egocentric_gaze_guided_video_question_answering/)  
 
 ## TL;DR
 This paper introduces EgoGazeVQA, the first egocentric video question answering benchmark that incorporates user eye-gaze data. Through gaze-guided prompting strategies (textual, visual, and salience map), the benchmark demonstrates substantial improvements in MLLMs' ability to understand user intent. The Gaze Salience Map strategy raises MiniCPM-o's accuracy from 35.9% to 53.7%.

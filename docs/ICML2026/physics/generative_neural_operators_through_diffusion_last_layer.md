@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: cbed3aa7123c615c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/physics/generative_neural_operators_through_diffusion_last_layer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/physics/generative_neural_operators_through_diffusion_last_layer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generative Neural Operators Through Diffusion Last Layer
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: cbed3aa7123c615c
 **Code**: https://github.com/sungwpark/dll-no  
 **Area**: Scientific Computing / Neural Operator / Diffusion Models / Uncertainty Quantification  
 **Keywords**: Neural Operator, Diffusion Model, Karhunen–Loève, Flow Matching, Probabilistic Surrogate  
+**Web**: [https://en.papernotes.org/ICML2026/physics/generative_neural_operators_through_diffusion_last_layer/](https://en.papernotes.org/ICML2026/physics/generative_neural_operators_through_diffusion_last_layer/)  
 
 ## TL;DR
 A "Diffusion Last Layer" (DLL) is appended to any neural operator backbone (FNO/DeepONet). An input-dependent basis $\Phi_a$ is used to compress the target field into an $r$-dimensional coefficient vector, followed by a small MLP velocity field that performs conditional flow matching in the coefficient space. This upgrades deterministic operators into generative ones capable of sampling stochastic solutions and providing roll-out uncertainty.

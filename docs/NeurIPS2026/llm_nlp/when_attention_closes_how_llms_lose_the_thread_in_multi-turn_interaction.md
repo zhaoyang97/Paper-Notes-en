@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: 9a8b7c6d5e4f3a2b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_nlp/when_attention_closes_how_llms_lose_the_thread_in_multi-turn_interaction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_nlp/when_attention_closes_how_llms_lose_the_thread_in_multi-turn_interaction/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Attention Closes: How LLMs Lose the Thread in Multi-Turn Interaction
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.12922](https://arxiv.org/abs/2605.12922)  
 **OpenReview**: [https://openreview.net/forum?id=apVR4ALp2m](https://openreview.net/forum?id=apVR4ALp2m)  
 **Area**: LLM (Other)  
-**Keywords**: multi-turn interaction, attention decay, Goal Accessibility Ratio (GAR), residual stream probing, sliding-window ablation
+**Keywords**: multi-turn interaction, attention decay, Goal Accessibility Ratio (GAR), residual stream probing, sliding-window ablation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_nlp/when_attention_closes_how_llms_lose_the_thread_in_multi-turn_interaction/](https://en.papernotes.org/NeurIPS2026/llm_nlp/when_attention_closes_how_llms_lose_the_thread_in_multi-turn_interaction/)  
 
 ## TL;DR
 Reveals a channel-transition account where LLMs lose multi-turn instruction following because attention to goal tokens decays and closes, forcing models to rely on residual stream representations and resulting in architecture-dependent, complexity-graded failure modes.

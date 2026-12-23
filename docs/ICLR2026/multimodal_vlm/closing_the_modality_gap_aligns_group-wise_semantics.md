@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ca35dcd2801dede3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/closing_the_modality_gap_aligns_group-wise_semantics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/closing_the_modality_gap_aligns_group-wise_semantics/) for clean math rendering, diagrams, and cross-venue search.
+
 # Closing the Modality Gap Aligns Group-Wise Semantics
 
 **Conference**: ICLR2026  
 **arXiv**: [2601.18525](https://arxiv.org/abs/2601.18525)  
 **Code**: [https://github.com/ispamm/ModGap](https://github.com/ispamm/ModGap)  
 **Area**: Multimodal VLM  
-**Keywords**: modality gap, contrastive learning, CLIP, clustering, multimodal alignment
+**Keywords**: modality gap, contrastive learning, CLIP, clustering, multimodal alignment  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/closing_the_modality_gap_aligns_group-wise_semantics/](https://en.papernotes.org/ICLR2026/multimodal_vlm/closing_the_modality_gap_aligns_group-wise_semantics/)  
 
 ## TL;DR
 Demonstrates that the modality gap in CLIP is irrelevant for instance-level tasks (retrieval) but severely harms group-level tasks (clustering). Proposes a new objective function consisting of Align True Pairs loss + Centroid Uniformity loss, reducing the gap nearly to zero in bi-modal and tri-modal settings, significantly improving clustering V-Measure (+10-17 points) while maintaining retrieval performance.

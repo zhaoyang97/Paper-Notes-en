@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a1e488b46621cd2e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/interpretability/shortcut_neuron_eval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/interpretability/shortcut_neuron_eval/) for clean math rendering, diagrams, and cross-venue search.
+
 # Establishing Trustworthy LLM Evaluation via Shortcut Neuron Analysis
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: a1e488b46621cd2e
 **Code**: [https://github.com/GaryStack/Trustworthy-Evaluation](https://github.com/GaryStack/Trustworthy-Evaluation)  
 **Area**: Interpretability  
 **Keywords**: Data Contamination, Shortcut Neuron, Activation Patching, Trustworthy Evaluation, Benchmark Fairness  
+**Web**: [https://en.papernotes.org/ACL2025/interpretability/shortcut_neuron_eval/](https://en.papernotes.org/ACL2025/interpretability/shortcut_neuron_eval/)  
 
 ## TL;DR
 

@@ -17,6 +17,9 @@ tags:
 - Hypothesis Hivemind
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/agentic_ai_scientists_are_not_built_for_autonomous_scientific_discovery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/agentic_ai_scientists_are_not_built_for_autonomous_scientific_discovery/) for clean math rendering, diagrams, and cross-venue search.
+
 # Agentic AI Scientists Are Not Built for Autonomous Scientific Discovery
 
 **Conference**: NeurIPS 2026  
@@ -24,7 +27,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=gwehHE2dU8](https://openreview.net/forum?id=gwehHE2dU8)  
 **Code**: [https://github.com/souspilot/hypothesis_hivemind](https://github.com/souspilot/hypothesis_hivemind)  
 **Area**: LLM Agent  
-**Keywords**: AI Scientists, Autonomous Discovery, McNamara Fallacy, Diversity Compression, Hypothesis Hivemind
+**Keywords**: AI Scientists, Autonomous Discovery, McNamara Fallacy, Diversity Compression, Hypothesis Hivemind  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/agentic_ai_scientists_are_not_built_for_autonomous_scientific_discovery/](https://en.papernotes.org/NeurIPS2026/llm_agent/agentic_ai_scientists_are_not_built_for_autonomous_scientific_discovery/)  
 
 ## TL;DR
 Addressing excessive claims of fully autonomous "AI scientists", this position and empirical paper identifies four fundamental structural barriers—the McNamara fallacy in problem selection, training corpus omissions of tacit and failure knowledge, diversity compression from preference optimization, and invalid single-turn benchmarks—and outlines concrete design remedies including physics-grounded simulators, persistent mutable epistemic states, and mandatory machine preregistration.

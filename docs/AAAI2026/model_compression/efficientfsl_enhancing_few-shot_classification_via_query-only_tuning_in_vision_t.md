@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dfd8c435b3f1ac4b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/efficientfsl_enhancing_few-shot_classification_via_query-only_tuning_in_vision_t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/efficientfsl_enhancing_few-shot_classification_via_query-only_tuning_in_vision_t/) for clean math rendering, diagrams, and cross-venue search.
+
 # EfficientFSL: Enhancing Few-Shot Classification via Query-Only Tuning in Vision Transformers
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.08499](https://arxiv.org/abs/2601.08499)  
 **Code**: N/A  
 **Area**: Model Compression
-**Keywords**: Few-Shot Learning, Parameter-Efficient Fine-Tuning, Vision Transformer, Query-Only Tuning, Prototypical Networks
+**Keywords**: Few-Shot Learning, Parameter-Efficient Fine-Tuning, Vision Transformer, Query-Only Tuning, Prototypical Networks  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/efficientfsl_enhancing_few-shot_classification_via_query-only_tuning_in_vision_t/](https://en.papernotes.org/AAAI2026/model_compression/efficientfsl_enhancing_few-shot_classification_via_query-only_tuning_in_vision_t/)  
 
 ## TL;DR
 This paper proposes EfficientFSL, a query-only parameter-efficient fine-tuning framework for ViT-based few-shot classification. Through three components — the Forward Block (decoupled active/frozen sub-blocks), the Combine Block (adaptive multi-layer feature fusion), and the SQ Attention Block (support-query distribution alignment) — EfficientFSL achieves state-of-the-art performance on 4 in-domain and 6 cross-domain benchmarks using only 1.25M–2.48M trainable parameters.

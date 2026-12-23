@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 891f2252befe2d9a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/tessera_temporal_embeddings_of_surface_spectra_for_earth_representation_and_anal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/tessera_temporal_embeddings_of_surface_spectra_for_earth_representation_and_anal/) for clean math rendering, diagrams, and cross-venue search.
+
 # TESSERA: Temporal Embeddings of Surface Spectra for Earth Representation and Analysis
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 891f2252befe2d9a
 **Code**: https://github.com/ucam-eo/tessera  
 **Area**: Remote Sensing / Earth Observation Foundation Models  
 **Keywords**: Earth Observation, Pixel-level Foundation Models, Temporal Sampling Invariance, Barlow Twins, Embeddings-as-Data  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/tessera_temporal_embeddings_of_surface_spectra_for_earth_representation_and_anal/](https://en.papernotes.org/CVPR2026/remote_sensing/tessera_temporal_embeddings_of_surface_spectra_for_earth_representation_and_anal/)  
 
 ## TL;DR
 TESSERA encodes multi-year Sentinel-1/2 time series of each 10m surface pixel into a 128-dimensional int8 embedding vector. By leveraging a self-supervised objective invariant to random temporal sampling, it learns robust phenological representations. Released as a global "embeddings-as-data" product, downstream tasks only need a lightweight MLP/UNet head to achieve SOTA performance on classification, segmentation, and regression tasks, showing significant advantages under extremely low annotation regimes.

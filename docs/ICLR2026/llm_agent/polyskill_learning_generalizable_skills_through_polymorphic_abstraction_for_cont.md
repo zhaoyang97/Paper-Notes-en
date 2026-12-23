@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 27290da7fa1149fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/polyskill_learning_generalizable_skills_through_polymorphic_abstraction_for_cont/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/polyskill_learning_generalizable_skills_through_polymorphic_abstraction_for_cont/) for clean math rendering, diagrams, and cross-venue search.
+
 # PolySkill: Learning Generalizable Skills through Polymorphic Abstraction for Continual Agents
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KdEsujyiSV](https://openreview.net/forum?id=KdEsujyiSV)  
 **Code**: https://github.com/simonucl/PolySkill  
 **Area**: Agent  
-**Keywords**: Web Agents, Skill Induction, Continual Learning, Polymorphic Abstraction, Cross-site Generalization
+**Keywords**: Web Agents, Skill Induction, Continual Learning, Polymorphic Abstraction, Cross-site Generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/polyskill_learning_generalizable_skills_through_polymorphic_abstraction_for_cont/](https://en.papernotes.org/ICLR2026/llm_agent/polyskill_learning_generalizable_skills_through_polymorphic_abstraction_for_cont/)  
 
 ## TL;DR
 PolySkill introduces the concept of "polymorphism" from software engineering into Web agent skill learning: using an abstract domain class to define "what to do" (e.g., `search_product`), while site-specific subclasses implement "how to do it." This approach enables cross-site skill reuse—improving skill reusability by 1.7x on known sites, increasing success rates by up to 13.9% on unseen sites, and reducing steps by over 20%, while successfully mitigating catastrophic forgetting in continual learning.

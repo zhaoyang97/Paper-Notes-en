@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1b69285d90e34d3a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/holocine_holistic_generation_of_cinematic_multi-shot_long_video_narratives/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/holocine_holistic_generation_of_cinematic_multi-shot_long_video_narratives/) for clean math rendering, diagrams, and cross-venue search.
+
 # HoloCine: Holistic Generation of Cinematic Multi-Shot Long Video Narratives
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Meng_HoloCine_Holistic_Generation_of_Cinematic_Multi-Shot_Long_Video_Narratives_CVPR_2026_paper.html)  
 **Code**: Project Page holo-cine.github.io  
 **Area**: Video Generation / Multi-Shot Long Video Narrative  
-**Keywords**: Multi-shot video generation, holistic generation, window cross-attention, sparse inter-shot self-attention, minute-level long video
+**Keywords**: Multi-shot video generation, holistic generation, window cross-attention, sparse inter-shot self-attention, minute-level long video  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/holocine_holistic_generation_of_cinematic_multi-shot_long_video_narratives/](https://en.papernotes.org/CVPR2026/video_generation/holocine_holistic_generation_of_cinematic_multi-shot_long_video_narratives/)  
 
 ## TL;DR
 Based on DiT video diffusion models like Wan2.2, HoloCine employs "Window Cross-Attention" to align each shot with its storyboard text and "Sparse Inter-Shot Self-Attention" to reduce the quadratic complexity of full-sequence self-attention to near-linear. This enables the **holistic, one-pass generation** of minute-long, character-consistent cinematic narratives with precise transition control.

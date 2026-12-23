@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d8ed8117ddec7a3a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/differences_that_matter_auditing_models_for_capability_gap_discovery_and_rectifi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/differences_that_matter_auditing_models_for_capability_gap_discovery_and_rectifi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Differences That Matter: Auditing Models for Capability Gap Discovery and Rectification
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: d8ed8117ddec7a3a
 **Code**: Project Page https://auditdm.github.io/ (Code not yet open-sourced)  
 **Area**: Model Auditing / Multimodal VLM Evaluation  
 **Keywords**: Model Auditing, Capability Gap Discovery, Cross-model Disagreement, GRPO, Unlabeled Data Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/differences_that_matter_auditing_models_for_capability_gap_discovery_and_rectifi/](https://en.papernotes.org/CVPR2026/multimodal_vlm/differences_that_matter_auditing_models_for_capability_gap_discovery_and_rectifi/)  
 
 ## TL;DR
 AuditDM fine-tunes an MLLM as an "auditor" to actively generate image-text pairs that induce failures in the target model while maintaining consensus among a set of reference models. This systematically uncovers the target model's capability blind spots and converts them into unlabeled training data for feedback—resulting in PaliGemma2-3B outperforming its official 28B version across multiple benchmarks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ac86e6ade08d0d13
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/causal_inference/adventurer_optimizing_vision_mamba_architecture_designs_for_efficiency/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/causal_inference/adventurer_optimizing_vision_mamba_architecture_designs_for_efficiency/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adventurer: Optimizing Vision Mamba Architecture Designs for Efficiency
 
 **Conference**: CVPR 2025  
 **arXiv**: [2410.07599](https://arxiv.org/abs/2410.07599)  
 **Code**: [https://github.com/wangf3014/Adventurer](https://github.com/wangf3014/Adventurer)  
 **Area**: Model Architecture / Vision Backbone Networks  
-**Keywords**: Vision Mamba, Causal Image Modeling, Linear Complexity, State Space Models, Efficient Vision Architectures
+**Keywords**: Vision Mamba, Causal Image Modeling, Linear Complexity, State Space Models, Efficient Vision Architectures  
+**Web**: [https://en.papernotes.org/CVPR2025/causal_inference/adventurer_optimizing_vision_mamba_architecture_designs_for_efficiency/](https://en.papernotes.org/CVPR2025/causal_inference/adventurer_optimizing_vision_mamba_architecture_designs_for_efficiency/)  
 
 ## TL;DR
 The Adventurer series of vision models is proposed, which adapts image inputs to a unidirectional causal scanning framework through two simple designs: "Heading Average token" and "Inter-layer Flipping". This allows the Mamba architecture to achieve 4-6x the training speed of existing Vision Mamba models on vision tasks, while maintaining comparable or even superior accuracy to ViT.

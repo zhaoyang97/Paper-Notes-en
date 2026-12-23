@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: b9fd0dfb238f67a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/repose_3d_human_pose_estimation_via_spatio-temporal_depth_relational_consistency/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/repose_3d_human_pose_estimation_via_spatio-temporal_depth_relational_consistency/) for clean math rendering, diagrams, and cross-venue search.
+
 # RePOSE: 3D Human Pose Estimation via Spatio-Temporal Depth Relational Consistency
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: Human Understanding / 3D Vision  
-**Keywords**: 3D Human Pose Estimation, Occlusion Handling, Relative Depth Consistency, Spatio-Temporal Relations, Video Pose Estimation
+**Keywords**: 3D Human Pose Estimation, Occlusion Handling, Relative Depth Consistency, Spatio-Temporal Relations, Video Pose Estimation  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/repose_3d_human_pose_estimation_via_spatio-temporal_depth_relational_consistency/](https://en.papernotes.org/ECCV2024/human_understanding/repose_3d_human_pose_estimation_via_spatio-temporal_depth_relational_consistency/)  
 
 ## TL;DR
 

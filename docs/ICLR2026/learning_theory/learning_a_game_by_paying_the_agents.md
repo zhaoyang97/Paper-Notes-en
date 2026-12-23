@@ -19,6 +19,9 @@ date: 2026-05-08
 content_hash: 719e02ab9a833473
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/learning_a_game_by_paying_the_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/learning_a_game_by_paying_the_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning a Game by Paying the Agents
 
 **Conference**: ICLR 2026  
@@ -26,6 +29,7 @@ content_hash: 719e02ab9a833473
 **Code**: TBD (Theoretical paper, no code)  
 **Area**: Learning Theory / Algorithmic Game Theory  
 **Keywords**: Inverse Game Theory, Utility Learning, No-Regret Learning, Payment Mechanism, Signal Design, Steering No-Regret Learners, Zero-Sum Games, Correlated Equilibrium  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/learning_a_game_by_paying_the_agents/](https://en.papernotes.org/ICLR2026/learning_theory/learning_a_game_by_paying_the_agents/)  
 
 ## TL;DR
 By observing only the behavior of no-regret learning agents in repeated games and actively intervening through "payments + signaling," a principal can learn all agents' utility functions (up to strategic equivalence) to any precision $\varepsilon$ within polynomial rounds. This enables the first implementation of "steering arbitrary no-regret learners to optimal equilibria" without prior knowledge of agent utilities.

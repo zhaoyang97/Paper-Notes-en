@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: 0b8e7b8c45866ee3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/debiased_front-door_learners_for_heterogeneous_effects/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/debiased_front-door_learners_for_heterogeneous_effects/) for clean math rendering, diagrams, and cross-venue search.
+
 # Debiased Front-Door Learners for Heterogeneous Effects
 
 **Conference**: ICLR 2026  
 **Code**: [https://github.com/yonghanjung/FD-CATE](https://github.com/yonghanjung/FD-CATE)  
 **Area**: Causal Inference / Heterogeneous Treatment Effects  
 **Keywords**: Front-door adjustment, Heterogeneous treatment effects, Debiased learning, quasi-oracle rates, DR-Learner, R-Learner  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/debiased_front-door_learners_for_heterogeneous_effects/](https://en.papernotes.org/ICLR2026/causal_inference/debiased_front-door_learners_for_heterogeneous_effects/)  
 
 ## TL;DR
 This paper transplants the mature DR-Learner and R-Learner from back-door settings to **front-door identification** scenarios. It proposes two debiased estimators, FD-DR-Learner and FD-R-Learner, ensuring that the conditional front-door effect $\tau(C)$ achieves quasi-oracle rates even when nuisance functions converge at a slow rate of $n^{-1/4}$.

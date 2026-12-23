@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: dbc524eaafe5c29d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/model_compression/rethinking_on-policy_self-distillation_for_thinking_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/model_compression/rethinking_on-policy_self-distillation_for_thinking_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking On-Policy Self-Distillation for Thinking Models
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2607.05184](https://arxiv.org/abs/2607.05184)  
 **OpenReview**: [https://openreview.net/forum?id=TQYJEnjfUC](https://openreview.net/forum?id=TQYJEnjfUC)  
 **Area**: Model Compression  
-**Keywords**: on-policy self-distillation, thinking models, privileged context, fork suppression, test-time search
+**Keywords**: on-policy self-distillation, thinking models, privileged context, fork suppression, test-time search  
+**Web**: [https://en.papernotes.org/NeurIPS2026/model_compression/rethinking_on-policy_self-distillation_for_thinking_models/](https://en.papernotes.org/NeurIPS2026/model_compression/rethinking_on-policy_self-distillation_for_thinking_models/)  
 
 ## TL;DR
 Reveals that privileged-context on-policy self-distillation (OPSD) severely undermines long reasoning trajectories in thinking models, driven by a mechanistic failure mode where privileged teachers penalize exploratory forking positions and eliminate the model's test-time search and backtracking capabilities.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b4e035c248d7c097
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/omni-fake_benchmarking_unified_multimodal_social_media_deepfake_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/omni-fake_benchmarking_unified_multimodal_social_media_deepfake_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Omni-Fake: Benchmarking Unified Multimodal Social Media Deepfake Detection
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.01638](https://arxiv.org/abs/2605.01638)  
 **Code**: [Project Page](https://tianxiao1201.github.io/omni-fake-project-page/)  
 **Area**: Safety  
-**Keywords**: deepfake detection, multimodal benchmark, OOD generalization, detect-locate-explain, reinforcement learning
+**Keywords**: deepfake detection, multimodal benchmark, OOD generalization, detect-locate-explain, reinforcement learning  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/omni-fake_benchmarking_unified_multimodal_social_media_deepfake_detection/](https://en.papernotes.org/CVPR2026/llm_safety/omni-fake_benchmarking_unified_multimodal_social_media_deepfake_detection/)  
 
 ## TL;DR
 This paper constructs Omni-Fake, the first social media deepfake benchmark covering four modalities (Image, Audio, Video, Audio-Visual Talking Head) with over 1 million training samples and 200,000+ strictly disjoint OOD samples, unified under "Detect-Locate-Explain" annotations. It also presents Omni-Fake-R1, a unified detector based on Qwen2.5-Omni-7B trained with "Curricular SFT + GSPO Reinforcement Learning," which outperforms single-modality SOTAs in detection, localization, explanation, and cross-generator generalization across all four modalities.

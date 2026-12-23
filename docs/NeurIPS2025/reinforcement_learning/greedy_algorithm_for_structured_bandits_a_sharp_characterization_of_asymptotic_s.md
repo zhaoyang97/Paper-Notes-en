@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d7ebe1da155ae295
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/greedy_algorithm_for_structured_bandits_a_sharp_characterization_of_asymptotic_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/greedy_algorithm_for_structured_bandits_a_sharp_characterization_of_asymptotic_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # Greedy Algorithm for Structured Bandits: A Sharp Characterization of Asymptotic Success / Failure
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.04010](https://arxiv.org/abs/2503.04010)  
 **Code**: None  
 **Area**: Reinforcement Learning
-**Keywords**: structured bandits, greedy algorithm, regret, self-identifiability, contextual bandits
+**Keywords**: structured bandits, greedy algorithm, regret, self-identifiability, contextual bandits  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/greedy_algorithm_for_structured_bandits_a_sharp_characterization_of_asymptotic_s/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/greedy_algorithm_for_structured_bandits_a_sharp_characterization_of_asymptotic_s/)  
 
 ## TL;DR
 This paper provides a complete theoretical characterization of the greedy algorithm in structured bandit problems, proposing *self-identifiability* as a necessary and sufficient condition for the greedy algorithm to achieve sublinear regret, and extends the results to contextual bandits and the general interactive decision-making framework DMSO.

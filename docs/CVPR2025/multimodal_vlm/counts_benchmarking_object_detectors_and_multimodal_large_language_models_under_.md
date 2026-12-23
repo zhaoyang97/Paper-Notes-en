@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c2b05f11aa2def05
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/counts_benchmarking_object_detectors_and_multimodal_large_language_models_under_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/counts_benchmarking_object_detectors_and_multimodal_large_language_models_under_/) for clean math rendering, diagrams, and cross-venue search.
+
 # COUNTS: Benchmarking Object Detectors and Multimodal Large Language Models under Distribution Shifts
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.10158](https://arxiv.org/abs/2504.10158)  
 **Code**: [GitHub](https://github.com/jiansheng-li/COUNTS_benchmark)  
 **Area**: Multimodal VLM  
-**Keywords**: Distribution shift, object detection robustness, visual grounding, OOD generalization, multimodal benchmark
+**Keywords**: Distribution shift, object detection robustness, visual grounding, OOD generalization, multimodal benchmark  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/counts_benchmarking_object_detectors_and_multimodal_large_language_models_under_/](https://en.papernotes.org/CVPR2025/multimodal_vlm/counts_benchmarking_object_detectors_and_multimodal_large_language_models_under_/)  
 
 ## TL;DR
 This paper constructs COUNTS, a large-scale OOD dataset featuring 14 natural distribution shifts, over 222K samples, and more than 1.19 million bounding box annotations. It introduces two benchmarks, O(OD)² and OODG, to systematically evaluate the generalization capability of object detectors and multimodal large language models under distribution shifts, revealing that even GPT-4o only achieves a grounding accuracy of 56.7%.

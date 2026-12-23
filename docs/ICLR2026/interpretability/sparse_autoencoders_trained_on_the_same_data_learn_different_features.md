@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 8c722f88b1fe2347
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/sparse_autoencoders_trained_on_the_same_data_learn_different_features/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/sparse_autoencoders_trained_on_the_same_data_learn_different_features/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sparse Autoencoders Trained on the Same Data Learn Different Features
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=EjInprGpk9](https://openreview.net/forum?id=EjInprGpk9)  
 **Code**: Yes (The paper provides Hungarian alignment and analysis scripts in Code Availability, along with all SAE checkpoints)  
 **Area**: Interpretability / Sparse Autoencoders / Mechanistic Interpretability  
-**Keywords**: Sparse Autoencoders, Random Seeds, Feature Stability, Hungarian Matching, Interpretability
+**Keywords**: Sparse Autoencoders, Random Seeds, Feature Stability, Hungarian Matching, Interpretability  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/sparse_autoencoders_trained_on_the_same_data_learn_different_features/](https://en.papernotes.org/ICLR2026/interpretability/sparse_autoencoders_trained_on_the_same_data_learn_different_features/)  
 
 ## TL;DR
 This is an analytical paper: the authors use the Hungarian algorithm to align multiple Sparse Autoencoders (SAEs) that differ only in their initialization random seeds while seeing identical data. They find that learned features only partially overlap (only 30% on Llama 3 8B). Furthermore, larger models/SAEs exhibit lower overlap, and TopK is more unstable than ReLU. This demonstrates that SAEs identify a "practical decomposition of the activation space" rather than a "unique and objective feature list" actually used by the model.

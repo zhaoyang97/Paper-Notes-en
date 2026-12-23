@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7bb7d1614b11e0ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/astra_adaptive_semantic_tree_reasoning_architecture_for_complex_table_question_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/astra_adaptive_semantic_tree_reasoning_architecture_for_complex_table_question_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # ASTRA: Adaptive Semantic Tree Reasoning Architecture for Complex Table Question Answering
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: 7bb7d1614b11e0ea
 **Code**: https://github.com/zjukg/ASTRA  
 **Area**: Reasoning  
 **Keywords**: Complex Table Question Answering, Semantic Tree, Table Serialization, Symbolic Reasoning, Structured Retrieval  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/astra_adaptive_semantic_tree_reasoning_architecture_for_complex_table_question_a/](https://en.papernotes.org/ACL2026/llm_reasoning/astra_adaptive_semantic_tree_reasoning_architecture_for_complex_table_question_a/)  
 
 ## TL;DR
 ASTRA adaptively reconstructs complex tables into semantic trees and employs a dual-mode reasoning approach consisting of text tree navigation and symbolic code execution. It achieves accuracies of 91.6%, 81.9%, and 90.1% on AIT-QA, SSTQA, and HiTab, respectively, outperforming strong LLMs and existing table structuralization methods.

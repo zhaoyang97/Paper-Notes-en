@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 806f3b912aa54d0d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/enhancing_perceptual_quality_in_video_super-resolution_through_temporally-consis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/enhancing_perceptual_quality_in_video_super-resolution_through_temporally-consis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Perceptual Quality in Video Super-Resolution through Temporally-Consistent Detail Synthesis using Diffusion Models
 
 **Conference**: ECCV 2024  
 **arXiv**: [2311.15908](https://arxiv.org/abs/2311.15908)  
 **Code**: [GitHub](https://github.com/claudiom4sir/StableVSR)  
 **Area**: Image Generation  
-**Keywords**: Video Super-Resolution, Diffusion Models, Temporal Consistency, Perceptual Quality, Texture Guidance
+**Keywords**: Video Super-Resolution, Diffusion Models, Temporal Consistency, Perceptual Quality, Texture Guidance  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/enhancing_perceptual_quality_in_video_super-resolution_through_temporally-consis/](https://en.papernotes.org/ECCV2024/image_generation/enhancing_perceptual_quality_in_video_super-resolution_through_temporally-consis/)  
 
 ## TL;DR
 

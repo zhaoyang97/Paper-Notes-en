@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ebba1e549b239226
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/pmdformer_patch-mean_decoupling_information_transformer_for_long-term_forecastin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/pmdformer_patch-mean_decoupling_information_transformer_for_long-term_forecastin/) for clean math rendering, diagrams, and cross-venue search.
+
 # PMDformer: Patch-Mean Decoupling Information Transformer for Long-term Forecasting
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=rfJ41gK9Ct](https://openreview.net/forum?id=rfJ41gK9Ct)  
 **Code**: https://github.com/aohu1105/PMDformer  
 **Area**: Time Series Forecasting / Transformer  
-**Keywords**: Long-term time series forecasting, patch attention, shape similarity, cross-variable modeling, trend-residual decoupling
+**Keywords**: Long-term time series forecasting, patch attention, shape similarity, cross-variable modeling, trend-residual decoupling  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/pmdformer_patch-mean_decoupling_information_transformer_for_long-term_forecastin/](https://en.papernotes.org/ICLR2026/time_series/pmdformer_patch-mean_decoupling_information_transformer_for_long-term_forecastin/)  
 
 ## TL;DR
 PMDformer points out that the true "shape similarity" between patches is often drowned out by different numerical scales (means). It explicitly decouples trends and residual shapes by "subtracting the mean of each patch." It then re-stitches local shapes with global trends using Proximal Variable Attention (cross-variable interaction only on the most recent patch) and Trend Restoration Attention (injecting means back into the Value channel), surpassing various SOTA models with more stable and accurate performance across 8 LTSF benchmarks.

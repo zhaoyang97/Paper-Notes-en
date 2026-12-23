@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8be2a94fc1957a36
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/orochi_versatile_biomedical_image_processor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/orochi_versatile_biomedical_image_processor/) for clean math rendering, diagrams, and cross-venue search.
+
 # Orochi: Versatile Biomedical Image Processor
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2509.22583](https://arxiv.org/abs/2509.22583)  
 **Code**: Not yet available (open-source promised in the paper)  
 **Area**: Medical Imaging
-**Keywords**: Biomedical image processing, general-purpose foundation model, self-supervised pre-training, Mamba, image registration/fusion/restoration/super-resolution
+**Keywords**: Biomedical image processing, general-purpose foundation model, self-supervised pre-training, Mamba, image registration/fusion/restoration/super-resolution  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/orochi_versatile_biomedical_image_processor/](https://en.papernotes.org/NeurIPS2025/medical_imaging/orochi_versatile_biomedical_image_processor/)  
 
 ## TL;DR
 

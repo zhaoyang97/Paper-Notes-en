@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 72f26a72b505edb0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/medical_imaging/geometrically_constrained_stenosis_editing_in_coronary_angiography_via_entropic_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/medical_imaging/geometrically_constrained_stenosis_editing_in_coronary_angiography_via_entropic_/) for clean math rendering, diagrams, and cross-venue search.
+
 # OT-Bridge Editor: Geometrically Constrained Stenosis Editing in Coronary Angiography via Entropic Optimal Transport
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.08851](https://arxiv.org/abs/2605.08851)  
 **Code**: Not publicly released  
 **Area**: Medical Imaging / Diffusion Models / Data Augmentation  
-**Keywords**: Coronary Angiography, Stenosis Editing, Schrödinger Bridge, Entropic Optimal Transport, Path-level Geometric Supervision
+**Keywords**: Coronary Angiography, Stenosis Editing, Schrödinger Bridge, Entropic Optimal Transport, Path-level Geometric Supervision  
+**Web**: [https://en.papernotes.org/ICML2026/medical_imaging/geometrically_constrained_stenosis_editing_in_coronary_angiography_via_entropic_/](https://en.papernotes.org/ICML2026/medical_imaging/geometrically_constrained_stenosis_editing_in_coronary_angiography_via_entropic_/)  
 
 ## TL;DR
 OT-Bridge Editor reformulates "editing a vascular stenosis on coronary angiography" as a constrained entropic OT problem in a vessel-structure composite domain. By employing Schrödinger Bridge with path-level geometric projection supervision, it achieves pixel-level shape/position controllable synthetic angiography, resulting in a 27.8% relative gain in downstream stenosis detection mAP@0.5 on the ARCADE public dataset.

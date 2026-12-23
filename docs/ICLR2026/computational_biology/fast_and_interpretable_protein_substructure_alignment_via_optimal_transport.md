@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7fdcde52a89170c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/fast_and_interpretable_protein_substructure_alignment_via_optimal_transport/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/fast_and_interpretable_protein_substructure_alignment_via_optimal_transport/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fast and Interpretable Protein Substructure Alignment via Optimal Transport
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FileqNzZzn](https://openreview.net/forum?id=FileqNzZzn)  
 **Code**: [https://github.com/ZW471/PLASMA-Protein-Local-Alignment](https://github.com/ZW471/PLASMA-Protein-Local-Alignment)  
 **Area**: Computational Biology / Protein Structure Alignment  
-**Keywords**: Protein Local Structure Alignment, Optimal Transport, Sinkhorn Algorithm, Interpretability, Residue-level Alignment
+**Keywords**: Protein Local Structure Alignment, Optimal Transport, Sinkhorn Algorithm, Interpretability, Residue-level Alignment  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/fast_and_interpretable_protein_substructure_alignment_via_optimal_transport/](https://en.papernotes.org/ICLR2026/computational_biology/fast_and_interpretable_protein_substructure_alignment_via_optimal_transport/)  
 
 ## TL;DR
 PLASMA reformulates protein local structure alignment as an entropy-regularized optimal transport problem. Using differentiable Sinkhorn iterations, it directly outputs a residue-level alignment matrix and an interpretable similarity score in $[0,1]$. It achieves high speed (~10ms/pair, 50× faster than TM-align) and high accuracy for aligning active/binding sites.

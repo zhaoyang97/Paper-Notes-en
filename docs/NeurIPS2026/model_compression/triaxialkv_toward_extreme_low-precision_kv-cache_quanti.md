@@ -14,6 +14,9 @@ date: 2026-10-30
 content_hash: 260517170triaxkv
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/model_compression/triaxialkv_toward_extreme_low-precision_kv-cache_quanti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/model_compression/triaxialkv_toward_extreme_low-precision_kv-cache_quanti/) for clean math rendering, diagrams, and cross-venue search.
+
 # TriAxialKV: Toward Extreme Low-Precision KV-Cache Quantization for Agentic Inference Tasks
 
 **Conference**: NeurIPS 2026  
@@ -21,6 +24,7 @@ content_hash: 260517170triaxkv
 **Paper**: [arXiv 2605.17170](https://arxiv.org/abs/2605.17170)  
 **Area**: Model Compression  
 **Keywords**: KV Cache Quantization, Agentic Inference, Mixed-Precision Quantization, Semantic Sensitivity, Fused Decode Kernel  
+**Web**: [https://en.papernotes.org/NeurIPS2026/model_compression/triaxialkv_toward_extreme_low-precision_kv-cache_quanti/](https://en.papernotes.org/NeurIPS2026/model_compression/triaxialkv_toward_extreme_low-precision_kv-cache_quanti/)  
 
 ## TL;DR
 Addressing the accuracy collapse of vulnerable tokens under single-axis compression in long-context agentic workloads, TriAxialKV introduces a joint temporal-modal-semantic mixed-precision quantization scheme, expanding KV cache capacity by 4.5x and boosting end-to-end throughput by up to 1.52x on Qwen3-VL without compromising BF16 task accuracy.

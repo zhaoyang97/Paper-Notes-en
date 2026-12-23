@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 15fb1c26cc677445
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/vikey_enhancing_temporal_understanding_in_videos_via_visual_prompting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/vikey_enhancing_temporal_understanding_in_videos_via_visual_prompting/) for clean math rendering, diagrams, and cross-venue search.
+
 # ViKey: Enhancing Temporal Understanding in Videos via Visual Prompting
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.23186](https://arxiv.org/abs/2603.23186)  
 **Code**: [https://github.com/MICV-yonsei/ViKey](https://github.com/MICV-yonsei/ViKey)  
 **Area**: Multimodal VLM  
-**Keywords**: Visual Prompting, Video Large Language Model, Temporal Understanding, Frame Indexing, Training-free
+**Keywords**: Visual Prompting, Video Large Language Model, Temporal Understanding, Frame Indexing, Training-free  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/vikey_enhancing_temporal_understanding_in_videos_via_visual_prompting/](https://en.papernotes.org/CVPR2026/multimodal_vlm/vikey_enhancing_temporal_understanding_in_videos_via_visual_prompting/)  
 
 ## TL;DR
 

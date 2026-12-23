@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6b6c04e0141167f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/actions_as_language_fine-tuning_vlms_into_vlas_without_catastrophic_forgetting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/actions_as_language_fine-tuning_vlms_into_vlas_without_catastrophic_forgetting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Actions as Language: Fine-Tuning VLMs into VLAs Without Catastrophic Forgetting
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sFO9d6XSlf](https://openreview.net/forum?id=sFO9d6XSlf)  
 **Code**: None  
 **Area**: Robotics / Embodied AI / Multimodal VLM  
-**Keywords**: VLA, Catastrophic Forgetting, LoRA, Action Verbalization, Hierarchical Reasoning
+**Keywords**: VLA, Catastrophic Forgetting, LoRA, Action Verbalization, Hierarchical Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/actions_as_language_fine-tuning_vlms_into_vlas_without_catastrophic_forgetting/](https://en.papernotes.org/ICLR2026/robotics/actions_as_language_fine-tuning_vlms_into_vlas_without_catastrophic_forgetting/)  
 
 ## TL;DR
 By verbalizing low-level robot end-effector actions into natural language text and feeding them into a VLM, the fine-tuning data is aligned with the pre-training distribution. This allows converting Gemma-3-12B into a robotic policy (VLA) using only LoRA. In 800+ real-robot experiments, the model retains 85%+ of its VQA capability and achieves zero-shot generalization for multilingual instructions and open-world semantics.

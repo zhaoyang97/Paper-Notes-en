@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 18ff94e3d5ecd3f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/token_reduction_via_local_and_global_contexts_optimization_for_efficient_video_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/token_reduction_via_local_and_global_contexts_optimization_for_efficient_video_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # Token Reduction via Local and Global Contexts Optimization for Efficient Video Large Language Models
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.01400](https://arxiv.org/abs/2603.01400)  
 **Code**: [AOT Project](https://github.com/) (To be confirmed)  
 **Area**: Video Understanding  
-**Keywords**: Video LLM, Token Reduction, optimal transport, training-free, Spatiotemporal Compression
+**Keywords**: Video LLM, Token Reduction, optimal transport, training-free, Spatiotemporal Compression  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/token_reduction_via_local_and_global_contexts_optimization_for_efficient_video_l/](https://en.papernotes.org/CVPR2026/video_understanding/token_reduction_via_local_and_global_contexts_optimization_for_efficient_video_l/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 72191d5a7114eacd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/object_detection/portrait4d-v2_pseudo_multi-view_data_creates_better_4d_head_synthesizer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/object_detection/portrait4d-v2_pseudo_multi-view_data_creates_better_4d_head_synthesizer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Portrait4D-v2: Pseudo Multi-View Data Creates Better 4D Head Synthesizer
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.13570](https://arxiv.org/abs/2403.13570)  
 **Code**: None (Project page: [https://yudeng.github.io/Portrait4D-v2/](https://yudeng.github.io/Portrait4D-v2/))  
 **Area**: Object Detection  
-**Keywords**: 4D head synthesis, one-shot driving, pseudo multi-view, NeRF, face reenactment
+**Keywords**: 4D head synthesis, one-shot driving, pseudo multi-view, NeRF, face reenactment  
+**Web**: [https://en.papernotes.org/ECCV2024/object_detection/portrait4d-v2_pseudo_multi-view_data_creates_better_4d_head_synthesizer/](https://en.papernotes.org/ECCV2024/object_detection/portrait4d-v2_pseudo_multi-view_data_creates_better_4d_head_synthesizer/)  
 
 ## TL;DR
 

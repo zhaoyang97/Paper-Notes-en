@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 103158bcb7f1f376
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/octax_accelerated_chip-8_arcade_environments_for_reinforcement_learning_in_jax/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/octax_accelerated_chip-8_arcade_environments_for_reinforcement_learning_in_jax/) for clean math rendering, diagrams, and cross-venue search.
+
 # OCTAX: Accelerated CHIP-8 Arcade Environments for Reinforcement Learning in JAX
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BdeUsYlyIf](https://openreview.net/forum?id=BdeUsYlyIf)  
 **Code**: https://github.com/riiswa/octax/ (Available)  
 **Area**: Reinforcement Learning / RL Environment Benchmark / JAX Acceleration  
-**Keywords**: CHIP-8 emulation, GPU vectorized environment, Arcade games, End-to-end JAX, LLM environment generation
+**Keywords**: CHIP-8 emulation, GPU vectorized environment, Arcade games, End-to-end JAX, LLM environment generation  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/octax_accelerated_chip-8_arcade_environments_for_reinforcement_learning_in_jax/](https://en.papernotes.org/ICLR2026/reinforcement_learning/octax_accelerated_chip-8_arcade_environments_for_reinforcement_learning_in_jax/)  
 
 ## TL;DR
 OCTAX uses JAX to port the 1970s CHIP-8 virtual machine to GPUs for end-to-end vectorized simulation, providing 21 classic arcade games with image observations as RL environments. It achieves 350,000 env-steps/s (1.4 million frames/s) on consumer-grade GPUs, outperforming the CPU-based EnvPool by 14×, and features a pipeline for automated generation of new CHIP-8 environments via LLMs.

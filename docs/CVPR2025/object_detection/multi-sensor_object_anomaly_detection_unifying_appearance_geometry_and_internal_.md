@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: e992d9ba625f8b81
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/object_detection/multi-sensor_object_anomaly_detection_unifying_appearance_geometry_and_internal_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/object_detection/multi-sensor_object_anomaly_detection_unifying_appearance_geometry_and_internal_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Sensor Object Anomaly Detection: Unifying Appearance, Geometry, and Internal Properties
+
+**Web**: [https://en.papernotes.org/CVPR2025/object_detection/multi-sensor_object_anomaly_detection_unifying_appearance_geometry_and_internal_/](https://en.papernotes.org/CVPR2025/object_detection/multi-sensor_object_anomaly_detection_unifying_appearance_geometry_and_internal_/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5de9c53d3ba029ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/learning_from_the_undesirable_robust_adaptation_of_language_models_without_forge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/learning_from_the_undesirable_robust_adaptation_of_language_models_without_forge/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning from the Undesirable: Robust Adaptation of Language Models without Forgetting
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.13052](https://arxiv.org/abs/2511.13052)  
 **Code**: [yunpal/LfU](https://github.com/yunpal/LfU)  
 **Area**: LLM Safety
-**Keywords**: Supervised Fine-Tuning, Overfitting Mitigation, Consistency Regularization, Knowledge Retention, Adversarial Robustness
+**Keywords**: Supervised Fine-Tuning, Overfitting Mitigation, Consistency Regularization, Knowledge Retention, Adversarial Robustness  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/learning_from_the_undesirable_robust_adaptation_of_language_models_without_forge/](https://en.papernotes.org/AAAI2026/llm_safety/learning_from_the_undesirable_robust_adaptation_of_language_models_without_forge/)  
 
 ## TL;DR
 

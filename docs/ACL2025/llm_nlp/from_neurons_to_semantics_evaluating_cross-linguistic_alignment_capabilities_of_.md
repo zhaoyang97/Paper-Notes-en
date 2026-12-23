@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 448e0d615ce424c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/from_neurons_to_semantics_evaluating_cross-linguistic_alignment_capabilities_of_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/from_neurons_to_semantics_evaluating_cross-linguistic_alignment_capabilities_of_/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Neurons to Semantics: Evaluating Cross-Linguistic Alignment Capabilities of Large Language Models via Neurons Alignment
 
 **Conference**: ACL 2025  
 **arXiv**: [2507.14900](https://arxiv.org/abs/2507.14900)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: Cross-lingual alignment, neuron states, multilingual LLMs, FFN analysis, semantic retrieval
+**Keywords**: Cross-lingual alignment, neuron states, multilingual LLMs, FFN analysis, semantic retrieval  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/from_neurons_to_semantics_evaluating_cross-linguistic_alignment_capabilities_of_/](https://en.papernotes.org/ACL2025/llm_nlp/from_neurons_to_semantics_evaluating_cross-linguistic_alignment_capabilities_of_/)  
 
 ## TL;DR
 

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 3a01fe41402572f3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/codegenguard_a_watermark_for_code_generation_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/codegenguard_a_watermark_for_code_generation_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # CodeGenGuard: A Watermark for Code Generation Models
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 3a01fe41402572f3
 **Code**: TBD  
 **Area**: AI Security / Model IP Protection / Neural Network Watermarking  
 **Keywords**: Code Generation Models, Model Watermarking, Semantic Preserving Transformation (SPT), Backdoor Watermarking, Model Extraction Attack, LoRA  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/codegenguard_a_watermark_for_code_generation_models/](https://en.papernotes.org/ICLR2026/llm_safety/codegenguard_a_watermark_for_code_generation_models/)  
 
 ## TL;DR
 CodeGenGuard utilizes "Semantic Preserving Transformation (SPT)" as a watermark pattern, combined with optimized token triggers, dual LoRA shadow training, and auxiliary semantic prompts to embed an ownership watermark in **open-parameter** code generation models that is robust to fine-tuning/distillation while maintaining code generation quality.

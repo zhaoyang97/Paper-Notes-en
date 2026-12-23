@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 93e5b7d39b998ebe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/towards_knowledge-augmented_bayesian_deep_learning_for_computer_vision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/towards_knowledge-augmented_bayesian_deep_learning_for_computer_vision/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Knowledge-augmented Bayesian Deep Learning For Computer Vision
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_Towards_Knowledge-augmented_Bayesian_Deep_Learning_For_Computer_Vision_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Bayesian Deep Learning / Uncertainty Estimation  
-**Keywords**: Bayesian Deep Learning, Knowledge Augmentation, Informative Prior, Adaptive Likelihood, Constrained Optimization
+**Keywords**: Bayesian Deep Learning, Knowledge Augmentation, Informative Prior, Adaptive Likelihood, Constrained Optimization  
+**Web**: [https://en.papernotes.org/CVPR2026/others/towards_knowledge-augmented_bayesian_deep_learning_for_computer_vision/](https://en.papernotes.org/CVPR2026/others/towards_knowledge-augmented_bayesian_deep_learning_for_computer_vision/)  
 
 ## TL;DR
 This work embeds domain knowledge into both the "prior" and the "likelihood" of Bayesian inference. An informative prior $p(\theta\mid K)$ is first pre-trained under knowledge constraints, followed by an adaptive "knowledge likelihood" $p(K\mid\theta,D)$ during the main training stage to continuously enforce constraints. This approach achieves higher accuracy, stable constraint satisfaction, and superior uncertainty estimation in image classification and monocular 3D hand reconstruction.

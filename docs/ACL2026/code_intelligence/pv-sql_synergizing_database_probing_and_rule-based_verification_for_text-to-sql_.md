@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 56ddfbe188ed65a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/code_intelligence/pv-sql_synergizing_database_probing_and_rule-based_verification_for_text-to-sql_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/code_intelligence/pv-sql_synergizing_database_probing_and_rule-based_verification_for_text-to-sql_/) for clean math rendering, diagrams, and cross-venue search.
+
 # PV-SQL: Synergizing Database Probing and Rule-based Verification for Text-to-SQL Agents
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.17653](https://arxiv.org/abs/2604.17653)  
 **Code**: [GitHub](https://github.com/magic-YuanTian/PV-SQL)  
 **Area**: Text-to-SQL / Agent  
-**Keywords**: Text-to-SQL, Database Probing, Rule Verification, Semantic Constraints, Agent Framework
+**Keywords**: Text-to-SQL, Database Probing, Rule Verification, Semantic Constraints, Agent Framework  
+**Web**: [https://en.papernotes.org/ACL2026/code_intelligence/pv-sql_synergizing_database_probing_and_rule-based_verification_for_text-to-sql_/](https://en.papernotes.org/ACL2026/code_intelligence/pv-sql_synergizing_database_probing_and_rule-based_verification_for_text-to-sql_/)  
 
 ## TL;DR
 

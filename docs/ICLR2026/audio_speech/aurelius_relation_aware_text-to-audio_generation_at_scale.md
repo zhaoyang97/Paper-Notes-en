@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c0478158322f98a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/aurelius_relation_aware_text-to-audio_generation_at_scale/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/aurelius_relation_aware_text-to-audio_generation_at_scale/) for clean math rendering, diagrams, and cross-venue search.
+
 # Aurelius: Relation Aware Text-to-Audio Generation At Scale
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=LAYCYiIgZ1](https://openreview.net/forum?id=LAYCYiIgZ1)  
 **Code**: https://github.com/yuhanghe01/Aurelius  
 **Area**: Text-to-Audio Generation / Datasets & Benchmarks  
-**Keywords**: Text-to-Audio, Relation-Aware Generation, Audio Event Corpus, Benchmark Evaluation, Compositional Reasoning
+**Keywords**: Text-to-Audio, Relation-Aware Generation, Audio Event Corpus, Benchmark Evaluation, Compositional Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/aurelius_relation_aware_text-to-audio_generation_at_scale/](https://en.papernotes.org/ICLR2026/audio_speech/aurelius_relation_aware_text-to-audio_generation_at_scale/)  
 
 ## TL;DR
 Aurelius constructs two large-scale decoupled corpora (AudioEventSet with 110 categories of audio events + AudioRelSet with 100 types of relations) and a text-audio pair generation strategy. This pushes "relation-aware text-to-audio generation" from small-scale exploration to a scalable research level. The authors systematically benchmark 9 mainstream TTA models, revealing that they almost entirely fail at modeling multi-event relations (with relation accuracy generally <10%).

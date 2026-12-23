@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 12c265da0902bbe9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_generation/supergaussian_repurposing_video_models_for_3d_super_resolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_generation/supergaussian_repurposing_video_models_for_3d_super_resolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # SuperGaussian: Repurposing Video Models for 3D Super Resolution
 
 **Conference**: ECCV 2024  
 **arXiv**: [2406.00609](https://arxiv.org/abs/2406.00609)  
 **Code**: [Project Page](https://supergaussian.github.io)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D Super Resolution, Video Upscaling, Gaussian Splatting, Category-Agnostic, 3D Generation
+**Keywords**: 3D Super Resolution, Video Upscaling, Gaussian Splatting, Category-Agnostic, 3D Generation  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_generation/supergaussian_repurposing_video_models_for_3d_super_resolution/](https://en.papernotes.org/ECCV2024/3d_generation/supergaussian_repurposing_video_models_for_3d_super_resolution/)  
 
 ## TL;DR
 

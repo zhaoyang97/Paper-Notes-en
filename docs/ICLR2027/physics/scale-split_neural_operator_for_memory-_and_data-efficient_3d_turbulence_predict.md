@@ -13,13 +13,18 @@ date: 2026-12-19
 content_hash: 95f5208af4e923b9
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/physics/scale-split_neural_operator_for_memory-_and_data-efficient_3d_turbulence_predict/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/physics/scale-split_neural_operator_for_memory-_and_data-efficient_3d_turbulence_predict/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scale-Split Neural Operator for Memory- and Data-Efficient 3D Turbulence Prediction
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.38977](https://arxiv.org/abs/2609.38977)  
 **OpenReview**: [https://openreview.net/forum?id=PWAAPtzrmu](https://openreview.net/forum?id=PWAAPtzrmu)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: 3D turbulence prediction, neural operator, multiscale decomposition, memory-efficient training, data-efficient learning
+**Keywords**: 3D turbulence prediction, neural operator, multiscale decomposition, memory-efficient training, data-efficient learning  
+**Web**: [https://en.papernotes.org/ICLR2027/physics/scale-split_neural_operator_for_memory-_and_data-efficient_3d_turbulence_predict/](https://en.papernotes.org/ICLR2027/physics/scale-split_neural_operator_for_memory-_and_data-efficient_3d_turbulence_predict/)  
 
 ## TL;DR
 This paper introduces ScaleSplit-NO, a scale-split neural operator that separates 3D turbulence forecasting into a coarse-grid global Parent and a local full-resolution Child trained under separate supervision, cutting prediction NMSE by 53% over the strongest baseline on $256^3$ turbulence while reducing peak training memory by 79% to 3.0 GiB.

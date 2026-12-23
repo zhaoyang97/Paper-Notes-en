@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f5c492b13d394be3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/qronos_correcting_the_past_by_shaping_the_future_in_post-training_quantization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/qronos_correcting_the_past_by_shaping_the_future_in_post-training_quantization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Qronos: Correcting the Past by Shaping the Future... in Post-Training Quantization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7axclBCYul](https://openreview.net/forum?id=7axclBCYul)  
 **Code**: To be confirmed  
 **Area**: Model Compression / Post-Training Quantization  
-**Keywords**: Post-Training Quantization, Adaptive Rounding, Error Correction, Error Diffusion, LLM Quantization
+**Keywords**: Post-Training Quantization, Adaptive Rounding, Error Correction, Error Diffusion, LLM Quantization  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/qronos_correcting_the_past_by_shaping_the_future_in_post-training_quantization/](https://en.papernotes.org/ICLR2026/model_compression/qronos_correcting_the_past_by_shaping_the_future_in_post-training_quantization/)  
 
 ## TL;DR
 Qronos is a novel Post-Training Quantization (PTQ) rounding algorithm that executes "error correction" and "error diffusion" alternately in a column-wise and element-wise manner. It not only corrects current weight/activation quantization errors but also explicitly compensates for residual errors accumulated from previously quantized layers. The paper proves an equivalent efficient implementation that reduces the peak VRAM of Llama3-8B by 18x and accelerates single-layer computation by up to 13.8x, consistently outperforming SOTA rounding methods like OPTQ, GPFQ, and GPTAQ on Llama3/Qwen3 at 4-bit and lower bit-widths.

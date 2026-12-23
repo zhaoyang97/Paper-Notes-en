@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: af95707a3826ed26
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/scalable_training_for_vector-quantized_networks_with_100_codebook_utilization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/scalable_training_for_vector-quantized_networks_with_100_codebook_utilization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scalable Training for Vector-Quantized Networks with 100% Codebook Utilization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=juM14y0caI](https://openreview.net/forum?id=juM14y0caI)  
 **Code**: https://github.com/yfChang-cv/FVQ  
 **Area**: Diffusion Models / Image Generation / Discrete Image Tokenizers  
-**Keywords**: Vector Quantization, Codebook Utilization, Discrete Tokenizer, Autoregressive Image Generation, VQBridge
+**Keywords**: Vector Quantization, Codebook Utilization, Discrete Tokenizer, Autoregressive Image Generation, VQBridge  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/scalable_training_for_vector-quantized_networks_with_100_codebook_utilization/](https://en.papernotes.org/ICLR2026/image_generation/scalable_training_for_vector-quantized_networks_with_100_codebook_utilization/)  
 
 ## TL;DR
 This paper addresses the long-standing issues of training instability and low codebook utilization in Vector Quantized (VQ) tokenizers. It proposes VQBridge (a compress–process–recover projector), which is used only during training and discarded at inference. Combined with learning rate annealing, this approach achieves **100% codebook utilization** across various configurations from 16k to 262k entries, reaching an rFID of 0.88. When integrated with LlamaGen for image generation, it outperforms VAR and DiT in terms of FID.

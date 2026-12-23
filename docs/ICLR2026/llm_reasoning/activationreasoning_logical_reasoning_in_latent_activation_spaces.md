@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 70bd62d1bae5cd5a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/activationreasoning_logical_reasoning_in_latent_activation_spaces/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/activationreasoning_logical_reasoning_in_latent_activation_spaces/) for clean math rendering, diagrams, and cross-venue search.
+
 # ActivationReasoning: Logical Reasoning in Latent Activation Spaces
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 70bd62d1bae5cd5a
 **Code**: [https://github.com/ml-research/ActivationReasoning](https://github.com/ml-research/ActivationReasoning)  
 **Area**: LLM Interpretability / Reasoning  
 **Keywords**: Sparse Autoencoders (SAE), Logical Reasoning, Latent Space Intervention, Concept Composition, Model Control  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/activationreasoning_logical_reasoning_in_latent_activation_spaces/](https://en.papernotes.org/ICLR2026/llm_reasoning/activationreasoning_logical_reasoning_in_latent_activation_spaces/)  
 
 ## TL;DR
 The ActivationReasoning (AR) framework is proposed to embed explicit logical reasoning into the latent activation space of LLMs (via features extracted by SAEs). Through a three-stage pipeline (discovering concept representations → detecting activation propositions → reasoning with logical rules), it achieves multi-hop reasoning, concept composition, and safety control. On PrOntoQA, an 8B model achieves 95%+ accuracy, surpassing GPT-4o.

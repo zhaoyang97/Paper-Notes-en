@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 21210fbb6764b299
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/holo_homography-guided_pose_estimator_network_for_fine-grained_visual_localizati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/holo_homography-guided_pose_estimator_network_for_fine-grained_visual_localizati/) for clean math rendering, diagrams, and cross-venue search.
+
 # HOLO: Homography-Guided Pose Estimator Network for Fine-Grained Visual Localization on SD Maps
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhong_HOLO_Homography-Guided_Pose_Estimator_Network_for_Fine-Grained_Visual_Localization_on_CVPR_2026_paper.html)  
 **Code**: To be confirmed (the paper states it will be public)  
 **Area**: Autonomous Driving / Visual Localization / BEV Perception  
-**Keywords**: Visual Localization, SD Map, Homography Estimation, BEV, 3-DoF Pose
+**Keywords**: Visual Localization, SD Map, Homography Estimation, BEV, 3-DoF Pose  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/holo_homography-guided_pose_estimator_network_for_fine-grained_visual_localizati/](https://en.papernotes.org/CVPR2026/autonomous_driving/holo_homography-guided_pose_estimator_network_for_fine-grained_visual_localizati/)  
 
 ## TL;DR
 HOLO reformulates "fine-grained localization of surround-view images on standard-definition (SD) maps" as a **homography estimation problem between BEV features and map tiles**: first, semantic alignment is used to pull the two modalities into feature pairs satisfying homography constraints; then, the homography relationship guides feature fusion and constrains the pose output within a feasible solution space. This approach achieves faster convergence and higher localization accuracy than traditional "attention fusion + direct 3-DoF pose regression" methods, improving Recall@1m/2m on nuScenes by approximately 16%.

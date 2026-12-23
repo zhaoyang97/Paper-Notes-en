@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a016a363d9cc071a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/task-aware_data_selection_via_proxy-label_enhanced_distribution_matching_for_llm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/task-aware_data_selection_via_proxy-label_enhanced_distribution_matching_for_llm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Task-Aware Data Selection via Proxy-Label Enhanced Distribution Matching for LLM Fine-Tuning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: a016a363d9cc071a
 **Code**: https://github.com/tmlr-group/TADS  
 **Area**: LLM Efficiency / Instruction Tuning Data Selection  
 **Keywords**: Task-aware data selection, joint distribution alignment, proxy labels, open-set label noise, incremental sampling  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/task-aware_data_selection_via_proxy-label_enhanced_distribution_matching_for_llm/](https://en.papernotes.org/ICLR2026/llm_pretraining/task-aware_data_selection_via_proxy-label_enhanced_distribution_matching_for_llm/)  
 
 ## TL;DR
 Addressing the task of selecting the most relevant instruction data from a large corpus given a small target set, this paper argues that aligning only input features $X$ is insufficient. It proposes reconstructing the problem as joint distribution $P(X,Y)$ alignment by using LLMs to infer **proxy labels** $Y$. This is implemented via a four-step pipeline called TADS: "annotation → cluster propagation → LLM scoring/filtering → incremental sampling." Selecting only 10K samples from a 300K pool to fine-tune LLaMA-3.1-8B achieves performance comparable to or exceeding SOTA methods like LESS and TSDS.

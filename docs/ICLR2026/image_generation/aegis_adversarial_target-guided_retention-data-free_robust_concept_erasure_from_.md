@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c71ff20f4639b80a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/aegis_adversarial_target-guided_retention-data-free_robust_concept_erasure_from_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/aegis_adversarial_target-guided_retention-data-free_robust_concept_erasure_from_/) for clean math rendering, diagrams, and cross-venue search.
+
 # AEGIS: Adversarial Target-Guided Retention-Data-Free Robust Concept Erasure from Diffusion Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: c71ff20f4639b80a
 **Code**: [https://github.com/Feng-peng-Li/AEGIS](https://github.com/Feng-peng-Li/AEGIS)  
 **Area**: Image Generation / Diffusion Model Security / Concept Erasure  
 **Keywords**: Concept erasure, Diffusion models, Adversarial prompt attack, Robustness-retention trade-off, Gradient projection  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/aegis_adversarial_target-guided_retention-data-free_robust_concept_erasure_from_/](https://en.papernotes.org/ICLR2026/image_generation/aegis_adversarial_target-guided_retention-data-free_robust_concept_erasure_from_/)  
 
 ## TL;DR
 AEGIS transforms the "erasure target" from manually selected fixed safety words to an Adversarial Erasure Target (AET) that iteratively approaches the semantic center of the concept. It further employs Gradient Rectification with Projection (GRP) to maintain generation quality without requiring retention data, effectively minimizing adversarial prompt attack success rates with negligible performance loss.

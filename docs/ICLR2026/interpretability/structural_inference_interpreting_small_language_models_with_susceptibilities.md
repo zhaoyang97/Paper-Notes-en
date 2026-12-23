@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a28af81865bd725a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/structural_inference_interpreting_small_language_models_with_susceptibilities/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/structural_inference_interpreting_small_language_models_with_susceptibilities/) for clean math rendering, diagrams, and cross-venue search.
+
 # Structural Inference: Interpreting Small Language Models with Susceptibilities
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: a28af81865bd725a
 **Code**: None  
 **Area**: Interpretability / Mechanistic Interpretability  
 **Keywords**: susceptibility, structural inference, small language models, attention heads, SGLD  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/structural_inference_interpreting_small_language_models_with_susceptibilities/](https://en.papernotes.org/ICLR2026/interpretability/structural_inference_interpreting_small_language_models_with_susceptibilities/)  
 
 ## TL;DR
 This paper treats small language models as Bayesian statistical physics systems. By inducing model component responses through small perturbations in data distributions, the authors define susceptibility to characterize how attention heads express or suppress different data patterns. Using PCA on a 3M-parameter, two-layer attention-only Transformer, the method automatically isolates known structures such as word boundaries, induction circuits, and bracket matching.

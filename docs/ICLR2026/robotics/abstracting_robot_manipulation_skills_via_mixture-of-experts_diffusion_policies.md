@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 807e2b6338c33620
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/abstracting_robot_manipulation_skills_via_mixture-of-experts_diffusion_policies/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/abstracting_robot_manipulation_skills_via_mixture-of-experts_diffusion_policies/) for clean math rendering, diagrams, and cross-venue search.
+
 # Abstracting Robot Manipulation Skills via Mixture-of-Experts Diffusion Policies
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=VSWjHIveqZ](https://openreview.net/forum?id=VSWjHIveqZ)  
 **Code**: TBD  
 **Area**: Robotics / Embodied AI  
-**Keywords**: Diffusion Policy, Mixture-of-Experts, Skill Abstraction, Bimanual Manipulation, Orthogonal Basis
+**Keywords**: Diffusion Policy, Mixture-of-Experts, Skill Abstraction, Bimanual Manipulation, Orthogonal Basis  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/abstracting_robot_manipulation_skills_via_mixture-of-experts_diffusion_policies/](https://en.papernotes.org/ICLR2026/robotics/abstracting_robot_manipulation_skills_via_mixture-of-experts_diffusion_policies/)  
 
 ## TL;DR
 SMP (Skill Mixture-of-Experts Policy) decomposes action generation of diffusion policies into a set of **state-adaptive orthogonal skill bases**. By using slowly-varying "sticky" gating to activate only a few experts relevant to the current stage, it achieves reusable and transferable multi-task bimanual manipulation at a medium model scale. It reduces inference active parameters to approximately 30% of its own total (about 7% of RDT) while achieving higher success rates than large diffusion baselines.

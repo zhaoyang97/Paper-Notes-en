@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e7a2edd13b170cfe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/dct-shield_a_robust_frequency_domain_defense_against_malicious_image_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/dct-shield_a_robust_frequency_domain_defense_against_malicious_image_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # DCT-Shield: A Robust Frequency Domain Defense against Malicious Image Editing
 
 **Conference**: ICCV 2025
 **arXiv**: [2504.17894](https://arxiv.org/abs/2504.17894)  
 **Code**: None  
 **Area**: Image Generation / Adversarial Defense
-**Keywords**: image immunization, adversarial perturbation, DCT frequency domain, JPEG robustness, diffusion model defense
+**Keywords**: image immunization, adversarial perturbation, DCT frequency domain, JPEG robustness, diffusion model defense  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/dct-shield_a_robust_frequency_domain_defense_against_malicious_image_editing/](https://en.papernotes.org/ICCV2025/image_generation/dct-shield_a_robust_frequency_domain_defense_against_malicious_image_editing/)  
 
 ## TL;DR
 

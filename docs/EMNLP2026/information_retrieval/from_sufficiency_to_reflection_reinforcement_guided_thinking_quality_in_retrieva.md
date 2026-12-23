@@ -13,13 +13,17 @@ date: 2026-11-08
 content_hash: e9fe0e397319d009
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/information_retrieval/from_sufficiency_to_reflection_reinforcement_guided_thinking_quality_in_retrieva/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/information_retrieval/from_sufficiency_to_reflection_reinforcement_guided_thinking_quality_in_retrieva/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Sufficiency to Reflection: Reinforcement-Guided Thinking Quality in Retrieval-Augmented Reasoning for LLMs
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.213/)  
 **Code**: [https://github.com/probe2/TIRESRAG-R1](https://github.com/probe2/TIRESRAG-R1)  
 **Area**: Information Retrieval & RAG  
-**Keywords**: Retrieval-Augmented Generation, Reinforcement Learning, GRPO, Process Rewards, Reflection Mechanism
+**Keywords**: Retrieval-Augmented Generation, Reinforcement Learning, GRPO, Process Rewards, Reflection Mechanism  
+**Web**: [https://en.papernotes.org/EMNLP2026/information_retrieval/from_sufficiency_to_reflection_reinforcement_guided_thinking_quality_in_retrieva/](https://en.papernotes.org/EMNLP2026/information_retrieval/from_sufficiency_to_reflection_reinforcement_guided_thinking_quality_in_retrieva/)  
 
 ## TL;DR
 

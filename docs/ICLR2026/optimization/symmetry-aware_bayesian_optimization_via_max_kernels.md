@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6af966c35efb04f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/symmetry-aware_bayesian_optimization_via_max_kernels/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/symmetry-aware_bayesian_optimization_via_max_kernels/) for clean math rendering, diagrams, and cross-venue search.
+
 # Symmetry-Aware Bayesian Optimization via Max Kernels
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zUbBaWAM1Q](https://openreview.net/forum?id=zUbBaWAM1Q)  
 **Code**: https://github.com/abardou/max-kernel  
 **Area**: Bayesian Optimization / Gaussian Processes / Symmetry Priors  
-**Keywords**: Bayesian Optimization, Invariant Kernels, Group Symmetry, Max-alignment Kernels, PSD Projection
+**Keywords**: Bayesian Optimization, Invariant Kernels, Group Symmetry, Max-alignment Kernels, PSD Projection  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/symmetry-aware_bayesian_optimization_via_max_kernels/](https://en.papernotes.org/ICLR2026/optimization/symmetry-aware_bayesian_optimization_via_max_kernels/)  
 
 ## TL;DR
 When the black-box objective function is invariant under the action of a group $G$, this paper departs from the mainstream approach of "averaging" over group orbits to obtain an invariant kernel. Instead, it adopts the "maximum alignment" similarity $k_{\max}$ between orbits and recovers a valid (Positive Semi-Definite) GP kernel $k_+^{(D)}$ via eigenvalue clipping and Nyström extension. This significantly reduces cumulative regret in Bayesian Optimization (BO) without increasing asymptotic costs, with the advantage becoming more pronounced as the group size increases.

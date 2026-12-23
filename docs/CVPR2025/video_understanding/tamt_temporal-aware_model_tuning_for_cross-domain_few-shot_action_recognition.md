@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c9fc6d498bfd07e7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/tamt_temporal-aware_model_tuning_for_cross-domain_few-shot_action_recognition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/tamt_temporal-aware_model_tuning_for_cross-domain_few-shot_action_recognition/) for clean math rendering, diagrams, and cross-venue search.
+
 # TAMT: Temporal-Aware Model Tuning for Cross-Domain Few-Shot Action Recognition
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.19041](https://arxiv.org/abs/2411.19041)  
 **Code**: [https://github.com/TJU-YDragonW/TAMT](https://github.com/TJU-YDragonW/TAMT)  
 **Area**: Video Understanding / Few-Shot Learning  
-**Keywords**: Cross-Domain Few-Shot Action Recognition (CDFSAR), Temporal-Aware Adapter, Model Fine-Tuning, Covariance Features, Decoupled Training
+**Keywords**: Cross-Domain Few-Shot Action Recognition (CDFSAR), Temporal-Aware Adapter, Model Fine-Tuning, Covariance Features, Decoupled Training  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/tamt_temporal-aware_model_tuning_for_cross-domain_few-shot_action_recognition/](https://en.papernotes.org/CVPR2025/video_understanding/tamt_temporal-aware_model_tuning_for_cross-domain_few-shot_action_recognition/)  
 
 ## TL;DR
 

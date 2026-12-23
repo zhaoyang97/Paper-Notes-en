@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9352f230a794ad31
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/a_novel_approach_to_classification_of_ecg_arrhythmia_types_with_latent_odes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/a_novel_approach_to_classification_of_ecg_arrhythmia_types_with_latent_odes/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Novel Approach to Classification of ECG Arrhythmia Types with Latent ODEs
 
 **Conference**: NeurIPS 2025 (Workshop: Learning from Time Series for Health)  
 **arXiv**: [2511.16933](https://arxiv.org/abs/2511.16933)  
 **Code**: None  
 **Area**: Medical Imaging / Time Series / ECG Classification  
-**Keywords**: Latent ODE, ECG Classification, Arrhythmia, Wearable Devices, Sampling Rate Robustness
+**Keywords**: Latent ODE, ECG Classification, Arrhythmia, Wearable Devices, Sampling Rate Robustness  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/a_novel_approach_to_classification_of_ecg_arrhythmia_types_with_latent_odes/](https://en.papernotes.org/NeurIPS2025/medical_imaging/a_novel_approach_to_classification_of_ecg_arrhythmia_types_with_latent_odes/)  
 
 ## TL;DR
 

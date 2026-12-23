@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 292102b64f721434
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/computational_biology/what_makes_a_representation_good_for_single-cell_perturbation_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/computational_biology/what_makes_a_representation_good_for_single-cell_perturbation_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # What Makes a Representation Good for Single-Cell Perturbation Prediction?
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 292102b64f721434
 **Code**: No public code  
 **Area**: Scientific Computing / Single-cell Perturbation Prediction  
 **Keywords**: Single-cell, Perturbation Prediction, Variational Autoencoder, Causal Representation, Combinatorial Generalization  
+**Web**: [https://en.papernotes.org/ICML2026/computational_biology/what_makes_a_representation_good_for_single-cell_perturbation_prediction/](https://en.papernotes.org/ICML2026/computational_biology/what_makes_a_representation_good_for_single-cell_perturbation_prediction/)  
 
 ## TL;DR
 This paper proposes PerturbedVAE, arguing that an effective representation for single-cell perturbation prediction must explicitly separate the dominant perturbation-invariant background programs from the sparse perturbation-response signals, while organizing the latter with a causal structure to better generalize to unseen dual-gene combinatorial perturbations.

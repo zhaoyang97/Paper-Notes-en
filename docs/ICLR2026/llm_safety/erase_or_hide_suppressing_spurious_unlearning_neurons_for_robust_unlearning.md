@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ae947a9f732a6217
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/erase_or_hide_suppressing_spurious_unlearning_neurons_for_robust_unlearning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/erase_or_hide_suppressing_spurious_unlearning_neurons_for_robust_unlearning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Erase or Hide? Suppressing Spurious Unlearning Neurons for Robust Unlearning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.22263](https://arxiv.org/abs/2509.22263)  
 **Code**: None  
 **Area**: AI Safety / Machine Unlearning  
-**Keywords**: machine unlearning, spurious neurons, shallow alignment, attribution, privacy
+**Keywords**: machine unlearning, spurious neurons, shallow alignment, attribution, privacy  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/erase_or_hide_suppressing_spurious_unlearning_neurons_for_robust_unlearning/](https://en.papernotes.org/ICLR2026/llm_safety/erase_or_hide_suppressing_spurious_unlearning_neurons_for_robust_unlearning/)  
 
 ## TL;DR
 This paper reveals the "shallow alignment" issue in mainstream LLM unlearning methods—they suppress the display of target knowledge by generating "spurious unlearning neurons" rather than truly erasing it, which allows knowledge to be easily recovered through subsequent fine-tuning; it proposes the Ssiuu method to prevent the inflation of negative influence through attribution-guided regularization, achieving robust unlearning.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 87472e3454ba5bd9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/icarus_identical_cache_reuse_for_efficient_multi-model_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/icarus_identical_cache_reuse_for_efficient_multi-model_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # ICaRus: Identical Cache Reuse for Efficient Multi-Model Inference
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 87472e3454ba5bd9
 **Code**: To be confirmed  
 **Area**: LLM Efficient Inference / KV Cache Optimization / Multi-model Serving  
 **Keywords**: KV Cache Sharing, Multi-model Inference, Agentic AI, Prefix Caching, LoRA, Decoder Transformer  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/icarus_identical_cache_reuse_for_efficient_multi-model_inference/](https://en.papernotes.org/ICLR2026/llm_efficiency/icarus_identical_cache_reuse_for_efficient_multi-model_inference/)  
 
 ## TL;DR
 ICaRus conceptually splits a decoder-only Transformer into a "logical encoder (generating KV cache) + logical decoder (predicting tokens)." By fine-tuning only the logical decoder and freezing the logical encoder, a suite of task-specialized models can share the same bit-wise identical KV cache. This eliminates cache explosion and redundant prefill in multi-model serving, reducing P95 latency by 11.1× and increasing throughput by 3.8× in 8-model agentic workflows.

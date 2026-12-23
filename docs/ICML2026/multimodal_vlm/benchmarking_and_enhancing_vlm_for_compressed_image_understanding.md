@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6c7f3e9869de67a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/benchmarking_and_enhancing_vlm_for_compressed_image_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/benchmarking_and_enhancing_vlm_for_compressed_image_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Benchmarking and Enhancing VLM for Compressed Image Understanding
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 6c7f3e9869de67a5
 **Code**: https://github.com/bblgbr/CompressVLMBench  
 **Area**: Multimodal VLM  
 **Keywords**: Vision-Language Models, Image Compression, Compression Artifacts, Generalization Gap, Vision Encoder Adapter  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/benchmarking_and_enhancing_vlm_for_compressed_image_understanding/](https://en.papernotes.org/ICML2026/multimodal_vlm/benchmarking_and_enhancing_vlm_for_compressed_image_understanding/)  
 
 ## TL;DR
 

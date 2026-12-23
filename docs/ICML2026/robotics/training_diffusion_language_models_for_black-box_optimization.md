@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8101911be7948d14
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/training_diffusion_language_models_for_black-box_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/training_diffusion_language_models_for_black-box_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiBO: Offline Black-box Optimization with Diffusion Language Models (DNA + Robot Morphology)
 
 **Conference**: ICML 2026 Spotlight  
 **arXiv**: [2603.17919](https://arxiv.org/abs/2603.17919)  
 **Code**: Available on paper page (link here)  
 **Area**: Black-box Optimization / Diffusion Language Model / Design Generation  
-**Keywords**: Offline BBO, Diffusion LLM, Bidirectional Modeling, Domain Adaptation, Offline RL
+**Keywords**: Offline BBO, Diffusion LLM, Bidirectional Modeling, Domain Adaptation, Offline RL  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/training_diffusion_language_models_for_black-box_optimization/](https://en.papernotes.org/ICML2026/robotics/training_diffusion_language_models_for_black-box_optimization/)  
 
 ## TL;DR
 DiBO adapts the diffusion language model LLaDA-8B for offline black-box optimization. It uses delimiter tokens to unify three heterogeneous signals (prompt/design/label), followed by a three-stage post-training pipeline: Domain Adaptation, Masked-response SFT, and Label-improvement RL. The model achieves SOTA results on several Design-Bench tasks with only 500 labeled samples (e.g., a +8% normalized score gain on DNA tasks) and completes training for a discrete task in 1.5 hours on a single H100.

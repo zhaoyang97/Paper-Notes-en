@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 32473879445477ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/garmentaligner_text-to-garment_generation_via_retrieval-augmented_multi-level_co/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/garmentaligner_text-to-garment_generation_via_retrieval-augmented_multi-level_co/) for clean math rendering, diagrams, and cross-venue search.
+
 # GarmentAligner: Text-to-Garment Generation via Retrieval-augmented Multi-level Corrections
 
 **Conference**: ECCV 2024  
 **arXiv**: [2408.12352](https://arxiv.org/abs/2408.12352)  
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: Garment Generation, Diffusion Models, Retrieval-Augmented, Contrastive Learning, Fine-Grained Alignment
+**Keywords**: Garment Generation, Diffusion Models, Retrieval-Augmented, Contrastive Learning, Fine-Grained Alignment  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/garmentaligner_text-to-garment_generation_via_retrieval-augmented_multi-level_co/](https://en.papernotes.org/ECCV2024/image_generation/garmentaligner_text-to-garment_generation_via_retrieval-augmented_multi-level_co/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: adddcef32cf8075a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/decoupled_and_reusable_adaptation_for_efficient_cross-modal_transfer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/decoupled_and_reusable_adaptation_for_efficient_cross-modal_transfer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decoupled and Reusable Adaptation for Efficient Cross-Modal Transfer
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: adddcef32cf8075a
 **Code**: None  
 **Area**: Multimodal VLM  
 **Keywords**: Cross-modal transfer, Parameter-efficient transfer, LoRA, Self-supervised learning, Mixture of Modality Experts (MoE)  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/decoupled_and_reusable_adaptation_for_efficient_cross-modal_transfer/](https://en.papernotes.org/CVPR2026/multimodal_vlm/decoupled_and_reusable_adaptation_for_efficient_cross-modal_transfer/)  
 
 ## TL;DR
 The process of "transferring RGB foundation models to non-RGB modalities such as infrared, depth, and events" is decoupled into two stages: "one-time modality knowledge learning (self-supervised training of reusable modality LoRA)" + "lightweight task knowledge learning (task prompts + Mixture of Modality Experts)". This eliminates the need for retraining from scratch when switching tasks, achieving triple efficiency gains in data, computation, and storage across six cross-modal scenarios.

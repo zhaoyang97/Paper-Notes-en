@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: c53721b123180475
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/fs-kan_permutation_equivariant_kolmogorov-arnold_networks_via_function_sharing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/fs-kan_permutation_equivariant_kolmogorov-arnold_networks_via_function_sharing/) for clean math rendering, diagrams, and cross-venue search.
+
 # FS-KAN: Permutation Equivariant Kolmogorov-Arnold Networks via Function Sharing
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: c53721b123180475
 **Code**: To be confirmed  
 **Area**: Geometric Deep Learning / Equivariant Networks / Kolmogorov-Arnold Networks  
 **Keywords**: Permutation Equivariance, Kolmogorov-Arnold Networks, Parameter Sharing, Function Sharing, DeepSets, Data-efficient  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/fs-kan_permutation_equivariant_kolmogorov-arnold_networks_via_function_sharing/](https://en.papernotes.org/ICLR2026/graph_learning/fs-kan_permutation_equivariant_kolmogorov-arnold_networks_via_function_sharing/)  
 
 ## TL;DR
 This paper generalizes the classic "parameter sharing" scheme in equivariant networks to KANs, proposing FS-KAN which **shares learnable univariate functions** (rather than scalar weights) based on group actions. It unifies various existing equivariant KANs and proves that its expressive power is equivalent to parameter-sharing MLPs, thereby achieving significantly higher sample efficiency in low-data scenarios.

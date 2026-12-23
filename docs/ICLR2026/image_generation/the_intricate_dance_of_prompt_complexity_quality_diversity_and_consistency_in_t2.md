@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ffc6d3c6d5811988
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/the_intricate_dance_of_prompt_complexity_quality_diversity_and_consistency_in_t2/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/the_intricate_dance_of_prompt_complexity_quality_diversity_and_consistency_in_t2/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Intricate Dance of Prompt Complexity, Quality, Diversity, and Consistency in T2I Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.19557](https://arxiv.org/abs/2510.19557)  
 **Code**: None  
 **Area**: Image Generation / Text-to-Image  
-**Keywords**: T2I Models, Prompt Complexity, Synthetic Data, Diversity, Consistency, Diffusion Models
+**Keywords**: T2I Models, Prompt Complexity, Synthetic Data, Diversity, Consistency, Diffusion Models  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/the_intricate_dance_of_prompt_complexity_quality_diversity_and_consistency_in_t2/](https://en.papernotes.org/ICLR2026/image_generation/the_intricate_dance_of_prompt_complexity_quality_diversity_and_consistency_in_t2/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f32a64488a0bef33
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/garments2look_a_multi-reference_dataset_for_high-fidelity_outfit-level_virtual_t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/garments2look_a_multi-reference_dataset_for_high-fidelity_outfit-level_virtual_t/) for clean math rendering, diagrams, and cross-venue search.
+
 # Garments2Look: A Multi-Reference Dataset for High-Fidelity Outfit-Level Virtual Try-On with Clothing and Accessories
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.14153](https://arxiv.org/abs/2603.14153)  
 **Code**: [GitHub](https://github.com/ArtmeScienceLab/Garments2Look)  
 **Area**: Virtual Try-On / Dataset  
-**Keywords**: Virtual Try-On, Multi-reference Images, Outfit, Dataset Construction, Image Generation
+**Keywords**: Virtual Try-On, Multi-reference Images, Outfit, Dataset Construction, Image Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/garments2look_a_multi-reference_dataset_for_high-fidelity_outfit-level_virtual_t/](https://en.papernotes.org/CVPR2026/image_generation/garments2look_a_multi-reference_dataset_for_high-fidelity_outfit-level_virtual_t/)  
 
 ## TL;DR
 

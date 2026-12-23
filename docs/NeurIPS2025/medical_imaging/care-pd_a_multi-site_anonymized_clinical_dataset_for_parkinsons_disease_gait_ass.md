@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6260ebf6cdd3e77b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/care-pd_a_multi-site_anonymized_clinical_dataset_for_parkinsons_disease_gait_ass/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/care-pd_a_multi-site_anonymized_clinical_dataset_for_parkinsons_disease_gait_ass/) for clean math rendering, diagrams, and cross-venue search.
+
 # Care-PD: A Multi-Site Anonymized Clinical Dataset for Parkinson's Disease Gait Assessment
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2510.04312](https://arxiv.org/abs/2510.04312)  
 **Code**: [Website](https://neurips2025.care-pd.ca)  
 **Area**: Medical Imaging  
-**Keywords**: Parkinson's disease, gait analysis, SMPL 3D mesh, multi-site dataset, motion representation learning
+**Keywords**: Parkinson's disease, gait analysis, SMPL 3D mesh, multi-site dataset, motion representation learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/care-pd_a_multi-site_anonymized_clinical_dataset_for_parkinsons_disease_gait_ass/](https://en.papernotes.org/NeurIPS2025/medical_imaging/care-pd_a_multi-site_anonymized_clinical_dataset_for_parkinsons_disease_gait_ass/)  
 
 ## TL;DR
 This work introduces Care-PD — the largest multi-site anonymized 3D mesh dataset for Parkinson's disease (PD) gait analysis to date, comprising 9 cohorts, 8 clinical centers, 362 subjects, and 8,477 walking bouts. It provides a systematic benchmark for UPDRS gait scoring and motion pre-training tasks, demonstrating that fine-tuning on Care-PD reduces MPJPE from 60.8 mm to 7.5 mm and improves F1 by 17 percentage points.

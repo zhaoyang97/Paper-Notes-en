@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5f3aaedf5b493324
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_evaluation/learning_distribution-wise_control_in_representation_space_for_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_evaluation/learning_distribution-wise_control_in_representation_space_for_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Distribution-Wise Control in Representation Space for Language Models
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.06686](https://arxiv.org/abs/2506.06686)  
 **Code**: [chili-lab/D-Intervention](https://github.com/chili-lab/D-Intervention)  
 **Area**: LLM Evaluation  
-**Keywords**: Representation Intervention, Distribution-wise Control, Reparameterization, Concept Subspace, Representation Fine-tuning
+**Keywords**: Representation Intervention, Distribution-wise Control, Reparameterization, Concept Subspace, Representation Fine-tuning  
+**Web**: [https://en.papernotes.org/ICML2025/llm_evaluation/learning_distribution-wise_control_in_representation_space_for_language_models/](https://en.papernotes.org/ICML2025/llm_evaluation/learning_distribution-wise_control_in_representation_space_for_language_models/)  
 
 ## TL;DR
 

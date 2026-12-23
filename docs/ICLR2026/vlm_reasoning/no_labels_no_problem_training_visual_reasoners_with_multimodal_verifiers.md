@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 701f4eefbe390d9f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/no_labels_no_problem_training_visual_reasoners_with_multimodal_verifiers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/no_labels_no_problem_training_visual_reasoners_with_multimodal_verifiers/) for clean math rendering, diagrams, and cross-venue search.
+
 # No Labels, No Problem: Training Visual Reasoners with Multimodal Verifiers
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 701f4eefbe390d9f
 **Code / Project Page**: [https://glab-caltech.github.io/valor/](https://glab-caltech.github.io/valor/)  
 **Area**: Visual Reasoning / Tool-use / Annotation-free Training  
 **Keywords**: Spatial reasoning, Multimodal verifiers, Verifiable reward RL, Visual grounding, Hard negative mining, Tool-use  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/no_labels_no_problem_training_visual_reasoners_with_multimodal_verifiers/](https://en.papernotes.org/ICLR2026/vlm_reasoning/no_labels_no_problem_training_visual_reasoners_with_multimodal_verifiers/)  
 
 ## TL;DR
 VALOR is proposed: a **completely annotation-free** training framework for visual reasoning. It scales programmatic reasoning via RL with LLM verifiers and enhances visual grounding via hard-negative mining with VLM verifiers. A small Qwen3-8B combined with visual expert tools outperforms both open-source and closed-source large models in spatial reasoning.

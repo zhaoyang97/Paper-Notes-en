@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 055d232480ff07ce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/bits_leaked_per_query_information-theoretic_bounds_on_adversarial_attacks_agains/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/bits_leaked_per_query_information-theoretic_bounds_on_adversarial_attacks_agains/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bits Leaked per Query: Information-Theoretic Bounds on Adversarial Attacks Against LLMs
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.17000](https://arxiv.org/abs/2510.17000)  
 **Code**: TBD  
 **Area**: AI Safety / Information Theory
-**Keywords**: information leakage, adversarial attacks, LLM security, query complexity lower bounds, information channel model
+**Keywords**: information leakage, adversarial attacks, LLM security, query complexity lower bounds, information channel model  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/bits_leaked_per_query_information-theoretic_bounds_on_adversarial_attacks_agains/](https://en.papernotes.org/NeurIPS2025/llm_safety/bits_leaked_per_query_information-theoretic_bounds_on_adversarial_attacks_agains/)  
 
 ## TL;DR
 This paper models adversarial attacks on LLMs as an information channel problem — defining the "bits leaked per query" $I(Z;T)$ as the mutual information between the attack target attribute $T$ and the observable signal $Z$, and proving that the minimum number of queries required to achieve error $\varepsilon$ is $\log(1/\varepsilon)/I(Z;T)$. Validated across 7 LLMs: exposing only answer tokens requires ~1000 queries; adding logits reduces this to ~100; adding chain-of-thought (CoT) further reduces it to ~tens of queries. This provides the first principled metric for the transparency–security trade-off.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ecb2f59eda05015c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/fast_training_of_accurate_physics-informed_neural_networks_without_gradient_desc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/fast_training_of_accurate_physics-informed_neural_networks_without_gradient_desc/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fast training of accurate physics-informed neural networks without gradient descent
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=3VdSuh3sie](https://openreview.net/forum?id=3VdSuh3sie)  
 **Code**: https://gitlab.com/felix.dietrich/swimpde-paper; https://gitlab.com/fd-research/swimpde  
 **Area**: Physics-informed Machine Learning / PINNs / Neural PDE Solvers  
-**Keywords**: Physics-Informed Neural Networks, PDE Solving, Gradient-Free Training, Random Features, Space-Time Separation
+**Keywords**: Physics-Informed Neural Networks, PDE Solving, Gradient-Free Training, Random Features, Space-Time Separation  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/fast_training_of_accurate_physics-informed_neural_networks_without_gradient_desc/](https://en.papernotes.org/ICLR2026/physics/fast_training_of_accurate_physics-informed_neural_networks_without_gradient_desc/)  
 
 ## TL;DR
 

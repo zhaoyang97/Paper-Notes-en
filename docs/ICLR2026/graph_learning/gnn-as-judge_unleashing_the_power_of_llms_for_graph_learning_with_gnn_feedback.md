@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 91ba262b8fe41807
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/gnn-as-judge_unleashing_the_power_of_llms_for_graph_learning_with_gnn_feedback/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/gnn-as-judge_unleashing_the_power_of_llms_for_graph_learning_with_gnn_feedback/) for clean math rendering, diagrams, and cross-venue search.
+
 # GNN-as-Judge: Unleashing the Power of LLMs for Graph Learning with GNN Feedback
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 91ba262b8fe41807
 **Code**: [https://github.com/rux001/GNN-as-Judge](https://github.com/rux001/GNN-as-Judge)  
 **Area**: Graph Learning / Text-Attributed Graphs / LLM-as-Predictor  
 **Keywords**: Text-Attributed Graphs, Few-shot Semi-supervised Learning, Pseudo-labeling, LLM Fine-tuning, GNN Feedback, Preference Alignment  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/gnn-as-judge_unleashing_the_power_of_llms_for_graph_learning_with_gnn_feedback/](https://en.papernotes.org/ICLR2026/graph_learning/gnn-as-judge_unleashing_the_power_of_llms_for_graph_learning_with_gnn_feedback/)  
 
 ## TL;DR
 GNNs with structural inductive bias act as "judges" to filter reliable pseudo-labels using agreement/disagreement signals between LLM and GNN predictions. A weakly-supervised algorithm combining "Instruction Tuning + Preference Tuning" distills pseudo-label knowledge into the LLM, significantly improving node classification performance on text-attributed graphs where annotations are extremely scarce.

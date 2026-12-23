@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 052476a96b6cc968
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/fast_solvers_for_discrete_diffusion_models_theory_and_applications_of_high-order/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/fast_solvers_for_discrete_diffusion_models_theory_and_applications_of_high-order/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fast Solvers for Discrete Diffusion Models: Theory and Applications of High-Order Algorithms
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.00234](https://arxiv.org/abs/2502.00234)  
 **Code**: [DiscreteFastSolver](https://github.com/yuchen-zhu-zyc/DiscreteFastSolver)  
 **Area**: Diffusion Models
-**Keywords**: Discrete Diffusion, High-Order Solvers, τ-leaping, Trapezoidal, Text Generation, Image Generation
+**Keywords**: Discrete Diffusion, High-Order Solvers, τ-leaping, Trapezoidal, Text Generation, Image Generation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/fast_solvers_for_discrete_diffusion_models_theory_and_applications_of_high-order/](https://en.papernotes.org/NeurIPS2025/image_generation/fast_solvers_for_discrete_diffusion_models_theory_and_applications_of_high-order/)  
 
 ## TL;DR
 

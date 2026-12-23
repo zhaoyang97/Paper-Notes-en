@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7438139cca017930
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/medical_imaging/teethgenerator_a_two-stage_framework_for_paired_pre-_and_post-orthodontic_3d_den/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/medical_imaging/teethgenerator_a_two-stage_framework_for_paired_pre-_and_post-orthodontic_3d_den/) for clean math rendering, diagrams, and cross-venue search.
+
 # TeethGenerator: A Two-Stage Framework for Paired Pre- and Post-Orthodontic 3D Dental Data Generation
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.04685](https://arxiv.org/abs/2507.04685)  
 **Code**: [https://github.com/lcshhh/teeth_generator](https://github.com/lcshhh/teeth_generator)  
 **Area**: Medical Imaging / 3D Generation
-**Keywords**: orthodontic data generation, 3D dental model, VQ-VAE, diffusion model, paired data synthesis
+**Keywords**: orthodontic data generation, 3D dental model, VQ-VAE, diffusion model, paired data synthesis  
+**Web**: [https://en.papernotes.org/ICCV2025/medical_imaging/teethgenerator_a_two-stage_framework_for_paired_pre-_and_post-orthodontic_3d_den/](https://en.papernotes.org/ICCV2025/medical_imaging/teethgenerator_a_two-stage_framework_for_paired_pre-_and_post-orthodontic_3d_den/)  
 
 ## TL;DR
 

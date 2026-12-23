@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4a380e2c08e8c3a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/semantic_library_adaptation_lora_retrieval_and_fusion_for_open-vocabulary_semant/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/semantic_library_adaptation_lora_retrieval_and_fusion_for_open-vocabulary_semant/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semantic Library Adaptation: LoRA Retrieval and Fusion for Open-Vocabulary Semantic Segmentation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.21780](https://arxiv.org/abs/2503.21780)  
 **Code**: [https://thegoodailab.org/semla](https://thegoodailab.org/semla)  
 **Area**: Segmentation / Domain Adaptation  
-**Keywords**: Open-vocabulary semantic segmentation, LoRA adapters, domain adaptation, test-time adaptation, CLIP
+**Keywords**: Open-vocabulary semantic segmentation, LoRA adapters, domain adaptation, test-time adaptation, CLIP  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/semantic_library_adaptation_lora_retrieval_and_fusion_for_open-vocabulary_semant/](https://en.papernotes.org/CVPR2025/segmentation/semantic_library_adaptation_lora_retrieval_and_fusion_for_open-vocabulary_semant/)  
 
 ## TL;DR
 

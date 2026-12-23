@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4f117858c2840c7c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/physics/from_generalist_to_specialist_representation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/physics/from_generalist_to_specialist_representation/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Generalist to Specialist Representation
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.12733](https://arxiv.org/abs/2605.12733)  
 **Code**: None  
 **Area**: Representation Learning Theory / Causal Identifiability  
-**Keywords**: identifiability, task-relevant representation, nonparametric, sparsity, world model
+**Keywords**: identifiability, task-relevant representation, nonparametric, sparsity, world model  
+**Web**: [https://en.papernotes.org/ICML2026/physics/from_generalist_to_specialist_representation/](https://en.papernotes.org/ICML2026/physics/from_generalist_to_specialist_representation/)  
 
 ## TL;DR
 This paper provides the first fully nonparametric (no intervention, no functional constraints) proof for two-layer hierarchical identifiability: the temporal-task structure is identifiable via CI tests from a collider perspective, and task-relevant latents can be disentangled from generalist representations through sparsity regularization.

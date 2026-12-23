@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f3ed3d94b822415a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/audio_speech/video-guided_foley_sound_generation_with_multimodal_controls/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/audio_speech/video-guided_foley_sound_generation_with_multimodal_controls/) for clean math rendering, diagrams, and cross-venue search.
+
 # MultiFoley: Video-Guided Foley Sound Generation with Multimodal Controls
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.17698](https://arxiv.org/abs/2411.17698)  
 **Code**: [https://ificl.github.io/MultiFoley/](https://ificl.github.io/MultiFoley/)  
 **Area**: Audio and Speech / Generative Models  
-**Keywords**: Foley Sound Generation, Video-to-Audio, Diffusion Model, Multimodal Control, Audio-Visual Synchronization
+**Keywords**: Foley Sound Generation, Video-to-Audio, Diffusion Model, Multimodal Control, Audio-Visual Synchronization  
+**Web**: [https://en.papernotes.org/CVPR2025/audio_speech/video-guided_foley_sound_generation_with_multimodal_controls/](https://en.papernotes.org/CVPR2025/audio_speech/video-guided_foley_sound_generation_with_multimodal_controls/)  
 
 ## TL;DR
 

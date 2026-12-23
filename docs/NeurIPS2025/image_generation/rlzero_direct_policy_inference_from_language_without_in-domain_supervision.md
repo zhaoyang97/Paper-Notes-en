@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aa9252c887eae327
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/rlzero_direct_policy_inference_from_language_without_in-domain_supervision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/rlzero_direct_policy_inference_from_language_without_in-domain_supervision/) for clean math rendering, diagrams, and cross-venue search.
+
 # RLZero: Direct Policy Inference from Language Without In-Domain Supervision
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2412.05718](https://arxiv.org/abs/2412.05718)  
 **Code**: None  
 **Area**: Image Generation
-**Keywords**: Zero-shot policy inference, language-conditioned RL, video generation models, unsupervised RL, cross-embodiment transfer
+**Keywords**: Zero-shot policy inference, language-conditioned RL, video generation models, unsupervised RL, cross-embodiment transfer  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/rlzero_direct_policy_inference_from_language_without_in-domain_supervision/](https://en.papernotes.org/NeurIPS2025/image_generation/rlzero_direct_policy_inference_from_language_without_in-domain_supervision/)  
 
 ## TL;DR
 

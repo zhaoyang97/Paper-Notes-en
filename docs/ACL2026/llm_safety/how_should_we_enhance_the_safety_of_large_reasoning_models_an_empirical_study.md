@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 29e15d9f75b38b13
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/how_should_we_enhance_the_safety_of_large_reasoning_models_an_empirical_study/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/how_should_we_enhance_the_safety_of_large_reasoning_models_an_empirical_study/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Should We Enhance the Safety of Large Reasoning Models: An Empirical Study
 
 **Conference**: ACL 2026  
 **arXiv**: [2505.15404](https://arxiv.org/abs/2505.15404)  
 **Code**: [GitHub](https://github.com/thu-coai/LRM-Safety-Study)  
 **Area**: LLM Safety / Reasoning Models  
-**Keywords**: Reasoning model safety, risk reasoning patterns, weak vacillation, safety distillation, short reasoning chains.
+**Keywords**: Reasoning model safety, risk reasoning patterns, weak vacillation, safety distillation, short reasoning chains.  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/how_should_we_enhance_the_safety_of_large_reasoning_models_an_empirical_study/](https://en.papernotes.org/ACL2026/llm_safety/how_should_we_enhance_the_safety_of_large_reasoning_models_an_empirical_study/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 66d3950b3ef3a310
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/traj-coa_patient_trajectory_modeling_via_chain-of-agents_for_lung_cancer_risk_pr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/traj-coa_patient_trajectory_modeling_via_chain-of-agents_for_lung_cancer_risk_pr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Traj-CoA: Patient Trajectory Modeling via Chain-of-Agents for Lung Cancer Risk Prediction
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2510.10454](https://arxiv.org/abs/2510.10454)  
 **Code**: None  
 **Area**: LLM Agent  
-**Keywords**: multi-agent system, EHR, patient trajectory, temporal reasoning, lung cancer prediction
+**Keywords**: multi-agent system, EHR, patient trajectory, temporal reasoning, lung cancer prediction  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/traj-coa_patient_trajectory_modeling_via_chain-of-agents_for_lung_cancer_risk_pr/](https://en.papernotes.org/NeurIPS2025/llm_agent/traj-coa_patient_trajectory_modeling_via_chain-of-agents_for_lung_cancer_risk_pr/)  
 
 ## TL;DR
 This paper proposes Traj-CoA, a multi-agent framework that employs a chain-of-agents architecture with an EHRMem long-term memory module to perform temporal reasoning over long, noisy longitudinal EHRs. The framework surpasses ML/DL/BERT/LLM baselines on zero-shot lung cancer risk prediction tasks (5-year EHR data, up to 160k tokens).

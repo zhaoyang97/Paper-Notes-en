@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 17e017aea0585ecb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/few-shot_personalized_scanpath_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/few-shot_personalized_scanpath_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Few-Shot Personalized Scanpath Prediction
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.05499](https://arxiv.org/abs/2504.05499)  
 **Code**: [https://github.com/cvlab-stonybrook/few-shot-scanpath](https://github.com/cvlab-stonybrook/few-shot-scanpath)  
 **Area**: Video Understanding  
-**Keywords**: Scanpath Prediction, Few-Shot Learning, Personalization, Subject Embedding, Eye Tracking
+**Keywords**: Scanpath Prediction, Few-Shot Learning, Personalization, Subject Embedding, Eye Tracking  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/few-shot_personalized_scanpath_prediction/](https://en.papernotes.org/CVPR2025/human_understanding/few-shot_personalized_scanpath_prediction/)  
 
 ## TL;DR
 

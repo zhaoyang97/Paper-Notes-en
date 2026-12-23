@@ -14,6 +14,9 @@ content_hash: 83eb92949da72ea0
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/interpretability/beliefs_in_feedback_factored_representations_of_interacting_agents_in_transforme/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/interpretability/beliefs_in_feedback_factored_representations_of_interacting_agents_in_transforme/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beliefs in feedback: Factored representations of interacting agents in transformers
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=cm0fjA9Pwf](https://openreview.net/forum?id=cm0fjA9Pwf)  
 **Code**: [https://github.com/xorlabs-research/feedback-transducers](https://github.com/xorlabs-research/feedback-transducers)  
 **Area**: Interpretability  
-**Keywords**: mechanistic interpretability, belief state geometry, factored representations, feedback transducers, causal intervention
+**Keywords**: mechanistic interpretability, belief state geometry, factored representations, feedback transducers, causal intervention  
+**Web**: [https://en.papernotes.org/ICLR2027/interpretability/beliefs_in_feedback_factored_representations_of_interacting_agents_in_transforme/](https://en.papernotes.org/ICLR2027/interpretability/beliefs_in_feedback_factored_representations_of_interacting_agents_in_transforme/)  
 
 ## TL;DR
 This paper develops a computational-mechanics theory for agents interacting in feedback loops—proving that any joint stochastic process decomposes into feedback-coupled transducers with factorized Bayesian beliefs—and demonstrates that transformers trained on next-token prediction linearly encode these per-agent beliefs in causally steerable residual-stream subspaces whose dimensionality scales linearly with agent count, whereas coarse-graining destroys factorization and forces higher-dimensional representations.

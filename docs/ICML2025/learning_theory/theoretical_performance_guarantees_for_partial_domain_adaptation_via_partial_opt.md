@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 77dcd2443b3936fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/learning_theory/theoretical_performance_guarantees_for_partial_domain_adaptation_via_partial_opt/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/learning_theory/theoretical_performance_guarantees_for_partial_domain_adaptation_via_partial_opt/) for clean math rendering, diagrams, and cross-venue search.
+
 # Theoretical Performance Guarantees for Partial Domain Adaptation via Partial Optimal Transport
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.02712](https://arxiv.org/abs/2506.02712)  
 **Code**: None  
 **Area**: Transfer Learning / Optimal Transport  
-**Keywords**: partial domain adaptation, partial optimal transport, Wasserstein distance, generalization bounds, WARMPOT
+**Keywords**: partial domain adaptation, partial optimal transport, Wasserstein distance, generalization bounds, WARMPOT  
+**Web**: [https://en.papernotes.org/ICML2025/learning_theory/theoretical_performance_guarantees_for_partial_domain_adaptation_via_partial_opt/](https://en.papernotes.org/ICML2025/learning_theory/theoretical_performance_guarantees_for_partial_domain_adaptation_via_partial_opt/)  
 
 ## TL;DR
 This paper derives generalization bounds for Partial Domain Adaptation (PDA) based on the theory of partial optimal transport, proves the rationality of using partial Wasserstein distance as the domain alignment term alongside the proposed theoretically-driven weighting scheme, and subsequently develops a practical algorithm named WARMPOT.

@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: 1badf937324822b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/controlface_harnessing_facial_parametric_control_for_face_rigging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/controlface_harnessing_facial_parametric_control_for_face_rigging/) for clean math rendering, diagrams, and cross-venue search.
+
 # ControlFace: Harnessing Facial Parametric Control for Face Rigging
+
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/controlface_harnessing_facial_parametric_control_for_face_rigging/](https://en.papernotes.org/CVPR2025/human_understanding/controlface_harnessing_facial_parametric_control_for_face_rigging/)  
 
 | Property | Value |
 |------|------|

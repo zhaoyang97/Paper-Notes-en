@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 7764fb41405be31f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/a_bayesian_nonparametric_framework_for_learning_disentangled_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/a_bayesian_nonparametric_framework_for_learning_disentangled_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Bayesian Nonparametric Framework for Learning Disentangled Representations
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 7764fb41405be31f
 **Code**: TBD  
 **Area**: Representation Learning / Disentangled Representations / Bayesian Nonparametrics  
 **Keywords**: Disentangled representations, identifiability, Dirichlet process, hierarchical mixture prior, structured variational inference, amortized inference  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/a_bayesian_nonparametric_framework_for_learning_disentangled_representations/](https://en.papernotes.org/ICLR2026/self_supervised/a_bayesian_nonparametric_framework_for_learning_disentangled_representations/)  
 
 ## TL;DR
 This paper replaces the common isotropic Gaussian prior in VAEs with a **Bayesian nonparametric hierarchical mixture prior**. While preserving provable identifiability, it allows the number of mixture components for each generative factor to grow adaptively with the data, learning modular and compact disentangled representations without any additional regularization terms.

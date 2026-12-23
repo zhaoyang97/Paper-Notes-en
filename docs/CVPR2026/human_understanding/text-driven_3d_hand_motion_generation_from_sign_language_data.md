@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1104b70afd9b4074
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/text-driven_3d_hand_motion_generation_from_sign_language_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/text-driven_3d_hand_motion_generation_from_sign_language_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Text-Driven 3D Hand Motion Generation from Sign Language Data
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bensabath_Text-Driven_3D_Hand_Motion_Generation_from_Sign_Language_Data_CVPR_2026_paper.html)  
 **Code**: None (Project page https://imagine.enpc.fr/~leore.bensabath/HandMDM, authors commit to open-sourcing models and data)  
 **Area**: Human Understanding  
-**Keywords**: Hand motion generation, Text-conditioned diffusion, Sign language data, Data scaling, SMPL-X
+**Keywords**: Hand motion generation, Text-conditioned diffusion, Sign language data, Data scaling, SMPL-X  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/text-driven_3d_hand_motion_generation_from_sign_language_data/](https://en.papernotes.org/CVPR2026/human_understanding/text-driven_3d_hand_motion_generation_from_sign_language_data/)  
 
 ## TL;DR
 Utilizing large-scale sign language videos, sign language dictionaries, and LLMs, this work automatically constructs a dataset of 1.3 million "text-3D hand motion" pairs (BOBSL3DT). From this, the authors train HandMDM, a hand motion diffusion model driven by free-text descriptions (hand shape, position, finger/arm movement), which demonstrates strong generalization to unseen gestures, various sign languages, and non-sign language hand movements.

@@ -15,9 +15,13 @@ date: 2026-05-08
 content_hash: d4462fb764791322
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/graph_learning/practical_bayes-optimal_membership_inference_attacks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/graph_learning/practical_bayes-optimal_membership_inference_attacks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Practical Bayes-Optimal Membership Inference Attacks
 
-**Conference**: NeurIPS 2025
+**Conference**: NeurIPS 2025  
+**Web**: [https://en.papernotes.org/NeurIPS2025/graph_learning/practical_bayes-optimal_membership_inference_attacks/](https://en.papernotes.org/NeurIPS2025/graph_learning/practical_bayes-optimal_membership_inference_attacks/)  
 
 **arXiv**: [2505.24089](https://arxiv.org/abs/2505.24089)
 

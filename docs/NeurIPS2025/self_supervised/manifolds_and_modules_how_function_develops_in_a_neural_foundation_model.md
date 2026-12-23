@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fd530f06b993b2ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/self_supervised/manifolds_and_modules_how_function_develops_in_a_neural_foundation_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/self_supervised/manifolds_and_modules_how_function_develops_in_a_neural_foundation_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Manifolds and Modules: How Function Develops in a Neural Foundation Model
 
 **Conference**: NeurIPS 2025 Findings  
 **arXiv**: [2512.07869](https://arxiv.org/abs/2512.07869)  
 **Code**: [GitHub](https://github.com/cajal/fnn) (FNN Model) / [GitHub](https://github.com/dyballa/NeuralEncodingManifolds) (Analysis Tools)  
 **Area**: Computational Neuroscience / Self-Supervised Learning
-**Keywords**: Neural Foundation Models, Encoding Manifolds, Decoding Manifolds, Interpretability, Mouse Visual System
+**Keywords**: Neural Foundation Models, Encoding Manifolds, Decoding Manifolds, Interpretability, Mouse Visual System  
+**Web**: [https://en.papernotes.org/NeurIPS2025/self_supervised/manifolds_and_modules_how_function_develops_in_a_neural_foundation_model/](https://en.papernotes.org/NeurIPS2025/self_supervised/manifolds_and_modules_how_function_develops_in_a_neural_foundation_model/)  
 
 ## TL;DR
 

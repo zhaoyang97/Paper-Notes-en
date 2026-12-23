@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0ec05ff9904b4fc3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/impatient_users_confuse_ai_agents_high-fidelity_simulations_of_human_traits_for_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/impatient_users_confuse_ai_agents_high-fidelity_simulations_of_human_traits_for_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Impatient Users Confuse AI Agents: High-fidelity Simulations of Human Traits for Testing Agents
 
 **Conference**: ACL 2026 (Oral)  
 **arXiv**: [2510.04491](https://arxiv.org/abs/2510.04491)  
 **Code**: https://github.com/collinear-ai/tau-trait  
 **Area**: LLM Agent / Robustness Testing / Activation Guidance  
-**Keywords**: AI Agent Robustness, User Simulation, Activation Guidance, Persona Vectors, $\tau$-Bench
+**Keywords**: AI Agent Robustness, User Simulation, Activation Guidance, Persona Vectors, $\tau$-Bench  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/impatient_users_confuse_ai_agents_high-fidelity_simulations_of_human_traits_for_/](https://en.papernotes.org/ACL2026/llm_agent/impatient_users_confuse_ai_agents_high-fidelity_simulations_of_human_traits_for_/)  
 
 ## TL;DR
 The authors propose TraitBasis—a fine-tuning-free, model-agnostic, and lightweight method that extracts user trait directions like "impatient/confused/skeptical/incoherent" within the hidden space using contrastive activation differences. These directions can be scaled, combined, and injected during inference to simulate challenging users with high fidelity. Integrating this into $\tau$-Bench to create the $\tau$-trait benchmark, they found that frontier agent performance drops by 4%–20% on average (up to 46%) under varying user behaviors, exposing the illusion that high benchmark scores equate to real-world robustness.

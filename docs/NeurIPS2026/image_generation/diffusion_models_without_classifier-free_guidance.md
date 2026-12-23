@@ -13,13 +13,17 @@ date: 2026-10-26
 content_hash: 57864814fb51fbf0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/diffusion_models_without_classifier-free_guidance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/diffusion_models_without_classifier-free_guidance/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion Models without Classifier-free Guidance
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2502.12154](https://arxiv.org/abs/2502.12154)  
 **Code**: [https://github.com/tzco/Diffusion-wo-CFG](https://github.com/tzco/Diffusion-wo-CFG)  
 **Area**: Image Generation  
-**Keywords**: Diffusion Models, Classifier-free Guidance, Model Guidance, Inference Acceleration, Flow Matching
+**Keywords**: Diffusion Models, Classifier-free Guidance, Model Guidance, Inference Acceleration, Flow Matching  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/diffusion_models_without_classifier-free_guidance/](https://en.papernotes.org/NeurIPS2026/image_generation/diffusion_models_without_classifier-free_guidance/)  
 
 ## TL;DR
 Presents Model-guidance (MG), an innovative training objective that internalizes implicit Bayesian posterior conditioning into a single-pass network, completely eliminating Classifier-free Guidance (CFG) at inference, doubling generation throughput, and achieving a state-of-the-art 1.34 FID on ImageNet 256×256.

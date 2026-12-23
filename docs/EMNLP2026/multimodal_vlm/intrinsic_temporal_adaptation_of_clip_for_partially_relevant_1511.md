@@ -16,13 +16,17 @@ date: 2026-11-10
 content_hash: 2f928dddaab84299
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/multimodal_vlm/intrinsic_temporal_adaptation_of_clip_for_partially_relevant_1511/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/multimodal_vlm/intrinsic_temporal_adaptation_of_clip_for_partially_relevant_1511/) for clean math rendering, diagrams, and cross-venue search.
+
 # Intrinsic Temporal Adaptation of CLIP for Partially Relevant Video Retrieval
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1511/)  
 **Code**: [https://github.com/hynnsk/ITA](https://github.com/hynnsk/ITA)  
 **Area**: Multimodal VLM  
-**Keywords**: partially relevant video retrieval, CLIP temporal adaptation, grouped temporal attention, affinity-weighted gradient propagation, parameter-efficient fine-tuning
+**Keywords**: partially relevant video retrieval, CLIP temporal adaptation, grouped temporal attention, affinity-weighted gradient propagation, parameter-efficient fine-tuning  
+**Web**: [https://en.papernotes.org/EMNLP2026/multimodal_vlm/intrinsic_temporal_adaptation_of_clip_for_partially_relevant_1511/](https://en.papernotes.org/EMNLP2026/multimodal_vlm/intrinsic_temporal_adaptation_of_clip_for_partially_relevant_1511/)  
 
 ## TL;DR
 

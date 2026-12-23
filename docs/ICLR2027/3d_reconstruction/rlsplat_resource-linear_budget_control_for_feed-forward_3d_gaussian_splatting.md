@@ -15,6 +15,9 @@ content_hash: 7d4cd4565477c085
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/3d_reconstruction/rlsplat_resource-linear_budget_control_for_feed-forward_3d_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/3d_reconstruction/rlsplat_resource-linear_budget_control_for_feed-forward_3d_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # RLSplat: Resource-Linear Budget Control for Feed-forward 3D Gaussian Splatting
 
 **Conference**: ICLR 2027  
@@ -22,7 +25,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=rXxxRU7bET](https://openreview.net/forum?id=rXxxRU7bET)  
 **Code**: [https://github.com/mlvlab/RLSplat](https://github.com/mlvlab/RLSplat)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Feed-Forward 3D Gaussian Splatting, Budget-Controllable Reconstruction, Policy Optimization, Hierarchical Neighbor Attention, Resource-Linear Decoding
+**Keywords**: Feed-Forward 3D Gaussian Splatting, Budget-Controllable Reconstruction, Policy Optimization, Hierarchical Neighbor Attention, Resource-Linear Decoding  
+**Web**: [https://en.papernotes.org/ICLR2027/3d_reconstruction/rlsplat_resource-linear_budget_control_for_feed-forward_3d_gaussian_splatting/](https://en.papernotes.org/ICLR2027/3d_reconstruction/rlsplat_resource-linear_budget_control_for_feed-forward_3d_gaussian_splatting/)  
 
 ## TL;DR
 RLSplat reformulates budget-controllable feed-forward 3D Gaussian Splatting (FF3DGS) from dense prediction followed by pruning into direct budget allocation and local refinement, outperforming prior methods at every budget while running up to 4.1x faster with 9.6x less peak VRAM at low budgets.

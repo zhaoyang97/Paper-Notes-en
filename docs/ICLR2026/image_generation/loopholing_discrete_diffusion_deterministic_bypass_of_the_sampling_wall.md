@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 691fdc44fc327f54
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/loopholing_discrete_diffusion_deterministic_bypass_of_the_sampling_wall/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/loopholing_discrete_diffusion_deterministic_bypass_of_the_sampling_wall/) for clean math rendering, diagrams, and cross-venue search.
+
 # Loopholing Discrete Diffusion: Deterministic Bypass of the Sampling Wall
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.19304](https://arxiv.org/abs/2510.19304)  
 **Code**: [GitHub](https://github.com/ahn-ml/lddm)  
 **Area**: Discrete Diffusion Models / Text Generation  
-**Keywords**: Discrete diffusion, sampling wall, deterministic bypass, self-conditioning, non-autoregressive text generation
+**Keywords**: Discrete diffusion, sampling wall, deterministic bypass, self-conditioning, non-autoregressive text generation  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/loopholing_discrete_diffusion_deterministic_bypass_of_the_sampling_wall/](https://en.papernotes.org/ICLR2026/image_generation/loopholing_discrete_diffusion_deterministic_bypass_of_the_sampling_wall/)  
 
 ## TL;DR
 This paper identifies the "sampling wall" problem in discrete diffusion models (where categorical distribution information collapses into one-hot vectors after sampling) and proposes the Loopholing mechanism. By introducing a deterministic latent path to propagate rich distribution information, it reduces generation perplexity by up to 61%, significantly narrowing the gap with autoregressive models.

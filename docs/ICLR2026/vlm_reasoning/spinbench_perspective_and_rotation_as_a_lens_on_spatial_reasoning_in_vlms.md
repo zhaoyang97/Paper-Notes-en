@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c91d8ba43fc0db41
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/spinbench_perspective_and_rotation_as_a_lens_on_spatial_reasoning_in_vlms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/spinbench_perspective_and_rotation_as_a_lens_on_spatial_reasoning_in_vlms/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpinBench: Perspective and Rotation as a Lens on Spatial Reasoning in VLMs
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.25390](https://arxiv.org/abs/2509.25390)  
 **Code**: [https://spinbench25.github.io/](https://spinbench25.github.io/)  
 **Area**: Multimodal VLM  
-**Keywords**: Spatial Reasoning, Perspective Taking, Mental Rotation, VLM, Benchmark
+**Keywords**: Spatial Reasoning, Perspective Taking, Mental Rotation, VLM, Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/spinbench_perspective_and_rotation_as_a_lens_on_spatial_reasoning_in_vlms/](https://en.papernotes.org/ICLR2026/vlm_reasoning/spinbench_perspective_and_rotation_as_a_lens_on_spatial_reasoning_in_vlms/)  
 
 ## TL;DR
 

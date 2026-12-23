@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2af35d2438328a3d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/the_forecast_after_the_forecast_a_post-processing_shift_in_time_series/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/the_forecast_after_the_forecast_a_post-processing_shift_in_time_series/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Forecast After the Forecast: A Post-Processing Shift in Time Series
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 2af35d2438328a3d
 **Code**: To be confirmed  
 **Area**: Time Series Forecasting  
 **Keywords**: Post-processing adapter, Time series forecasting, Distribution calibration, Feature selection, Concept drift  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/the_forecast_after_the_forecast_a_post-processing_shift_in_time_series/](https://en.papernotes.org/ICLR2026/time_series/the_forecast_after_the_forecast_a_post-processing_shift_in_time_series/)  
 
 ## TL;DR
 This paper proposes $\delta$-Adapter: a lightweight post-processing module constrained by $\delta$, added before and after a frozen time series forecasting backbone. By utilizing input fine-tuning, output residual correction, sparse feature selection, and uncertainty calibration, it consistently improves prediction accuracy and interval coverage quality without modifying the model architecture or retraining the backbone.

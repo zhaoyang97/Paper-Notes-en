@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f6b6cce5774b314a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/object_detection/integration_of_deep_generative_anomaly_detection_algorithm_in_high-speed_industr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/object_detection/integration_of_deep_generative_anomaly_detection_algorithm_in_high-speed_industr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Integration of deep generative Anomaly Detection algorithm in high-speed industrial line
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.07577](https://arxiv.org/abs/2603.07577)  
 **Code**: None (Industrial closed-source)  
 **Area**: Others  
-**Keywords**: Anomaly Detection, GAN, Residual Autoencoder, Industrial Deployment, BFS Production Line, Real-time Inference
+**Keywords**: Anomaly Detection, GAN, Residual Autoencoder, Industrial Deployment, BFS Production Line, Real-time Inference  
+**Web**: [https://en.papernotes.org/CVPR2025/object_detection/integration_of_deep_generative_anomaly_detection_algorithm_in_high-speed_industr/](https://en.papernotes.org/CVPR2025/object_detection/integration_of_deep_generative_anomaly_detection_algorithm_in_high-speed_industr/)  
 
 ## TL;DR
 A semi-supervised anomaly detection framework based on GAN and Dual-stage Residual Autoencoder (DRAE) deployed for real-time online quality inspection on high-speed pharmaceutical BFS lines. Trained exclusively on normal samples, it achieves a single-patch inference time of 0.17 ms, optimizing reconstruction quality via Perlin noise augmentation and Noise Loss.

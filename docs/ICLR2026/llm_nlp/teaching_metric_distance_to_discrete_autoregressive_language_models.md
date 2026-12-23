@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2590299e2369aa2d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/teaching_metric_distance_to_discrete_autoregressive_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/teaching_metric_distance_to_discrete_autoregressive_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Teaching Metric Distance to Discrete Autoregressive Language Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 2590299e2369aa2d
 **Code**: No public code found  
 **Area**: LLM / NLP  
 **Keywords**: distance-aware supervision, discrete autoregressive models, soft target distribution, metric space, DIST2Loss  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/teaching_metric_distance_to_discrete_autoregressive_language_models/](https://en.papernotes.org/ICLR2026/llm_nlp/teaching_metric_distance_to_discrete_autoregressive_language_models/)  
 
 ## TL;DR
 

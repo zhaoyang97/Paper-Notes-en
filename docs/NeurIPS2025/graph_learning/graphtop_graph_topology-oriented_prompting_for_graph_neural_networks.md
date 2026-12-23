@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c454972f742f6318
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/graph_learning/graphtop_graph_topology-oriented_prompting_for_graph_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/graph_learning/graphtop_graph_topology-oriented_prompting_for_graph_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # GraphTOP: Graph Topology-Oriented Prompting for Graph Neural Networks
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.22451](https://arxiv.org/abs/2510.22451)  
 **Code**: [https://github.com/xbfu/GraphTOP](https://github.com/xbfu/GraphTOP)  
 **Area**: Graph Learning / Graph Prompting
-**Keywords**: Graph Prompting, Topology, Edge Rewiring, Pre-training, Gumbel-Softmax
+**Keywords**: Graph Prompting, Topology, Edge Rewiring, Pre-training, Gumbel-Softmax  
+**Web**: [https://en.papernotes.org/NeurIPS2025/graph_learning/graphtop_graph_topology-oriented_prompting_for_graph_neural_networks/](https://en.papernotes.org/NeurIPS2025/graph_learning/graphtop_graph_topology-oriented_prompting_for_graph_neural_networks/)  
 
 ## TL;DR
 This paper proposes GraphTOP, the first graph topology-oriented prompting framework, which formulates topology-oriented prompting as an edge rewiring problem and relaxes it into a continuous space via Gumbel-Softmax. GraphTOP outperforms six baseline methods across five datasets and four pre-training strategies.

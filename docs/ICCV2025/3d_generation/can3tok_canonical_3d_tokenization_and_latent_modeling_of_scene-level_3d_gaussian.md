@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9072daf4b82ca6b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_generation/can3tok_canonical_3d_tokenization_and_latent_modeling_of_scene-level_3d_gaussian/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_generation/can3tok_canonical_3d_tokenization_and_latent_modeling_of_scene-level_3d_gaussian/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can3Tok: Canonical 3D Tokenization and Latent Modeling of Scene-Level 3D Gaussians
 
 **Conference**: ICCV 2025  
 **arXiv**: [2508.01464](https://arxiv.org/abs/2508.01464)  
 **Code**: [https://github.com/Zerg-Overmind/Can3Tok](https://github.com/Zerg-Overmind/Can3Tok)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D Gaussian Splatting, Variational Autoencoder, Scene-Level 3D Generation, Canonical Tokens, Latent Space Modeling
+**Keywords**: 3D Gaussian Splatting, Variational Autoencoder, Scene-Level 3D Generation, Canonical Tokens, Latent Space Modeling  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_generation/can3tok_canonical_3d_tokenization_and_latent_modeling_of_scene-level_3d_gaussian/](https://en.papernotes.org/ICCV2025/3d_generation/can3tok_canonical_3d_tokenization_and_latent_modeling_of_scene-level_3d_gaussian/)  
 
 ## TL;DR
 

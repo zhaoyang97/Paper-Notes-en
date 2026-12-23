@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 99e04b1f5471ca37
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/localization_slam/a_direct_approach_to_viewing_graph_solvability/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/localization_slam/a_direct_approach_to_viewing_graph_solvability/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Direct Approach to Viewing Graph Solvability
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Viewing graph, solvability, fundamental matrix, Structure from Motion, multiview geometry
+**Keywords**: Viewing graph, solvability, fundamental matrix, Structure from Motion, multiview geometry  
+**Web**: [https://en.papernotes.org/ECCV2024/localization_slam/a_direct_approach_to_viewing_graph_solvability/](https://en.papernotes.org/ECCV2024/localization_slam/a_direct_approach_to_viewing_graph_solvability/)  
 
 ## TL;DR
 

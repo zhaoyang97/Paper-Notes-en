@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: fda88adc748cbba0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/hierarchical_value-decomposed_offline_reinforcement_learning_for_whole-body_cont/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/hierarchical_value-decomposed_offline_reinforcement_learning_for_whole-body_cont/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchical Value-Decomposed Offline Reinforcement Learning for Whole-Body Control
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: fda88adc748cbba0
 **Code**: [https://github.com/LAMDA-RL/HVD](https://github.com/LAMDA-RL/HVD)  
 **Area**: Robotics / Embodied AI, Offline Reinforcement Learning  
 **Keywords**: Whole-body control, high degrees of freedom, offline RL, value decomposition, imitation learning, Galaxea R1, imperfect data  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/hierarchical_value-decomposed_offline_reinforcement_learning_for_whole-body_cont/](https://en.papernotes.org/ICLR2026/robotics/hierarchical_value-decomposed_offline_reinforcement_learning_for_whole-body_cont/)  
 
 ## TL;DR
 Addressing the scarcity of expert data for high-DoF whole-body robots, HVD decomposes the value function of offline RL along the robot's kinematic structure (base/torso/arm). It performs value filtering from large-scale imperfect data and implements fine-grained credit assignment via temporal chunking, significantly outperforming imitation learning baselines on five tasks using a real 21-DoF humanoid robot.

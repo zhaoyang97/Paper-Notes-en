@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ff4c6f8c5ced1741
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_understanding/pite_pixel-temporal_alignment_for_large_video-language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_understanding/pite_pixel-temporal_alignment_for_large_video-language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # PiTe: Pixel-Temporal Alignment for Large Video-Language Model
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.07239](https://arxiv.org/abs/2409.07239)  
 **Code**: [https://github.com/yliu-cs/PiTe](https://github.com/yliu-cs/PiTe)  
 **Area**: Video Understanding / Vision-Language  
-**Keywords**: Large Video-Language Model, trajectory alignment, pixel-level, instruction tuning, video understanding
+**Keywords**: Large Video-Language Model, trajectory alignment, pixel-level, instruction tuning, video understanding  
+**Web**: [https://en.papernotes.org/ECCV2024/video_understanding/pite_pixel-temporal_alignment_for_large_video-language_model/](https://en.papernotes.org/ECCV2024/video_understanding/pite_pixel-temporal_alignment_for_large_video-language_model/)  
 
 ## TL;DR
 The PiTe model is proposed to achieve spatiotemporal video-language alignment at the pixel level using object trajectories. The PiTe-143k dataset is constructed, and the method significantly outperforms existing approaches in zero-shot QA, temporal localization, and dense captioning tasks.

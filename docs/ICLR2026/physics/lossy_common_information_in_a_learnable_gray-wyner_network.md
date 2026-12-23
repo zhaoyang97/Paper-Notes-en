@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1acca3ff67fbbe0c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/lossy_common_information_in_a_learnable_gray-wyner_network/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/lossy_common_information_in_a_learnable_gray-wyner_network/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lossy Common Information in a Learnable Gray-Wyner Network
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 1acca3ff67fbbe0c
 **Code**: [github.com/adeandrade/research](https://github.com/adeandrade/research)  
 **Area**: Physics & Scientific Computing  
 **Keywords**: Gray-Wyner Network, Lossy Common Information, transmit-receive tradeoff, multi-task coding, learnable entropy models  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/lossy_common_information_in_a_learnable_gray-wyner_network/](https://en.papernotes.org/ICLR2026/physics/lossy_common_information_in_a_learnable_gray-wyner_network/)  
 
 ## TL;DR
 The authors implement the classic information-theoretic Gray-Wyner Network as a learnable three-channel codec, utilizing a $\beta$-parameterized objective to decouple "common" and "private" information between two vision tasks while enabling an adjustable tradeoff between "transmit rate" and "receive rate."

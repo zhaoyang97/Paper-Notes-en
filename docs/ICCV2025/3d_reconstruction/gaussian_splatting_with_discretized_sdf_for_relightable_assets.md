@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 67abf5e0bf0e24bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/gaussian_splatting_with_discretized_sdf_for_relightable_assets/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/gaussian_splatting_with_discretized_sdf_for_relightable_assets/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gaussian Splatting with Discretized SDF for Relightable Assets
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.15629](https://arxiv.org/abs/2507.15629)  
 **Code**: [https://github.com/NK-CS-ZZL/DiscretizedSDF](https://github.com/NK-CS-ZZL/DiscretizedSDF)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Inverse Rendering, 3D Gaussian Splatting, Discretized SDF, Geometry Regularization, Relighting
+**Keywords**: Inverse Rendering, 3D Gaussian Splatting, Discretized SDF, Geometry Regularization, Relighting  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/gaussian_splatting_with_discretized_sdf_for_relightable_assets/](https://en.papernotes.org/ICCV2025/3d_reconstruction/gaussian_splatting_with_discretized_sdf_for_relightable_assets/)  
 
 ## TL;DR
 

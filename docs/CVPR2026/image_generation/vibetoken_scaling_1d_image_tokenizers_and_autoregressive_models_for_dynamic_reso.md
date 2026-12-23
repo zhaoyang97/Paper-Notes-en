@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f01bbecbf7c40c64
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/vibetoken_scaling_1d_image_tokenizers_and_autoregressive_models_for_dynamic_reso/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/vibetoken_scaling_1d_image_tokenizers_and_autoregressive_models_for_dynamic_reso/) for clean math rendering, diagrams, and cross-venue search.
+
 # VibeToken: Scaling 1D Image Tokenizers and Autoregressive Models for Dynamic Resolution Generations
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Patel_VibeToken_Scaling_1D_Image_Tokenizers_and_Autoregressive_Models_for_Dynamic_CVPR_2026_paper.html)  
 **Code**: https://github.com/SonyResearch/VibeToken  
 **Area**: Image Generation  
-**Keywords**: 1D Image Tokenizer, Autoregressive Generation, Arbitrary Resolution, Dynamic Token Length, Computational Efficiency
+**Keywords**: 1D Image Tokenizer, Autoregressive Generation, Arbitrary Resolution, Dynamic Token Length, Computational Efficiency  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/vibetoken_scaling_1d_image_tokenizers_and_autoregressive_models_for_dynamic_reso/](https://en.papernotes.org/CVPR2026/image_generation/vibetoken_scaling_1d_image_tokenizers_and_autoregressive_models_for_dynamic_reso/)  
 
 ## TL;DR
 VibeToken proposes a "resolution-agnostic" 1D Transformer tokenizer that compresses images of arbitrary resolutions/aspect ratios into 32–256 dynamic-length discrete tokens. Paired with a constant-compute autoregressive generator, VibeToken-Gen, it generates 1024×1024 images (3.94 gFID) using only 64 tokens. The inference FLOPs are 63× lower than LlamaGen, flattening the AR generation compute curve from "quadratic growth with resolution" to a horizontal line.

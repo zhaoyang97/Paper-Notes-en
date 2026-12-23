@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: c565e970f2cb2d93
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/optimizing_decomposition_for_optimal_claim_verification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/optimizing_decomposition_for_optimal_claim_verification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optimizing Decomposition for Optimal Claim Verification
 
 **Conference**: ACL 2025  
@@ -21,6 +24,7 @@ content_hash: c565e970f2cb2d93
 **Code**: [github.com/yining610/dynamic-decomposition](https://github.com/yining610/dynamic-decomposition)  
 **Area**: Other  
 **Keywords**: Decompose-Then-Verify, atomicity, reinforcement learning, PPO, fact-checking  
+**Web**: [https://en.papernotes.org/ACL2025/others/optimizing_decomposition_for_optimal_claim_verification/](https://en.papernotes.org/ACL2025/others/optimizing_decomposition_for_optimal_claim_verification/)  
 
 ## TL;DR
 

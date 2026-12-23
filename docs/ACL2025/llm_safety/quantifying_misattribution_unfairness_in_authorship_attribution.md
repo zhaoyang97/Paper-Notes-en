@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 838cc62819a2063b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/quantifying_misattribution_unfairness_in_authorship_attribution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/quantifying_misattribution_unfairness_in_authorship_attribution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quantifying Misattribution Unfairness in Authorship Attribution
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.02321](https://arxiv.org/abs/2506.02321)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Authorship Attribution, Fairness, Misattribution, Embedding Distribution, Ranking Bias
+**Keywords**: Authorship Attribution, Fairness, Misattribution, Embedding Distribution, Ranking Bias  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/quantifying_misattribution_unfairness_in_authorship_attribution/](https://en.papernotes.org/ACL2025/llm_safety/quantifying_misattribution_unfairness_in_authorship_attribution/)  
 
 ## TL;DR
 This paper proposes the $\text{MAUI}_k$ metric to quantify "misattribution unfairness" in authorship attribution systems—where certain authors are systematically more likely to be falsely identified as suspect authors. The study reveals that this unfairness is highly correlated with the distance of the author's embedding to the centroid in the vector space.

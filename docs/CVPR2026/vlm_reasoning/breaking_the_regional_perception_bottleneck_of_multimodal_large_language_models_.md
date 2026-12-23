@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1a83c4a2d3a22906
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/breaking_the_regional_perception_bottleneck_of_multimodal_large_language_models_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/breaking_the_regional_perception_bottleneck_of_multimodal_large_language_models_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Breaking the Regional Perception Bottleneck of Multimodal Large Language Models via External Reasoning Framework
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 1a83c4a2d3a22906
 **Code**: None  
 **Area**: Multimodal VLM  
 **Keywords**: Regional perception, visual grounding, Multimodal MCTS, reasoning scaling, feature alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/breaking_the_regional_perception_bottleneck_of_multimodal_large_language_models_/](https://en.papernotes.org/CVPR2026/vlm_reasoning/breaking_the_regional_perception_bottleneck_of_multimodal_large_language_models_/)  
 
 ## TL;DR
 This paper identifies that the true bottleneck for Multimodal Large Language Models (MLLMs) in pixel-level grounding lies not in "seeing the region" but in the "translating the region into coordinates" (semantics refinement) stage. It proposes R-Ground, an external reasoning framework based on Multimodal Monte Carlo Tree Search (MCTS), which directs computational power specifically to this stage, enabling a 7B model to outperform a 72B model on the RefCOCO series.

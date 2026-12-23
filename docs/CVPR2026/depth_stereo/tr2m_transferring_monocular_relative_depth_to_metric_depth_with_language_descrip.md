@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 1416e024015b2c94
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/depth_stereo/tr2m_transferring_monocular_relative_depth_to_metric_depth_with_language_descrip/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/depth_stereo/tr2m_transferring_monocular_relative_depth_to_metric_depth_with_language_descrip/) for clean math rendering, diagrams, and cross-venue search.
+
 # TR2M: Transferring Monocular Relative Depth to Metric Depth with Language Descriptions and Dual-Level Scale-Oriented Contrast
 
 **Conference**: CVPR2026  
@@ -23,7 +26,8 @@ content_hash: 1416e024015b2c94
 **Code**: [GitHub](https://github.com/BeileiCui/TR2M)  
 **Institution**: The Chinese University of Hong Kong
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Monocular Depth Estimation, Relative to Metric Depth, Language Descriptions, Cross-modal Attention, Contrastive Learning, Pixel-level Scaling
+**Keywords**: Monocular Depth Estimation, Relative to Metric Depth, Language Descriptions, Cross-modal Attention, Contrastive Learning, Pixel-level Scaling  
+**Web**: [https://en.papernotes.org/CVPR2026/depth_stereo/tr2m_transferring_monocular_relative_depth_to_metric_depth_with_language_descrip/](https://en.papernotes.org/CVPR2026/depth_stereo/tr2m_transferring_monocular_relative_depth_to_metric_depth_with_language_descrip/)  
 
 ## TL;DR
 

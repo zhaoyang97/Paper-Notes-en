@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c64655cd2d50451d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/stop_summation_minform_credit_assignment_is_all_process_rewa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/stop_summation_minform_credit_assignment_is_all_process_rewa/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stop Summation: Min-Form Credit Assignment Is All Process Reward Model Needs for Reasoning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2504.15275](https://arxiv.org/abs/2504.15275)  
 **Code**: [github.com/CJReinforce/PURE](https://github.com/CJReinforce/PURE)  
 **Area**: LLM Reasoning
-**Keywords**: Process Reward Model, Credit Assignment, Reward Hacking, Min-Form, Reinforcement Learning
+**Keywords**: Process Reward Model, Credit Assignment, Reward Hacking, Min-Form, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/stop_summation_minform_credit_assignment_is_all_process_rewa/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/stop_summation_minform_credit_assignment_is_all_process_rewa/)  
 
 ## TL;DR
 PURE identifies the root cause of reward hacking induced by PRMs as the standard sum-form credit assignment in RL ($V(s) = \sum \gamma^t r_t$), and proposes a min-form alternative ($V(s) = \min_{t' \geq t} r_{t'}$). By constraining the value function to the minimum of future rewards rather than their cumulative sum, PURE significantly mitigates reward hacking—achieving reasoning performance comparable to rule-based reward methods using only 30% of the training steps.

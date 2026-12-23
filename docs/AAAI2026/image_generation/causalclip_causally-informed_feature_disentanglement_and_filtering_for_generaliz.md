@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8c1f53cba04cfcd2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/causalclip_causally-informed_feature_disentanglement_and_filtering_for_generaliz/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/causalclip_causally-informed_feature_disentanglement_and_filtering_for_generaliz/) for clean math rendering, diagrams, and cross-venue search.
+
 # CausalCLIP: Causally-Informed Feature Disentanglement and Filtering for Generalizable Detection of Generated Images
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.13285](https://arxiv.org/abs/2512.13285)  
 **Code**: Unavailable  
 **Area**: Image Generation
-**Keywords**: Generated image detection, causal reasoning, CLIP, feature disentanglement, adversarial training
+**Keywords**: Generated image detection, causal reasoning, CLIP, feature disentanglement, adversarial training  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/causalclip_causally-informed_feature_disentanglement_and_filtering_for_generaliz/](https://en.papernotes.org/AAAI2026/image_generation/causalclip_causally-informed_feature_disentanglement_and_filtering_for_generaliz/)  
 
 ## TL;DR
 

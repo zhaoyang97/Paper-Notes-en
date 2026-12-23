@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 533f9a16963c7c40
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/temporal_generalization_a_reality_check/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/temporal_generalization_a_reality_check/) for clean math rendering, diagrams, and cross-venue search.
+
 # Temporal Generalization: A Reality Check
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 533f9a16963c7c40
 **Code**: https://github.com/divyam3897/TG  
 **Area**: Time Series / Temporal Generalization / Distribution Shift  
 **Keywords**: Temporal Generalization, Distribution Shift, Parameter Interpolation, Parameter Extrapolation, Continual Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/temporal_generalization_a_reality_check/](https://en.papernotes.org/ICLR2026/time_series/temporal_generalization_a_reality_check/)  
 
 ## TL;DR
 This paper systematically evaluates the practice of interpolating or extrapolating future model parameters using historical checkpoints under a strict "no future data" setting. It finds that model averaging and Taylor extrapolation are generally inferior to simply using the most recent model; while simple parameter scaling is relatively stable for some language tasks, it is not a universal solution.

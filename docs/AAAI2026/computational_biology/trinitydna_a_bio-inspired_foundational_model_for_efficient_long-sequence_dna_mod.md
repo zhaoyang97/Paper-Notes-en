@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: dc3145f2c633cd83
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/computational_biology/trinitydna_a_bio-inspired_foundational_model_for_efficient_long-sequence_dna_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/computational_biology/trinitydna_a_bio-inspired_foundational_model_for_efficient_long-sequence_dna_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # TrinityDNA: A Bio-Inspired Foundational Model for Efficient Long-Sequence DNA Modeling
 
 **Conference**: AAAI 2026
 **arXiv**: [2507.19229](https://arxiv.org/abs/2507.19229)  
 **Code**: Not released  
 **Area**: AI for Science / Genomics
-**Keywords**: DNA foundation model, long-sequence modeling, reverse complement, groove fusion, multi-window attention, evolutionary training strategy
+**Keywords**: DNA foundation model, long-sequence modeling, reverse complement, groove fusion, multi-window attention, evolutionary training strategy  
+**Web**: [https://en.papernotes.org/AAAI2026/computational_biology/trinitydna_a_bio-inspired_foundational_model_for_efficient_long-sequence_dna_mod/](https://en.papernotes.org/AAAI2026/computational_biology/trinitydna_a_bio-inspired_foundational_model_for_efficient_long-sequence_dna_mod/)  
 
 ## TL;DR
 TrinityDNA is a bio-inspired DNA foundation model integrating three innovations: a Groove Fusion module for capturing major/minor groove structural features, a Gated Reverse Complement mechanism for handling double-strand complementary symmetry, and Sliding Multi-Window Attention for multi-scale long-range dependency modeling. Combined with an Evolutionary Training Strategy (ETS) progressing from prokaryotes to eukaryotes, TrinityDNA achieves an average MCC of 0.708 across 15 GUE benchmark tasks (surpassing NT with 2.5B parameters), leads on both prokaryotic and eukaryotic zero-shot tasks across 19 benchmarks, and introduces a new CDS annotation benchmark for long-sequence inference evaluation.

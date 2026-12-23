@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 8371ddb8a446692f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/supermat_physically_consistent_pbr_material_estimation_at_interactive_rates/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/supermat_physically_consistent_pbr_material_estimation_at_interactive_rates/) for clean math rendering, diagrams, and cross-venue search.
+
 # SuperMat: Physically Consistent PBR Material Estimation at Interactive Rates
 
 ## Metadata
@@ -17,6 +20,7 @@ content_hash: 8371ddb8a446692f
 - **Code**: [Project Page](https://hyj542682306.github.io/SuperMat/)
 - **Area**: 3D Vision
 - **Keywords**: PBR material decomposition, single-step inference, end-to-end training, re-render loss, 3D material estimation
+- **Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/supermat_physically_consistent_pbr_material_estimation_at_interactive_rates/](https://en.papernotes.org/ICCV2025/3d_reconstruction/supermat_physically_consistent_pbr_material_estimation_at_interactive_rates/)
 
 ## TL;DR
 

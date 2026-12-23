@@ -15,6 +15,9 @@ tags:
 - reinforcement learning
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_reasoning/ares_adaptive_reasoning_effort_selection_for_efficient_llm_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_reasoning/ares_adaptive_reasoning_effort_selection_for_efficient_llm_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ares: Adaptive Reasoning Effort Selection for Efficient LLM Agents
 
 **Conference**: NeurIPS 2026  
@@ -22,7 +25,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=VbY7iyZuyN](https://openreview.net/forum?id=VbY7iyZuyN)  
 **Paper**: [https://arxiv.org/abs/2603.07915](https://arxiv.org/abs/2603.07915)  
 **Area**: Reasoning  
-**Keywords**: LLM agents, reasoning effort selection, test-time compute efficiency, dynamic budget allocation, reinforcement learning
+**Keywords**: LLM agents, reasoning effort selection, test-time compute efficiency, dynamic budget allocation, reinforcement learning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_reasoning/ares_adaptive_reasoning_effort_selection_for_efficient_llm_agents/](https://en.papernotes.org/NeurIPS2026/llm_reasoning/ares_adaptive_reasoning_effort_selection_for_efficient_llm_agents/)  
 
 ## TL;DR
 Ares introduces a lightweight per-step reasoning router that adaptively selects the minimum sufficient reasoning effort level for each step in multi-turn agent interactions, cutting reasoning tokens by up to 52.7% while preserving task success rates.

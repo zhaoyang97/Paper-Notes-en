@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6d60164b16f011a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/object_detection/unbiased_object_detection_beyond_frequency_with_visually_prompted_image_synthesi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/object_detection/unbiased_object_detection_beyond_frequency_with_visually_prompted_image_synthesi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unbiased Object Detection Beyond Frequency with Visually Prompted Image Synthesis
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 6d60164b16f011a4
 **Code**: https://github.com/NUST-Machine-Intelligence-Laboratory/Beyond_Freq  
 **Area**: Object Detection / Data Augmentation / Controllable Diffusion Generation  
 **Keywords**: Detection Debiasing, Layout-to-Image Synthesis, Representation Score, Visual Blueprint, Generative Alignment  
+**Web**: [https://en.papernotes.org/ICLR2026/object_detection/unbiased_object_detection_beyond_frequency_with_visually_prompted_image_synthesi/](https://en.papernotes.org/ICLR2026/object_detection/unbiased_object_detection_beyond_frequency_with_visually_prompted_image_synthesi/)  
 
 ## TL;DR
 To address category, size, and location biases in object detection training data, this paper proposes a "Diagnosis-Synthesis" debiasing framework. It identifies truly under-represented data groups using a **Representation Score (RS)** that goes beyond frequency. It recalibrates layouts based on RS and synthesizes high-fidelity samples using a **Visual Blueprint** (color rectangle pixel conditions) combined with **Dual Generative Alignment**. This approach improves rare classes by 3.6 mAP and large objects by 4.4 mAP, achieving a layout accuracy 15.9 mAP higher than the previous L2I SOTA.

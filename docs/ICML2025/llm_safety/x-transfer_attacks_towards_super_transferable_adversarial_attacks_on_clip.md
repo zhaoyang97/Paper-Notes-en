@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 97b03808276aa9e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/x-transfer_attacks_towards_super_transferable_adversarial_attacks_on_clip/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/x-transfer_attacks_towards_super_transferable_adversarial_attacks_on_clip/) for clean math rendering, diagrams, and cross-venue search.
+
 # X-Transfer Attacks: Towards Super Transferable Adversarial Attacks on CLIP
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.05528](https://arxiv.org/abs/2505.05528)  
 **Code**: [GitHub](https://github.com/HanxunH/X-Transfer)  
 **Area**: AI Safety / Adversarial Attacks  
-**Keywords**: adversarial attack, CLIP, universal adversarial perturbation, transferability, surrogate scaling
+**Keywords**: adversarial attack, CLIP, universal adversarial perturbation, transferability, surrogate scaling  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/x-transfer_attacks_towards_super_transferable_adversarial_attacks_on_clip/](https://en.papernotes.org/ICML2025/llm_safety/x-transfer_attacks_towards_super_transferable_adversarial_attacks_on_clip/)  
 
 ## TL;DR
 

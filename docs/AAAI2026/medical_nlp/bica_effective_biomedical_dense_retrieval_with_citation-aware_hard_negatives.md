@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9a0c3403ab46b458
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_nlp/bica_effective_biomedical_dense_retrieval_with_citation-aware_hard_negatives/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_nlp/bica_effective_biomedical_dense_retrieval_with_citation-aware_hard_negatives/) for clean math rendering, diagrams, and cross-venue search.
+
 # BiCA: Effective Biomedical Dense Retrieval with Citation-Aware Hard Negatives
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.08029](https://arxiv.org/abs/2511.08029)  
 **Code**: [bisect-group/BiCA](https://github.com/bisect-group/BiCA)  
 **Area**: Medical Imaging
-**Keywords**: dense retrieval, hard negative mining, citation graph, biomedical IR, PubMed
+**Keywords**: dense retrieval, hard negative mining, citation graph, biomedical IR, PubMed  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_nlp/bica_effective_biomedical_dense_retrieval_with_citation-aware_hard_negatives/](https://en.papernotes.org/AAAI2026/medical_nlp/bica_effective_biomedical_dense_retrieval_with_citation-aware_hard_negatives/)  
 
 ## TL;DR
 

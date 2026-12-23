@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: f023629bed594552
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/medical_nlp/evolve_evaluating_and_optimizing_llms_for_in-context_exploration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/medical_nlp/evolve_evaluating_and_optimizing_llms_for_in-context_exploration/) for clean math rendering, diagrams, and cross-venue search.
+
 # EVOLvE: Evaluating and Optimizing LLMs For In-Context Exploration
 
 **Conference**: ICML2025  
@@ -23,6 +26,7 @@ content_hash: f023629bed594552
 **Code**: [allenanie/EVOLvE](https://github.com/allenanie/EVOLvE)  
 **Area**: LLM Exploration / Reinforcement Learning / Bandit  
 **Keywords**: In-Context Exploration, Multi-Armed Bandit, Contextual Bandit, UCB, Algorithm Distillation, Exploration-Exploitation  
+**Web**: [https://en.papernotes.org/ICML2025/medical_nlp/evolve_evaluating_and_optimizing_llms_for_in-context_exploration/](https://en.papernotes.org/ICML2025/medical_nlp/evolve_evaluating_and_optimizing_llms_for_in-context_exploration/)  
 
 ## TL;DR
 

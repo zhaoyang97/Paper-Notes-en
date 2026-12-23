@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c60976f7abe94f31
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/object_detection/lami-detr_open-vocabulary_detection_with_language_model_instruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/object_detection/lami-detr_open-vocabulary_detection_with_language_model_instruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # LaMI-DETR: Open-Vocabulary Detection with Language Model Instruction
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.11335](https://arxiv.org/abs/2407.11335)  
 **Code**: [Yes (GitHub)](https://github.com/eternaldolphin/LaMI-DETR)  
 **Area**: Object Detection  
-**Keywords**: Open-Vocabulary Object Detection, DETR, Language Model Instruction, Inter-category Relationships, CLIP
+**Keywords**: Open-Vocabulary Object Detection, DETR, Language Model Instruction, Inter-category Relationships, CLIP  
+**Web**: [https://en.papernotes.org/ECCV2024/object_detection/lami-detr_open-vocabulary_detection_with_language_model_instruction/](https://en.papernotes.org/ECCV2024/object_detection/lami-detr_open-vocabulary_detection_with_language_model_instruction/)  
 
 ## TL;DR
 

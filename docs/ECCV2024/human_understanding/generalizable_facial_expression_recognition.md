@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cd1874f0865f9807
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/generalizable_facial_expression_recognition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/generalizable_facial_expression_recognition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generalizable Facial Expression Recognition
 
 **Conference**: ECCV 2024  
 **arXiv**: [2408.10614](https://arxiv.org/abs/2408.10614)  
 **Code**: [Yes](https://github.com/zyh-uaiaaaa/Generalizable-FER)  
 **Area**: Human Understanding  
-**Keywords**: Facial Expression Recognition, Zero-shot Generalization, Sigmoid Mask, CLIP, Domain Generalization
+**Keywords**: Facial Expression Recognition, Zero-shot Generalization, Sigmoid Mask, CLIP, Domain Generalization  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/generalizable_facial_expression_recognition/](https://en.papernotes.org/ECCV2024/human_understanding/generalizable_facial_expression_recognition/)  
 
 ## TL;DR
 

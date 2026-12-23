@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 156a21036d437c33
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/object_detection/walker_self-supervised_multiple_object_tracking_by_walking_on_temporal_appearanc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/object_detection/walker_self-supervised_multiple_object_tracking_by_walking_on_temporal_appearanc/) for clean math rendering, diagrams, and cross-venue search.
+
 # WALKER: Self-supervised Multiple Object Tracking by Walking on Temporal Appearance Graphs
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.17221](https://arxiv.org/abs/2409.17221)  
 **Code**: None  
 **Area**: Object Detection / Multiple Object Tracking  
-**Keywords**: Self-Supervised Multiple Object Tracking, Random Walk, Temporal Appearance Graph, Contrastive Learning, Sparse Annotation
+**Keywords**: Self-Supervised Multiple Object Tracking, Random Walk, Temporal Appearance Graph, Contrastive Learning, Sparse Annotation  
+**Web**: [https://en.papernotes.org/ECCV2024/object_detection/walker_self-supervised_multiple_object_tracking_by_walking_on_temporal_appearanc/](https://en.papernotes.org/ECCV2024/object_detection/walker_self-supervised_multiple_object_tracking_by_walking_on_temporal_appearanc/)  
 
 ## TL;DR
 

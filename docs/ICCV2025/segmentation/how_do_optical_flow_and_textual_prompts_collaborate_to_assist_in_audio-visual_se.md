@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7b145b6454adde46
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/how_do_optical_flow_and_textual_prompts_collaborate_to_assist_in_audio-visual_se/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/how_do_optical_flow_and_textual_prompts_collaborate_to_assist_in_audio-visual_se/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Do Optical Flow and Textual Prompts Collaborate to Assist in Audio-Visual Semantic Segmentation?
 
 **Conference**: ICCV 2025
 **arXiv**: [2601.08133](https://arxiv.org/abs/2601.08133)  
 **Code**: None  
 **Area**: Audio-Visual Segmentation
-**Keywords**: Audio-Visual Semantic Segmentation, Optical Flow, Textual Prompts, Cross-Modal Alignment, AVSS
+**Keywords**: Audio-Visual Semantic Segmentation, Optical Flow, Textual Prompts, Cross-Modal Alignment, AVSS  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/how_do_optical_flow_and_textual_prompts_collaborate_to_assist_in_audio-visual_se/](https://en.papernotes.org/ICCV2025/segmentation/how_do_optical_flow_and_textual_prompts_collaborate_to_assist_in_audio-visual_se/)  
 
 ## TL;DR
 

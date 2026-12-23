@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7970487efd02df6c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_pretraining/does_data_scaling_lead_to_visual_compositional_generalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_pretraining/does_data_scaling_lead_to_visual_compositional_generalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Does Data Scaling Lead to Visual Compositional Generalization?
 
 **Conference**: ICML 2025  
 **arXiv**: [2507.07102](https://arxiv.org/abs/2507.07102)  
 **Code**: [https://github.com/oshapio/visual-compositional-generalization](https://github.com/oshapio/visual-compositional-generalization)  
 **Area**: LLM Pre-training  
-**Keywords**: Compositional Generalization, Data Diversity, Linearly Factored Representations, Visual Reasoning, Pre-trained Models
+**Keywords**: Compositional Generalization, Data Diversity, Linearly Factored Representations, Visual Reasoning, Pre-trained Models  
+**Web**: [https://en.papernotes.org/ICML2025/llm_pretraining/does_data_scaling_lead_to_visual_compositional_generalization/](https://en.papernotes.org/ICML2025/llm_pretraining/does_data_scaling_lead_to_visual_compositional_generalization/)  
 
 ## TL;DR
 This paper systematically investigates the impact of data scale and data diversity on the compositional generalization of visual models through controlled experiments. The authors find that data diversity, rather than data volume, is the key driver of compositional generalization. They also prove that when representations exhibit a linearly factored structure, only 2 compositional samples per concept value are required for perfect generalization.

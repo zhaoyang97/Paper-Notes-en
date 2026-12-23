@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 30966d1c0b0b553f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/any-step_generation_via_n-th_order_recursive_consistent_velocity_field_estimatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/any-step_generation_via_n-th_order_recursive_consistent_velocity_field_estimatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Any-step Generation via N-th Order Recursive Consistent Velocity Field Estimation
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 30966d1c0b0b553f
 **Code**: [https://github.com/LINs-lab/RCGM](https://github.com/LINs-lab/RCGM)  
 **Area**: Image Generation / Few-step Generative Models  
 **Keywords**: Consistency Models, MeanFlow, Flow Matching, Few-step Sampling, High-order Recursion, EMA Stability, Diffusion Transformer  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/any-step_generation_via_n-th_order_recursive_consistent_velocity_field_estimatio/](https://en.papernotes.org/ICLR2026/image_generation/any-step_generation_via_n-th_order_recursive_consistent_velocity_field_estimatio/)  
 
 ## TL;DR
 This paper proposes RCGM, which unifies few-step generation methods such as consistency models, MeanFlow, and shortcuts as 1st-order special cases of "N-th Order Recursive Velocity Field Estimation." By extending to 2nd-order and higher, the high-order targets avoid expensive JVPs and remain compatible with aggressive EMA smoothing. This enables the stable expansion of few-step generation training to 20B large models, achieving 1.48 FID in 2 steps on ImageNet 256×256.

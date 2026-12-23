@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 19f9f486995351eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/cognitive_mirrors_exploring_the_diverse_functional_roles_of_attention_heads_in_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/cognitive_mirrors_exploring_the_diverse_functional_roles_of_attention_heads_in_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cognitive Mirrors: Exploring the Diverse Functional Roles of Attention Heads in LLM Reasoning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.10978](https://arxiv.org/abs/2512.10978)  
 **Code**: [https://github.com/sihuo-design/CognitiveMirrors](https://github.com/sihuo-design/CognitiveMirrors)  
 **Area**: Interpretability
-**Keywords**: Attention heads, cognitive functions, interpretability, probing, functional specialization
+**Keywords**: Attention heads, cognitive functions, interpretability, probing, functional specialization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/cognitive_mirrors_exploring_the_diverse_functional_roles_of_attention_heads_in_l/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/cognitive_mirrors_exploring_the_diverse_functional_roles_of_attention_heads_in_l/)  
 
 ## TL;DR
 This paper proposes the CogQA benchmark dataset and a multi-class probing framework to systematically analyze cognitive functional specialization of attention heads in LLMs. The study reveals that cognitive heads exhibit sparsity, universality, and hierarchical functional organization; ablating cognitive heads significantly degrades reasoning performance, while amplifying them improves accuracy.

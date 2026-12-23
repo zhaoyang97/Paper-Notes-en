@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e80cde5604fb5348
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/cpqs-tuning_a_model_self-perception-based_data_filtering_algorithm_for_efficient/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/cpqs-tuning_a_model_self-perception-based_data_filtering_algorithm_for_efficient/) for clean math rendering, diagrams, and cross-venue search.
+
 # CPQS-Tuning: A Model Self-Perception-Based Data Filtering Algorithm for Efficient Instruction Fine-Tuning
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=d57KvqmcBA](https://openreview.net/forum?id=d57KvqmcBA)  
 **Code**: TBD  
 **Area**: LLM Efficiency / Instruction Fine-Tuning / Data Filtering  
-**Keywords**: Data Filtering, Instruction Fine-Tuning, Hidden States, Contrastive Perception Quality Score, Efficient Training
+**Keywords**: Data Filtering, Instruction Fine-Tuning, Hidden States, Contrastive Perception Quality Score, Efficient Training  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/cpqs-tuning_a_model_self-perception-based_data_filtering_algorithm_for_efficient/](https://en.papernotes.org/ICLR2026/llm_efficiency/cpqs-tuning_a_model_self-perception-based_data_filtering_algorithm_for_efficient/)  
 
 ## TL;DR
 This paper proposes CPQS-Tuning: instead of using external scoring models or manual metrics to filter instruction fine-tuning data, it directly reads the hidden states of the target LLM. A small CNN translates the model's "implicit evaluation" of data into a Contrastive Perception Quality Score (CPQS). Selecting less than 10% of high-quality data based on this score results in training performance that exceeds using the full dataset.

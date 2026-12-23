@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c452a8a397939911
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/priordrive_enhancing_online_hd_mapping_with_unified_vector_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/priordrive_enhancing_online_hd_mapping_with_unified_vector_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # PriorDrive: Enhancing Online HD Map Construction with Unified Vector Priors
 
 **Conference**: AAAI 2026
 **arXiv**: [2409.05352](https://arxiv.org/abs/2409.05352)  
 **Code**: [https://github.com/MIV-XJTU/PriorDrive](https://github.com/MIV-XJTU/PriorDrive)  
 **Area**: Autonomous Driving / HD Map Construction
-**Keywords**: HD Map, Prior Map, Unified Vector Encoding, Plug-and-Play, Online Mapping
+**Keywords**: HD Map, Prior Map, Unified Vector Encoding, Plug-and-Play, Online Mapping  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/priordrive_enhancing_online_hd_mapping_with_unified_vector_p/](https://en.papernotes.org/AAAI2026/autonomous_driving/priordrive_enhancing_online_hd_mapping_with_unified_vector_p/)  
 
 ## TL;DR
 

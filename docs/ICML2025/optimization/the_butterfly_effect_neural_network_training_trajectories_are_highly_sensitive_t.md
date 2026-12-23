@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: ee4809303a75817b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/the_butterfly_effect_neural_network_training_trajectories_are_highly_sensitive_t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/the_butterfly_effect_neural_network_training_trajectories_are_highly_sensitive_t/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Butterfly Effect: Neural Network Training Trajectories Are Highly Sensitive to Initial Conditions
 
 - **Conference**: ICML 2025
@@ -16,6 +19,7 @@ content_hash: ee4809303a75817b
 - **Code**: [gsaltintas/lmc](https://github.com/gsaltintas/lmc)
 - **Area**: Training Dynamics / Optimization Theory / Loss Landscapes
 - **Keywords**: Butterfly Effect, Training Stability, Loss Barrier, Linear Mode Connectivity, Model Merging, Perturbation Experiments
+- **Web**: [https://en.papernotes.org/ICML2025/optimization/the_butterfly_effect_neural_network_training_trajectories_are_highly_sensitive_t/](https://en.papernotes.org/ICML2025/optimization/the_butterfly_effect_neural_network_training_trajectories_are_highly_sensitive_t/)
 
 ## TL;DR
 

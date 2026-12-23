@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 318014fd043e0dee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/mspt_efficient_large-scale_physical_modeling_via_parallelized_multi-scale_attent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/mspt_efficient_large-scale_physical_modeling_via_parallelized_multi-scale_attent/) for clean math rendering, diagrams, and cross-venue search.
+
 # MSPT: Efficient Large-Scale Physical Modeling via Parallelized Multi-Scale Attention
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Curvo_MSPT_Efficient_Large-Scale_Physical_Modeling_via_Parallelized_Multi-Scale_Attention_CVPR_20_paper.html)  
 **Code**: https://github.com/pedrocurvo/mspt (Available)  
 **Area**: Large-Scale Physical Modeling / Neural PDE Operators / Efficient Attention  
-**Keywords**: Neural Operator, Multi-Scale Attention, Ball Tree Patching, Supernode Pooling, CFD Surrogate Model
+**Keywords**: Neural Operator, Multi-Scale Attention, Ball Tree Patching, Supernode Pooling, CFD Surrogate Model  
+**Web**: [https://en.papernotes.org/CVPR2026/others/mspt_efficient_large-scale_physical_modeling_via_parallelized_multi-scale_attent/](https://en.papernotes.org/CVPR2026/others/mspt_efficient_large-scale_physical_modeling_via_parallelized_multi-scale_attent/)  
 
 ## TL;DR
 MSPT partitions million-scale point clouds into ball tree patches, performing local self-attention within each patch while pooling each patch into a small number of "supernodes" for cross-patch global communication. Both operations are integrated into the **same** attention operator for parallel computation, enabling solvers for industrial-grade PDE/aerodynamics problems on a single GPU with near-linear complexity, achieving SOTA on multiple benchmarks with significantly lower memory and latency.

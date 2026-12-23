@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fdc0b13f9f8e0a24
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_pretraining/improving_autoregressive_visual_generation_with_cluster-oriented_token_predictio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_pretraining/improving_autoregressive_visual_generation_with_cluster-oriented_token_predictio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Autoregressive Visual Generation with Cluster-Oriented Token Prediction
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.00880](https://arxiv.org/abs/2501.00880)  
 **Code**: [https://github.com/sjtuplayer/IAR](https://github.com/sjtuplayer/IAR)  
 **Area**: LLM Pre-training  
-**Keywords**: Autoregressive visual generation, codebook rearrangement, cluster-oriented loss, LlamaGen, training efficiency
+**Keywords**: Autoregressive visual generation, codebook rearrangement, cluster-oriented loss, LlamaGen, training efficiency  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_pretraining/improving_autoregressive_visual_generation_with_cluster-oriented_token_predictio/](https://en.papernotes.org/CVPR2025/llm_pretraining/improving_autoregressive_visual_generation_with_cluster-oriented_token_predictio/)  
 
 ## TL;DR
 

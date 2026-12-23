@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d7e9156f760482d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/resam_refine_requery_and_reinforce_self-prompting_point-supervised_segmentation_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/resam_refine_requery_and_reinforce_self-prompting_point-supervised_segmentation_/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReSAM: Refine, Requery, and Reinforce: Self-Prompting Point-Supervised Segmentation for Remote Sensing Images
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Subhani_ReSAM_Refine_Requery_and_Reinforce_Self-Prompting_Point_Supervised_Segmentation_for_Remote_CVPR_2026_paper.html)  
 **Code**: https://github.com/MNaseerSubhani/ReSAM.git  
 **Area**: Remote Sensing Segmentation / Weakly Supervised Learning  
-**Keywords**: Point-Supervised Segmentation, SAM Adaptation, Self-Prompting, Remote Sensing Images, Semantic Alignment
+**Keywords**: Point-Supervised Segmentation, SAM Adaptation, Self-Prompting, Remote Sensing Images, Semantic Alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/resam_refine_requery_and_reinforce_self-prompting_point-supervised_segmentation_/](https://en.papernotes.org/CVPR2026/segmentation/resam_refine_requery_and_reinforce_self-prompting_point-supervised_segmentation_/)  
 
 ## TL;DR
 ReSAM converts sparse clicks for each instance into coarse masks through Segment Anything Model (SAM), which are then back-projected into compact boxes serving as "self-prompts" to requery SAM. By employing a lightweight rolling queue for cross-augmentation semantic alignment, ReSAM approaches full-mask supervision performance (reducing gaps to 1.3% / 4.9% / 8.5%) across three remote sensing datasets using only 1-point labels, while saving 84% VRAM compared to prototype-based alignment methods.

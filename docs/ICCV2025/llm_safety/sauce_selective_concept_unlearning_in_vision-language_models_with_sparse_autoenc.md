@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fd93a420751e3764
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_safety/sauce_selective_concept_unlearning_in_vision-language_models_with_sparse_autoenc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_safety/sauce_selective_concept_unlearning_in_vision-language_models_with_sparse_autoenc/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAUCE: Selective Concept Unlearning in Vision-Language Models with Sparse Autoencoders
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.14530](https://arxiv.org/abs/2503.14530)  
 **Code**: None  
 **Area**: Multimodal VLM
-**Keywords**: concept unlearning, sparse autoencoder, vision-language model, machine unlearning, fine-grained control
+**Keywords**: concept unlearning, sparse autoencoder, vision-language model, machine unlearning, fine-grained control  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_safety/sauce_selective_concept_unlearning_in_vision-language_models_with_sparse_autoenc/](https://en.papernotes.org/ICCV2025/llm_safety/sauce_selective_concept_unlearning_in_vision-language_models_with_sparse_autoenc/)  
 
 ## TL;DR
 

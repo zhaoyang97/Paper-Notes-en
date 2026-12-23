@@ -13,6 +13,10 @@ lang: en
 date: 2026-12-19
 content_hash: 7355bf572d425003
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/vlm_efficiency/learning_to_reason_with_compressed_context_ground-truth-free_adaptation_of_omnil/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/vlm_efficiency/learning_to_reason_with_compressed_context_ground-truth-free_adaptation_of_omnil/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Reason with Compressed Context: Ground-Truth-Free Adaptation of OmniLLMs via Self-Distillation
 
 **Conference**: ICLR 2027  
@@ -20,7 +24,8 @@ content_hash: 7355bf572d425003
 **OpenReview**: [https://openreview.net/forum?id=KcSYdf3gss](https://openreview.net/forum?id=KcSYdf3gss)  
 **Code**: [https://github.com/Bamboos2003/CAFD](https://github.com/Bamboos2003/CAFD)  
 **Area**: Multimodal Efficiency  
-**Keywords**: OmniLLM, token compression, on-policy self-distillation, ground-truth-free adaptation, compressed-context reasoning
+**Keywords**: OmniLLM, token compression, on-policy self-distillation, ground-truth-free adaptation, compressed-context reasoning  
+**Web**: [https://en.papernotes.org/ICLR2027/vlm_efficiency/learning_to_reason_with_compressed_context_ground-truth-free_adaptation_of_omnil/](https://en.papernotes.org/ICLR2027/vlm_efficiency/learning_to_reason_with_compressed_context_ground-truth-free_adaptation_of_omnil/)  
 
 ## TL;DR
 CAFD adapts omni-modal large language models (OmniLLMs) to fixed audio-video token compression pipelines without reference answers, rationales, or rewards by using the same model's full-token view as a privileged EMA self-teacher and distilling next-token distributions along the compressed student's on-policy trajectories with clipped Jensen-Shannon divergence, improving 120 of 125 conditions on Qwen2.5-Omni-7B (+1.44 points on average, recovering 26.9% of the compression gap).

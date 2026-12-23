@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 10bf41bf2cc73272
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/spatial_priors_via_space_filling_curves_for_small_and_limited_data_vision_transf/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/spatial_priors_via_space_filling_curves_for_small_and_limited_data_vision_transf/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spatial Priors via Space Filling Curves for Small and Limited Data Vision Transformers
 
 **Conference**: ICML2026  
 **arXiv**: [2606.14757](https://arxiv.org/abs/2606.14757)  
 **Code**: Yes (The paper notes "Violin Code"; refer to the original text for the repository)  
 **Area**: Vision Backbone / ViT Attention / Spatial Priors  
-**Keywords**: Vision Transformer, Space Filling Curves, Attenuation Mask, Small Data, Inductive Bias
+**Keywords**: Vision Transformer, Space Filling Curves, Attenuation Mask, Small Data, Inductive Bias  
+**Web**: [https://en.papernotes.org/ICML2026/others/spatial_priors_via_space_filling_curves_for_small_and_limited_data_vision_transf/](https://en.papernotes.org/ICML2026/others/spatial_priors_via_space_filling_curves_for_small_and_limited_data_vision_transf/)  
 
 ## TL;DR
 To address the performance gap of ViTs in small-model and limited-data scenarios due to the lack of spatial priors caused by permutation equivariance, this paper constructs a set of attenuation masks using Space Filling Curves (SFCs) such as Snake, Zig-zag, Peano, and Hilbert. By averaging these masks and multiplying them into the attention matrix, the method improves performance on spatial-sensitive tasks in VTAB-1K by up to 8.7%, with less than 0.0015% additional parameters and approximately 0.64% more FLOPs.

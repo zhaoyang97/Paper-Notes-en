@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 209a27f58465737b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/certified_evaluation_of_model-level_explanations_for_graph_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/certified_evaluation_of_model-level_explanations_for_graph_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Certified Evaluation of Model-Level Explanations for Graph Neural Networks
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=h6VtqCN9m3](https://openreview.net/forum?id=h6VtqCN9m3)  
 **Code**: To be confirmed  
 **Area**: Explainability / Graph Neural Networks  
-**Keywords**: Model-level explanation, GNN explainability, Sufficiency risk, Certified evaluation, Coverage
+**Keywords**: Model-level explanation, GNN explainability, Sufficiency risk, Certified evaluation, Coverage  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/certified_evaluation_of_model-level_explanations_for_graph_neural_networks/](https://en.papernotes.org/ICLR2026/interpretability/certified_evaluation_of_model-level_explanations_for_graph_neural_networks/)  
 
 ## TL;DR
 This paper formalizes the long-standing problem of evaluating "whether model-level explanations for GNNs are good enough"—previously reliant on class scores and visual inspection—into a regression loss called **sufficiency risk**. By deriving distribution-free certified upper bounds, the authors introduce three computable metrics: Coverage, GGA, and Overlap (with finite-sample confidence intervals), enabling the first statistically guaranteed comparison between different explainers.

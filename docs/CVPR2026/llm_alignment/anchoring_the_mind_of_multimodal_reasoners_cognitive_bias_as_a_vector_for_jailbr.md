@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f17ce32414e44349
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_alignment/anchoring_the_mind_of_multimodal_reasoners_cognitive_bias_as_a_vector_for_jailbr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_alignment/anchoring_the_mind_of_multimodal_reasoners_cognitive_bias_as_a_vector_for_jailbr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Anchoring the Mind of Multimodal Reasoners: Cognitive Bias as a Vector for Jailbreak Attacks
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cong_Anchoring_the_Mind_of_Multimodal_Reasoners_Cognitive_Bias_as_a_CVPR_2026_paper.html)  
 **Code**: https://github.com/ccclh/RA-Attack  
 **Area**: Alignment RLHF / AI Safety / Multimodal VLM  
-**Keywords**: Jailbreak Attack, Anchoring Effect, Cognitive Bias, Multimodal Reasoning Models, Reasoning Chain Hijacking
+**Keywords**: Jailbreak Attack, Anchoring Effect, Cognitive Bias, Multimodal Reasoning Models, Reasoning Chain Hijacking  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_alignment/anchoring_the_mind_of_multimodal_reasoners_cognitive_bias_as_a_vector_for_jailbr/](https://en.papernotes.org/CVPR2026/llm_alignment/anchoring_the_mind_of_multimodal_reasoners_cognitive_bias_as_a_vector_for_jailbr/)  
 
 ## TL;DR
 This paper discovers an "anchoring effect" in the safety judgments of Multimodal Large Reasoning Models (MLRMs)—where the model is significantly biased by the first information it encounters. Based on this, RA-Attack is proposed: it first anchors the model's reasoning chain to a "safe tone" using a "seemingly safe" structured mind map and educational context text, then smoothly packages harmful intent as a natural extension of this reasoning chain. It achieves SOTA Attack Success Rates (ASR) of 92% (Gemini-2.5-Pro) and 82% (GPT-4o) across 7 mainstream MLRMs.

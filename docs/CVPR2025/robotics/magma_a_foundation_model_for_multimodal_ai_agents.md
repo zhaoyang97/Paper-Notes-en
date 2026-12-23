@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e25d56541b08e547
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/robotics/magma_a_foundation_model_for_multimodal_ai_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/robotics/magma_a_foundation_model_for_multimodal_ai_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Magma: A Foundation Model for Multimodal AI Agents
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.13130](https://arxiv.org/abs/2502.13130)  
 **Code**: [https://microsoft.github.io/Magma](https://microsoft.github.io/Magma) (Open Source)  
 **Area**: Agent / Robotics / Multimodal VLM  
-**Keywords**: Multimodal Agent, Vision-Language-Action Model, UI Navigation, Robotic Manipulation, Spatial Intelligence
+**Keywords**: Multimodal Agent, Vision-Language-Action Model, UI Navigation, Robotic Manipulation, Spatial Intelligence  
+**Web**: [https://en.papernotes.org/CVPR2025/robotics/magma_a_foundation_model_for_multimodal_ai_agents/](https://en.papernotes.org/CVPR2025/robotics/magma_a_foundation_model_for_multimodal_ai_agents/)  
 
 ## TL;DR
 Magma unifies UI screenshots, robot data, and human manipulation videos into a single pre-training framework by labeling interactive regions on images (Set-of-Mark) and tracking motion trajectories in videos (Trace-of-Mark). This enables a single model to possess both multimodal understanding and cross-domain action prediction capabilities, achieving SOTA performance in both UI navigation and robotic manipulation.

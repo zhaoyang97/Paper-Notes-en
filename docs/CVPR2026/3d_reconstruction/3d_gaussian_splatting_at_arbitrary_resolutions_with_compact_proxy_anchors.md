@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a7fec10282c8f605
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/3d_gaussian_splatting_at_arbitrary_resolutions_with_compact_proxy_anchors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/3d_gaussian_splatting_at_arbitrary_resolutions_with_compact_proxy_anchors/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3D Gaussian Splatting at Arbitrary Resolutions with Compact Proxy Anchors
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jeong_3D_Gaussian_Splatting_at_Arbitrary_Resolutions_with_Compact_Proxy_Anchors_CVPR_2026_paper.html)  
 **Code**: https://github.com/JungMinKyun/ARCA-GS (Available)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Arbitrary Resolution Rendering, Anti-aliasing, Anchor Compression, FiLM Modulation
+**Keywords**: 3D Gaussian Splatting, Arbitrary Resolution Rendering, Anti-aliasing, Anchor Compression, FiLM Modulation  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/3d_gaussian_splatting_at_arbitrary_resolutions_with_compact_proxy_anchors/](https://en.papernotes.org/CVPR2026/3d_reconstruction/3d_gaussian_splatting_at_arbitrary_resolutions_with_compact_proxy_anchors/)  
 
 ## TL;DR
 Building upon the anchor-based framework of Scaffold-GS, this paper employs FiLM to inject "target resolution" into anchor features and introduces a "Pixel Coverage Gate" to dynamically activate Gaussians based on sampling rates, achieving aliasing-free rendering at continuous arbitrary resolutions. Simultaneously, the method stores only approximately 30% of proxy anchors and utilizes a residual predictor to reconstruct the remaining leaf anchors online, reducing storage to nearly half of Scaffold-GS without compromising quality.

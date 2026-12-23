@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c149f26a58961c5d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_understanding/openlex3d_a_tiered_evaluation_benchmark_for_open-vocabulary_3d_scene_representat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_understanding/openlex3d_a_tiered_evaluation_benchmark_for_open-vocabulary_3d_scene_representat/) for clean math rendering, diagrams, and cross-venue search.
+
 # OpenLex3D: A Tiered Evaluation Benchmark for Open-Vocabulary 3D Scene Representations
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.19764](https://arxiv.org/abs/2503.19764)  
 **Code**: [Project Page](https://openlex3d.github.io/)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: open-vocabulary, 3D scene understanding, benchmark, semantic segmentation, object retrieval
+**Keywords**: open-vocabulary, 3D scene understanding, benchmark, semantic segmentation, object retrieval  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_understanding/openlex3d_a_tiered_evaluation_benchmark_for_open-vocabulary_3d_scene_representat/](https://en.papernotes.org/NeurIPS2025/3d_understanding/openlex3d_a_tiered_evaluation_benchmark_for_open-vocabulary_3d_scene_representat/)  
 
 ## TL;DR
 This paper proposes OpenLex3D, a tiered evaluation benchmark for open-vocabulary 3D scene representations. Built upon Replica, ScanNet++, and HM3D, it provides language annotations 13× richer than the original labels, supporting evaluation on two tasks: open-set 3D semantic segmentation and object retrieval.

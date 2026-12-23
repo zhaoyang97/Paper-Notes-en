@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ed7fcfaaa98d6517
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_alignment/what_makes_good_instruction-tuning_data_an_in-context_learning_perspective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_alignment/what_makes_good_instruction-tuning_data_an_in-context_learning_perspective/) for clean math rendering, diagrams, and cross-venue search.
+
 # What Makes Good Instruction-Tuning Data? An In-Context Learning Perspective
 
 **Conference**: ACL2026  
 **arXiv**: [2604.25132](https://arxiv.org/abs/2604.25132)  
 **Code**: https://github.com/trust-nlp/SyntheticData-Curator  
 **Area**: LLM Alignment  
-**Keywords**: Instruction tuning, data selection, in-context learning, sample influence, diversity constraints
+**Keywords**: Instruction tuning, data selection, in-context learning, sample influence, diversity constraints  
+**Web**: [https://en.papernotes.org/ACL2026/llm_alignment/what_makes_good_instruction-tuning_data_an_in-context_learning_perspective/](https://en.papernotes.org/ACL2026/llm_alignment/what_makes_good_instruction-tuning_data_an_in-context_learning_perspective/)  
 
 ## TL;DR
 This paper proposes weighted In-Context Influence (wICI), which evaluates the value of instruction data by measuring whether a candidate sample, used as a one-shot demonstration, can reduce the instruction-following difficulty of related hard probes. Under a 10% data budget, it outperforms or matches selection methods such as IFD, DEITA, NUGGETS, and SelectIT.

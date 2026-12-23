@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 42e9d6edbc93e3dc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/slimllm_accurate_structured_pruning_for_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/slimllm_accurate_structured_pruning_for_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # SlimLLM: Accurate Structured Pruning for Large Language Models
 
 **Conference**: ICML2025  
 **arXiv**: [2505.22689](https://arxiv.org/abs/2505.22689)  
 **Area**: Model Compression  
-**Keywords**: Structured Pruning, LLM Compression, Channel Importance, Attention Head Pruning, Linear Regression Recovery
+**Keywords**: Structured Pruning, LLM Compression, Channel Importance, Attention Head Pruning, Linear Regression Recovery  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/slimllm_accurate_structured_pruning_for_large_language_models/](https://en.papernotes.org/ICML2025/model_compression/slimllm_accurate_structured_pruning_for_large_language_models/)  
 
 ## TL;DR
 This paper proposes SlimLLM, a structured pruning method for LLMs. It evaluates channels via feature space importance (considering both weight direction and magnitude), assesses attention heads holistically using Pearson similarity, and couples this with a simple linear regression recovery strategy and layer-wise pruning ratio allocation. SlimLLM retains 98.7% of performance on LLaMA under 20% pruning. 

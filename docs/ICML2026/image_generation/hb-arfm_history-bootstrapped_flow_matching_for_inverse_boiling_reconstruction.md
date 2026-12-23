@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5dfba19d27e8d969
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/hb-arfm_history-bootstrapped_flow_matching_for_inverse_boiling_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/hb-arfm_history-bootstrapped_flow_matching_for_inverse_boiling_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # (HB-ARFM) History-Bootstrapped Flow Matching for Inverse Boiling Reconstruction
 
 **Conference**: ICML2026  
 **arXiv**: [2606.00349](https://arxiv.org/abs/2606.00349)  
 **Code**: To be confirmed  
 **Area**: Scientific Machine Learning / Inverse Problem Reconstruction / Flow Matching / Multiphase Flow  
-**Keywords**: Flow Matching, Autoregressive, Boiling Flow Field, Partial Observation, Spatiotemporal Inverse Problem
+**Keywords**: Flow Matching, Autoregressive, Boiling Flow Field, Partial Observation, Spatiotemporal Inverse Problem  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/hb-arfm_history-bootstrapped_flow_matching_for_inverse_boiling_reconstruction/](https://en.papernotes.org/ICML2026/image_generation/hb-arfm_history-bootstrapped_flow_matching_for_inverse_boiling_reconstruction/)  
 
 ## TL;DR
 HB-ARFM solves the inverse problem of reconstructing multiphase boiling flow fields using "history-observation-guided" conditional flow matching. It bootstraps an initial latent state from a historical observation window and then advances the reconstruction autoregressively using the same conditional velocity field. Observing only interface geometry and velocity, it achieves the first spatiotemporally consistent reconstruction of complete temperature and velocity fields.

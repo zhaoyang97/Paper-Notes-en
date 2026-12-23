@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 67fc2b1831981a95
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/brain_harmony_a_multimodal_foundation_model_unifying_morphology_and_function_int/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/brain_harmony_a_multimodal_foundation_model_unifying_morphology_and_function_int/) for clean math rendering, diagrams, and cross-venue search.
+
 # Brain Harmony: A Multimodal Foundation Model Unifying Morphology and Function into 1D Tokens
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.24693](https://arxiv.org/abs/2509.24693)  
 **Code**: [hzlab/Brain-Harmony](https://github.com/hzlab/Brain-Harmony)  
 **Area**: Medical Imaging
-**Keywords**: brain imaging foundation model, multimodal fusion, fMRI, sMRI, 1D token
+**Keywords**: brain imaging foundation model, multimodal fusion, fMRI, sMRI, 1D token  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/brain_harmony_a_multimodal_foundation_model_unifying_morphology_and_function_int/](https://en.papernotes.org/NeurIPS2025/medical_imaging/brain_harmony_a_multimodal_foundation_model_unifying_morphology_and_function_int/)  
 
 ## TL;DR
 

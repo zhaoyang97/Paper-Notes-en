@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6a1b1c73f155cf0a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/safer_or_luckier_llms_as_safety_evaluators_are_not_robust_to_artifacts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/safer_or_luckier_llms_as_safety_evaluators_are_not_robust_to_artifacts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Safer or Luckier? LLMs as Safety Evaluators Are Not Robust to Artifacts
 
 **Conference**: ACL2025  
 **arXiv**: [2503.09347](https://arxiv.org/abs/2503.09347)  
 **Code**: Not open-sourced  
 **Area**: LLM/NLP  
-**Keywords**: LLM-as-a-judge, safety evaluation, artifact robustness, bias analysis, jury evaluation
+**Keywords**: LLM-as-a-judge, safety evaluation, artifact robustness, bias analysis, jury evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/safer_or_luckier_llms_as_safety_evaluators_are_not_robust_to_artifacts/](https://en.papernotes.org/ACL2025/llm_nlp/safer_or_luckier_llms_as_safety_evaluators_are_not_robust_to_artifacts/)  
 
 ## TL;DR
 This paper systematically assesses the safety robustness of 11 LLM judges, showing that superficial artifacts like apology prefixes distort preferences by up to `$98\%$`. A proposed jury-based multi-model aggregation helps but does not resolve the issue.

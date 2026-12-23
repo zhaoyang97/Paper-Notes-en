@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cd0e34e911b402a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/v-cece_visual_counterfactual_explanations_via_conceptual_edits/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/v-cece_visual_counterfactual_explanations_via_conceptual_edits/) for clean math rendering, diagrams, and cross-venue search.
+
 # V-CECE: Visual Counterfactual Explanations via Conceptual Edits
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.16567](https://arxiv.org/abs/2509.16567)  
 **Code**: [Project Page](https://nickspanos55.github.io/vcece)  
 **Area**: Explainable AI / Counterfactual Explanation / Diffusion Models
-**Keywords**: Counterfactual explanation, concept editing, black-box, knowledge graph, diffusion models
+**Keywords**: Counterfactual explanation, concept editing, black-box, knowledge graph, diffusion models  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/v-cece_visual_counterfactual_explanations_via_conceptual_edits/](https://en.papernotes.org/NeurIPS2025/image_generation/v-cece_visual_counterfactual_explanations_via_conceptual_edits/)  
 
 ## TL;DR
 

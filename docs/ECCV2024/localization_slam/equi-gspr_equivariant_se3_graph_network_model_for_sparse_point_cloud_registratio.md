@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cac79a7166c98611
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/localization_slam/equi-gspr_equivariant_se3_graph_network_model_for_sparse_point_cloud_registratio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/localization_slam/equi-gspr_equivariant_se3_graph_network_model_for_sparse_point_cloud_registratio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Equi-GSPR: Equivariant SE(3) Graph Network Model for Sparse Point Cloud Registration
 
 **Conference**: ECCV 2024  
 **arXiv**: [2410.05729](https://arxiv.org/abs/2410.05729)  
 **Code**: [https://github.com/alexandor91/se3-equi-graph-registration](https://github.com/alexandor91/se3-equi-graph-registration)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Point cloud registration, SE(3) equivariance, Graph neural networks, Feature descriptors, Similarity matching
+**Keywords**: Point cloud registration, SE(3) equivariance, Graph neural networks, Feature descriptors, Similarity matching  
+**Web**: [https://en.papernotes.org/ECCV2024/localization_slam/equi-gspr_equivariant_se3_graph_network_model_for_sparse_point_cloud_registratio/](https://en.papernotes.org/ECCV2024/localization_slam/equi-gspr_equivariant_se3_graph_network_model_for_sparse_point_cloud_registratio/)  
 
 ## TL;DR
 

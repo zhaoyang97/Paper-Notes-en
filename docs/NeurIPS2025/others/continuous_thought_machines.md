@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: dbbfe793dbc47010
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/continuous_thought_machines/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/continuous_thought_machines/) for clean math rendering, diagrams, and cross-venue search.
+
 # Continuous Thought Machines
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.05522](https://arxiv.org/abs/2505.05522)  
 **Code**: [github.com/SakanaAI/ContinuousThoughtMachines](https://github.com/SakanaAI/ContinuousThoughtMachines)  
 **Area**: Other
-**Keywords**: Neural dynamics, neural synchrony, adaptive computation, recurrent architectures, biologically inspired
+**Keywords**: Neural dynamics, neural synchrony, adaptive computation, recurrent architectures, biologically inspired  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/continuous_thought_machines/](https://en.papernotes.org/NeurIPS2025/others/continuous_thought_machines/)  
 
 ## TL;DR
 This paper proposes the Continuous Thought Machine (CTM), which generates neuron-level temporal dynamics via privately parameterized Neuron-Level Models (NLMs) and employs a neural synchrony matrix as the core latent representation. The model demonstrates complex reasoning, adaptive computation, and interpretable attention behavior on tasks including maze solving, ImageNet classification, and parity checking.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: dc67cffcecabb00f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/saferope_risk-specific_head-wise_embedding_rotation_for_safe_generation_in_recti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/saferope_risk-specific_head-wise_embedding_rotation_for_safe_generation_in_recti/) for clean math rendering, diagrams, and cross-venue search.
+
 # SafeRoPE: Risk-specific Head-wise Embedding Rotation for Safe Generation in Rectified Flow Transformers
 
 **Conference**: CVPR 2026  
@@ -23,6 +26,7 @@ content_hash: dc67cffcecabb00f
 **Code**: https://github.com/deng12yx/SafeRoPE  
 **Area**: Safety  
 **Keywords**: Safe generation, Concept erasure, RoPE, MMDiT, Attention heads, Rectified flow  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/saferope_risk-specific_head-wise_embedding_rotation_for_safe_generation_in_recti/](https://en.papernotes.org/CVPR2026/llm_safety/saferope_risk-specific_head-wise_embedding_rotation_for_safe_generation_in_recti/)  
 
 ## TL;DR
 SafeRoPE observes that in MMDiTs (e.g., FLUX), only a few "safety-critical attention heads" carry unsafe semantics, and these semantics are concentrated in low-dimensional subspaces. Consequently, it learns low-rank orthogonal rotation matrices for these specific heads to adaptively rotate unsafe components based on the "latent risk score" of each token. This precisely suppresses unsafe content—such as nudity, violence, and copyright—without modifying the 10-billion-parameter backbone or compromising normal generation quality.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 64a8166797b1c3c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/elastic_vits_from_pretrained_models_without_retraining/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/elastic_vits_from_pretrained_models_without_retraining/) for clean math rendering, diagrams, and cross-venue search.
+
 # Elastic ViTs from Pretrained Models without Retraining
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.17700](https://arxiv.org/abs/2510.17700)  
 **Code**: [elastic.ashita.nl](https://elastic.ashita.nl/)  
 **Area**: Model Compression / Structured Pruning
-**Keywords**: Vision Transformer Pruning, Elastic Inference, Hessian Approximation, Evolutionary Algorithms, Self-Supervised Importance Scoring
+**Keywords**: Vision Transformer Pruning, Elastic Inference, Hessian Approximation, Evolutionary Algorithms, Self-Supervised Importance Scoring  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/elastic_vits_from_pretrained_models_without_retraining/](https://en.papernotes.org/NeurIPS2025/model_compression/elastic_vits_from_pretrained_models_without_retraining/)  
 
 ## TL;DR
 SnapViT proposes a post-training structured pruning method that combines a local Hessian diagonal approximation derived from self-supervised gradients with global cross-module correlations estimated via evolutionary algorithms. Without any retraining or labels, it generates elastic ViT sub-networks spanning continuous sparsity levels in a single run, requiring less than 5 minutes on an A100 GPU.

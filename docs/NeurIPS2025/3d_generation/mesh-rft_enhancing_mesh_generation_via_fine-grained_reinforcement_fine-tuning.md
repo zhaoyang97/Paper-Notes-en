@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0fbe00cdabdce545
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_generation/mesh-rft_enhancing_mesh_generation_via_fine-grained_reinforcement_fine-tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_generation/mesh-rft_enhancing_mesh_generation_via_fine-grained_reinforcement_fine-tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mesh-RFT: Enhancing Mesh Generation via Fine-Grained Reinforcement Fine-Tuning
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.16761](https://arxiv.org/abs/2505.16761)  
 **Code**: [Project Page](https://hitcslj.github.io/mesh-rft/)  
 **Area**: 3D Generation & Editing  
-**Keywords**: mesh generation, reinforcement fine-tuning, DPO, topology-aware, fine-grained optimization
+**Keywords**: mesh generation, reinforcement fine-tuning, DPO, topology-aware, fine-grained optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_generation/mesh-rft_enhancing_mesh_generation_via_fine-grained_reinforcement_fine-tuning/](https://en.papernotes.org/NeurIPS2025/3d_generation/mesh-rft_enhancing_mesh_generation_via_fine-grained_reinforcement_fine-tuning/)  
 
 ## TL;DR
 

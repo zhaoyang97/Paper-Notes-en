@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 84eafe119e9b0b8b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/architecture-agnostic_test-time_adaptation_via_backprop-free_embedding_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/architecture-agnostic_test-time_adaptation_via_backprop-free_embedding_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Architecture-Agnostic Test-Time Adaptation via Backprop-Free Embedding Alignment
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=7kLNGaAHaw](https://openreview.net/forum?id=7kLNGaAHaw)  
 **Code**: https://github.com/TheMaXiao/PEA_TTA  
 **Area**: Test-Time Adaptation / Domain Shift / Efficient Inference  
-**Keywords**: Test-Time Adaptation, Backprop-Free, Covariance Alignment, Domain Shift, Edge Devices
+**Keywords**: Test-Time Adaptation, Backprop-Free, Covariance Alignment, Domain Shift, Edge Devices  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/architecture-agnostic_test-time_adaptation_via_backprop-free_embedding_alignment/](https://en.papernotes.org/ICLR2026/self_supervised/architecture-agnostic_test-time_adaptation_via_backprop-free_embedding_alignment/)  
 
 ## TL;DR
 PEA decomposes "domain shift" into three geometric distortions in the embedding space: translation (mean shift), scaling (variance shift), and rotation (covariance shift). It utilizes a **backprop-free and architecture-agnostic** layer-wise covariance alignment process. By performing only two forward passes per batch, it pulls shifted intermediate features back to the source domain distribution. It achieves SOTA accuracy on ImageNet-C / CIFAR-C with a memory footprint of only ~900MB, enabling direct deployment on Jetson Orin Nano edge devices.

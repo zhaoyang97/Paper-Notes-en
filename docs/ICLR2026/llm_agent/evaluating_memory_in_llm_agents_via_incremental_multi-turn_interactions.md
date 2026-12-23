@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 5354454c0d0bdfb4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/evaluating_memory_in_llm_agents_via_incremental_multi-turn_interactions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/evaluating_memory_in_llm_agents_via_incremental_multi-turn_interactions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluating Memory in LLM Agents via Incremental Multi-Turn Interactions
 
 **Conference**: ICLR 2026  
 **Code**: Open-sourced (Datasets + Source Code, see link on paper homepage)  
 **Area**: LLM Agent / Memory / Benchmark  
 **Keywords**: Memory Agent, Multi-turn Interaction, Incremental Memory Evaluation, RAG, MemoryAgentBench  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/evaluating_memory_in_llm_agents_via_incremental_multi-turn_interactions/](https://en.papernotes.org/ICLR2026/llm_agent/evaluating_memory_in_llm_agents_via_incremental_multi-turn_interactions/)  
 
 ## TL;DR
 Based on memory and cognitive sciences, the authors decompose the capabilities required by memory agents into four core dimensions: "Accurate Retrieval, Test-Time Learning, Long-Range Understanding, and Selective Forgetting." They construct **MemoryAgentBench**, the first unified benchmark that simulates multi-turn interaction by chunking long texts and feeding them incrementally to agents. The study finds that no existing long-context models, RAG systems, or commercial memory agents can master all four capabilities simultaneously.

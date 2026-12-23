@@ -16,13 +16,17 @@ tags:
 - Feature Recovery
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/interpretability/sanity_checks_for_sparse_autoencoders_do_saes_beat_random_baselines/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/interpretability/sanity_checks_for_sparse_autoencoders_do_saes_beat_random_baselines/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sanity Checks for Sparse Autoencoders: Do SAEs Beat Random Baselines?
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2602.14111](https://arxiv.org/abs/2602.14111)  
 **OpenReview**: [https://openreview.net/forum?id=nWEGPx5sz8](https://openreview.net/forum?id=nWEGPx5sz8)  
 **Area**: Interpretability  
-**Keywords**: Sparse Autoencoders, Mechanistic Interpretability, Random Baselines, Lazy Training Dynamics, Feature Recovery
+**Keywords**: Sparse Autoencoders, Mechanistic Interpretability, Random Baselines, Lazy Training Dynamics, Feature Recovery  
+**Web**: [https://en.papernotes.org/NeurIPS2026/interpretability/sanity_checks_for_sparse_autoencoders_do_saes_beat_random_baselines/](https://en.papernotes.org/NeurIPS2026/interpretability/sanity_checks_for_sparse_autoencoders_do_saes_beat_random_baselines/)  
 
 ## TL;DR
 Through synthetic experiments with known ground truth and three randomized frozen baselines (Frozen/Soft-Frozen Decoder and Frozen Encoder), this paper demonstrates that SAEs recover only 9% of true features despite 71% explained variance, and fully-trained SAEs barely outperform random frozen baselines in interpretability, sparse probing, and causal editing.

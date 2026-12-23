@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 30046b1641c29596
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/optimization/submodel_extraction_for_efficient_and_personalized_federated_learning_via_optima/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/optimization/submodel_extraction_for_efficient_and_personalized_federated_learning_via_optima/) for clean math rendering, diagrams, and cross-venue search.
+
 # SubFLOT: Efficient Personalized Federated Learning via Optimal Transport-based Submodel Extraction
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_Submodel_Extraction_for_Efficient_and_Personalized_Federated_Learning_via_Optimal_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Optimization  
-**Keywords**: Federated Learning, Network Pruning, Optimal Transport, Personalization, Model Heterogeneity
+**Keywords**: Federated Learning, Network Pruning, Optimal Transport, Personalization, Model Heterogeneity  
+**Web**: [https://en.papernotes.org/CVPR2026/optimization/submodel_extraction_for_efficient_and_personalized_federated_learning_via_optima/](https://en.papernotes.org/CVPR2026/optimization/submodel_extraction_for_efficient_and_personalized_federated_learning_via_optima/)  
 
 ## TL;DR
 SubFLOT shifts "personalized pruning" from the client to the server: it uses the client's historical models as proxies for local data distributions and employs Optimal Transport (Wasserstein distance minimization) at the server to extract heterogeneous submodels tailored to each device's data. Combined with an adaptive regularization term that scales with the pruning rate to stabilize local training and an OT-aligned aggregation module to mitigate parametric drift, SubFLOT significantly outperforms 9 SOTA federated pruning methods across 8 datasets.

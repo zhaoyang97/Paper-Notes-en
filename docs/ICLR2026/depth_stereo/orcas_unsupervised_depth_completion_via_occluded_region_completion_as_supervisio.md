@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d8822ba755c63f45
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/depth_stereo/orcas_unsupervised_depth_completion_via_occluded_region_completion_as_supervisio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/depth_stereo/orcas_unsupervised_depth_completion_via_occluded_region_completion_as_supervisio/) for clean math rendering, diagrams, and cross-venue search.
+
 # ORCaS: Unsupervised Depth Completion via Occluded Region Completion as Supervision
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=v2skNLbrfF](https://openreview.net/forum?id=v2skNLbrfF)  
 **Code**: To be confirmed  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Depth completion, unsupervised learning, occluded region completion, inductive bias, Structure-from-Motion
+**Keywords**: Depth completion, unsupervised learning, occluded region completion, inductive bias, Structure-from-Motion  
+**Web**: [https://en.papernotes.org/ICLR2026/depth_stereo/orcas_unsupervised_depth_completion_via_occluded_region_completion_as_supervisio/](https://en.papernotes.org/ICLR2026/depth_stereo/orcas_unsupervised_depth_completion_via_occluded_region_completion_as_supervisio/)  
 
 ## TL;DR
 ORCaS enables unsupervised depth completion models to predict features of occluded regions—areas invisible to the input view but visible to adjacent views—during training. This forces the model to learn an inductive bias regarding 3D object shapes, outperforming previous state-of-the-art methods on VOID1500 / NYUv2 by an average of 8.91%, with significant leads in cross-dataset generalization and sparse inputs.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 2e047fa97d6b5b44
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_generation/lemica_lexicographic_minimax_path_caching_for_efficient_diffusion-based_video_ge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_generation/lemica_lexicographic_minimax_path_caching_for_efficient_diffusion-based_video_ge/) for clean math rendering, diagrams, and cross-venue search.
+
 # LeMiCa: Lexicographic Minimax Path Caching for Efficient Diffusion-Based Video Generation
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2511.00090](https://arxiv.org/abs/2511.00090)  
 **Code**: [GitHub](https://github.com/UnicomAI/LeMiCa)  
 **Area**: Video Generation  
-**Keywords**: diffusion acceleration, video generation, caching, DAG optimization, lexicographic minimax
+**Keywords**: diffusion acceleration, video generation, caching, DAG optimization, lexicographic minimax  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_generation/lemica_lexicographic_minimax_path_caching_for_efficient_diffusion-based_video_ge/](https://en.papernotes.org/NeurIPS2025/video_generation/lemica_lexicographic_minimax_path_caching_for_efficient_diffusion-based_video_ge/)  
 
 ## TL;DR
 

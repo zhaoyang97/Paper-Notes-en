@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 7aa1e309bd339318
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/decoding_rewards_in_competitive_games_inverse_game_theory_with_entropy_regulariz/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/decoding_rewards_in_competitive_games_inverse_game_theory_with_entropy_regulariz/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decoding Rewards in Competitive Games: Inverse Game Theory with Entropy Regularization
 
 **Conference**: ICML2025  
 **arXiv**: [2601.12707](https://arxiv.org/abs/2601.12707)  
 **Code**: None  
 **Area**: Inverse Game Theory / Inverse Reinforcement Learning  
-**Keywords**: Inverse Game Theory, Zero-Sum Games, Entropy Regularization, Quantal Response Equilibrium, Markov Games, Reward Recovery, Identifiability
+**Keywords**: Inverse Game Theory, Zero-Sum Games, Entropy Regularization, Quantal Response Equilibrium, Markov Games, Reward Recovery, Identifiability  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/decoding_rewards_in_competitive_games_inverse_game_theory_with_entropy_regulariz/](https://en.papernotes.org/ICML2025/reinforcement_learning/decoding_rewards_in_competitive_games_inverse_game_theory_with_entropy_regulariz/)  
 
 ## TL;DR
 A unified framework for inverse problems in zero-sum games based on entropy regularization is proposed. Under linear assumptions, the identifiability conditions of reward functions are established using Quantal Response Equilibrium (QRE). An algorithm for constructing confidence sets is provided to recover reward functions from observed actions, with a guaranteed convergence rate of $\mathcal{O}(T^{-1/2})$.

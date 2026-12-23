@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ce0034cee5270f6c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_agent/refact_empowering_multimodal_web_agents_with_visual_and_context_focusing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_agent/refact_empowering_multimodal_web_agents_with_visual_and_context_focusing/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReFAct: Empowering Multimodal Web Agents with Visual and Context Focusing
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_ReFAct_Empowering_Multimodal_Web_Agents_with_Visual_and_Context_Focusing_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Agent  
-**Keywords**: Multimodal Web Agents, Visual Focusing, Grounding, External Memory, GRPO
+**Keywords**: Multimodal Web Agents, Visual Focusing, Grounding, External Memory, GRPO  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_agent/refact_empowering_multimodal_web_agents_with_visual_and_context_focusing/](https://en.papernotes.org/CVPR2026/llm_agent/refact_empowering_multimodal_web_agents_with_visual_and_context_focusing/)  
 
 ## TL;DR
 ReFAct enables multimodal web search agents to **actively manage cross-modal contexts**: it employs Grounding tools to crop highly relevant image regions to counter "visual noise," uses Defocus/Refocus external memory operations to compress and retrieve long text on demand to counter "retrieval noise," and is fine-tuned via GRPO reinforcement learning on a custom GroundedVQA dataset designed for high-noise scenarios. ReFAct-7B significantly outperforms RL agents of the same scale on high-noise benchmarks.

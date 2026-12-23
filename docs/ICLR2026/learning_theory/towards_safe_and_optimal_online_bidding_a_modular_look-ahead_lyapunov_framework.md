@@ -17,12 +17,16 @@ date: 2026-05-08
 content_hash: 2aaca9e930814be4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/towards_safe_and_optimal_online_bidding_a_modular_look-ahead_lyapunov_framework/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/towards_safe_and_optimal_online_bidding_a_modular_look-ahead_lyapunov_framework/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Safe and Optimal Online Bidding: A Modular Look-Ahead Lyapunov Framework
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AtbRCnvcrZ](https://openreview.net/forum?id=AtbRCnvcrZ)  
 **Area**: Learning Theory / Online Learning / Constrained Optimization  
-**Keywords**: Online Bidding, Budget Constraints, ROI Constraints, Virtual Queues, Lyapunov Stability
+**Keywords**: Online Bidding, Budget Constraints, ROI Constraints, Virtual Queues, Lyapunov Stability  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/towards_safe_and_optimal_online_bidding_a_modular_look-ahead_lyapunov_framework/](https://en.papernotes.org/ICLR2026/learning_theory/towards_safe_and_optimal_online_bidding_a_modular_look-ahead_lyapunov_framework/)  
 
 ## TL;DR
 This paper proposes L2FOB, a modular framework for online bidding under simultaneous budget and ROI constraints. By employing optimistic reward/pessimistic cost estimation, **look-ahead virtual queues**, and multipliers shaped by convex potential functions, the framework provides adaptive regret and anytime ROI violation bounds **without relying on the Slater condition**. It achieves or exceeds state-of-the-art results across various auction and feedback settings.

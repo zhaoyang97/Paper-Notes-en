@@ -16,13 +16,17 @@ date: 2026-11-10
 content_hash: f7df66757af0b0a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/mempro_agentic_memory_systems_as_evolvable_programs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/mempro_agentic_memory_systems_as_evolvable_programs/) for clean math rendering, diagrams, and cross-venue search.
+
 # MemPro: Agentic Memory Systems as Evolvable Programs
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1364/)  
 **Code**: [https://github.com/wanghai673/MemPro](https://github.com/wanghai673/MemPro)  
 **Area**: LLM Reasoning  
-**Keywords**: Agentic Memory Systems, Evolvable Programs, MCR Pipeline, Failure-Mode-Guided Refinement, Tree-Structured Evolution
+**Keywords**: Agentic Memory Systems, Evolvable Programs, MCR Pipeline, Failure-Mode-Guided Refinement, Tree-Structured Evolution  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/mempro_agentic_memory_systems_as_evolvable_programs/](https://en.papernotes.org/EMNLP2026/llm_reasoning/mempro_agentic_memory_systems_as_evolvable_programs/)  
 
 ## TL;DR
 MemPro treats the entire Memory Construction–Retrieval (MCR) pipeline as an evolvable program combining prompts and executable code, maintaining a runnable version tree where an Evolving Agent performs failure-mode-guided edit-debug refinement to surpass static architectures and prompt-only evolution methods within a few iterations.

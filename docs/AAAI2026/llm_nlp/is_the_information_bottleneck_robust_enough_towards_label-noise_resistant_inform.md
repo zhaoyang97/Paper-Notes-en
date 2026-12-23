@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0a9d5e6bc9977d19
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_nlp/is_the_information_bottleneck_robust_enough_towards_label-noise_resistant_inform/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_nlp/is_the_information_bottleneck_robust_enough_towards_label-noise_resistant_inform/) for clean math rendering, diagrams, and cross-venue search.
+
 # Is the Information Bottleneck Robust Enough? Towards Label-Noise Resistant Information Bottleneck Learning
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.10573](https://arxiv.org/abs/2512.10573)  
 **Code**: [https://github.com/RingBDStack/LaT-IB](https://github.com/RingBDStack/LaT-IB)  
 **Area**: LLM (Other)  
-**Keywords**: Information Bottleneck, Label Noise, Representation Learning, Robustness, Mutual Information
+**Keywords**: Information Bottleneck, Label Noise, Representation Learning, Robustness, Mutual Information  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_nlp/is_the_information_bottleneck_robust_enough_towards_label-noise_resistant_inform/](https://en.papernotes.org/AAAI2026/llm_nlp/is_the_information_bottleneck_robust_enough_towards_label-noise_resistant_inform/)  
 
 ## TL;DR
 

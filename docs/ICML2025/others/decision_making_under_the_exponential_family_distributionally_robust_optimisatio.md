@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 3945a89c7a479784
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/decision_making_under_the_exponential_family_distributionally_robust_optimisatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/decision_making_under_the_exponential_family_distributionally_robust_optimisatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # DRO-BAS: Decision Making under the Exponential Family DRO with Bayesian Ambiguity Sets
 
 **Conference**: ICML 2025 Spotlight  
 **arXiv**: [2411.16829](https://arxiv.org/abs/2411.16829)  
 **Code**: None  
 **Area**: Other  
-**Keywords**: distributionally robust optimization, exponential family, Bayesian ambiguity sets, decision making, KL divergence
+**Keywords**: distributionally robust optimization, exponential family, Bayesian ambiguity sets, decision making, KL divergence  
+**Web**: [https://en.papernotes.org/ICML2025/others/decision_making_under_the_exponential_family_distributionally_robust_optimisatio/](https://en.papernotes.org/ICML2025/others/decision_making_under_the_exponential_family_distributionally_robust_optimisatio/)  
 
 ## TL;DR
 Proposes the DRO-BAS framework, which leverages Bayesian posterior beliefs to construct two posterior-informed ambiguity sets (BASPP and BASPE). Under exponential family conjugate models, these can be reformulated as efficient single-stage stochastic programs, Pareto-dominating existing Bayesian DRO methods on the Newsvendor and Portfolio problems.

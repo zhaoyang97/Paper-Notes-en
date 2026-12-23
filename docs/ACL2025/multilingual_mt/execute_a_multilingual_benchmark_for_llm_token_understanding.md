@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2eaf3181a2d82086
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/execute_a_multilingual_benchmark_for_llm_token_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/execute_a_multilingual_benchmark_for_llm_token_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # EXECUTE: A Multilingual Benchmark for LLM Token Understanding
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.17784](https://arxiv.org/abs/2505.17784)  
 **Code**: [https://github.com/Leukas/EXECUTE](https://github.com/Leukas/EXECUTE)  
 **Area**: Multilingual Translation  
-**Keywords**: multilingual, tokenization, character understanding, benchmark, writing system
+**Keywords**: multilingual, tokenization, character understanding, benchmark, writing system  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/execute_a_multilingual_benchmark_for_llm_token_understanding/](https://en.papernotes.org/ACL2025/multilingual_mt/execute_a_multilingual_benchmark_for_llm_token_understanding/)  
 
 ## TL;DR
 This paper extends the character understanding benchmark CUTE to 8 languages and multiple writing systems, proposing the EXECUTE framework. The study demonstrates that LLM performance varies dramatically across character, word, and sub-character levels in different languages, and counter-intuitively finds that LLMs perform better on token understanding tasks for less familiar languages.

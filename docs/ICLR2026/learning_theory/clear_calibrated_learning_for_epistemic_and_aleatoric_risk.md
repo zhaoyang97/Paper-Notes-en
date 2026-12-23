@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 9ee541246626cfc0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/clear_calibrated_learning_for_epistemic_and_aleatoric_risk/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/clear_calibrated_learning_for_epistemic_and_aleatoric_risk/) for clean math rendering, diagrams, and cross-venue search.
+
 # CLEAR: Calibrated Learning for Epistemic and Aleatoric Risk
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=RY4IHaDLik](https://openreview.net/forum?id=RY4IHaDLik)  
 **Code**: https://github.com/Unco3892/clear  
 **Area**: Learning Theory / Uncertainty Calibration  
-**Keywords**: [Calibrated Learning, Prediction Intervals, Epistemic Uncertainty, Aleatoric Uncertainty, Conditional Coverage]
+**Keywords**: [Calibrated Learning, Prediction Intervals, Epistemic Uncertainty, Aleatoric Uncertainty, Conditional Coverage]  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/clear_calibrated_learning_for_epistemic_and_aleatoric_risk/](https://en.papernotes.org/ICLR2026/learning_theory/clear_calibrated_learning_for_epistemic_and_aleatoric_risk/)  
 
 ## TL;DR
 CLEAR proposes a dual-parameter calibration framework that combines aleatoric and epistemic uncertainty in regression prediction intervals according to data-adaptive proportions. This approach significantly narrows intervals and improves conditional coverage while maintaining nominal coverage levels.

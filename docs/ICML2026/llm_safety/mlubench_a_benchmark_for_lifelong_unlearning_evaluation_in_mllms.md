@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 811f23facad4210c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/mlubench_a_benchmark_for_lifelong_unlearning_evaluation_in_mllms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/mlubench_a_benchmark_for_lifelong_unlearning_evaluation_in_mllms/) for clean math rendering, diagrams, and cross-venue search.
+
 # MLUBench: A Benchmark for Lifelong Unlearning Evaluation in MLLMs
 
 **Conference**: ICML2026  
 **arXiv**: [2606.12809](https://arxiv.org/abs/2606.12809)  
 **Code**: Open-sourced (Link provided in paper)  
 **Area**: Safety  
-**Keywords**: Machine Unlearning, Lifelong Unlearning, Multimodal Alignment, MoE, LoRA
+**Keywords**: Machine Unlearning, Lifelong Unlearning, Multimodal Alignment, MoE, LoRA  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/mlubench_a_benchmark_for_lifelong_unlearning_evaluation_in_mllms/](https://en.papernotes.org/ICML2026/llm_safety/mlubench_a_benchmark_for_lifelong_unlearning_evaluation_in_mllms/)  
 
 ## TL;DR
 Addressing the real-world scenario where Multimodal Large Language Models (MLLMs) need to continuously delete specific data chronologically, this paper constructs a large-scale lifelong unlearning benchmark, MLUBench (127 real entities, 5,105 images, 15,414 VQA pairs). The study systematically reveals that existing unlearning methods collapse as tasks accumulate, with the root cause being the destruction of multimodal alignment. To mitigate this, the authors propose LUMoE, a method using a "one switchable LoRA expert per unlearning task + gating router" architecture. This isolates unlearning modifications from the stable backbone, simultaneously preserving unlearning quality and model utility under long-sequence unlearning.

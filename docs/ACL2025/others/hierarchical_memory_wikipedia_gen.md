@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 95ee6dc6c8f74c70
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/hierarchical_memory_wikipedia_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/hierarchical_memory_wikipedia_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchical Memory Organization for Wikipedia Generation
 
 **Conference**: ACL 2025  
@@ -21,6 +24,7 @@ content_hash: 95ee6dc6c8f74c70
 **Code**: [https://github.com/eugeneyujunhao/mog](https://github.com/eugeneyujunhao/mog)  
 **Area**: Other  
 **Keywords**: Wikipedia Generation, Hierarchical Memory, RAG, Outline Generation, Citation Traceability  
+**Web**: [https://en.papernotes.org/ACL2025/others/hierarchical_memory_wikipedia_gen/](https://en.papernotes.org/ACL2025/others/hierarchical_memory_wikipedia_gen/)  
 
 ## TL;DR
 Proposes the Memory Organization-based Generation (MOG) framework, which extracts fine-grained memory units (factoids) from web documents and organizes them into a hierarchical Wikipedia outline structure via a recursive clustering-summarization algorithm. This ensures that every section is directly supported by memory. It comprehensively outperforms RAG and STORM baselines in terms of informativeness, citation rate, and verifiability on the FreshWiki and WikiStart datasets.

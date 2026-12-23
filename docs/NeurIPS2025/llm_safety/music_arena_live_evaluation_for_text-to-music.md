@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4d775643b9f03a9b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/music_arena_live_evaluation_for_text-to-music/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/music_arena_live_evaluation_for_text-to-music/) for clean math rendering, diagrams, and cross-venue search.
+
 # Music Arena: Live Evaluation for Text-to-Music
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.20900](https://arxiv.org/abs/2507.20900)  
 **Code**: [Available](https://github.com/gclef-cmu/music-arena)  
 **Area**: AI Safety
-**Keywords**: text-to-music, human preference evaluation, live evaluation, leaderboard, preference data
+**Keywords**: text-to-music, human preference evaluation, live evaluation, leaderboard, preference data  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/music_arena_live_evaluation_for_text-to-music/](https://en.papernotes.org/NeurIPS2025/llm_safety/music_arena_live_evaluation_for_text-to-music/)  
 
 ## TL;DR
 

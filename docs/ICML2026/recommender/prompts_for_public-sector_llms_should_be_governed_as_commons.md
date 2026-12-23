@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 112a87be659c1ca2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/recommender/prompts_for_public-sector_llms_should_be_governed_as_commons/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/recommender/prompts_for_public-sector_llms_should_be_governed_as_commons/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prompts for Public-Sector LLMs Should Be Governed as Commons
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.00873](https://arxiv.org/abs/2606.00873)  
 **Code**: None (position paper + pilot dataset)  
 **Area**: AI Governance / Position Paper  
-**Keywords**: Prompt governance, Public sector, commons, Urban AI, Pluralistic value aggregation
+**Keywords**: Prompt governance, Public sector, commons, Urban AI, Pluralistic value aggregation  
+**Web**: [https://en.papernotes.org/ICML2026/recommender/prompts_for_public-sector_llms_should_be_governed_as_commons/](https://en.papernotes.org/ICML2026/recommender/prompts_for_public-sector_llms_should_be_governed_as_commons/)  
 
 ## TL;DR
 This is a position paper: the authors argue that LLM prompts used by the public sector should be versioned, provenanced, auditable, and vetoable like open-source commons. Based on a pilot benchmark using 443 neighborhood prompts from a North American city (augmented to 3,317) across five governance states, it provides three falsifiable predictions—governed prompts change output distributions, improve auditability, and shorten fault-remediation latency.

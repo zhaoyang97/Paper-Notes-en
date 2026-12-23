@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 12762ba8f87a7a97
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_reasoning/human-like_abstract_visual_reasoning_via_understanding_and_solving_reasoning_loo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_reasoning/human-like_abstract_visual_reasoning_via_understanding_and_solving_reasoning_loo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Human-like Abstract Visual Reasoning via Understanding and Solving Reasoning Loop
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 12762ba8f87a7a97
 **Code**: None  
 **Area**: LLM Reasoning / Abstract Visual Reasoning  
 **Keywords**: ARC-AGI, Abstract Reasoning, Reasoning Loop, Adaptive Halting, Small Models  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_reasoning/human-like_abstract_visual_reasoning_via_understanding_and_solving_reasoning_loo/](https://en.papernotes.org/CVPR2026/llm_reasoning/human-like_abstract_visual_reasoning_via_understanding_and_solving_reasoning_loo/)  
 
 ## TL;DR
 This work decomposes the iterative human cognitive process of "understanding-solving-reunderstanding" into a cyclic interaction between an Understanding Module (UM) and a Solving Module (SM). Supplemented by representation isomorphism constraints and an adaptive halting mechanism, a small model with only 7M parameters achieves 47.2% accuracy on ARC-AGI-1, surpassing TRM and several general-purpose large language models.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7cc85c9eb65034f4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/deva_fine-tuning_multimodal_large_language_models_for_visual_perception_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/deva_fine-tuning_multimodal_large_language_models_for_visual_perception_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # DEVA: Fine-tuning Multimodal Large Language Models for Visual Perception Tasks
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Das_DEVA_Fine-tuning_Multimodal_Large_Language_Models_for_Visual_Perception_Tasks_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: GRPO, Reinforcement Fine-tuning, Visual Perception, GFlowNet, Reward Aggregation
+**Keywords**: GRPO, Reinforcement Fine-tuning, Visual Perception, GFlowNet, Reward Aggregation  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/deva_fine-tuning_multimodal_large_language_models_for_visual_perception_tasks/](https://en.papernotes.org/CVPR2026/multimodal_vlm/deva_fine-tuning_multimodal_large_language_models_for_visual_perception_tasks/)  
 
 ## TL;DR
 To address three major bottlenecks—nearly identical within-group rewards, restricted policy exploration, and coarse reward designs—when fine-tuning multimodal large language models for visual perception tasks using GRPO, DEVA introduces four plug-and-play components on top of the GRPO loss: a GFlowNet diversity loss, global entropy regularization, alignment hypervolume reward, and harmonic aggregation. These components yield consistent gains of $+5$ to $+13$ points across classification, detection, and reasoning grounding tasks.

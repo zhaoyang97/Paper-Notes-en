@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ab463d99aa9779eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/mscd-gs_motion-separated_cooperative_deblurring_dynamic_reconstruction_via_gauss/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/mscd-gs_motion-separated_cooperative_deblurring_dynamic_reconstruction_via_gauss/) for clean math rendering, diagrams, and cross-venue search.
+
 # MSCD-GS: Motion-Separated Cooperative Deblurring Dynamic Reconstruction via Gaussian Splatting
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liao_MSCD-GS_Motion-Separated_Cooperative_Deblurring_Dynamic_Reconstruction_via_Gaussian_Splatting_CVPR_2026_paper.html)  
 **Code**: https://liaoyongjian1.github.io/MSCD-GS/ (Project Page)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 4D Gaussian Splatting, Motion Deblurring, Dynamic Reconstruction, Static-Dynamic Separation, Cooperative Supervision
+**Keywords**: 4D Gaussian Splatting, Motion Deblurring, Dynamic Reconstruction, Static-Dynamic Separation, Cooperative Supervision  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/mscd-gs_motion-separated_cooperative_deblurring_dynamic_reconstruction_via_gauss/](https://en.papernotes.org/CVPR2026/3d_reconstruction/mscd-gs_motion-separated_cooperative_deblurring_dynamic_reconstruction_via_gauss/)  
 
 ## TL;DR
 To address the pervasive motion blur in dynamic scenes captured by monocular cameras, MSCD-GS categorizes Gaussian points into static and dynamic types to separately model their motion during exposure. Two motion-aware MLPs are utilized to synthesize virtual sharp images, which are then combined with a deblurring network prior for cooperative regularization. This approach reconstructs high-quality 4D dynamic scenes from blurred inputs, outperforming existing methods in both deblurring and novel view synthesis on Stereo Blur and real-world datasets with faster training speeds.

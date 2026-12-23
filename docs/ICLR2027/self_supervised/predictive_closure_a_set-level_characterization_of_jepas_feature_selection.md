@@ -14,6 +14,9 @@ content_hash: bc7e3ca5c0015f10
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/self_supervised/predictive_closure_a_set-level_characterization_of_jepas_feature_selection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/self_supervised/predictive_closure_a_set-level_characterization_of_jepas_feature_selection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Predictive Closure: A Set-Level Characterization of JEPA’s Feature Selection
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=8rftN5ad3o](https://openreview.net/forum?id=8rftN5ad3o)  
 **Code**: [https://github.com/Mosh0110/predictive-closure](https://github.com/Mosh0110/predictive-closure)  
 **Area**: Self-Supervised Learning  
-**Keywords**: joint-embedding predictive architecture, predictive closure, feature selection, predictive information, indirect representation steering
+**Keywords**: joint-embedding predictive architecture, predictive closure, feature selection, predictive information, indirect representation steering  
+**Web**: [https://en.papernotes.org/ICLR2027/self_supervised/predictive_closure_a_set-level_characterization_of_jepas_feature_selection/](https://en.papernotes.org/ICLR2027/self_supervised/predictive_closure_a_set-level_characterization_of_jepas_feature_selection/)  
 
 ## TL;DR
 This paper reformulates JEPA's training objective as selecting a "predictive closure"—a feasible feature set maximizing mutual information between its current and next values under the latent capacity constraint—showing that unpredictable features can still be retained when they help predict partner features and that targeting one feature via auxiliary reconstruction or predictor side information can indirectly steer its partners.

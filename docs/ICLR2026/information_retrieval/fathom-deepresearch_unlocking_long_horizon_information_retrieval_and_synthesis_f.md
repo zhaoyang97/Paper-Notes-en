@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 2c555d1155d47f2c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/fathom-deepresearch_unlocking_long_horizon_information_retrieval_and_synthesis_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/fathom-deepresearch_unlocking_long_horizon_information_retrieval_and_synthesis_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fathom-DeepResearch: Unlocking Long Horizon Information Retrieval and Synthesis for SLMs
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 2c555d1155d47f2c
 **Code**: [https://github.com/FractalAIResearchLabs/Fathom-DeepResearch](https://github.com/FractalAIResearchLabs/Fathom-DeepResearch)  
 **Area**: information retrieval / agentic RL  
 **Keywords**: DeepResearch, tool-augmented RL, multi-turn retrieval, GRPO, step-level reward, report synthesis  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/fathom-deepresearch_unlocking_long_horizon_information_retrieval_and_synthesis_f/](https://en.papernotes.org/ICLR2026/information_retrieval/fathom-deepresearch_unlocking_long_horizon_information_retrieval_and_synthesis_f/)  
 
 ## TL;DR
 An open-source DeepResearch system built using two 4B small models: Fathom-Search-4B handles multi-turn real-time web search and evidence reasoning (stably exceeding 20 tool calls), while Fathom-Synthesizer-4B synthesizes retrieval trajectories into citation-dense research reports. By utilizing the DUETQA dataset, RAPO optimization algorithm, and controllable step-level rewards, the system pushes open-source DeepSearch to levels approaching closed-source systems.

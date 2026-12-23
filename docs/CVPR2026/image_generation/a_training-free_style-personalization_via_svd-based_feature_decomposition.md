@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d1a73debdf4162ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/a_training-free_style-personalization_via_svd-based_feature_decomposition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/a_training-free_style-personalization_via_svd-based_feature_decomposition/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Training-Free Style-Personalization via SVD-Based Feature Decomposition
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lee_A_Training-Free_Style-Personalization_via_SVD-Based_Feature_Decomposition_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Image Generation  
-**Keywords**: Style Personalization, Training-Free, SVD Feature Decomposition, Scale-wise Autoregressive Model, Attention Correction
+**Keywords**: Style Personalization, Training-Free, SVD Feature Decomposition, Scale-wise Autoregressive Model, Attention Correction  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/a_training-free_style-personalization_via_svd-based_feature_decomposition/](https://en.papernotes.org/CVPR2026/image_generation/a_training-free_style-personalization_via_svd-based_feature_decomposition/)  
 
 ## TL;DR
 Based on the scale-wise autoregressive model Infinity, this work discovers that the **largest singular value component** of the 3rd feature $F_3$ in the generation process specifically encodes style information. Consequently, a training-free approach is proposed to inject the style of a reference image into this feature step using SVD (Principal Feature Blending), while stabilizing the structure via attention maps from a content branch (Structural Attention Correction). This achieves style fidelity comparable to fine-tuning methods in 3.58 seconds, which is up to 195 times faster.

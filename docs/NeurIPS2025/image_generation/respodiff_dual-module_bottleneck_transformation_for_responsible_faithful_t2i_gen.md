@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7d4a611d6411d128
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/respodiff_dual-module_bottleneck_transformation_for_responsible_faithful_t2i_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/respodiff_dual-module_bottleneck_transformation_for_responsible_faithful_t2i_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # RespoDiff: Dual-Module Bottleneck Transformation for Responsible & Faithful T2I Generation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.15257](https://arxiv.org/abs/2509.15257)  
 **Code**: [Project Page](https://vssilpa.github.io/respodiff_project_page)  
 **Area**: Diffusion Models / Image Generation
-**Keywords**: Responsible Generation, Fairness, Safety, Bottleneck Transformation, Score Matching
+**Keywords**: Responsible Generation, Fairness, Safety, Bottleneck Transformation, Score Matching  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/respodiff_dual-module_bottleneck_transformation_for_responsible_faithful_t2i_gen/](https://en.papernotes.org/NeurIPS2025/image_generation/respodiff_dual-module_bottleneck_transformation_for_responsible_faithful_t2i_gen/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d0f64d97ec86d91a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/dispersion_loss_counteracts_embedding_condensation_and_improves_generalization_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/dispersion_loss_counteracts_embedding_condensation_and_improves_generalization_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dispersion Loss Counteracts Embedding Condensation and Improves Generalization in Small Language Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.00217](https://arxiv.org/abs/2602.00217)  
 **Code**: https://github.com/KrishnaswamyLab/LM-Dispersion  
 **Area**: Model Compression / Representation Learning / Small Model Training  
-**Keywords**: Embedding Collapse, Dispersion Loss, Small Model Generalization, Knowledge Distillation, GPT2 / Qwen3
+**Keywords**: Embedding Collapse, Dispersion Loss, Small Model Generalization, Knowledge Distillation, GPT2 / Qwen3  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/dispersion_loss_counteracts_embedding_condensation_and_improves_generalization_i/](https://en.papernotes.org/ICML2026/model_compression/dispersion_loss_counteracts_embedding_condensation_and_improves_generalization_i/)  
 
 ## TL;DR
 This paper systematically observes the universal phenomenon of "embedding condensation," where token embeddings in small language models collapse into a narrow cone as depth increases—unlike in large models. The authors design an angular dispersion loss $\mathcal{L}_{\text{disp}}$ to explicitly force embeddings to spread out. Without adding any parameters, this approach achieves an average improvement of 3.3% for Qwen3 / GPT2 across 10 benchmarks.

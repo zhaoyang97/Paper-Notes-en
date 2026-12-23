@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: d35550458ba9dbb2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_alignment/assistancezero_scalably_solving_assistance_games/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_alignment/assistancezero_scalably_solving_assistance_games/) for clean math rendering, diagrams, and cross-venue search.
+
 # AssistanceZero: Scalably Solving Assistance Games
 
 **Conference**: ICML 2025  
 **arXiv**: [2504.07091](https://arxiv.org/abs/2504.07091)  
 **Code**: [https://github.com/cassidylaidlaw/minecraft-building-assistance-game](https://github.com/cassidylaidlaw/minecraft-building-assistance-game)  
 **Area**: RLHF Alignment  
-**Keywords**: assistance game, AlphaZero, MCTS, human modeling, Minecraft, cooperative AI, POMDP
+**Keywords**: assistance game, AlphaZero, MCTS, human modeling, Minecraft, cooperative AI, POMDP  
+**Web**: [https://en.papernotes.org/ICML2025/llm_alignment/assistancezero_scalably_solving_assistance_games/](https://en.papernotes.org/ICML2025/llm_alignment/assistancezero_scalably_solving_assistance_games/)  
 
 ## TL;DR
 

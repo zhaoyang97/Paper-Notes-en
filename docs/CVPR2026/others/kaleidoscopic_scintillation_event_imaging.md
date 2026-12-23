@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 67e44a998a066080
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/kaleidoscopic_scintillation_event_imaging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/kaleidoscopic_scintillation_event_imaging/) for clean math rendering, diagrams, and cross-venue search.
+
 # Kaleidoscopic Scintillation Event Imaging
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bocchieri_Kaleidoscopic_Scintillation_Event_Imaging_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://bocchs.github.io/kaleidoscopic_scintillator)  
 **Area**: Others  
-**Keywords**: Scintillators, Single-photon camera, Kaleidoscope imaging, 3D localization, Gaussian Mixture Model
+**Keywords**: Scintillators, Single-photon camera, Kaleidoscope imaging, 3D localization, Gaussian Mixture Model  
+**Web**: [https://en.papernotes.org/CVPR2026/others/kaleidoscopic_scintillation_event_imaging/](https://en.papernotes.org/CVPR2026/others/kaleidoscopic_scintillation_event_imaging/)  
 
 ## TL;DR
 This work reformulates radiation detection as a computer vision problem: using a "kaleidoscope-shaped" (four-sided mirrored pyramid) scintillator, a single scintillation event is captured as a "direct image + multiple mirrored reflections" on a single-photon camera. A Gaussian Mixture Model (GMM), where all components are parameterized by the event's 3D coordinates $p_0$, is solved via an EM algorithm. In extreme photon-starved conditions (dozens of photons per event), this approach reduces 3D localization error from approximately 0.8 mm to about 0.14 mm.

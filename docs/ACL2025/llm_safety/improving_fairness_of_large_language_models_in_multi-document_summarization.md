@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 964e2beddeba4761
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/improving_fairness_of_large_language_models_in_multi-document_summarization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/improving_fairness_of_large_language_models_in_multi-document_summarization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Fairness of Large Language Models in Multi-document Summarization
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 964e2beddeba4761
 **Code**: [GitHub](https://github.com/leehaoyuan/coverage_fairness)  
 **Area**: AI Safety  
 **Keywords**: Fairness, Multi-document Summarization, Preference Optimization, DPO, Equal Coverage  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/improving_fairness_of_large_language_models_in_multi-document_summarization/](https://en.papernotes.org/ACL2025/llm_safety/improving_fairness_of_large_language_models_in_multi-document_summarization/)  
 
 ## TL;DR
 

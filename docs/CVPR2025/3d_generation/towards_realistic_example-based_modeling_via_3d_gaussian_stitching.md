@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f971e98239ed58f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_generation/towards_realistic_example-based_modeling_via_3d_gaussian_stitching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_generation/towards_realistic_example-based_modeling_via_3d_gaussian_stitching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Realistic Example-Based Modeling via 3D Gaussian Stitching
 
 **Conference**: CVPR 2025  
 **arXiv**: [2408.15708](https://arxiv.org/abs/2408.15708)  
 **Code**: None  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D Gaussian Stitching, Example-based Modeling, Appearance Harmonization, Interactive Editing, Sample-based Cloning
+**Keywords**: 3D Gaussian Stitching, Example-based Modeling, Appearance Harmonization, Interactive Editing, Sample-based Cloning  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_generation/towards_realistic_example-based_modeling_via_3d_gaussian_stitching/](https://en.papernotes.org/CVPR2025/3d_generation/towards_realistic_example-based_modeling_via_3d_gaussian_stitching/)  
 
 ## TL;DR
 

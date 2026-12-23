@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: e6eee32c1ad23461
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/causal_inference/joint_scheduling_of_causal_prompts_and_tasks_for_multi-task_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/causal_inference/joint_scheduling_of_causal_prompts_and_tasks_for_multi-task_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Joint Scheduling of Causal Prompts and Tasks for Multi-Task Learning
 
 **Conference**: CVPR 2025  
 **Code**: Unreleased  
 **Area**: Causal Inference / Multi-Task Learning / Vision-Language Models  
-**Keywords**: Causal Prompt, Task Scheduling, Multi-Task Learning, VLM Prompt Learning, Spurious Correlation Elimination
+**Keywords**: Causal Prompt, Task Scheduling, Multi-Task Learning, VLM Prompt Learning, Spurious Correlation Elimination  
+**Web**: [https://en.papernotes.org/CVPR2025/causal_inference/joint_scheduling_of_causal_prompts_and_tasks_for_multi-task_learning/](https://en.papernotes.org/CVPR2025/causal_inference/joint_scheduling_of_causal_prompts_and_tasks_for_multi-task_learning/)  
 
 ## TL;DR
 Proposed the JSCPT (Joint Scheduling of Causal Prompts and Tasks) framework, which first designs Multi-Task Vision-Language Prompts (MTVLP) and eliminates spurious correlation features in prompts through causal intervention, and then adjusts learning order and weights using an adaptive task scheduler based on the dynamic changes in task relationships during training, achieving significant improvements across multiple multi-task visual recognition benchmarks.

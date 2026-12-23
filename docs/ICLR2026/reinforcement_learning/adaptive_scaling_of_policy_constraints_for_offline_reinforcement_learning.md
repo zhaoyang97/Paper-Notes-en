@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 31206a5069a9d3b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/adaptive_scaling_of_policy_constraints_for_offline_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/adaptive_scaling_of_policy_constraints_for_offline_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Scaling of Policy Constraints for Offline Reinforcement Learning
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=liOHottW7G](https://openreview.net/forum?id=liOHottW7G)  
 **Code**: TBD  
 **Area**: Reinforcement Learning / Offline RL  
-**Keywords**: Offline Reinforcement Learning, Policy Constraints, Adaptive Scaling, Bilevel Optimization, TD3+BC
+**Keywords**: Offline Reinforcement Learning, Policy Constraints, Adaptive Scaling, Bilevel Optimization, TD3+BC  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/adaptive_scaling_of_policy_constraints_for_offline_reinforcement_learning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/adaptive_scaling_of_policy_constraints_for_offline_reinforcement_learning/)  
 
 ## TL;DR
 Addressing the issue where policy constraint strength (the ratio between RL and Behavior Cloning) in offline RL must be manually tuned for each dataset, this paper proposes ASPC: treating the scaling factor $\alpha$ in TD3+BC as a learnable parameter. By using second-order differentiable bilevel optimization to dynamically adjust it during training—stabilized by constraining the rates of change for Q-values and BC loss—the method outperforms state-of-the-art (SOTA) results requiring per-dataset grid searches using **only a single set of hyperparameters** across 39 D4RL datasets, achieving a 35% average improvement over the baseline.

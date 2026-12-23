@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9fde258e571eb87d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/emdm_efficient_motion_diffusion_model_for_fast_and_high-quality_motion_generatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/emdm_efficient_motion_diffusion_model_for_fast_and_high-quality_motion_generatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # EMDM: Efficient Motion Diffusion Model for Fast and High-Quality Motion Generation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2312.02256](https://arxiv.org/abs/2312.02256)  
 **Code**: [GitHub](https://github.com/Frank-ZY-Dou/EMDM)  
 **Area**: Image Generation  
-**Keywords**: Human motion generation, diffusion models, GAN, efficient sampling, text-driven motion
+**Keywords**: Human motion generation, diffusion models, GAN, efficient sampling, text-driven motion  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/emdm_efficient_motion_diffusion_model_for_fast_and_high-quality_motion_generatio/](https://en.papernotes.org/ECCV2024/image_generation/emdm_efficient_motion_diffusion_model_for_fast_and_high-quality_motion_generatio/)  
 
 ## TL;DR
 

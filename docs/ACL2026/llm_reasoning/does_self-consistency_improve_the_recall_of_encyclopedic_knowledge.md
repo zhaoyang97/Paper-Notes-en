@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 65797cfa2d13cd51
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/does_self-consistency_improve_the_recall_of_encyclopedic_knowledge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/does_self-consistency_improve_the_recall_of_encyclopedic_knowledge/) for clean math rendering, diagrams, and cross-venue search.
+
 # Does Self-Consistency Improve the Recall of Encyclopedic Knowledge?
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.19395](https://arxiv.org/abs/2604.19395)  
 **Code**: None (Paper not yet released)  
 **Area**: LLM Reasoning / Knowledge Recall / Evaluation  
-**Keywords**: Self-Consistency, Chain-of-Thought, MMLU Split, Knowledge Recall, Symbolic Reasoning
+**Keywords**: Self-Consistency, Chain-of-Thought, MMLU Split, Knowledge Recall, Symbolic Reasoning  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/does_self-consistency_improve_the_recall_of_encyclopedic_knowledge/](https://en.papernotes.org/ACL2026/llm_reasoning/does_self-consistency_improve_the_recall_of_encyclopedic_knowledge/)  
 
 ## TL;DR
 The authors split the 57 subjects of MMLU into two subsets—**symbolic reasoning** and **knowledge recall** (approx. 1:2)—using the "=="-heuristic from Sprague et al. based on academic disciplines. They empirically demonstrate that self-consistency (SC) is not only effective for symbolic reasoning—where CoT already excels—but also **consistently yields gains in knowledge recall** (+2.48 when $n=20$). This pushes the overall MMLU accuracy of GPT-4o to 88.93%. The mechanism is explained using the "majority answer ratio" as a confidence signal (Pearson $\rho \approx 0.42$).

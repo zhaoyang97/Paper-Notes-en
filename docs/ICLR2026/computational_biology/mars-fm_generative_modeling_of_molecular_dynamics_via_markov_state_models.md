@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 05ef5696994d2db0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/mars-fm_generative_modeling_of_molecular_dynamics_via_markov_state_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/mars-fm_generative_modeling_of_molecular_dynamics_via_markov_state_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # MarS-FM: Generative Modeling of Molecular Dynamics via Markov State Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 05ef5696994d2db0
 **Code**: [https://github.com/valence-labs/mars-fm](https://github.com/valence-labs/mars-fm)  
 **Area**: Computational Biology / Molecular Dynamics Generative Modeling  
 **Keywords**: Molecular Dynamics, Markov State Model, Flow Matching, Protein Conformation, Generative Surrogate  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/mars-fm_generative_modeling_of_molecular_dynamics_via_markov_state_models/](https://en.papernotes.org/ICLR2026/computational_biology/mars-fm_generative_modeling_of_molecular_dynamics_via_markov_state_models/)  
 
 ## TL;DR
 Instead of learning frame-by-frame MD transition densities with a fixed lag time, this work first uses Markov State Models (MSM) to coarse-grain trajectories into discrete metastable states, then employs Flow Matching to learn "state-to-state" jump distributions. This approach replaces molecular dynamics sampling with a two-order-of-magnitude speedup and enhanced capability for exploring rare large conformational changes.

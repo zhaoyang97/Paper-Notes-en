@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b47ef03f3fec78c7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/improved_convergence_analysis_of_topology_dependence_in_decentralized_sgd/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/improved_convergence_analysis_of_topology_dependence_in_decentralized_sgd/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improved Convergence Analysis of Topology Dependence in Decentralized SGD
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.09154](https://arxiv.org/abs/2606.09154)  
 **Code**: To be confirmed  
 **Area**: Optimization Theory / Decentralized Learning  
-**Keywords**: Decentralized SGD, gossip averaging, network topology, spectral gap, mixing matrix spectrum
+**Keywords**: Decentralized SGD, gossip averaging, network topology, spectral gap, mixing matrix spectrum  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/improved_convergence_analysis_of_topology_dependence_in_decentralized_sgd/](https://en.papernotes.org/ICML2026/optimization/improved_convergence_analysis_of_topology_dependence_in_decentralized_sgd/)  
 
 ## TL;DR
 This paper provides a tighter convergence analysis for Decentralized SGD by replacing the topological factor—previously determined solely by the "spectral gap (second largest eigenvalue)"—with the "entire spectrum of the mixing matrix." This theoretically explains for the first time why sparse topologies like rings perform significantly better in training than pessimistic predictions suggest when data is near-homogeneous.

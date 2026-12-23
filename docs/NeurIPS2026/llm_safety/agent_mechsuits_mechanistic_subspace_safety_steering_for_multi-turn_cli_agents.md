@@ -16,6 +16,9 @@ tags:
 - Multi-Turn Trajectory Safety
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_safety/agent_mechsuits_mechanistic_subspace_safety_steering_for_multi-turn_cli_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_safety/agent_mechsuits_mechanistic_subspace_safety_steering_for_multi-turn_cli_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Agent MechSuits: Mechanistic Subspace Safety Steering for Multi-Turn CLI Agents
 
 **Conference**: NeurIPS 2026  
@@ -24,7 +27,8 @@ tags:
 **Paper**: [https://arxiv.org/abs/2606.22673](https://arxiv.org/abs/2606.22673)  
 **Code**: [https://eddyluo.com/Agent-MechSuits/](https://eddyluo.com/Agent-MechSuits/)  
 **Area**: Safety  
-**Keywords**: CLI Agent Safety, Mechanistic Interpretability, Linear Probing, Representation Steering, Multi-Turn Trajectory Safety
+**Keywords**: CLI Agent Safety, Mechanistic Interpretability, Linear Probing, Representation Steering, Multi-Turn Trajectory Safety  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_safety/agent_mechsuits_mechanistic_subspace_safety_steering_for_multi-turn_cli_agents/](https://en.papernotes.org/NeurIPS2026/llm_safety/agent_mechsuits_mechanistic_subspace_safety_steering_for_multi-turn_cli_agents/)  
 
 ## TL;DR
 Agent MechSuits is a white-box safety framework for multi-turn CLI agents that detects harmful execution states via step-level linear probing in early-to-middle hidden layers and mitigates malicious behavior by steering along a sparse 10-dimensional subspace, reducing attack success rates by 72.63% while preserving over 93.4% benign utility.

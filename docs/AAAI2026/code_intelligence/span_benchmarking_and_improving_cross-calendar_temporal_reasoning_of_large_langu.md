@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 22bcf3872752780a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/code_intelligence/span_benchmarking_and_improving_cross-calendar_temporal_reasoning_of_large_langu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/code_intelligence/span_benchmarking_and_improving_cross-calendar_temporal_reasoning_of_large_langu/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPAN: Benchmarking and Improving Cross-Calendar Temporal Reasoning of Large Language Models
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.09993](https://arxiv.org/abs/2511.09993)  
 **Code**: [GitHub](https://github.com/miaozhongjian/span.git)  
 **Area**: Code Intelligence  
-**Keywords**: cross-calendar reasoning, temporal reasoning, six calendar systems, tool-augmented agent, evaluation benchmark
+**Keywords**: cross-calendar reasoning, temporal reasoning, six calendar systems, tool-augmented agent, evaluation benchmark  
+**Web**: [https://en.papernotes.org/AAAI2026/code_intelligence/span_benchmarking_and_improving_cross-calendar_temporal_reasoning_of_large_langu/](https://en.papernotes.org/AAAI2026/code_intelligence/span_benchmarking_and_improving_cross-calendar_temporal_reasoning_of_large_langu/)  
 
 ## TL;DR
 This paper proposes SPAN, a cross-calendar temporal reasoning benchmark (6 calendars × 10 reasoning directions × 100-year range × 37,380 instances). Baseline LLMs achieve an average accuracy of only 34.5% (none exceeding 80%), revealing two systematic failure modes—Future-Date Degradation and Calendar Asymmetry Bias. A tool-augmented Time Agent achieves 95.31%, demonstrating that cross-calendar reasoning requires external tools rather than parametric knowledge.

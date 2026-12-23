@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8602ef94e2ab234f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/segmentation/cola_conditional_dropout_and_language-driven_robust_dual-modal_salient_object_de/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/segmentation/cola_conditional_dropout_and_language-driven_robust_dual-modal_salient_object_de/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoLA: Conditional Dropout and Language-Driven Robust Dual-Modal Salient Object Detection
 
 **Conference**: ECCV2024  
 **arXiv**: [2407.06780](https://arxiv.org/abs/2407.06780)  
 **Code**: None  
 **Area**: Image Segmentation  
-**Keywords**: Dual-modal Salient Object Detection, Modality Robustness, CLIP, Conditional Dropout, Quality Assessment
+**Keywords**: Dual-modal Salient Object Detection, Modality Robustness, CLIP, Conditional Dropout, Quality Assessment  
+**Web**: [https://en.papernotes.org/ECCV2024/segmentation/cola_conditional_dropout_and_language-driven_robust_dual-modal_salient_object_de/](https://en.papernotes.org/ECCV2024/segmentation/cola_conditional_dropout_and_language-driven_robust_dual-modal_salient_object_de/)  
 
 ## TL;DR
 

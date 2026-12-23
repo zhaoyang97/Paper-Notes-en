@@ -14,13 +14,17 @@ content_hash: f1692aa960461901
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/image_generation/registers_matter_for_pixel-space_diffusion_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/image_generation/registers_matter_for_pixel-space_diffusion_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Registers Matter for Pixel-Space Diffusion Transformers
 
 **Conference**: ICLR 2027  
 **arXiv**: [2605.16147](https://arxiv.org/abs/2605.16147)  
 **OpenReview**: [https://openreview.net/forum?id=D4LqhTwVzh](https://openreview.net/forum?id=D4LqhTwVzh)  
 **Area**: Image Generation  
-**Keywords**: pixel-space diffusion, Diffusion Transformer, register tokens, Register Guidance, feature smoothness
+**Keywords**: pixel-space diffusion, Diffusion Transformer, register tokens, Register Guidance, feature smoothness  
+**Web**: [https://en.papernotes.org/ICLR2027/image_generation/registers_matter_for_pixel-space_diffusion_transformers/](https://en.papernotes.org/ICLR2027/image_generation/registers_matter_for_pixel-space_diffusion_transformers/)  
 
 ## TL;DR
 This paper reveals that pixel-space Diffusion Transformers (DiTs) do not suffer from ViT-style patch-token norm outliers yet still gain substantially from late-injected register tokens—which act as norm sinks and global semantic carriers to smooth high-noise features—and introduces Register Guidance (RG) to consistently beat CFG baselines on ImageNet 256×256 and 512×512 (reaching 1.80 FID with JiT-H/16, outperforming the 2B-parameter JiT-G/16).

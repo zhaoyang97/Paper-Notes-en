@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 808db321fb343e82
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/gem_a_gym_for_generalist_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/gem_a_gym_for_generalist_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # GEM: A Gym for Agentic LLMs
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 808db321fb343e82
 **Code**: [https://github.com/axon-rl/gem](https://github.com/axon-rl/gem)  
 **Area**: Reinforcement Learning / Agentic LLM / RL Environment Framework  
 **Keywords**: agentic LLM, RL environment, multi-turn RL, REINFORCE, return normalization, tool use  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/gem_a_gym_for_generalist_llms/](https://en.papernotes.org/ICLR2026/reinforcement_learning/gem_a_gym_for_generalist_llms/)  
 
 ## TL;DR
 GEM is an open-source "environment simulator" for the LLM agent era—comparable to OpenAI-Gym—providing a unified environment-agent interface, asynchronous vectorized execution, rich tools, and 24 standardized multi-turn environments. It also introduces a REINFORCE + Return Batch Normalization (ReBN) baseline algorithm compatible with dense step-wise rewards and arbitrary discount factors.

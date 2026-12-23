@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ea08c2d90b5a0f5d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/trackmae_video_representation_learning_via_track_mask_and_predict/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/trackmae_video_representation_learning_via_track_mask_and_predict/) for clean math rendering, diagrams, and cross-venue search.
+
 # TrackMAE: Video Representation Learning via Track, Mask, and Predict
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.27268](https://arxiv.org/abs/2603.27268)  
 **Code**: [https://github.com/rvandeghen/TrackMAE](https://github.com/rvandeghen/TrackMAE)  
 **Area**: Self-Supervised Learning / Video Understanding  
-**Keywords**: Masked Video Modeling, Point Tracking, Motion Prediction, Self-Supervised Pretraining, Video Representation
+**Keywords**: Masked Video Modeling, Point Tracking, Motion Prediction, Self-Supervised Pretraining, Video Representation  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/trackmae_video_representation_learning_via_track_mask_and_predict/](https://en.papernotes.org/CVPR2026/self_supervised/trackmae_video_representation_learning_via_track_mask_and_predict/)  
 
 ## TL;DR
 

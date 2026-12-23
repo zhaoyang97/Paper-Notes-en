@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4380e753b42cf882
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/dia_the_adversarial_exposure_of_deterministic_inversion_in_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/dia_the_adversarial_exposure_of_deterministic_inversion_in_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # DIA: The Adversarial Exposure of Deterministic Inversion in Diffusion Models
 
 **Conference**: ICCV 2025
 **arXiv**: [2510.00778](https://arxiv.org/abs/2510.00778)  
 **Code**: [https://anonymous.4open.science/r/DIA-13419/](https://anonymous.4open.science/r/DIA-13419/)  
 **Area**: Diffusion Models / AI Security
-**Keywords**: Adversarial Attack, DDIM Inversion, Diffusion Model Defense, Image Editing Protection, Deepfake Defense
+**Keywords**: Adversarial Attack, DDIM Inversion, Diffusion Model Defense, Image Editing Protection, Deepfake Defense  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/dia_the_adversarial_exposure_of_deterministic_inversion_in_diffusion_models/](https://en.papernotes.org/ICCV2025/image_generation/dia_the_adversarial_exposure_of_deterministic_inversion_in_diffusion_models/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6f1d7e9b596e45be
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/flow_actor-critic_for_offline_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/flow_actor-critic_for_offline_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flow Actor-Critic for Offline Reinforcement Learning (FAC)
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 6f1d7e9b596e45be
 **Code**: None  
 **Area**: Reinforcement Learning  
 **Keywords**: Offline RL, Flow Matching, Actor-Critic, OOD Detection, Continuous Normalizing Flow  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/flow_actor-critic_for_offline_reinforcement_learning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/flow_actor-critic_for_offline_reinforcement_learning/)  
 
 ## TL;DR
 FAC is the first to jointly utilize continuous normalizing flows to simultaneously construct expressive actor policies and a density-estimation-based critic penalty mechanism. by identifying OOD regions for selective conservative Q-value estimation, it significantly outperforms the previous best (43.6) with an average score of 60.3 across 55 OGBench tasks.

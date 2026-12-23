@@ -12,6 +12,9 @@ tags:
 content_hash: a41d1d05491ce54d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/image_generation/beyond_token-level_cross-entropy_fréchet_distributional_post-training_for_autore/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/image_generation/beyond_token-level_cross-entropy_fréchet_distributional_post-training_for_autore/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Token-Level Cross-Entropy: Fréchet Distributional Post-Training for Autoregressive Image Generation
 
 **Conference**: AAAI2027 (acceptance reported by the authors)  
@@ -19,6 +22,7 @@ content_hash: a41d1d05491ce54d
 **Code**: [https://github.com/CVL-UESTC/FDPT-AR](https://github.com/CVL-UESTC/FDPT-AR)  
 **Area**: Image Generation  
 **Keywords**: autoregressive image generation, distribution matching, Fréchet distance, straight-through estimator, post-training  
+**Web**: [https://en.papernotes.org/AAAI2027/image_generation/beyond_token-level_cross-entropy_fréchet_distributional_post-training_for_autore/](https://en.papernotes.org/AAAI2027/image_generation/beyond_token-level_cross-entropy_fréchet_distributional_post-training_for_autore/)  
 
 ## TL;DR
 

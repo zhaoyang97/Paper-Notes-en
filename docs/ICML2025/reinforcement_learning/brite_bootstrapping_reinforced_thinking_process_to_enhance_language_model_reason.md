@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 682f1a9bf31eee36
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/brite_bootstrapping_reinforced_thinking_process_to_enhance_language_model_reason/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/brite_bootstrapping_reinforced_thinking_process_to_enhance_language_model_reason/) for clean math rendering, diagrams, and cross-venue search.
+
 # BRITE: Bootstrapping Reinforced Thinking Process to Enhance Language Model Reasoning
 
 **Conference**: ICML 2025  
 **arXiv**: [2501.18858](https://arxiv.org/abs/2501.18858)  
 **Code**: None  
 **Area**: Reinforcement Learning  
-**Keywords**: LLM Reasoning, Reinforcement Learning, Thinking Process, Bootstrapping, Process Reward
+**Keywords**: LLM Reasoning, Reinforcement Learning, Thinking Process, Bootstrapping, Process Reward  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/brite_bootstrapping_reinforced_thinking_process_to_enhance_language_model_reason/](https://en.papernotes.org/ICML2025/reinforcement_learning/brite_bootstrapping_reinforced_thinking_process_to_enhance_language_model_reason/)  
 
 ## TL;DR
 BRITE is proposed to iteratively collect and reinforce the intermediate thinking processes of LLMs via bootstrapping, combining process-level reward models and PPO training to continuously enhance LLM performance on tasks such as mathematical reasoning.

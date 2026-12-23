@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 11e2fab1e2666c06
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/copy-transform-paste_zero-shot_object-object_alignment_guided_by_vision-language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/copy-transform-paste_zero-shot_object-object_alignment_guided_by_vision-language/) for clean math rendering, diagrams, and cross-venue search.
+
 # Copy-Transform-Paste: Zero-Shot Object-Object Alignment Guided by Vision-Language and Geometric Constraints
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gatenyo_Copy-Transform-Paste_Zero-Shot_Object-Object_Alignment_Guided_by_Vision-Language_and_Geometric_Constraints_CVPR_2026_paper.html)  
 **Code**: None (Project page available in paper, implementation not public)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: object-object alignment, zero-shot, differentiable rendering, CLIP, soft ICP
+**Keywords**: object-object alignment, zero-shot, differentiable rendering, CLIP, soft ICP  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/copy-transform-paste_zero-shot_object-object_alignment_guided_by_vision-language/](https://en.papernotes.org/CVPR2026/localization_slam/copy-transform-paste_zero-shot_object-object_alignment_guided_by_vision-language/)  
 
 ## TL;DR
 Given two meshes and a text prompt describing their spatial relationship (e.g., "Pinocchio wearing a hat"), this paper optimizes the relative pose and scale of the source mesh directly at test time using differentiable rendering to render meshes into images and propagating gradients from CLIP text-image similarity, without training a new model. By incorporating a "fractional soft-ICP alignment term + anti-penetration term + staged scheduling + camera focus" to ensure physical plausibility, the method outperforms all geometric and LLM baselines in semantic consistency and intersection volume on a self-constructed 50-pair benchmark, with 85% of users in a user study rating its results as matching the description best.

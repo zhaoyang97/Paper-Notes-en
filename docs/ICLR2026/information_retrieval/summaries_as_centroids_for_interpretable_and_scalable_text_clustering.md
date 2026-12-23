@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 07213b95feb076ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/summaries_as_centroids_for_interpretable_and_scalable_text_clustering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/summaries_as_centroids_for_interpretable_and_scalable_text_clustering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Summaries as Centroids for Interpretable and Scalable Text Clustering
 
 **Conference**: ICLR 2026  
 **arXiv**: [2502.09667](https://arxiv.org/abs/2502.09667)  
 **Code**: None  
 **Area**: Information Retrieval  
-**Keywords**: Text Clustering, k-means, Summary-as-Centroid, Interpretability, Streaming Clustering, LLM-optional
+**Keywords**: Text Clustering, k-means, Summary-as-Centroid, Interpretability, Streaming Clustering, LLM-optional  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/summaries_as_centroids_for_interpretable_and_scalable_text_clustering/](https://en.papernotes.org/ICLR2026/information_retrieval/summaries_as_centroids_for_interpretable_and_scalable_text_clustering/)  
 
 ## TL;DR
 

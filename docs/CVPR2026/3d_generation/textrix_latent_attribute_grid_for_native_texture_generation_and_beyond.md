@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6ee7bdc899b0278d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/textrix_latent_attribute_grid_for_native_texture_generation_and_beyond/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/textrix_latent_attribute_grid_for_native_texture_generation_and_beyond/) for clean math rendering, diagrams, and cross-venue search.
+
 # TEXTRIX: Latent Attribute Grid for Native Texture Generation and Beyond
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zeng_TEXTRIX_Latent_Attribute_Grid_for_Native_Texture_Generation_and_Beyond_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D Texture Generation, Native 3D Representation, Sparse Voxel, Diffusion Transformer, 3D Part Segmentation
+**Keywords**: 3D Texture Generation, Native 3D Representation, Sparse Voxel, Diffusion Transformer, 3D Part Segmentation  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/textrix_latent_attribute_grid_for_native_texture_generation_and_beyond/](https://en.papernotes.org/CVPR2026/3d_generation/textrix_latent_attribute_grid_for_native_texture_generation_and_beyond/)  
 
 ## TL;DR
 TEXTRIX represents 3D textures as a "native 3D attribute grid" (a sparse voxel field storing color, semantics, and PBR properties in each voxel) and textures models directly in voxel space using a diffusion Transformer with sparse attention. This fundamentally bypasses multi-view fusion seams and UV unwrapping fragmentation issues. By simply changing the prediction target, the same architecture can perform high-precision 3D part segmentation, achieving State-of-the-Art (SOTA) on both tasks.

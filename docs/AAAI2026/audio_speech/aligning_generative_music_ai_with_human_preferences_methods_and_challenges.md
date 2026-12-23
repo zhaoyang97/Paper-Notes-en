@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 059153983fbb7de5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/audio_speech/aligning_generative_music_ai_with_human_preferences_methods_and_challenges/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/audio_speech/aligning_generative_music_ai_with_human_preferences_methods_and_challenges/) for clean math rendering, diagrams, and cross-venue search.
+
 # Aligning Generative Music AI with Human Preferences: Methods and Challenges
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.15038](https://arxiv.org/abs/2511.15038)  
 **Code**: None  
 **Area**: Audio & Speech / Preference Alignment  
-**Keywords**: Music Generation, Preference Alignment, RLHF, DPO, Inference-time Optimization
+**Keywords**: Music Generation, Preference Alignment, RLHF, DPO, Inference-time Optimization  
+**Web**: [https://en.papernotes.org/AAAI2026/audio_speech/aligning_generative_music_ai_with_human_preferences_methods_and_challenges/](https://en.papernotes.org/AAAI2026/audio_speech/aligning_generative_music_ai_with_human_preferences_methods_and_challenges/)  
 
 ## TL;DR
 A survey/position paper that systematically reviews three research directions of preference alignment in music generation—MusicRL (large-scale RLHF, ~300k preference pairs), DiffRhythm+ (multi-preference DPO for diffusion models), and Text2midi-InferAlign (inference-time tree search, CLAP +29.4%). It provides an in-depth analysis of unique alignment challenges in the music domain (multi-scale temporal coherence, harmonic consistency, cultural subjectivity, and the evaluation paradox) and proposes a future roadmap.

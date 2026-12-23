@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 74a5f63adaedef16
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/sparse_mezo_less_parameters_for_better_performance_in_zeroth-order_llm_fine-tuni/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/sparse_mezo_less_parameters_for_better_performance_in_zeroth-order_llm_fine-tuni/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sparse MeZO: Less Parameters for Better Performance in Zeroth-Order LLM Fine-Tuning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2402.15751](https://arxiv.org/abs/2402.15751)  
 **Code**: [GitHub](https://github.com/NUS-HPC-AI-Lab/SparseMeZO)  
 **Area**: LLM/NLP
-**Keywords**: zeroth-order optimization, sparse fine-tuning, memory efficiency, LLM fine-tuning, gradient noise
+**Keywords**: zeroth-order optimization, sparse fine-tuning, memory efficiency, LLM fine-tuning, gradient noise  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/sparse_mezo_less_parameters_for_better_performance_in_zeroth-order_llm_fine-tuni/](https://en.papernotes.org/NeurIPS2025/llm_nlp/sparse_mezo_less_parameters_for_better_performance_in_zeroth-order_llm_fine-tuni/)  
 
 ## TL;DR
 

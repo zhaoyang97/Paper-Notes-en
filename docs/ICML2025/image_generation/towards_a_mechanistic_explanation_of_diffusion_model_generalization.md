@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c724f80b5928648a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/towards_a_mechanistic_explanation_of_diffusion_model_generalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/towards_a_mechanistic_explanation_of_diffusion_model_generalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards a Mechanistic Explanation of Diffusion Model Generalization
 
 **Conference**: ICML 2025 Spotlight  
 **arXiv**: [2411.19339](https://arxiv.org/abs/2411.19339)  
 **Code**: [https://github.com/plai-group/pspc](https://github.com/plai-group/pspc)  
 **Area**: Image Generation  
-**Keywords**: Diffusion Models, Generalization Mechanism, Inductive Bias, Local Denoising, Patch Set Posterior Composites
+**Keywords**: Diffusion Models, Generalization Mechanism, Inductive Bias, Local Denoising, Patch Set Posterior Composites  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/towards_a_mechanistic_explanation_of_diffusion_model_generalization/](https://en.papernotes.org/ICML2025/image_generation/towards_a_mechanistic_explanation_of_diffusion_model_generalization/)  
 
 ## TL;DR
 By comparing the approximation error between neural network denoisers and the theoretically optimal empirical denoisers, this work discovers that the generalization of diffusion models stems from a **local inductive bias** shared across different architectures—neural networks tend to execute localized operations during denoising. Correspondingly, a training-free Patch Set Posterior Composites (PSPC) denoiser is proposed to replicate network behavior by aggregating local empirical denoisers, confirming that patch denoising and composition constitute a key mechanism for diffusion model generalization.

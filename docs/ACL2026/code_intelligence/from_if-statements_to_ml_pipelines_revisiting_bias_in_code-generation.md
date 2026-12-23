@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7d03303189ece9d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/code_intelligence/from_if-statements_to_ml_pipelines_revisiting_bias_in_code-generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/code_intelligence/from_if-statements_to_ml_pipelines_revisiting_bias_in_code-generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # From If-Statements to ML Pipelines: Revisiting Bias in Code-Generation
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.21716](https://arxiv.org/abs/2604.21716)  
 **Code**: [https://github.com/MinhDucBui/Code-Bias-ML-Pipelines](https://github.com/MinhDucBui/Code-Bias-ML-Pipelines)  
 **Area**: Code Generation / AI Fairness  
-**Keywords**: Code Generation Bias, ML Pipelines, Feature Selection, Implicit Discrimination, Fairness Evaluation
+**Keywords**: Code Generation Bias, ML Pipelines, Feature Selection, Implicit Discrimination, Fairness Evaluation  
+**Web**: [https://en.papernotes.org/ACL2026/code_intelligence/from_if-statements_to_ml_pipelines_revisiting_bias_in_code-generation/](https://en.papernotes.org/ACL2026/code_intelligence/from_if-statements_to_ml_pipelines_revisiting_bias_in_code-generation/)  
 
 ## TL;DR
 

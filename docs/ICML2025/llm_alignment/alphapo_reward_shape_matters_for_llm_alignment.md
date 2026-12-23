@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 71bd40e150aa1541
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_alignment/alphapo_reward_shape_matters_for_llm_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_alignment/alphapo_reward_shape_matters_for_llm_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # AlphaPO: Reward Shape Matters for LLM Alignment
 
 **Conference**: ICML 2025  
 **arXiv**: [2501.03884](https://arxiv.org/abs/2501.03884)  
 **Code**: None  
 **Area**: Alignment RLHF  
-**Keywords**: Direct Alignment, Reward Shaping, Likelihood Displacement, preference optimization, Alpha Parameter
+**Keywords**: Direct Alignment, Reward Shaping, Likelihood Displacement, preference optimization, Alpha Parameter  
+**Web**: [https://en.papernotes.org/ICML2025/llm_alignment/alphapo_reward_shape_matters_for_llm_alignment/](https://en.papernotes.org/ICML2025/llm_alignment/alphapo_reward_shape_matters_for_llm_alignment/)  
 
 ## TL;DR
 

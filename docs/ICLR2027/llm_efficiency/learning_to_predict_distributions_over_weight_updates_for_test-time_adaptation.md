@@ -14,13 +14,17 @@ content_hash: 19f6b97ac7b1b4e1
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_efficiency/learning_to_predict_distributions_over_weight_updates_for_test-time_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_efficiency/learning_to_predict_distributions_over_weight_updates_for_test-time_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Predict Distributions over Weight Updates for Test-Time Adaptation
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.01934](https://arxiv.org/abs/2610.01934)  
 **OpenReview**: [https://openreview.net/forum?id=JXYRjlh1Wh](https://openreview.net/forum?id=JXYRjlh1Wh)  
 **Area**: LLM Efficiency  
-**Keywords**: distributional hypernetworks, test-time adaptation, weight-space sampling, LoRA, test-time scaling
+**Keywords**: distributional hypernetworks, test-time adaptation, weight-space sampling, LoRA, test-time scaling  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_efficiency/learning_to_predict_distributions_over_weight_updates_for_test-time_adaptation/](https://en.papernotes.org/ICLR2027/llm_efficiency/learning_to_predict_distributions_over_weight_updates_for_test-time_adaptation/)  
 
 ## TL;DR
 This paper introduces query-conditioned distributional hypernetworks that predict a probability distribution over LoRA weight updates from a single input query using a differentiable Monte Carlo objective, outperforming deterministic hypernetworks even with the predicted mean update (by up to 11.8 percentage points macro accuracy across 7 benchmarks) while enabling test-time scaling through weight-space sampling.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3d70fd170f02f8e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/doracycle_domain-oriented_adaptation_of_unified_generative_model_in_multimodal_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/doracycle_domain-oriented_adaptation_of_unified_generative_model_in_multimodal_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # DoraCycle: Domain-Oriented Adaptation of Unified Generative Model in Multimodal Cycles
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.03651](https://arxiv.org/abs/2503.03651)  
 **Code**: [https://github.com/showlab/DoraCycle](https://github.com/showlab/DoraCycle)  
 **Area**: Image Generation  
-**Keywords**: Domain Adaptation, Unified Generative Models, Cycle Consistency, Unpaired Training, Multimodal Cycles
+**Keywords**: Domain Adaptation, Unified Generative Models, Cycle Consistency, Unpaired Training, Multimodal Cycles  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/doracycle_domain-oriented_adaptation_of_unified_generative_model_in_multimodal_c/](https://en.papernotes.org/CVPR2025/image_generation/doracycle_domain-oriented_adaptation_of_unified_generative_model_in_multimodal_c/)  
 
 ## TL;DR
 DoraCycle is proposed to achieve unpaired domain adaptation of unified multimodal generative models using two multimodal cycles (text $\to$ image $\to$ text and image $\to$ text $\to$ image). Utilizing only unpaired target domain data, it achieves performance close to fully paired training (FID 27.44 vs 24.93), and is virtually lossless with 10% paired + 90% unpaired data (FID 25.37).

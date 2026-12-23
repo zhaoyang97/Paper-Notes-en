@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e5b3d45181c191ce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_alignment/persa_reinforcement_learning_for_professor-style_personalized_feedback_with_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_alignment/persa_reinforcement_learning_for_professor-style_personalized_feedback_with_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # PERSA: Reinforcement Learning for Professor-Style Personalized Feedback with LLMs
 
 **Conference**: ACL2026  
 **arXiv**: [2605.01123](https://arxiv.org/abs/2605.01123)  
 **Code**: Not disclosed  
 **Area**: Educational Feedback / LLM Personalization / Alignment RLHF  
-**Keywords**: Educational feedback, Personalized LLMs, RLHF, LoRA, Style alignment
+**Keywords**: Educational feedback, Personalized LLMs, RLHF, LoRA, Style alignment  
+**Web**: [https://en.papernotes.org/ACL2026/llm_alignment/persa_reinforcement_learning_for_professor-style_personalized_feedback_with_llms/](https://en.papernotes.org/ACL2026/llm_alignment/persa_reinforcement_learning_for_professor-style_personalized_feedback_with_llms/)  
 
 ## TL;DR
 PERSA utilizes "professor demonstrations + professor preference rewards + PPO updating only high-level LoRA" to tune general LLMs into specific teacher programming feedback styles. It significantly improves style consistency across APPS, PyFiXV, and CodeReviewQA while maintaining nearly 100% diagnostic accuracy.

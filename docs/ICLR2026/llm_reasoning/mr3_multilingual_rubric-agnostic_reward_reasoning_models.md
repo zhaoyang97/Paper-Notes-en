@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1de6a2672e7101e6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/mr3_multilingual_rubric-agnostic_reward_reasoning_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/mr3_multilingual_rubric-agnostic_reward_reasoning_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # mR3: Multilingual Rubric-Agnostic Reward Reasoning Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.01146](https://arxiv.org/abs/2510.01146)  
 **Code**: [github.com/rubricreward/mr3](https://github.com/rubricreward/mr3)  
 **Area**: LLM Inference / Alignment RLHF  
-**Keywords**: Multilingual Reward Models, Reasoning Evaluation, Curriculum Learning, Rubric Evaluation, Knowledge Distillation
+**Keywords**: Multilingual Reward Models, Reasoning Evaluation, Curriculum Learning, Rubric Evaluation, Knowledge Distillation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/mr3_multilingual_rubric-agnostic_reward_reasoning_models/](https://en.papernotes.org/ICLR2026/llm_reasoning/mr3_multilingual_rubric-agnostic_reward_reasoning_models/)  
 
 ## TL;DR
 The authors propose mR3, a series of multilingual rubric-agnostic reward reasoning models covering 72 languages. Through systematic data construction (GPT-OSS-120B distillation + difficulty filtering) and curriculum learning, the 14B model outperforms the 120B teacher and all comparable baselines on multilingual benchmarks, supporting point-wise, pair-wise, and binary evaluation paradigms.

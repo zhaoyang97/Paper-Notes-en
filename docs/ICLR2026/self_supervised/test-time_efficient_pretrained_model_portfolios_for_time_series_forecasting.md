@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ccf8b1d887494ada
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/test-time_efficient_pretrained_model_portfolios_for_time_series_forecasting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/test-time_efficient_pretrained_model_portfolios_for_time_series_forecasting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Test-Time Efficient Pretrained Model Portfolios for Time Series Forecasting
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.06419](https://arxiv.org/abs/2510.06419)  
 **Code**: None  
 **Area**: Time Series / Foundation Models  
-**Keywords**: Model Portfolios, Mixture of Experts, Test-Time Selection, Time Series Foundation Models, Chronos-Bolt
+**Keywords**: Model Portfolios, Mixture of Experts, Test-Time Selection, Time Series Foundation Models, Chronos-Bolt  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/test-time_efficient_pretrained_model_portfolios_for_time_series_forecasting/](https://en.papernotes.org/ICLR2026/self_supervised/test-time_efficient_pretrained_model_portfolios_for_time_series_forecasting/)  
 
 ## TL;DR
 

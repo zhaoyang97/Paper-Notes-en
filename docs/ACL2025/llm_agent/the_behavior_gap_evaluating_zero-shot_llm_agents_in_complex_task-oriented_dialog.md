@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9f8f6c46b2caa0a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/the_behavior_gap_evaluating_zero-shot_llm_agents_in_complex_task-oriented_dialog/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/the_behavior_gap_evaluating_zero-shot_llm_agents_in_complex_task-oriented_dialog/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Behavior Gap: Evaluating Zero-shot LLM Agents in Complex Task-Oriented Dialogs
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.12266](https://arxiv.org/abs/2506.12266)  
 **Code**: [GitHub](https://github.com/intuit-ai-research/behavior-gap)  
 **Area**: Agent / Dialogue Systems  
-**Keywords**: task-oriented dialog, behavior gap, zero-shot agent, dialog acts, tool usage evaluation
+**Keywords**: task-oriented dialog, behavior gap, zero-shot agent, dialog acts, tool usage evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/the_behavior_gap_evaluating_zero-shot_llm_agents_in_complex_task-oriented_dialog/](https://en.papernotes.org/ACL2025/llm_agent/the_behavior_gap_evaluating_zero-shot_llm_agents_in_complex_task-oriented_dialog/)  
 
 ## TL;DR
 

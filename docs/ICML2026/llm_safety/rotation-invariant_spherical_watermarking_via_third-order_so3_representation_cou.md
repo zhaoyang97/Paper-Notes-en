@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 12ea114be324f68b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/rotation-invariant_spherical_watermarking_via_third-order_so3_representation_cou/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/rotation-invariant_spherical_watermarking_via_third-order_so3_representation_cou/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rotation-Invariant Spherical Watermarking via Third-Order SO(3) Representation Coupling
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.26702](https://arxiv.org/abs/2605.26702)  
 **Code**: Noted as "Code is available here" in the paper; arXiv page status to be confirmed  
 **Area**: Safety  
-**Keywords**: Panoramic Watermarking, SO(3) Equivariance, Spherical Harmonics, Bispectrum Invariant, Tensor Product Coupling
+**Keywords**: Panoramic Watermarking, SO(3) Equivariance, Spherical Harmonics, Bispectrum Invariant, Tensor Product Coupling  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/rotation-invariant_spherical_watermarking_via_third-order_so3_representation_cou/](https://en.papernotes.org/ICML2026/llm_safety/rotation-invariant_spherical_watermarking_via_third-order_so3_representation_cou/)  
 
 ## TL;DR
 TRIAD treats 360° panoramas as spherical signals and projects third-order spherical harmonic (SH) coefficient tensor products onto a trivial representation to obtain a **theoretically provable SO(3)-invariant** bispectral scalar. This allows embedding watermarks in high-order SH coefficients and extracting them from this invariant, maintaining near 100% bit accuracy under arbitrary 3D rotations without relying on data augmentation.

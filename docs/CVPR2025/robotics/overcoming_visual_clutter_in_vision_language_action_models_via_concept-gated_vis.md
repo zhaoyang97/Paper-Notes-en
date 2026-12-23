@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 4d975369a413aef1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/robotics/overcoming_visual_clutter_in_vision_language_action_models_via_concept-gated_vis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/robotics/overcoming_visual_clutter_in_vision_language_action_models_via_concept-gated_vis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Overcoming Visual Clutter in Vision Language Action Models via Concept-Gated Visual Distillation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.10340](https://arxiv.org/abs/2603.10340)  
 **Code**: To be confirmed  
 **Area**: Image Generation  
-**Keywords**: VLA, Visual Clutter, Test-time Intervention, Semantic Distillation, Segment-and-Inpaint, Training-free
+**Keywords**: VLA, Visual Clutter, Test-time Intervention, Semantic Distillation, Segment-and-Inpaint, Training-free  
+**Web**: [https://en.papernotes.org/CVPR2025/robotics/overcoming_visual_clutter_in_vision_language_action_models_via_concept-gated_vis/](https://en.papernotes.org/CVPR2025/robotics/overcoming_visual_clutter_in_vision_language_action_models_via_concept-gated_vis/)  
 
 ## TL;DR
 

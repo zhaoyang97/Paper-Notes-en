@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a8245097d9afbad0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/embodied_scene_understanding_for_vision_language_models_via_metavqa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/embodied_scene_understanding_for_vision_language_models_via_metavqa/) for clean math rendering, diagrams, and cross-venue search.
+
 # Embodied Scene Understanding for Vision Language Models via MetaVQA
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.09167](https://arxiv.org/abs/2501.09167)  
 **Code**: [https://metadriverse.github.io/metavqa](https://metadriverse.github.io/metavqa)  
 **Area**: Multimodal VLMs  
-**Keywords**: Embodied Scene Understanding, VQA Benchmark, Set-of-Mark, Simulation-to-Real Transfer, Closed-Loop Driving
+**Keywords**: Embodied Scene Understanding, VQA Benchmark, Set-of-Mark, Simulation-to-Real Transfer, Closed-Loop Driving  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/embodied_scene_understanding_for_vision_language_models_via_metavqa/](https://en.papernotes.org/CVPR2025/multimodal_vlm/embodied_scene_understanding_for_vision_language_models_via_metavqa/)  
 
 ## TL;DR
 A large-scale VQA benchmark (4.3 million questions) based on Set-of-Mark annotations and scene graphs is constructed to systematically evaluate the spatial reasoning and embodied understanding capabilities of VLMs. It demonstrates that fine-tuning on MetaVQA significantly improves spatial reasoning (+28 points), and the capabilities learned from simulator data successfully transfer zero-shot to real-world scenarios and unseen closed-loop driving tasks.

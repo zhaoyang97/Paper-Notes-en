@@ -15,9 +15,13 @@ date: 2026-05-08
 content_hash: e11335191318984e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/learning_theory/learning-augmented_streaming_algorithms_for_correlation_clustering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/learning_theory/learning-augmented_streaming_algorithms_for_correlation_clustering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning-Augmented Streaming Algorithms for Correlation Clustering
 
-**Conference**: NeurIPS 2025
+**Conference**: NeurIPS 2025  
+**Web**: [https://en.papernotes.org/NeurIPS2025/learning_theory/learning-augmented_streaming_algorithms_for_correlation_clustering/](https://en.papernotes.org/NeurIPS2025/learning_theory/learning-augmented_streaming_algorithms_for_correlation_clustering/)  
 
 **arXiv**: [2510.10705](https://arxiv.org/abs/2510.10705)
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8e91131ebc495f99
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/cdics_delving_into_fine-grained_attribute_for_in-context_segmentation_via_compos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/cdics_delving_into_fine-grained_attribute_for_in-context_segmentation_via_compos/) for clean math rendering, diagrams, and cross-venue search.
+
 # CDICS: Delving Into Fine-Grained Attribute for In-Context Segmentation via Compositional Prompts and Phased Decoupling
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 8e91131ebc495f99
 **Code**: None  
 **Area**: In-context segmentation / Semantic segmentation  
 **Keywords**: In-context segmentation, compositional prompts, fine-grained attribute, phased decoupling, color prompt  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/cdics_delving_into_fine-grained_attribute_for_in-context_segmentation_via_compos/](https://en.papernotes.org/CVPR2026/segmentation/cdics_delving_into_fine-grained_attribute_for_in-context_segmentation_via_compos/)  
 
 ## TL;DR
 CDICS upgrades traditional in-context segmentation from "one reference image defines one target" to "a combination of semantic, part, and color reference images defines the target." By utilizing a decoupled two-stage decoder (first for coarse semantic localization, then for refinement with appearance constraints), it separates the sub-problems of "what it is" and "what it looks like." In compositional prompt segmentation tasks, it improves IoU from 42.9% to 57.6% and reduces the False Positive Rate (FPR) from 8.3% to 3.9%.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 0cfa18c0c8d9cf24
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/delta-xai_a_unified_framework_for_explaining_prediction_changes_in_online_time_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/delta-xai_a_unified_framework_for_explaining_prediction_changes_in_online_time_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # Delta-XAI: A Unified Framework for Explaining Prediction Changes in Online Time Series Monitoring
 
 **Conference**: ICLR 2026  
 **arXiv**: [2511.23036](https://arxiv.org/abs/2511.23036)  
 **Code**: [Anonymous GitHub](https://anonymous.4open.science/r/Delta-XAI)  
 **Area**: Time Series / Explainable AI  
-**Keywords**: XAI, Time Series, Online Monitoring, Feature Attribution, Integrated Gradients
+**Keywords**: XAI, Time Series, Online Monitoring, Feature Attribution, Integrated Gradients  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/delta-xai_a_unified_framework_for_explaining_prediction_changes_in_online_time_s/](https://en.papernotes.org/ICLR2026/time_series/delta-xai_a_unified_framework_for_explaining_prediction_changes_in_online_time_s/)  
 
 ## TL;DR
 A unified Delta-XAI framework is proposed to adapt 14 existing XAI methods to the scenario of explaining prediction changes in online time series via a wrapper function. Furthermore, the SWING (Shifted Window Integrated Gradients) method is introduced, which utilizes past observations to construct integration paths for capturing temporal dependencies, consistently outperforming existing methods across multiple evaluation metrics.

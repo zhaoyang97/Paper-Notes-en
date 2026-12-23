@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9dceb3831e6413ee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/macs_multi-source_audio-to-image_generation_with_contextual_significance_and_sem/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/macs_multi-source_audio-to-image_generation_with_contextual_significance_and_sem/) for clean math rendering, diagrams, and cross-venue search.
+
 # MACS: Multi-source Audio-to-Image Generation with Contextual Significance and Semantic Alignment
 
 **Conference**: AAAI 2026
 **arXiv**: [2503.10287](https://arxiv.org/abs/2503.10287)  
 **Code**: [https://github.com/alxzzhou/MACS](https://github.com/alxzzhou/MACS)  
 **Area**: Image Generation
-**Keywords**: Audio-to-image generation, multi-source audio, sound source separation, cross-modal alignment, diffusion models
+**Keywords**: Audio-to-image generation, multi-source audio, sound source separation, cross-modal alignment, diffusion models  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/macs_multi-source_audio-to-image_generation_with_contextual_significance_and_sem/](https://en.papernotes.org/AAAI2026/image_generation/macs_multi-source_audio-to-image_generation_with_contextual_significance_and_sem/)  
 
 ## TL;DR
 

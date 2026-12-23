@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e6006df56ef1c45d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/segmentation/long-tail_temporal_action_segmentation_with_group-wise_temporal_logit_adjustment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/segmentation/long-tail_temporal_action_segmentation_with_group-wise_temporal_logit_adjustment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Long-Tail Temporal Action Segmentation with Group-wise Temporal Logit Adjustment
 
 **Conference**: ECCV 2024  
 **arXiv**: [2408.09919](https://arxiv.org/abs/2408.09919)  
 **Code**: [pangzhan27/GTLA](https://github.com/pangzhan27/GTLA)  
 **Area**: Temporal Action Segmentation  
-**Keywords**: Temporal action segmentation, long-tail distribution, logit adjustment, procedural video, over-segmentation
+**Keywords**: Temporal action segmentation, long-tail distribution, logit adjustment, procedural video, over-segmentation  
+**Web**: [https://en.papernotes.org/ECCV2024/segmentation/long-tail_temporal_action_segmentation_with_group-wise_temporal_logit_adjustment/](https://en.papernotes.org/ECCV2024/segmentation/long-tail_temporal_action_segmentation_with_group-wise_temporal_logit_adjustment/)  
 
 ## TL;DR
 

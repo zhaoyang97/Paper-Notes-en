@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 242eca007e80a8d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/da-vpt_semantic-guided_visual_prompt_tuning_for_vision_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/da-vpt_semantic-guided_visual_prompt_tuning_for_vision_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # DA-VPT: Semantic-Guided Visual Prompt Tuning for Vision Transformers
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.23694](https://arxiv.org/abs/2505.23694)  
 **Code**: [https://github.com/Noahsark/DA-VPT](https://github.com/Noahsark/DA-VPT)  
 **Area**: Image Segmentation  
-**Keywords**: Visual Prompt Tuning, Parameter-Efficient Fine-Tuning, Metric Learning, Vision Transformer, Semantic Segmentation
+**Keywords**: Visual Prompt Tuning, Parameter-Efficient Fine-Tuning, Metric Learning, Vision Transformer, Semantic Segmentation  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/da-vpt_semantic-guided_visual_prompt_tuning_for_vision_transformers/](https://en.papernotes.org/CVPR2025/segmentation/da-vpt_semantic-guided_visual_prompt_tuning_for_vision_transformers/)  
 
 ## TL;DR
 DA-VPT proposes a distribution-aware visual prompt tuning framework. By utilizing metric learning in the deep layers of ViT to construct a semantic metric space between prompts and visual/CLS tokens, it guides prompts to act as "semantic bridges" that transfer class-specific information from image patches to the CLS token. It significantly outperforms standard VPT with minimal parameters across 24 recognition tasks and 2 segmentation tasks.

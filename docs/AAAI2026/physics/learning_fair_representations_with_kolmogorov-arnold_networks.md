@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a48b5bee154d0b46
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/physics/learning_fair_representations_with_kolmogorov-arnold_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/physics/learning_fair_representations_with_kolmogorov-arnold_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Fair Representations with Kolmogorov-Arnold Networks
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.11767](https://arxiv.org/abs/2511.11767)  
 **Code**: N/A  
 **Area**: Fairness in Machine Learning / Explainable AI
-**Keywords**: Kolmogorov-Arnold Networks, adversarial debiasing, fairness, adaptive penalty, college admissions
+**Keywords**: Kolmogorov-Arnold Networks, adversarial debiasing, fairness, adaptive penalty, college admissions  
+**Web**: [https://en.papernotes.org/AAAI2026/physics/learning_fair_representations_with_kolmogorov-arnold_networks/](https://en.papernotes.org/AAAI2026/physics/learning_fair_representations_with_kolmogorov-arnold_networks/)  
 
 ## TL;DR
 

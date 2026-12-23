@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 956769ed849e3450
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/star_test-time_adaptation_can_enhance_universal_prompt_learning_for_vision-langu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/star_test-time_adaptation_can_enhance_universal_prompt_learning_for_vision-langu/) for clean math rendering, diagrams, and cross-venue search.
+
 # STAR: Test-Time Adaptation Can Enhance Universal Prompt Learning for Vision-Language Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fu_STAR_Test-Time_Adaptation_Can_Enhance_Universal_Prompt_Learning_for_Vision-Language_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Multi-modal VLM  
-**Keywords**: Prompt Learning, Test-Time Adaptation, OOD Detection, Conjugate Optimization, CLIP
+**Keywords**: Prompt Learning, Test-Time Adaptation, OOD Detection, Conjugate Optimization, CLIP  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/star_test-time_adaptation_can_enhance_universal_prompt_learning_for_vision-langu/](https://en.papernotes.org/CVPR2026/multimodal_vlm/star_test-time_adaptation_can_enhance_universal_prompt_learning_for_vision-langu/)  
 
 ## TL;DR
 STAR enables CLIP models that have undergone few-shot prompt tuning to continue self-adapting during the inference stage using unlabeled test streams (mixing ID and OOD samples). It first uses Fisher scores for adaptive soft gating to separate ID/OOD, then generates reliable pseudo-labels via conjugate optimization for unsupervised fine-tuning, and finally utilizes a dynamic prototype library for class-calibrated OOD detection—significantly reducing FPR95 compared to LoCoOp/SCT on ImageNet-1K.

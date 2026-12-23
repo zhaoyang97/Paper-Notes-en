@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 452abb49e1cd699d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/fast-dllm_v2_efficient_block-diffusion_llm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/fast-dllm_v2_efficient_block-diffusion_llm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fast-dLLM v2: Efficient Block-Diffusion LLM
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 452abb49e1cd699d
 **Code**: [https://nvlabs.github.io/Fast-dLLM/v2/](https://nvlabs.github.io/Fast-dLLM/v2/)  
 **Area**: LLM Inference Acceleration / Diffusion Language Models  
 **Keywords**: Block Diffusion, Parallel Decoding, AR Model Adaptation, Hierarchical Caching, Complementary Masking  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/fast-dllm_v2_efficient_block-diffusion_llm/](https://en.papernotes.org/ICLR2026/llm_efficiency/fast-dllm_v2_efficient_block-diffusion_llm/)  
 
 ## TL;DR
 Fast-dLLM v2 transforms pre-trained autoregressive Qwen2.5 models into block-diffusion language models via lightweight fine-tuning with approximately 1B tokens. Combined with hierarchical caching and confidence-based parallel decoding, it achieves up to 2.5× speedup over AR decoding without performance degradation.

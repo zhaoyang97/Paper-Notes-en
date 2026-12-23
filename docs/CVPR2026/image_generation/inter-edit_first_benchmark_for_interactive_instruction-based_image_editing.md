@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f4a821557590ccbf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/inter-edit_first_benchmark_for_interactive_instruction-based_image_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/inter-edit_first_benchmark_for_interactive_instruction-based_image_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Inter-Edit: First Benchmark for Interactive Instruction-Based Image Editing
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Inter-Edit_First_Benchmark_for_Interactive_Instruction-Based_Image_Editing_CVPR_2026_paper.html)  
 **Code**: https://github.com/Delong-liu-bupt/Inter-Edit  
 **Area**: Image Editing / Diffusion Models / Datasets & Benchmarks  
-**Keywords**: Interactive Image Editing, Instruction Editing, Scribble Guidance, Data Generation Pipeline, Position-Aware Evaluation
+**Keywords**: Interactive Image Editing, Instruction Editing, Scribble Guidance, Data Generation Pipeline, Position-Aware Evaluation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/inter-edit_first_benchmark_for_interactive_instruction-based_image_editing/](https://en.papernotes.org/CVPR2026/image_generation/inter-edit_first_benchmark_for_interactive_instruction-based_image_editing/)  
 
 ## TL;DR
 To address the image editing dilemma where "pure text cannot specify locations accurately, and precise masks are too tedious to draw," this paper proposes the I3E task (concise instructions + imprecise spatial scribbles). It constructs Inter-Edit, a million-scale automatically synthesized training set, along with a human-annotated test set of 6,250 samples and a suite of position-aware evaluation metrics. Furthermore, it provides three baselines (RNI/CIA/CJT) that substantially Rent SOTA methods (including closed-source systems) in interactive editing.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: dc840984c8f078d6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/oneocc_semantic_occupancy_prediction_for_legged_robots_with_a_single_panoramic_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/oneocc_semantic_occupancy_prediction_for_legged_robots_with_a_single_panoramic_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # OneOcc: Semantic Occupancy Prediction for Legged Robots with a Single Panoramic Camera
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: dc840984c8f078d6
 **Code**: Available  
 **Area**: Autonomous Driving  
 **Keywords**: Semantic Scene Completion, Panoramic Camera, Legged Robots, Voxel Occupancy Prediction, Gait Compensation  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/oneocc_semantic_occupancy_prediction_for_legged_robots_with_a_single_panoramic_c/](https://en.papernotes.org/CVPR2026/autonomous_driving/oneocc_semantic_occupancy_prediction_for_legged_robots_with_a_single_panoramic_c/)  
 
 ## TL;DR
 

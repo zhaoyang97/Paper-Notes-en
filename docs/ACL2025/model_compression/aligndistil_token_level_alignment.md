@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7be03e801a85eb80
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/aligndistil_token_level_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/aligndistil_token_level_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # AlignDistil: Token-Level Language Model Alignment as Adaptive Policy Distillation
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 7be03e801a85eb80
 **Code**: None  
 **Area**: Model Compression  
 **Keywords**: LLM Alignment, DPO, Distillation, Token-Level Reward, Preference Optimization  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/aligndistil_token_level_alignment/](https://en.papernotes.org/ACL2025/model_compression/aligndistil_token_level_alignment/)  
 
 ## TL;DR
 AlignDistil theoretically proves the equivalence between the RLHF objective and a token-level distillation process. Based on this, it designs a simple distillation method: constructing a teacher distribution through a linear combination of logit distributions from a DPO model and a reverse DPO model, and combining this with a token-adaptive extrapolation mechanism to achieve token-level reward optimization. It outperforms existing methods on AlpacaEval 2.0, MT-Bench, and Arena-Hard while achieving faster convergence.

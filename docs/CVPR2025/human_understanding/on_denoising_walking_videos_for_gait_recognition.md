@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 326bcaac063970b4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/on_denoising_walking_videos_for_gait_recognition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/on_denoising_walking_videos_for_gait_recognition/) for clean math rendering, diagrams, and cross-venue search.
+
 # On Denoising Walking Videos for Gait Recognition
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.18582](https://arxiv.org/abs/2505.18582)  
 **Code**: [https://github.com/ShiqiYu/OpenGait](https://github.com/ShiqiYu/OpenGait)  
 **Area**: Human Understanding  
-**Keywords**: Gait Recognition, Diffusion Model, Feature Denoising, Optical Flow Field, Robustness to Clothing Changes
+**Keywords**: Gait Recognition, Diffusion Model, Feature Denoising, Optical Flow Field, Robustness to Clothing Changes  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/on_denoising_walking_videos_for_gait_recognition/](https://en.papernotes.org/CVPR2025/human_understanding/on_denoising_walking_videos_for_gait_recognition/)  
 
 ## TL;DR
 

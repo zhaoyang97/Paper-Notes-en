@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ed05681949ada47c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/cocodiff_correspondence-consistent_diffusion_model_for_fine-grained_style_transf/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/cocodiff_correspondence-consistent_diffusion_model_for_fine-grained_style_transf/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoCoDiff: Correspondence-Consistent Diffusion Model for Fine-grained Style Transfer
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=eRSuwB78LH](https://openreview.net/forum?id=eRSuwB78LH)  
 **Code**: https://github.com/Wenbo-Nie/CoCoDiff  
 **Area**: Diffusion Models / Style Transfer  
-**Keywords**: Style Transfer, Semantic Correspondence, Diffusion Features, Attention Injection, Cyclic Consistency
+**Keywords**: Style Transfer, Semantic Correspondence, Diffusion Features, Attention Injection, Cyclic Consistency  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/cocodiff_correspondence-consistent_diffusion_model_for_fine-grained_style_transf/](https://en.papernotes.org/ICLR2026/image_generation/cocodiff_correspondence-consistent_diffusion_model_for_fine-grained_style_transf/)  
 
 ## TL;DR
 CoCoDiff is a **training-free** style transfer framework that directly extracts **pixel-level semantic correspondence** between content and style images from the intermediate features of pre-trained Stable Diffusion. It then utilizes a **cyclic-consistent** attention injection mechanism to "paste" styles onto structurally aligned regions, outperforming methods requiring additional training or annotations across FID, LPIPS, ArtFID, and CFSD metrics.

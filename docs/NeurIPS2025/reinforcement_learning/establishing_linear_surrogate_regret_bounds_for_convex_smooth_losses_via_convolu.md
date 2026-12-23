@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 257cb6180c08af6e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/establishing_linear_surrogate_regret_bounds_for_convex_smooth_losses_via_convolu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/establishing_linear_surrogate_regret_bounds_for_convex_smooth_losses_via_convolu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Establishing Linear Surrogate Regret Bounds for Convex Smooth Losses via Convolutional Fenchel–Young Losses
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2505.09432](https://arxiv.org/abs/2505.09432)  
 **Code**: None  
 **Area**: Reinforcement Learning  
-**Keywords**: surrogate regret bound, convex smooth loss, Fenchel–Young loss, infimal convolution, discrete prediction
+**Keywords**: surrogate regret bound, convex smooth loss, Fenchel–Young loss, infimal convolution, discrete prediction  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/establishing_linear_surrogate_regret_bounds_for_convex_smooth_losses_via_convolu/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/establishing_linear_surrogate_regret_bounds_for_convex_smooth_losses_via_convolu/)  
 
 ## TL;DR
 

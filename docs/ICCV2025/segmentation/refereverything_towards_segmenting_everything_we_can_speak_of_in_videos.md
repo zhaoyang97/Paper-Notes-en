@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 767bedf5b6c765e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/refereverything_towards_segmenting_everything_we_can_speak_of_in_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/refereverything_towards_segmenting_everything_we_can_speak_of_in_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReferEverything: Towards Segmenting Everything We Can Speak of in Videos
 
 **Conference**: ICCV 2025
 **arXiv**: [2410.23287](https://arxiv.org/abs/2410.23287)  
 **Code**: [Project Page](https://refereverything.github.io/)  
 **Area**: Image Segmentation
-**Keywords**: Referring Video Segmentation, Video Diffusion Models, Open-World Segmentation, Dynamic Process Segmentation, Generative Pre-training
+**Keywords**: Referring Video Segmentation, Video Diffusion Models, Open-World Segmentation, Dynamic Process Segmentation, Generative Pre-training  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/refereverything_towards_segmenting_everything_we_can_speak_of_in_videos/](https://en.papernotes.org/ICCV2025/segmentation/refereverything_towards_segmenting_everything_we_can_speak_of_in_videos/)  
 
 ## TL;DR
 

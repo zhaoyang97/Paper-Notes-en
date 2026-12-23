@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2973a6bb6410c1ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/medical_imaging/the_double_dilemma_in_multi-task_radiology_report_generation_a_gradient_dynamics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/medical_imaging/the_double_dilemma_in_multi-task_radiology_report_generation_a_gradient_dynamics/) for clean math rendering, diagrams, and cross-venue search.
+
 # CAME-Grad: The Double Dilemma in Multi-Task Radiology Report Generation — A Gradient Dynamics Analysis and Solution
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.22635](https://arxiv.org/abs/2605.22635)  
 **Code**: https://github.com/vpsg-research/CAME-Grad  
 **Area**: Medical Imaging / Radiology Report Generation / Multi-task Optimization  
-**Keywords**: Radiology Report Generation, Multi-task Learning, Gradient Conflict, SDE Analysis, Plug-and-play Optimizer
+**Keywords**: Radiology Report Generation, Multi-task Learning, Gradient Conflict, SDE Analysis, Plug-and-play Optimizer  
+**Web**: [https://en.papernotes.org/ICML2026/medical_imaging/the_double_dilemma_in_multi-task_radiology_report_generation_a_gradient_dynamics/](https://en.papernotes.org/ICML2026/medical_imaging/the_double_dilemma_in_multi-task_radiology_report_generation_a_gradient_dynamics/)  
 
 ## TL;DR
 This paper utilizes an SDE framework to analyze the dual nature of gradient conflicts between "report generation vs. clinical constraints" in Radiology Report Generation (RRG) — drift term deviation from Pareto optimality and diffusion term decay failing to escape local optima. The authors propose the CAME-Grad optimizer (Direction Rectification + Energy Injection + Adaptive Fusion) as a plug-and-play alternative to linear scaling, achieving average gains of +2.3% and +1.9% in clinical efficacy across 8 RRG methods on MIMIC-CXR and IU X-Ray.

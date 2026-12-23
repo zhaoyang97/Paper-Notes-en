@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 46db0c367c18accb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/balanced_hierarchical_contrastive_learning_with_decoupled_queries_for_fine-grain/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/balanced_hierarchical_contrastive_learning_with_decoupled_queries_for_fine-grain/) for clean math rendering, diagrams, and cross-venue search.
+
 # Balanced Hierarchical Contrastive Learning with Decoupled Queries for Fine-grained Object Detection in Remote Sensing Images
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_Balanced_Hierarchical_Contrastive_Learning_with_Decoupled_Queries_for_Fine_grained_Object_CVPR_2026_paper.html)  
 **Code**: https://github.com/chncdx/BHCL  
 **Area**: Object Detection / Fine-grained Detection  
-**Keywords**: Fine-grained object detection, Hierarchical contrastive learning, DETR, Remote sensing, Class imbalance
+**Keywords**: Fine-grained object detection, Hierarchical contrastive learning, DETR, Remote sensing, Class imbalance  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/balanced_hierarchical_contrastive_learning_with_decoupled_queries_for_fine-grain/](https://en.papernotes.org/CVPR2026/object_detection/balanced_hierarchical_contrastive_learning_with_decoupled_queries_for_fine-grain/)  
 
 ## TL;DR
 Ours embeds the hierarchical label tree from remote sensing fine-grained detection into the representation space of DETR. A "Balanced Hierarchical Contrastive Loss" (BHCL) is proposed to achieve gradient balancing via learnable class prototypes, combined with a strategy that decouples classification and localization queries. This allows contrastive learning to act solely on the classification branch without interfering with localization, reaching new SOTA on three hierarchically labeled remote sensing datasets.

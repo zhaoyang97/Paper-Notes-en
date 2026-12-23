@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f332c0a593d7b869
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/stellar_scene_text_editor_for_low-resource_languages_and_real-world_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/stellar_scene_text_editor_for_low-resource_languages_and_real-world_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # STELLAR: Scene Text Editor for Low-Resource Languages and Real-World Data
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.09977](https://arxiv.org/abs/2511.09977)  
 **Code**: [github.com/yongchoooon/stellar](https://github.com/yongchoooon/stellar)  
 **Area**: Multilingual Translation
-**Keywords**: Scene Text Editing, Low-Resource Languages, Diffusion Models, Domain Adaptation, Text Appearance Similarity
+**Keywords**: Scene Text Editing, Low-Resource Languages, Diffusion Models, Domain Adaptation, Text Appearance Similarity  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/stellar_scene_text_editor_for_low-resource_languages_and_real-world_data/](https://en.papernotes.org/AAAI2026/image_generation/stellar_scene_text_editor_for_low-resource_languages_and_real-world_data/)  
 
 ## TL;DR
 

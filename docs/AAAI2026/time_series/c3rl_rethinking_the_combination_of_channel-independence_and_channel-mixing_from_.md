@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0b9cd0a2ccddd6d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/time_series/c3rl_rethinking_the_combination_of_channel-independence_and_channel-mixing_from_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/time_series/c3rl_rethinking_the_combination_of_channel-independence_and_channel-mixing_from_/) for clean math rendering, diagrams, and cross-venue search.
+
 # C3RL: Rethinking the Combination of Channel-independence and Channel-mixing from Representation Learning
 
 **Conference**: AAAI 2026
 **arXiv**: [2507.17454](https://arxiv.org/abs/2507.17454)  
 **Code**: [https://github.com/SSMa913/NICLab-C3RL](https://github.com/SSMa913/NICLab-C3RL)  
 **Area**: Time Series Forecasting
-**Keywords**: Multivariate time series forecasting, channel independence, channel mixing, contrastive learning, SimSiam
+**Keywords**: Multivariate time series forecasting, channel independence, channel mixing, contrastive learning, SimSiam  
+**Web**: [https://en.papernotes.org/AAAI2026/time_series/c3rl_rethinking_the_combination_of_channel-independence_and_channel-mixing_from_/](https://en.papernotes.org/AAAI2026/time_series/c3rl_rethinking_the_combination_of_channel-independence_and_channel-mixing_from_/)  
 
 ## TL;DR
 This paper proposes C3RL, a SimSiam-based contrastive learning framework that treats channel-independence (CI) and channel-mixing (CM) strategies as two transposed views of the same data to construct positive pairs. By jointly optimizing representation learning and forecasting through a Siamese network, C3RL improves the best-performance rate of CI models from 43.6% to 81.4% and CM models from 23.8% to 76.3%.

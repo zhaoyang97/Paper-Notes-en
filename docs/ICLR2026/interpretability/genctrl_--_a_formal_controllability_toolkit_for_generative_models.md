@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: de2827be01ca1030
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/genctrl_--_a_formal_controllability_toolkit_for_generative_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/genctrl_--_a_formal_controllability_toolkit_for_generative_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # GenCtrl — A Formal Controllability Toolkit for Generative Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HJTFgDYoLO](https://openreview.net/forum?id=HJTFgDYoLO)  
 **Code**: https://github.com/apple/ml-genctrl  
 **Area**: Interpretability / Control Theory / Generative Model Analysis  
-**Keywords**: Controllability, Reachability, PAC Bounds, Control Theory, Black-box Generative Models
+**Keywords**: Controllability, Reachability, PAC Bounds, Control Theory, Black-box Generative Models  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/genctrl_--_a_formal_controllability_toolkit_for_generative_models/](https://en.papernotes.org/ICLR2026/interpretability/genctrl_--_a_formal_controllability_toolkit_for_generative_models/)  
 
 ## TL;DR
 This paper models the "user-generative model dialogue" as a discrete-time nonlinear control system. It proposes a Monte Carlo algorithm to estimate the **reachable set** and **controllable set** of the model, providing distribution-agnostic PAC (probably-approximately-correct) error bounds that require only an assumption of bounded outputs. This allows for the first formal answer to whether a generative model is controllable. Experiments reveal that the controllability of modern LLMs and text-to-image models is surprisingly fragile and highly dependent on the task setting.

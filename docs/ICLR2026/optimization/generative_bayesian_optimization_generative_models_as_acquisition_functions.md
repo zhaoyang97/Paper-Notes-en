@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: c55dbb897191e1ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/generative_bayesian_optimization_generative_models_as_acquisition_functions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/generative_bayesian_optimization_generative_models_as_acquisition_functions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generative Bayesian Optimization: Generative Models as Acquisition Functions
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: c55dbb897191e1ab
 **Code**: To be confirmed  
 **Area**: Optimization / Bayesian Optimization / Generative Models  
 **Keywords**: Bayesian Optimization, Generative Models, DPO, Black-box Optimization, Batch Optimization, Protein Design  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/generative_bayesian_optimization_generative_models_as_acquisition_functions/](https://en.papernotes.org/ICLR2026/optimization/generative_bayesian_optimization_generative_models_as_acquisition_functions/)  
 
 ## TL;DR
 GenBO trains a generative model directly as a proposal distribution whose sampling density is proportional to the acquisition function. By leveraging DPO-style logic to train in a single step using noisy utility values, it bypasses the need to fit surrogate regression or classification models, making it simple and scalable for high-dimensional, combinatorial, and large-batch black-box optimization (e.g., protein design).

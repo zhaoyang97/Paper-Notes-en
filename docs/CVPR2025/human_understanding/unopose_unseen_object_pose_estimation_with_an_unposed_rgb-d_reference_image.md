@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 594297c656c0efea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/unopose_unseen_object_pose_estimation_with_an_unposed_rgb-d_reference_image/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/unopose_unseen_object_pose_estimation_with_an_unposed_rgb-d_reference_image/) for clean math rendering, diagrams, and cross-venue search.
+
 # UNOPose: Unseen Object Pose Estimation with an Unposed RGB-D Reference Image
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.16106](https://arxiv.org/abs/2411.16106)  
 **Code**: [GitHub](https://github.com/shanice-l/UNOPose)  
 **Area**: Human Understanding  
-**Keywords**: Unseen object pose estimation, single reference image, SE(3) invariance, point cloud registration, overlap prediction
+**Keywords**: Unseen object pose estimation, single reference image, SE(3) invariance, point cloud registration, overlap prediction  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/unopose_unseen_object_pose_estimation_with_an_unposed_rgb-d_reference_image/](https://en.papernotes.org/CVPR2025/human_understanding/unopose_unseen_object_pose_estimation_with_an_unposed_rgb-d_reference_image/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9e69f8b7c3e6ee95
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/fastref_fast_prototype_refinement_for_few-shot_industrial_anomaly_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/fastref_fast_prototype_refinement_for_few-shot_industrial_anomaly_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # FastRef: Fast Prototype Refinement for Few-shot Industrial Anomaly Detection
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 9e69f8b7c3e6ee95
 **Code**: https://github.com/liyufei25/FastRef (open-source commitment)  
 **Area**: Object Detection / Industrial Anomaly Detection  
 **Keywords**: Industrial Anomaly Detection, Few-shot, Prototype Refinement, Optimal Transport, Sinkhorn  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/fastref_fast_prototype_refinement_for_few-shot_industrial_anomaly_detection/](https://en.papernotes.org/CVPR2026/object_detection/fastref_fast_prototype_refinement_for_few-shot_industrial_anomaly_detection/)  
 
 ## TL;DR
 FastRef formulates "refining normal prototypes with query features" as a nested optimization problem involving **feature migration + anomaly suppression**. During inference, it uses a transform matrix with a closed-form update to migrate query information into prototypes, while employing Sinkhorn Optimal Transport to suppress incorporated anomalies. As a plug-and-play module for PatchCore, WinCLIP, and AnomalyDINO, it consistently improves detection and localization AUROC under 1/2/4-shot settings while meeting real-time requirements.

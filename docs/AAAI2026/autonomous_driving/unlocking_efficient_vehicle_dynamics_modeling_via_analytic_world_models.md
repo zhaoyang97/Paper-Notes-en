@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f65d971640fedbe5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/unlocking_efficient_vehicle_dynamics_modeling_via_analytic_world_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/unlocking_efficient_vehicle_dynamics_modeling_via_analytic_world_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unlocking Efficient Vehicle Dynamics Modeling via Analytic World Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2502.10012](https://arxiv.org/abs/2502.10012)  
 **Code**: N/A  
 **Area**: Autonomous Driving / World Models
-**Keywords**: Differentiable Simulator, World Models, Analytic Policy Gradients, Relative Odometry, Model Predictive Control
+**Keywords**: Differentiable Simulator, World Models, Analytic Policy Gradients, Relative Odometry, Model Predictive Control  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/unlocking_efficient_vehicle_dynamics_modeling_via_analytic_world_models/](https://en.papernotes.org/AAAI2026/autonomous_driving/unlocking_efficient_vehicle_dynamics_modeling_via_analytic_world_models/)  
 
 ## TL;DR
 

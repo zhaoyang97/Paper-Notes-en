@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: afb23152a2374dbc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_alignment/too_correct_to_learn_reinforcement_learning_on_saturated_reasoning_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_alignment/too_correct_to_learn_reinforcement_learning_on_saturated_reasoning_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Too Correct to Learn: Reinforcement Learning on Saturated Reasoning Data
 
 **Conference**: ACL2026  
 **arXiv**: [2604.18493](https://arxiv.org/abs/2604.18493)  
 **Code**: To be confirmed  
 **Area**: LLM Alignment / LLM Reasoning RL  
-**Keywords**: Saturated reasoning data, GRPO, CUTS, Exploration diversity, Mode collapse
+**Keywords**: Saturated reasoning data, GRPO, CUTS, Exploration diversity, Mode collapse  
+**Web**: [https://en.papernotes.org/ACL2026/llm_alignment/too_correct_to_learn_reinforcement_learning_on_saturated_reasoning_data/](https://en.papernotes.org/ACL2026/llm_alignment/too_correct_to_learn_reinforcement_learning_on_saturated_reasoning_data/)  
 
 ## TL;DR
 This paper points out that strong reasoning models stop learning during GRPO on training sets that are "too easy and nearly all correct" because intra-group reward variance disappears. It proposes Mixed-CUTS, which mixes standard rollouts with constrained Top-K uniform sampling to recreate meaningful exploration differences. On Qwen3-4B, this method improves AIME25 Pass@1 by 15.1% compared to standard GRPO.

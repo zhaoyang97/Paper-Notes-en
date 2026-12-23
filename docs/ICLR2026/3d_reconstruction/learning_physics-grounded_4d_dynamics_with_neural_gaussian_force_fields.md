@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f918b3a787e15b04
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/learning_physics-grounded_4d_dynamics_with_neural_gaussian_force_fields/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/learning_physics-grounded_4d_dynamics_with_neural_gaussian_force_fields/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Physics-Grounded 4D Dynamics with Neural Gaussian Force Fields
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.00148](https://arxiv.org/abs/2602.00148)  
 **Code**: [Project Page](https://neuralgaussianforcefield.github.io/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Force Field Learning, Physical Reasoning, 4D Video Prediction, Neural Operator
+**Keywords**: 3D Gaussian Splatting, Force Field Learning, Physical Reasoning, 4D Video Prediction, Neural Operator  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/learning_physics-grounded_4d_dynamics_with_neural_gaussian_force_fields/](https://en.papernotes.org/ICLR2026/3d_reconstruction/learning_physics-grounded_4d_dynamics_with_neural_gaussian_force_fields/)  
 
 ## TL;DR
 The NGFF framework is proposed to construct 3D Gaussian representations from multi-view RGB images and learn explicit neural force fields to drive physical dynamics. By employing ODE solvers, it achieves interactive, physically realistic 4D video generation, running two orders of magnitude faster than traditional Gaussian simulators and surpassing Veo3 and NVIDIA Cosmos.

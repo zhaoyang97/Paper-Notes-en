@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 68fc837708653137
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_pretraining/plan_posture_and_go_towards_open-vocabulary_text-to-motion_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_pretraining/plan_posture_and_go_towards_open-vocabulary_text-to-motion_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Plan, Posture and Go: Towards Open-Vocabulary Text-to-Motion Generation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2312.14828](https://arxiv.org/abs/2312.14828)  
 **Code**: [https://moonsliu.github.io/Pro-Motion](https://moonsliu.github.io/Pro-Motion)  
 **Area**: Motion Generation / Multimodal  
-**Keywords**: Text-to-motion generation, open-vocabulary, LLM planning, diffusion models, human motion
+**Keywords**: Text-to-motion generation, open-vocabulary, LLM planning, diffusion models, human motion  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_pretraining/plan_posture_and_go_towards_open-vocabulary_text-to-motion_generation/](https://en.papernotes.org/ECCV2024/llm_pretraining/plan_posture_and_go_towards_open-vocabulary_text-to-motion_generation/)  
 
 ## TL;DR
 This paper proposes PRO-Motion, a divide-and-conquer framework that decomposes text-to-motion generation into three stages: LLM-driven motion planning (Plan), script-based posture diffusion generation (Posture), and global translation and rotation estimation (Go). By reducing the complexity of each stage, it achieves high-quality open-vocabulary motion generation.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5f3e2092a03a4c38
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/eip_weighted_ranking_of_llms_by_quantifying_question_difficulty/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/eip_weighted_ranking_of_llms_by_quantifying_question_difficulty/) for clean math rendering, diagrams, and cross-venue search.
+
 # EIP: Weighted Ranking of LLMs by Quantifying Question Difficulty
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jnX5GJIoYt](https://openreview.net/forum?id=jnX5GJIoYt)  
 **Code**: https://github.com/Leozz04/EIP  
 **Area**: LLM Benchmarking  
-**Keywords**: Question Difficulty Modeling, Bi-directional Propagation, Model Ability Ranking, Human Consistency, Non-parametric Evaluation
+**Keywords**: Question Difficulty Modeling, Bi-directional Propagation, Model Ability Ranking, Human Consistency, Non-parametric Evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/eip_weighted_ranking_of_llms_by_quantifying_question_difficulty/](https://en.papernotes.org/ICLR2026/llm_evaluation/eip_weighted_ranking_of_llms_by_quantifying_question_difficulty/)  
 
 ## TL;DR
 This paper proposes Empirical Interaction Propagation (EIP), which models the binary interactions of "model correctly/incorrectly answering questions" as a bi-directional graph propagation system. By jointly estimating question difficulty and model ability, EIP achieves a finer-grained LLM ranking that aligns closely (90%) with human judgment of difficulty compared to pure accuracy metrics.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 20bc5f6f45beab3f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/logart_pushing_the_limit_of_efficient_logarithmic_post-training_quantization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/logart_pushing_the_limit_of_efficient_logarithmic_post-training_quantization/) for clean math rendering, diagrams, and cross-venue search.
+
 # LogART: Pushing the Limit of Efficient Logarithmic Post-Training Quantization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=V85HbymBLW](https://openreview.net/forum?id=V85HbymBLW)  
 **Code**: https://github.com/logart-lab/logart  
 **Area**: Model Compression  
-**Keywords**: Post-training quantization, logarithmic quantization, learnable rounding, dynamic base, hardware-friendly
+**Keywords**: Post-training quantization, logarithmic quantization, learnable rounding, dynamic base, hardware-friendly  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/logart_pushing_the_limit_of_efficient_logarithmic_post-training_quantization/](https://en.papernotes.org/ICLR2026/model_compression/logart_pushing_the_limit_of_efficient_logarithmic_post-training_quantization/)  
 
 ## TL;DR
 LogART introduces "learnable rounding" into logarithmic post-training quantization (log-PTQ) for the first time. Combined with a logarithmic quantizer supporting dynamic multi-bases, asymmetry, and outlier resistance alongside efficient hyperparameter search, it pushes log-PTQ to ultra-low 3/4-bit widths. It achieves SOTA accuracy on LLMs, CNNs, and ViTs while enabling multiplier-less hardware with reduced area and power consumption.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f2626eaed7eea58e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/autonomous_driving/egodex_learning_dexterous_manipulation_from_large-scale_egocentric_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/autonomous_driving/egodex_learning_dexterous_manipulation_from_large-scale_egocentric_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # EgoDex: Learning Dexterous Manipulation from Large-Scale Egocentric Video
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: f2626eaed7eea58e
 **Code**: [https://github.com/apple/ml-egodex](https://github.com/apple/ml-egodex)  
 **Area**: Autonomous Driving/Robotics  
 **Keywords**: Egocentric video, dexterous manipulation, imitation learning, hand pose, dataset  
+**Web**: [https://en.papernotes.org/ICLR2026/autonomous_driving/egodex_learning_dexterous_manipulation_from_large-scale_egocentric_video/](https://en.papernotes.org/ICLR2026/autonomous_driving/egodex_learning_dexterous_manipulation_from_large-scale_egocentric_video/)  
 
 ## TL;DR
 Apple utilized Vision Pro to collect 829 hours of egocentric video paired with 3D hand joint tracking (EgoDex), covering 194 tabletop manipulation tasks. They systematically evaluated imitation learning strategies (BC/DDPM/FM + Transformer) on this dataset, providing the largest data foundation to date for the scaling and training of dexterous manipulation.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f7fa88b6c16c2062
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/diffusiondrive_truncated_diffusion_model_for_end-to-end_autonomous_driving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/diffusiondrive_truncated_diffusion_model_for_end-to-end_autonomous_driving/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiffusionDrive: Truncated Diffusion Model for End-to-End Autonomous Driving
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.15139](https://arxiv.org/abs/2411.15139)  
 **Code**: [hustvl/DiffusionDrive](https://github.com/hustvl/DiffusionDrive)  
 **Area**: Autonomous Driving  
-**Keywords**: Diffusion Models, End-to-End Autonomous Driving, Multimodal Trajectory Planning, Truncated Diffusion Strategy, Real-Time Planning
+**Keywords**: Diffusion Models, End-to-End Autonomous Driving, Multimodal Trajectory Planning, Truncated Diffusion Strategy, Real-Time Planning  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/diffusiondrive_truncated_diffusion_model_for_end-to-end_autonomous_driving/](https://en.papernotes.org/CVPR2025/autonomous_driving/diffusiondrive_truncated_diffusion_model_for_end-to-end_autonomous_driving/)  
 
 ## TL;DR
 This paper proposes DiffusionDrive, which successfully applies diffusion models to real-time multimodal trajectory planning in end-to-end autonomous driving for the first time. By introducing a truncated diffusion policy (reducing denoising steps from 20 to 2) and a cascade diffusion decoder, it achieves a record-breaking 88.1 PDMS on the NAVSIM dataset while maintaining a real-time speed of 45 FPS.

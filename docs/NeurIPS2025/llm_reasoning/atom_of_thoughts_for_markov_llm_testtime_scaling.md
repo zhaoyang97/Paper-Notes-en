@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 912f75158eab28ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/atom_of_thoughts_for_markov_llm_testtime_scaling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/atom_of_thoughts_for_markov_llm_testtime_scaling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Atom of Thoughts for Markov LLM Test-Time Scaling
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.12018](https://arxiv.org/abs/2502.12018)  
 **Code**: Submitted with the paper (to be released)  
 **Area**: LLM Reasoning
-**Keywords**: test-time scaling, Markov process, atomic reasoning, DAG decomposition, reasoning framework
+**Keywords**: test-time scaling, Markov process, atomic reasoning, DAG decomposition, reasoning framework  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/atom_of_thoughts_for_markov_llm_testtime_scaling/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/atom_of_thoughts_for_markov_llm_testtime_scaling/)  
 
 ## TL;DR
 

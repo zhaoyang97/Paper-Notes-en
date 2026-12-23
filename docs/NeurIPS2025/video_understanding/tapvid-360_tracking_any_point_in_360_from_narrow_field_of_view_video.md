@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 51fb26125b5d9de2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_understanding/tapvid-360_tracking_any_point_in_360_from_narrow_field_of_view_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_understanding/tapvid-360_tracking_any_point_in_360_from_narrow_field_of_view_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # TAPVid-360: Tracking Any Point in 360 from Narrow Field of View Video
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.21946](https://arxiv.org/abs/2511.21946)  
 **Code**: [https://finlay-hudson.github.io/tapvid360](https://finlay-hudson.github.io/tapvid360) (project page)  
 **Area**: Video Understanding
-**Keywords**: point tracking, 360° video, out-of-field-of-view tracking, spatial representation, panoramic understanding
+**Keywords**: point tracking, 360° video, out-of-field-of-view tracking, spatial representation, panoramic understanding  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_understanding/tapvid-360_tracking_any_point_in_360_from_narrow_field_of_view_video/](https://en.papernotes.org/NeurIPS2025/video_understanding/tapvid-360_tracking_any_point_in_360_from_narrow_field_of_view_video/)  
 
 ## TL;DR
 

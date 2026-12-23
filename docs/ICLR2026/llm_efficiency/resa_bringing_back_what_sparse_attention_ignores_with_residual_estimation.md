@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 69ae60ea32ea081a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/resa_bringing_back_what_sparse_attention_ignores_with_residual_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/resa_bringing_back_what_sparse_attention_ignores_with_residual_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # RESA: Bringing Back What Sparse Attention Ignores with Residual Estimation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ktcq26hMCH](https://openreview.net/forum?id=ktcq26hMCH)  
 **Area**: LLM Efficiency  
-**Keywords**: Sparse Attention, KV cache, Low-rank, Residual Estimation, Long-context Inference
+**Keywords**: Sparse Attention, KV cache, Low-rank, Residual Estimation, Long-context Inference  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/resa_bringing_back_what_sparse_attention_ignores_with_residual_estimation/](https://en.papernotes.org/ICLR2026/llm_efficiency/resa_bringing_back_what_sparse_attention_ignores_with_residual_estimation/)  
 
 ## TL;DR
 Addressing the blind spot of Sparse Attention (SA)—which "only computes selected KV pairs and treats others as zero contribution"—RESA leverages the inherent low-rank property of attention logit matrices. It utilizes a rank-1 prior to estimate the contributions of ignored KVs and merges them online with an overhead of the same order as SA. This improves model quality by up to 26% under the same KV budget, or compresses the KV budget by 33.2% and increases attention throughput by 1.23× at equivalent quality.

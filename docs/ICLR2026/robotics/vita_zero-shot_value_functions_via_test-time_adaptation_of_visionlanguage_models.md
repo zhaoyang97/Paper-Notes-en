@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9e4a1f527d484347
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/vita_zero-shot_value_functions_via_test-time_adaptation_of_visionlanguage_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/vita_zero-shot_value_functions_via_test-time_adaptation_of_visionlanguage_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # VITA: Zero-Shot Value Functions via Test-Time Adaptation of Vision–Language Models
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 9e4a1f527d484347
 **Paper**: [Project Website](https://chziakas.github.io/vita/)  
 **Code**: See project homepage  
 **Area**: Robotics / Reinforcement Learning / Multimodal VLM  
-**Keywords**: Zero-Shot Value Functions, Test-Time Adaptation, Meta-Learning, Reward Shaping, Robotic Manipulation
+**Keywords**: Zero-Shot Value Functions, Test-Time Adaptation, Meta-Learning, Reward Shaping, Robotic Manipulation  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/vita_zero-shot_value_functions_via_test-time_adaptation_of_visionlanguage_models/](https://en.papernotes.org/ICLR2026/robotics/vita_zero-shot_value_functions_via_test-time_adaptation_of_visionlanguage_models/)  
 
 ## TL;DR
 VITA uses a frozen contrastive VLM (CLIP) as a backbone for goal-conditioned value functions and performs frame-wise gradient updates on a lightweight adaptive module at inference time. The update rule itself is a self-supervised loss derived via meta-learning, which implicitly encodes trajectory history into parameters. This allows a value function trained only in a single environment to generalize zero-shot to entirely new tasks, environments, and robot embodiments, outperforming the state-of-the-art autoregressive VLM-based method GVL.

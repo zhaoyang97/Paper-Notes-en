@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 24db909bb79ab98c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/wearvqa_a_visual_question_answering_benchmark_for_wearables_in_egocentric_authen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/wearvqa_a_visual_question_answering_benchmark_for_wearables_in_egocentric_authen/) for clean math rendering, diagrams, and cross-venue search.
+
 # WearVQA: A Visual Question Answering Benchmark for Wearables in Egocentric Authentic Real-world scenarios
 
 **Conference**: NeurIPS 2025
@@ -23,7 +26,8 @@ content_hash: 24db909bb79ab98c
 **Code**: [HuggingFace Dataset](https://huggingface.co/datasets/tonyliao-meta/WearVQA)  
 **Area**: Multimodal VLM / Wearable Devices
 **Keywords**: VQA, wearable devices, egocentric view, image quality degradation, smart glasses, benchmark
-**Authors**: Eun Chang, Zhuangqun Huang, Yiwei Liao et al. (Meta Reality Labs)
+**Authors**: Eun Chang, Zhuangqun Huang, Yiwei Liao et al. (Meta Reality Labs)  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/wearvqa_a_visual_question_answering_benchmark_for_wearables_in_egocentric_authen/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/wearvqa_a_visual_question_answering_benchmark_for_wearables_in_egocentric_authen/)  
 
 ## TL;DR
 

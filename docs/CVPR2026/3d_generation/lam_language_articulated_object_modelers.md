@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5ea9de626de97121
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/lam_language_articulated_object_modelers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/lam_language_articulated_object_modelers/) for clean math rendering, diagrams, and cross-venue search.
+
 # LAM: Language Articulated Object Modelers
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_LAM_Language_Articulated_Object_Modelers_CVPR_2026_paper.html)  
 **Code**: https://gaoypeng.github.io/LAM (Project Page)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Articulated Object Generation, Text-to-3D, Code Generation, Multi-agent Collaboration, URDF
+**Keywords**: Articulated Object Generation, Text-to-3D, Code Generation, Multi-agent Collaboration, URDF  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/lam_language_articulated_object_modelers/](https://en.papernotes.org/CVPR2026/3d_generation/lam_language_articulated_object_modelers/)  
 
 ## TL;DR
 LAM reformulates "text-to-articulated object generation" as a unified code generation task. A collaborative team of LLM and VLM modules—planning hierarchical structures, writing geometry and articulation code, and performing closed-loop error correction via VLMs—generates geometrically and kinematically correct articulated 3D objects from single sentences. It requires no visual priors or pre-made 3D assets, achieving a joint prediction success rate of 77.1%, significantly outperforming Articulate Anything's 40.3%.

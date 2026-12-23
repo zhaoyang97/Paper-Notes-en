@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: d2b3a33f5e917538
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/attention_speaks_volumes_localizing_and_mitigating_bias_in_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/attention_speaks_volumes_localizing_and_mitigating_bias_in_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Attention Speaks Volumes: Localizing and Mitigating Bias in Language Models
 
 **Conference**: ACL 2025  
@@ -23,6 +26,7 @@ content_hash: d2b3a33f5e917538
 **Code**: Not released  
 **Area**: LLM/NLP  
 **Keywords**: LLM Bias, Attention Mechanism, Bias Localization, Bias Mitigation, Inference-Time Intervention, Fairness  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/attention_speaks_volumes_localizing_and_mitigating_bias_in_language_models/](https://en.papernotes.org/ACL2025/llm_nlp/attention_speaks_volumes_localizing_and_mitigating_bias_in_language_models/)  
 
 ## TL;DR
 

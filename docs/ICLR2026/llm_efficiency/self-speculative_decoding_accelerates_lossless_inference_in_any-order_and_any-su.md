@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ce2e5eb8cb0ba8b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/self-speculative_decoding_accelerates_lossless_inference_in_any-order_and_any-su/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/self-speculative_decoding_accelerates_lossless_inference_in_any-order_and_any-su/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Speculative Decoding Accelerates Lossless Inference in Any-Order and Any-Subset Autoregressive Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hZnibTOke7](https://openreview.net/forum?id=hZnibTOke7)  
 **Code**: https://github.com/gabeguo/any-order-speculative-decoding (Available)  
 **Area**: LLM Efficiency / Speculative Decoding / Any-Order Autoregressions  
-**Keywords**: Any-subset autoregressive models, speculative decoding, parallel sampling, lossless acceleration, infilling generation
+**Keywords**: Any-subset autoregressive models, speculative decoding, parallel sampling, lossless acceleration, infilling generation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/self-speculative_decoding_accelerates_lossless_inference_in_any-order_and_any-su/](https://en.papernotes.org/ICLR2026/llm_efficiency/self-speculative_decoding_accelerates_lossless_inference_in_any-order_and_any-su/)  
 
 ## TL;DR
 This paper proposes Any-Subset Speculative Decoding (ASSD), enabling Any-Subset Autoregressive Models (AS-ARM) to utilize the same network as both a fast drafter and a joint density oracle. Through rejection sampling, it achieves multiple token generation in parallel while **guaranteeing lossless sampling from the true joint distribution**, theoretically proving that the number of neural network calls never exceeds the number of generated tokens.

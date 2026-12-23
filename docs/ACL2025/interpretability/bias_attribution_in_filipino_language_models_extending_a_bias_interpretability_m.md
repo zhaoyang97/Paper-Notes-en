@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 3bb895707a0eaf02
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/interpretability/bias_attribution_in_filipino_language_models_extending_a_bias_interpretability_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/interpretability/bias_attribution_in_filipino_language_models_extending_a_bias_interpretability_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bias Attribution in Filipino Language Models: Extending a Bias Interpretability Metric for Application on Agglutinative Languages
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.07249](https://arxiv.org/abs/2506.07249)  
 **Code**: [https://github.com/gamboalance/bias_attribution_filipino](https://github.com/gamboalance/bias_attribution_filipino)  
 **Area**: Interpretability  
-**Keywords**: Bias attribution, Filipino, agglutinative languages, interpretability, token attribution
+**Keywords**: Bias attribution, Filipino, agglutinative languages, interpretability, token attribution  
+**Web**: [https://en.papernotes.org/ACL2025/interpretability/bias_attribution_in_filipino_language_models_extending_a_bias_interpretability_m/](https://en.papernotes.org/ACL2025/interpretability/bias_attribution_in_filipino_language_models_extending_a_bias_interpretability_m/)  
 
 ## TL;DR
 Extends an information-theoretic bias attribution score metric to agglutinative languages (Filipino) by averaging subword scores to handle complex morphemic structures. Analysis on four multilingual PLMs reveals that bias in Filipino models is driven by entity-type topical words (people/objects/relationships), contrasting sharply with action-type topical words (crime/sexual activity) in English.

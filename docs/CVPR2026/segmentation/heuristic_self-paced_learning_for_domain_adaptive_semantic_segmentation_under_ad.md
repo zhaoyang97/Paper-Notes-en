@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 33cca1455fde1e43
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/heuristic_self-paced_learning_for_domain_adaptive_semantic_segmentation_under_ad/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/heuristic_self-paced_learning_for_domain_adaptive_semantic_segmentation_under_ad/) for clean math rendering, diagrams, and cross-venue search.
+
 # Heuristic Self-Paced Learning for Domain Adaptive Semantic Segmentation under Adverse Conditions
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.24322](https://arxiv.org/abs/2603.24322)  
 **Code**: None  
 **Area**: Semantic Segmentation / Domain Adaptation  
-**Keywords**: Unsupervised Domain Adaptation, Semantic Segmentation, Curriculum Learning, Reinforcement Learning, Adverse Weather
+**Keywords**: Unsupervised Domain Adaptation, Semantic Segmentation, Curriculum Learning, Reinforcement Learning, Adverse Weather  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/heuristic_self-paced_learning_for_domain_adaptive_semantic_segmentation_under_ad/](https://en.papernotes.org/CVPR2026/segmentation/heuristic_self-paced_learning_for_domain_adaptive_semantic_segmentation_under_ad/)  
 
 ## TL;DR
 

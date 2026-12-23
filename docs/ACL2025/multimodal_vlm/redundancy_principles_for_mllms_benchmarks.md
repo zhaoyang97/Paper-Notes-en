@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: d653acdd2ec39ba1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/redundancy_principles_for_mllms_benchmarks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/redundancy_principles_for_mllms_benchmarks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Redundancy Principles for MLLMs Benchmarks
+
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/redundancy_principles_for_mllms_benchmarks/](https://en.papernotes.org/ACL2025/multimodal_vlm/redundancy_principles_for_mllms_benchmarks/)  
 
 | Property | Content |
 |------|------|

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: affd8a32d642f4ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/mme-unify_a_comprehensive_benchmark_for_unified_multimodal_understanding_and_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/mme-unify_a_comprehensive_benchmark_for_unified_multimodal_understanding_and_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # MME-Unify: A Comprehensive Benchmark for Unified Multimodal Understanding and Generation Models
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: affd8a32d642f4ab
 **Code**: https://mme-unify.github.io/ (Benchmark project page; data and code are subject to the project page)  
 **Area**: Multimodal VLM / Unified Multimodal Evaluation / Multimodal Understanding and Generation  
 **Keywords**: Unified Multimodal Models, Multimodal Evaluation, Interleaved Image-Text Generation, Visual Reasoning, Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/mme-unify_a_comprehensive_benchmark_for_unified_multimodal_understanding_and_gen/](https://en.papernotes.org/ICLR2026/multimodal_vlm/mme-unify_a_comprehensive_benchmark_for_unified_multimodal_understanding_and_gen/)  
 
 ## TL;DR
 MME-Unify proposes a comprehensive evaluation benchmark for Unified Multimodal Large Language Models (U-MLLMs), placing understanding, generation, and hybrid tasks that require "understanding-then-generation" within a single reproducible scoring framework. The findings reveal that even the top-performing U-MLLMs achieve an overall score of only approximately 50, with significant weaknesses remaining in complex instruction following and multi-step visual state maintenance.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3aee07dd181b0490
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/lqm_linguistically_motivated_multidimensional_quality_metrics_for_machine_transl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/lqm_linguistically_motivated_multidimensional_quality_metrics_for_machine_transl/) for clean math rendering, diagrams, and cross-venue search.
+
 # LQM: Linguistically Motivated Multidimensional Quality Metrics for Machine Translation
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.18490](https://arxiv.org/abs/2604.18490)  
 **Code**: [GitHub](https://github.com/UBC-NLP/LQM_MT)  
 **Area**: Multilingual Translation  
-**Keywords**: Machine Translation Evaluation, Error Typology, Arabic Dialects, Multidimensional Quality Metrics, Linguistically Motivated
+**Keywords**: Machine Translation Evaluation, Error Typology, Arabic Dialects, Multidimensional Quality Metrics, Linguistically Motivated  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/lqm_linguistically_motivated_multidimensional_quality_metrics_for_machine_transl/](https://en.papernotes.org/ACL2026/multilingual_mt/lqm_linguistically_motivated_multidimensional_quality_metrics_for_machine_transl/)  
 
 ## TL;DR
 

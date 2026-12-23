@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 553882386424a710
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_nlp/preregistration_for_experiments_with_ai_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_nlp/preregistration_for_experiments_with_ai_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Preregistration for Experiments with AI Agents
 
 **Conference**: ICML2026  
 **arXiv**: [2606.11217](https://arxiv.org/abs/2606.11217)  
 **Code**: To be confirmed  
 **Area**: NLP Understanding / Research Methodology  
-**Keywords**: Preregistration, AI Agent Experiments, Researcher Degrees of Freedom, Reproducibility, Position Paper
+**Keywords**: Preregistration, AI Agent Experiments, Researcher Degrees of Freedom, Reproducibility, Position Paper  
+**Web**: [https://en.papernotes.org/ICML2026/llm_nlp/preregistration_for_experiments_with_ai_agents/](https://en.papernotes.org/ICML2026/llm_nlp/preregistration_for_experiments_with_ai_agents/)  
 
 ## TL;DR
 This is a position paper advocating for the extension of preregistration practices—used in social sciences to combat the "reproducibility crisis"—to behavioral experiments where LLMs/AI agents serve as experimental subjects. It systematically catalogs the unique "researcher degrees of freedom" in AI agent experiments and provides a tailored preregistration template for such studies.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 98cb9229e38c691e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/depth_stereo/mvsanywhere_zero-shot_multi-view_stereo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/depth_stereo/mvsanywhere_zero-shot_multi-view_stereo/) for clean math rendering, diagrams, and cross-venue search.
+
 # MVSAnywhere: Zero-Shot Multi-View Stereo
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.22430](https://arxiv.org/abs/2503.22430)  
 **Code**: [https://github.com/nianticlabs/mvsanywhere](https://github.com/nianticlabs/mvsanywhere)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Multi-View Stereo, Zero-shot Generalization, Adaptive Cost Volume, Monocular Depth Prior, ViT, Depth Estimation
+**Keywords**: Multi-View Stereo, Zero-shot Generalization, Adaptive Cost Volume, Monocular Depth Prior, ViT, Depth Estimation  
+**Web**: [https://en.papernotes.org/CVPR2025/depth_stereo/mvsanywhere_zero-shot_multi-view_stereo/](https://en.papernotes.org/CVPR2025/depth_stereo/mvsanywhere_zero-shot_multi-view_stereo/)  
 
 ## TL;DR
 

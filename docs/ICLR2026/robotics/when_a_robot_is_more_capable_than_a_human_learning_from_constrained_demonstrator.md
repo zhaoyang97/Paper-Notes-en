@@ -13,6 +13,9 @@ date: 2026-05-08
 content_hash: de85d71fba0c350c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/when_a_robot_is_more_capable_than_a_human_learning_from_constrained_demonstrator/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/when_a_robot_is_more_capable_than_a_human_learning_from_constrained_demonstrator/) for clean math rendering, diagrams, and cross-venue search.
+
 # When a Robot is More Capable than a Human: Learning from Constrained Demonstrators
 
 **Conference**: ICLR 2026  
@@ -21,6 +24,7 @@ content_hash: de85d71fba0c350c
 **Code**: supplementary material  
 **Area**: Robot Imitation Learning / Learning from Constrained Demonstrations  
 **Keywords**: Constrained Demonstrations, Imitation Learning, Inverse Reinforcement Learning, Goal-Proximity Reward, Robot Manipulation  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/when_a_robot_is_more_capable_than_a_human_learning_from_constrained_demonstrator/](https://en.papernotes.org/ICLR2026/robotics/when_a_robot_is_more_capable_than_a_human_learning_from_constrained_demonstrator/)  
 
 ## TL;DR
 

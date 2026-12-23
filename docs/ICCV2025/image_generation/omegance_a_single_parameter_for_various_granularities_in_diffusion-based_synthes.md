@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9b874f0f6f273a17
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/omegance_a_single_parameter_for_various_granularities_in_diffusion-based_synthes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/omegance_a_single_parameter_for_various_granularities_in_diffusion-based_synthes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Omegance: A Single Parameter for Various Granularities in Diffusion-Based Synthesis
 
 **Conference**: ICCV 2025
 **arXiv**: [2411.17769](https://arxiv.org/abs/2411.17769)  
 **Code**: [https://github.com/itsmag11/Omegance](https://github.com/itsmag11/Omegance)  
 **Area**: Diffusion Models / Image Generation
-**Keywords**: diffusion models, granularity control, noise scaling, training-free, detail enhancement/suppression
+**Keywords**: diffusion models, granularity control, noise scaling, training-free, detail enhancement/suppression  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/omegance_a_single_parameter_for_various_granularities_in_diffusion-based_synthes/](https://en.papernotes.org/ICCV2025/image_generation/omegance_a_single_parameter_for_various_granularities_in_diffusion-based_synthes/)  
 
 ## TL;DR
 Omegance proposes scaling the noise prediction in each denoising step of a diffusion model by a single parameter $\omega$, enabling training-free global, spatial, and temporal control over the detail granularity of generated images and videos. The method is architecture-agnostic and compatible with SDXL, SD3, FLUX, and other models.

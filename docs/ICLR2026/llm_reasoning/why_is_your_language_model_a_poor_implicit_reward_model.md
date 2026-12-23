@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0bc20d061374570d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/why_is_your_language_model_a_poor_implicit_reward_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/why_is_your_language_model_a_poor_implicit_reward_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Why is Your Language Model a Poor Implicit Reward Model?
 
 **Conference**: ICLR 2026  
 **arXiv**: [2507.07981](https://arxiv.org/abs/2507.07981)  
 **Code**: None  
 **Area**: LLM Reasoning / Alignment RLHF  
-**Keywords**: Implicit Reward Model, Explicit Reward Model, Generalization Gap, Token-level Cues, DPO vs RLHF
+**Keywords**: Implicit Reward Model, Explicit Reward Model, Generalization Gap, Token-level Cues, DPO vs RLHF  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/why_is_your_language_model_a_poor_implicit_reward_model/](https://en.papernotes.org/ICLR2026/llm_reasoning/why_is_your_language_model_a_poor_implicit_reward_model/)  
 
 ## TL;DR
 This paper reveals through theory and experiments the fundamental reason why Implicit Reward Models (IM-RM, such as DPO) generalize worse than Explicit Reward Models (EX-RM): IM-RM over-relies on surface token-level cues rather than semantic representations. This leads to a significant drop in accuracy under token distribution shifts. Furthermore, the paper refutes the popular "generation-verification gap" hypothesis.

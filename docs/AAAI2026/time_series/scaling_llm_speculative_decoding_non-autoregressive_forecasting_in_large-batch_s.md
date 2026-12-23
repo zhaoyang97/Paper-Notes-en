@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0fda9904da335f9d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/time_series/scaling_llm_speculative_decoding_non-autoregressive_forecasting_in_large-batch_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/time_series/scaling_llm_speculative_decoding_non-autoregressive_forecasting_in_large-batch_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling LLM Speculative Decoding: Non-Autoregressive Forecasting in Large-Batch Scenarios
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.20340](https://arxiv.org/abs/2511.20340)  
 **Code**: [https://github.com/ShiLuohe/SpecFormer](https://github.com/ShiLuohe/SpecFormer)  
 **Area**: Time Series / LLM Inference Acceleration
-**Keywords**: Speculative Decoding, Non-Autoregressive Generation, Large-Batch Inference, LLM Acceleration, SpecFormer
+**Keywords**: Speculative Decoding, Non-Autoregressive Generation, Large-Batch Inference, LLM Acceleration, SpecFormer  
+**Web**: [https://en.papernotes.org/AAAI2026/time_series/scaling_llm_speculative_decoding_non-autoregressive_forecasting_in_large-batch_s/](https://en.papernotes.org/AAAI2026/time_series/scaling_llm_speculative_decoding_non-autoregressive_forecasting_in_large-batch_s/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6055c68277659b8f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/narrative_weaver_towards_controllable_long-range_visual_consistency_with_multi-m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/narrative_weaver_towards_controllable_long-range_visual_consistency_with_multi-m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Narrative Weaver: Towards Controllable Long-Range Visual Consistency with Multi-Modal Conditioning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.06688](https://arxiv.org/abs/2603.06688)  
 **Code**: TBD  
 **Area**: Multi-modal VLM  
-**Keywords**: Long-range visual consistency, Narrative generation, AR+Diffusion, Memory Bank, E-commerce advertising
+**Keywords**: Long-range visual consistency, Narrative generation, AR+Diffusion, Memory Bank, E-commerce advertising  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/narrative_weaver_towards_controllable_long-range_visual_consistency_with_multi-m/](https://en.papernotes.org/CVPR2026/multimodal_vlm/narrative_weaver_towards_controllable_long-range_visual_consistency_with_multi-m/)  
 
 ## TL;DR
 The Narrative Weaver framework is proposed, combining the narrative planning of MLLMs with the fine-grained generation of diffusion models. It achieves long-range visual consistency under multi-modal conditions through learnable queries and a dynamic Memory Bank. Additionally, it introduces EAVSD, the first e-commerce advertising storyboard dataset containing over 330K images.

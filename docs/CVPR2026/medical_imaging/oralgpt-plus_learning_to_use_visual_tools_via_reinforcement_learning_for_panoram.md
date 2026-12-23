@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2925f2d6ad60c0d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/oralgpt-plus_learning_to_use_visual_tools_via_reinforcement_learning_for_panoram/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/oralgpt-plus_learning_to_use_visual_tools_via_reinforcement_learning_for_panoram/) for clean math rendering, diagrams, and cross-venue search.
+
 # OralGPT-Plus: Learning to Use Visual Tools via Reinforcement Learning for Panoramic X-ray Analysis
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fan_OralGPT-Plus_Learning_to_Use_Visual_Tools_via_Reinforcement_Learning_for_CVPR_2026_paper.html)  
 **Code**: https://github.com/isbrycee/OralGPT  
 **Area**: Medical Imaging / Multimodal VLM / Agent  
-**Keywords**: Panoramic X-ray, Agentic VLM, Visual Tools, Reinforcement Learning, Symmetry Reasoning
+**Keywords**: Panoramic X-ray, Agentic VLM, Visual Tools, Reinforcement Learning, Symmetry Reasoning  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/oralgpt-plus_learning_to_use_visual_tools_via_reinforcement_learning_for_panoram/](https://en.papernotes.org/CVPR2026/medical_imaging/oralgpt-plus_learning_to_use_visual_tools_via_reinforcement_learning_for_panoram/)  
 
 ## TL;DR
 OralGPT-Plus transforms dental panoramic X-ray diagnosis from a "single-forward" VLM into an agent capable of autonomously invoking "Zoom-In" and "Mirror-In" tools for iterative review like a dentist. Powered by expert trajectory instruction tuning and review-driven reinforcement learning, it consistently outperforms strong baselines such as GPT-5 on the self-constructed MMOral-X benchmark.

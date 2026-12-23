@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3e845ae7f31b0ffc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/robotics/hi_robot_open-ended_instruction_following_with_hierarchical_vision-language-acti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/robotics/hi_robot_open-ended_instruction_following_with_hierarchical_vision-language-acti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hi Robot: Open-Ended Instruction Following with Hierarchical Vision-Language-Action Models
 
 **Conference**: ICML 2025  
 **arXiv**: [2502.19417](https://arxiv.org/abs/2502.19417)  
 **Code**: [Project Page](https://www.pi.website/research/hirobot)  
 **Area**: Robotics  
-**Keywords**: Hierarchical Robot Control, Vision-Language-Action Model (VLA), Synthetic Data, Open-Ended Instruction Following, Human-Robot Interaction
+**Keywords**: Hierarchical Robot Control, Vision-Language-Action Model (VLA), Synthetic Data, Open-Ended Instruction Following, Human-Robot Interaction  
+**Web**: [https://en.papernotes.org/ICML2025/robotics/hi_robot_open-ended_instruction_following_with_hierarchical_vision-language-acti/](https://en.papernotes.org/ICML2025/robotics/hi_robot_open-ended_instruction_following_with_hierarchical_vision-language-acti/)  
 
 ## TL;DR
 

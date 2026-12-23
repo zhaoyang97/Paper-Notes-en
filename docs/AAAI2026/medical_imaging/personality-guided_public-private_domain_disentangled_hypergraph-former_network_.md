@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cbe17aad7259dbcb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/personality-guided_public-private_domain_disentangled_hypergraph-former_network_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/personality-guided_public-private_domain_disentangled_hypergraph-former_network_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Personality-guided Public-Private Domain Disentangled Hypergraph-Former Network for Multimodal Depression Detection
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.12460](https://arxiv.org/abs/2511.12460)  
 **Code**: [https://github.com/hacilab/P3HF](https://github.com/hacilab/P3HF)  
 **Area**: Medical Imaging
-**Keywords**: Depression Detection, Multimodal Fusion, Hypergraph Neural Network, Personality-guided, Domain Disentanglement
+**Keywords**: Depression Detection, Multimodal Fusion, Hypergraph Neural Network, Personality-guided, Domain Disentanglement  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/personality-guided_public-private_domain_disentangled_hypergraph-former_network_/](https://en.papernotes.org/AAAI2026/medical_imaging/personality-guided_public-private_domain_disentangled_hypergraph-former_network_/)  
 
 ## TL;DR
 

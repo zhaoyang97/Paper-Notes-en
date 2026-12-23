@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d0127794ebef920e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/purecc_pure_learning_for_text-to-image_concept_customization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/purecc_pure_learning_for_text-to-image_concept_customization/) for clean math rendering, diagrams, and cross-venue search.
+
 # PureCC: Pure Learning for Text-to-Image Concept Customization
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.07561](https://arxiv.org/abs/2603.07561)  
 **Code**: [https://github.com/lzc-sg/PureCC](https://github.com/lzc-sg/PureCC)  
 **Area**: Image Generation  
-**Keywords**: Concept Customization, Diffusion Model Fine-tuning, Implicit Guidance, Model Preservation, Adaptive Scaling
+**Keywords**: Concept Customization, Diffusion Model Fine-tuning, Implicit Guidance, Model Preservation, Adaptive Scaling  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/purecc_pure_learning_for_text-to-image_concept_customization/](https://en.papernotes.org/CVPR2026/image_generation/purecc_pure_learning_for_text-to-image_concept_customization/)  
 
 ## TL;DR
 The PureCC method is proposed to achieve high-fidelity concept customization while minimizing the impact on the original model's behavior and capacity. This is accomplished by decoupling the learning objective into "target concept implicit guidance" and "original condition prediction," utilizing a dual-branch training pipeline (frozen representation extractor + trainable flow model) and an adaptive guidance scaling factor $\lambda^{\star}$.

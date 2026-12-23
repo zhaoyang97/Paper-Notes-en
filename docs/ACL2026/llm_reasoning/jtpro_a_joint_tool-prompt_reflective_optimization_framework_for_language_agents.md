@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 43faf1557eb75525
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/jtpro_a_joint_tool-prompt_reflective_optimization_framework_for_language_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/jtpro_a_joint_tool-prompt_reflective_optimization_framework_for_language_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # JTPRO: A Joint Tool-Prompt Reflective Optimization Framework for Language Agents
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.19821](https://arxiv.org/abs/2604.19821)  
 **Code**: None  
 **Area**: LLM Reasoning  
-**Keywords**: Tool call optimization, Prompt optimization, Reflective learning, Large tool libraries, Joint optimization
+**Keywords**: Tool call optimization, Prompt optimization, Reflective learning, Large tool libraries, Joint optimization  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/jtpro_a_joint_tool-prompt_reflective_optimization_framework_for_language_agents/](https://en.papernotes.org/ACL2026/llm_reasoning/jtpro_a_joint_tool-prompt_reflective_optimization_framework_for_language_agents/)  
 
 ## TL;DR
 JTPRO proposes a joint optimization framework that avoids model fine-tuning. By using reflection-driven iterative editing, it simultaneously optimizes global instructions and tool-wise schemas/parameter descriptions. This significantly improves end-to-end success rates in large-scale tool library scenarios, achieving a 5%–20% gain in OSR compared to baselines like GEPA.

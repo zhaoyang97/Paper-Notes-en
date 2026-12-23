@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: b8d4a961e72f04c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/video_understanding/streamov_streaming_omni-video_understanding_via_evidence-guided_memory_and_respo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/video_understanding/streamov_streaming_omni-video_understanding_via_evidence-guided_memory_and_respo/) for clean math rendering, diagrams, and cross-venue search.
+
 # StreamOV: Streaming Omni-Video Understanding via Evidence-Guided Memory and Response Triggering
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: b8d4a961e72f04c1
 **OpenReview**: [https://openreview.net/forum?id=kzU6tZ4CEa](https://openreview.net/forum?id=kzU6tZ4CEa)  
 **Code**: Pending Release  
 **Area**: Video Understanding  
-**Keywords**: Streaming Video Understanding, Omni-modal Reasoning, Audio-Visual Aligned Memory, Intrinsic Response Triggering, Proactive Interaction
+**Keywords**: Streaming Video Understanding, Omni-modal Reasoning, Audio-Visual Aligned Memory, Intrinsic Response Triggering, Proactive Interaction  
+**Web**: [https://en.papernotes.org/NeurIPS2026/video_understanding/streamov_streaming_omni-video_understanding_via_evidence-guided_memory_and_respo/](https://en.papernotes.org/NeurIPS2026/video_understanding/streamov_streaming_omni-video_understanding_via_evidence-guided_memory_and_respo/)  
 
 ## TL;DR
 StreamOV addresses the failure of offline omni-modal models in continuous streaming interactions by introducing dual-perspective decoupled multimodal evidence routing, a budget-constrained long-short term memory, and an intrinsic prefix hidden-state response trigger that eliminates auto-regressive silence tokens while setting new state-of-the-art results across streaming and offline benchmarks.

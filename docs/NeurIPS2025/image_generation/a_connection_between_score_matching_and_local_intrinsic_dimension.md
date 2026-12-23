@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 65527c4b585ffb20
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/a_connection_between_score_matching_and_local_intrinsic_dimension/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/a_connection_between_score_matching_and_local_intrinsic_dimension/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Connection Between Score Matching and Local Intrinsic Dimension
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.12975](https://arxiv.org/abs/2510.12975)  
 **Code**: None  
 **Area**: Diffusion Models / Generative Model Theory
-**Keywords**: score matching, local intrinsic dimension, diffusion model, LID estimation, denoising loss
+**Keywords**: score matching, local intrinsic dimension, diffusion model, LID estimation, denoising loss  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/a_connection_between_score_matching_and_local_intrinsic_dimension/](https://en.papernotes.org/NeurIPS2025/image_generation/a_connection_between_score_matching_and_local_intrinsic_dimension/)  
 
 ## TL;DR
 This paper proves that the lower bound of the denoising score matching (DSM) loss is precisely the local intrinsic dimension (LID) of the data manifold, thereby establishing the DSM loss itself as an efficient LID estimator—requiring neither gradient computation nor multiple forward passes. On Stable Diffusion 3.5, this approach reduces peak memory usage to approximately 60% of FLIPD while yielding more stable estimates under quantization.

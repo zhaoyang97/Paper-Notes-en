@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3da3180c58fe9d76
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/calibrating_uncertainty_for_zero-shot_adversarial_clip/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/calibrating_uncertainty_for_zero-shot_adversarial_clip/) for clean math rendering, diagrams, and cross-venue search.
+
 # Calibrating Uncertainty for Zero-Shot Adversarial CLIP
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 3da3180c58fe9d76
 **Code**: https://github.com/VivienLu/UCAT  
 **Area**: Safety  
 **Keywords**: Adversarial Robustness, Uncertainty Calibration, CLIP, Dirichlet Distribution, Zero-Shot Classification  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/calibrating_uncertainty_for_zero-shot_adversarial_clip/](https://en.papernotes.org/ICML2026/llm_safety/calibrating_uncertainty_for_zero-shot_adversarial_clip/)  
 
 ## TL;DR
 

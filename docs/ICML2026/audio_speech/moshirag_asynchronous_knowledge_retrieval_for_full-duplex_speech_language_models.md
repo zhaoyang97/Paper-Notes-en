@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: a3f782b5ed686494
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/audio_speech/moshirag_asynchronous_knowledge_retrieval_for_full-duplex_speech_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/audio_speech/moshirag_asynchronous_knowledge_retrieval_for_full-duplex_speech_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoshiRAG: Asynchronous Knowledge Retrieval for Full-Duplex Speech Language Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2604.12928](https://arxiv.org/abs/2604.12928)  
 **Code**: https://github.com/kyutai-labs/moshi-rag (Available)  
 **Area**: Dialogue Systems / Full-Duplex Speech / Retrieval-Augmented Generation  
-**Keywords**: full-duplex, speech LM, RAG, Moshi, asynchronous retrieval, keyword delay
+**Keywords**: full-duplex, speech LM, RAG, Moshi, asynchronous retrieval, keyword delay  
+**Web**: [https://en.papernotes.org/ICML2026/audio_speech/moshirag_asynchronous_knowledge_retrieval_for_full-duplex_speech_language_models/](https://en.papernotes.org/ICML2026/audio_speech/moshirag_asynchronous_knowledge_retrieval_for_full-duplex_speech_language_models/)  
 
 ## TL;DR
 MoshiRAG incorporates a special $\langle\text{ret}\rangle$ trigger token into the Moshi full-duplex speech model, allowing the model to asynchronously invoke an LLM or search engine backend while speaking. By exploiting the natural "keyword delay" between the start of an utterance and the appearance of critical keywords, it preserves full-duplex interactivity while hiding retrieval latencies of up to 2 seconds. This enables the model to achieve factuality on par with GPT-4o Audio across LlamaQ, WebQ, TriviaQA, and HaluEval.

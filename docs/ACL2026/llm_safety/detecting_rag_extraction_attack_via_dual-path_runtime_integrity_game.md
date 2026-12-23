@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 171914cc11a621c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/detecting_rag_extraction_attack_via_dual-path_runtime_integrity_game/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/detecting_rag_extraction_attack_via_dual-path_runtime_integrity_game/) for clean math rendering, diagrams, and cross-venue search.
+
 # Detecting RAG Extraction Attack via Dual-Path Runtime Integrity Game
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.10717](https://arxiv.org/abs/2604.10717)  
 **Code**: None  
 **Area**: Information Retrieval  
-**Keywords**: RAG Security, Knowledge Base Leakage, Canary Detection, Runtime Defense, Plug-and-play
+**Keywords**: RAG Security, Knowledge Base Leakage, Canary Detection, Runtime Defense, Plug-and-play  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/detecting_rag_extraction_attack_via_dual-path_runtime_integrity_game/](https://en.papernotes.org/ACL2026/llm_safety/detecting_rag_extraction_attack_via_dual-path_runtime_integrity_game/)  
 
 ## TL;DR
 CanaryRAG is proposed as a runtime defense mechanism for RAG systems inspired by stack canaries in software security. By injecting non-semantic canary tokens into retrieved chunks and designing a dual-path integrity game (the target path should not leak the canary while the Oracle path should elicit it), the system detects knowledge base extraction attacks in real-time without compromising task performance or inference latency.

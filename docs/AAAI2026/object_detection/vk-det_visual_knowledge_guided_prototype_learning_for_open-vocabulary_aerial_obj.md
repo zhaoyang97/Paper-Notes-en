@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0f054264adaf3e23
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/object_detection/vk-det_visual_knowledge_guided_prototype_learning_for_open-vocabulary_aerial_obj/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/object_detection/vk-det_visual_knowledge_guided_prototype_learning_for_open-vocabulary_aerial_obj/) for clean math rendering, diagrams, and cross-venue search.
+
 # VK-Det: Visual Knowledge Guided Prototype Learning for Open-Vocabulary Aerial Object Detection
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.18075](https://arxiv.org/abs/2511.18075)  
 **Code**: None  
 **Area**: Object Detection
-**Keywords**: Open-vocabulary detection, aerial remote sensing imagery, prototype learning, knowledge distillation, pseudo-labels
+**Keywords**: Open-vocabulary detection, aerial remote sensing imagery, prototype learning, knowledge distillation, pseudo-labels  
+**Web**: [https://en.papernotes.org/AAAI2026/object_detection/vk-det_visual_knowledge_guided_prototype_learning_for_open-vocabulary_aerial_obj/](https://en.papernotes.org/AAAI2026/object_detection/vk-det_visual_knowledge_guided_prototype_learning_for_open-vocabulary_aerial_obj/)  
 
 ## TL;DR
 

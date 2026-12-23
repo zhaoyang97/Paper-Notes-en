@@ -16,6 +16,9 @@ tags:
 - Training-Free Control
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/the_unreasonable_effectiveness_of_text_embedding_interpolation_for_continuous_im/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/the_unreasonable_effectiveness_of_text_embedding_interpolation_for_continuous_im/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Unreasonable Effectiveness of Text Embedding Interpolation for Continuous Image Steering
 
 **Conference**: NeurIPS 2026  
@@ -23,7 +26,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=654S7hINSk](https://openreview.net/forum?id=654S7hINSk)  
 **Code**: [https://github.com/YigitEkin/diffusion-sliders](https://github.com/YigitEkin/diffusion-sliders)  
 **Area**: Image Generation  
-**Keywords**: Continuous Image Editing, Text Embedding Interpolation, Steering Vectors, Elastic Range Search, Training-Free Control
+**Keywords**: Continuous Image Editing, Text Embedding Interpolation, Steering Vectors, Elastic Range Search, Training-Free Control  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/the_unreasonable_effectiveness_of_text_embedding_interpolation_for_continuous_im/](https://en.papernotes.org/NeurIPS2026/image_generation/the_unreasonable_effectiveness_of_text_embedding_interpolation_for_continuous_im/)  
 
 ## TL;DR
 This paper introduces a training-free framework for continuous and controllable visual generation by extracting debiased difference-of-means steering vectors from LLM-constructed contrastive prompt pairs and adaptively determining smooth slider bounds via an elastic band search algorithm.

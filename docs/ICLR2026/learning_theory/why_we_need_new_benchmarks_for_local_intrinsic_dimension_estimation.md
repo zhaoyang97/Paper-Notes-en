@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 4f6992a5cc757df5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/why_we_need_new_benchmarks_for_local_intrinsic_dimension_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/why_we_need_new_benchmarks_for_local_intrinsic_dimension_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Why We Need New Benchmarks for Local Intrinsic Dimension Estimation
 
 **Conference**: ICLR 2026  
 **Paper**: [OpenReview / ICLR 2026 Conference Paper](https://openreview.net/) (⚠️ Please refer to the original text for the specific link)  
 **Code**: https://github.com/DominikFilipiak/LID-Benchmarks (Available)  
 **Area**: Learning Theory / Manifold Learning / Local Intrinsic Dimension Estimation / Benchmark  
-**Keywords**: Local Intrinsic Dimension (LID), Manifold Geometry, Benchmark, Cross-architecture Evaluation, Stress Testing
+**Keywords**: Local Intrinsic Dimension (LID), Manifold Geometry, Benchmark, Cross-architecture Evaluation, Stress Testing  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/why_we_need_new_benchmarks_for_local_intrinsic_dimension_estimation/](https://en.papernotes.org/ICLR2026/learning_theory/why_we_need_new_benchmarks_for_local_intrinsic_dimension_estimation/)  
 
 ## TL;DR
 This paper argues that current neural LID estimators evaluate themselves on outdated benchmarks: either overly simple synthetic data or real data with unknown LID, which masks true performance. The authors propose a principled benchmark construction toolbox (mapping the same manifold to multiple domain representations, designing harder variants for key manifold properties, and controlled transformations with known LID changes for stress testing). They systematically prove that high precision on simple manifolds "does not transfer"; almost all SOTA methods reveal clear failure modes under targeted stress tests.

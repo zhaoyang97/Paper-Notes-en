@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 609025e32cdeacce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_understanding/seeground_see_and_ground_for_zero-shot_open-vocabulary_3d_visual_grounding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_understanding/seeground_see_and_ground_for_zero-shot_open-vocabulary_3d_visual_grounding/) for clean math rendering, diagrams, and cross-venue search.
+
 # SeeGround: See and Ground for Zero-Shot Open-Vocabulary 3D Visual Grounding
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.04383](https://arxiv.org/abs/2412.04383)  
 **Code**: [https://seeground.github.io](https://seeground.github.io)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Visual Grounding, Zero-Shot, Vision-Language Models, Perspective Adaptation, Open-Vocabulary
+**Keywords**: 3D Visual Grounding, Zero-Shot, Vision-Language Models, Perspective Adaptation, Open-Vocabulary  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_understanding/seeground_see_and_ground_for_zero-shot_open-vocabulary_3d_visual_grounding/](https://en.papernotes.org/CVPR2025/3d_understanding/seeground_see_and_ground_for_zero-shot_open-vocabulary_3d_visual_grounding/)  
 
 ## TL;DR
 

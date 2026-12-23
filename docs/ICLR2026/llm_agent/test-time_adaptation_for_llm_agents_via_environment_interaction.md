@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 8cf4abd5b52c1846
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/test-time_adaptation_for_llm_agents_via_environment_interaction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/test-time_adaptation_for_llm_agents_via_environment_interaction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Test-Time Adaptation for LLM Agents via Environment Interaction
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OH4PE0TDo0](https://openreview.net/forum?id=OH4PE0TDo0)  
 **Code**: https://github.com/r2llab/GTTA  
 **Area**: Agent  
-**Keywords**: Test-Time Adaptation, LLM Agent, Syntactic Alignment, Dynamics Grounding, Environmental World Model
+**Keywords**: Test-Time Adaptation, LLM Agent, Syntactic Alignment, Dynamics Grounding, Environmental World Model  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/test-time_adaptation_for_llm_agents_via_environment_interaction/](https://en.papernotes.org/ICLR2026/llm_agent/test-time_adaptation_for_llm_agents_via_environment_interaction/)  
 
 ## TL;DR
 Addressing generalization failures of LLM Agents in unfamiliar websites or toolsets, this paper decomposes failures into "syntactic mismatch" and "semantic mismatch." These are resolved via an online-learned lightweight adaptation vector (Syntactic Alignment, SA) and a persona-driven exploration to build a verbalized world model in-context (Dynamics Grounding, DG). This process requires no labeled trajectories or fine-tuning, increasing the success rate on the WebArena multi-site split from 2% to 23%.

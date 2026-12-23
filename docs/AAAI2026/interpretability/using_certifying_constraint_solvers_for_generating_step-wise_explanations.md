@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c98fd04d5f35b868
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/interpretability/using_certifying_constraint_solvers_for_generating_step-wise_explanations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/interpretability/using_certifying_constraint_solvers_for_generating_step-wise_explanations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Using Certifying Constraint Solvers for Generating Step-wise Explanations
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.10428](https://arxiv.org/abs/2511.10428)  
 **Code**: None  
 **Area**: Interpretability
-**Keywords**: Constraint solving, step-wise explanation, proof logging, explainable AI, unsatisfiability
+**Keywords**: Constraint solving, step-wise explanation, proof logging, explainable AI, unsatisfiability  
+**Web**: [https://en.papernotes.org/AAAI2026/interpretability/using_certifying_constraint_solvers_for_generating_step-wise_explanations/](https://en.papernotes.org/AAAI2026/interpretability/using_certifying_constraint_solvers_for_generating_step-wise_explanations/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 113892b747b0d5d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/sublinear_time_quantum_algorithm_for_attention_approximation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/sublinear_time_quantum_algorithm_for_attention_approximation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sublinear Time Quantum Algorithm for Attention Approximation
 
 **Conference**: ICLR2026  
@@ -22,7 +25,8 @@ content_hash: 113892b747b0d5d4
 **Code**: None  
 **Area**: Physics  
 **Keywords**: Quantum Computing, Attention Approximation, Sublinear Algorithm, Nyström Approximation, Quantum Sampling  
-**Authors**: Zhao Song (UC Berkeley/Simons), Jianfei Xue (NYU), Jiahao Zhang, Lichen Zhang (MIT)
+**Authors**: Zhao Song (UC Berkeley/Simons), Jianfei Xue (NYU), Jiahao Zhang, Lichen Zhang (MIT)  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/sublinear_time_quantum_algorithm_for_attention_approximation/](https://en.papernotes.org/ICLR2026/physics/sublinear_time_quantum_algorithm_for_attention_approximation/)  
 
 ## TL;DR
 

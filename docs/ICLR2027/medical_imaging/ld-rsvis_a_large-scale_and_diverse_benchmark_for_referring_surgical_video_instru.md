@@ -14,13 +14,17 @@ content_hash: 032bdffc28637d30
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/medical_imaging/ld-rsvis_a_large-scale_and_diverse_benchmark_for_referring_surgical_video_instru/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/medical_imaging/ld-rsvis_a_large-scale_and_diverse_benchmark_for_referring_surgical_video_instru/) for clean math rendering, diagrams, and cross-venue search.
+
 # LD-RSVIS: A Large-Scale and Diverse Benchmark for Referring Surgical Video Instrument Segmentation
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.23067](https://arxiv.org/abs/2609.23067)  
 **OpenReview**: [https://openreview.net/forum?id=KCPl6bitBT](https://openreview.net/forum?id=KCPl6bitBT)  
 **Area**: Medical Imaging  
-**Keywords**: referring surgical video instrument segmentation, surgical video benchmark, multi-target and no-target referring, SAM 2, cascaded context mining
+**Keywords**: referring surgical video instrument segmentation, surgical video benchmark, multi-target and no-target referring, SAM 2, cascaded context mining  
+**Web**: [https://en.papernotes.org/ICLR2027/medical_imaging/ld-rsvis_a_large-scale_and_diverse_benchmark_for_referring_surgical_video_instru/](https://en.papernotes.org/ICLR2027/medical_imaging/ld-rsvis_a_large-scale_and_diverse_benchmark_for_referring_surgical_video_instru/)  
 
 ## TL;DR
 To address the small scale and single-target-only limitation of existing referring surgical video instrument segmentation (RSVIS) benchmarks, this paper introduces LD-RSVIS—a 3,536-video, 1.09M-frame benchmark spanning no-target, single-target, and multi-target expressions—along with Cascade-RSVIS, a two-stage SAM 2-based baseline that achieves 37.4% $\mathcal{J}\&\mathcal{F}$ on LD-RSVIS (+4.3% over FlowRVS).

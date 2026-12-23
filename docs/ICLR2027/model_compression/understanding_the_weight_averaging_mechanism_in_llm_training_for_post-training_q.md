@@ -14,6 +14,9 @@ content_hash: 79a2036742f4fa1d
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/model_compression/understanding_the_weight_averaging_mechanism_in_llm_training_for_post-training_q/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/model_compression/understanding_the_weight_averaging_mechanism_in_llm_training_for_post-training_q/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding the Weight Averaging Mechanism in LLM Training for Post-Training Quantization
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=GYZUysAiKG](https://openreview.net/forum?id=GYZUysAiKG)  
 **Code**: [https://github.com/MOFA-LAB/weight-averaging-for-ptq](https://github.com/MOFA-LAB/weight-averaging-for-ptq)  
 **Area**: Model Compression  
-**Keywords**: weight averaging, post-training quantization, large language models, lag-noise trade-off, LNWA
+**Keywords**: weight averaging, post-training quantization, large language models, lag-noise trade-off, LNWA  
+**Web**: [https://en.papernotes.org/ICLR2027/model_compression/understanding_the_weight_averaging_mechanism_in_llm_training_for_post-training_q/](https://en.papernotes.org/ICLR2027/model_compression/understanding_the_weight_averaging_mechanism_in_llm_training_for_post-training_q/)  
 
 ## TL;DR
 This paper formalizes weight averaging during LLM pretraining as a Pareto trade-off between temporal lag (retaining optimization progress) and spatial noise (perturbation robustness), derives the closed-form LNWA kernel family, and builds a simplified GPTQ error theory that characterizes both fixed-precision noise tolerance and the precision threshold where the preferred averaging kernel reverses.

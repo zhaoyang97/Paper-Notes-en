@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 85d0cc7a3a23f8ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/multimodal_vlm/m_ampmaposs_a_benchmark_to_evaluate_tool-use_for_multi-step_multi-modal_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/multimodal_vlm/m_ampmaposs_a_benchmark_to_evaluate_tool-use_for_multi-step_multi-modal_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # m&m's: A Benchmark to Evaluate Tool-Use for Multi-step Multi-modal Tasks
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.11085](https://arxiv.org/abs/2403.11085)  
 **Code**: [GitHub](https://github.com/RAIVNLab/mms)  
 **Area**: Multimodal VLM  
-**Keywords**: Tool use, LLM planning, multi-step multi-modal, benchmark evaluation, planning strategy
+**Keywords**: Tool use, LLM planning, multi-step multi-modal, benchmark evaluation, planning strategy  
+**Web**: [https://en.papernotes.org/ECCV2024/multimodal_vlm/m_ampmaposs_a_benchmark_to_evaluate_tool-use_for_multi-step_multi-modal_tasks/](https://en.papernotes.org/ECCV2024/multimodal_vlm/m_ampmaposs_a_benchmark_to_evaluate_tool-use_for_multi-step_multi-modal_tasks/)  
 
 ## TL;DR
 

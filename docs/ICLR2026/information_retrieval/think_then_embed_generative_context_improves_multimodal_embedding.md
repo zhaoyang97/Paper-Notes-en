@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9686d82a16341c89
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/think_then_embed_generative_context_improves_multimodal_embedding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/think_then_embed_generative_context_improves_multimodal_embedding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Think Then Embed: Generative Context Improves Multimodal Embedding
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AKXXMK5YTI](https://openreview.net/forum?id=AKXXMK5YTI)  
 **Code**: None  
 **Area**: Multimodal VLM / Multimodal Retrieval / Representation Learning  
-**Keywords**: Universal Multimodal Embedding, Think-Then-Embed, Chain-of-Thought, Retrieval, MMEB
+**Keywords**: Universal Multimodal Embedding, Think-Then-Embed, Chain-of-Thought, Retrieval, MMEB  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/think_then_embed_generative_context_improves_multimodal_embedding/](https://en.papernotes.org/ICLR2026/information_retrieval/think_then_embed_generative_context_improves_multimodal_embedding/)  
 
 ## TL;DR
 To address the failure of using Multimodal Large Language Models (MLLMs) directly as encoders under complex instructions, this work proposes the Think-Then-Embed (TTE) framework. It first employs a reasoner to generate an "Embedding-Centric Reasoning" (ECR) trajectory, and then utilizes an embedder to produce vectors conditioned on both the original input and this reasoning trajectory. TTE achieves SOTA on MMEB-V2 (TTE$_t$-7B 71.5%), leading other open-source models by an absolute margin of approximately 7%.

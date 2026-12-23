@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 840f9b8fb94450e6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/beyond_the_golden_data_resolving_the_motion-vision_quality_dilemma_via_timestep_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/beyond_the_golden_data_resolving_the_motion-vision_quality_dilemma_via_timestep_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond the Golden Data: Resolving the Motion-Vision Quality Dilemma via Timestep Selective Training
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.25527](https://arxiv.org/abs/2603.25527)  
 **Code**: None  
 **Area**: Image Generation/Video Generation  
-**Keywords**: Video Diffusion Models, Data Quality Dilemma, Timestep Selective Training, Motion-Vision Quality Balance, Flow Matching
+**Keywords**: Video Diffusion Models, Data Quality Dilemma, Timestep Selective Training, Motion-Vision Quality Balance, Flow Matching  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/beyond_the_golden_data_resolving_the_motion-vision_quality_dilemma_via_timestep_/](https://en.papernotes.org/CVPR2026/image_generation/beyond_the_golden_data_resolving_the_motion-vision_quality_dilemma_via_timestep_/)  
 
 ## TL;DR
 This paper identifies the "Motion-Vision Quality Dilemma," where motion quality (MQ) and visual quality (VQ) in video data are negatively correlated. Through gradient analysis, it reveals that imbalanced data can produce equivalent learning signals at appropriate timesteps. It proposes the TQD framework, enabling models trained solely on imbalanced data to outperform those trained on "golden data."

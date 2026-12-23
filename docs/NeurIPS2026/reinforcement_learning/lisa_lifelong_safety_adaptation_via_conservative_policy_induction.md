@@ -14,13 +14,17 @@ date: 2026-10-30
 content_hash: 21ef8080207507cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/lisa_lifelong_safety_adaptation_via_conservative_policy_induction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/lisa_lifelong_safety_adaptation_via_conservative_policy_induction/) for clean math rendering, diagrams, and cross-venue search.
+
 # LiSA: Lifelong Safety Adaptation via Conservative Policy Induction
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.14454](https://arxiv.org/abs/2605.14454)  
 **OpenReview**: [https://openreview.net/forum?id=UJDUd0ySXi](https://openreview.net/forum?id=UJDUd0ySXi)  
 **Area**: Reinforcement Learning  
-**Keywords**: Safety Guardrails, Lifelong Learning, Policy Induction, Conservative Confidence Gating, AI Agent Safety
+**Keywords**: Safety Guardrails, Lifelong Learning, Policy Induction, Conservative Confidence Gating, AI Agent Safety  
+**Web**: [https://en.papernotes.org/NeurIPS2026/reinforcement_learning/lisa_lifelong_safety_adaptation_via_conservative_policy_induction/](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/lisa_lifelong_safety_adaptation_via_conservative_policy_induction/)  
 
 ## TL;DR
 Addressing the unpredictable long-tail contextual privacy and safety risks faced by AI agents in deployment, LiSA introduces a structured policy memory framework that uses broad policy abstractions, conflict-aware local refinements, and Beta-posterior confidence gating to adapt a fixed base guardrail continually under sparse and noisy user feedback without repeated fine-tuning.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9a9b61162a30f2b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/segmentation/a2lc_active_and_automated_label_correction_for_semantic_segm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/segmentation/a2lc_active_and_automated_label_correction_for_semantic_segm/) for clean math rendering, diagrams, and cross-venue search.
+
 # A²LC: Active and Automated Label Correction for Semantic Segmentation
 
 **Conference**: AAAI 2026
 **arXiv**: [2506.11599](https://arxiv.org/abs/2506.11599)  
 **Code**: Unavailable (authors claim to release upon acceptance)  
 **Area**: Semantic Segmentation
-**Keywords**: Active label correction, automated label correction, pseudo labels, class imbalance, foundation models
+**Keywords**: Active label correction, automated label correction, pseudo labels, class imbalance, foundation models  
+**Web**: [https://en.papernotes.org/AAAI2026/segmentation/a2lc_active_and_automated_label_correction_for_semantic_segm/](https://en.papernotes.org/AAAI2026/segmentation/a2lc_active_and_automated_label_correction_for_semantic_segm/)  
 
 ## TL;DR
 

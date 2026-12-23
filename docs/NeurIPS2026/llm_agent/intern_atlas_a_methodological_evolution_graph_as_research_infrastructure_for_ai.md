@@ -14,13 +14,17 @@ date: 2026-10-30
 content_hash: 6774a8bf3f1628fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/intern_atlas_a_methodological_evolution_graph_as_research_infrastructure_for_ai/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/intern_atlas_a_methodological_evolution_graph_as_research_infrastructure_for_ai/) for clean math rendering, diagrams, and cross-venue search.
+
 # Intern-Atlas: A Methodological Evolution Graph as Research Infrastructure for AI Scientists
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2604.28158](https://arxiv.org/abs/2604.28158)  
 **Code**: [https://github.com/Intern-Atlas/Intern-Atlas](https://github.com/Intern-Atlas/Intern-Atlas)  
 **Area**: LLM Agent  
-**Keywords**: methodological evolution graph, AI research agents, lineage reconstruction, idea evaluation and generation, structured evolution topology
+**Keywords**: methodological evolution graph, AI research agents, lineage reconstruction, idea evaluation and generation, structured evolution topology  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/intern_atlas_a_methodological_evolution_graph_as_research_infrastructure_for_ai/](https://en.papernotes.org/NeurIPS2026/llm_agent/intern_atlas_a_methodological_evolution_graph_as_research_infrastructure_for_ai/)  
 
 ## TL;DR
 This paper introduces Intern-Atlas, a method-centric evolution graph constructed from over one million AI publications containing 9.41 million typed causal edges grounded in verbatim bottleneck quotes, coupled with a Self-Guided Temporal Monte Carlo Tree Search (SGT-MCTS) algorithm that powers reliable lineage recovery, parameter-free idea evaluation, and hallucination-free idea generation for AI research agents.

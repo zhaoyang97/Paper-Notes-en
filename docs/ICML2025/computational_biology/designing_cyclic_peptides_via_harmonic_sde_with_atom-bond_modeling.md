@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: eba2ae2dcbc7b8d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/computational_biology/designing_cyclic_peptides_via_harmonic_sde_with_atom-bond_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/computational_biology/designing_cyclic_peptides_via_harmonic_sde_with_atom-bond_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Designing Cyclic Peptides via Harmonic SDE with Atom-Bond Modeling
 
 **Conference**: ICML2025  
 **arXiv**: [2505.21452](https://arxiv.org/abs/2505.21452)  
 **Code**: To be confirmed  
 **Area**: Molecular Design  
-**Keywords**: Cyclic peptide design, Harmonic SDE, All-atom modeling, Chemical bond modeling, Diffusion models, Drug discovery
+**Keywords**: Cyclic peptide design, Harmonic SDE, All-atom modeling, Chemical bond modeling, Diffusion models, Drug discovery  
+**Web**: [https://en.papernotes.org/ICML2025/computational_biology/designing_cyclic_peptides_via_harmonic_sde_with_atom-bond_modeling/](https://en.papernotes.org/ICML2025/computational_biology/designing_cyclic_peptides_via_harmonic_sde_with_atom-bond_modeling/)  
 
 ## TL;DR
 

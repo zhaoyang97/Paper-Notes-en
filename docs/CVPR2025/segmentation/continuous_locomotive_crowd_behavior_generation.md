@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1ef172130430a935
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/continuous_locomotive_crowd_behavior_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/continuous_locomotive_crowd_behavior_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Continuous Locomotive Crowd Behavior Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.04756](https://arxiv.org/abs/2504.04756)  
 **Code**: None  
 **Area**: Segmentation  
-**Keywords**: crowd simulation, locomotion, behavior generation, trajectory, continuous
+**Keywords**: crowd simulation, locomotion, behavior generation, trajectory, continuous  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/continuous_locomotive_crowd_behavior_generation/](https://en.papernotes.org/CVPR2025/segmentation/continuous_locomotive_crowd_behavior_generation/)  
 
 ## TL;DR
 Generates continuous crowd locomotive behaviors by jointly synthesizing trajectories and actions, producing natural and diverse collective motion patterns.

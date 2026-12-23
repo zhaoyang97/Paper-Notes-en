@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b7d91f4629e45302
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/evading_data_provenance_in_deep_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/evading_data_provenance_in_deep_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evading Data Provenance in Deep Neural Networks
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.01074](https://arxiv.org/abs/2508.01074)  
 **Code**: [GitHub](https://github.com/dbsxfz/EscapingDOV)  
 **Area**: Data Security / Model Copyright
-**Keywords**: Data Provenance, Dataset Ownership Verification, Evasion Attack, Knowledge Distillation, Backdoor Watermarking
+**Keywords**: Data Provenance, Dataset Ownership Verification, Evasion Attack, Knowledge Distillation, Backdoor Watermarking  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/evading_data_provenance_in_deep_neural_networks/](https://en.papernotes.org/ICCV2025/multimodal_vlm/evading_data_provenance_in_deep_neural_networks/)  
 
 ## TL;DR
 

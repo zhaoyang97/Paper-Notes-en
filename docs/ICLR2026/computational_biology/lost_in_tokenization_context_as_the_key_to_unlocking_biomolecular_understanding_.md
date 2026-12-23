@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 9e2ab4843120987e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/lost_in_tokenization_context_as_the_key_to_unlocking_biomolecular_understanding_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/lost_in_tokenization_context_as_the_key_to_unlocking_biomolecular_understanding_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lost in Tokenization: Context as the Key to Unlocking Biomolecular Understanding in Scientific LLMs
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 9e2ab4843120987e
 **Code**: To be confirmed  
 **Area**: Computational Biology / Scientific LLMs  
 **Keywords**: Scientific LLM, Biomolecular Understanding, Tokenization, Context-driven, Protein Function Prediction, Bioinformatics Tools  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/lost_in_tokenization_context_as_the_key_to_unlocking_biomolecular_understanding_/](https://en.papernotes.org/ICLR2026/computational_biology/lost_in_tokenization_context_as_the_key_to_unlocking_biomolecular_understanding_/)  
 
 ## TL;DR
 This paper systematically validates a counter-intuitive conclusion: instead of forcing Scientific LLMs (Sci-LLMs) to directly "read" raw biomolecular sequences, it is more effective to use mature bioinformatics tools like BLAST, Pfam, or GO to preprocess sequences into high-level, human-readable text contexts. Providing "Context-only" significantly outperforms "Sequence-only" in protein QA tasks, and **feeding both raw sequences and context together actually degrades performance**, suggesting that the true value of existing Sci-LLMs lies in being "knowledge reasoning engines" rather than "sequence decoders."

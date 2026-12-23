@@ -13,6 +13,10 @@ date: 2026-12-19
 content_hash: 99d0916cd4452eef
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_reasoning/train_for_many_update_with_one_improving_multi-sample_reasoning_via_fenchel-breg/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_reasoning/train_for_many_update_with_one_improving_multi-sample_reasoning_via_fenchel-breg/) for clean math rendering, diagrams, and cross-venue search.
+
 # Train for Many, Update with One: Improving Multi-Sample Reasoning via Fenchel-Bregman Posterior Learning
 
 **Conference**: ICLR 2027  
@@ -21,6 +25,7 @@ lang: en
 **Code**: [https://github.com/team-approx-bayes/Fenchel-Bregman](https://github.com/team-approx-bayes/Fenchel-Bregman)  
 **Area**: Reasoning  
 **Keywords**: Multi-Sample Reasoning, Variational Posterior Learning, Fenchel Duality, Bregman Tracking, IVON  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_reasoning/train_for_many_update_with_one_improving_multi-sample_reasoning_via_fenchel-breg/](https://en.papernotes.org/ICLR2027/llm_reasoning/train_for_many_update_with_one_improving_multi-sample_reasoning_via_fenchel-breg/)  
 
 ## TL;DR
 This paper formulates finite-$K$ posterior learning to directly optimize multi-sample candidate coverage (Pass@$K$) and introduces an exact Fenchel reformulation paired with closed-form Bregman weight tracking (instantiated as FBI) that requires only one posterior draw per update, improving coverage across recursive and autoregressive reasoning tasks while using just 12.3% of the Direct-10 Monte Carlo baseline's training time per update.

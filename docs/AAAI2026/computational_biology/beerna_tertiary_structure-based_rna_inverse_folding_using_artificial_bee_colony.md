@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4189c55f91b254fb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/computational_biology/beerna_tertiary_structure-based_rna_inverse_folding_using_artificial_bee_colony/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/computational_biology/beerna_tertiary_structure-based_rna_inverse_folding_using_artificial_bee_colony/) for clean math rendering, diagrams, and cross-venue search.
+
 # BeeRNA: Tertiary Structure-Based RNA Inverse Folding Using Artificial Bee Colony
 
 **Conference**: AAAI2026
 **arXiv**: [2511.21781](https://arxiv.org/abs/2511.21781)  
 **Code**: To be released  
 **Area**: Optimization
-**Keywords**: RNA inverse folding, Artificial Bee Colony, tertiary structure, bio-inspired optimization, RhoFold
+**Keywords**: RNA inverse folding, Artificial Bee Colony, tertiary structure, bio-inspired optimization, RhoFold  
+**Web**: [https://en.papernotes.org/AAAI2026/computational_biology/beerna_tertiary_structure-based_rna_inverse_folding_using_artificial_bee_colony/](https://en.papernotes.org/AAAI2026/computational_biology/beerna_tertiary_structure-based_rna_inverse_folding_using_artificial_bee_colony/)  
 
 ## TL;DR
 

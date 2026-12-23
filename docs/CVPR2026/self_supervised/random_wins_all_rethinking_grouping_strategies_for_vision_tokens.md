@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 006ce9a207804f6b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/random_wins_all_rethinking_grouping_strategies_for_vision_tokens/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/random_wins_all_rethinking_grouping_strategies_for_vision_tokens/) for clean math rendering, diagrams, and cross-venue search.
+
 # Random Wins All: Rethinking Grouping Strategies for Vision Tokens
 
 **Conference**: CVPR 2026  
@@ -22,7 +25,8 @@ content_hash: 006ce9a207804f6b
 **Authors**: Qihang Fan, Yuang Ai, Huaibo Huang, Ran He (CASIA)  
 **Code**: [GitHub](https://github.com/qhfan/random)  
 **Area**: Self-Supervised Learning  
-**Keywords**: Vision Transformer, Token Grouping, Random Grouping, Attention Mechanism, Efficiency Optimization
+**Keywords**: Vision Transformer, Token Grouping, Random Grouping, Attention Mechanism, Efficiency Optimization  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/random_wins_all_rethinking_grouping_strategies_for_vision_tokens/](https://en.papernotes.org/CVPR2026/self_supervised/random_wins_all_rethinking_grouping_strategies_for_vision_tokens/)  
 
 ## TL;DR
 

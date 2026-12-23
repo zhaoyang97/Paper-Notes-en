@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0c6d7af867657e19
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/theoretical_guarantees_for_causal_discovery_on_large_random_graphs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/theoretical_guarantees_for_causal_discovery_on_large_random_graphs/) for clean math rendering, diagrams, and cross-venue search.
+
 # Theoretical Guarantees for Causal Discovery on Large Random Graphs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=V7pT2ZRoTB](https://openreview.net/forum?id=V7pT2ZRoTB)  
 **Code**: Included in supplementary materials (DiffIntersort, no independent public repo link)  
 **Area**: Causal Inference / Causal Discovery Theory  
-**Keywords**: Causal Discovery, False Negative Rate (FNR), Deviation Concentration Inequalities, Random Graph Models, Intervention Experimental Design
+**Keywords**: Causal Discovery, False Negative Rate (FNR), Deviation Concentration Inequalities, Random Graph Models, Intervention Experimental Design  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/theoretical_guarantees_for_causal_discovery_on_large_random_graphs/](https://en.papernotes.org/ICLR2026/causal_inference/theoretical_guarantees_for_causal_discovery_on_large_random_graphs/)  
 
 ## TL;DR
 This paper introduces the first **finite-dimensional deviation concentration bounds** (rather than asymptotic consistency or worst-case bounds) for causal orientation using random single-variable interventions. On sparse Erdős–Rényi and generalized Barabási–Albert random graphs, the False Negative Rate (FNR) of orientation errors concentrates increasingly—or even vanishes—as the dimension $d$ increases, proving that high dimensionality and heavy-tailed degree heterogeneity, often viewed as obstacles, inherently regularize causal discovery.

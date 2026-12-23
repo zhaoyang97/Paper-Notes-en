@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 016f667bd30d5ada
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/adaptive_video_distillation_mitigating_oversaturation_and_temporal_collapse_in_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/adaptive_video_distillation_mitigating_oversaturation_and_temporal_collapse_in_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Video Distillation: Mitigating Oversaturation and Temporal Collapse in Few-Step Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/You_Adaptive_Video_Distillation_Mitigating_Oversaturation_and_Temporal_Collapse_in_Few-Step_CVPR_2026_paper.html)  
 **Code**: https://github.com/yuyangyou/Adaptive-Video-Distillation  
 **Area**: Model Compression / Video Diffusion Distillation  
-**Keywords**: Video Diffusion, Distribution Matching Distillation, Oversaturation, Temporal Collapse, Few-step Generation
+**Keywords**: Video Diffusion, Distribution Matching Distillation, Oversaturation, Temporal Collapse, Few-step Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/adaptive_video_distillation_mitigating_oversaturation_and_temporal_collapse_in_f/](https://en.papernotes.org/CVPR2026/model_compression/adaptive_video_distillation_mitigating_oversaturation_and_temporal_collapse_in_f/)  
 
 ## TL;DR
 Addressing the common issues of "color oversaturation + motion collapse" in DMD (Distribution Matching Distillation) for video diffusion models, this paper proposes an adaptive regression loss (using an EMA cache to dynamically down-weight unreliable real samples with high variance) and a temporal regularization loss (directly penalizing low inter-frame variance). Combined with an inference acceleration strategy that reduces the frame rate at high-noise steps and interpolates them back at low-noise steps, the method achieves 4-step generation on Wan2.1-1.3B/14B. The VBench/VBench2 scores surpass all distillation baselines, and user preference even exceeds that of the 50-step teacher model.

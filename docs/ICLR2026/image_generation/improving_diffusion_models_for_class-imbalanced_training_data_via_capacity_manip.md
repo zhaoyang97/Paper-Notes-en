@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 413e1c9d6d743758
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/improving_diffusion_models_for_class-imbalanced_training_data_via_capacity_manip/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/improving_diffusion_models_for_class-imbalanced_training_data_via_capacity_manip/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Diffusion Models for Class-imbalanced Training Data via Capacity Manipulation
 
 **Conference**: ICLR 2026  
 **Code**: [https://github.com/Feng-Hong/ImbDiff-CM](https://github.com/Feng-Hong/ImbDiff-CM)  
 **Area**: Image Generation / Diffusion Models / Long-tail Imbalanced Learning  
 **Keywords**: Diffusion Models, Class Imbalance, Model Capacity Allocation, Low-rank Decomposition, Minority Classes  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/improving_diffusion_models_for_class-imbalanced_training_data_via_capacity_manip/](https://en.papernotes.org/ICLR2026/image_generation/improving_diffusion_models_for_class-imbalanced_training_data_via_capacity_manip/)  
 
 ## TL;DR
 This paper identifies that the root cause of minority class collapse in diffusion models trained on long-tail data is "model capacity being monopolized by majority classes." It proposes Capacity Manipulation (CM): using LoRA-like low-rank decomposition to explicitly split parameters into "general/majority" and "minority expert" components, then employing consistency and diversity losses to force minority class knowledge into the reserved capacity. It incurs no additional inference overhead and is orthogonal to existing methods.

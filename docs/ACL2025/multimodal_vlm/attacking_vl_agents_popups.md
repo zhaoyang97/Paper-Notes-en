@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 715c9f2f1160b4d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/attacking_vl_agents_popups/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/attacking_vl_agents_popups/) for clean math rendering, diagrams, and cross-venue search.
+
 # Attacking Vision-Language Computer Agents via Pop-ups
 
 **Conference**: ACL 2025  
 **arXiv**: [2411.02391](https://arxiv.org/abs/2411.02391)  
 **Code**: [https://github.com/SALT-NLP/PopupAttack](https://github.com/SALT-NLP/PopupAttack)  
 **Area**: Multimodal VLM  
-**Keywords**: adversarial attack, VLM agent, pop-up attack, computer use safety, agent robustness
+**Keywords**: adversarial attack, VLM agent, pop-up attack, computer use safety, agent robustness  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/attacking_vl_agents_popups/](https://en.papernotes.org/ACL2025/multimodal_vlm/attacking_vl_agents_popups/)  
 
 ## TL;DR
 This work systematically designs a set of adversarial pop-up attack methods to attack vision-language model-based computer agents. The proposed methods achieve an average attack success rate of $86\%$ on OSWorld and VisualWebArena, decreasing the task success rate by $47\%$ while showing that basic defense mechanisms are almost ineffective.

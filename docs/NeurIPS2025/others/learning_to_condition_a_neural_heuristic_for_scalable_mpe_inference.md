@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ff638e71117baba5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/learning_to_condition_a_neural_heuristic_for_scalable_mpe_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/learning_to_condition_a_neural_heuristic_for_scalable_mpe_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Condition: A Neural Heuristic for Scalable MPE Inference
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.25217](https://arxiv.org/abs/2509.25217)  
 **Code**: None  
 **Area**: Other
-**Keywords**: MPE inference, probabilistic graphical models, neural heuristic, conditioning, branch-and-bound
+**Keywords**: MPE inference, probabilistic graphical models, neural heuristic, conditioning, branch-and-bound  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/learning_to_condition_a_neural_heuristic_for_scalable_mpe_inference/](https://en.papernotes.org/NeurIPS2025/others/learning_to_condition_a_neural_heuristic_for_scalable_mpe_inference/)  
 
 ## TL;DR
 

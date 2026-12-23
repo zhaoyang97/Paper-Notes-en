@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 35d35f6cd0a6977c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/cruxeval-x_a_benchmark_for_multilingual_code_reasoning_understanding_and_executi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/cruxeval-x_a_benchmark_for_multilingual_code_reasoning_understanding_and_executi/) for clean math rendering, diagrams, and cross-venue search.
+
 # CruxEval-X: A Benchmark for Multilingual Code Reasoning, Understanding and Execution
 
 **Conference**: ACL 2025  
 **arXiv**: [2408.13001](https://arxiv.org/abs/2408.13001)  
 **Code**: Yes (dataset publicly available)  
 **Area**: Code Intelligence / Multilingual Evaluation  
-**Keywords**: Code Reasoning, Multilingual Benchmark, Input Reasoning, Output Reasoning, Cross-Lingual Generalization
+**Keywords**: Code Reasoning, Multilingual Benchmark, Input Reasoning, Output Reasoning, Cross-Lingual Generalization  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/cruxeval-x_a_benchmark_for_multilingual_code_reasoning_understanding_and_executi/](https://en.papernotes.org/ACL2025/multilingual_mt/cruxeval-x_a_benchmark_for_multilingual_code_reasoning_understanding_and_executi/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-11-08
 content_hash: a19ac3773c42fd27
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/multilingual_mt/parallel_tokenizers_rethinking_vocabulary_design_in_cross_lingual_transfer_of_lo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/multilingual_mt/parallel_tokenizers_rethinking_vocabulary_design_in_cross_lingual_transfer_of_lo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Parallel Tokenizers: Rethinking Vocabulary Design in Cross-Lingual Transfer of Low-Resource Languages
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.117/)  
 **Code**: [https://github.com/](https://github.com/)  
 **Area**: Multilingual & Translation  
-**Keywords**: Parallel Tokenizers, Low-Resource Languages, Vocabulary Alignment, Cross-Lingual Transfer, Fertility Balance
+**Keywords**: Parallel Tokenizers, Low-Resource Languages, Vocabulary Alignment, Cross-Lingual Transfer, Fertility Balance  
+**Web**: [https://en.papernotes.org/EMNLP2026/multilingual_mt/parallel_tokenizers_rethinking_vocabulary_design_in_cross_lingual_transfer_of_lo/](https://en.papernotes.org/EMNLP2026/multilingual_mt/parallel_tokenizers_rethinking_vocabulary_design_in_cross_lingual_transfer_of_lo/)  
 
 ## TL;DR
 Addressing semantic index fragmentation and severe fertility imbalances in conventional multilingual tokenizers, this paper introduces Parallel Tokenizers, which build monolingual tokenizers aligned at the word level via machine translation and broadcast language identity embeddings to achieve superior cross-lingual transfer across 13 low-resource languages.

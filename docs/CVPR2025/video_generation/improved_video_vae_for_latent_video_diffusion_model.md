@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 055c28badb327849
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/improved_video_vae_for_latent_video_diffusion_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/improved_video_vae_for_latent_video_diffusion_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improved Video VAE for Latent Video Diffusion Model
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.06449](https://arxiv.org/abs/2411.06449)  
 **Code**: [https://wpy1999.github.io/IV-VAE](https://wpy1999.github.io/IV-VAE)  
 **Area**: Diffusion Model  
-**Keywords**: Video VAE, Temporal Compression, Causal Convolution, Keyframe, Latent Space Diffusion
+**Keywords**: Video VAE, Temporal Compression, Causal Convolution, Keyframe, Latent Space Diffusion  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/improved_video_vae_for_latent_video_diffusion_model/](https://en.papernotes.org/CVPR2025/video_generation/improved_video_vae_for_latent_video_diffusion_model/)  
 
 ## TL;DR
 

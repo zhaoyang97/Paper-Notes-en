@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: cc08b2e6cf3460aa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/hallucination/ground_what_you_see_hallucination-resistant_mllms_via_caption_feedback_diversity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/hallucination/ground_what_you_see_hallucination-resistant_mllms_via_caption_feedback_diversity/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ground What You See: Hallucination-Resistant MLLMs via Caption Feedback, Diversity-Aware Sampling, and Conflict Regularization
 
 **Conference**: AAAI2026
 **arXiv**: [2601.06224](https://arxiv.org/abs/2601.06224)  
 **Code**: [ZJU-OmniAI/OMNEX-VL](https://github.com/ZJU-OmniAI/OMNEX-VL)  
 **Area**: Hallucination Detection
-**Keywords**: MLLM hallucination, reinforcement-learning, GRPO, caption reward, NTK similarity, InfoNCE
+**Keywords**: MLLM hallucination, reinforcement-learning, GRPO, caption reward, NTK similarity, InfoNCE  
+**Web**: [https://en.papernotes.org/AAAI2026/hallucination/ground_what_you_see_hallucination-resistant_mllms_via_caption_feedback_diversity/](https://en.papernotes.org/AAAI2026/hallucination/ground_what_you_see_hallucination-resistant_mllms_via_caption_feedback_diversity/)  
 
 ## TL;DR
 

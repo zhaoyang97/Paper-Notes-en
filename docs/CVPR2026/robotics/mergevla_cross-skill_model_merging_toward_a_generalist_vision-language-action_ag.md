@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aa59874eab6f016a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/mergevla_cross-skill_model_merging_toward_a_generalist_vision-language-action_ag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/mergevla_cross-skill_model_merging_toward_a_generalist_vision-language-action_ag/) for clean math rendering, diagrams, and cross-venue search.
+
 # MergeVLA: Cross-Skill Model Merging Toward a Generalist Vision-Language-Action Agent
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.18810](https://arxiv.org/abs/2511.18810)  
 **Code**: None  
 **Area**: Robotics/Embodied AI  
-**Keywords**: VLA Model Merging, Multi-skill Robot, Sparse LoRA Mask, Action Expert Redesign, Test-time Task Routing
+**Keywords**: VLA Model Merging, Multi-skill Robot, Sparse LoRA Mask, Action Expert Redesign, Test-time Task Routing  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/mergevla_cross-skill_model_merging_toward_a_generalist_vision-language-action_ag/](https://en.papernotes.org/CVPR2026/robotics/mergevla_cross-skill_model_merging_toward_a_generalist_vision-language-action_ag/)  
 
 ## TL;DR
 

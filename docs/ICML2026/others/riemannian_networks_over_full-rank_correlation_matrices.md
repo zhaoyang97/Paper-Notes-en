@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 64ff12f15ca48ce7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/riemannian_networks_over_full-rank_correlation_matrices/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/riemannian_networks_over_full-rank_correlation_matrices/) for clean math rendering, diagrams, and cross-venue search.
+
 # Riemannian Networks over Full-Rank Correlation Matrices
 
 **Conference**: ICML 2026  
@@ -21,6 +24,7 @@ content_hash: 64ff12f15ca48ce7
 **Code**: TBD  
 **Area**: Geometric Deep Learning / Manifold Neural Networks  
 **Keywords**: Correlation Matrix Manifold, Riemannian Networks, Log-Euclidean Metric, Cholesky Decomposition, Poincaré Ball  
+**Web**: [https://en.papernotes.org/ICML2026/others/riemannian_networks_over_full-rank_correlation_matrices/](https://en.papernotes.org/ICML2026/others/riemannian_networks_over_full-rank_correlation_matrices/)  
 
 ## TL;DR
 This paper systematically generalizes three fundamental layers—MLR, FC, and Conv—to five Riemannian geometries (ECM, LECM, OLM, LSM, PHCM) on the full-rank correlation matrix manifold $\mathrm{Cor}^+(n)$. It derives exact backpropagation for OLM and LSM. The constructed CorNet consistently outperforms SPDNet and Grassmann networks of similar size on Radar, HDM05, FPHA, and NTU120 datasets.

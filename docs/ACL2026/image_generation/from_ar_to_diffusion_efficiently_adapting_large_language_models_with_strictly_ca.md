@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 148ffdd21e6089ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/image_generation/from_ar_to_diffusion_efficiently_adapting_large_language_models_with_strictly_ca/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/image_generation/from_ar_to_diffusion_efficiently_adapting_large_language_models_with_strictly_ca/) for clean math rendering, diagrams, and cross-venue search.
+
 # From AR to Diffusion: Efficiently Adapting Large Language Models with Strictly Causal and Elastic Horizons
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: 148ffdd21e6089ff
 **Code**: https://huggingface.co/MYTH-Lab/FLUID  
 **Area**: LLM Generation / Diffusion Language Models / Inference Acceleration  
 **Keywords**: Diffusion Language Models, Autoregressive Adaptation, Causal Attention, Dynamic Step Size, Parallel Generation  
+**Web**: [https://en.papernotes.org/ACL2026/image_generation/from_ar_to_diffusion_efficiently_adapting_large_language_models_with_strictly_ca/](https://en.papernotes.org/ACL2026/image_generation/from_ar_to_diffusion_efficiently_adapting_large_language_models_with_strictly_ca/)  
 
 ## TL;DR
 This paper proposes FLUID, which efficiently adapts pre-trained autoregressive (AR) LLMs into diffusion-based parallel generation models using strictly causal attention and entropy-aware Elastic Horizons. With only 2.7B adaptation tokens, it achieves reasoning and code generation performance close to strong AR models and superior to existing diffusion baselines.

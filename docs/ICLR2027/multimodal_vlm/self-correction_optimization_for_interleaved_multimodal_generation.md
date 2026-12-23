@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: baecf11240d8b641
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/multimodal_vlm/self-correction_optimization_for_interleaved_multimodal_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/multimodal_vlm/self-correction_optimization_for_interleaved_multimodal_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-correction Optimization for Interleaved Multimodal Generation
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.10400](https://arxiv.org/abs/2610.10400)  
 **OpenReview**: [https://openreview.net/forum?id=MiA5ItRJ3E](https://openreview.net/forum?id=MiA5ItRJ3E)  
 **Area**: Multimodal VLM  
-**Keywords**: interleaved multimodal generation, classifier-free guidance, test-time optimization, self-correction constraints, temporal coherence
+**Keywords**: interleaved multimodal generation, classifier-free guidance, test-time optimization, self-correction constraints, temporal coherence  
+**Web**: [https://en.papernotes.org/ICLR2027/multimodal_vlm/self-correction_optimization_for_interleaved_multimodal_generation/](https://en.papernotes.org/ICLR2027/multimodal_vlm/self-correction_optimization_for_interleaved_multimodal_generation/)  
 
 ## TL;DR
 This paper introduces Self-Correction Optimization (SCO), a training-free test-time method that minimally projects classifier-free guidance updates onto complementary new-event and state-preserving constraints, substantially improving event realization, visual-subject consistency, and physical plausibility in interleaved image-text and video generation.

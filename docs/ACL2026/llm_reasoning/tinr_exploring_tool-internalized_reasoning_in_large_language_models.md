@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: eb170f2b49b44722
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/tinr_exploring_tool-internalized_reasoning_in_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/tinr_exploring_tool-internalized_reasoning_in_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # TInR: Exploring Tool-Internalized Reasoning in Large Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.10788](https://arxiv.org/abs/2604.10788)  
 **Code**: https://github.com/travis-xu/TInR  
 **Area**: LLM Reasoning / Tool Use  
-**Keywords**: Tool Internalization, Reasoning, LLM, Reinforcement Learning, Tool Calling
+**Keywords**: Tool Internalization, Reasoning, LLM, Reinforcement Learning, Tool Calling  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/tinr_exploring_tool-internalized_reasoning_in_large_language_models/](https://en.papernotes.org/ACL2026/llm_reasoning/tinr_exploring_tool-internalized_reasoning_in_large_language_models/)  
 
 ## TL;DR
 This paper proposes the TInR-U framework, which achieves efficient and reliable tool-assisted reasoning by internalizing tool knowledge into LLM parameters (rather than relying on external documentation), outperforming existing methods in both in-domain and out-of-domain tests.

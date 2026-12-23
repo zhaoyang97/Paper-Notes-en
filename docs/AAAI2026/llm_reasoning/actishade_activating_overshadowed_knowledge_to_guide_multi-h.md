@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dc611e12ce306d81
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_reasoning/actishade_activating_overshadowed_knowledge_to_guide_multi-h/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_reasoning/actishade_activating_overshadowed_knowledge_to_guide_multi-h/) for clean math rendering, diagrams, and cross-venue search.
+
 # ActiShade: Activating Overshadowed Knowledge to Guide Multi-Hop Reasoning in Large Language Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.07260](https://arxiv.org/abs/2601.07260)  
 **Code**: Not available  
 **Area**: AIGC Detection
-**Keywords**: Knowledge Overshadowing, Multi-Hop Reasoning, Retrieval-Augmented Generation, Gaussian Perturbation Detection, Contrastive Learning Retriever
+**Keywords**: Knowledge Overshadowing, Multi-Hop Reasoning, Retrieval-Augmented Generation, Gaussian Perturbation Detection, Contrastive Learning Retriever  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_reasoning/actishade_activating_overshadowed_knowledge_to_guide_multi-h/](https://en.papernotes.org/AAAI2026/llm_reasoning/actishade_activating_overshadowed_knowledge_to_guide_multi-h/)  
 
 ## TL;DR
 This paper proposes ActiShade, a framework that detects "overshadowed" key phrases in LLM multi-hop reasoning via Gaussian noise perturbation, retrieves supplementary documents using a customized contrastive learning retriever, and iteratively reformulates queries to mitigate error accumulation caused by knowledge overshadowing. ActiShade significantly outperforms DRAGIN and other state-of-the-art methods on HotpotQA, 2WikiMQA, and MuSiQue.

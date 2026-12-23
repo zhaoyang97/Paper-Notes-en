@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3c1c6f7cb7847bb9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/cheem_continual_learning_by_reuse_new_adapt_and_skip_--_a_hierarchical_explorati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/cheem_continual_learning_by_reuse_new_adapt_and_skip_--_a_hierarchical_explorati/) for clean math rendering, diagrams, and cross-venue search.
+
 # CHEEM: Continual Learning by Reuse, New, Adapt and Skip -- A Hierarchical Exploration-Exploitation Approach
 
 **Conference**: CVPR 2026  
 **arXiv**: [2303.08250](https://arxiv.org/abs/2303.08250)  
 **Code**: [GitHub](https://github.com/savadikarc/cheem)  
 **Area**: Self-Supervised Learning  
-**Keywords**: Continual Learning, Exemplar-free Class Incremental Learning, Neural Architecture Search, Inter-layer Operations, Vision Transformer
+**Keywords**: Continual Learning, Exemplar-free Class Incremental Learning, Neural Architecture Search, Inter-layer Operations, Vision Transformer  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/cheem_continual_learning_by_reuse_new_adapt_and_skip_--_a_hierarchical_explorati/](https://en.papernotes.org/CVPR2026/self_supervised/cheem_continual_learning_by_reuse_new_adapt_and_skip_--_a_hierarchical_explorati/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 29cb9d4dc890e730
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/panda_--_patch_and_distribution-aware_augmentation_for_long-tailed_exemplar-free/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/panda_--_patch_and_distribution-aware_augmentation_for_long-tailed_exemplar-free/) for clean math rendering, diagrams, and cross-venue search.
+
 # PANDA: Patch and Distribution-Aware Augmentation for Long-Tailed Exemplar-Free Continual Learning
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.09791](https://arxiv.org/abs/2511.09791)  
 **Code**: [GitLab](https://gitlab.com/viper-purdue/panda)  
 **Area**: Continual Learning / Long-Tailed Distribution / Data Augmentation
-**Keywords**: Exemplar-Free Continual Learning, Long-Tailed Distribution, CLIP-guided Augmentation, Dual-Level Imbalance, Distribution Smoothening
+**Keywords**: Exemplar-Free Continual Learning, Long-Tailed Distribution, CLIP-guided Augmentation, Dual-Level Imbalance, Distribution Smoothening  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/panda_--_patch_and_distribution-aware_augmentation_for_long-tailed_exemplar-free/](https://en.papernotes.org/AAAI2026/llm_safety/panda_--_patch_and_distribution-aware_augmentation_for_long-tailed_exemplar-free/)  
 
 ## TL;DR
 

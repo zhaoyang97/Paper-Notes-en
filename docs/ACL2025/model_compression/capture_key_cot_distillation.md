@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ff25aee618d5e146
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/capture_key_cot_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/capture_key_cot_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Capture the Key in Reasoning to Enhance CoT Distillation Generalization
 
 **Conference**: ACL 2025 (Long Paper)  
@@ -22,6 +25,7 @@ content_hash: ff25aee618d5e146
 **Code**: None (The paper states it will be open-sourced in the future)  
 **Area**: LLM / NLP — Knowledge Distillation, Chain-of-Thought Reasoning  
 **Keywords**: CoT Distillation, Key Reasoning Steps, Minimum Edit Distance, Dual CoTs, Smaller Language Model Reasoning Enhancement  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/capture_key_cot_distillation/](https://en.papernotes.org/ACL2025/model_compression/capture_key_cot_distillation/)  
 
 ## TL;DR
 

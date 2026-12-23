@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: aeff22182e75cd14
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/a_combination_of_noise_and_bilateral_filters_achieve_supralinear_and_scalable_ad/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/a_combination_of_noise_and_bilateral_filters_achieve_supralinear_and_scalable_ad/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Combination of Noise and Bilateral Filters Achieve Supralinear and Scalable Adversarial Robustness in CNNs
 
 **Conference**: CVPR 2026  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Adversarial Robustness, Gaussian Noise, Bilateral Filter, Geometric Theory, Supralinear Gain
+**Keywords**: Adversarial Robustness, Gaussian Noise, Bilateral Filter, Geometric Theory, Supralinear Gain  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/a_combination_of_noise_and_bilateral_filters_achieve_supralinear_and_scalable_ad/](https://en.papernotes.org/CVPR2026/llm_safety/a_combination_of_noise_and_bilateral_filters_achieve_supralinear_and_scalable_ad/)  
 
 ## TL;DR
 This paper theoretically demonstrates from the perspective of decision boundary geometry that "Gaussian noise" and "image filtering" defend against adversarial attacks through two **complementary** mechanisms. Consequently, their combination yields **supralinear** robustness gains. Based on this, a minimalist preprocessor (pixel-level Gaussian noise + iterative bilateral filtering, applied during both training and inference) is proposed, which approaches or even exceeds SOTA defenses on RobustBench using only ~35% of the training FLOPs and half the parameters.

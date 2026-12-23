@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 6ceba7ebeddba2d8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/towards_reliable_benchmarking_a_contamination_free_controllable_evaluation_frame/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/towards_reliable_benchmarking_a_contamination_free_controllable_evaluation_frame/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Reliable Benchmarking: A Contamination Free, Controllable Evaluation Framework for Multi-step LLM Function Calling
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.26553](https://arxiv.org/abs/2509.26553)  
 **Area**: Video Understanding  
-**Keywords**: Tool-augmented LLM, Multi-step function calling, benchmark, data contamination, DAG traversal
+**Keywords**: Tool-augmented LLM, Multi-step function calling, benchmark, data contamination, DAG traversal  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/towards_reliable_benchmarking_a_contamination_free_controllable_evaluation_frame/](https://en.papernotes.org/ICLR2026/model_compression/towards_reliable_benchmarking_a_contamination_free_controllable_evaluation_frame/)  
 
 ## TL;DR
 

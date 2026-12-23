@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 955a55813e914184
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/lamp_learning_universal_adversarial_perturbations_for_multi-image_tasks_via_pre-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/lamp_learning_universal_adversarial_perturbations_for_multi-image_tasks_via_pre-/) for clean math rendering, diagrams, and cross-venue search.
+
 # LAMP: Learning Universal Adversarial Perturbations for Multi-Image Tasks via Pre-trained Models
 
 **Conference**: AAAI2026
 **arXiv**: [2601.21220](https://arxiv.org/abs/2601.21220)  
 **Code**: None  
 **Area**: AI Security
-**Keywords**: Universal Adversarial Perturbation, Multi-Image MLLM, Black-box Attack, Attention Manipulation, Transferable Attack
+**Keywords**: Universal Adversarial Perturbation, Multi-Image MLLM, Black-box Attack, Attention Manipulation, Transferable Attack  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/lamp_learning_universal_adversarial_perturbations_for_multi-image_tasks_via_pre-/](https://en.papernotes.org/AAAI2026/llm_safety/lamp_learning_universal_adversarial_perturbations_for_multi-image_tasks_via_pre-/)  
 
 ## TL;DR
 This paper proposes LAMP, a black-box Universal Adversarial Perturbation (UAP) learning method targeting multi-image MLLMs. By incorporating attention constraints and a contagious loss, LAMP enables cross-model and cross-task transferable attacks by perturbing only a small subset of input images.

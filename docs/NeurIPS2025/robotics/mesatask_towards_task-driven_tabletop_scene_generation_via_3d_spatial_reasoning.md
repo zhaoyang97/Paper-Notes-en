@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dc94ec37bca29dc1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/mesatask_towards_task-driven_tabletop_scene_generation_via_3d_spatial_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/mesatask_towards_task-driven_tabletop_scene_generation_via_3d_spatial_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # MesaTask: Towards Task-Driven Tabletop Scene Generation via 3D Spatial Reasoning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.22281](https://arxiv.org/abs/2509.22281)  
 **Code**: Available  
 **Area**: Robotics / 3D Scene Generation
-**Keywords**: Tabletop scene generation, spatial reasoning chain, LLM scene generation, DPO, robotic manipulation
+**Keywords**: Tabletop scene generation, spatial reasoning chain, LLM scene generation, DPO, robotic manipulation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/mesatask_towards_task-driven_tabletop_scene_generation_via_3d_spatial_reasoning/](https://en.papernotes.org/NeurIPS2025/robotics/mesatask_towards_task-driven_tabletop_scene_generation_via_3d_spatial_reasoning/)  
 
 ## TL;DR
 

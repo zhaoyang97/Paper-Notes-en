@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aaf7f7fd1f9708ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/efficient_parametric_svd_of_koopman_operator_for_stochastic_dynamical_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/efficient_parametric_svd_of_koopman_operator_for_stochastic_dynamical_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Parametric SVD of Koopman Operator for Stochastic Dynamical Systems
 
 **Conference**: NEURIPS2025  
 **arXiv**: [2507.07222](https://arxiv.org/abs/2507.07222)  
 **Code**: [MinchanJeong/NeuralKoopmanSVD](https://github.com/MinchanJeong/NeuralKoopmanSVD)  
 **Area**: Others  
-**Keywords**: Koopman operator, singular value decomposition, dynamical systems, low-rank approximation, deep learning
+**Keywords**: Koopman operator, singular value decomposition, dynamical systems, low-rank approximation, deep learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/efficient_parametric_svd_of_koopman_operator_for_stochastic_dynamical_systems/](https://en.papernotes.org/NeurIPS2025/model_compression/efficient_parametric_svd_of_koopman_operator_for_stochastic_dynamical_systems/)  
 
 ## TL;DR
 

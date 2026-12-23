@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d919247b614ecbd0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/scalecua_scaling_open-source_computer_use_agents_with_cross-platform_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/scalecua_scaling_open-source_computer_use_agents_with_cross-platform_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # ScaleCUA: Scaling Open-Source Computer Use Agents with Cross-Platform Data
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yBFUqdJFZn](https://openreview.net/forum?id=yBFUqdJFZn)  
 **Code**: https://github.com/OpenGVLab/ScaleCUA  
 **Area**: Agent / Multimodal VLM  
-**Keywords**: Computer Use Agent, GUI Agent, Cross-platform data, Unified action space, Data scaling
+**Keywords**: Computer Use Agent, GUI Agent, Cross-platform data, Unified action space, Data scaling  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/scalecua_scaling_open-source_computer_use_agents_with_cross-platform_data/](https://en.papernotes.org/ICLR2026/llm_agent/scalecua_scaling_open-source_computer_use_agents_with_cross-platform_data/)  
 
 ## TL;DR
 ScaleCUA utilizes a "dual-loop" data pipeline—combining automated agents and human experts—to collect and annotate a massive cross-platform GUI corpus (471K perception, 17.1M grounding, and 19K trajectories) spanning six operating systems. Based on this, it trains open-source computer use agents (CUAs) supporting three reasoning paradigms, achieving new SOTAs across multiple GUI benchmarks (WebArena-Lite-v2 +26.6, ScreenSpot-Pro +10.7).

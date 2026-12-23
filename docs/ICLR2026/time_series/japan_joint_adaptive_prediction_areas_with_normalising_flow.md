@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 0b228bb0f36529c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/japan_joint_adaptive_prediction_areas_with_normalising_flow/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/japan_joint_adaptive_prediction_areas_with_normalising_flow/) for clean math rendering, diagrams, and cross-venue search.
+
 # JAPAN: Joint Adaptive Prediction Areas with Normalising-Flows
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 0b228bb0f36529c9
 **Code**: To be confirmed  
 **Area**: Conformal Prediction / Uncertainty Quantification / Time Series Forecasting  
 **Keywords**: Conformal Prediction, Normalising Flows, Density Thresholding, Multivariate Regression, Time Series Forecasting, Prediction Areas  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/japan_joint_adaptive_prediction_areas_with_normalising_flow/](https://en.papernotes.org/ICLR2026/time_series/japan_joint_adaptive_prediction_areas_with_normalising_flow/)  
 
 ## TL;DR
 JAPAN uses Normalising Flows (NF) to estimate (conditional) density and employs log-density as the conformal score. By thresholding the density, it constructs prediction areas that are **geometry-independent, potentially disconnected, and context-adaptive**. While maintaining finite-sample coverage guarantees, it compresses the prediction area volume significantly more than various residual-based baselines.

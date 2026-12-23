@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: 27c44e7992e0b732
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/learn_where_to_click_from_yourself_on_policy_self_distillation_for_gui_grou/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/learn_where_to_click_from_yourself_on_policy_self_distillation_for_gui_grou/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learn where to Click from Yourself: On-Policy Self-Distillation for GUI Grounding
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.00642](https://arxiv.org/abs/2605.00642)  
 **Code**: [https://zhangyan-ucas.github.io/GUI-SD/](https://zhangyan-ucas.github.io/GUI-SD/)  
 **Area**: Multimodal VLM  
-**Keywords**: GUI grounding, on-policy self-distillation, reinforcement learning, privileged visual context, entropy-guided optimization
+**Keywords**: GUI grounding, on-policy self-distillation, reinforcement learning, privileged visual context, entropy-guided optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2026/multimodal_vlm/learn_where_to_click_from_yourself_on_policy_self_distillation_for_gui_grou/](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/learn_where_to_click_from_yourself_on_policy_self_distillation_for_gui_grou/)  
 
 ## TL;DR
 Addressing the expensive multiple rollouts and sparse reward bottlenecks of reinforcement learning in GUI grounding, GUI-SD introduces the first on-policy self-distillation framework tailored for GUI grounding, combining visual privileged guidance with entropy-guided token weighting to provide dense token-level supervision from a single rollout, achieving superior accuracy and ~4x faster training than GRPO baselines.

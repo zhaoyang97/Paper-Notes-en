@@ -10,6 +10,10 @@ tags:
 date: 2026-05-08
 content_hash: d5878fcefa370ca9
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/a_representer_theorem_for_hawkes_processes_via_penalized_least_squares_minimizat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/a_representer_theorem_for_hawkes_processes_via_penalized_least_squares_minimizat/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Representer Theorem for Hawkes Processes via Penalized Least Squares Minimization
 
 **Conference**: ICLR 2026  
@@ -17,6 +21,7 @@ content_hash: d5878fcefa370ca9
 **Code**: None  
 **Area**: Point Processes / Kernel Methods  
 **Keywords**: Hawkes Processes, Representer Theorem, RKHS, Fredholm Integral Equations, Non-parametric Estimation  
+**Web**: [https://en.papernotes.org/ICLR2026/others/a_representer_theorem_for_hawkes_processes_via_penalized_least_squares_minimizat/](https://en.papernotes.org/ICLR2026/others/a_representer_theorem_for_hawkes_processes_via_penalized_least_squares_minimizat/)  
 
 ## TL;DR
 A new representer theorem is established for estimating triggering kernels in linear multivariate Hawkes processes within an RKHS framework. It proves that the optimal estimator is represented as a linear combination of equivalent kernels at data points with dual coefficients analytically equal to 1, eliminating the need for dual optimization and enabling scalable non-parametric estimation.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7aa03057d2e215c7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/topomesh_high-fidelity_mesh_autoencoding_via_topological_unification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/topomesh_high-fidelity_mesh_autoencoding_via_topological_unification/) for clean math rendering, diagrams, and cross-venue search.
+
 # TopoMesh: High-Fidelity Mesh Autoencoding via Topological Unification
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.24278](https://arxiv.org/abs/2603.24278)  
 **Code**: [Project Page](https://logan0601.github.io/projects/topomesh/index.html)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D VAE, Mesh Autoencoding, Topological Unification, Dual Marching Cubes, Sharp Feature Preservation
+**Keywords**: 3D VAE, Mesh Autoencoding, Topological Unification, Dual Marching Cubes, Sharp Feature Preservation  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/topomesh_high-fidelity_mesh_autoencoding_via_topological_unification/](https://en.papernotes.org/CVPR2026/3d_generation/topomesh_high-fidelity_mesh_autoencoding_via_topological_unification/)  
 
 ## TL;DR
 

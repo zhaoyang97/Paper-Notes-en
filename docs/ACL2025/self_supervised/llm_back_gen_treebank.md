@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8d327857f93c1902
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/self_supervised/llm_back_gen_treebank/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/self_supervised/llm_back_gen_treebank/) for clean math rendering, diagrams, and cross-venue search.
+
 # Contrastive Learning on LLM Back Generation Treebank for Cross-domain Constituency Parsing
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 8d327857f93c1902
 **Code**: [GitHub](https://github.com/guopeiming/Back_Parsing_LLM)  
 **Area**: Constituency Parsing / Cross-domain Adaptation  
 **Keywords**: Constituency Parsing, Cross-domain, LLM Back Generation, Contrastive Learning, Treebank Generation  
+**Web**: [https://en.papernotes.org/ACL2025/self_supervised/llm_back_gen_treebank/](https://en.papernotes.org/ACL2025/self_supervised/llm_back_gen_treebank/)  
 
 ## TL;DR
 

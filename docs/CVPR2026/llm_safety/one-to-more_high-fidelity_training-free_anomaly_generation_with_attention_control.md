@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 652755759ff520eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/one-to-more_high-fidelity_training-free_anomaly_generation_with_attention_control/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/one-to-more_high-fidelity_training-free_anomaly_generation_with_attention_control/) for clean math rendering, diagrams, and cross-venue search.
+
 # One-to-More: High-Fidelity Training-Free Anomaly Generation with Attention Control
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.18093](https://arxiv.org/abs/2603.18093)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Anomaly Generation, Training-free/Fine-tuning-free, Self-Attention Grafting, Diffusion Models, Industrial Anomaly Detection
+**Keywords**: Anomaly Generation, Training-free/Fine-tuning-free, Self-Attention Grafting, Diffusion Models, Industrial Anomaly Detection  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/one-to-more_high-fidelity_training-free_anomaly_generation_with_attention_control/](https://en.papernotes.org/CVPR2026/llm_safety/one-to-more_high-fidelity_training-free_anomaly_generation_with_attention_control/)  
 
 ## TL;DR
 

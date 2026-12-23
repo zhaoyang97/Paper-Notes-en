@@ -14,6 +14,9 @@ date: 2026-12-19
 content_hash: 31f82078e2ff4b5c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/learning_theory/defensive_boosting_for_online_probabilistic_forecasting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/learning_theory/defensive_boosting_for_online_probabilistic_forecasting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Defensive Boosting for Online Probabilistic Forecasting
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ content_hash: 31f82078e2ff4b5c
 **OpenReview**: [https://openreview.net/forum?id=vBwRAh5nc2](https://openreview.net/forum?id=vBwRAh5nc2)  
 **Code**: [https://github.com/aaroth/defensive-boosting](https://github.com/aaroth/defensive-boosting)  
 **Area**: Learning Theory  
-**Keywords**: Online Boosting, Defensive Forecasting, Multiaccuracy, Probabilistic Forecasting, Strongly Adaptive Online Learning
+**Keywords**: Online Boosting, Defensive Forecasting, Multiaccuracy, Probabilistic Forecasting, Strongly Adaptive Online Learning  
+**Web**: [https://en.papernotes.org/ICLR2027/learning_theory/defensive_boosting_for_online_probabilistic_forecasting/](https://en.papernotes.org/ICLR2027/learning_theory/defensive_boosting_for_online_probabilistic_forecasting/)  
 
 ## TL;DR
 This paper introduces the Defensive Booster, a single-learner defensive forecasting algorithm that operationalizes the dual view of boosting to simultaneously achieve online gradient boosting's span Brier-loss guarantee and online weak-to-strong boosting's optimal classification rate, running 20–66× faster per round than 100-learner ensembles.

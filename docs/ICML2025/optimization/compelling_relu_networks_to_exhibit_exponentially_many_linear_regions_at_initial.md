@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: e7ca26848e5b51f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/compelling_relu_networks_to_exhibit_exponentially_many_linear_regions_at_initial/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/compelling_relu_networks_to_exhibit_exponentially_many_linear_regions_at_initial/) for clean math rendering, diagrams, and cross-venue search.
+
 # Compelling ReLU Networks to Exhibit Exponentially Many Linear Regions at Initialization and During Training
 
 **Conference**: ICML2025  
 **arXiv**: [2311.18022](https://arxiv.org/abs/2311.18022)  
 **Code**: To be confirmed  
 **Area**: ReLU Network Theory  
-**Keywords**: ReLU networks, linear regions, network initialization, reparameterization, triangular wave function, exponential expressivity
+**Keywords**: ReLU networks, linear regions, network initialization, reparameterization, triangular wave function, exponential expressivity  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/compelling_relu_networks_to_exhibit_exponentially_many_linear_regions_at_initial/](https://en.papernotes.org/ICML2025/optimization/compelling_relu_networks_to_exhibit_exponentially_many_linear_regions_at_initial/)  
 
 ## TL;DR
 

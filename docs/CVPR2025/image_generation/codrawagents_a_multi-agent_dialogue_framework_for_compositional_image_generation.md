@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5d26c3d922d9637c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/codrawagents_a_multi-agent_dialogue_framework_for_compositional_image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/codrawagents_a_multi-agent_dialogue_framework_for_compositional_image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # coDrawAgents: A Multi-Agent Dialogue Framework for Compositional Image Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12829](https://arxiv.org/abs/2603.12829)  
 **Code**: To be confirmed  
 **Area**: Image Generation / Compositional Generation  
-**Keywords**: Multi-Agent, Compositional Generation, Layout Planning, Text-to-Image, Closed-Loop Reasoning
+**Keywords**: Multi-Agent, Compositional Generation, Layout Planning, Text-to-Image, Closed-Loop Reasoning  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/codrawagents_a_multi-agent_dialogue_framework_for_compositional_image_generation/](https://en.papernotes.org/CVPR2025/image_generation/codrawagents_a_multi-agent_dialogue_framework_for_compositional_image_generation/)  
 
 ## TL;DR
 

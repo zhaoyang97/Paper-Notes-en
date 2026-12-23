@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9ce1b668a6cb9820
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/task-stratified_knowledge_scaling_laws_for_post-training_quantized_large_languag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/task-stratified_knowledge_scaling_laws_for_post-training_quantized_large_languag/) for clean math rendering, diagrams, and cross-venue search.
+
 # Task-Stratified Knowledge Scaling Laws for Post-Training Quantized LLMs
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2508.18609](https://arxiv.org/abs/2508.18609)  
 **Code**: None  
 **Area**: Model Compression / Quantization  
-**Keywords**: Post-training quantization, Scaling laws, Knowledge stratification, Memory application reasoning, Fine-grained quantization factors
+**Keywords**: Post-training quantization, Scaling laws, Knowledge stratification, Memory application reasoning, Fine-grained quantization factors  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/task-stratified_knowledge_scaling_laws_for_post-training_quantized_large_languag/](https://en.papernotes.org/ACL2026/model_compression/task-stratified_knowledge_scaling_laws_for_post-training_quantized_large_languag/)  
 
 ## TL;DR
 

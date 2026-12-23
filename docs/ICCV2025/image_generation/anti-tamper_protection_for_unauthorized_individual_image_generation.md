@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 47f277266eaf57ee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/anti-tamper_protection_for_unauthorized_individual_image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/anti-tamper_protection_for_unauthorized_individual_image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Anti-Tamper Protection for Unauthorized Individual Image Generation
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.06325](https://arxiv.org/abs/2508.06325)  
 **Code**: [https://github.com/Seeyn/Anti-Tamper-Perturbation](https://github.com/Seeyn/Anti-Tamper-Perturbation)  
 **Area**: AI Security / Image Generation Protection
-**Keywords**: anti-tamper protection, personalized image generation, adversarial perturbation, frequency-domain watermarking, image copyright
+**Keywords**: anti-tamper protection, personalized image generation, adversarial perturbation, frequency-domain watermarking, image copyright  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/anti-tamper_protection_for_unauthorized_individual_image_generation/](https://en.papernotes.org/ICCV2025/image_generation/anti-tamper_protection_for_unauthorized_individual_image_generation/)  
 
 ## TL;DR
 This paper proposes Anti-Tamper Perturbation (ATP), which decouples protection perturbations (preventing forged generation) and authorization perturbations (detecting purified tampering) into separate frequency-domain regions. When an attacker attempts to purify the protective signal, the anti-tamper mechanism is triggered to deny service, achieving a 100% protection success rate against various purification attacks.

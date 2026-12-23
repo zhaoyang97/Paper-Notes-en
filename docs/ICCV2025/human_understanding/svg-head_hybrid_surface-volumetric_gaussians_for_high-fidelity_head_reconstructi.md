@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: db9326c93a12c921
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/svg-head_hybrid_surface-volumetric_gaussians_for_high-fidelity_head_reconstructi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/svg-head_hybrid_surface-volumetric_gaussians_for_high-fidelity_head_reconstructi/) for clean math rendering, diagrams, and cross-venue search.
+
 # SVG-Head: Hybrid Surface-Volumetric Gaussians for High-Fidelity Head Reconstruction and Real-Time Editing
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.09597](https://arxiv.org/abs/2508.09597)  
 **Code**: [Project Page](https://heyy-sun.github.io/SVG-Head/)  
 **Area**: Human Understanding  
-**Keywords**: head reconstruction, 3D Gaussian, texture editing, FLAME mesh, surface-volumetric hybrid
+**Keywords**: head reconstruction, 3D Gaussian, texture editing, FLAME mesh, surface-volumetric hybrid  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/svg-head_hybrid_surface-volumetric_gaussians_for_high-fidelity_head_reconstructi/](https://en.papernotes.org/ICCV2025/human_understanding/svg-head_hybrid_surface-volumetric_gaussians_for_high-fidelity_head_reconstructi/)  
 
 ## TL;DR
 

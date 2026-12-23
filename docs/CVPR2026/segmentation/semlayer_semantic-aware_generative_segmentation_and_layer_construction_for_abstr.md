@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8910ece219a8a20f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/semlayer_semantic-aware_generative_segmentation_and_layer_construction_for_abstr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/semlayer_semantic-aware_generative_segmentation_and_layer_construction_for_abstr/) for clean math rendering, diagrams, and cross-venue search.
+
 # SemLayer: Semantic-aware Generative Segmentation and Layer Construction for Abstract Icons
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.24039](https://arxiv.org/abs/2603.24039)  
 **Code**: [https://xxuhaiyang.github.io/SemLayer/](https://xxuhaiyang.github.io/SemLayer/)  
 **Area**: Segmentation / Vector Graphics  
-**Keywords**: Vector layer construction, Semantic segmentation coloring, Amodal completion, Icon editing, Diffusion models
+**Keywords**: Vector layer construction, Semantic segmentation coloring, Amodal completion, Icon editing, Diffusion models  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/semlayer_semantic-aware_generative_segmentation_and_layer_construction_for_abstr/](https://en.papernotes.org/CVPR2026/segmentation/semlayer_semantic-aware_generative_segmentation_and_layer_construction_for_abstr/)  
 
 ## TL;DR
 

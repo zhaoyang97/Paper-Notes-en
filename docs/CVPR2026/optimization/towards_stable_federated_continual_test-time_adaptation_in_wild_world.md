@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3998ef5247f300a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/optimization/towards_stable_federated_continual_test-time_adaptation_in_wild_world/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/optimization/towards_stable_federated_continual_test-time_adaptation_in_wild_world/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Stable Federated Continual Test-Time Adaptation in Wild World
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Towards_Stable_Federated_Continual_Test-Time_Adaptation_in_Wild_World_CVPR_2026_paper.html)  
 **Code**: https://github.com/LiwenWang919/BPFedCTTA  
 **Area**: Optimization  
-**Keywords**: Federated Continual Test-Time Adaptation, Bayesian Prior, MAP Estimation, Uncertainty Gating, Catastrophic Forgetting
+**Keywords**: Federated Continual Test-Time Adaptation, Bayesian Prior, MAP Estimation, Uncertainty Gating, Catastrophic Forgetting  
+**Web**: [https://en.papernotes.org/CVPR2026/optimization/towards_stable_federated_continual_test-time_adaptation_in_wild_world/](https://en.papernotes.org/CVPR2026/optimization/towards_stable_federated_continual_test-time_adaptation_in_wild_world/)  
 
 ## TL;DR
 This paper proposes **BPFedCTTA**, which unifies "Federated Continual Test-Time Adaptation (FedCTTA)" from a Bayesian perspective: treating the global model as a Gaussian prior, stabilizing the local adaptation of each unlabeled client through MAP estimation (BPA), and selectively fusing client updates via an uncertainty gate calculated from output entropy (UGSA). This approach achieves adaptation to new domains while preserving the global model and mitigating catastrophic forgetting in extreme heterogeneous scenarios where clients arrive sequentially with completely unrelated distributions.

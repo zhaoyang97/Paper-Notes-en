@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 02ace701e1c8fa63
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/controllable_and_expressive_one-shot_video_head_swapping/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/controllable_and_expressive_one-shot_video_head_swapping/) for clean math rendering, diagrams, and cross-venue search.
+
 # Controllable and Expressive One-Shot Video Head Swapping
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.16852](https://arxiv.org/abs/2506.16852)  
 **Code**: [https://humanaigc.github.io/SwapAnyHead/](https://humanaigc.github.io/SwapAnyHead/)  
 **Area**: Human Understanding / Face Generation
-**Keywords**: head swapping, diffusion model, expression transfer, identity preservation, video generation
+**Keywords**: head swapping, diffusion model, expression transfer, identity preservation, video generation  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/controllable_and_expressive_one-shot_video_head_swapping/](https://en.papernotes.org/ICCV2025/human_understanding/controllable_and_expressive_one-shot_video_head_swapping/)  
 
 ## TL;DR
 

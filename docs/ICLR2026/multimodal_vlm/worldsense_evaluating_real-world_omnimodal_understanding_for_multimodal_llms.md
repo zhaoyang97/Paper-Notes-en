@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1b83cb229041ff6e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/worldsense_evaluating_real-world_omnimodal_understanding_for_multimodal_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/worldsense_evaluating_real-world_omnimodal_understanding_for_multimodal_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # WorldSense: Evaluating Real-World Omnimodal Understanding for Multimodal LLMs
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 1b83cb229041ff6e
 **Paper**: [Project Page](https://jaaackhongggg.github.io/WorldSense)  
 **Code**: https://github.com/jaaackhongggg/WorldSense (Project Page)  
 **Area**: Multimodal VLM / Omnimodal Benchmarking  
-**Keywords**: Omnimodal understanding, audio-visual synergy, video QA benchmark, MLLM evaluation, real-world scenarios
+**Keywords**: Omnimodal understanding, audio-visual synergy, video QA benchmark, MLLM evaluation, real-world scenarios  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/worldsense_evaluating_real-world_omnimodal_understanding_for_multimodal_llms/](https://en.papernotes.org/ICLR2026/multimodal_vlm/worldsense_evaluating_real-world_omnimodal_understanding_for_multimodal_llms/)  
 
 ## TL;DR
 WorldSense is the first real-world omnimodal video understanding benchmark that **mandates audio-visual synergy**. It comprises 1,662 synchronized audio-visual segments and 3,172 multiple-choice questions, each designed such that "it cannot be answered correctly if either audio or video is removed." Results show that even the strongest Gemini 2.5 Pro achieves only 65.1% accuracy, while most open-source omnimodal models perform close to random guessing.

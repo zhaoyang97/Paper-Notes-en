@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9d558769a294c690
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/where_are_we_evaluating_llm_performance_on_african_languages/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/where_are_we_evaluating_llm_performance_on_african_languages/) for clean math rendering, diagrams, and cross-venue search.
+
 # Where Are We? Evaluating LLM Performance on African Languages
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.19582](https://arxiv.org/abs/2502.19582)  
 **Code**: [GitHub](https://github.com/UBC-NLP/sahara)  
 **Area**: LLM Evaluation  
-**Keywords**: African languages, multilingual evaluation, language policy, low-resource NLP, benchmarking
+**Keywords**: African languages, multilingual evaluation, language policy, low-resource NLP, benchmarking  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/where_are_we_evaluating_llm_performance_on_african_languages/](https://en.papernotes.org/ACL2025/llm_evaluation/where_are_we_evaluating_llm_performance_on_african_languages/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: fd8b95d9adecc68e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/saw_toward_a_surgical_action_world_model_via_controllable_and_scalable_video_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/saw_toward_a_surgical_action_world_model_via_controllable_and_scalable_video_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAW: Toward a Surgical Action World Model via Controllable and Scalable Video Generation
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.13024](https://arxiv.org/abs/2603.13024)  
 **Code**: To be confirmed  
 **Area**: Video Generation  
-**Keywords**: surgical video generation, world model, video diffusion, tool-tissue interaction, action recognition, surgical simulation
+**Keywords**: surgical video generation, world model, video diffusion, tool-tissue interaction, action recognition, surgical simulation  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/saw_toward_a_surgical_action_world_model_via_controllable_and_scalable_video_gen/](https://en.papernotes.org/CVPR2025/video_generation/saw_toward_a_surgical_action_world_model_via_controllable_and_scalable_video_gen/)  
 
 ## TL;DR
 

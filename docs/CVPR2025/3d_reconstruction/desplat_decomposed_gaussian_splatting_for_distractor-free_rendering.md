@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cd058c57c7413cce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/desplat_decomposed_gaussian_splatting_for_distractor-free_rendering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/desplat_decomposed_gaussian_splatting_for_distractor-free_rendering/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeSplat: Decomposed Gaussian Splatting for Distractor-Free Rendering
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.19756](https://arxiv.org/abs/2411.19756)  
 **Code**: [https://github.com/AaltoML/desplat/](https://github.com/AaltoML/desplat/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, distractor removal, scene decomposition, novel view synthesis, alpha compositing
+**Keywords**: 3D Gaussian Splatting, distractor removal, scene decomposition, novel view synthesis, alpha compositing  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/desplat_decomposed_gaussian_splatting_for_distractor-free_rendering/](https://en.papernotes.org/CVPR2025/3d_reconstruction/desplat_decomposed_gaussian_splatting_for_distractor-free_rendering/)  
 
 ## TL;DR
 

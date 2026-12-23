@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9047dcb0986c3183
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/efficient_motion-aware_video_mllm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/efficient_motion-aware_video_mllm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Motion-Aware Video MLLM
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.13016](https://arxiv.org/abs/2503.13016)  
 **Code**: None  
 **Area**: Video Understanding / Multimodal VLM  
-**Keywords**: Video Multimodal Large Language Model, Motion-Aware, Compressed Video, GOP Encoder, MotionBench
+**Keywords**: Video Multimodal Large Language Model, Motion-Aware, Compressed Video, GOP Encoder, MotionBench  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/efficient_motion-aware_video_mllm/](https://en.papernotes.org/CVPR2025/multimodal_vlm/efficient_motion-aware_video_mllm/)  
 
 ## TL;DR
 This paper proposes EMA (Efficient Motion-Aware video MLLM), which utilizes the GOP structure in compressed videos to fuse spatial and motion information. By leveraging a native slow-fast architecture, it reduces redundancy while enhancing motion representation. Additionally, it introduces MotionBench as a motion understanding benchmark, achieving SOTA on various video QA and motion understanding tasks.

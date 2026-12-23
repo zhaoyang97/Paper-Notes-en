@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ad511b1e48a35c67
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/eda_arbitrary_noise_diffusion_design_space/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/eda_arbitrary_noise_diffusion_design_space/) for clean math rendering, diagrams, and cross-venue search.
+
 # Elucidating the Design Space of Arbitrary-Noise-Based Diffusion Models
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: ad511b1e48a35c67
 **Code**: [https://github.com/PerceptionComputingLab/EDA](https://github.com/PerceptionComputingLab/EDA)  
 **Area**: Diffusion Models / Image Restoration  
 **Keywords**: Arbitrary Noise Diffusion, EDM Unified Framework, SDE Design Space, Medical Image Denoising, Shadow Removal  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/eda_arbitrary_noise_diffusion_design_space/](https://en.papernotes.org/CVPR2026/image_generation/eda_arbitrary_noise_diffusion_design_space/)  
 
 ## TL;DR
 The EDA framework is proposed to extend the design space of EDM from pure Gaussian noise to arbitrary noise patterns. Flexible noise diffusion is achieved through SDEs driven by multivariate Gaussian distributions and multiple independent Wiener processes, proving that increased noise complexity introduces no additional sampling overhead. With only 5 sampling steps, it achieves performance comparable to or better than 100-step Refusion and specialized methods on MRI bias field correction, CT metal artifact removal, and natural image shadow removal.

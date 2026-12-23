@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 53a782187ffcf6d6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/gazegaussian_high-fidelity_gaze_redirection_with_3d_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/gazegaussian_high-fidelity_gaze_redirection_with_3d_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # GazeGaussian: High-Fidelity Gaze Redirection with 3D Gaussian Splatting
 
 **Conference**: ICCV 2025
 **arXiv**: [2411.12981](https://arxiv.org/abs/2411.12981)  
 **Code**: [GitHub](https://ucwxb.github.io/GazeGaussian)  
 **Area**: Human Understanding  
-**Keywords**: Gaze Redirection, 3D Gaussian Splatting, Head Avatar Synthesis, Dual-Stream Model, Eyeball Rotation Representation
+**Keywords**: Gaze Redirection, 3D Gaussian Splatting, Head Avatar Synthesis, Dual-Stream Model, Eyeball Rotation Representation  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/gazegaussian_high-fidelity_gaze_redirection_with_3d_gaussian_splatting/](https://en.papernotes.org/ICCV2025/human_understanding/gazegaussian_high-fidelity_gaze_redirection_with_3d_gaussian_splatting/)  
 
 ## TL;DR
 

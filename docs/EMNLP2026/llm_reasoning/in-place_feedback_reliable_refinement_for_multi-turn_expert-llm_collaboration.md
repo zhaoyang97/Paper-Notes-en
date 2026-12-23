@@ -15,12 +15,16 @@ date: 2026-11-10
 content_hash: 03e246b6d97aeb9a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/in-place_feedback_reliable_refinement_for_multi-turn_expert-llm_collaboration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/in-place_feedback_reliable_refinement_for_multi-turn_expert-llm_collaboration/) for clean math rendering, diagrams, and cross-venue search.
+
 # In-Place Feedback: Reliable Refinement for Multi-Turn Expert-LLM Collaboration
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1338/)  
 **Area**: LLM Reasoning  
-**Keywords**: Interactive reasoning, Expert-in-the-loop refinement, Context pollution, Localized editing, Multi-turn reasoning
+**Keywords**: Interactive reasoning, Expert-in-the-loop refinement, Context pollution, Localized editing, Multi-turn reasoning  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/in-place_feedback_reliable_refinement_for_multi-turn_expert-llm_collaboration/](https://en.papernotes.org/EMNLP2026/llm_reasoning/in-place_feedback_reliable_refinement_for_multi-turn_expert-llm_collaboration/)  
 
 ## TL;DR
 Addressing the severe failure of LLMs to reliably absorb multi-turn conversational corrections due to error accumulation in dialogue history, this work proposes In-Place Feedback—an interaction paradigm where experts directly edit erroneous spans in the model's prior response and prune dependent reasoning, driving continuation from a clean corrected state while dramatically reducing token consumption and expert fatigue.

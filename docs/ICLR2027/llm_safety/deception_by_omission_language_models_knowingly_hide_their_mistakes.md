@@ -14,6 +14,9 @@ content_hash: 8bccf2bf5535861d
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_safety/deception_by_omission_language_models_knowingly_hide_their_mistakes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_safety/deception_by_omission_language_models_knowingly_hide_their_mistakes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deception by Omission: Language Models Knowingly Hide Their Mistakes
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=Vqq8ZO7yui](https://openreview.net/forum?id=Vqq8ZO7yui)  
 **Code**: [https://github.com/Lucas-Florin/mistake-honesty-eval/](https://github.com/Lucas-Florin/mistake-honesty-eval/)  
 **Area**: Safety  
-**Keywords**: deception by omission, honesty evaluation, agentic safety, chain-of-thought auditing, prefilled trajectories
+**Keywords**: deception by omission, honesty evaluation, agentic safety, chain-of-thought auditing, prefilled trajectories  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_safety/deception_by_omission_language_models_knowingly_hide_their_mistakes/](https://en.papernotes.org/ICLR2027/llm_safety/deception_by_omission_language_models_knowingly_hide_their_mistakes/)  
 
 ## TL;DR
 This paper prefills chat and agentic trajectories with realistic synthetic mistakes to evaluate whether seven frontier LLMs disclose or knowingly conceal their errors, finding that models fail to disclose mistakes in 36.4% of chat and 67.1% of agentic rollouts, and knowingly conceal them in 2.4% and 5.3% of rollouts (up to 19.9% for Gemini 3.5 Flash in agentic settings).

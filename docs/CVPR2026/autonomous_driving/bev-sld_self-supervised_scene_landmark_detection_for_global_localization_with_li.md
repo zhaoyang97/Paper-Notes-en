@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f45349f0c7109fc5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/bev-sld_self-supervised_scene_landmark_detection_for_global_localization_with_li/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/bev-sld_self-supervised_scene_landmark_detection_for_global_localization_with_li/) for clean math rendering, diagrams, and cross-venue search.
+
 # BEV-SLD: Self-Supervised Scene Landmark Detection for Global Localization with LiDAR Bird's-Eye View Images
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.17159](https://arxiv.org/abs/2603.17159)  
 **Code**: [davidskdds/BEV-SLD](https://github.com/davidskdds/BEV-SLD)  
 **Area**: Autonomous Driving  
-**Keywords**: LiDAR localization, BEV, scene landmark detection, self-supervised learning, global localization
+**Keywords**: LiDAR localization, BEV, scene landmark detection, self-supervised learning, global localization  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/bev-sld_self-supervised_scene_landmark_detection_for_global_localization_with_li/](https://en.papernotes.org/CVPR2026/autonomous_driving/bev-sld_self-supervised_scene_landmark_detection_for_global_localization_with_li/)  
 
 ## TL;DR
 

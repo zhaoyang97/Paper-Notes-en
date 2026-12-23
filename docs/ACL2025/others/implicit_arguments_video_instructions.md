@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 98e2da680eadda0f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/implicit_arguments_video_instructions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/implicit_arguments_video_instructions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Predicting Implicit Arguments in Procedural Video Instructions
 
 **Conference**: ACL 2025  
@@ -21,6 +24,7 @@ content_hash: 98e2da680eadda0f
 **Code**: [GitHub](https://github.com/anilbatra2185/implicit-vid-srl)  
 **Area**: Other  
 **Keywords**: Semantic Role Labeling, Implicit Argument Prediction, Procedural Video Understanding, Multimodal LLMs, Cooking Recipes  
+**Web**: [https://en.papernotes.org/ACL2025/others/implicit_arguments_video_instructions/](https://en.papernotes.org/ACL2025/others/implicit_arguments_video_instructions/)  
 
 ## TL;DR
 

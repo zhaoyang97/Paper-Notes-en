@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 0fef0af90b10a9b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/testing_fourier_sparsity_via_implicit_sensing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/testing_fourier_sparsity_via_implicit_sensing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Testing Fourier Sparsity via Implicit Sensing
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=upsp6XeJpN](https://openreview.net/forum?id=upsp6XeJpN)  
 **Code**: None  
 **Area**: Learning Theory / Sparse Fourier / Property Testing  
-**Keywords**: Fourier Sparsity, Property Testing, Compressed Sensing, Communication Complexity, Boolean Functions
+**Keywords**: Fourier Sparsity, Property Testing, Compressed Sensing, Communication Complexity, Boolean Functions  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/testing_fourier_sparsity_via_implicit_sensing/](https://en.papernotes.org/ICLR2026/learning_theory/testing_fourier_sparsity_via_implicit_sensing/)  
 
 ## TL;DR
 This paper investigates the property testing problem of whether a Boolean function is Fourier sparse. Given query access to $f:\mathbb{F}_2^n\to\{-1,+1\}$, the goal is to determine if $f$ is $s$-Fourier sparse or far from any $s$-sparse function in Hamming distance. The authors provide a non-adaptive tester with query complexity $\tilde O(s^4)$ (independent of dimension $n$) and prove a lower bound of $\Omega(s)$. Both results significantly improve the $\tilde O(s^{14})$ upper bound and $\Omega(\sqrt s)$ lower bound established by Gopalan et al. (2011).

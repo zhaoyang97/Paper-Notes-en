@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 26b275752448bf37
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/reinforcement_learning/taskforce_cooperative_multi-agent_reinforcement_learning_for_multi-task_optimiza/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/reinforcement_learning/taskforce_cooperative_multi-agent_reinforcement_learning_for_multi-task_optimiza/) for clean math rendering, diagrams, and cross-venue search.
+
 # TaskForce: Cooperative Multi-agent Reinforcement Learning for Multi-task Optimization
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 26b275752448bf37
 **Code**: None  
 **Area**: Reinforcement Learning / Multi-task Optimization  
 **Keywords**: Multi-task learning, gradient conflict, multi-agent reinforcement learning, gradient aggregation, hybrid reward  
+**Web**: [https://en.papernotes.org/CVPR2026/reinforcement_learning/taskforce_cooperative_multi-agent_reinforcement_learning_for_multi-task_optimiza/](https://en.papernotes.org/CVPR2026/reinforcement_learning/taskforce_cooperative_multi-agent_reinforcement_learning_for_multi-task_optimiza/)  
 
 ## TL;DR
 TaskForce models the process of weighting task-specific gradients into a unified update direction as a cooperative multi-agent reinforcement learning (MARL) problem. Each task is assigned an agent that observes a compressed gradient summary via a Gram matrix and outputs a weight for its own gradient. The learning is driven by a hybrid reward encoding both "gradient alignment" and "loss descent." The method consistently outperforms existing SOTA multi-task optimization (MTO) methods on NYU-v2, Cityscapes, and QM9.

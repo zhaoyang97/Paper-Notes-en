@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f70ac33ed71971f7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/graph_learning/senc_handling_self-collision_in_neural_cloth_simulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/graph_learning/senc_handling_self-collision_in_neural_cloth_simulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SENC: Handling Self-collision in Neural Cloth Simulation
 
 **Conference**: ECCV2024  
@@ -22,7 +25,8 @@ content_hash: f70ac33ed71971f7
 **Code**: [zycliao/senc](https://zycliao.github.io/senc)  
 **Area**: Graph Learning  
 **Keywords**: cloth simulation, self-collision, graph neural network, self-supervised learning, Global Intersection Analysis  
-**Institution**: The University of Hong Kong
+**Institution**: The University of Hong Kong  
+**Web**: [https://en.papernotes.org/ECCV2024/graph_learning/senc_handling_self-collision_in_neural_cloth_simulation/](https://en.papernotes.org/ECCV2024/graph_learning/senc_handling_self-collision_in_neural_cloth_simulation/)  
 
 ## TL;DR
 

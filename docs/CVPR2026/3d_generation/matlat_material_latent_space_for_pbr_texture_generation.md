@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 419e457e4ddc9583
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/matlat_material_latent_space_for_pbr_texture_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/matlat_material_latent_space_for_pbr_texture_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # MatLat: Material Latent Space for PBR Texture Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yeo_MatLat_Material_Latent_Space_for_PBR_Texture_Generation_CVPR_2026_paper.html)  
 **Code**: https://matlat-proj.github.io (Project Page)  
 **Area**: 3D Generation & Editing  
-**Keywords**: PBR Texture Generation, Material Latent Space, VAE Fine-tuning, Correspondence-Aware Attention, Locality Regularization
+**Keywords**: PBR Texture Generation, Material Latent Space, VAE Fine-tuning, Correspondence-Aware Attention, Locality Regularization  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/matlat_material_latent_space_for_pbr_texture_generation/](https://en.papernotes.org/CVPR2026/3d_generation/matlat_material_latent_space_for_pbr_texture_generation/)  
 
 ## TL;DR
 MatLat learns a "Material Latent Space" (MatVAE) by fine-tuning a pretrained VAE to accommodate five channels (albedo/roughness/metallic) while **minimizing deviation from the original latent distribution**. Combined with "Correspondence-Aware Attention + Locality Regularization" to ensure multi-view consistency, it generates high-quality, relightable PBR textures for given 3D meshes.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fb872159bab66eb2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/computational_biology/towards_spatio-temporal_world_scene_graph_generation_from_monocular_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/computational_biology/towards_spatio-temporal_world_scene_graph_generation_from_monocular_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Spatio-Temporal World Scene Graph Generation from Monocular Videos
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.13185](https://arxiv.org/abs/2603.13185)  
 **Code**: [https://github.com/rohithpeddi/WorldSGG](https://github.com/rohithpeddi/WorldSGG)  
 **Area**: Computational Biology  
-**Keywords**: Scene Graph Generation, 4D Scene Understanding, Object Permanence, World State Modeling, Monocular Videos
+**Keywords**: Scene Graph Generation, 4D Scene Understanding, Object Permanence, World State Modeling, Monocular Videos  
+**Web**: [https://en.papernotes.org/CVPR2025/computational_biology/towards_spatio-temporal_world_scene_graph_generation_from_monocular_videos/](https://en.papernotes.org/CVPR2025/computational_biology/towards_spatio-temporal_world_scene_graph_generation_from_monocular_videos/)  
 
 ## TL;DR
 This paper proposes the World Scene Graph Generation (WSGG) task and the ActionGenome4D dataset, upgrading video scene graphs from frame-centric 2D representations to world-centric 4D representations. It requires models to perform 3D localization and relation prediction in the world coordinate system for all objects, including invisible ones that are occluded or out of view. Three complementary methods (PWG/MWAE/4DST) are proposed to explore different inductive biases for invisible object reasoning.

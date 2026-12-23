@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 44d24428526efde5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/uniglyph_unified_segmentation-conditioned_diffusion_for_precise_visual_text_synt/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/uniglyph_unified_segmentation-conditioned_diffusion_for_precise_visual_text_synt/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniGlyph: Unified Segmentation-Conditioned Diffusion for Precise Visual Text Synthesis
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.00992](https://arxiv.org/abs/2507.00992)  
 **Code**: Not released  
 **Area**: Image Segmentation
-**Keywords**: Visual text generation, segmentation mask conditioning, diffusion models, bilingual glyph, small-font generation, ControlNet
+**Keywords**: Visual text generation, segmentation mask conditioning, diffusion models, bilingual glyph, small-font generation, ControlNet  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/uniglyph_unified_segmentation-conditioned_diffusion_for_precise_visual_text_synt/](https://en.papernotes.org/ICCV2025/segmentation/uniglyph_unified_segmentation-conditioned_diffusion_for_precise_visual_text_synt/)  
 
 ## TL;DR
 

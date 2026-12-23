@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 554b02f303a7e7bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/escaping_mode_collapse_in_llm_generation_via_geometric_regulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/escaping_mode_collapse_in_llm_generation_via_geometric_regulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Escaping Mode Collapse in LLM Generation via Geometric Regulation
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.00435](https://arxiv.org/abs/2605.00435)  
 **Code**: None  
 **Area**: LLM Generation / Dynamical Systems / Decoding Control  
-**Keywords**: Mode Collapse, Geometric Collapse, Correlation Dimension, KV Cache Intervention, Low-rank Damping
+**Keywords**: Mode Collapse, Geometric Collapse, Correlation Dimension, KV Cache Intervention, Low-rank Damping  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/escaping_mode_collapse_in_llm_generation_via_geometric_regulation/](https://en.papernotes.org/ICML2026/image_generation/escaping_mode_collapse_in_llm_generation_via_geometric_regulation/)  
 
 ## TL;DR
 This paper reinterprets "mode collapse" (repetition, cycles, monotony) in long-form LLM generation from a dynamical systems perspective as "geometric collapse" of hidden state trajectories in representation space. It proposes RMR—a lightweight low-rank damping on the Transformer value cache—to suppress the most persistent self-reinforcing directions, maintaining stable, high-quality generation even in extremely low-entropy decoding regimes ($0.8$ nats/step).

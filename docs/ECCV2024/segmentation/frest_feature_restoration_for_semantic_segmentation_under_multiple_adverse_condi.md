@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ca2d3c4de6f42001
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/segmentation/frest_feature_restoration_for_semantic_segmentation_under_multiple_adverse_condi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/segmentation/frest_feature_restoration_for_semantic_segmentation_under_multiple_adverse_condi/) for clean math rendering, diagrams, and cross-venue search.
+
 # FREST: Feature Restoration for Semantic Segmentation under Multiple Adverse Conditions
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.13437](https://arxiv.org/abs/2407.13437)  
 **Code**: [https://sohyun-l.github.io/frest](https://sohyun-l.github.io/frest)  
 **Area**: Image Segmentation  
-**Keywords**: semantic segmentation, feature restoration, source-free domain adaptation, adverse conditions, robustness
+**Keywords**: semantic segmentation, feature restoration, source-free domain adaptation, adverse conditions, robustness  
+**Web**: [https://en.papernotes.org/ECCV2024/segmentation/frest_feature_restoration_for_semantic_segmentation_under_multiple_adverse_condi/](https://en.papernotes.org/ECCV2024/segmentation/frest_feature_restoration_for_semantic_segmentation_under_multiple_adverse_condi/)  
 
 ## TL;DR
 

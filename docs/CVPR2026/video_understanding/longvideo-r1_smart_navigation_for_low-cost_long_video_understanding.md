@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 633757c37092c84c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/longvideo-r1_smart_navigation_for_low-cost_long_video_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/longvideo-r1_smart_navigation_for_low-cost_long_video_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # LongVideo-R1: Smart Navigation for Low-cost Long Video Understanding
 
 **Conference**: CVPR2026  
 **arXiv**: [2602.20913](https://arxiv.org/abs/2602.20913)  
 **Code**: [qiujihao19/LongVideo-R1](https://github.com/qiujihao19/LongVideo-R1)  
 **Area**: Video Understanding  
-**Keywords**: Long Video Understanding, Intelligent Navigation, Multimodal Agent, Hierarchical Reasoning, Reinforcement Learning, Chain-of-Thought
+**Keywords**: Long Video Understanding, Intelligent Navigation, Multimodal Agent, Hierarchical Reasoning, Reinforcement Learning, Chain-of-Thought  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/longvideo-r1_smart_navigation_for_low-cost_long_video_understanding/](https://en.papernotes.org/CVPR2026/video_understanding/longvideo-r1_smart_navigation_for_low-cost_long_video_understanding/)  
 
 ## TL;DR
 

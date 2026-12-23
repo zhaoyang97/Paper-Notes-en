@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bed0a3222869e50d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/addressing_data_scarcity_in_3d_trauma_detection_through_self-supervised_and_semi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/addressing_data_scarcity_in_3d_trauma_detection_through_self-supervised_and_semi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Addressing Data Scarcity in 3D Trauma Detection through Self-Supervised and Semi-Supervised Learning with Vertex Relative Position Encoding
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.12514](https://arxiv.org/abs/2603.12514)  
 **Code**: [github.com/shivasmic/3d-trauma-detection-ssl](https://github.com/shivasmic/3d-trauma-detection-ssl)  
 **Area**: Medical Imaging  
-**Keywords**: 3D object detection, Self-Supervised Learning, Semi-Supervised Learning, Trauma Detection, VDETR
+**Keywords**: 3D object detection, Self-Supervised Learning, Semi-Supervised Learning, Trauma Detection, VDETR  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/addressing_data_scarcity_in_3d_trauma_detection_through_self-supervised_and_semi/](https://en.papernotes.org/CVPR2025/medical_imaging/addressing_data_scarcity_in_3d_trauma_detection_through_self-supervised_and_semi/)  
 
 ## TL;DR
 

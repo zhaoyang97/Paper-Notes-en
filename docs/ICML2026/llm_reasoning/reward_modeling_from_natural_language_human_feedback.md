@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 83f435b1a7107da5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/reward_modeling_from_natural_language_human_feedback/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/reward_modeling_from_natural_language_human_feedback/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reward Modeling from Natural Language Human Feedback
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.07349](https://arxiv.org/abs/2601.07349)  
 **Code**: Undisclosed  
 **Area**: LLM Alignment / Reward Modeling / RLHF  
-**Keywords**: Generative Reward Model (GRM), Process Reward, Natural Language Feedback, MetaRM, GRPO
+**Keywords**: Generative Reward Model (GRM), Process Reward, Natural Language Feedback, MetaRM, GRPO  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/reward_modeling_from_natural_language_human_feedback/](https://en.papernotes.org/ICML2026/llm_reasoning/reward_modeling_from_natural_language_human_feedback/)  
 
 ## TL;DR
 This paper identifies a severe outcome-process inconsistency in generative reward models (GRMs) trained on binary preference rewards—where models "predict the preference correctly but provide incorrect critiques" (20–30%, up to 44%). It proposes RM-NLHF: using the similarity of core arguments between model critiques and human critiques as an additional process reward, and using MetaRM to automatically predict process rewards with online on-policy updates. This approach consistently outperforms SOTA GRMs trained via outcome-only GRPO across multiple benchmarks.

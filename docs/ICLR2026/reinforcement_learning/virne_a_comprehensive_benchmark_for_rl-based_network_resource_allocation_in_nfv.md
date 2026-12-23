@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: f3c3b51748e5bea7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/virne_a_comprehensive_benchmark_for_rl-based_network_resource_allocation_in_nfv/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/virne_a_comprehensive_benchmark_for_rl-based_network_resource_allocation_in_nfv/) for clean math rendering, diagrams, and cross-venue search.
+
 # Virne: A Comprehensive Benchmark for RL-based Network Resource Allocation in NFV
 
 ## Paper Information
@@ -17,6 +20,7 @@ content_hash: f3c3b51748e5bea7
 - **Code**: [https://github.com/GeminiLight/Virne](https://github.com/GeminiLight/Virne)
 - **Area**: Reinforcement Learning / Network Resource Allocation / Combinatorial Optimization
 - **Keywords**: NFV-RA, Virtual Network Embedding, Benchmark Framework, GNN, PPO, Scalability
+- **Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/virne_a_comprehensive_benchmark_for_rl-based_network_resource_allocation_in_nfv/](https://en.papernotes.org/ICLR2026/reinforcement_learning/virne_a_comprehensive_benchmark_for_rl-based_network_resource_allocation_in_nfv/)
 
 ## TL;DR
 The authors propose Virne, a comprehensive benchmark framework for Network Function Virtualization Resource Allocation (NFV-RA), which integrates 30+ algorithms and gym-style environments to support systematic evaluation across multiple scenarios including cloud, edge, and 5G.

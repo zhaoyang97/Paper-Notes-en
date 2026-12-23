@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c1320b8bc3b86148
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/2-shots_in_the_dark_low-light_denoising_with_minimal_data_acquisition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/2-shots_in_the_dark_low-light_denoising_with_minimal_data_acquisition/) for clean math rendering, diagrams, and cross-venue search.
+
 # 2-Shots in the Dark: Low-Light Denoising with Minimal Data Acquisition
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_2-Shots_in_the_Dark_Low-Light_Denoising_with_Minimal_Data_Acquisition_CVPR_2026_paper.html)  
 **Code**: https://github.com/IVRL/2-Shots-in-the-Dark  
 **Area**: Image Restoration / Low-Light Denoising / Noise Synthesis  
-**Keywords**: Low-light denoising, sensor noise synthesis, Fourier spectral sampling, random phase, dark frames
+**Keywords**: Low-light denoising, sensor noise synthesis, Fourier spectral sampling, random phase, dark frames  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/2-shots_in_the_dark_low-light_denoising_with_minimal_data_acquisition/](https://en.papernotes.org/CVPR2026/image_restoration/2-shots_in_the_dark_low-light_denoising_with_minimal_data_acquisition/)  
 
 ## TL;DR
 This paper proposes a "two-shots are enough" sensor noise synthesis method—requiring only one noise image and one dark frame per ISO. It synthesizes signal-independent noise as a texture using random phase sampling in the Fourier domain, complemented by iterative histogram matching to correct marginal distributions. This allows for the generation of infinitely diverse training pairs without large-scale paired datasets, enabling denoising networks to achieve SOTA performance among physics-based methods on several low-light benchmarks.

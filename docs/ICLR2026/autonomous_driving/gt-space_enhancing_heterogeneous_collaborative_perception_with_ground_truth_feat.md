@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8d1258a6c374d1e6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/autonomous_driving/gt-space_enhancing_heterogeneous_collaborative_perception_with_ground_truth_feat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/autonomous_driving/gt-space_enhancing_heterogeneous_collaborative_perception_with_ground_truth_feat/) for clean math rendering, diagrams, and cross-venue search.
+
 # GT-Space: Enhancing Heterogeneous Collaborative Perception with Ground Truth Feature Space
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fwTRpXMsxB](https://openreview.net/forum?id=fwTRpXMsxB)  
 **Code**: https://github.com/KingScar/GT-Space (Available)  
 **Area**: Autonomous Driving / V2X Collaborative Perception  
-**Keywords**: Collaborative Perception, Heterogeneous Feature Alignment, Common Feature Space, Contrastive Learning, BEV Detection
+**Keywords**: Collaborative Perception, Heterogeneous Feature Alignment, Common Feature Space, Contrastive Learning, BEV Detection  
+**Web**: [https://en.papernotes.org/ICLR2026/autonomous_driving/gt-space_enhancing_heterogeneous_collaborative_perception_with_ground_truth_feat/](https://en.papernotes.org/ICLR2026/autonomous_driving/gt-space_enhancing_heterogeneous_collaborative_perception_with_ground_truth_feat/)  
 
 ## TL;DR
 GT-Space utilizes ground truth annotations (object boxes) to construct a unified BEV "common feature space" as an alignment anchor. This allows each heterogeneous agent to map its features into this space for fusion via a lightweight projector. Combined with cross-modal combinatorial contrastive loss, the 3D detection accuracy for heterogeneous collaboration on OPV2V / V2XSet / RCooper significantly outperforms existing methods that require encoder retraining or pairwise adaptation.

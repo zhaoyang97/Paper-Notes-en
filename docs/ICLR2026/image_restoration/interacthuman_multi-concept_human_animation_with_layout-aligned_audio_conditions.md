@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: af12ed932dc0fe6b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/interacthuman_multi-concept_human_animation_with_layout-aligned_audio_conditions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/interacthuman_multi-concept_human_animation_with_layout-aligned_audio_conditions/) for clean math rendering, diagrams, and cross-venue search.
+
 # InterActHuman: Multi-Concept Human Animation with Layout-Aligned Audio Conditions
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.09984](https://arxiv.org/abs/2506.09984)  
 **Code**: Partially open-sourced (Reproduction version based on Wan2.1)  
 **Area**: Image Restoration  
-**Keywords**: Multi-person video generation, Audio-driven animation, Mask prediction, Layout control, DiT
+**Keywords**: Multi-person video generation, Audio-driven animation, Mask prediction, Layout control, DiT  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/interacthuman_multi-concept_human_animation_with_layout-aligned_audio_conditions/](https://en.papernotes.org/ICLR2026/image_restoration/interacthuman_multi-concept_human_animation_with_layout-aligned_audio_conditions/)  
 
 ## TL;DR
 InterActHuman is proposed to achieve audio-driven video generation in multi-person and human-interaction scenes through an automated spatio-temporal layout-inferring mask predictor and an iterative mask-guiding strategy, supporting independent lip-sync and body movements for each character.

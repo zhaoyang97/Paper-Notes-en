@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8c66f7189bab3030
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/cavis_context-aware_video_instance_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/cavis_context-aware_video_instance_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # CAVIS: Context-Aware Video Instance Segmentation
 
 **Conference**: ICCV 2025
 **arXiv**: [2407.03010](https://arxiv.org/abs/2407.03010)  
 **Code**: [https://github.com/seunghunlee918/cavis](https://github.com/seunghunlee918/cavis)  
 **Area**: Segmentation
-**Keywords**: Video Instance Segmentation, Context-Aware, Contrastive Learning, Instance Tracking, Mask2Former
+**Keywords**: Video Instance Segmentation, Context-Aware, Contrastive Learning, Instance Tracking, Mask2Former  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/cavis_context-aware_video_instance_segmentation/](https://en.papernotes.org/ICCV2025/segmentation/cavis_context-aware_video_instance_segmentation/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ content_hash: db0c087af2cd1d95
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_agent/from_uncertainty_to_action_learning_to_steer_llm_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_agent/from_uncertainty_to_action_learning_to_steer_llm_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Uncertainty to Action: Learning to Steer LLM Agents
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.09115](https://arxiv.org/abs/2610.09115)  
 **OpenReview**: [https://openreview.net/forum?id=Dfse4Co8tA](https://openreview.net/forum?id=Dfse4Co8tA)  
 **Area**: LLM Agent  
-**Keywords**: LLM Agent, Uncertainty Quantification, Trajectory Steering, Counterfactual Evaluation, Harm-Budgeted Triggering
+**Keywords**: LLM Agent, Uncertainty Quantification, Trajectory Steering, Counterfactual Evaluation, Harm-Budgeted Triggering  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_agent/from_uncertainty_to_action_learning_to_steer_llm_agents/](https://en.papernotes.org/ICLR2027/llm_agent/from_uncertainty_to_action_learning_to_steer_llm_agents/)  
 
 ## TL;DR
 This paper constructs a stepwise outcome table (SOT) of roughly 82,000 counterfactual continuations to show that existing uncertainty signals detect failing trajectories but cannot reliably pinpoint where to intervene, and introduces VoS (Value of Steering), a learned value-function monitor with a harm-budgeted trigger that outperforms unmodified execution in all 12 settings (+7.8 points on average) and beats the strongest prior uncertainty-triggered method in 11 (+2.9 points on average).

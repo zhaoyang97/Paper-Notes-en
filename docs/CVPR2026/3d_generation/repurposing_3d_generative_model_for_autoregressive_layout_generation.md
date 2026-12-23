@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 04ca485f9df4ec4c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/repurposing_3d_generative_model_for_autoregressive_layout_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/repurposing_3d_generative_model_for_autoregressive_layout_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Repurposing 3D Generative Model for Autoregressive Layout Generation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 04ca485f9df4ec4c
 **Code**: https://github.com/fenghora/LaviGen  
 **Area**: 3D Generation & Editing  
 **Keywords**: 3D Layout Generation, Autoregressive Generation, 3D Generative Model Repurposing, Physical Plausibility, Self-Evolving Distillation  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/repurposing_3d_generative_model_for_autoregressive_layout_generation/](https://en.papernotes.org/CVPR2026/3d_generation/repurposing_3d_generative_model_for_autoregressive_layout_generation/)  
 
 ## TL;DR
 LaviGen "repurposes" a pretrained native 3D generative model into an autoregressive layout generator, placing objects one-by-one directly in native 3D space. This ensures generated scene layouts are both physically plausible (no collisions, no out-of-bounds, no floating) and semantically coherent, achieving 19% higher physical plausibility and approximately 65% faster inference compared to SOTA.

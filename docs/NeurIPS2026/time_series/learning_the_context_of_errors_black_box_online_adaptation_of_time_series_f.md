@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: ba7fbc489303924d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/time_series/learning_the_context_of_errors_black_box_online_adaptation_of_time_series_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/time_series/learning_the_context_of_errors_black_box_online_adaptation_of_time_series_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning the Context of Errors: Black-Box Online Adaptation of Time Series Foundation Models
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2606.14222](https://arxiv.org/abs/2606.14222)  
 **Code**: [https://github.com/Fifthky/ORCA](https://github.com/Fifthky/ORCA)  
 **Area**: Time Series  
-**Keywords**: Time Series Foundation Models, Black-Box Online Adaptation, Context of Errors, Boltzmann Router, Bayesian Update
+**Keywords**: Time Series Foundation Models, Black-Box Online Adaptation, Context of Errors, Boltzmann Router, Bayesian Update  
+**Web**: [https://en.papernotes.org/NeurIPS2026/time_series/learning_the_context_of_errors_black_box_online_adaptation_of_time_series_f/](https://en.papernotes.org/NeurIPS2026/time_series/learning_the_context_of_errors_black_box_online_adaptation_of_time_series_f/)  
 
 ## TL;DR
 Addressing the challenge where commercialized time series foundation models (TSFMs) are deployed as closed-source APIs with no gradient or weight access, this paper presents ORCA, a black-box online adaptation framework that learns error distributions conditioned jointly on history inputs and base predictions, incorporating a structural-bias linear adapter, decay replay buffer, and a Boltzmann confidence router.

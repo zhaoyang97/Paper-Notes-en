@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 721d46dcf91950c8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/ldp-slicing_local_differential_privacy_for_images_via_randomized_bit-plane_slici/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/ldp-slicing_local_differential_privacy_for_images_via_randomized_bit-plane_slici/) for clean math rendering, diagrams, and cross-venue search.
+
 # LDP-Slicing: Local Differential Privacy for Images via Randomized Bit-Plane Slicing
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cao_LDP-Slicing_Local_Differential_Privacy_for_Images_via_Randomized_Bit-Plane_Slicing_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Safety  
-**Keywords**: Local Differential Privacy, Bit-Plane Slicing, Randomized Response, Privacy Budget Allocation, Face Recognition
+**Keywords**: Local Differential Privacy, Bit-Plane Slicing, Randomized Response, Privacy Budget Allocation, Face Recognition  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/ldp-slicing_local_differential_privacy_for_images_via_randomized_bit-plane_slici/](https://en.papernotes.org/CVPR2026/llm_safety/ldp-slicing_local_differential_privacy_for_images_via_randomized_bit-plane_slici/)  
 
 ## TL;DR
 By decomposing each pixel into 8 binary bit-planes and independently applying randomized response to each bit, coupled with perceptual masking in the wavelet domain and bit-wise importance-based privacy budget allocation, LDP-Slicing for the first time renders "pixel-wise $\varepsilon$-LDP" strictly provable on standard images while preserving downstream task accuracy with zero extra storage and millisecond-level overhead.

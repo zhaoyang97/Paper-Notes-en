@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a3da63a6fa28df82
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/test-time_spectrum-aware_latent_steering_for_zero-shot_generalization_in_vision-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/test-time_spectrum-aware_latent_steering_for_zero-shot_generalization_in_vision-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Test-Time Spectrum-Aware Latent Steering for Zero-Shot Generalization in Vision-Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.09809](https://arxiv.org/abs/2511.09809)  
 **Code**: [GitHub](https://github.com/kdafnis/STS)  
 **Area**: Multimodal VLM
-**Keywords**: Test-time adaptation, VLM zero-shot generalization, SVD spectral decomposition, text prototype steering, parameter efficiency
+**Keywords**: Test-time adaptation, VLM zero-shot generalization, SVD spectral decomposition, text prototype steering, parameter efficiency  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/test-time_spectrum-aware_latent_steering_for_zero-shot_generalization_in_vision-/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/test-time_spectrum-aware_latent_steering_for_zero-shot_generalization_in_vision-/)  
 
 ## TL;DR
 

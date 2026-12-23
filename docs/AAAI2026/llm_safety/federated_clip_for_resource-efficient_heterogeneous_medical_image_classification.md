@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 15407bc7f33e5512
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/federated_clip_for_resource-efficient_heterogeneous_medical_image_classification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/federated_clip_for_resource-efficient_heterogeneous_medical_image_classification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Federated CLIP for Resource-Efficient Heterogeneous Medical Image Classification
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.07929](https://arxiv.org/abs/2511.07929)  
 **Code**: [github](https://github.com/AIPMLab/FedMedCLIP)  
 **Area**: Medical Imaging
-**Keywords**: Federated Learning, CLIP, Medical Image Classification, Data Heterogeneity, Parameter Efficiency
+**Keywords**: Federated Learning, CLIP, Medical Image Classification, Data Heterogeneity, Parameter Efficiency  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/federated_clip_for_resource-efficient_heterogeneous_medical_image_classification/](https://en.papernotes.org/AAAI2026/llm_safety/federated_clip_for_resource-efficient_heterogeneous_medical_image_classification/)  
 
 ## TL;DR
 

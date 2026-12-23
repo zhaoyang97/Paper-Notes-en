@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: dada9b1068e44885
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/emergence_and_evolution_of_interpretable_concepts_in_diffusi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/emergence_and_evolution_of_interpretable_concepts_in_diffusi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Emergence and Evolution of Interpretable Concepts in Diffusion Models
 
 ## Basic Information
@@ -17,6 +20,7 @@ content_hash: dada9b1068e44885
 - **Authors**: Berk Tinaz, Zalan Fabian, Mahdi Soltanolkotabi (USC)
 - **Institution**: University of Southern California
 - **Code**: Not open-sourced
+- **Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/emergence_and_evolution_of_interpretable_concepts_in_diffusi/](https://en.papernotes.org/NeurIPS2025/image_generation/emergence_and_evolution_of_interpretable_concepts_in_diffusi/)
 
 ## TL;DR
 This work is the first to systematically apply Sparse Autoencoders (SAEs) to multi-step diffusion models (Stable Diffusion v1.4), revealing that image composition emerges as early as the first reverse diffusion step while stylistic concepts form during intermediate stages. Based on these findings, the paper proposes temporally adaptive causal intervention techniques.

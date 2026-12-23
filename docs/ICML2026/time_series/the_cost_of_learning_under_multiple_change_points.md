@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5a8fa25dbd52dff4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/time_series/the_cost_of_learning_under_multiple_change_points/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/time_series/the_cost_of_learning_under_multiple_change_points/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Cost of Learning Under Multiple Change Points
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.11406](https://arxiv.org/abs/2602.11406)  
 **Code**: To be confirmed  
 **Area**: Time Series / Online Learning Theory  
-**Keywords**: Online Learning, Change Point Detection, Dynamic Regret, Non-stationary Environments, Endogenous Confounding
+**Keywords**: Online Learning, Change Point Detection, Dynamic Regret, Non-stationary Environments, Endogenous Confounding  
+**Web**: [https://en.papernotes.org/ICML2026/time_series/the_cost_of_learning_under_multiple_change_points/](https://en.papernotes.org/ICML2026/time_series/the_cost_of_learning_under_multiple_change_points/)  
 
 ## TL;DR
 This paper proposes the Anytime Tracking CUSUM (ATC) algorithm, which utilizes a time-varying adaptive threshold and the "selective detection" principle to achieve near minimax-optimal dynamic regret $O(\sigma^2 (S+1) \log T)$ without **any detectability assumptions** (such as minimum spacing or minimum jump size). It also provides the first formal quantification of the logarithmic degradation bound due to "endogenous confounding from missed detections" in multi-change point scenarios.

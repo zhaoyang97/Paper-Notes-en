@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 80577249de235961
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/3dgslm_faster_gaussiansplatting_optimization_with_levenbergm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/3dgslm_faster_gaussiansplatting_optimization_with_levenbergm/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3DGS-LM: Faster Gaussian-Splatting Optimization with Levenberg-Marquardt
 
 **Conference**: ICCV 2025
 **arXiv**: [2409.12892](https://arxiv.org/abs/2409.12892)  
 **Code**: [GitHub](https://github.com/lukasHoel/3DGS-LM)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Levenberg-Marquardt, optimization acceleration, CUDA parallelism, second-order optimization
+**Keywords**: 3D Gaussian Splatting, Levenberg-Marquardt, optimization acceleration, CUDA parallelism, second-order optimization  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/3dgslm_faster_gaussiansplatting_optimization_with_levenbergm/](https://en.papernotes.org/ICCV2025/3d_reconstruction/3dgslm_faster_gaussiansplatting_optimization_with_levenbergm/)  
 
 ## TL;DR
 This paper replaces the ADAM optimizer in 3D Gaussian Splatting with a custom Levenberg-Marquardt (LM) second-order optimizer. By leveraging an efficient CUDA-parallelized PCG algorithm and a gradient cache structure to accelerate Jacobian-vector products, the method reduces optimization time by approximately 20% while maintaining equivalent reconstruction quality.

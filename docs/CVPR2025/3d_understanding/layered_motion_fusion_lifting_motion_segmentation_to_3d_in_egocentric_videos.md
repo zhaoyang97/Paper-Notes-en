@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9a73956b7bf9b47f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_understanding/layered_motion_fusion_lifting_motion_segmentation_to_3d_in_egocentric_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_understanding/layered_motion_fusion_lifting_motion_segmentation_to_3d_in_egocentric_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # Layered Motion Fusion: Lifting Motion Segmentation to 3D in Egocentric Videos
 
 **Conference**: CVPR 2025  
 **arXiv**: [2506.05546](https://arxiv.org/abs/2506.05546)  
 **Code**: None  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Dynamic Scene Segmentation, NeRF, Egocentric Videos, Motion Segmentation Fusion, Test-time Refinement
+**Keywords**: Dynamic Scene Segmentation, NeRF, Egocentric Videos, Motion Segmentation Fusion, Test-time Refinement  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_understanding/layered_motion_fusion_lifting_motion_segmentation_to_3d_in_egocentric_videos/](https://en.papernotes.org/CVPR2025/3d_understanding/layered_motion_fusion_lifting_motion_segmentation_to_3d_in_egocentric_videos/)  
 
 ## TL;DR
 This paper proposes Layered Motion Fusion (LMF), which integrates predictions from 2D motion segmentation models into the dynamic and semi-static layers of layered Neural Radiance Fields. Together with a test-time refinement strategy, this work demonstrates for the first time that 3D methods can outperform 2D baselines in dynamic object segmentation for egocentric videos, improving dynamic object segmentation mAP by 30.5%.

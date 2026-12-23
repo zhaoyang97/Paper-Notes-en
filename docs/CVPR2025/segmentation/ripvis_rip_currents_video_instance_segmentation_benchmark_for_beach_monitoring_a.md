@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 62736f5b25454e52
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/ripvis_rip_currents_video_instance_segmentation_benchmark_for_beach_monitoring_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/ripvis_rip_currents_video_instance_segmentation_benchmark_for_beach_monitoring_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # RipVIS: Rip Currents Video Instance Segmentation Benchmark for Beach Monitoring
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.01128](https://arxiv.org/abs/2504.01128)  
 **Code**: [https://ripvis.ai](https://ripvis.ai)  
 **Area**: Segmentation  
-**Keywords**: Rip current segmentation, Video instance segmentation, Beach safety, Temporal confidence aggregation, Amorphous object detection
+**Keywords**: Rip current segmentation, Video instance segmentation, Beach safety, Temporal confidence aggregation, Amorphous object detection  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/ripvis_rip_currents_video_instance_segmentation_benchmark_for_beach_monitoring_a/](https://en.papernotes.org/CVPR2025/segmentation/ripvis_rip_currents_video_instance_segmentation_benchmark_for_beach_monitoring_a/)  
 
 ## TL;DR
 

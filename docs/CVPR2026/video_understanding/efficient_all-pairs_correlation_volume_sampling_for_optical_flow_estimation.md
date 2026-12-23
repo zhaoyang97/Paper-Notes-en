@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: c78fe9565611e79a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/efficient_all-pairs_correlation_volume_sampling_for_optical_flow_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/efficient_all-pairs_correlation_volume_sampling_for_optical_flow_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient All-Pairs Correlation Volume Sampling for Optical Flow Estimation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2505.16942](https://arxiv.org/abs/2505.16942)  
 **Code**: Not provided in the text (DisneyResearch｜Studios + ETH Zürich)  
 **Area**: Video Understanding / Optical Flow Estimation / Operator Acceleration  
-**Keywords**: Optical Flow Estimation, RAFT, Correlation Volume, Block Sparse, CUDA Kernel, Ultra-high Resolution
+**Keywords**: Optical Flow Estimation, RAFT, Correlation Volume, Block Sparse, CUDA Kernel, Ultra-high Resolution  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/efficient_all-pairs_correlation_volume_sampling_for_optical_flow_estimation/](https://en.papernotes.org/CVPR2026/video_understanding/efficient_all-pairs_correlation_volume_sampling_for_optical_flow_estimation/)  
 
 ## TL;DR
 Addressing the dilemma in RAFT-based optical flow methods where "all-pairs correlation volume sampling" either leads to memory explosion or low speed at high resolutions, this paper observes that only 1.6% of the correlation volume is actually sampled. Based on this, a sampling operator featuring **block sparsity + patch-major layout + fused CUDA kernel** is designed. It **mathematically reproduces** the RAFT sampling definition with bit-accuracy while reducing both time and memory complexity from quadratic to linear $\mathcal{O}(n)$. The method saves up to 63–67% of end-to-end inference time and achieves SOTA on the precision-speed Pareto front using a self-built 8K dataset.

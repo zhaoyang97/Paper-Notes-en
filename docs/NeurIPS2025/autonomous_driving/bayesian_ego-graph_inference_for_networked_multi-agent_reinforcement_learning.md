@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 317868534337ade3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/autonomous_driving/bayesian_ego-graph_inference_for_networked_multi-agent_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/autonomous_driving/bayesian_ego-graph_inference_for_networked_multi-agent_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # BayesG: Bayesian Ego-Graph Inference for Networked Multi-Agent Reinforcement Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.16606](https://arxiv.org/abs/2509.16606)  
 **Code**: [https://github.com/Wei9711/BayesG](https://github.com/Wei9711/BayesG)  
 **Area**: Autonomous Driving
-**Keywords**: Bayesian inference, ego-graph, networked MARL, dynamic communication graph, decentralization
+**Keywords**: Bayesian inference, ego-graph, networked MARL, dynamic communication graph, decentralization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/autonomous_driving/bayesian_ego-graph_inference_for_networked_multi-agent_reinforcement_learning/](https://en.papernotes.org/NeurIPS2025/autonomous_driving/bayesian_ego-graph_inference_for_networked_multi-agent_reinforcement_learning/)  
 
 ## TL;DR
 BayesG enables each agent in networked MARL to learn the dynamic structure of its local communication graph via Bayesian variational inference — sampling edge masks with Gumbel-Softmax and jointly optimizing policy and graph structure under an ELBO objective — achieving 50%+ reward improvement over the best baseline in a 167-agent New York traffic scenario.

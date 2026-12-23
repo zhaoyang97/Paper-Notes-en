@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 142f42bc5126f61b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/medical_imaging/topology-preserving_downsampling_of_binary_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/medical_imaging/topology-preserving_downsampling_of_binary_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # Topology-Preserving Downsampling of Binary Images
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.17786](https://arxiv.org/abs/2407.17786)  
 **Code**: [https://github.com/pengchihan/BinaryImageDownsampling](https://github.com/pengchihan/BinaryImageDownsampling)  
 **Area**: Medical Images  
-**Keywords**: Binary image downsampling, topology preservation, discrete optimization, integer programming, segmentation masks
+**Keywords**: Binary image downsampling, topology preservation, discrete optimization, integer programming, segmentation masks  
+**Web**: [https://en.papernotes.org/ECCV2024/medical_imaging/topology-preserving_downsampling_of_binary_images/](https://en.papernotes.org/ECCV2024/medical_imaging/topology-preserving_downsampling_of_binary_images/)  
 
 ## TL;DR
 This paper proposes the first topology-preserving binary image downsampling method based on discrete optimization (integer programming). By encoding the black-and-white decisions of downsampled pixels as Boolean variables, framing topology preservation as hard constraints, and using similarity to the original image as the objective function, the method guarantees that the downsampled results have the exact same Betti numbers (number of connected components and holes) as the original image, while maintaining competitive pixel-level similarity compared to traditional methods.

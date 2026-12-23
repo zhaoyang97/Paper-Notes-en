@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 35cd4725302bdea7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/time_series/freqcycle_a_multi-scale_time-frequency_analysis_method_for_time_series_forecasti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/time_series/freqcycle_a_multi-scale_time-frequency_analysis_method_for_time_series_forecasti/) for clean math rendering, diagrams, and cross-venue search.
+
 # FreqCycle: A Multi-Scale Time-Frequency Analysis Method for Time Series Forecasting
 
 **Conference**: AAAI 2026
 **arXiv**: [2603.09661](https://arxiv.org/abs/2603.09661)  
 **Code**: [github.com/boya-zhang-ai/FreqCycle](https://github.com/boya-zhang-ai/FreqCycle)  
 **Area**: Time Series Forecasting
-**Keywords**: Time series forecasting, frequency-domain analysis, periodicity modeling, mid-to-high frequency enhancement, multi-scale decomposition
+**Keywords**: Time series forecasting, frequency-domain analysis, periodicity modeling, mid-to-high frequency enhancement, multi-scale decomposition  
+**Web**: [https://en.papernotes.org/AAAI2026/time_series/freqcycle_a_multi-scale_time-frequency_analysis_method_for_time_series_forecasti/](https://en.papernotes.org/AAAI2026/time_series/freqcycle_a_multi-scale_time-frequency_analysis_method_for_time_series_forecasti/)  
 
 ## TL;DR
 

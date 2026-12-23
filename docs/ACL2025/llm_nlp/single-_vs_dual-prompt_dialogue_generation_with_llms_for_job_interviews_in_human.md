@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b575f2867d03152e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/single-_vs_dual-prompt_dialogue_generation_with_llms_for_job_interviews_in_human/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/single-_vs_dual-prompt_dialogue_generation_with_llms_for_job_interviews_in_human/) for clean math rendering, diagrams, and cross-venue search.
+
 # Single- vs. Dual-Prompt Dialogue Generation with LLMs for Job Interviews in Human Resources
 
 **Conference**: ACL 2025 (GEM² Workshop)  
 **arXiv**: [2502.18650](https://arxiv.org/abs/2502.18650)  
 **Code**: None  
 **Area**: LLM (Other)  
-**Keywords**: Dialogue Generation, LLM Evaluation, Single- vs. Dual-Prompt, Synthetic Data, Human Resources
+**Keywords**: Dialogue Generation, LLM Evaluation, Single- vs. Dual-Prompt, Synthetic Data, Human Resources  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/single-_vs_dual-prompt_dialogue_generation_with_llms_for_job_interviews_in_human/](https://en.papernotes.org/ACL2025/llm_nlp/single-_vs_dual-prompt_dialogue_generation_with_llms_for_job_interviews_in_human/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bc79bcca4b03e020
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/autotool_efficient_tool_selection_for_large_language_model_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/autotool_efficient_tool_selection_for_large_language_model_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # AutoTool: Efficient Tool Selection for Large Language Model Agents
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.14650](https://arxiv.org/abs/2511.14650)  
 **Code**: [GitHub](https://github.com/jiajingyyyyyy/AutoTool)  
 **Area**: Agent
-**Keywords**: tool selection, LLM agent efficiency, tool usage inertia, graph-based planning, inference cost reduction
+**Keywords**: tool selection, LLM agent efficiency, tool usage inertia, graph-based planning, inference cost reduction  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/autotool_efficient_tool_selection_for_large_language_model_agents/](https://en.papernotes.org/AAAI2026/llm_agent/autotool_efficient_tool_selection_for_large_language_model_agents/)  
 
 ## TL;DR
 

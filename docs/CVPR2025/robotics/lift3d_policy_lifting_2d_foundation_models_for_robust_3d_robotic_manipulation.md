@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 44b3353f0b0951b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/robotics/lift3d_policy_lifting_2d_foundation_models_for_robust_3d_robotic_manipulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/robotics/lift3d_policy_lifting_2d_foundation_models_for_robust_3d_robotic_manipulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lift3D Foundation Policy: Lifting 2D Large-Scale Pretrained Models for Robust 3D Robotic Manipulation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.18623](https://arxiv.org/abs/2411.18623)  
 **Code**: [https://lift3d-web.github.io](https://lift3d-web.github.io)  
 **Area**: 3D Vision/Robotic Manipulation  
-**Keywords**: 3D Robotic Manipulation, 2D Foundation Models, Point Cloud Coding, Position Embedding Lifting, Implicit 3D Representations
+**Keywords**: 3D Robotic Manipulation, 2D Foundation Models, Point Cloud Coding, Position Embedding Lifting, Implicit 3D Representations  
+**Web**: [https://en.papernotes.org/CVPR2025/robotics/lift3d_policy_lifting_2d_foundation_models_for_robust_3d_robotic_manipulation/](https://en.papernotes.org/CVPR2025/robotics/lift3d_policy_lifting_2d_foundation_models_for_robust_3d_robotic_manipulation/)  
 
 ## TL;DR
 

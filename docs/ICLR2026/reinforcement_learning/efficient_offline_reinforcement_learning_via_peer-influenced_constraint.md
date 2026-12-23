@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4423aba24ea83eba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/efficient_offline_reinforcement_learning_via_peer-influenced_constraint/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/efficient_offline_reinforcement_learning_via_peer-influenced_constraint/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Offline Reinforcement Learning via Peer-Influenced Constraint
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=bPWCIJyp1K](https://openreview.net/forum?id=bPWCIJyp1K)  
 **Code**: To be confirmed  
 **Area**: Offline Reinforcement Learning  
-**Keywords**: Offline Reinforcement Learning, Behavior Constraint, Peer State, Uncertainty Estimation, Ensemble Critic
+**Keywords**: Offline Reinforcement Learning, Behavior Constraint, Peer State, Uncertainty Estimation, Ensemble Critic  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/efficient_offline_reinforcement_learning_via_peer-influenced_constraint/](https://en.papernotes.org/ICLR2026/reinforcement_learning/efficient_offline_reinforcement_learning_via_peer-influenced_constraint/)  
 
 ## TL;DR
 

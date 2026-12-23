@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 5c48827950246ea2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/traf-align_trajectory-aware_feature_alignment_for_asynchronous_multi-agent_perce/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/traf-align_trajectory-aware_feature_alignment_for_asynchronous_multi-agent_perce/) for clean math rendering, diagrams, and cross-venue search.
+
 # TraF-Align: Trajectory-aware Feature Alignment for Asynchronous Multi-agent Perception
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.19391](https://arxiv.org/abs/2503.19391)  
 **Code**: None  
 **Area**: LLM Evaluation  
-**Keywords**: Cooperative Perception, Asynchronous Fusion, Feature Alignment, Trajectory Prediction, V2V Communication
+**Keywords**: Cooperative Perception, Asynchronous Fusion, Feature Alignment, Trajectory Prediction, V2V Communication  
+**Web**: [https://en.papernotes.org/CVPR2025/others/traf-align_trajectory-aware_feature_alignment_for_asynchronous_multi-agent_perce/](https://en.papernotes.org/CVPR2025/others/traf-align_trajectory-aware_feature_alignment_for_asynchronous_multi-agent_perce/)  
 
 ## TL;DR
 

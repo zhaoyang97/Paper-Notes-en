@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b7c0cc91cf0d74b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/coggen_a_cognitively_inspired_recursive_framework_for_deep_research_report_gener/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/coggen_a_cognitively_inspired_recursive_framework_for_deep_research_report_gener/) for clean math rendering, diagrams, and cross-venue search.
+
 # CogGen: A Cognitively Inspired Recursive Framework for Deep Research Report Generation
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.17072](https://arxiv.org/abs/2604.17072)  
 **Code**: [GitHub](https://github.com/NJUNLP/CogGen)  
 **Area**: Multimodal VLM  
-**Keywords**: Deep research report, recursive writing framework, multimodal fusion, cognitive load assessment, multi-agent
+**Keywords**: Deep research report, recursive writing framework, multimodal fusion, cognitive load assessment, multi-agent  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/coggen_a_cognitively_inspired_recursive_framework_for_deep_research_report_gener/](https://en.papernotes.org/ACL2026/multimodal_vlm/coggen_a_cognitively_inspired_recursive_framework_for_deep_research_report_gener/)  
 
 ## TL;DR
 CogGen proposes a multi-agent recursive framework that simulates the human cognitive writing process. It implements macro-cognitive loops for global restructuring, micro-cognitive loops for parallel chapter refinement, and Abstract Visual Representation (AVR) for semantic-level text-chart synergistic planning, achieving human expert-level performance on the OWID benchmark and surpassing Gemini Deep Research.

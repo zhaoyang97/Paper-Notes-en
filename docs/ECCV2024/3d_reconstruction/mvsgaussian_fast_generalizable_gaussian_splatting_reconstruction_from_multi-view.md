@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 48367e7681a90d16
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/mvsgaussian_fast_generalizable_gaussian_splatting_reconstruction_from_multi-view/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/mvsgaussian_fast_generalizable_gaussian_splatting_reconstruction_from_multi-view/) for clean math rendering, diagrams, and cross-venue search.
+
 # MVSGaussian: Fast Generalizable Gaussian Splatting Reconstruction from Multi-View Stereo
 
 **Conference**: ECCV 2024  
@@ -22,6 +25,7 @@ content_hash: 48367e7681a90d16
 **Code**: [https://github.com/TQTQliu/MVSGaussian](https://github.com/TQTQliu/MVSGaussian)  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: Gaussian Splatting, MVS, Generalizable Reconstruction, Hybrid Rendering, Per-scene Optimization  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/mvsgaussian_fast_generalizable_gaussian_splatting_reconstruction_from_multi-view/](https://en.papernotes.org/ECCV2024/3d_reconstruction/mvsgaussian_fast_generalizable_gaussian_splatting_reconstruction_from_multi-view/)  
 
 ## TL;DR
 This work integrates cost volume-based depth estimation from MVS with 3D Gaussian Splatting, enhancing generalization through hybrid rendering (splatting + volume rendering). It proposes a geometric-consistency-based point cloud aggregation strategy that allows per-scene optimization to surpass the performance of a 10-minute 3D-GS optimization in just 45 seconds.

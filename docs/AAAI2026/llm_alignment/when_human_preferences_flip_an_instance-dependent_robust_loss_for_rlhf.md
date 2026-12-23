@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1c0abca206f8974b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_alignment/when_human_preferences_flip_an_instance-dependent_robust_loss_for_rlhf/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_alignment/when_human_preferences_flip_an_instance-dependent_robust_loss_for_rlhf/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Human Preferences Flip: An Instance-Dependent Robust Loss for RLHF
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.00709](https://arxiv.org/abs/2512.00709)  
 **Code**: None  
 **Area**: LLM Alignment
-**Keywords**: RLHF, DPO, preference flipping, robust alignment, noisy annotation
+**Keywords**: RLHF, DPO, preference flipping, robust alignment, noisy annotation  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_alignment/when_human_preferences_flip_an_instance-dependent_robust_loss_for_rlhf/](https://en.papernotes.org/AAAI2026/llm_alignment/when_human_preferences_flip_an_instance-dependent_robust_loss_for_rlhf/)  
 
 ## TL;DR
 To address the pervasive "preference flipping" problem in human preference annotation, this paper proposes FA-DPO (Flipping-Aware DPO), which models the annotation process as a two-stage procedure consisting of "true human intent + instance-dependent flipping probability." By correcting the BT model loss and iteratively optimizing a flipping estimation module, FA-DPO substantially improves alignment robustness under various noise conditions, achieving up to a 16.7% gain over DPO when instance-dependent flipping rates are high.

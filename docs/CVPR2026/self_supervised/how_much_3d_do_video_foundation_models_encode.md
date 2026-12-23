@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5f12b3fc6b91786d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/how_much_3d_do_video_foundation_models_encode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/how_much_3d_do_video_foundation_models_encode/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Much 3D Do Video Foundation Models Encode?
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_How_Much_3D_Do_Video_Foundation_Models_Encode_CVPR_2026_paper.html)  
 **Code**: https://vidfm-3d-probe.github.io/ (Project Page)  
 **Area**: Self-Supervised / Representation Analysis (Probing Study)  
-**Keywords**: Video Foundation Models, 3D Perception, Probing, Video Diffusion Models, Geometric Reconstruction
+**Keywords**: Video Foundation Models, 3D Perception, Probing, Video Diffusion Models, Geometric Reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/how_much_3d_do_video_foundation_models_encode/](https://en.papernotes.org/CVPR2026/self_supervised/how_much_3d_do_video_foundation_models_encode/)  
 
 ## TL;DR
 The authors propose the first **model-agnostic** probing framework, using "frozen video foundation model features + shallow feed-forward heads predicting 3D point clouds/depth/camera poses" to quantify the internal 3D understanding of various video models. The conclusion is that leading video generation models trained only on 2D videos (such as WAN2.1-14B) exhibit strong emergent 3D perception, even surpassing expert models trained specifically on 3D data (e.g., Fast3R) in cross-domain scenarios.

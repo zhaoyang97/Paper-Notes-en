@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8bbcf3d02cc61aa2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/proofflow_a_dependency_graph_approach_to_faithful_proof_autoformalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/proofflow_a_dependency_graph_approach_to_faithful_proof_autoformalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProofFlow: A Dependency Graph Approach to Faithful Proof Autoformalization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=s9t2FJVsBH](https://openreview.net/forum?id=s9t2FJVsBH)  
 **Code**: https://github.com/Huawei-AI4Math/ProofFlow  
 **Area**: LLM Reasoning / Autoformalization / Theorem Proving  
-**Keywords**: Proof autoformalization, dependency graph, Lean 4, structural faithfulness, evaluation metrics
+**Keywords**: Proof autoformalization, dependency graph, Lean 4, structural faithfulness, evaluation metrics  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/proofflow_a_dependency_graph_approach_to_faithful_proof_autoformalization/](https://en.papernotes.org/ICLR2026/llm_reasoning/proofflow_a_dependency_graph_approach_to_faithful_proof_autoformalization/)  
 
 ## TL;DR
 ProofFlow decomposes a natural language proof into a Directed Acyclic Graph (DAG) characterizing step dependencies, and then formalizes each step into a high-level Lean 4 lemma with explicit dependencies. This preserves the logical structure of the original argument beyond mere "syntactic correctness." The authors also propose a comprehensive evaluation metric, PROOFSCORE, and a university-level benchmark, PROOFFLOWBENCH (184 problems), pushing autoformalization quality from a baseline of 0.279 to 0.545.

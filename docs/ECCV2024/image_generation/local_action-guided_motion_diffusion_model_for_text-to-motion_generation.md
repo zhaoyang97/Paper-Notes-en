@@ -10,11 +10,15 @@ date: 2026-05-08
 content_hash: f0d5b10da125ffc6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/local_action-guided_motion_diffusion_model_for_text-to-motion_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/local_action-guided_motion_diffusion_model_for_text-to-motion_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Local Action-Guided Motion Diffusion Model for Text-to-Motion Generation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.10528](https://arxiv.org/abs/2407.10528)  
-**Area**: Image Generation
+**Area**: Image Generation  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/local_action-guided_motion_diffusion_model_for_text-to-motion_generation/](https://en.papernotes.org/ECCV2024/image_generation/local_action-guided_motion_diffusion_model_for_text-to-motion_generation/)  
 
 ## TL;DR
 

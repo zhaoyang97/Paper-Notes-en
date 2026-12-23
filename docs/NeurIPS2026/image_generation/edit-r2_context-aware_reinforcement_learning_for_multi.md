@@ -13,13 +13,17 @@ date: 2026-12-01
 content_hash: 2606059500000000
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/edit-r2_context-aware_reinforcement_learning_for_multi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/edit-r2_context-aware_reinforcement_learning_for_multi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Edit-R2: Context-Aware Reinforcement Learning for Multi-Turn Image Editing
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2606.05950](https://arxiv.org/abs/2606.05950)  
 **Code**: [https://github.com/yuxiaooye/Edit-R2](https://github.com/yuxiaooye/Edit-R2)  
 **Area**: Image Generation  
-**Keywords**: Multi-Turn Image Editing, In-Context Image Editing, Reinforcement Learning, Unified Multimodal Models, IC-CoT
+**Keywords**: Multi-Turn Image Editing, In-Context Image Editing, Reinforcement Learning, Unified Multimodal Models, IC-CoT  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/edit-r2_context-aware_reinforcement_learning_for_multi/](https://en.papernotes.org/NeurIPS2026/image_generation/edit-r2_context-aware_reinforcement_learning_for_multi/)  
 
 ## TL;DR
 Edit-R2 resolves long-context attention dilution and cascading state contamination in multi-turn in-context image editing by explicitly reconstructing active session intent via In-Context Chain-of-Thought (IC-CoT) and jointly training discrete textual reasoning and continuous flow-matching visual generation with prefix-valid advantage refinement.

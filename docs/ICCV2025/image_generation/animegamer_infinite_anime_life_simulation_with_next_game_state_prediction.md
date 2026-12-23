@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 72b6c1feabf32dac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/animegamer_infinite_anime_life_simulation_with_next_game_state_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/animegamer_infinite_anime_life_simulation_with_next_game_state_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # AnimeGamer: Infinite Anime Life Simulation with Next Game State Prediction
 
 **Conference**: ICCV 2025
 **arXiv**: [2504.01014](https://arxiv.org/abs/2504.01014)  
 **Code**: [https://github.com/TencentARC/AnimeGamer](https://github.com/TencentARC/AnimeGamer)  
 **Area**: Image/Video Generation
-**Keywords**: infinite game generation, anime life simulation, multimodal large language model, video diffusion model, game state prediction
+**Keywords**: infinite game generation, anime life simulation, multimodal large language model, video diffusion model, game state prediction  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/animegamer_infinite_anime_life_simulation_with_next_game_state_prediction/](https://en.papernotes.org/ICCV2025/image_generation/animegamer_infinite_anime_life_simulation_with_next_game_state_prediction/)  
 
 ## TL;DR
 

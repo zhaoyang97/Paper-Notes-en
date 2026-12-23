@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b966bde1c1328113
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/enhancing_semi-supervised_learning_with_zero-shot_pseudolabels/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/enhancing_semi-supervised_learning_with_zero-shot_pseudolabels/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Semi-supervised Learning with Zero-shot Pseudolabels
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2502.12584](https://arxiv.org/abs/2502.12584)  
 **Code**: None  
 **Area**: Model Compression  
-**Keywords**: Semi-supervised learning, Knowledge distillation, Zero-shot pseudolabels, Foundation models, Small model training
+**Keywords**: Semi-supervised learning, Knowledge distillation, Zero-shot pseudolabels, Foundation models, Small model training  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/enhancing_semi-supervised_learning_with_zero-shot_pseudolabels/](https://en.papernotes.org/NeurIPS2025/model_compression/enhancing_semi-supervised_learning_with_zero-shot_pseudolabels/)  
 
 ## TL;DR
 ZeroMatch proposes a two-stage framework that combines the zero-shot pseudolabels of foundation models with semi-supervised learning: first initializing the student model with knowledge distillation, and then performing SSL training with an auxiliary KD loss to prevent catastrophic forgetting. It consistently outperforms standard SSL and zero-shot enhancement methods across six vision/NLP benchmarks.

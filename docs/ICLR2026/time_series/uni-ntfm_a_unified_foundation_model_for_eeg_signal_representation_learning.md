@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: cf3bcb7abb35ba68
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/uni-ntfm_a_unified_foundation_model_for_eeg_signal_representation_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/uni-ntfm_a_unified_foundation_model_for_eeg_signal_representation_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Uni-NTFM: A Unified Foundation Model for EEG Signal Representation Learning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.24222](https://arxiv.org/abs/2509.24222)  
 **Code**: [https://anonymous.4open.science/r/Uni-NTFM-0924](https://anonymous.4open.science/r/Uni-NTFM-0924)  
 **Area**: Time Series  
-**Keywords**: EEG, Foundation Model, Neural Topology, Mixture of Experts, Self-Supervised Learning, Brain-Computer Interface
+**Keywords**: EEG, Foundation Model, Neural Topology, Mixture of Experts, Self-Supervised Learning, Brain-Computer Interface  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/uni-ntfm_a_unified_foundation_model_for_eeg_signal_representation_learning/](https://en.papernotes.org/ICLR2026/time_series/uni-ntfm_a_unified_foundation_model_for_eeg_signal_representation_learning/)  
 
 ## TL;DR
 

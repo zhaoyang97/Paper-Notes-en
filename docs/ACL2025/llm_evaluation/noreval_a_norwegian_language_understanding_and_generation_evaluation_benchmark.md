@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 73d9fbf1dc1779a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/noreval_a_norwegian_language_understanding_and_generation_evaluation_benchmark/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/noreval_a_norwegian_language_understanding_and_generation_evaluation_benchmark/) for clean math rendering, diagrams, and cross-venue search.
+
 # NorEval: A Norwegian Language Understanding and Generation Evaluation Benchmark
 
 **Conference**: ACL 2025 (Findings)  
 **arXiv**: [2504.07749](https://arxiv.org/abs/2504.07749)  
 **Code**: [https://github.com/ltgoslo/noreval](https://github.com/ltgoslo/noreval)  
 **Area**: NLP Understanding / Evaluation Benchmarks  
-**Keywords**: Norwegian evaluation, language model benchmark, low-resource languages, multi-task evaluation, human baseline
+**Keywords**: Norwegian evaluation, language model benchmark, low-resource languages, multi-task evaluation, human baseline  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/noreval_a_norwegian_language_understanding_and_generation_evaluation_benchmark/](https://en.papernotes.org/ACL2025/llm_evaluation/noreval_a_norwegian_language_understanding_and_generation_evaluation_benchmark/)  
 
 ## TL;DR
 

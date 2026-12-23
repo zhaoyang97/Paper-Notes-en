@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: d4942a43bb28aaf5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/explainable_k_-means_neural_networks_for_multi-view_clustering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/explainable_k_-means_neural_networks_for_multi-view_clustering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Explainable K-means Neural Networks for Multi-view Clustering
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: d4942a43bb28aaf5
 **Code**: To be confirmed  
 **Area**: Explainability / Multi-view Clustering / Representation Learning  
 **Keywords**: Multi-view clustering, K-means, Kernel K-means, Explainable neural networks, Subspace learning, Three-layer optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/explainable_k_-means_neural_networks_for_multi-view_clustering/](https://en.papernotes.org/ICLR2026/interpretability/explainable_k_-means_neural_networks_for_multi-view_clustering/)  
 
 ## TL;DR
 Decomposes multi-view clustering into three layer optimization sub-problems: "linear clustering → non-linear clustering → multi-view fusion." Each layer is implemented by K-means / Kernel K-means objectives, assembled into an EKNN network where the **function of each layer is explainable**, thereby achieving a balance across effectiveness, efficiency, completeness, and consistency.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 1a921c215a6636ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/future-aware_interaction_network_for_motion_forecasting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/future-aware_interaction_network_for_motion_forecasting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Future-Aware Interaction Network For Motion Forecasting
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.06565](https://arxiv.org/abs/2503.06565)  
 **Code**: Unavailable (authors indicate code will be released upon acceptance)  
 **Area**: Autonomous Driving
-**Keywords**: Motion Forecasting, Mamba, State Space Model, Autonomous Driving, Trajectory Prediction
+**Keywords**: Motion Forecasting, Mamba, State Space Model, Autonomous Driving, Trajectory Prediction  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/future-aware_interaction_network_for_motion_forecasting/](https://en.papernotes.org/ICCV2025/autonomous_driving/future-aware_interaction_network_for_motion_forecasting/)  
 
 ## TL;DR
 

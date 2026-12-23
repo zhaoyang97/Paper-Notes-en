@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7baeb76963f6bc5a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_generation/scenetransporter_optimal_transport-guided_compositional_latent_diffusion_for_sin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_generation/scenetransporter_optimal_transport-guided_compositional_latent_diffusion_for_sin/) for clean math rendering, diagrams, and cross-venue search.
+
 # SceneTransporter: Optimal Transport-Guided Compositional Latent Diffusion for Single-Image Structured 3D Scene Generation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.22785](https://arxiv.org/abs/2602.22785)  
 **Code**: [Project Page](https://2019epwl.github.io/SceneTransporter/)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Structured 3D scenes, Optimal Transport, Compositional Diffusion, Instance Separation, Cross-attention Gating
+**Keywords**: Structured 3D scenes, Optimal Transport, Compositional Diffusion, Instance Separation, Cross-attention Gating  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_generation/scenetransporter_optimal_transport-guided_compositional_latent_diffusion_for_sin/](https://en.papernotes.org/ICLR2026/3d_generation/scenetransporter_optimal_transport-guided_compositional_latent_diffusion_for_sin/)  
 
 ## TL;DR
 

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: a592b8cf02829af3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/long-document_qa_with_chain-of-structured-thought_and_fine-tuned_slms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/long-document_qa_with_chain-of-structured-thought_and_fine-tuned_slms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Long-Document QA with Chain-of-Structured-Thought and Fine-Tuned SLMs
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: a592b8cf02829af3
 **Code**: [https://github.com/HKUSTDial/LiteCoST](https://github.com/HKUSTDial/LiteCoST)  
 **Area**: Information Retrieval / Long-Document QA / Structured Information Extraction  
 **Keywords**: Long-Document QA, Chain-of-Structured-Thought (CoST), Small Language Models, SFT, GRPO, Structured Output  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/long-document_qa_with_chain-of-structured-thought_and_fine-tuned_slms/](https://en.papernotes.org/ICLR2026/information_retrieval/long-document_qa_with_chain-of-structured-thought_and_fine-tuned_slms/)  
 
 ## TL;DR
 LiteCoST utilizes strong LLMs to rewrite "long-document QA" into auditable "extract-then-answer" trajectories. These structure-priority behaviors are distilled into 3B/7B small models via a dual-signal SFT→GRPO approach, allowing small models to reach parity with GPT-4o on financial, legal, and scientific long-document QA while reducing latency by 2–4 times.

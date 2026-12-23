@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8089329104b25289
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/prism_learning_a_shared_primitive_space_for_transferable_skeleton_action_represe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/prism_learning_a_shared_primitive_space_for_transferable_skeleton_action_represe/) for clean math rendering, diagrams, and cross-venue search.
+
 # PRISM: Learning a Shared Primitive Space for Transferable Skeleton Action Representation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_PRISM_Learning_a_Shared_Primitive_Space_for_Transferable_Skeleton_Action_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://walker1126.github.io/PRISM-project)  
 **Area**: Human Understanding / Skeleton Action Recognition  
-**Keywords**: Skeleton Actions, Motion Primitives, Transferable Representation, Motion-Static Decoupling, Long-tail Recognition
+**Keywords**: Skeleton Actions, Motion Primitives, Transferable Representation, Motion-Static Decoupling, Long-tail Recognition  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/prism_learning_a_shared_primitive_space_for_transferable_skeleton_action_represe/](https://en.papernotes.org/CVPR2026/human_understanding/prism_learning_a_shared_primitive_space_for_transferable_skeleton_action_represe/)  
 
 ## TL;DR
 PRISM represents skeleton actions as a "weighted combination of reusable atomic motion primitives" (primitive coefficient space). It first learns this physically interpretable, view-invariant structured representation using multi-view synthetic data through a generative objective, then sequentially transfers the same representation to classification and frame-wise detection via lightweight task heads. It consistently outperforms specialized models on long-tail, multi-label, and multi-view real-world datasets.

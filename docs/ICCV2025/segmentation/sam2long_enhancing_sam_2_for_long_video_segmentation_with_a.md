@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 1d5858df9afda60b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/sam2long_enhancing_sam_2_for_long_video_segmentation_with_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/sam2long_enhancing_sam_2_for_long_video_segmentation_with_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAM2Long: Enhancing SAM 2 for Long Video Segmentation with a Training-Free Memory Tree
 
 **Conference**: ICCV 2025
 **arXiv**: [2410.16268](https://arxiv.org/abs/2410.16268)  
 **Code**: [https://github.com/Mark12Ding/SAM2Long](https://github.com/Mark12Ding/SAM2Long)  
 **Area**: Segmentation / Video Object Segmentation
-**Keywords**: SAM 2, long video segmentation, memory tree, error accumulation, occlusion recovery, training-free
+**Keywords**: SAM 2, long video segmentation, memory tree, error accumulation, occlusion recovery, training-free  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/sam2long_enhancing_sam_2_for_long_video_segmentation_with_a/](https://en.papernotes.org/ICCV2025/segmentation/sam2long_enhancing_sam_2_for_long_video_segmentation_with_a/)  
 
 ## TL;DR
 To address the error accumulation caused by SAM 2's greedy selection strategy in long videos, this paper proposes a training-free constrained tree search memory strategy that maintains multiple segmentation paths and selects the optimal result at the video level, achieving an average improvement of 3.7 J&F across 9 VOS and 3 VOT benchmarks, with up to 5.3 gains on long-video scenarios.

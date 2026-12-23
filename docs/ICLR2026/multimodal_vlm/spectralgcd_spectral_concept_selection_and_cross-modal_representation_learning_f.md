@@ -16,10 +16,14 @@ date: 2026-05-08
 content_hash: f858ceb8462e97ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/spectralgcd_spectral_concept_selection_and_cross-modal_representation_learning_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/spectralgcd_spectral_concept_selection_and_cross-modal_representation_learning_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpectralGCD: Spectral Concept Selection and Cross-modal Representation Learning for Generalized Category Discovery
 
 **Conference**: ICLR 2026  
-**arXiv**: [2602.17395](https://arxiv.org/abs/2602.17395)
+**arXiv**: [2602.17395](https://arxiv.org/abs/2602.17395)  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/spectralgcd_spectral_concept_selection_and_cross-modal_representation_learning_f/](https://en.papernotes.org/ICLR2026/multimodal_vlm/spectralgcd_spectral_concept_selection_and_cross-modal_representation_learning_f/)  
 
 **Code**: [GitHub](https://github.com/miccunifi/SpectralGCD)
 

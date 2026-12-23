@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d50926720fe49d2e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/graph_learning/pasta_part-aware_sketch-to-3d_shape_generation_with_text-aligned_prior/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/graph_learning/pasta_part-aware_sketch-to-3d_shape_generation_with_text-aligned_prior/) for clean math rendering, diagrams, and cross-venue search.
+
 # PASTA: Part-Aware Sketch-to-3D Shape Generation with Text-Aligned Prior
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.12834](https://arxiv.org/abs/2503.12834)  
 **Code**: N/A  
 **Area**: 3D Vision / Graph Learning
-**Keywords**: Sketch-to-3D Generation, Part-Level Editing, Vision-Language Model, Graph Convolutional Network, Gaussian Mixture Model
+**Keywords**: Sketch-to-3D Generation, Part-Level Editing, Vision-Language Model, Graph Convolutional Network, Gaussian Mixture Model  
+**Web**: [https://en.papernotes.org/ICCV2025/graph_learning/pasta_part-aware_sketch-to-3d_shape_generation_with_text-aligned_prior/](https://en.papernotes.org/ICCV2025/graph_learning/pasta_part-aware_sketch-to-3d_shape_generation_with_text-aligned_prior/)  
 
 ## TL;DR
 This paper proposes the PASTA framework, which integrates VLM-derived text priors to compensate for semantic deficiencies in sketches, and introduces ISG-Net (a dual graph convolutional network comprising IndivGCN and PartGCN) to model inter-part structural relationships, achieving state-of-the-art sketch-to-3D shape generation and part-level editing.

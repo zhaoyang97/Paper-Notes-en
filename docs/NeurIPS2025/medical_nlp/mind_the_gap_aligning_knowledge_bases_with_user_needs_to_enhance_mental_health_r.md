@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3590d0252cb3eb11
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_nlp/mind_the_gap_aligning_knowledge_bases_with_user_needs_to_enhance_mental_health_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_nlp/mind_the_gap_aligning_knowledge_bases_with_user_needs_to_enhance_mental_health_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mind the Gap: Aligning Knowledge Bases with User Needs to Enhance Mental Health Retrieval
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.13626](https://arxiv.org/abs/2509.13626)  
 **Code**: None  
 **Area**: Medical Imaging
-**Keywords**: RAG, knowledge base augmentation, mental health, gap analysis, corpus expansion
+**Keywords**: RAG, knowledge base augmentation, mental health, gap analysis, corpus expansion  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_nlp/mind_the_gap_aligning_knowledge_bases_with_user_needs_to_enhance_mental_health_r/](https://en.papernotes.org/NeurIPS2025/medical_nlp/mind_the_gap_aligning_knowledge_bases_with_user_needs_to_enhance_mental_health_r/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 56b3277f293eaa2e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/editable_noise_map_inversion_encoding_target-image_into_noise_for_high-fidelity_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/editable_noise_map_inversion_encoding_target-image_into_noise_for_high-fidelity_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Editable Noise Map Inversion: Encoding Target-image into Noise For High-Fidelity Image Manipulation
 
 **Conference**: ICML 2025  
 **arXiv**: [2509.25776](https://arxiv.org/abs/2509.25776)  
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: Diffusion model inversion, image editing, noise map, DDIM inversion, attention control
+**Keywords**: Diffusion model inversion, image editing, noise map, DDIM inversion, attention control  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/editable_noise_map_inversion_encoding_target-image_into_noise_for_high-fidelity_/](https://en.papernotes.org/ICML2025/image_generation/editable_noise_map_inversion_encoding_target-image_into_noise_for_high-fidelity_/)  
 
 ## TL;DR
 

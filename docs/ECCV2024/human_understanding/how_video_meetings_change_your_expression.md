@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 008324d31c2c3021
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/how_video_meetings_change_your_expression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/how_video_meetings_change_your_expression/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Video Meetings Change Your Expression
 
 **Conference**: ECCV 2024  
 **arXiv**: [2406.00955](https://arxiv.org/abs/2406.00955)  
 **Code**: [https://facet.cs.columbia.edu](https://facet.cs.columbia.edu)  
 **Area**: Human Understanding  
-**Keywords**: facial expression, video conferencing, interpretability, generative domain translation, _beta_-VAE
+**Keywords**: facial expression, video conferencing, interpretability, generative domain translation, _beta_-VAE  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/how_video_meetings_change_your_expression/](https://en.papernotes.org/ECCV2024/human_understanding/how_video_meetings_change_your_expression/)  
 
 ## TL;DR
 

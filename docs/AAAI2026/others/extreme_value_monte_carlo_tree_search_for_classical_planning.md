@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: bf7f9f087d867058
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/extreme_value_monte_carlo_tree_search_for_classical_planning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/extreme_value_monte_carlo_tree_search_for_classical_planning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Extreme Value Monte Carlo Tree Search for Classical Planning
 
 **Conference**: AAAI 2026
 **arXiv**: [2405.18248](https://arxiv.org/abs/2405.18248)  
 **Code**: [https://github.com/guicho271828/pyperplan-mcts](https://github.com/guicho271828/pyperplan-mcts)  
 **Area**: Classical Planning / Search Algorithms
-**Keywords**: MCTS, Extreme Value Theory, UCB1-Uniform, Generalized Pareto, Classical Planning, Heuristic Search, Full Bellman Backup
+**Keywords**: MCTS, Extreme Value Theory, UCB1-Uniform, Generalized Pareto, Classical Planning, Heuristic Search, Full Bellman Backup  
+**Web**: [https://en.papernotes.org/AAAI2026/others/extreme_value_monte_carlo_tree_search_for_classical_planning/](https://en.papernotes.org/AAAI2026/others/extreme_value_monte_carlo_tree_search_for_classical_planning/)  
 
 ## TL;DR
 

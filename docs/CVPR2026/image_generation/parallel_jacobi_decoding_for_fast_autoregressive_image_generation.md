@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 92ff4238e4fc1ab9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/parallel_jacobi_decoding_for_fast_autoregressive_image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/parallel_jacobi_decoding_for_fast_autoregressive_image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Parallel Jacobi Decoding for Fast Autoregressive Image Generation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2606.05703](https://arxiv.org/abs/2606.05703)  
 **Code**: https://boyaliao.github.io/PJD/ (Project Page)  
 **Area**: Autoregressive Image Generation / Inference Acceleration  
-**Keywords**: Jacobi Decoding, Parallel Decoding, Training-free Acceleration, Spatial Locality, Autoregressive Image Generation
+**Keywords**: Jacobi Decoding, Parallel Decoding, Training-free Acceleration, Spatial Locality, Autoregressive Image Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/parallel_jacobi_decoding_for_fast_autoregressive_image_generation/](https://en.papernotes.org/CVPR2026/image_generation/parallel_jacobi_decoding_for_fast_autoregressive_image_generation/)  
 
 ## TL;DR
 Addressing the "token-by-token serial, extremely slow inference" bottleneck in autoregressive (AR) image generation, this paper proposes a training-free **Parallel Jacobi Decoding (PJD)**. It transforms the 1D Jacobi draft into a 2D "row-parallel" expansion along the image grid, utilizing a row-causal attention mask to suppress error accumulation. It achieves 4.8×–6.4× speedup on Lumina-mGPT / LlamaGen with negligible impact on image quality.

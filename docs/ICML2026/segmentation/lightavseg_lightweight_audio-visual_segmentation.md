@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4d8805fc57a100d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/segmentation/lightavseg_lightweight_audio-visual_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/segmentation/lightavseg_lightweight_audio-visual_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # LightAVSeg: Lightweight Audio-Visual Segmentation
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.08805](https://arxiv.org/abs/2605.08805)  
 **Code**: None  
 **Area**: Audio-Visual Segmentation / Mobile Inference / Cross-modal Interaction  
-**Keywords**: AVS, Channel Modulation, Linear Complexity, SeaFormer, Mobile CPU
+**Keywords**: AVS, Channel Modulation, Linear Complexity, SeaFormer, Mobile CPU  
+**Web**: [https://en.papernotes.org/ICML2026/segmentation/lightavseg_lightweight_audio-visual_segmentation/](https://en.papernotes.org/ICML2026/segmentation/lightavseg_lightweight_audio-visual_segmentation/)  
 
 ## TL;DR
 LightAVSeg decouples "semantic filtering (what)" and "spatial localization (where)" by replacing $\mathcal{O}(N^2)$ cross-modal attention with global channel modulation. This allows the AVS model to achieve 50.4 mIoU (MS3) with only 20.5M parameters and reach an on-device latency of 163.4 ms on Snapdragon 8 Elite, which is approximately $8\times$ faster than AVSegFormer-R50.

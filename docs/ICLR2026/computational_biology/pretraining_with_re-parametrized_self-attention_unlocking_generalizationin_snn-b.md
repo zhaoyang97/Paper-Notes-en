@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 535ad975f24717d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/pretraining_with_re-parametrized_self-attention_unlocking_generalizationin_snn-b/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/pretraining_with_re-parametrized_self-attention_unlocking_generalizationin_snn-b/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pretraining with Re-parametrized Self-Attention: Unlocking Generalization in SNN-Based Neural Decoding Across Time, Brains, and Tasks
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZsvGCzpaVD](https://openreview.net/forum?id=ZsvGCzpaVD)  
 **Code**: https://github.com (The paper refers to "RAT SNN GitHub", specific URL TBD ⚠️ subject to the original text)  
 **Area**: Computational Neuroscience / Spiking Neural Networks / BCI Neural Decoding  
-**Keywords**: Spiking Neural Networks (SNN), Re-parameterized Self-Attention, Brain-Computer Interface (BCI), Cross-condition Pre-training, Low-power Decoding
+**Keywords**: Spiking Neural Networks (SNN), Re-parameterized Self-Attention, Brain-Computer Interface (BCI), Cross-condition Pre-training, Low-power Decoding  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/pretraining_with_re-parametrized_self-attention_unlocking_generalizationin_snn-b/](https://en.papernotes.org/ICLR2026/computational_biology/pretraining_with_re-parametrized_self-attention_unlocking_generalizationin_snn-b/)  
 
 ## TL;DR
 This paper proposes RAT SNN—a lightweight spiking neural network that integrates "re-parameterized spiking self-attention + multi-timescale spiking neurons + multi-stage cross-condition pre-training." Designed to decode motor intent from cortical spike trains, it achieves accuracy comparable to mainstream ANN decoders with only 600,000 parameters and pure addition (AC) operations during inference. It enables rapid generalization across time, subjects, and tasks, targeting the strict power constraints of fully implantable brain-computer interfaces (fully iBMI).

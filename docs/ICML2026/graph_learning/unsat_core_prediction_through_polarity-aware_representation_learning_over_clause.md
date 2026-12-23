@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d9fa3297e93922c7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/graph_learning/unsat_core_prediction_through_polarity-aware_representation_learning_over_clause/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/graph_learning/unsat_core_prediction_through_polarity-aware_representation_learning_over_clause/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unsat Core Prediction through Polarity-Aware Representation Learning over Clause-Literal Hypergraphs
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.04819](https://arxiv.org/abs/2605.04819)  
 **Code**: None  
 **Area**: Graph Learning / Neuro-Symbolic Reasoning / SAT Solving  
-**Keywords**: SAT, unsat core, Hypergraph Neural Networks, polarity invariant-equivariant decomposition, consistency regularization
+**Keywords**: SAT, unsat core, Hypergraph Neural Networks, polarity invariant-equivariant decomposition, consistency regularization  
+**Web**: [https://en.papernotes.org/ICML2026/graph_learning/unsat_core_prediction_through_polarity-aware_representation_learning_over_clause/](https://en.papernotes.org/ICML2026/graph_learning/unsat_core_prediction_through_polarity-aware_representation_learning_over_clause/)  
 
 ## TL;DR
 Ours models CNF formulas as a "clause-literal hypergraph + clause interaction graph" and decomposes variable-level representations into polarity-invariant and polarity-equivariant components. By training with polarity-flip consistency regularization, the prediction accuracy for unsat-core variables is significantly improved.

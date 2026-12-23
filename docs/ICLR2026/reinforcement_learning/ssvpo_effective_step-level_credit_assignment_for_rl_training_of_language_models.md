@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c2fda24152055edb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/ssvpo_effective_step-level_credit_assignment_for_rl_training_of_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/ssvpo_effective_step-level_credit_assignment_for_rl_training_of_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # SSVPO: Toward Effective Step-level Credit Assignment for Language Model RL Training
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=g33DGvnHYd](https://openreview.net/forum?id=g33DGvnHYd)  
 **Code**: Anonymous repository (to be open-sourced upon acceptance, see Appendix F)  
 **Area**: Reinforcement Learning / LLM Reasoning / Credit Assignment  
-**Keywords**: Step-level Credit Assignment, Sequential Shapley Value, Insertion MDP, RLVR, Inference Efficiency
+**Keywords**: Step-level Credit Assignment, Sequential Shapley Value, Insertion MDP, RLVR, Inference Efficiency  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/ssvpo_effective_step-level_credit_assignment_for_rl_training_of_language_models/](https://en.papernotes.org/ICLR2026/reinforcement_learning/ssvpo_effective_step-level_credit_assignment_for_rl_training_of_language_models/)  
 
 ## TL;DR
 SSVPO draws inspiration from Shapley Values in multi-agent RL (MARL), treating each step in a reasoning chain as an "agent." Through an Insertion MDP, it rearranges steps into various new chains to measure the marginal contribution of each step (Sequential Shapley Value). This value serves as the advantage baseline for PPO-based policy optimization. It provides fair credit assignment for partially correct chains and identifies zero-contribution steps to shorten reasoning chains. On 7 mathematical reasoning benchmarks, SSVPO outperforms RLOO, GRPO, DAPO, VinePPO, and SPO, achieving up to a +11.6% accuracy gain, -18.1% token usage, and 1.6x inference efficiency.

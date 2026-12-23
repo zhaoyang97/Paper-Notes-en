@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a577f4ecfceab1b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/anchor-guided_gradient_alignment_for_incomplete_multimodal_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/anchor-guided_gradient_alignment_for_incomplete_multimodal_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Anchor-Guided Gradient Alignment for Incomplete Multimodal Learning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Guan_Anchor-Guided_Gradient_Alignment_for_Incomplete_Multimodal_Learning_CVPR_2026_paper.html)  
 **Code**: Yes (The paper states "available at this repository", specific link not provided ⚠️ subject to the original text)  
 **Area**: Multimodal VLM / Incomplete Multimodal Learning  
-**Keywords**: Incomplete Multimodal Learning, Gradient Alignment, Optimization Anchor, Modality Reconstruction, Curriculum Learning
+**Keywords**: Incomplete Multimodal Learning, Gradient Alignment, Optimization Anchor, Modality Reconstruction, Curriculum Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/anchor-guided_gradient_alignment_for_incomplete_multimodal_learning/](https://en.papernotes.org/CVPR2026/multimodal_vlm/anchor-guided_gradient_alignment_for_incomplete_multimodal_learning/)  
 
 ## TL;DR
 Addressing the learning imbalance problem where "reconstructed samples dominate optimization and suppress the representation of complete samples" under high missing rates, ANGA constructs optimization anchors using complete samples and aligns the gradients of reconstructed samples toward these anchors (three-stage modulation within a conical region). Coupled with a Semantic Enhancement Adapter that generates dynamic prompts from retrieved instances, it consistently outperforms SOTAs like RAGPT on three datasets.

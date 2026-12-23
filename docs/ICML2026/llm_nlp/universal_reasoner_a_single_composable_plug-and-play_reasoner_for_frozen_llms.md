@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eb8e9930d40966ee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_nlp/universal_reasoner_a_single_composable_plug-and-play_reasoner_for_frozen_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_nlp/universal_reasoner_a_single_composable_plug-and-play_reasoner_for_frozen_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Universal Reasoner: Composable Plug-and-Play Reasoners for Frozen LLMs
 
 **Conference**: ICML 2026  
 **arXiv**: [2505.19075](https://arxiv.org/abs/2505.19075)  
 **Code**: https://github.com/hangeol/UniR  
 **Area**: LLM Reasoning  
-**Keywords**: Reasoning Enhancement, Modular Reasoning, Composable Reasoning, Frozen LLM, Verifiable Rewards
+**Keywords**: Reasoning Enhancement, Modular Reasoning, Composable Reasoning, Frozen LLM, Verifiable Rewards  
+**Web**: [https://en.papernotes.org/ICML2026/llm_nlp/universal_reasoner_a_single_composable_plug-and-play_reasoner_for_frozen_llms/](https://en.papernotes.org/ICML2026/llm_nlp/universal_reasoner_a_single_composable_plug-and-play_reasoner_for_frozen_llms/)  
 
 ## TL;DR
 The authors propose Universal Reasoner (UniR), which trains independent lightweight reasoning modules to capture reward-oriented behaviors. At inference, these modules are combined with frozen LLMs via logit superposition, enabling reasoning enhancement without fine-tuning the backbone, cross-model scale transfer, and multi-task composition.

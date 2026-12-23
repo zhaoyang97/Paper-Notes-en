@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5b8da32056ff05b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/p-less_sampling_a_robust_hyperparameter-free_approach_for_llm_decoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/p-less_sampling_a_robust_hyperparameter-free_approach_for_llm_decoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # p-less Sampling: A Robust Hyperparameter-Free Approach for LLM Decoding
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ItFuNJQGH4](https://openreview.net/forum?id=ItFuNJQGH4)  
 **Code**: Open sourced (provided in footnotes, not explicitly listed in the body)  
 **Area**: LLM (Other)  
-**Keywords**: Truncation Sampling, Hyperparameter-Free Decoding, Information Theory, Collision Entropy, Temperature Robustness
+**Keywords**: Truncation Sampling, Hyperparameter-Free Decoding, Information Theory, Collision Entropy, Temperature Robustness  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/p-less_sampling_a_robust_hyperparameter-free_approach_for_llm_decoding/](https://en.papernotes.org/ICLR2026/llm_nlp/p-less_sampling_a_robust_hyperparameter-free_approach_for_llm_decoding/)  
 
 ## TL;DR
 This paper proposes p-less sampling: a **completely hyperparameter-free** truncation decoding method. At each step, it uses the "collision probability" $\sum_v P_\theta(v)^2$ of the entire token distribution as a dynamic truncation threshold. It outperforms methods like top-p and min-p in mathematics, logical reasoning, and creative writing, showing minimal degradation at high temperatures while offering faster inference.

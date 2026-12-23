@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: fcd30e66ccd64bca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/almieyar-oryx-bloombench_a_bilingual_multimodal_benchmark_for_cognitively_inform/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/almieyar-oryx-bloombench_a_bilingual_multimodal_benchmark_for_cognitively_inform/) for clean math rendering, diagrams, and cross-venue search.
+
 # Almieyar-Oryx-BloomBench: A Bilingual Multimodal Benchmark for Cognitively Informed Evaluation of Vision-Language Models
 
 **Conference**: ACL2026 Findings  
@@ -22,6 +25,7 @@ content_hash: fcd30e66ccd64bca
 **Code**: https://github.com/qcri/Almieyar-Oryx-BloomBench  
 **Area**: Multimodal VLM / Evaluation Benchmark  
 **Keywords**: Bloom's Taxonomy, Multimodal Evaluation, Bilingual (English-Arabic), Cognitive Diagnosis, Likelihood-based Scoring  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/almieyar-oryx-bloombench_a_bilingual_multimodal_benchmark_for_cognitively_inform/](https://en.papernotes.org/ACL2026/multimodal_vlm/almieyar-oryx-bloombench_a_bilingual_multimodal_benchmark_for_cognitively_inform/)  
 
 ## TL;DR
 BloomBench reconstructs VLM evaluation using Bloom’s cognitive taxonomy by organizing 7,747 bilingual image-text QA samples into 6 cognitive levels and 106 task types. It finds that high scores in current VLMs often mask significant shortcomings in factual recall, creative synthesis, and cross-lingual reasoning.

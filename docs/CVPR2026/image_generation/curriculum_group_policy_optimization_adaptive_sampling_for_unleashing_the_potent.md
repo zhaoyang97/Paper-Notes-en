@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 669dd01f1e159c2a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/curriculum_group_policy_optimization_adaptive_sampling_for_unleashing_the_potent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/curriculum_group_policy_optimization_adaptive_sampling_for_unleashing_the_potent/) for clean math rendering, diagrams, and cross-venue search.
+
 # Curriculum Group Policy Optimization: Adaptive Sampling for Unleashing the Potential of Text-to-Image Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Curriculum_Group_Policy_Optimization_Adaptive_Sampling_for_Unleashing_the_Potential_CVPR_2026_paper.html)  
 **Code**: https://github.com/PRIS-CV/CGPO  
 **Area**: Text-to-Image / Reinforcement Learning / GRPO  
-**Keywords**: GRPO, T2I, Curriculum Learning, Adaptive Sampling, Reward Variance
+**Keywords**: GRPO, T2I, Curriculum Learning, Adaptive Sampling, Reward Variance  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/curriculum_group_policy_optimization_adaptive_sampling_for_unleashing_the_potent/](https://en.papernotes.org/CVPR2026/image_generation/curriculum_group_policy_optimization_adaptive_sampling_for_unleashing_the_potent/)  
 
 ## TL;DR
 To address the issue in GRPO training for text-to-image (T2I) where "uniform sampling causes half the prompts to yield no learning gain," CGPO utilizes the **reward variance** of an image group per prompt as an online signal for "partially mastered but unstable" learning. By adaptively increase sampling for prompts in this learning "sweet spot" and applying proportional fairness for category calibration, CGPO achieves performance gains and accelerates training speed by 2x on GenEval, T2I-CompBench++, and DPG Bench.

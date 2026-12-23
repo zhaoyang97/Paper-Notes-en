@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c0b40968d4e8cbf6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/causal_inference/causal-jepa_learning_world_models_through_object-level_latent_masking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/causal_inference/causal-jepa_learning_world_models_through_object-level_latent_masking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Causal-JEPA: Learning World Models through Object-Level Latent Masking
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: c0b40968d4e8cbf6
 **Code**: https://github.com/galilai-group/cjepa  
 **Area**: Causal Inference/World Models  
 **Keywords**: World Models, Object-level Masking, JEPA, Causal Inductive Bias, Object-centric Representations  
+**Web**: [https://en.papernotes.org/ICML2026/causal_inference/causal-jepa_learning_world_models_through_object-level_latent_masking/](https://en.papernotes.org/ICML2026/causal_inference/causal-jepa_learning_world_models_through_object-level_latent_masking/)  
 
 ## TL;DR
 

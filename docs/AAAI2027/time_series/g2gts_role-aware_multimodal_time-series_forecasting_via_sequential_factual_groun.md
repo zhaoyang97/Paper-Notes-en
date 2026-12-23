@@ -14,12 +14,16 @@ tags:
 content_hash: c3f309215454a2a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/time_series/g2gts_role-aware_multimodal_time-series_forecasting_via_sequential_factual_groun/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/time_series/g2gts_role-aware_multimodal_time-series_forecasting_via_sequential_factual_groun/) for clean math rendering, diagrams, and cross-venue search.
+
 # G2GTS: Role-Aware Multimodal Time-Series Forecasting via Sequential Factual Grounding and Predictive Guidance
 
 **Conference**: AAAI 2027 (acceptance reported by the authors; not independently verified)  
 **arXiv**: [2612.05442](https://arxiv.org/abs/2612.05442)  
 **Area**: Time Series  
-**Keywords**: multimodal time-series forecasting, factual grounding, predictive guidance, adaptive gating, contrastive learning
+**Keywords**: multimodal time-series forecasting, factual grounding, predictive guidance, adaptive gating, contrastive learning  
+**Web**: [https://en.papernotes.org/AAAI2027/time_series/g2gts_role-aware_multimodal_time-series_forecasting_via_sequential_factual_groun/](https://en.papernotes.org/AAAI2027/time_series/g2gts_role-aware_multimodal_time-series_forecasting_via_sequential_factual_groun/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7549e1af2d72781b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/reinforcement_learning/easy_samples_are_all_you_need_self-evolving_llms_via_data-efficient_reinforcemen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/reinforcement_learning/easy_samples_are_all_you_need_self-evolving_llms_via_data-efficient_reinforcemen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Easy Samples Are All You Need: Self-Evolving LLMs via Data-Efficient Reinforcement Learning
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.18639](https://arxiv.org/abs/2604.18639)  
 **Code**: [https://github.com/YuZhiyin/EasyRL](https://github.com/YuZhiyin/EasyRL)  
 **Area**: Reinforcement Learning / Data-Efficient Training  
-**Keywords**: Data-Efficient RL, Self-Evolving LLM, Pseudo-labeling, Easy-to-Hard, Cognitive Learning Theory
+**Keywords**: Data-Efficient RL, Self-Evolving LLM, Pseudo-labeling, Easy-to-Hard, Cognitive Learning Theory  
+**Web**: [https://en.papernotes.org/ACL2026/reinforcement_learning/easy_samples_are_all_you_need_self-evolving_llms_via_data-efficient_reinforcemen/](https://en.papernotes.org/ACL2026/reinforcement_learning/easy_samples_are_all_you_need_self-evolving_llms_via_data-efficient_reinforcemen/)  
 
 ## TL;DR
 

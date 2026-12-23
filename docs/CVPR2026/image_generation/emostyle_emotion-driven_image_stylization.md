@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1f66771d4dab7d59
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/emostyle_emotion-driven_image_stylization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/emostyle_emotion-driven_image_stylization/) for clean math rendering, diagrams, and cross-venue search.
+
 # EmoStyle: Emotion-Driven Image Stylization
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 1f66771d4dab7d59
 **Code**: Project Page https://vcc.tech/research/2026/EmoStyle (No public repository visible)  
 **Area**: Image Generation / Style Transfer / Affective Computing  
 **Keywords**: Emotion-driven stylization, Emotion-content reasoning, Style quantization, VQ style dictionary, Flow matching  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/emostyle_emotion-driven_image_stylization/](https://en.papernotes.org/CVPR2026/image_generation/emostyle_emotion-driven_image_stylization/)  
 
 ## TL;DR
 EmoStyle proposes the new task of "Affective Image Stylization (AIS)"—rendering a content image into an artistic style that evokes a target emotion using only a single emotion word (e.g., "fear", "awe"). This is achieved via an emotion-content reasoner that fuses emotion and content into style queries, and a style quantizer that discretizes continuous features into "per-emotion" style codebooks, improving the Emo-A metric from ~24% to 33.36%.

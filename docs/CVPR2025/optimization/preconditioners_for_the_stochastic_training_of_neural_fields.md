@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 01f3bec65f46b910
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/optimization/preconditioners_for_the_stochastic_training_of_neural_fields/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/optimization/preconditioners_for_the_stochastic_training_of_neural_fields/) for clean math rendering, diagrams, and cross-venue search.
+
 # Preconditioners for the Stochastic Training of Neural Fields
 
 **Conference**: CVPR 2025  
 **arXiv**: [2402.08784](https://arxiv.org/abs/2402.08784)  
 **Code**: [https://github.com/sfchng/preconditioner_neural_fields](https://github.com/sfchng/preconditioner_neural_fields)  
 **Area**: Optimization  
-**Keywords**: Neural Fields, Preconditioner, Stochastic Optimization, Curvature-aware, Activation Function
+**Keywords**: Neural Fields, Preconditioner, Stochastic Optimization, Curvature-aware, Activation Function  
+**Web**: [https://en.papernotes.org/CVPR2025/optimization/preconditioners_for_the_stochastic_training_of_neural_fields/](https://en.papernotes.org/CVPR2025/optimization/preconditioners_for_the_stochastic_training_of_neural_fields/)  
 
 ## TL;DR
 

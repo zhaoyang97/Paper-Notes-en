@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a0ea2475d3f31a59
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/learning_affine_correspondences_by_integrating_geometric_constraints/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/learning_affine_correspondences_by_integrating_geometric_constraints/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Affine Correspondences by Integrating Geometric Constraints
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.04834](https://arxiv.org/abs/2504.04834)  
 **Code**: [GitHub](https://github.com/stilcrad/DenseAffine)  
 **Area**: Human understanding  
-**Keywords**: affine correspondence, dense matching, epipolar geometry, Sampson distance, pose estimation
+**Keywords**: affine correspondence, dense matching, epipolar geometry, Sampson distance, pose estimation  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/learning_affine_correspondences_by_integrating_geometric_constraints/](https://en.papernotes.org/CVPR2025/human_understanding/learning_affine_correspondences_by_integrating_geometric_constraints/)  
 
 ## TL;DR
 

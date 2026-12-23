@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 6a918ff70e1c002f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/judo_a_juxtaposed_domain-oriented_multimodal_reasoner_for_industrial_anomaly_qa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/judo_a_juxtaposed_domain-oriented_multimodal_reasoner_for_industrial_anomaly_qa/) for clean math rendering, diagrams, and cross-venue search.
+
 # JUDO: A Juxtaposed Domain-Oriented Multimodal Reasoner for Industrial Anomaly QA
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 6a918ff70e1c002f
 **Code**: [https://github.com/woodavid31/JUDO](https://github.com/woodavid31/JUDO)  
 **Area**: Multimodal VLM / Industrial Anomaly Understanding  
 **Keywords**: Industrial Anomaly Detection, Large Multimodal Models, Domain Knowledge Internalization, Juxtaposed Reasoning, Anomaly Segmentation, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/judo_a_juxtaposed_domain-oriented_multimodal_reasoner_for_industrial_anomaly_qa/](https://en.papernotes.org/ICLR2026/vlm_reasoning/judo_a_juxtaposed_domain-oriented_multimodal_reasoner_for_industrial_anomaly_qa/)  
 
 ## TL;DR
 JUDO utilizes "juxtaposed normal-defect images" for fine-grained segmentation reasoning, internalizes industrial domain knowledge into model parameters via SFT, and unifies visual grounding with domain semantics using multi-reward GRPO. Using a 7B model, it outperforms GPT-4o and Qwen2.5-VL on the MMAD benchmark.

@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 90d18df3e5eefe9a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/federated_active_learning_extreme_noniid/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/federated_active_learning_extreme_noniid/) for clean math rendering, diagrams, and cross-venue search.
+
 # Federated Active Learning Under Extreme Non-IID and Global Class Imbalance
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.10341](https://arxiv.org/abs/2603.10341)  
 **Code**: [GitHub](https://github.com/chenchenzong/FairFAL)  
 **Area**: Safety  
-**Keywords**: Federated Learning, Active Learning, non-IID, Class Imbalance, query selection, class-fair sampling, prototype-guided
+**Keywords**: Federated Learning, Active Learning, non-IID, Class Imbalance, query selection, class-fair sampling, prototype-guided  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/federated_active_learning_extreme_noniid/](https://en.papernotes.org/CVPR2026/llm_safety/federated_active_learning_extreme_noniid/)  
 
 ## TL;DR
 

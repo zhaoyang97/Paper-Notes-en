@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ab829d4a62e8bb12
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/behavioral_analysis_of_information_salience_in_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/behavioral_analysis_of_information_salience_in_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Behavioral Analysis of Information Salience in Large Language Models
 
 **Conference**: ACL 2025 (Findings)  
 **arXiv**: [2502.14613](https://arxiv.org/abs/2502.14613)  
 **Code**: None  
 **Area**: LLM Analysis / NLP  
-**Keywords**: Information Salience, Summarization, Content Selection, QUD, Behavioral Analysis
+**Keywords**: Information Salience, Summarization, Content Selection, QUD, Behavioral Analysis  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/behavioral_analysis_of_information_salience_in_large_language_models/](https://en.papernotes.org/ACL2025/llm_nlp/behavioral_analysis_of_information_salience_in_large_language_models/)  
 
 ## TL;DR
 

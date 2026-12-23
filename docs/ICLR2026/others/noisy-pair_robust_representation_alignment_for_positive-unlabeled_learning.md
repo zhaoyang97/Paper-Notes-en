@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 09d7978f96ae2d46
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/noisy-pair_robust_representation_alignment_for_positive-unlabeled_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/noisy-pair_robust_representation_alignment_for_positive-unlabeled_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Noisy-Pair Robust Representation Alignment for Positive-Unlabeled Learning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.01278](https://arxiv.org/abs/2510.01278)  
 **Code**: [https://github.com/Hengwei-Zhao96/NcPU](https://github.com/Hengwei-Zhao96/NcPU)  
 **Area**: Others / Weakly Supervised Learning  
-**Keywords**: PU Learning, Non-contrastive Representation Learning, Noisy-pair Robustness, Pseudo-label Disambiguation, EM Framework
+**Keywords**: PU Learning, Non-contrastive Representation Learning, Noisy-pair Robustness, Pseudo-label Disambiguation, EM Framework  
+**Web**: [https://en.papernotes.org/ICLR2026/others/noisy-pair_robust_representation_alignment_for_positive-unlabeled_learning/](https://en.papernotes.org/ICLR2026/others/noisy-pair_robust_representation_alignment_for_positive-unlabeled_learning/)  
 
 ## TL;DR
 

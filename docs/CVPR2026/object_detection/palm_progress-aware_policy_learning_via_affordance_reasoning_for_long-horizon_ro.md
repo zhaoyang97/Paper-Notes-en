@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 73884d14d4b53d6a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/palm_progress-aware_policy_learning_via_affordance_reasoning_for_long-horizon_ro/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/palm_progress-aware_policy_learning_via_affordance_reasoning_for_long-horizon_ro/) for clean math rendering, diagrams, and cross-venue search.
+
 # PALM: Progress-Aware Policy Learning via Affordance Reasoning for Long-Horizon Robotic Manipulation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2601.07060](https://arxiv.org/abs/2601.07060)  
 **Code**: [Project Page](https://plan-lab.github.io/palm)  
 **Area**: Object Detection / Robotic Manipulation / VLA Model  
-**Keywords**: Long-horizon manipulation, affordance reasoning, progress-awareness, vision-language-action model, Diffusion Transformer
+**Keywords**: Long-horizon manipulation, affordance reasoning, progress-awareness, vision-language-action model, Diffusion Transformer  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/palm_progress-aware_policy_learning_via_affordance_reasoning_for_long-horizon_ro/](https://en.papernotes.org/CVPR2026/object_detection/palm_progress-aware_policy_learning_via_affordance_reasoning_for_long-horizon_ro/)  
 
 ## TL;DR
 

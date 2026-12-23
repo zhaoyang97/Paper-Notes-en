@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1794664e72aa355b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_efficiency/kv_latent_cache_reduction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_efficiency/kv_latent_cache_reduction/) for clean math rendering, diagrams, and cross-venue search.
+
 # KV-Latent: Dimensional-level KV Cache Reduction with Frequency-aware Rotary Positional Embedding
 
 **Conference**: ACL 2025  
 **arXiv**: [2507.11273](https://arxiv.org/abs/2507.11273)  
 **Code**: [https://github.com/ShiLuohe/KV-Latent](https://github.com/ShiLuohe/KV-Latent)  
 **Area**: LLM Efficiency  
-**Keywords**: KV Cache compression, attention head dimension reduction, RoPE frequency awareness, knowledge distillation, inference acceleration
+**Keywords**: KV Cache compression, attention head dimension reduction, RoPE frequency awareness, knowledge distillation, inference acceleration  
+**Web**: [https://en.papernotes.org/ACL2025/llm_efficiency/kv_latent_cache_reduction/](https://en.papernotes.org/ACL2025/llm_efficiency/kv_latent_cache_reduction/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d026516b54ee4fbe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/beyond_additive_decompositions_interpretability_through_separability/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/beyond_additive_decompositions_interpretability_through_separability/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Additive Decompositions: Interpretability Through Separability
 
 **Conference**: ICML2026  
 **arXiv**: [2605.31200](https://arxiv.org/abs/2605.31200)  
 **Code**: https://github.com/jyliuu/TSL  
 **Area**: Interpretability  
-**Keywords**: Interpretable Machine Learning, Tensor Separable Learning, Separable Models, Partial Dependence Analysis, Glass-box Models
+**Keywords**: Interpretable Machine Learning, Tensor Separable Learning, Separable Models, Partial Dependence Analysis, Glass-box Models  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/beyond_additive_decompositions_interpretability_through_separability/](https://en.papernotes.org/ICML2026/interpretability/beyond_additive_decompositions_interpretability_through_separability/)  
 
 ## TL;DR
 

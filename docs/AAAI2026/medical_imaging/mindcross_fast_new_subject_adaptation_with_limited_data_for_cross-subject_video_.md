@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 6c9bab2364cc8cc2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/mindcross_fast_new_subject_adaptation_with_limited_data_for_cross-subject_video_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/mindcross_fast_new_subject_adaptation_with_limited_data_for_cross-subject_video_/) for clean math rendering, diagrams, and cross-venue search.
+
 # MindCross: Fast New Subject Adaptation with Limited Data for Cross-subject Video Reconstruction from Brain Signals
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.14196](https://arxiv.org/abs/2511.14196)  
 **Code**: [GitHub](https://github.com/XuanhaoLiu/MindCross)  
 **Area**: Brain Signal Decoding / Brain-Computer Interface
-**Keywords**: Cross-subject brain decoding, video reconstruction, fMRI, EEG, fast adaptation, shared-specific encoder, Top-K collaboration
+**Keywords**: Cross-subject brain decoding, video reconstruction, fMRI, EEG, fast adaptation, shared-specific encoder, Top-K collaboration  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/mindcross_fast_new_subject_adaptation_with_limited_data_for_cross-subject_video_/](https://en.papernotes.org/AAAI2026/medical_imaging/mindcross_fast_new_subject_adaptation_with_limited_data_for_cross-subject_video_/)  
 
 ## TL;DR
 This paper proposes MindCross, a cross-subject brain decoding framework that learns subject-independent information via a shared encoder and subject-specific information via $N$ individual encoders. Combined with a fast calibration stage and a Top-K collaborative decoding module, a single unified model achieves performance comparable to per-subject models on fMRI/EEG-to-video benchmarks, with new subject adaptation requiring only minimal data and time (~1s vs. 5–17s for baselines).

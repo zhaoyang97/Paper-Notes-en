@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a9d5a2671669fc8c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/interpretability/probing_the_geometry_of_truth_consistency_and_generalization_of_truth_directions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/interpretability/probing_the_geometry_of_truth_consistency_and_generalization_of_truth_directions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Probing the Geometry of Truth: Consistency and Generalization of Truth Directions
 
 **Conference**: ACL 2025  
@@ -22,7 +25,8 @@ content_hash: a9d5a2671669fc8c
 **Authors**: Yuntai Bao, Xuhong Zhang, Tianyu Du, Xinkui Zhao, Zhengwen Feng, Hao Peng, Jianwei Yin (Zhejiang University, Zhejiang Normal University)  
 **Code**: [GitHub](https://github.com/colored-dye/truthfulness_probe_generalization)  
 **Area**: Interpretability  
-**Keywords**: truth direction, truthness probing, LLM internal representation, linear probe, generalization
+**Keywords**: truth direction, truthness probing, LLM internal representation, linear probe, generalization  
+**Web**: [https://en.papernotes.org/ACL2025/interpretability/probing_the_geometry_of_truth_consistency_and_generalization_of_truth_directions/](https://en.papernotes.org/ACL2025/interpretability/probing_the_geometry_of_truth_consistency_and_generalization_of_truth_directions/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b8c0a55a33cd9183
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/video2gui_synthesizing_large-scale_interaction_trajectories_for_generalized_gui_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/video2gui_synthesizing_large-scale_interaction_trajectories_for_generalized_gui_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Video2GUI: Synthesizing Large-Scale Interaction Trajectories for Generalized GUI Agent Pretraining
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.14747](https://arxiv.org/abs/2605.14747)  
 **Code**: Project Page <https://weiminxiong.github.io/Video2GUI/>  
 **Area**: GUI Agent / Multimodal Pretraining / Data Synthesis  
-**Keywords**: GUI agent, Video-to-Trajectory, Coarse-to-fine Filtering, Spatial Grounding, WildGUI Dataset
+**Keywords**: GUI agent, Video-to-Trajectory, Coarse-to-fine Filtering, Spatial Grounding, WildGUI Dataset  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/video2gui_synthesizing_large-scale_interaction_trajectories_for_generalized_gui_/](https://en.papernotes.org/ICML2026/llm_agent/video2gui_synthesizing_large-scale_interaction_trajectories_for_generalized_gui_/)  
 
 ## TL;DR
 Video2GUI utilizes a four-stage pipeline—"Metadata Coarse Filtering → Video Quality Fine Filtering → Gemini-3-Pro Task/Action Extraction → High-Resolution Three-Frame Precise Spatial Grounding"—to refine 500 million YouTube video metadata entries into WildGUI (12.7M trajectories, 124.5M screenshots, 1500+ applications). This dataset improves Qwen2.5-VL/Mimo-VL performance by 5–20% across multiple GUI grounding and agent benchmarks.

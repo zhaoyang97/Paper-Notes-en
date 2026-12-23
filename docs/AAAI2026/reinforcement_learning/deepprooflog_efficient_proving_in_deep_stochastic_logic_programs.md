@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dcf40f32fc0ef240
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/deepprooflog_efficient_proving_in_deep_stochastic_logic_programs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/deepprooflog_efficient_proving_in_deep_stochastic_logic_programs/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeepProofLog: Efficient Proving in Deep Stochastic Logic Programs
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.08581](https://arxiv.org/abs/2511.08581)  
 **Code**: [DeepProofLog/DPrL-AAAI](https://github.com/DeepProofLog/DPrL-AAAI)  
 **Area**: Reinforcement Learning
-**Keywords**: Neurosymbolic AI, Stochastic Logic Programs, Markov Decision Processes, Dynamic Programming, Policy Gradient
+**Keywords**: Neurosymbolic AI, Stochastic Logic Programs, Markov Decision Processes, Dynamic Programming, Policy Gradient  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/deepprooflog_efficient_proving_in_deep_stochastic_logic_programs/](https://en.papernotes.org/AAAI2026/reinforcement_learning/deepprooflog_efficient_proving_in_deep_stochastic_logic_programs/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cd2547483b67abda
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/egoems_a_high-fidelity_multimodal_egocentric_dataset_for_cognitive_assistance_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/egoems_a_high-fidelity_multimodal_egocentric_dataset_for_cognitive_assistance_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # EgoEMS: A High-Fidelity Multimodal Egocentric Dataset for Cognitive Assistance in Emergency Medical Services
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.09894](https://arxiv.org/abs/2511.09894)  
 **Code**: [Project Page](https://uva-dsa.github.io/EgoEMS)  
 **Area**: Medical Imaging / Dataset / Multimodal Learning
-**Keywords**: Egocentric perspective, emergency medical services, multimodal fusion, cognitive assistance, activity recognition
+**Keywords**: Egocentric perspective, emergency medical services, multimodal fusion, cognitive assistance, activity recognition  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/egoems_a_high-fidelity_multimodal_egocentric_dataset_for_cognitive_assistance_in/](https://en.papernotes.org/AAAI2026/medical_imaging/egoems_a_high-fidelity_multimodal_egocentric_dataset_for_cognitive_assistance_in/)  
 
 ## TL;DR
 This paper presents the first high-fidelity multi-person multimodal egocentric EMS dataset, comprising 233 trials with 20 hours of video, annotations covering 9 interventions and 67 critical steps, and three benchmark tasks (step classification / online segmentation / CPR quality estimation) to advance the development of cognitive assistance systems for EMS.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c4ac9bffd202a159
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/physics/mathbbr2k_is_theoretically_large_enough_for_embedding-based_top-k_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/physics/mathbbr2k_is_theoretically_large_enough_for_embedding-based_top-k_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # $\mathbb{R}^{2k}$ is Theoretically Large Enough for Embedding-based Top-$k$ Retrieval
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.20844](https://arxiv.org/abs/2601.20844)  
 **Code**: https://github.com/zihao-wang/med  
 **Area**: Information Retrieval / Embedding Dimension Theory / Learning Theory  
-**Keywords**: Minimum Embeddable Dimension, top-k retrieval, cyclic polytope, VC dimension, robust bounds
+**Keywords**: Minimum Embeddable Dimension, top-k retrieval, cyclic polytope, VC dimension, robust bounds  
+**Web**: [https://en.papernotes.org/ICML2026/physics/mathbbr2k_is_theoretically_large_enough_for_embedding-based_top-k_retrieval/](https://en.papernotes.org/ICML2026/physics/mathbbr2k_is_theoretically_large_enough_for_embedding-based_top-k_retrieval/)  
 
 ## TL;DR
 This paper proves that for three scoring functions—inner product, Euclidean distance, and cosine similarity—the Minimum Embeddable Dimension (MED) required to precisely retrieve all subsets of $m$ objects with size $\le k$ via score-thresholding is $\Theta(k)$, independent of $m$. With unit normalization and a positive score margin $\epsilon$, the feasible margin for robust MED is locked by an upper bound $\epsilon_\star(m,k)=m/\sqrt{k(m-1)(m-k)}\sim 1/\sqrt{k}$, while a Gaussian centroid construction provides a feasible upper bound of $O(k^2\log m)$ dimensions.

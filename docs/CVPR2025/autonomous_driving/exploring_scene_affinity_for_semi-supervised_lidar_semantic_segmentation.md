@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 490e554d1f35a4ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/exploring_scene_affinity_for_semi-supervised_lidar_semantic_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/exploring_scene_affinity_for_semi-supervised_lidar_semantic_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring Scene Affinity for Semi-Supervised LiDAR Semantic Segmentation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2408.11280](https://arxiv.org/abs/2408.11280)  
 **Code**: [https://github.com/azhuantou/AIScene](https://github.com/azhuantou/AIScene)  
 **Area**: Autonomous Driving  
-**Keywords**: Semi-supervised learning, LiDAR segmentation, point erasure, cross-scene augmentation, pseudo-labeling
+**Keywords**: Semi-supervised learning, LiDAR segmentation, point erasure, cross-scene augmentation, pseudo-labeling  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/exploring_scene_affinity_for_semi-supervised_lidar_semantic_segmentation/](https://en.papernotes.org/CVPR2025/autonomous_driving/exploring_scene_affinity_for_semi-supervised_lidar_semantic_segmentation/)  
 
 ## TL;DR
 This paper proposes the AIScene framework, which leverages intra-scene consistency (point erasure strategy) and inter-scene affinity (MixPatch + InsFill cross-scene augmentation) to improve semi-supervised LiDAR segmentation by 1.9 mIoU on SemanticKITTI using only 1% labels.

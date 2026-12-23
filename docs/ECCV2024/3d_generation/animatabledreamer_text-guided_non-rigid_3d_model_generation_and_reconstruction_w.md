@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f7e5d02f5123983e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_generation/animatabledreamer_text-guided_non-rigid_3d_model_generation_and_reconstruction_w/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_generation/animatabledreamer_text-guided_non-rigid_3d_model_generation_and_reconstruction_w/) for clean math rendering, diagrams, and cross-venue search.
+
 # AnimatableDreamer: Text-Guided Non-rigid 3D Model Generation and Reconstruction with Canonical Score Distillation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2312.03795](https://arxiv.org/abs/2312.03795)  
 **Code**: [https://zz7379.github.io/AnimatableDreamer/](https://zz7379.github.io/AnimatableDreamer/)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Text-to-4D, Non-rigid 3D, Score Distillation, Skeleton Animation, Canonical Space
+**Keywords**: Text-to-4D, Non-rigid 3D, Score Distillation, Skeleton Animation, Canonical Space  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_generation/animatabledreamer_text-guided_non-rigid_3d_model_generation_and_reconstruction_w/](https://en.papernotes.org/ECCV2024/3d_generation/animatabledreamer_text-guided_non-rigid_3d_model_generation_and_reconstruction_w/)  
 
 ## TL;DR
 This work proposes AnimatableDreamer, which extracts skeletons and motion from monocular videos and generates text-guided animatable 3D non-rigid models via Canonical Score Distillation (CSD), comprehensively outperforming existing methods in both generation quality and temporal consistency.

@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: cf5d7a38bec2cfb2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/aad-llm_neural_attention-driven_auditory_scene_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/aad-llm_neural_attention-driven_auditory_scene_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # AAD-LLM: Neural Attention-Driven Auditory Scene Understanding
 
 **Conference**: ACL 2025  
@@ -24,6 +27,7 @@ content_hash: cf5d7a38bec2cfb2
 **Code**: [Project Page](https://aad-llm.github.io)  
 **Area**: Multimodal LLMs / Brain-Computer Interfaces / Auditory Scene Understanding  
 **Keywords**: Auditory attention decoding, Brain-computer interfaces, iEEG, Auditory LLMs, Intention awareness, Multi-speaker scenarios, Qwen2-Audio  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/aad-llm_neural_attention-driven_auditory_scene_understanding/](https://en.papernotes.org/ACL2025/llm_nlp/aad-llm_neural_attention-driven_auditory_scene_understanding/)  
 
 ## TL;DR
 

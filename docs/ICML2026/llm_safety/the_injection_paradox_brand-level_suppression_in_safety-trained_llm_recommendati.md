@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9aad2a232b698083
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/the_injection_paradox_brand-level_suppression_in_safety-trained_llm_recommendati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/the_injection_paradox_brand-level_suppression_in_safety-trained_llm_recommendati/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Injection Paradox: Brand-Level Suppression in Safety-Trained LLM Recommendations via RAG Context Injection
 
 **Conference**: ICML2026  
 **arXiv**: [2606.09204](https://arxiv.org/abs/2606.09204)  
 **Code**: TBD (Authors committed to releasing corpus / traces / replication scripts)  
 **Area**: Safety  
-**Keywords**: Prompt Injection, Safety Training, RAG, Recommender Systems, Failure Modes
+**Keywords**: Prompt Injection, Safety Training, RAG, Recommender Systems, Failure Modes  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/the_injection_paradox_brand-level_suppression_in_safety-trained_llm_recommendati/](https://en.papernotes.org/ICML2026/llm_safety/the_injection_paradox_brand-level_suppression_in_safety-trained_llm_recommendati/)  
 
 ## TL;DR
 This paper reports a reproducible failure mode in safety-trained LLMs within RAG recommendations termed the "Injection Paradox": prompt injections inserted into retrieved documents by attackers do not promote the target brand; instead, the heavily safety-trained Claude treats them as violations and suppresses the brand below the baseline. Furthermore, this suppression spreads from the single injected document to **all unmodified documents of the same brand**, with the target brand's hit rate dropping from a 54% baseline to 0 on Opus 4.6.

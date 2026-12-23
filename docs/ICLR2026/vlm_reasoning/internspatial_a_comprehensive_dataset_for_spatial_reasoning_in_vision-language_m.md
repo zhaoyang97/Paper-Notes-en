@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c1d8f5f5ee9d5b5a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/internspatial_a_comprehensive_dataset_for_spatial_reasoning_in_vision-language_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/internspatial_a_comprehensive_dataset_for_spatial_reasoning_in_vision-language_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # InternSpatial: A Comprehensive Dataset for Spatial Reasoning in Vision-Language Models
 
 **Conference**: ICLR2026  
@@ -23,6 +26,7 @@ content_hash: c1d8f5f5ee9d5b5a
 **Code**: https://github.com/dengnianchen/intern-spatial  
 **Area**: VLM Spatial Reasoning / Multimodal Evaluation / Dataset Construction  
 **Keywords**: Spatial Reasoning, Vision-Language Models, Instruction Formats, Multi-view Understanding, Dataset  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/internspatial_a_comprehensive_dataset_for_spatial_reasoning_in_vision-language_m/](https://en.papernotes.org/ICLR2026/vlm_reasoning/internspatial_a_comprehensive_dataset_for_spatial_reasoning_in_vision-language_m/)  
 
 ## TL;DR
 InternSpatial constructs a large-scale open dataset and diagnostic evaluation set for VLM spatial reasoning. By utilizing a unified data engine to organize single-view, multi-view, diverse scenarios, and various visual/textual instruction formats into over 12 million QA pairs, the model achieves significant improvements in spatial reasoning benchmarks while maintaining general multimodal capabilities.

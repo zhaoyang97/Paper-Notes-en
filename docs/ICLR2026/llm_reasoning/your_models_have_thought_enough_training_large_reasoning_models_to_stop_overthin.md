@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: b6b74e2af1eaec5b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/your_models_have_thought_enough_training_large_reasoning_models_to_stop_overthin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/your_models_have_thought_enough_training_large_reasoning_models_to_stop_overthin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Your Models Have Thought Enough: Training Large Reasoning Models to Stop Overthinking
 
 **Conference**: ICLR 2026  
 **Code**: https://github.com/JinyiHan99/Just-Enough-Think/ (Available)  
 **Area**: LLM Reasoning  
-**Keywords**: Efficient reasoning, overthinking, trajectory truncation, length reward, reinforcement learning
+**Keywords**: Efficient reasoning, overthinking, trajectory truncation, length reward, reinforcement learning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/your_models_have_thought_enough_training_large_reasoning_models_to_stop_overthin/](https://en.papernotes.org/ICLR2026/llm_reasoning/your_models_have_thought_enough_training_large_reasoning_models_to_stop_overthin/)  
 
 ## TL;DR
 Addressing the "overthinking" problem in Large Reasoning Models (LRMs), this paper proposes JET (Just-Enough Thinking). During the RL rollout phase, the model's self-generated long reasoning chains are **progressively truncated** and appended with a "stop-thinking" prompt to construct short reasoning samples consistent with the model's own distribution. Combined with a "correctness-first, brevity-second" quality-controlled length reward, the model learns to actively stop thinking when information is sufficient. Using a 1.5B model, JET achieves a +4.6% accuracy improvement on Olympiad while reducing output length by 46.3%.

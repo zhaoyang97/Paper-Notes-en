@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 53cd148f960a5e37
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/points-to-3d_structure-aware_3d_generation_with_point_cloud_priors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/points-to-3d_structure-aware_3d_generation_with_point_cloud_priors/) for clean math rendering, diagrams, and cross-venue search.
+
 # Points-to-3D: Structure-Aware 3D Generation with Point Cloud Priors
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 53cd148f960a5e37
 **Code**: [Project Page](https://jiatongxia.github.io/points2-3D/)  
 **Area**: Autonomous Driving / 3D Generation  
 **Keywords**: Point Cloud Priors, 3D Generation, Diffusion Models, Structure Completion, Geometric Controllability  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/points-to-3d_structure-aware_3d_generation_with_point_cloud_priors/](https://en.papernotes.org/CVPR2026/autonomous_driving/points-to-3d_structure-aware_3d_generation_with_point_cloud_priors/)  
 
 ## TL;DR
 

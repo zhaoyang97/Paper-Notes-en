@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 5ad87ac14c82b561
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/can_external_validation_tools_improve_annotation_quality_for_llm-as-a-judge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/can_external_validation_tools_improve_annotation_quality_for_llm-as-a-judge/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can External Validation Tools Improve Annotation Quality for LLM-as-a-Judge?
 
 **Conference**: ACL 2025  
 **arXiv**: [2507.17015](https://arxiv.org/abs/2507.17015)  
 **Code**: [GitHub](https://github.com/apple/ml-agent-evaluator)  
 **Area**: LLM / Evaluation  
-**Keywords**: LLM-as-a-Judge, tool augmentation, fact-checking, code execution, annotation quality, agentic evaluation
+**Keywords**: LLM-as-a-Judge, tool augmentation, fact-checking, code execution, annotation quality, agentic evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/can_external_validation_tools_improve_annotation_quality_for_llm-as-a-judge/](https://en.papernotes.org/ACL2025/llm_evaluation/can_external_validation_tools_improve_annotation_quality_for_llm-as-a-judge/)  
 
 ## TL;DR
 Proposes Evaluation Agent, a tool-augmented LLM-as-a-Judge framework that integrates web search (fact-checking), code execution, and mathematical verification tools. It improves human agreement from 63% to 81% on long-text fact-checking, and from 31% to 71% on coding evaluation, with virtually no degradation in out-of-domain areas.

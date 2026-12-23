@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2caf526d2f74884b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/can_you_share_your_story_modeling_clients_metacognition_and_openness_for_llm_the/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/can_you_share_your_story_modeling_clients_metacognition_and_openness_for_llm_the/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can You Share Your Story? Modeling Clients' Metacognition and Openness for LLM Therapist Evaluation
 
 **Conference**: ACL 2025 Findings  
 **arXiv**: [2507.19643](https://arxiv.org/abs/2507.19643)  
 **Code**: None  
 **Area**: NLP Applications / LLM Evaluation  
-**Keywords**: LLM therapist evaluation, client simulator, metacognition, openness, Cognitive Behavioral Therapy (CBT)
+**Keywords**: LLM therapist evaluation, client simulator, metacognition, openness, Cognitive Behavioral Therapy (CBT)  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/can_you_share_your_story_modeling_clients_metacognition_and_openness_for_llm_the/](https://en.papernotes.org/ACL2025/llm_nlp/can_you_share_your_story_modeling_clients_metacognition_and_openness_for_llm_the/)  
 
 ## TL;DR
 

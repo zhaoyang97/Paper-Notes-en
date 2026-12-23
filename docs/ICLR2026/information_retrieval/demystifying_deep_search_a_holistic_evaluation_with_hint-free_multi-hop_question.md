@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 86e2a1d450cba785
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/demystifying_deep_search_a_holistic_evaluation_with_hint-free_multi-hop_question/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/demystifying_deep_search_a_holistic_evaluation_with_hint-free_multi-hop_question/) for clean math rendering, diagrams, and cross-venue search.
+
 # Demystifying Deep Search: A Holistic Evaluation with Hint-free Multi-Hop Questions and Factorised Metrics
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 86e2a1d450cba785
 **Code**: TBD  
 **Area**: Information Retrieval / Deep Search Agent Evaluation  
 **Keywords**: Multi-hop QA, RAG Evaluation, Web Agent, Hint-free Questions, Factorised Metrics, Refusal Calibration  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/demystifying_deep_search_a_holistic_evaluation_with_hint-free_multi-hop_question/](https://en.papernotes.org/ICLR2026/information_retrieval/demystifying_deep_search_a_holistic_evaluation_with_hint-free_multi-hop_question/)  
 
 ## TL;DR
 Addressing the two major issues of "reasoning path leakage in questions" and "reliance on a single pass rate" in current deep search evaluations, this paper constructs **WebDetective**, a hint-free multi-hop QA benchmark (controlled Wikipedia sandbox + full traceability), and a set of factorised metrics that decouple "Search Sufficiency / Knowledge Utilisation / Refusal Behaviour." After evaluating 25 frontier models, it reveals that current systems are proficient at **executing** given reasoning paths but generally fail to **autonomously discover** them, showing poor synthesis despite sufficient evidence and an almost complete failure to provide appropriate refusals when evidence is missing.

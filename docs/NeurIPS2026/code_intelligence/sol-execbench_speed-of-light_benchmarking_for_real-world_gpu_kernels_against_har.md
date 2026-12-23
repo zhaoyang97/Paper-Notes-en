@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 7f8a9b2c3d4e5f60
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/code_intelligence/sol-execbench_speed-of-light_benchmarking_for_real-world_gpu_kernels_against_har/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/code_intelligence/sol-execbench_speed-of-light_benchmarking_for_real-world_gpu_kernels_against_har/) for clean math rendering, diagrams, and cross-venue search.
+
 # SOL-ExecBench: Speed-of-Light Benchmarking for Real-World GPU Kernels Against Hardware Limits
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 7f8a9b2c3d4e5f60
 **OpenReview**: [https://openreview.net/forum?id=TE8B0CjNsw](https://openreview.net/forum?id=TE8B0CjNsw)  
 **Code**: [https://github.com/NVIDIA/SOL-ExecBench](https://github.com/NVIDIA/SOL-ExecBench)  
 **Area**: Code Intelligence  
-**Keywords**: GPU Kernel Optimization, Speed-of-Light Benchmarking, Hardware Ceilings, NVIDIA Blackwell, Reward Hacking Defense
+**Keywords**: GPU Kernel Optimization, Speed-of-Light Benchmarking, Hardware Ceilings, NVIDIA Blackwell, Reward Hacking Defense  
+**Web**: [https://en.papernotes.org/NeurIPS2026/code_intelligence/sol-execbench_speed-of-light_benchmarking_for_real-world_gpu_kernels_against_har/](https://en.papernotes.org/NeurIPS2026/code_intelligence/sol-execbench_speed-of-light_benchmarking_for_real-world_gpu_kernels_against_har/)  
 
 ## TL;DR
 Addressing the reliance on mutable software baselines and susceptibility to reward hacking in agentic GPU kernel optimization, NVIDIA introduces SOL-ExecBench—a benchmark of 235 real-world kernel problems extracted from 124 frontier models, evaluating performance against analytically derived hardware Speed-of-Light (SOL) physical bounds with an anti-cheat evaluation harness.

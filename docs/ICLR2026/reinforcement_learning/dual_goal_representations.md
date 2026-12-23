@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 509b0ba5dc5076d5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/dual_goal_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/dual_goal_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dual Goal Representations
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.06714](https://arxiv.org/abs/2510.06714)  
 **Code**: None  
 **Area**: Reinforcement Learning / Goal-Conditioned RL  
-**Keywords**: goal-conditioned RL, dual goal representation, temporal distance, asymmetric inner product parametrization, OGBench
+**Keywords**: goal-conditioned RL, dual goal representation, temporal distance, asymmetric inner product parametrization, OGBench  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/dual_goal_representations/](https://en.papernotes.org/ICLR2026/reinforcement_learning/dual_goal_representations/)  
 
 ## TL;DR
 

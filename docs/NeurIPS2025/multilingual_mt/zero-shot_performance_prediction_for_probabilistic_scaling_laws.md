@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: bf3050f413a33096
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multilingual_mt/zero-shot_performance_prediction_for_probabilistic_scaling_laws/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multilingual_mt/zero-shot_performance_prediction_for_probabilistic_scaling_laws/) for clean math rendering, diagrams, and cross-venue search.
+
 # Zero-Shot Performance Prediction for Probabilistic Scaling Laws
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.16743](https://arxiv.org/abs/2510.16743)  
 **Code**: Authors state it will be released (link not yet confirmed)  
 **Area**: Multilingual Translation
-**Keywords**: scaling laws, learning curves, Gaussian processes, zero-shot prediction, hierarchical modeling, active learning, multi-task learning
+**Keywords**: scaling laws, learning curves, Gaussian processes, zero-shot prediction, hierarchical modeling, active learning, multi-task learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multilingual_mt/zero-shot_performance_prediction_for_probabilistic_scaling_laws/](https://en.papernotes.org/NeurIPS2025/multilingual_mt/zero-shot_performance_prediction_for_probabilistic_scaling_laws/)  
 
 ## TL;DR
 

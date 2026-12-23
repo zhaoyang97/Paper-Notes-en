@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ac028d343ed631be
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/guidedbridge_training-freely_improving_bridge_models_with_prior_guidance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/guidedbridge_training-freely_improving_bridge_models_with_prior_guidance/) for clean math rendering, diagrams, and cross-venue search.
+
 # GuidedBridge: Training-freely Improving Bridge Models with Prior Guidance
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.03119](https://arxiv.org/abs/2606.03119)  
 **Code**: To be confirmed  
 **Area**: Image Generation / Diffusion Bridge / Guidance  
-**Keywords**: bridge model, prior guidance, frequency modulation, image translation, training-free
+**Keywords**: bridge model, prior guidance, frequency modulation, image translation, training-free  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/guidedbridge_training-freely_improving_bridge_models_with_prior_guidance/](https://en.papernotes.org/ICML2026/image_generation/guidedbridge_training-freely_improving_bridge_models_with_prior_guidance/)  
 
 ## TL;DR
 Addressing diffusion bridge models (data-to-data generation), the paper proposes training-free Prior Guidance (PG): by perturbing a clean prior to construct a "weak prior," the model extrapolates between the denoising results of strong and weak priors to amplify prior utilization. Further incorporating a U-shaped Frequency-modulated PG (FMPG) and a CFG-FMPG cascaded framework, the method consistently improves the FID of pre-trained bridge models such as DDBM / DBIM on tasks like Edges→Handbags, DIODE, and ImageNet inpainting without additional training or increased NFE.

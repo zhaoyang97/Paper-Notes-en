@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 6091d6c57e639708
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/integer_programming_for_generalized_causal_bootstrap_designs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/integer_programming_for_generalized_causal_bootstrap_designs/) for clean math rendering, diagrams, and cross-venue search.
+
 # Integer Programming for Generalized Causal Bootstrap Designs
 
 **Conference**: ICML2025  
 **arXiv**: [2410.21464](https://arxiv.org/abs/2410.21464)  
 **Code**: Not publicly available (open-source solvers mentioned in the paper)  
 **Area**: Optimization / Causal Inference / Experimental Design  
-**Keywords**: Causal bootstrap, Integer programming, Design uncertainty, Variance upper bound, Worst-case copula, Finite population inference
+**Keywords**: Causal bootstrap, Integer programming, Design uncertainty, Variance upper bound, Worst-case copula, Finite population inference  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/integer_programming_for_generalized_causal_bootstrap_designs/](https://en.papernotes.org/ICML2025/optimization/integer_programming_for_generalized_causal_bootstrap_designs/)  
 
 ## TL;DR
 

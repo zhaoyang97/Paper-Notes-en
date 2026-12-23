@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 011153f1d5e91064
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/llms_persona-plug_personalized_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/llms_persona-plug_personalized_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLMs + Persona-Plug = Personalized LLMs
 
 **Conference**: ACL 2025  
 **arXiv**: [2409.11901](https://arxiv.org/abs/2409.11901)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: Personalized Generation, User Modeling, Plug-and-play Methods, User Embeddings, Language Model Personalization
+**Keywords**: Personalized Generation, User Modeling, Plug-and-play Methods, User Embeddings, Language Model Personalization  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/llms_persona-plug_personalized_llms/](https://en.papernotes.org/ACL2025/llm_nlp/llms_persona-plug_personalized_llms/)  
 
 ## TL;DR
 

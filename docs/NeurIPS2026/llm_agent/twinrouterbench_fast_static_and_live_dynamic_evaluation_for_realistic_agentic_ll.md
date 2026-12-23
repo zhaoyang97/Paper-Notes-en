@@ -13,13 +13,17 @@ date: 2026-12-01
 content_hash: 260518859twinrou
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/twinrouterbench_fast_static_and_live_dynamic_evaluation_for_realistic_agentic_ll/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/twinrouterbench_fast_static_and_live_dynamic_evaluation_for_realistic_agentic_ll/) for clean math rendering, diagrams, and cross-venue search.
+
 # TwinRouterBench: Fast Static and Live Dynamic Evaluation for Realistic Agentic LLM Routing
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.18859](https://arxiv.org/abs/2605.18859)  
 **Code**: [https://github.com/CommonstackAI/TwinRouterBench](https://github.com/CommonstackAI/TwinRouterBench)  
 **Area**: LLM Agent  
-**Keywords**: LLM routing, Agentic LLM, SWE-bench, cost optimization, benchmark
+**Keywords**: LLM routing, Agentic LLM, SWE-bench, cost optimization, benchmark  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/twinrouterbench_fast_static_and_live_dynamic_evaluation_for_realistic_agentic_ll/](https://en.papernotes.org/NeurIPS2026/llm_agent/twinrouterbench_fast_static_and_live_dynamic_evaluation_for_realistic_agentic_ll/)  
 
 ## TL;DR
 Presents TwinRouterBench, the first step-level routing benchmark designed for realistic multi-turn agentic workloads, featuring a 970-row execution-verified offline static track with zero-judge deterministic arithmetic scoring alongside a 100-case live SWE-bench Verified dynamic track that validates a 53.1% API cost reduction while maintaining task resolution.

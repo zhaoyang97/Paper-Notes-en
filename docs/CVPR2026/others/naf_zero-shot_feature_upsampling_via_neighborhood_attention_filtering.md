@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: de7a4223cb60be50
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/naf_zero-shot_feature_upsampling_via_neighborhood_attention_filtering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/naf_zero-shot_feature_upsampling_via_neighborhood_attention_filtering/) for clean math rendering, diagrams, and cross-venue search.
+
 # NAF: Zero-Shot Feature Upsampling via Neighborhood Attention Filtering
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chambon_NAF_Zero-Shot_Feature_Upsampling_via_Neighborhood_Attention_Filtering_CVPR_2026_paper.html)  
 **Code**: https://github.com/valeoai/NAF  
 **Area**: General Vision Operators / Feature Upsampling  
-**Keywords**: Feature Upsampling, Vision Foundation Models, Zero-Shot, Neighborhood Attention, Joint Bilateral Filtering
+**Keywords**: Feature Upsampling, Vision Foundation Models, Zero-Shot, Neighborhood Attention, Joint Bilateral Filtering  
+**Web**: [https://en.papernotes.org/CVPR2026/others/naf_zero-shot_feature_upsampling_via_neighborhood_attention_filtering/](https://en.papernotes.org/CVPR2026/others/naf_zero-shot_feature_upsampling_via_neighborhood_attention_filtering/)  
 
 ## TL;DR
 NAF reformulates the task of "upsampling low-resolution features from Vision Foundation Models (VFMs)" as a neighborhood attention filtering process that **only observes the high-resolution input image, ignoring the VFM features themselves** during guidance. Trained once, it can be applied zero-shot to any VFM (including 7B models) and any magnification factor. It achieves new SOTA results across downstream tasks such as semantic segmentation, depth estimation, open-vocabulary segmentation, and video propagation, while operating approximately 4x faster than comparable methods.

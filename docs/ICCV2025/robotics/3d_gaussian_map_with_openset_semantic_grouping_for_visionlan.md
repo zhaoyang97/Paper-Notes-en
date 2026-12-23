@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 41dc7675c509771a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/robotics/3d_gaussian_map_with_openset_semantic_grouping_for_visionlan/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/robotics/3d_gaussian_map_with_openset_semantic_grouping_for_visionlan/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3D Gaussian Map with Open-Set Semantic Grouping for Vision-Language Navigation
 
 **Conference**: ICCV 2025
@@ -22,7 +25,8 @@ content_hash: 41dc7675c509771a
 **Code**: [GitHub](https://github.com/Gaozzzz/3D-Gaussian-Map-VLN) (not yet released; README only)  
 **Authors**: Jianzhe Gao, Rui Liu, Wenguan Wang (Zhejiang University)
 **Area**: Robotics  
-**Keywords**: 3D Gaussian Splatting, Vision-Language Navigation, Open-Vocabulary Semantic Grouping, Multi-Level Action Prediction, Scene Representation
+**Keywords**: 3D Gaussian Splatting, Vision-Language Navigation, Open-Vocabulary Semantic Grouping, Multi-Level Action Prediction, Scene Representation  
+**Web**: [https://en.papernotes.org/ICCV2025/robotics/3d_gaussian_map_with_openset_semantic_grouping_for_visionlan/](https://en.papernotes.org/ICCV2025/robotics/3d_gaussian_map_with_openset_semantic_grouping_for_visionlan/)  
 
 ## TL;DR
 

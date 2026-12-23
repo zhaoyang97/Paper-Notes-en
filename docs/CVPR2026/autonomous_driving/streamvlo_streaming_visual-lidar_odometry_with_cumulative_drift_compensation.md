@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 04b12ba02250da4b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/streamvlo_streaming_visual-lidar_odometry_with_cumulative_drift_compensation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/streamvlo_streaming_visual-lidar_odometry_with_cumulative_drift_compensation/) for clean math rendering, diagrams, and cross-venue search.
+
 # StreamVLO: Streaming Visual-LiDAR Odometry with Cumulative Drift Compensation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_StreamVLO_Streaming_Visual-LiDAR_Odometry_with_Cumulative_Drift_Compensation_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Autonomous Driving / Visual-LiDAR Odometry  
-**Keywords**: Visual-LiDAR Odometry, Cumulative Drift Compensation, Mamba Temporal Modeling, Streaming Estimation, Multi-modal Fusion
+**Keywords**: Visual-LiDAR Odometry, Cumulative Drift Compensation, Mamba Temporal Modeling, Streaming Estimation, Multi-modal Fusion  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/streamvlo_streaming_visual-lidar_odometry_with_cumulative_drift_compensation/](https://en.papernotes.org/CVPR2026/autonomous_driving/streamvlo_streaming_visual-lidar_odometry_with_cumulative_drift_compensation/)  
 
 ## TL;DR
 StreamVLO unifies the spatial fusion of vision and LiDAR with multi-frame temporal modeling into a Mamba-based MMG module. It utilizes a differentiable "Cumulative Drift Compensation" (CDC) to backtrack historical frames and learn residual corrections online. Without relying on mapping or loop closure, it significantly reduces long-range drift, achieving a 19%/22% reduction in $t_{rel}/r_{rel}$ on KITTI and an 18%/16% reduction in ATE/RPE on Argoverse, with a single-frame inference latency of only 74 ms.

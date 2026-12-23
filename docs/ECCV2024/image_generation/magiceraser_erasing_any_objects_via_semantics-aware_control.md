@@ -10,11 +10,15 @@ date: 2026-05-08
 content_hash: aea90a140f56784c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/magiceraser_erasing_any_objects_via_semantics-aware_control/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/magiceraser_erasing_any_objects_via_semantics-aware_control/) for clean math rendering, diagrams, and cross-venue search.
+
 # MagicEraser: Erasing Any Objects via Semantics-Aware Control
 
 **Conference**: ECCV 2024  
 **arXiv**: [2410.10207](https://arxiv.org/abs/2410.10207)  
-**Area**: Image Generation
+**Area**: Image Generation  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/magiceraser_erasing_any_objects_via_semantics-aware_control/](https://en.papernotes.org/ECCV2024/image_generation/magiceraser_erasing_any_objects_via_semantics-aware_control/)  
 
 ## TL;DR
 

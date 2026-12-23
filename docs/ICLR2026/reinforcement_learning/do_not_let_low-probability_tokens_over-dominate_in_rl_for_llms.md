@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 38ced38349b15443
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/do_not_let_low-probability_tokens_over-dominate_in_rl_for_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/do_not_let_low-probability_tokens_over-dominate_in_rl_for_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do Not Let Low-Probability Tokens Over-Dominate in RL for LLMs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FOnAdLo0tM](https://openreview.net/forum?id=FOnAdLo0tM)  
 **Code**: https://github.com/zhyang2226/AR-Lopti  
 **Area**: Alignment RLHF / LLM Reasoning  
-**Keywords**: GRPO, Reinforcement Learning, Gradient Bias, Low-probability tokens, token weighting
+**Keywords**: GRPO, Reinforcement Learning, Gradient Bias, Low-probability tokens, token weighting  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/do_not_let_low-probability_tokens_over-dominate_in_rl_for_llms/](https://en.papernotes.org/ICLR2026/reinforcement_learning/do_not_let_low-probability_tokens_over-dominate_in_rl_for_llms/)  
 
 ## TL;DR
 This paper points out that during RL training for LLMs (such as GRPO), low-probability tokens dominate parameter updates due to excessively large gradient magnitudes, suppressing equally important high-probability tokens. The authors propose two simple methods—Advantage Reweighting (linearly scaling down low-probability token weights based on probability) and Lopti (updating low-probability tokens before high-probability tokens)—improving GRPO by up to 46.2% on K&K logic puzzles.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 93a2ac604705db8d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/guided_query_refinement_multimodal_hybrid_retrieval_with_test-time_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/guided_query_refinement_multimodal_hybrid_retrieval_with_test-time_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Guided Query Refinement: Multimodal Hybrid Retrieval with Test-Time Optimization
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 93a2ac604705db8d
 **Code**: Open source ("We release our code here" in the paper)  
 **Area**: Multimodal Retrieval / Visual Document Retrieval / Hybrid Retrieval  
 **Keywords**: Visual Document Retrieval, Hybrid Retrieval, Test-Time Optimization, ColPali, Query Refinement, Late Interaction  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/guided_query_refinement_multimodal_hybrid_retrieval_with_test-time_optimization/](https://en.papernotes.org/ICLR2026/multimodal_vlm/guided_query_refinement_multimodal_hybrid_retrieval_with_test-time_optimization/)  
 
 ## TL;DR
 The paper proposes **Guided Query Refinement (GQR)**: an approach that uses scores from a lightweight text retriever as guidance signals at test-time to iteratively refine the query embeddings of a visual retriever (ColPali series) via gradient descent. This allows ColPali models to approach or even exceed the retrieval quality of significantly larger models while maintaining a small representation footprint, achieving up to 14× speedup and 54× memory savings.

@@ -17,13 +17,17 @@ tags:
 - Intent-Stage Labeling
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/agentlens_revealing_the_lucky_pass_problem_in_swe_agent_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/agentlens_revealing_the_lucky_pass_problem_in_swe_agent_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # AgentLens: Revealing The Lucky Pass Problem in SWE-Agent Evaluation
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.12925](https://arxiv.org/abs/2605.12925)  
 **OpenReview**: [https://openreview.net/forum?id=uHjkDW1QfY](https://openreview.net/forum?id=uHjkDW1QfY)  
 **Area**: LLM Agent  
-**Keywords**: Software Engineering Agents, Process-Level Evaluation, Lucky Pass, Prefix Tree Acceptor, Intent-Stage Labeling
+**Keywords**: Software Engineering Agents, Process-Level Evaluation, Lucky Pass, Prefix Tree Acceptor, Intent-Stage Labeling  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/agentlens_revealing_the_lucky_pass_problem_in_swe_agent_evaluation/](https://en.papernotes.org/NeurIPS2026/llm_agent/agentlens_revealing_the_lucky_pass_problem_in_swe_agent_evaluation/)  
 
 ## TL;DR
 Addressing the flaw of binary pass/fail evaluation in software engineering agents, this paper introduces AgentLens and the AgentLens-Bench dataset, utilizing Prefix Tree Acceptors to merge diverse correct solution spaces and context-aware intent labeling to reveal that 10.7% of passing trajectories are brittle "Lucky Passes" driven by trial-and-error and missing verification.

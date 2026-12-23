@@ -14,6 +14,9 @@ content_hash: 27f9c601b4a41966
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/multimodal_vlm/visexmem_visual_evidence-based_explainable_multimodal_evaluation_metric/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/multimodal_vlm/visexmem_visual_evidence-based_explainable_multimodal_evaluation_metric/) for clean math rendering, diagrams, and cross-venue search.
+
 # VisExMEM: Visual Evidence-Based Explainable Multimodal Evaluation Metric
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=gcfRiRJYFa](https://openreview.net/forum?id=gcfRiRJYFa)  
 **Code**: [https://github.com/NL2G/VisExMEM](https://github.com/NL2G/VisExMEM)  
 **Area**: Multimodal VLM  
-**Keywords**: Image-Text Alignment Evaluation, Visual Evidence Grounding, Atomic Claim Verification, Explainable Multimodal Metric, Causal Evidence Optimization
+**Keywords**: Image-Text Alignment Evaluation, Visual Evidence Grounding, Atomic Claim Verification, Explainable Multimodal Metric, Causal Evidence Optimization  
+**Web**: [https://en.papernotes.org/ICLR2027/multimodal_vlm/visexmem_visual_evidence-based_explainable_multimodal_evaluation_metric/](https://en.papernotes.org/ICLR2027/multimodal_vlm/visexmem_visual_evidence-based_explainable_multimodal_evaluation_metric/)  
 
 ## TL;DR
 VisExMEM is a reference-free multimodal evaluation metric that decomposes captions into typed atomic claims, localizes visual evidence via GroundingDINO, averages claim-level Yes/No log-probability margins into a deterministic global score, and generates post-hoc explanations bound to the fixed decisions, trained in three stages (multi-task SFT, counterfactual refinement, and evidence-aware GDPO) to outperform VQAScore by 11.7 points across eight benchmarks while introducing AGITA-Bench for joint global and claim-level human evaluation.

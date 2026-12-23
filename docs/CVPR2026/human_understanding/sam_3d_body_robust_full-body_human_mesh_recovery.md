@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5bdffa91d4be02ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/sam_3d_body_robust_full-body_human_mesh_recovery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/sam_3d_body_robust_full-body_human_mesh_recovery/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAM 3D Body: Robust Full-Body Human Mesh Recovery
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_SAM_3D_Body_Robust_Full-Body_Human_Mesh_Recovery_CVPR_2026_paper.html)  
 **Code**: Open source (the paper states both 3DB and MHR have been open-sourced)  
 **Area**: Human Understanding  
-**Keywords**: Human Mesh Recovery, Promptable Inference, Full-body Pose, Data Engine, MHR
+**Keywords**: Human Mesh Recovery, Promptable Inference, Full-body Pose, Data Engine, MHR  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/sam_3d_body_robust_full-body_human_mesh_recovery/](https://en.papernotes.org/CVPR2026/human_understanding/sam_3d_body_robust_full-body_human_mesh_recovery/)  
 
 ## TL;DR
 SAM 3D Body (3DB) is a SAM-style promptable single-view full-body human mesh recovery model. It utilizes a shared encoder + body/hand dual-decoder architecture based on the MHR representation, which decouples skeleton and shape. Coupled with a data engine capable of mining hard samples and producing 7 million high-quality annotations, it achieves SOTA performance on both body and hand poses in in-the-wild images.

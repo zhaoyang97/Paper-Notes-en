@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b78479426f6ffd6d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_alignment/mitigating_selection_bias_in_large_language_models_via_permutation-aware_grpo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_alignment/mitigating_selection_bias_in_large_language_models_via_permutation-aware_grpo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mitigating Selection Bias in Large Language Models via Permutation-Aware GRPO
 
 **Conference**: ACL 2026  
 **arXiv**: [2603.21016](https://arxiv.org/abs/2603.21016)  
 **Code**: GitHub (Mentioned in paper; link not explicitly provided in the abstract)  
 **Area**: LLM Alignment / Reinforcement Learning / Selection Bias / LLM-as-a-Judge  
-**Keywords**: GRPO, permutation invariance, selection bias, cross-permutation advantage, consistency reward
+**Keywords**: GRPO, permutation invariance, selection bias, cross-permutation advantage, consistency reward  
+**Web**: [https://en.papernotes.org/ACL2026/llm_alignment/mitigating_selection_bias_in_large_language_models_via_permutation-aware_grpo/](https://en.papernotes.org/ACL2026/llm_alignment/mitigating_selection_bias_in_large_language_models_via_permutation-aware_grpo/)  
 
 ## TL;DR
 The authors identify that standard GRPO treats different option orderings of the same question as independent prompts, leading to "permutation-blindness" where model choices change when order varies. They propose PA-GRPO: organizing multiple permutations of the same semantic instance into a permutation group and employing a cross-permutation advantage baseline with a consistency reward. This explicitly optimizes for "order invariance," substantially reducing selection bias across 7 MCQ/Judge benchmarks while maintaining or improving accuracy.

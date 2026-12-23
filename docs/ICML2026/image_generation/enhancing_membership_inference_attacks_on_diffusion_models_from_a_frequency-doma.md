@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9dd46eda70397c2a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/enhancing_membership_inference_attacks_on_diffusion_models_from_a_frequency-doma/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/enhancing_membership_inference_attacks_on_diffusion_models_from_a_frequency-doma/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Membership Inference Attacks on Diffusion Models from a Frequency-Domain Perspective
 
 **Conference**: ICML 2026  
 **arXiv**: [2505.20955](https://arxiv.org/abs/2505.20955)  
 **Code**: https://github.com/poetic2/FreMIA  
 **Area**: AI Security / Privacy Attacks (Membership Inference / Diffusion Models)  
-**Keywords**: Membership Inference Attack, Diffusion Models, Frequency Domain Analysis, High-frequency Defect, Plug-and-play Filter
+**Keywords**: Membership Inference Attack, Diffusion Models, Frequency Domain Analysis, High-frequency Defect, Plug-and-play Filter  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/enhancing_membership_inference_attacks_on_diffusion_models_from_a_frequency-doma/](https://en.papernotes.org/ICML2026/image_generation/enhancing_membership_inference_attacks_on_diffusion_models_from_a_frequency-doma/)  
 
 ## TL;DR
 This paper analyzes failure modes of Membership Inference Attacks (MIA) on diffusion models from a frequency-domain perspective. It identifies that high-frequency content amplifies the standard deviation of scores for both member and hold-out samples, thereby diluting membership advantage. The authors propose a "high-frequency filter" module that requires no training and zero additional inference cost. By applying the same FFT low-pass processing to the predicted and target images before calculating reconstruction error, mainstream MIAs such as Naive/SecMI/PIA achieve performance gains of 4–11 percentage points in ASR/AUC/TPR@1%FPR on DDIM and Stable Diffusion (with TPR@1%FPR jumping from 6% to 41% in specific scenarios).

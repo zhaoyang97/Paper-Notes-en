@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9a567554e2576144
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/dynamic_group_detection_using_vlm-augmented_temporal_groupness_graph/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/dynamic_group_detection_using_vlm-augmented_temporal_groupness_graph/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic Group Detection using VLM-augmented Temporal Groupness Graph
 
 **Conference**: ICCV 2025
 **arXiv**: [2509.04758](https://arxiv.org/abs/2509.04758)  
 **Code**: [https://github.com/irajisamurai/VLM-GroupDetection.git](https://github.com/irajisamurai/VLM-GroupDetection.git)  
 **Area**: Multimodal VLM
-**Keywords**: group detection, CLIP, temporal graph clustering, social behavior analysis, Louvain algorithm
+**Keywords**: group detection, CLIP, temporal graph clustering, social behavior analysis, Louvain algorithm  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/dynamic_group_detection_using_vlm-augmented_temporal_groupness_graph/](https://en.papernotes.org/ICCV2025/multimodal_vlm/dynamic_group_detection_using_vlm-augmented_temporal_groupness_graph/)  
 
 ## TL;DR
 This paper proposes a VLM-augmented temporal groupness graph for detecting dynamically changing groups in video. The core innovation lies in using CLIP to extract groupness-augmented features from bounding boxes containing person pairs and background context to estimate grouping probability, followed by Louvain clustering over a full-sequence temporal graph to enable dynamic group detection.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3d9772a00c360d9d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/the_non-linear_representation_dilemma_is_causal_abstraction_enough_for_mechanist/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/the_non-linear_representation_dilemma_is_causal_abstraction_enough_for_mechanist/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Non-Linear Representation Dilemma: Is Causal Abstraction Enough for Mechanistic Interpretability?
 
 **Conference**: NeurIPS 2025 (Spotlight)
 **arXiv**: [2507.08802](https://arxiv.org/abs/2507.08802)  
 **Code**: To be confirmed  
 **Area**: Interpretability
-**Keywords**: Causal Abstraction, mechanistic interpretability, Linear Representation Hypothesis, Alignment Map, Interchange Intervention
+**Keywords**: Causal Abstraction, mechanistic interpretability, Linear Representation Hypothesis, Alignment Map, Interchange Intervention  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/the_non-linear_representation_dilemma_is_causal_abstraction_enough_for_mechanist/](https://en.papernotes.org/NeurIPS2025/interpretability/the_non-linear_representation_dilemma_is_causal_abstraction_enough_for_mechanist/)  
 
 ## TL;DR
 

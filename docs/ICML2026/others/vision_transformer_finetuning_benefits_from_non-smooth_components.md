@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 425f855dbb12cd29
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/vision_transformer_finetuning_benefits_from_non-smooth_components/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/vision_transformer_finetuning_benefits_from_non-smooth_components/) for clean math rendering, diagrams, and cross-venue search.
+
 # Advantages of Non-Smooth Components in Vision Transformer Fine-Tuning
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.06883](https://arxiv.org/abs/2602.06883)  
 **Code**: https://github.com/ambroiseodt/vit-plasticity  
 **Area**: Model Compression / Transfer Learning / Parameter-Efficient Fine-Tuning  
-**Keywords**: Plasticity, Vision Transformer, Fine-Tuning, Parameter-Efficient, Smoothness
+**Keywords**: Plasticity, Vision Transformer, Fine-Tuning, Parameter-Efficient, Smoothness  
+**Web**: [https://en.papernotes.org/ICML2026/others/vision_transformer_finetuning_benefits_from_non-smooth_components/](https://en.papernotes.org/ICML2026/others/vision_transformer_finetuning_benefits_from_non-smooth_components/)  
 
 ## TL;DR
 By defining a "plasticity" metric, this paper demonstrates that non-smooth components in ViTs (Attention and Feed-Forward layers) possess higher plasticity—providing larger gradient norms during fine-tuning to achieve better and more stable transfer learning performance.

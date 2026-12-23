@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: d9d6382eea1f1385
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/segmentation/self-supervised_synthetic_pretraining_for_inference_of_stellar_mass_embedded_in_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/segmentation/self-supervised_synthetic_pretraining_for_inference_of_stellar_mass_embedded_in_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-supervised Synthetic Pretraining for Inference of Stellar Mass Embedded in Dense Gas
 
 **Conference**: NeurIPS 2025 (Workshop: ML and the Physical Sciences)
 **arXiv**: [2510.24159](https://arxiv.org/abs/2510.24159)  
 **Code**: None  
 **Area**: Self-supervised Learning / Astrophysics / Image Segmentation
-**Keywords**: self-supervised pretraining, synthetic fractal images, DINOv2, ViT, stellar mass inference, MHD simulation, zero-shot semantic segmentation
+**Keywords**: self-supervised pretraining, synthetic fractal images, DINOv2, ViT, stellar mass inference, MHD simulation, zero-shot semantic segmentation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/segmentation/self-supervised_synthetic_pretraining_for_inference_of_stellar_mass_embedded_in_/](https://en.papernotes.org/NeurIPS2025/segmentation/self-supervised_synthetic_pretraining_for_inference_of_stellar_mass_embedded_in_/)  
 
 ## TL;DR
 

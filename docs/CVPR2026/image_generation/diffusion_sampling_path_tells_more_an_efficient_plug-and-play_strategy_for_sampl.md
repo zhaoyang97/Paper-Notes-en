@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cd588c31f8779dcc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/diffusion_sampling_path_tells_more_an_efficient_plug-and-play_strategy_for_sampl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/diffusion_sampling_path_tells_more_an_efficient_plug-and-play_strategy_for_sampl/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion Sampling Path Tells More: An Efficient Plug-and-Play Strategy for Sample Filtering
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Diffusion_Sampling_Path_Tells_More_An_Efficient_Plug-and-Play_Strategy_for_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Image Generation / Diffusion Models / Inference-time Alignment  
-**Keywords**: Diffusion Sampling, Sample Filtering, Classifier-Free Guidance, Inference-time Alignment, Reward-free Evaluation
+**Keywords**: Diffusion Sampling, Sample Filtering, Classifier-Free Guidance, Inference-time Alignment, Reward-free Evaluation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/diffusion_sampling_path_tells_more_an_efficient_plug-and-play_strategy_for_sampl/](https://en.papernotes.org/CVPR2026/image_generation/diffusion_sampling_path_tells_more_an_efficient_plug-and-play_strategy_for_sampl/)  
 
 ## TL;DR
 This paper discovers that the "Accumulated Score Difference (ASD)" between conditional and unconditional scores along the diffusion denoising trajectory is strongly correlated with sample quality. Based on this, the authors propose CFG-Rejection—a plug-and-play filtering strategy that requires no external reward models, preserves the model architecture, and prunes low-quality trajectories early in the denoising process, consistently improving generation quality across HPSv2, PickScore, GenEval, and DPG-Bench.

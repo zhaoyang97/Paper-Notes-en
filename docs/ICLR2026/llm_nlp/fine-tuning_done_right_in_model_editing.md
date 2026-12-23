@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 719f69ae4380e19e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/fine-tuning_done_right_in_model_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/fine-tuning_done_right_in_model_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fine-tuning Done Right in Model Editing
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.22072](https://arxiv.org/abs/2509.22072)  
 **Code**: [https://github.com/ICT-STAR/LocFT](https://github.com/ICT-STAR/LocFT)  
 **Area**: LLM (Other)  
-**Keywords**: Model Editing, Fine-tuning, Knowledge Editing, Catastrophic Forgetting, Localized Fine-tuning
+**Keywords**: Model Editing, Fine-tuning, Knowledge Editing, Catastrophic Forgetting, Localized Fine-tuning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/fine-tuning_done_right_in_model_editing/](https://en.papernotes.org/ICLR2026/llm_nlp/fine-tuning_done_right_in_model_editing/)  
 
 ## TL;DR
 This paper reveals that the root cause of the underestimated performance of fine-tuning in model editing is an incorrect training pipeline (Depth-First sample-by-sample optimization). By correcting this to a standard Breadth-First mini-batch training and combining it with localized parameter tuning to form LocFT-BF, the authors achieve the first support for 100,000 sequential edits and a 72B model scale.

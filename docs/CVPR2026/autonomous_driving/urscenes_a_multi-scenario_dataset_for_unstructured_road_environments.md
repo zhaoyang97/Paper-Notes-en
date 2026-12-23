@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fb76313022b9208c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/urscenes_a_multi-scenario_dataset_for_unstructured_road_environments/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/urscenes_a_multi-scenario_dataset_for_unstructured_road_environments/) for clean math rendering, diagrams, and cross-venue search.
+
 # URScenes: A Multi-scenario Dataset for Unstructured Road Environments
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_URScenes_A_Multi-scenario_Dataset_for_Unstructured_Road_Environments_CVPR_2026_paper.html)  
 **Code**: http://www.sav-lab.com (data and toolkit, ⚠️ refer to the original paper for authoritative information)  
 **Area**: Autonomous Driving / Perception Datasets  
-**Keywords**: Unstructured roads, open-pit mines, multi-modal perception, 3D object detection, occupancy prediction
+**Keywords**: Unstructured roads, open-pit mines, multi-modal perception, 3D object detection, occupancy prediction  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/urscenes_a_multi-scenario_dataset_for_unstructured_road_environments/](https://en.papernotes.org/CVPR2026/autonomous_driving/urscenes_a_multi-scenario_dataset_for_unstructured_road_environments/)  
 
 ## TL;DR
 URScenes is the first multi-scenario, open-source, multi-modal perception dataset for unstructured road environments (represented by open-pit mines). Captured using two platforms, mining trucks and wide-body vehicles, it covers 472 scenarios across eight weather and lighting conditions (sunny, cloudy, rainy, snowy, foggy, dusty, strong glare, and nighttime). It uniformly supports three key tasks: 3D object detection, multi-object tracking, and 3D occupancy prediction, while providing evaluation metrics redesigned for the scale characteristics of objects in mining areas and format conversion tools to nuScenes, KITTI, and Waymo.

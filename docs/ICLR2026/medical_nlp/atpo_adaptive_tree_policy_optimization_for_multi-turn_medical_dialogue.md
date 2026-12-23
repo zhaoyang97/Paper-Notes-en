@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 91c47e39e79c6f5d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_nlp/atpo_adaptive_tree_policy_optimization_for_multi-turn_medical_dialogue/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_nlp/atpo_adaptive_tree_policy_optimization_for_multi-turn_medical_dialogue/) for clean math rendering, diagrams, and cross-venue search.
+
 # ATPO: Adaptive Tree Policy Optimization for Multi-Turn Medical Dialogue
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 91c47e39e79c6f5d
 **Code**: [https://github.com/Quark-Medical/ATPO](https://github.com/Quark-Medical/ATPO)  
 **Area**: Medical NLP  
 **Keywords**: Multi-turn medical dialogue, Tree search, Policy optimization, Uncertainty-guided, Hierarchical MDP, Value function estimation, LLM alignment  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_nlp/atpo_adaptive_tree_policy_optimization_for_multi-turn_medical_dialogue/](https://en.papernotes.org/ICLR2026/medical_nlp/atpo_adaptive_tree_policy_optimization_for_multi-turn_medical_dialogue/)  
 
 ## TL;DR
 This paper proposes the ATPO (Adaptive Tree Policy Optimization) algorithm, which models multi-turn medical dialogues as a Hierarchical Markov Decision Process (H-MDP). It dynamically allocates rollout budgets through an uncertainty-aware adaptive tree expansion mechanism, guiding exploration via a composite uncertainty measure of Bellman error and action-value variance. Using Qwen3-8B, it outperforms GPT-4o on three medical dialogue benchmarks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 188a3e48ebc6ec72
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/aciarena_toward_unified_evaluation_for_agent_cascading_injection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/aciarena_toward_unified_evaluation_for_agent_cascading_injection/) for clean math rendering, diagrams, and cross-venue search.
+
 # ACIArena: Toward Unified Evaluation for Agent Cascading Injection
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.07775](https://arxiv.org/abs/2604.07775)  
 **Code**: https://github.com/Greysahy/aciarena  
 **Area**: LLM Reasoning / Multi-Agent Security  
-**Keywords**: Multi-agent systems, cascading injection, ACI attacks, MAS robustness, ACI-Sentinel
+**Keywords**: Multi-agent systems, cascading injection, ACI attacks, MAS robustness, ACI-Sentinel  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/aciarena_toward_unified_evaluation_for_agent_cascading_injection/](https://en.papernotes.org/ACL2026/llm_safety/aciarena_toward_unified_evaluation_for_agent_cascading_injection/)  
 
 ## TL;DR
 This paper constructs the first unified evaluation framework for "Agent Cascading Injection (ACI)" attacks, ACIArena. It covers 6 mainstream multi-agent systems (MAS), 3 attack surfaces (Adversarial Input / Malicious Agent / Message Poison), and 3 attack goals (Hijacking / Disruption / Exfiltration) with 1356 test cases. It also proposes ACI-Sentinel, a minimalist yet effective defense that reduces Hijacking attack success rates from 92.78% to 8.06%.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3bb63cb3da29a979
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/blind_strong_gravitational_lensing_inversion_joint_inference_of_source_and_lens_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/blind_strong_gravitational_lensing_inversion_joint_inference_of_source_and_lens_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Blind Strong Gravitational Lensing Inversion: Joint Inference of Source and Lens Mass with Score-Based Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.04792](https://arxiv.org/abs/2511.04792)  
 **Code**: Available  
 **Area**: Scientific Computing / Astronomy / Generative Models
-**Keywords**: Strong gravitational lensing, blind inversion, score-based models, joint inference, dark matter
+**Keywords**: Strong gravitational lensing, blind inversion, score-based models, joint inference, dark matter  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/blind_strong_gravitational_lensing_inversion_joint_inference_of_source_and_lens_/](https://en.papernotes.org/NeurIPS2025/image_generation/blind_strong_gravitational_lensing_inversion_joint_inference_of_source_and_lens_/)  
 
 ## TL;DR
 This work presents the first application of score-based generative model priors to blind strong gravitational lensing inversion — jointly inferring the morphology of background source galaxies and lens mass distribution parameters. By extending GibbsDDRM to the continuous-time domain, the method achieves reconstruction residuals consistent with observational noise and unbiased marginal posteriors over lens parameters.

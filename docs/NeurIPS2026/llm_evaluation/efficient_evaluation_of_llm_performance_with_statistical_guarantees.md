@@ -13,13 +13,17 @@ date: 2026-10-29
 content_hash: c396dd15aa5f8049
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_evaluation/efficient_evaluation_of_llm_performance_with_statistical_guarantees/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_evaluation/efficient_evaluation_of_llm_performance_with_statistical_guarantees/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Evaluation of LLM Performance with Statistical Guarantees
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2601.20251](https://arxiv.org/abs/2601.20251)  
 **Code**: [https://github.com/skbwu/efficiently-evaluating-llms](https://github.com/skbwu/efficiently-evaluating-llms)  
 **Area**: LLM Evaluation  
-**Keywords**: LLM evaluation, finite-population inference, active inference, Bayesian factor model, variance reduction
+**Keywords**: LLM evaluation, finite-population inference, active inference, Bayesian factor model, variance reduction  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_evaluation/efficient_evaluation_of_llm_performance_with_statistical_guarantees/](https://en.papernotes.org/NeurIPS2026/llm_evaluation/efficient_evaluation_of_llm_performance_with_statistical_guarantees/)  
 
 ## TL;DR
 This paper introduces Factorized Active Querying (FAQ) and Pro-Active Inference (PAI), combining historical Bayesian factor modeling with hybrid variance-reduction and active-learning sampling to achieve valid frequentist confidence intervals for LLM benchmark accuracy using up to 5× fewer queries.

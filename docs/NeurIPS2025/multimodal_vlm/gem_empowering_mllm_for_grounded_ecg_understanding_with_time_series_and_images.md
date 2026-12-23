@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b536968fcd65f5b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/gem_empowering_mllm_for_grounded_ecg_understanding_with_time_series_and_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/gem_empowering_mllm_for_grounded_ecg_understanding_with_time_series_and_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # GEM: Empowering MLLM for Grounded ECG Understanding with Time Series and Images
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2503.06073](https://arxiv.org/abs/2503.06073)  
 **Code**: [https://github.com/lanxiang1017/GEM](https://github.com/lanxiang1017/GEM)  
 **Area**: Multimodal VLM  
-**Keywords**: ECG understanding, multimodal large language model, time series signal, grounded diagnosis, electrocardiogram
+**Keywords**: ECG understanding, multimodal large language model, time series signal, grounded diagnosis, electrocardiogram  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/gem_empowering_mllm_for_grounded_ecg_understanding_with_time_series_and_images/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/gem_empowering_mllm_for_grounded_ecg_understanding_with_time_series_and_images/)  
 
 ## TL;DR
 GEM is proposed as the first multimodal large language model that unifies ECG time series, 12-lead ECG images, and text. Through a dual-encoder framework, cross-modal alignment, and knowledge-guided instruction data generation, GEM achieves grounded ECG diagnosis based on quantifiable physiological features, improving diagnostic accuracy by 7.4%, interpretability by 22.7%, and grounding capability by 25.3%.

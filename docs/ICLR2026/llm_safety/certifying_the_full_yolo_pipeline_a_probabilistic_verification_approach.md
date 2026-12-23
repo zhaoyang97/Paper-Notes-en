@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: a91290ea17143593
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/certifying_the_full_yolo_pipeline_a_probabilistic_verification_approach/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/certifying_the_full_yolo_pipeline_a_probabilistic_verification_approach/) for clean math rendering, diagrams, and cross-venue search.
+
 # Certifying the Full YOLO Pipeline: A Probabilistic Verification Approach
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: a91290ea17143593
 **Code**: To be confirmed  
 **Area**: Safety  
 **Keywords**: Object detection verification, PAC verification, Object disappearance threat, NMS, YOLO, probabilistic robustness guarantees  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/certifying_the_full_yolo_pipeline_a_probabilistic_verification_approach/](https://en.papernotes.org/ICLR2026/llm_safety/certifying_the_full_yolo_pipeline_a_probabilistic_verification_approach/)  
 
 ## TL;DR
 This paper proposes ODPV—the first PAC probabilistic verification framework capable of verifying the robustness of the full YOLO detection pipeline (including NMS post-processing) against "object disappearance" attacks at a **practical scale**. It transforms the certification of high-dimensional detection networks into a feasible sampling problem via three steps: "output approximation → formal NMS verification → counterexample refinement."

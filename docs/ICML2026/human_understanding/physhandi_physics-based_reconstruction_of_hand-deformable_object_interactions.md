@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c78265c368fb7aca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/human_understanding/physhandi_physics-based_reconstruction_of_hand-deformable_object_interactions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/human_understanding/physhandi_physics-based_reconstruction_of_hand-deformable_object_interactions/) for clean math rendering, diagrams, and cross-venue search.
+
 # PhysHanDI: Physics-Based Reconstruction of Hand-Deformable Object Interactions
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.09538](https://arxiv.org/abs/2605.09538)  
 **Code**: Not public  
 **Area**: Human Understanding  
-**Keywords**: Hand-Object Interaction, Deformable Objects, Spring-Mass, MANO, Inverse Physics
+**Keywords**: Hand-Object Interaction, Deformable Objects, Spring-Mass, MANO, Inverse Physics  
+**Web**: [https://en.papernotes.org/ICML2026/human_understanding/physhandi_physics-based_reconstruction_of_hand-deformable_object_interactions/](https://en.papernotes.org/ICML2026/human_understanding/physhandi_physics-based_reconstruction_of_hand-deformable_object_interactions/)  
 
 ## TL;DR
 This paper proposes PhysHanDI, which couples the MANO hand model with a Spring-Mass soft body model. It uses dense hand meshes to drive the physical simulation of deformable objects and inversely utilizes object simulation to refine hand reconstruction, achieving SOTA dense 3D reconstruction for both hands and soft objects on sparse-view RGB-D videos.

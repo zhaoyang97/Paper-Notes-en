@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c57ddb5038e25752
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/optimizing_distributional_geometry_alignment_with_optimal_transport_for_generati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/optimizing_distributional_geometry_alignment_with_optimal_transport_for_generati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optimizing Distributional Geometry Alignment with Optimal Transport for Generative Dataset Distillation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.00308](https://arxiv.org/abs/2512.00308)  
 **Code**: None  
 **Area**: Model Compression / Dataset Distillation
-**Keywords**: Dataset Distillation, Optimal Transport, Distribution Alignment, Diffusion Models, Knowledge Distillation
+**Keywords**: Dataset Distillation, Optimal Transport, Distribution Alignment, Diffusion Models, Knowledge Distillation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/optimizing_distributional_geometry_alignment_with_optimal_transport_for_generati/](https://en.papernotes.org/NeurIPS2025/model_compression/optimizing_distributional_geometry_alignment_with_optimal_transport_for_generati/)  
 
 ## TL;DR
 

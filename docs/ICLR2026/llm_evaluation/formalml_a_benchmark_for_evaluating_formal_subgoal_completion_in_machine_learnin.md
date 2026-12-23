@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b788e68f5ac49501
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/formalml_a_benchmark_for_evaluating_formal_subgoal_completion_in_machine_learnin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/formalml_a_benchmark_for_evaluating_formal_subgoal_completion_in_machine_learnin/) for clean math rendering, diagrams, and cross-venue search.
+
 # FormalML: A Benchmark for Evaluating Formal Subgoal Completion in Machine Learning Theory
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: b788e68f5ac49501
 **Code**: Open source (Codebase + Dataset, links provided in the paper)  
 **Area**: LLM Evaluation / Formal Theorem Proving / Benchmark  
 **Keywords**: subgoal completion, Lean 4, theorem proving, ML theory, premise utilization  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/formalml_a_benchmark_for_evaluating_formal_subgoal_completion_in_machine_learnin/](https://en.papernotes.org/ICLR2026/llm_evaluation/formalml_a_benchmark_for_evaluating_formal_subgoal_completion_in_machine_learnin/)  
 
 ## TL;DR
 This paper introduces **FormalML**, the first Lean 4 benchmark dedicated to "subgoal completion." By employing a self-developed `to_theorem` translation strategy, the authors automatically extract 4,937 proof fragment problems from formalization libraries of machine learning theory (Optimization + Probability). This benchmark systematically exposes the real-world shortcomings of current LLM provers in handling complex contexts, premise utilization, and efficiency.

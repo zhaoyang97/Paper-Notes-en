@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6a5d0727db8bcfa6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/multimodal_data_fusion_to_capture_dynamic_interactions_between_built_environment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/multimodal_data_fusion_to_capture_dynamic_interactions_between_built_environment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multimodal Data Fusion to Capture Dynamic Interactions between Built Environment and Vulnerable Older Adults
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.11545](https://arxiv.org/abs/2601.11545)  
 **Code**: None  
 **Area**: Autonomous Driving
-**Keywords**: Multimodal Data Fusion, Built Environment, Older Adult Walking, SLAM Trajectory Reconstruction, Urban Planning
+**Keywords**: Multimodal Data Fusion, Built Environment, Older Adult Walking, SLAM Trajectory Reconstruction, Urban Planning  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/multimodal_data_fusion_to_capture_dynamic_interactions_between_built_environment/](https://en.papernotes.org/AAAI2026/autonomous_driving/multimodal_data_fusion_to_capture_dynamic_interactions_between_built_environment/)  
 
 ## TL;DR
 

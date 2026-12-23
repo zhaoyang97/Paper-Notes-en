@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ece8aea1a64ddaf9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/when_to_ensemble_identifying_token-level_points_for_stable_and_fast_llm_ensembli/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/when_to_ensemble_identifying_token-level_points_for_stable_and_fast_llm_ensembli/) for clean math rendering, diagrams, and cross-venue search.
+
 # When to Ensemble: Identifying Token-Level Points for Stable and Fast LLM Ensembling
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.15346](https://arxiv.org/abs/2510.15346)  
 **Code**: [https://github.com/yoon6503/SAFE](https://github.com/yoon6503/SAFE)  
 **Area**: LLM Evaluation  
-**Keywords**: LLM Ensembling, Tokenizer Mismatch, OOV-like token, Speculative Ensembling, Probability Distribution Alignment
+**Keywords**: LLM Ensembling, Tokenizer Mismatch, OOV-like token, Speculative Ensembling, Probability Distribution Alignment  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/when_to_ensemble_identifying_token-level_points_for_stable_and_fast_llm_ensembli/](https://en.papernotes.org/ICLR2026/llm_evaluation/when_to_ensemble_identifying_token-level_points_for_stable_and_fast_llm_ensembli/)  
 
 ## TL;DR
 Proposes SAFE (Stable And Fast LLM Ensembling), which selectively ensembles LLMs with heterogeneous tokenizers at the token level via a Generate-Verify-Ensemble loop. It resolves the OOV-like contamination caused by tokenizer mismatches in long-form generation. Ensembling on less than 1% of tokens significantly improves performance, raising UniTE from 59.6% to 77.4% on MATH500.

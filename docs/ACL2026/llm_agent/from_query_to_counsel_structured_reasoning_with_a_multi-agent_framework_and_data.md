@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: d48c790533e3b5a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/from_query_to_counsel_structured_reasoning_with_a_multi-agent_framework_and_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/from_query_to_counsel_structured_reasoning_with_a_multi-agent_framework_and_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Query to Counsel: Structured Reasoning with a Multi-Agent Framework and Dataset for Legal Consultation
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.10470](https://arxiv.org/abs/2604.10470)  
 **Code**: None  
 **Area**: LLM Agent  
-**Keywords**: Legal consultation Q&A, multi-agent, legal element graph, task decomposition, Chinese law
+**Keywords**: Legal consultation Q&A, multi-agent, legal element graph, task decomposition, Chinese law  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/from_query_to_counsel_structured_reasoning_with_a_multi-agent_framework_and_data/](https://en.papernotes.org/ACL2026/llm_agent/from_query_to_counsel_structured_reasoning_with_a_multi-agent_framework_and_data/)  
 
 ## TL;DR
 This paper constructs JurisCQAD—a large-scale dataset containing 43,000+ real Chinese legal consultations—and proposes the JurisMA multi-agent framework. By utilizing legal element graphs for structured task decomposition and dynamic multi-agent collaboration (Manager Agent + Format Check + Law Search), it significantly outperforms general and legal-specific LLMs on LawBench.

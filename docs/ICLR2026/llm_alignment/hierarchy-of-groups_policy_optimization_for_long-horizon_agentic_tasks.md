@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8833b856369ba7ba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/hierarchy-of-groups_policy_optimization_for_long-horizon_agentic_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/hierarchy-of-groups_policy_optimization_for_long-horizon_agentic_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchy-of-Groups Policy Optimization for Long-Horizon Agentic Tasks
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 8833b856369ba7ba
 **Code**: TBD  
 **Area**: LLM Alignment  
 **Keywords**: group-relative RL, advantage estimation, long-horizon agent, bias-variance tradeoff, context consistency  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/hierarchy-of-groups_policy_optimization_for_long-horizon_agentic_tasks/](https://en.papernotes.org/ICLR2026/llm_alignment/hierarchy-of-groups_policy_optimization_for_long-horizon_agentic_tasks/)  
 
 ## TL;DR
 This paper reveals the "historical context inconsistency" problem in stepwise group-based RL (such as GRPO/GiGPO), where steps within the same group may have different historical contexts, leading to biased advantage estimation. HGPO is proposed to achieve low-bias, balanced-variance advantage estimation through hierarchical grouping and adaptive weighting, achieving significant improvements on ALFWorld and WebShop with minimal extra overhead (<0.001%).

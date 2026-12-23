@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 487029fcca0eaa42
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/autonomous_driving/stability_under_scrutiny_benchmarking_representation_paradigms_for_online_hd_map/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/autonomous_driving/stability_under_scrutiny_benchmarking_representation_paradigms_for_online_hd_map/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stability under Scrutiny: Benchmarking Representation Paradigms for Online HD Map Construction
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mxz5RqhCMe](https://openreview.net/forum?id=mxz5RqhCMe)  
 **Code**: https://stablehdmap.github.io/ (Available)  
 **Area**: Autonomous Driving / Online HD Mapping  
-**Keywords**: Online HD Map, Temporal Stability, Benchmarking, mAS, Representation Paradigms
+**Keywords**: Online HD Map, Temporal Stability, Benchmarking, mAS, Representation Paradigms  
+**Web**: [https://en.papernotes.org/ICLR2026/autonomous_driving/stability_under_scrutiny_benchmarking_representation_paradigms_for_online_hd_map/](https://en.papernotes.org/ICLR2026/autonomous_driving/stability_under_scrutiny_benchmarking_representation_paradigms_for_online_hd_map/)  
 
 ## TL;DR
 This paper points out that the field of online high-definition (HD) mapping has exclusively focused on single-frame accuracy (mAP) while neglecting the issue of temporal stability (jittering/flickering) between consecutive frames. It proposes the first multi-dimensional stability evaluation framework (merging Presence, Localization, and Shape metrics into a mean Average Stability, mAS). Through large-scale evaluation of 42 models and variants, the study finds that mAP and mAS are largely independent. It systematically analyzes how design choices—such as sensors, backbones, BEV encoders, temporal fusion, and training duration—affect both accuracy and stability.

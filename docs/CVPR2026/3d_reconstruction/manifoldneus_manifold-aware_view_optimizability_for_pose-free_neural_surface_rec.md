@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4db95880fe593855
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/manifoldneus_manifold-aware_view_optimizability_for_pose-free_neural_surface_rec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/manifoldneus_manifold-aware_view_optimizability_for_pose-free_neural_surface_rec/) for clean math rendering, diagrams, and cross-venue search.
+
 # ManifoldNeuS: Manifold-aware View Optimizability for Pose-Free Neural Surface Reconstruction
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_ManifoldNeuS_Manifold-aware_View_Optimizability_for_Pose-Free_Neural_Surface_Reconstruction_CVPR_2026_paper.html)  
 **Code**: None (Link not disclosed in paper)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Pose-free Reconstruction, NeuS, View Optimizability, Manifold Embedding, SDF
+**Keywords**: Pose-free Reconstruction, NeuS, View Optimizability, Manifold Embedding, SDF  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/manifoldneus_manifold-aware_view_optimizability_for_pose-free_neural_surface_rec/](https://en.papernotes.org/CVPR2026/3d_reconstruction/manifoldneus_manifold-aware_view_optimizability_for_pose-free_neural_surface_rec/)  
 
 ## TL;DR
 ManifoldNeuS identifies that "treating all views uniformly" in pose-free neural surface reconstruction leads to "easy-view bias" (where easily optimized views dominate gradients while critical but difficult views are marginalized). It proposes MaVOS, a score jointly measuring "immediate fitness + long-term coverage gain" on the view manifold. This score drives a tripartite system—dynamic view scheduling, gated positional encoding, and inverse-score loss weighting—reducing pose errors on DTU from hundreds of degrees (COLMAP-free baseline) to the $0.6^\circ$ level, with reconstruction quality approaching NeuS trained with COLMAP ground truth poses.

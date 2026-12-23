@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4b0c10261ade1d99
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/ctc-dro_robust_optimization_for_reducing_language_disparities_in_speech_recognit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/ctc-dro_robust_optimization_for_reducing_language_disparities_in_speech_recognit/) for clean math rendering, diagrams, and cross-venue search.
+
 # CTC-DRO: Robust Optimization for Reducing Language Disparities in Speech Recognition
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yt40xuRBA9](https://openreview.net/forum?id=yt40xuRBA9)  
 **Code**: https://github.com/Bartelds/ctc-dro  
 **Area**: Speech Recognition / Distributionally Robust Optimization / Multilingual ASR  
-**Keywords**: Multilingual ASR, CTC, group DRO, worst-group robustness, smooth weighting
+**Keywords**: Multilingual ASR, CTC, group DRO, worst-group robustness, smooth weighting  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/ctc-dro_robust_optimization_for_reducing_language_disparities_in_speech_recognit/](https://en.papernotes.org/ICLR2026/audio_speech/ctc-dro_robust_optimization_for_reducing_language_disparities_in_speech_recognit/)  
 
 ## TL;DR
 Addressing the issue of massive performance disparities among languages in multilingual speech recognition, this paper identifies that group DRO fails on CTC loss (due to CTC loss variance with audio length and acoustic characteristics, making it incomparable across groups). The authors propose CTC-DRO: using "duration-matched batch sampling" to flatten loss disparities caused by length, and "smooth weighted updates" to prevent weights from being monopolized by a single high-loss group. On five language sets of ML-SUPERB 2.0, it reduces the worst-case language error rate by up to 47.1% and the average error rate by up to 32.9%.

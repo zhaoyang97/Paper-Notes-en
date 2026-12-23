@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2363a8eeca43d292
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/svg-ir_spatially-varying_gaussian_splatting_for_inverse_rendering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/svg-ir_spatially-varying_gaussian_splatting_for_inverse_rendering/) for clean math rendering, diagrams, and cross-venue search.
+
 # SVG-IR: Spatially-Varying Gaussian Splatting for Inverse Rendering
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.06815](https://arxiv.org/abs/2504.06815)  
 **Code**: [https://github.com/learner-shx/SVG-IR](https://github.com/learner-shx/SVG-IR)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Inverse Rendering, 3D Gaussian Splatting, Spatially-Varying Materials, Physically-Based Indirect Illumination, Relighting
+**Keywords**: Inverse Rendering, 3D Gaussian Splatting, Spatially-Varying Materials, Physically-Based Indirect Illumination, Relighting  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/svg-ir_spatially-varying_gaussian_splatting_for_inverse_rendering/](https://en.papernotes.org/CVPR2025/3d_reconstruction/svg-ir_spatially-varying_gaussian_splatting_for_inverse_rendering/)  
 
 ## TL;DR
 

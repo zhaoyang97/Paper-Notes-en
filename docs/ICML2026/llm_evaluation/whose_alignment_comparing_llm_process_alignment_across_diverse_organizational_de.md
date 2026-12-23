@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7124df8ee0cb2ada
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_evaluation/whose_alignment_comparing_llm_process_alignment_across_diverse_organizational_de/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_evaluation/whose_alignment_comparing_llm_process_alignment_across_diverse_organizational_de/) for clean math rendering, diagrams, and cross-venue search.
+
 # Whose Alignment? Comparing LLM Process Alignment Across Diverse Organizational Decision Contexts
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 7124df8ee0cb2ada
 **Code**: No public code available  
 **Area**: LLM Evaluation / Alignment Assessment / Organizational Decision-Making  
 **Keywords**: pluralistic alignment, process alignment, Brunswik lens model, organizational decision-making, fairness auditing  
+**Web**: [https://en.papernotes.org/ICML2026/llm_evaluation/whose_alignment_comparing_llm_process_alignment_across_diverse_organizational_de/](https://en.papernotes.org/ICML2026/llm_evaluation/whose_alignment_comparing_llm_process_alignment_across_diverse_organizational_de/)  
 
 ## TL;DR
 This paper proposes CALM to evaluate whether LLMs align with the actual decision-making processes of organizations rather than just output labels. By comparing ECHR legal adjudication with German Credit lending decisions, it demonstrates that process alignment predicts accuracy in stable normative domains, whereas in value-controversial domains, high process alignment is both difficult to achieve and not necessarily desirable.

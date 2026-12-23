@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3313a3acef9477d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/genfusion_closing_the_loop_between_reconstruction_and_generation_via_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/genfusion_closing_the_loop_between_reconstruction_and_generation_via_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # GenFusion: Closing the Loop between Reconstruction and Generation via Videos
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.21219](https://arxiv.org/abs/2503.21219)  
 **Code**: [https://genfusion.sibowu.com](https://genfusion.sibowu.com)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Reconstruction, Video Diffusion Models, Sparse-view Reconstruction, 3D Gaussian Splatting, Cyclic Fusion
+**Keywords**: 3D Reconstruction, Video Diffusion Models, Sparse-view Reconstruction, 3D Gaussian Splatting, Cyclic Fusion  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/genfusion_closing_the_loop_between_reconstruction_and_generation_via_videos/](https://en.papernotes.org/CVPR2025/3d_reconstruction/genfusion_closing_the_loop_between_reconstruction_and_generation_via_videos/)  
 
 ## TL;DR
 

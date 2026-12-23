@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 45f29c613921fe25
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/ovi-map_open-vocabulary_instance-semantic_mapping/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/ovi-map_open-vocabulary_instance-semantic_mapping/) for clean math rendering, diagrams, and cross-venue search.
+
 # OVI-MAP: Open-Vocabulary Instance-Semantic Mapping
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Deng_OVI-MAP_Open-Vocabulary_Instance-Semantic_Mapping_CVPR_2026_paper.html)  
 **Code**: https://ovi-map.github.io  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Open-vocabulary, instance-semantic mapping, TSDF, view selection, VLM
+**Keywords**: Open-vocabulary, instance-semantic mapping, TSDF, view selection, VLM  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/ovi-map_open-vocabulary_instance-semantic_mapping/](https://en.papernotes.org/CVPR2026/localization_slam/ovi-map_open-vocabulary_instance-semantic_mapping/)  
 
 ## TL;DR
 OVI-MAP completely decouples "constructing instance maps" from "assigning semantic labels": it first incrementally reconstructs a **category-agnostic** 3D instance map from RGB-D streams purely based on geometry, and then employs an **object-centric view coverage** strategy to select a sparse set of highly informative views to pass to VLMs for semantic extraction. This pipeline achieves open-vocabulary instance-level semantic understanding at real-time frame rates, outperforming existing online mapping methods on ScanNet and Replica.

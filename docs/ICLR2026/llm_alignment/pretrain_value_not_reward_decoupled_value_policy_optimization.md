@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 21c168cf070102e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/pretrain_value_not_reward_decoupled_value_policy_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/pretrain_value_not_reward_decoupled_value_policy_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pretrain Value, Not Reward: Decoupled Value Policy Optimization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qirGds1BmK](https://openreview.net/forum?id=qirGds1BmK)  
 **Code**: https://github.com/microsoft/DKI_LLM/tree/main/dvpo  
 **Area**: Alignment RLHF / LLM Efficiency  
-**Keywords**: RLHF, Value Model, Critic Pretraining, PPO, Token-level Credit Assignment
+**Keywords**: RLHF, Value Model, Critic Pretraining, PPO, Token-level Credit Assignment  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/pretrain_value_not_reward_decoupled_value_policy_optimization/](https://en.papernotes.org/ICLR2026/llm_alignment/pretrain_value_not_reward_decoupled_value_policy_optimization/)  
 
 ## TL;DR
 The authors argue that under fixed preference data, "training a reward model followed by online critic learning" is informationally equivalent to "directly pretraining a value model." Consequently, they propose DVPO: pretraining a Global Value Model (GVM) offline and freezing it as a universal critic to guide policy optimization. This eliminates online critic training, matches or exceeds mainstream RLHF methods on MT-Bench / Alpaca-Eval / Arena-Hard, while saving 30–40% VRAM and 30–45% training time.

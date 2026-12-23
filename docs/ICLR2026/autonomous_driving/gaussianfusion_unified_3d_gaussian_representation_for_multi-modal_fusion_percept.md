@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: f2f55a4357321726
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/autonomous_driving/gaussianfusion_unified_3d_gaussian_representation_for_multi-modal_fusion_percept/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/autonomous_driving/gaussianfusion_unified_3d_gaussian_representation_for_multi-modal_fusion_percept/) for clean math rendering, diagrams, and cross-venue search.
+
 # GaussianFusion: Unified 3D Gaussian Representation for Multi-Modal Fusion Perception
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: f2f55a4357321726
 **Code**: To be confirmed  
 **Area**: Autonomous Driving / Multi-Modal Fusion Perception  
 **Keywords**: 3D Gaussian Splatting, Multi-modal Fusion, BEV, 3D Object Detection, Semantic Occupancy Prediction, nuScenes  
+**Web**: [https://en.papernotes.org/ICLR2026/autonomous_driving/gaussianfusion_unified_3d_gaussian_representation_for_multi-modal_fusion_percept/](https://en.papernotes.org/ICLR2026/autonomous_driving/gaussianfusion_unified_3d_gaussian_representation_for_multi-modal_fusion_percept/)  
 
 ## TL;DR
 Ours replaces discrete BEV grids with continuous 3D Gaussian representations as a unified space for camera-LiDAR multi-modal fusion. By completing cross-modal alignment and interaction before quantization, it achieves new state-of-the-art accuracy in both 3D detection and occupancy prediction while significantly reducing memory overhead and latency.

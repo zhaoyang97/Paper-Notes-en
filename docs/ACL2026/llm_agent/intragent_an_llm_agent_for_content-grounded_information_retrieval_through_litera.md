@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 28d7ba61b3d9c874
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/intragent_an_llm_agent_for_content-grounded_information_retrieval_through_litera/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/intragent_an_llm_agent_for_content-grounded_information_retrieval_through_litera/) for clean math rendering, diagrams, and cross-venue search.
+
 # IntrAgent: An LLM Agent for Content-Grounded Information Retrieval through Literature Review
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.22861](https://arxiv.org/abs/2604.22861)  
 **Code**: https://github.com/FengboMa/IntrAgent (Available)  
 **Area**: LLM Agent / Scientific Literature Retrieval  
-**Keywords**: Content-grounded retrieval, Section ranking, Iterative reading, Sufficiency check, Scientific QA
+**Keywords**: Content-grounded retrieval, Section ranking, Iterative reading, Sufficiency check, Scientific QA  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/intragent_an_llm_agent_for_content-grounded_information_retrieval_through_litera/](https://en.papernotes.org/ACL2026/llm_agent/intragent_an_llm_agent_for_content-grounded_information_retrieval_through_litera/)  
 
 ## TL;DR
 IntrAgent decomposes the process of "researchers reading papers to find information" into a two-stage pipeline: "ranking sections by structure, then iteratively reading sections and stopping when sufficient." This allows the LLM to extract fine-grained answers faithfully aligned with queries from a full scientific paper without relying on vector retrieval, outperforming RAG and research agent baselines by an average of 13.2% across five STEM fields on the new IntraBench benchmark.

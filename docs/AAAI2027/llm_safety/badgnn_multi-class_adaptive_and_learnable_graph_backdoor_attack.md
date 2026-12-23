@@ -12,12 +12,16 @@ tags:
 content_hash: aa3f4c6f9482969b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/llm_safety/badgnn_multi-class_adaptive_and_learnable_graph_backdoor_attack/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/llm_safety/badgnn_multi-class_adaptive_and_learnable_graph_backdoor_attack/) for clean math rendering, diagrams, and cross-venue search.
+
 # BadGNN: Multi-Class, Adaptive, and Learnable Graph Backdoor Attack
 
 **Conference**: AAAI 2027 (acceptance attributed to the author manuscript; not independently verified)  
 **arXiv**: [2612.11681](https://arxiv.org/abs/2612.11681)  
 **Area**: Safety  
 **Keywords**: graph neural networks, model integrity, defense evaluation, data provenance  
+**Web**: [https://en.papernotes.org/AAAI2027/llm_safety/badgnn_multi-class_adaptive_and_learnable_graph_backdoor_attack/](https://en.papernotes.org/AAAI2027/llm_safety/badgnn_multi-class_adaptive_and_learnable_graph_backdoor_attack/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b20bcc71603cbb92
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/vlm_efficiency/elasticmm_efficient_multimodal_llms_serving_with_elastic_multimodal_parallelism/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/vlm_efficiency/elasticmm_efficient_multimodal_llms_serving_with_elastic_multimodal_parallelism/) for clean math rendering, diagrams, and cross-venue search.
+
 # ElasticMM: Efficient MLLM Serving with Elastic Multimodal Parallelism
 
 **Conference**: NeurIPS 2025 Oral  
 **arXiv**: [2507.10069](https://arxiv.org/abs/2507.10069)  
 **Code**: Unavailable (coming soon)  
 **Area**: Multimodal VLM
-**Keywords**: MLLM inference serving, elastic parallelism, modality-aware scheduling, inference disaggregation, resource allocation
+**Keywords**: MLLM inference serving, elastic parallelism, modality-aware scheduling, inference disaggregation, resource allocation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/vlm_efficiency/elasticmm_efficient_multimodal_llms_serving_with_elastic_multimodal_parallelism/](https://en.papernotes.org/NeurIPS2025/vlm_efficiency/elasticmm_efficient_multimodal_llms_serving_with_elastic_multimodal_parallelism/)  
 
 ## TL;DR
 

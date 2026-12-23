@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 239fa0979cc10752
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/vlm_reasoning/wemath_knowledge_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/vlm_reasoning/wemath_knowledge_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # We-Math: Does Your Large Multimodal Model Achieve Human-like Mathematical Reasoning?
 
 **Conference**: ACL 2025  
 **arXiv**: [2407.01284](https://arxiv.org/abs/2407.01284)  
 **Code**: [https://github.com/We-Math/We-Math](https://github.com/We-Math/We-Math)  
 **Area**: Multimodal VLM  
-**Keywords**: Visual Mathematical Reasoning, Knowledge Concepts, Reasoning Evaluation, Multimodal, Benchmark
+**Keywords**: Visual Mathematical Reasoning, Knowledge Concepts, Reasoning Evaluation, Multimodal, Benchmark  
+**Web**: [https://en.papernotes.org/ACL2025/vlm_reasoning/wemath_knowledge_reasoning/](https://en.papernotes.org/ACL2025/vlm_reasoning/wemath_knowledge_reasoning/)  
 
 ## TL;DR
 This paper proposes the We-Math benchmark, containing 6.5K visual mathematical problems and 67 hierarchical knowledge concepts. By decomposing composite problems into sub-problems, it introduces a four-dimensional evaluation metric (Insufficient Knowledge (IK), Insufficient Generalization (IG), Complete Mastery (CM), and Rote Memorization (RM)), systematically evaluating the mathematical reasoning process of LMMs from the perspective of knowledge mastery for the first time, rather than focusing solely on the final results.

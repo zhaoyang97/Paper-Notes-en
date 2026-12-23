@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 77d0e2908f7107c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/vt-intrinsic_physics-based_decomposition_of_reflectance_and_shading_using_a_sing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/vt-intrinsic_physics-based_decomposition_of_reflectance_and_shading_using_a_sing/) for clean math rendering, diagrams, and cross-venue search.
+
 # VT-Intrinsic: Physics-Based Decomposition of Reflectance and Shading using a Single Visible-Thermal Image Pair
 
 **Conference**: CVPR 2026  
 **arXiv**: [2509.10388](https://arxiv.org/abs/2509.10388)  
 **Code**: [https://vt-intrinsic.github.io](https://vt-intrinsic.github.io)  
 **Area**: Self-supervised Learning  
-**Keywords**: Intrinsic Image Decomposition, Visible-Thermal Imaging, Reflectance Estimation, Shading Decomposition, Ordinal Constraints
+**Keywords**: Intrinsic Image Decomposition, Visible-Thermal Imaging, Reflectance Estimation, Shading Decomposition, Ordinal Constraints  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/vt-intrinsic_physics-based_decomposition_of_reflectance_and_shading_using_a_sing/](https://en.papernotes.org/CVPR2026/self_supervised/vt-intrinsic_physics-based_decomposition_of_reflectance_and_shading_using_a_sing/)  
 
 ## TL;DR
 VT-Intrinsic utilizes the physical complementarity between visible and thermal infrared images (unreflected light is absorbed as heat) to derive visible-thermal intensity ordinality that directly maps to reflectance and shading ordinality. This serves as a self-supervised signal for neural network optimization, enabling high-quality intrinsic image decomposition without pre-training data.

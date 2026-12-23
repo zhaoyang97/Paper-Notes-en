@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e51476e103704602
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/adacluster_adaptive_query-key_clustering_for_sparse_attention_in_video_generatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/adacluster_adaptive_query-key_clustering_for_sparse_attention_in_video_generatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdaCluster: Adaptive Query-Key Clustering for Sparse Attention in Video Generation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.18348](https://arxiv.org/abs/2604.18348)  
 **Code**: https://github.com/USTC-MLSys-Team/Adacluster (Available)  
 **Area**: Video Generation / Diffusion Models / Inference Acceleration / Sparse Attention  
-**Keywords**: Video DiT, Sparse Attention, Token Clustering, Training-free Acceleration, Top-K Attention
+**Keywords**: Video DiT, Sparse Attention, Token Clustering, Training-free Acceleration, Top-K Attention  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/adacluster_adaptive_query-key_clustering_for_sparse_attention_in_video_generatio/](https://en.papernotes.org/CVPR2026/video_generation/adacluster_adaptive_query-key_clustering_for_sparse_attention_in_video_generatio/)  
 
 ## TL;DR
 AdaCluster is a training-free sparse attention framework that designs specific strategies for the distinct roles of queries and keys in video DiTs. It uses "angular clustering" to compress queries and "layer-wise adaptive multi-stage K-means" to cluster keys. Combined with TensorQuest, which identifies key clusters via Tensor Cores, it achieves 1.67×–4.31× end-to-end acceleration on CogVideoX-2B / HunyuanVideo / Wan-2.1 with nearly lossless visual quality (up to 30.99 PSNR).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6c6d7c86209ec839
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/do_vision-language_models_respect_contextual_integrity_in_location_disclosure/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/do_vision-language_models_respect_contextual_integrity_in_location_disclosure/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do Vision-Language Models Respect Contextual Integrity in Location Disclosure?
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.05023](https://arxiv.org/abs/2602.05023)  
 **Code**: [https://github.com/99starman/VLM-GeoPrivacyBench](https://github.com/99starman/VLM-GeoPrivacyBench)  
 **Area**: Multimodal VLM  
-**Keywords**: Visual Language Models, Contextual Integrity, Geographic Privacy, Location Disclosure, VLM Safety
+**Keywords**: Visual Language Models, Contextual Integrity, Geographic Privacy, Location Disclosure, VLM Safety  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/do_vision-language_models_respect_contextual_integrity_in_location_disclosure/](https://en.papernotes.org/ICLR2026/llm_safety/do_vision-language_models_respect_contextual_integrity_in_location_disclosure/)  
 
 ## TL;DR
 Based on Helen Nissenbaum's Contextual Integrity (CI) theory, this work constructs the VLM-GEOPRIVACY benchmark. By utilizing a hierarchy of 7 context-aware questions and three levels of location disclosure granularity (Abstain/City-level/Precise), it systematically evaluates whether 14 mainstream VLMs can determine the appropriate level of location disclosure based on social norm cues in images. The results reveal a severe bias toward over-disclosure in all models (Over-Disclosure rates as high as 46-52%), and malicious prompts can drive the Abstention Violation rate to 100%.

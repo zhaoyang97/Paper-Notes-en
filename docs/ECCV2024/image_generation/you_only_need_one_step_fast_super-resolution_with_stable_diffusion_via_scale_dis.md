@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e206da04380964d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/you_only_need_one_step_fast_super-resolution_with_stable_diffusion_via_scale_dis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/you_only_need_one_step_fast_super-resolution_with_stable_diffusion_via_scale_dis/) for clean math rendering, diagrams, and cross-venue search.
+
 # You Only Need One Step: Fast Super-Resolution with Stable Diffusion via Scale Distillation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2401.17258](https://arxiv.org/abs/2401.17258)  
 **Code**: None  
 **Area**: Image Restoration  
-**Keywords**: One-step super-resolution, diffusion model distillation, scale distillation, Stable Diffusion, fast inference
+**Keywords**: One-step super-resolution, diffusion model distillation, scale distillation, Stable Diffusion, fast inference  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/you_only_need_one_step_fast_super-resolution_with_stable_diffusion_via_scale_dis/](https://en.papernotes.org/ECCV2024/image_generation/you_only_need_one_step_fast_super-resolution_with_stable_diffusion_via_scale_dis/)  
 
 ## TL;DR
 

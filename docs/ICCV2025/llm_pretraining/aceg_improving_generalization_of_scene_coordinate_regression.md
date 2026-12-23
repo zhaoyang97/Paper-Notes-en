@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e149a3dce335086f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_pretraining/aceg_improving_generalization_of_scene_coordinate_regression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_pretraining/aceg_improving_generalization_of_scene_coordinate_regression/) for clean math rendering, diagrams, and cross-venue search.
+
 # ACE-G: Improving Generalization of Scene Coordinate Regression Through Query Pre-Training
 
 **Conference**: ICCV 2025
 **arXiv**: [2510.11605](https://arxiv.org/abs/2510.11605)  
 **Code**: [nianticspatial/ace-g](https://github.com/nianticspatial/ace-g) (available, includes pretrained models)  
 **Area**: Visual Localization
-**Keywords**: scene coordinate regression, visual relocalization, Transformer pretraining, generalization, map code
+**Keywords**: scene coordinate regression, visual relocalization, Transformer pretraining, generalization, map code  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_pretraining/aceg_improving_generalization_of_scene_coordinate_regression/](https://en.papernotes.org/ICCV2025/llm_pretraining/aceg_improving_generalization_of_scene_coordinate_regression/)  
 
 ## TL;DR
 ACE-G decomposes a scene coordinate regressor into a scene-agnostic Transformer and a scene-specific map code, and achieves significant generalization gains under illumination and viewpoint variation by conducting alternating mapping/query pre-training across tens of thousands of scenes, while maintaining lightweight computational overhead.

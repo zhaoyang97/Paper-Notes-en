@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0f85e5f656821038
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/time-specialized_event-image_alignment_for_blur-to-video_decomposition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/time-specialized_event-image_alignment_for_blur-to-video_decomposition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Time-Specialized Event-Image Alignment for Blur-to-Video Decomposition
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Time-Specialized_Event-Image_Alignment_for_Blur-to-Video_Decomposition_CVPR_2026_paper.html)  
 **Code**: https://github.com/ZhijingS/TSANet (Available)  
 **Area**: Image Restoration / Event Camera / Motion Deblurring  
-**Keywords**: Blur Decomposition, Event Camera, Temporal Alignment, Video Reconstruction, Attention
+**Keywords**: Blur Decomposition, Event Camera, Temporal Alignment, Video Reconstruction, Attention  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/time-specialized_event-image_alignment_for_blur-to-video_decomposition/](https://en.papernotes.org/CVPR2026/image_restoration/time-specialized_event-image_alignment_for_blur-to-video_decomposition/)  
 
 ## TL;DR
 TSANet leverages event cameras to "unfold" a single motion-blurred image into a high-frame-rate sharp video. The core mechanism involves "time-specializing" both event and image features to align them with an arbitrary query timestamp $t$ before lightweight fusion, consistently outperforming previous SOTA methods on GoPro, HighREV, and EBD datasets.

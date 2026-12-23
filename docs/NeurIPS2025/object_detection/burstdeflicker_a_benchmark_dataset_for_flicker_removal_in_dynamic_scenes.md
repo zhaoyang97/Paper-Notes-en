@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: adfd2533d770fd1f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/object_detection/burstdeflicker_a_benchmark_dataset_for_flicker_removal_in_dynamic_scenes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/object_detection/burstdeflicker_a_benchmark_dataset_for_flicker_removal_in_dynamic_scenes/) for clean math rendering, diagrams, and cross-venue search.
+
 # BurstDeflicker: A Benchmark Dataset for Flicker Removal in Dynamic Scenes
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.09996](https://arxiv.org/abs/2510.09996)  
 **Code**: [qulishen/BurstDeflicker](https://github.com/qulishen/BurstDeflicker)  
 **Area**: Object Detection
-**Keywords**: flicker removal, rolling shutter, burst imaging, dataset, Retinex
+**Keywords**: flicker removal, rolling shutter, burst imaging, dataset, Retinex  
+**Web**: [https://en.papernotes.org/NeurIPS2025/object_detection/burstdeflicker_a_benchmark_dataset_for_flicker_removal_in_dynamic_scenes/](https://en.papernotes.org/NeurIPS2025/object_detection/burstdeflicker_a_benchmark_dataset_for_flicker_removal_in_dynamic_scenes/)  
 
 ## TL;DR
 

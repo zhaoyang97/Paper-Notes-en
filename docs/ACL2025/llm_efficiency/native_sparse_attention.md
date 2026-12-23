@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f5a897ad2fa199ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_efficiency/native_sparse_attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_efficiency/native_sparse_attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # Native Sparse Attention: Hardware-Aligned and Natively Trainable Sparse Attention
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.11089](https://arxiv.org/abs/2502.11089)  
 **Code**: None (DeepSeek internal implementation)  
 **Area**: LLM Efficiency / Attention Mechanism  
-**Keywords**: Sparse Attention, Long-Context Modeling, Hardware Alignment, End-to-End Training, KV Cache Compression
+**Keywords**: Sparse Attention, Long-Context Modeling, Hardware Alignment, End-to-End Training, KV Cache Compression  
+**Web**: [https://en.papernotes.org/ACL2025/llm_efficiency/native_sparse_attention/](https://en.papernotes.org/ACL2025/llm_efficiency/native_sparse_attention/)  
 
 ## TL;DR
 

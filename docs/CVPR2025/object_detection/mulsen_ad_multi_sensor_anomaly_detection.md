@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4449b10cb14fa255
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/object_detection/mulsen_ad_multi_sensor_anomaly_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/object_detection/mulsen_ad_multi_sensor_anomaly_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # MulSen-AD: Multi-Sensor Object Anomaly Detection
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.14592](https://arxiv.org/abs/2412.14592)  
 **Code**: [https://github.com/ZZZBBBZZZ/MulSen-AD](https://github.com/ZZZBBBZZZ/MulSen-AD)  
 **Area**: Object Detection / Anomaly Detection  
-**Keywords**: Multi-Sensor Fusion, Anomaly Detection, RGB-IR-Point Cloud, Industrial Inspection, Dataset
+**Keywords**: Multi-Sensor Fusion, Anomaly Detection, RGB-IR-Point Cloud, Industrial Inspection, Dataset  
+**Web**: [https://en.papernotes.org/CVPR2025/object_detection/mulsen_ad_multi_sensor_anomaly_detection/](https://en.papernotes.org/CVPR2025/object_detection/mulsen_ad_multi_sensor_anomaly_detection/)  
 
 ## TL;DR
 

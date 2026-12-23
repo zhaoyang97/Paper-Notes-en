@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a113693137f397d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/unilight_a_unified_representation_for_lighting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/unilight_a_unified_representation_for_lighting/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniLight: A Unified Representation for Lighting
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_UniLight_A_Unified_Representation_for_Lighting_CVPR_2026_paper.html)  
 **Code**: Project Page https://lvsn.github.io/UniLight (Code TBD)  
 **Area**: Image Generation  
-**Keywords**: Unified Lighting Representation, Cross-modal Contrastive Learning, Environment Map, Spherical Harmonics, Relighting
+**Keywords**: Unified Lighting Representation, Cross-modal Contrastive Learning, Environment Map, Spherical Harmonics, Relighting  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/unilight_a_unified_representation_for_lighting/](https://en.papernotes.org/CVPR2026/image_generation/unilight_a_unified_representation_for_lighting/)  
 
 ## TL;DR
 UniLight projects four historically incompatible lighting representations—environment maps, images, irradiance maps, and text—into a single joint latent space via contrastive learning. By adding a Spherical Harmonics (SH) prediction auxiliary task to lock in light direction information, it supports three downstream tasks: cross-modal lighting retrieval, environment map generation, and diffusion-based relighting.

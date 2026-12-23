@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 744335da591890d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/eac_moe_expert_aware_compression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/eac_moe_expert_aware_compression/) for clean math rendering, diagrams, and cross-venue search.
+
 # EAC-MoE: Expert-Selection Aware Compressor for Mixture-of-Experts Large Language Models
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 744335da591890d3
 **Code**: —  
 **Area**: Model Compression, MoE  
 **Keywords**: MoE Quantization, Router Calibration, Dynamic Expert Pruning, Expert-Shift, Inference Acceleration  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/eac_moe_expert_aware_compression/](https://en.papernotes.org/ACL2025/model_compression/eac_moe_expert_aware_compression/)  
 
 ## TL;DR
 

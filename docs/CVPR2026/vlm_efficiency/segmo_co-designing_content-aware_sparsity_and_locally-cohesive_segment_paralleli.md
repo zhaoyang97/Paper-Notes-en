@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9f581e69be6500ba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/segmo_co-designing_content-aware_sparsity_and_locally-cohesive_segment_paralleli/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/segmo_co-designing_content-aware_sparsity_and_locally-cohesive_segment_paralleli/) for clean math rendering, diagrams, and cross-venue search.
+
 # SegMo: Co-Designing Content-Aware Sparsity and Locally-Cohesive Segment Parallelism for Efficient VLM Inference
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_SegMo_Co-Designing_Content-Aware_Sparsity_and_Locally-Cohesive_Segment_Parallelism_for_Efficient_CVPR_2026_paper.html)  
 **Code**: https://github.com/LIHAOJUAN/SegMo  
 **Area**: Model Compression / Efficient VLM Inference  
-**Keywords**: Long Video Understanding, VLM Inference Acceleration, Content-Aware Sparsity, Segment Parallelism, Prefill Optimization
+**Keywords**: Long Video Understanding, VLM Inference Acceleration, Content-Aware Sparsity, Segment Parallelism, Prefill Optimization  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/segmo_co-designing_content-aware_sparsity_and_locally-cohesive_segment_paralleli/](https://en.papernotes.org/CVPR2026/vlm_efficiency/segmo_co-designing_content-aware_sparsity_and_locally-cohesive_segment_paralleli/)  
 
 ## TL;DR
 SegMo addresses the token explosion and $O(N^2)$ prefill bottleneck in long-video VLMs. Through "algorithm-system co-design," it jointly optimizes *what to compute* (Content-Aware Sparsity, CAS) and *how to compute* (Locally-Cohesive Segment Parallelism, LSP). Leveraging the "local cohesion" property of VLM attention, it segments videos by scenes for parallel execution with zero cross-GPU communication during prefill. This achieves up to 12.00% accuracy improvement and up to 3.55× prefill acceleration across three long-video benchmarks.

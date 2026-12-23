@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 27acf70f3ba5757a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/positional_bias_in_multimodal_embedding_models_do_they_favor_the_beginning_the_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/positional_bias_in_multimodal_embedding_models_do_they_favor_the_beginning_the_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Positional Bias in Multimodal Embedding Models: Do They Favor the Beginning, the Middle, or the End?
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.11216](https://arxiv.org/abs/2511.11216)  
 **Code**: [https://github.com/tiiuae/PosBias/](https://github.com/tiiuae/PosBias/)  
 **Area**: Information Retrieval
-**Keywords**: Positional Bias, CLIP, Multimodal Representation Learning, Image-Text Retrieval, Attention Mechanism
+**Keywords**: Positional Bias, CLIP, Multimodal Representation Learning, Image-Text Retrieval, Attention Mechanism  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/positional_bias_in_multimodal_embedding_models_do_they_favor_the_beginning_the_m/](https://en.papernotes.org/AAAI2026/multimodal_vlm/positional_bias_in_multimodal_embedding_models_do_they_favor_the_beginning_the_m/)  
 
 ## TL;DR
 This paper presents the first systematic study of positional bias in multimodal representation models, finding that text encoders tend to favor the beginning of the input while image encoders exhibit preference for both the beginning and the end. Through extensive controlled experiments, the study reveals that this bias arises from the joint influence of positional encoding schemes, training objectives, context importance, and image-text pair training.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fd8bdafe6b9b257f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/xoxo_stealthy_cross-origin_context_poisoning_attacks_against_ai_coding_assistant/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/xoxo_stealthy_cross-origin_context_poisoning_attacks_against_ai_coding_assistant/) for clean math rendering, diagrams, and cross-venue search.
+
 # XOXO: Stealthy Cross-Origin Context Poisoning Attacks against AI Coding Assistants
 
 **Conference**: ACL 2026  
 **arXiv**: [2503.14281](https://arxiv.org/abs/2503.14281)  
 **Code**: [https://github.com/adamstorek/cross-origin-context-poisoning](https://github.com/adamstorek/cross-origin-context-poisoning)  
 **Area**: Robotics  
-**Keywords**: Adversarial Attacks, AI Coding Assistants, Context Poisoning, Semantics-Preserving Transformations, Code Security
+**Keywords**: Adversarial Attacks, AI Coding Assistants, Context Poisoning, Semantics-Preserving Transformations, Code Security  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/xoxo_stealthy_cross-origin_context_poisoning_attacks_against_ai_coding_assistant/](https://en.papernotes.org/ACL2026/llm_safety/xoxo_stealthy_cross-origin_context_poisoning_attacks_against_ai_coding_assistant/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4baf09c43446c804
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/500xcompressor_generalized_prompt_compression_for_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/500xcompressor_generalized_prompt_compression_for_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # 500xCompressor: Generalized Prompt Compression for Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2408.03094](https://arxiv.org/abs/2408.03094)  
 **Code**: [https://github.com/ZongqianLi/500xCompressor](https://github.com/ZongqianLi/500xCompressor)  
 **Area**: Model Compression / Prompt Compression  
-**Keywords**: Prompt Compression, Soft Prompt, KV Cache, High Compression Ratio, Autoencoder
+**Keywords**: Prompt Compression, Soft Prompt, KV Cache, High Compression Ratio, Autoencoder  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/500xcompressor_generalized_prompt_compression_for_large_language_models/](https://en.papernotes.org/ACL2025/model_compression/500xcompressor_generalized_prompt_compression_for_large_language_models/)  
 
 ## TL;DR
 

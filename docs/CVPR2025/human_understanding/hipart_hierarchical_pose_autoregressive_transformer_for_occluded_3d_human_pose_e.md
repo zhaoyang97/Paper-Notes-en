@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: e9cb0377f6f963eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/hipart_hierarchical_pose_autoregressive_transformer_for_occluded_3d_human_pose_e/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/hipart_hierarchical_pose_autoregressive_transformer_for_occluded_3d_human_pose_e/) for clean math rendering, diagrams, and cross-venue search.
+
 # HiPART: Hierarchical Pose AutoRegressive Transformer for Occluded 3D Human Pose Estimation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.23331](https://arxiv.org/abs/2503.23331)  
 **Code**: None  
 **Area**: Human Understanding / 3D Pose Estimation  
-**Keywords**: 3D Pose Estimation, Occlusion Handling, Hierarchical Densification, VQ-VAE, Autoregressive Generation, Center-to-Periphery, Sparse-to-Dense
+**Keywords**: 3D Pose Estimation, Occlusion Handling, Hierarchical Densification, VQ-VAE, Autoregressive Generation, Center-to-Periphery, Sparse-to-Dense  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/hipart_hierarchical_pose_autoregressive_transformer_for_occluded_3d_human_pose_e/](https://en.papernotes.org/CVPR2025/human_understanding/hipart_hierarchical_pose_autoregressive_transformer_for_occluded_3d_human_pose_e/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cd3da6f9860c5b59
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/latent_diffusion_models_with_masked_autoencoders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/latent_diffusion_models_with_masked_autoencoders/) for clean math rendering, diagrams, and cross-venue search.
+
 # Latent Diffusion Models with Masked AutoEncoders
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.09984](https://arxiv.org/abs/2507.09984)  
 **Code**: [https://github.com/isno0907/ldmae](https://github.com/isno0907/ldmae)  
 **Area**: Image Generation
-**Keywords**: Latent Diffusion Models, Masked AutoEncoders, Variational AutoEncoders, Image Generation, Perceptual Compression, Latent Space Smoothness
+**Keywords**: Latent Diffusion Models, Masked AutoEncoders, Variational AutoEncoders, Image Generation, Perceptual Compression, Latent Space Smoothness  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/latent_diffusion_models_with_masked_autoencoders/](https://en.papernotes.org/ICCV2025/image_generation/latent_diffusion_models_with_masked_autoencoders/)  
 
 ## TL;DR
 

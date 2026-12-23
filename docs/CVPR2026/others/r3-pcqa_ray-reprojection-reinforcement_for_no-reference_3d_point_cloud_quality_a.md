@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 278e0d67aba60d72
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/r3-pcqa_ray-reprojection-reinforcement_for_no-reference_3d_point_cloud_quality_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/r3-pcqa_ray-reprojection-reinforcement_for_no-reference_3d_point_cloud_quality_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # R3-PCQA: Ray-Reprojection-Reinforcement for No-Reference 3D Point Cloud Quality Assessment
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 278e0d67aba60d72
 **Code**: None  
 **Area**: Others  
 **Keywords**: Point cloud quality assessment, No-reference quality assessment, Reinforcement learning, Multi-view fusion, Human visual system  
+**Web**: [https://en.papernotes.org/CVPR2026/others/r3-pcqa_ray-reprojection-reinforcement_for_no-reference_3d_point_cloud_quality_a/](https://en.papernotes.org/CVPR2026/others/r3-pcqa_ray-reprojection-reinforcement_for_no-reference_3d_point_cloud_quality_a/)  
 
 ## TL;DR
 R3-PCQA explicitly encodes three human visual perception mechanisms for 3D objects (viewpoint dependence, selective attention, and multi-view integration) into a no-reference point cloud quality assessment pipeline. It establishes precise 2D-3D correspondences via ray-point cloud intersection, adaptively selects the most critical local sub-point clouds using a reinforcement learning contextual bandit, and performs local-to-global aggregation via global viewpoint attention, achieving state-of-the-art performance across three benchmarks: SJTU-PCQA, WPC, and WPC2.0.

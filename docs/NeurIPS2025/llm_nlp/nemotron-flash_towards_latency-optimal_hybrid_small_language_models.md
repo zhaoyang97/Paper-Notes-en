@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f348d7a09999ca3b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/nemotron-flash_towards_latency-optimal_hybrid_small_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/nemotron-flash_towards_latency-optimal_hybrid_small_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Nemotron-Flash: Towards Latency-Optimal Hybrid Small Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.18890](https://arxiv.org/abs/2511.18890)  
 **Code**: [Hugging Face Model Card](https://huggingface.co/nvidia/Nemotron-Flash-1B)  
 **Area**: SLM Design, Latency Optimization
-**Keywords**: Hybrid Operators, Depth-Width Ratio, Weight Normalization, Evolutionary Search
+**Keywords**: Hybrid Operators, Depth-Width Ratio, Weight Normalization, Evolutionary Search  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/nemotron-flash_towards_latency-optimal_hybrid_small_language_models/](https://en.papernotes.org/NeurIPS2025/llm_nlp/nemotron-flash_towards_latency-optimal_hybrid_small_language_models/)  
 
 ## TL;DR
 Nemotron-Flash constructs a latency-optimal family of small language models through systematic optimization of depth-width ratios, evolutionary search over hybrid operator combinations (DeltaNet + Mamba2 + Attention), and weight-normalization-based training. Compared to Qwen3-1.7B/0.6B, it achieves 1.3×/1.9× latency reduction alongside a +5.5% average accuracy improvement.

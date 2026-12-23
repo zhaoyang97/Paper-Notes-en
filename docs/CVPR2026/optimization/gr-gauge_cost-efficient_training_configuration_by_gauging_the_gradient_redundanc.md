@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f7be686ce1df78be
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/optimization/gr-gauge_cost-efficient_training_configuration_by_gauging_the_gradient_redundanc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/optimization/gr-gauge_cost-efficient_training_configuration_by_gauging_the_gradient_redundanc/) for clean math rendering, diagrams, and cross-venue search.
+
 # GR-Gauge: Cost-efficient Training Configuration By Gauging the Gradient Redundancy
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: f7be686ce1df78be
 **Code**: None  
 **Area**: Optimization / Hyperparameter Optimization / Efficient Training  
 **Keywords**: Hyperparameter Optimization, Gradient Redundancy, Learning Rate, Batch Size, Training-as-a-Service  
+**Web**: [https://en.papernotes.org/CVPR2026/optimization/gr-gauge_cost-efficient_training_configuration_by_gauging_the_gradient_redundanc/](https://en.papernotes.org/CVPR2026/optimization/gr-gauge_cost-efficient_training_configuration_by_gauging_the_gradient_redundanc/)  
 
 ## TL;DR
 Training is modeled as a "gradient voting process in both time and sample dimensions." The authors propose gradient redundancy metrics $GR_T$ and $GR_S$ as a universal "health gauge" across models. This gauge guides hyperparameter search, early stopping, and state reuse for learning rate and batch size, reducing the total time to reach target accuracy by up to 80%+ without requiring expensive validation sets.

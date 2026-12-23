@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: 82f4bfc4867117b3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/vlm_reasoning/mind_the_spatial_gap_a_benchmark_for_geospatial_reasoning_and_constrained_spatia/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/vlm_reasoning/mind_the_spatial_gap_a_benchmark_for_geospatial_reasoning_and_constrained_spatia/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mind the Spatial Gap: A Benchmark for Geospatial Reasoning and Constrained Spatial Editing
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.12881](https://arxiv.org/abs/2610.12881)  
 **OpenReview**: [https://openreview.net/forum?id=U3XQbRi1eq](https://openreview.net/forum?id=U3XQbRi1eq)  
 **Area**: VLM Reasoning  
-**Keywords**: Geospatial Reasoning, Constrained Spatial Editing, Multimodal Large Language Models, GeoJSON, Spatial Benchmark
+**Keywords**: Geospatial Reasoning, Constrained Spatial Editing, Multimodal Large Language Models, GeoJSON, Spatial Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2027/vlm_reasoning/mind_the_spatial_gap_a_benchmark_for_geospatial_reasoning_and_constrained_spatia/](https://en.papernotes.org/ICLR2027/vlm_reasoning/mind_the_spatial_gap_a_benchmark_for_geospatial_reasoning_and_constrained_spatia/)  
 
 ## TL;DR
 This paper introduces GeoSpatialBench, an 8,400-instance city-scale benchmark that pairs spatial question answering with constrained geometric editing across 28 formal GIS relations and three input modalities, exposing large gaps between vector and map-image reasoning, quantitative metric computation, and passive recognition versus active spatial manipulation.

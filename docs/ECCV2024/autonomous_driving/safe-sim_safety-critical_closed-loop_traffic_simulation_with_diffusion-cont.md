@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d86de2d308068dc9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/safe-sim_safety-critical_closed-loop_traffic_simulation_with_diffusion-cont/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/safe-sim_safety-critical_closed-loop_traffic_simulation_with_diffusion-cont/) for clean math rendering, diagrams, and cross-venue search.
+
 # Safe-Sim: Safety-Critical Closed-Loop Traffic Simulation with Diffusion-Controllable Adversaries
 
 **Conference**: ECCV 2024  
 **arXiv**: [2401.00391](https://arxiv.org/abs/2401.00391)  
 **Code**: [https://safe-sim.github.io/](https://safe-sim.github.io/) (with project page)  
 **Area**: Autonomous Driving  
-**Keywords**: Safety-critical simulation, diffusion models, adversarial generation, closed-loop simulation, controllability
+**Keywords**: Safety-critical simulation, diffusion models, adversarial generation, closed-loop simulation, controllability  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/safe-sim_safety-critical_closed-loop_traffic_simulation_with_diffusion-cont/](https://en.papernotes.org/ECCV2024/autonomous_driving/safe-sim_safety-critical_closed-loop_traffic_simulation_with_diffusion-cont/)  
 
 ## TL;DR
 

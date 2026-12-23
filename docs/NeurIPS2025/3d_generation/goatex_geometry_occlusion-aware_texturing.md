@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e204fc857e9aaa6a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_generation/goatex_geometry_occlusion-aware_texturing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_generation/goatex_geometry_occlusion-aware_texturing/) for clean math rendering, diagrams, and cross-venue search.
+
 # GOATex: Geometry & Occlusion-Aware Texturing
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.23051](https://arxiv.org/abs/2511.23051)  
 **Code**: Project page available; code to be confirmed  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D texture generation, occlusion awareness, diffusion models, UV texture blending, multi-layer texturing
+**Keywords**: 3D texture generation, occlusion awareness, diffusion models, UV texture blending, multi-layer texturing  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_generation/goatex_geometry_occlusion-aware_texturing/](https://en.papernotes.org/NeurIPS2025/3d_generation/goatex_geometry_occlusion-aware_texturing/)  
 
 ## TL;DR
 GOATex proposes the first occlusion-aware 3D mesh texturing framework. It decomposes meshes into visibility layers ordered from outermost to innermost via a ray-casting-based hit-level mechanism, applies a two-stage visibility control strategy combining normal flipping and residual face clustering, and performs visibility-weighted blending in UV space—achieving high-quality texture generation for both exterior surfaces and occluded interior surfaces.

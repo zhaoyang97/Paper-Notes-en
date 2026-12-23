@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5a02984bf74e8bae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_agent/automl-agent_a_multi-agent_llm_framework_for_full-pipeline_automl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_agent/automl-agent_a_multi-agent_llm_framework_for_full-pipeline_automl/) for clean math rendering, diagrams, and cross-venue search.
+
 # AutoML-Agent: A Multi-Agent LLM Framework for Full-Pipeline AutoML
 
 **Conference**: ICML 2025  
 **arXiv**: [2410.02958](https://arxiv.org/abs/2410.02958)  
 **Code**: [https://deepauto-ai.github.io/automl-agent](https://deepauto-ai.github.io/automl-agent)  
 **Area**: LLM Agent  
-**Keywords**: AutoML, Multi-Agent Framework, LLM Agent, Retrieval-Augmented Planning, Full-Pipeline Automation
+**Keywords**: AutoML, Multi-Agent Framework, LLM Agent, Retrieval-Augmented Planning, Full-Pipeline Automation  
+**Web**: [https://en.papernotes.org/ICML2025/llm_agent/automl-agent_a_multi-agent_llm_framework_for_full-pipeline_automl/](https://en.papernotes.org/ICML2025/llm_agent/automl-agent_a_multi-agent_llm_framework_for_full-pipeline_automl/)  
 
 ## TL;DR
 

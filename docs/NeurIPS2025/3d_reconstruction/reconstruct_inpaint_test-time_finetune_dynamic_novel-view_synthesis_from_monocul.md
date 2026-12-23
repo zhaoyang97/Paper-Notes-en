@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 05800d1c890f7e77
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/reconstruct_inpaint_test-time_finetune_dynamic_novel-view_synthesis_from_monocul/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/reconstruct_inpaint_test-time_finetune_dynamic_novel-view_synthesis_from_monocul/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reconstruct, Inpaint, Test-Time Finetune: Dynamic Novel-View Synthesis from Monocular Videos
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.12646](https://arxiv.org/abs/2507.12646)  
 **Code**: [https://cog-nvs.github.io/](https://cog-nvs.github.io/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: dynamic novel-view synthesis, monocular video, video inpainting, test-time finetuning, diffusion models
+**Keywords**: dynamic novel-view synthesis, monocular video, video inpainting, test-time finetuning, diffusion models  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_reconstruction/reconstruct_inpaint_test-time_finetune_dynamic_novel-view_synthesis_from_monocul/](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/reconstruct_inpaint_test-time_finetune_dynamic_novel-view_synthesis_from_monocul/)  
 
 ## TL;DR
 This paper proposes CogNVS, which decomposes dynamic scene novel-view synthesis into a three-stage pipeline — 3D reconstruction (recovering visible pixels) → video diffusion inpainting (generating occluded regions) → test-time finetuning (adapting to the target video distribution) — training the inpainting model with purely 2D video self-supervision to achieve zero-shot generalization to new test videos.

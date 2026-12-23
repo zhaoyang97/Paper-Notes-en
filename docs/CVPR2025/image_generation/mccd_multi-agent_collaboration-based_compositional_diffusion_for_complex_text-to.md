@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ac10bed2e3e244e1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/mccd_multi-agent_collaboration-based_compositional_diffusion_for_complex_text-to/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/mccd_multi-agent_collaboration-based_compositional_diffusion_for_complex_text-to/) for clean math rendering, diagrams, and cross-venue search.
+
 # MCCD: Multi-Agent Collaboration-based Compositional Diffusion for Complex Text-to-Image Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.02648](https://arxiv.org/abs/2505.02648)  
 **Code**: None  
 **Area**: Object Detection  
-**Keywords**: Compositional Diffusion, Multi-Agent Collaboration, Complex Scene Generation, Text-to-Image, Training-free
+**Keywords**: Compositional Diffusion, Multi-Agent Collaboration, Complex Scene Generation, Text-to-Image, Training-free  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/mccd_multi-agent_collaboration-based_compositional_diffusion_for_complex_text-to/](https://en.papernotes.org/CVPR2025/image_generation/mccd_multi-agent_collaboration-based_compositional_diffusion_for_complex_text-to/)  
 
 ## TL;DR
 MCCD proposes a compositional diffusion method based on multi-agent collaboration. It utilizes an MLLM-driven multi-agent system to parse complex scenes, and achieves accurate and high-fidelity generation of multi-object complex scenes through hierarchical compositional diffusion (Gaussian masks and regional enhancement) without requiring training.

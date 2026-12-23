@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: efe386f3e9b32691
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/graph_learning/sketch-augmented_features_improve_learning_long-range_dependencies_in_graph_neur/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/graph_learning/sketch-augmented_features_improve_learning_long-range_dependencies_in_graph_neur/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sketch-Augmented Features Improve Learning Long-Range Dependencies in Graph Neural Networks
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.03824](https://arxiv.org/abs/2511.03824)  
 **Code**: [GitHub](https://github.com/ryienh/sketched-random-features)  
 **Area**: Graph Learning
-**Keywords**: Graph Neural Networks, Oversquashing, Oversmoothing, Random Features, Johnson-Lindenstrauss Transform
+**Keywords**: Graph Neural Networks, Oversquashing, Oversmoothing, Random Features, Johnson-Lindenstrauss Transform  
+**Web**: [https://en.papernotes.org/NeurIPS2025/graph_learning/sketch-augmented_features_improve_learning_long-range_dependencies_in_graph_neur/](https://en.papernotes.org/NeurIPS2025/graph_learning/sketch-augmented_features_improve_learning_long-range_dependencies_in_graph_neur/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9365156884fd6bd9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/vlm_reasoning/find_fix_reason_context_repair_for_video_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/vlm_reasoning/find_fix_reason_context_repair_for_video_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Find, Fix, Reason: Context Repair for Video Reasoning
 
 **Conference**: ICML 2026  
 **arXiv**: [2604.16243](https://arxiv.org/abs/2604.16243)  
 **Code**: Yes (FFR, anonymous link)  
 **Area**: Multimodal VLM / Video Reasoning / Reinforcement Learning  
-**Keywords**: Video Reasoning, GRPO, Tool-Integrated Teacher, Context Repair, Spatio-Temporal Dependency
+**Keywords**: Video Reasoning, GRPO, Tool-Integrated Teacher, Context Repair, Spatio-Temporal Dependency  
+**Web**: [https://en.papernotes.org/ICML2026/vlm_reasoning/find_fix_reason_context_repair_for_video_reasoning/](https://en.papernotes.org/ICML2026/vlm_reasoning/find_fix_reason_context_repair_for_video_reasoning/)  
 
 ## TL;DR
 Addressing the dilemma in video reasoning where "on-policy RL stagnates at capacity ceilings and off-policy distillation suffers from entropy collapse," this paper introduces a frozen, tool-integrated large teacher model. When a student's rollout fails, the teacher inserts minimal "evidence patches" (e.g., key-frame intervals, error types), enabling the student to re-attempt the same question. These repaired trajectories are then incorporated into GRPO optimization through a chosen-rollout mechanism.

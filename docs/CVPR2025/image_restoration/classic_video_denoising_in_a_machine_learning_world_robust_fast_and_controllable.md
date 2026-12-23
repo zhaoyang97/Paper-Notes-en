@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 28bcedb9e0000276
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_restoration/classic_video_denoising_in_a_machine_learning_world_robust_fast_and_controllable/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_restoration/classic_video_denoising_in_a_machine_learning_world_robust_fast_and_controllable/) for clean math rendering, diagrams, and cross-venue search.
+
 # Classic Video Denoising in a Machine Learning World: Robust, Fast, and Controllable
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.03136](https://arxiv.org/abs/2504.03136)  
 **Code**: None  
 **Area**: Image Restoration  
-**Keywords**: video denoising, classic methods, ML integration, controllable, fast inference
+**Keywords**: video denoising, classic methods, ML integration, controllable, fast inference  
+**Web**: [https://en.papernotes.org/CVPR2025/image_restoration/classic_video_denoising_in_a_machine_learning_world_robust_fast_and_controllable/](https://en.papernotes.org/CVPR2025/image_restoration/classic_video_denoising_in_a_machine_learning_world_robust_fast_and_controllable/)  
 
 ## TL;DR
 Revisit classic video denoising methods and integrate them with modern ML tools to achieve robust, fast, and noise-level controllable video denoising.

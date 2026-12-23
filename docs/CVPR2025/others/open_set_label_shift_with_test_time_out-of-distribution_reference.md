@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: b493922495246b59
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/open_set_label_shift_with_test_time_out-of-distribution_reference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/open_set_label_shift_with_test_time_out-of-distribution_reference/) for clean math rendering, diagrams, and cross-venue search.
+
 # Open Set Label Shift with Test Time Out-of-Distribution Reference
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.05868](https://arxiv.org/abs/2505.05868)  
 **Code**: [GitHub](https://github.com/ChangkunYe/OpenSetLabelShift)  
 **Area**: Distribution Shift / OOD Detection  
-**Keywords**: Open Set Label Shift, Out-of-Distribution Detection, EM Algorithm, Maximum Likelihood Estimation, Classifier Correction
+**Keywords**: Open Set Label Shift, Out-of-Distribution Detection, EM Algorithm, Maximum Likelihood Estimation, Classifier Correction  
+**Web**: [https://en.papernotes.org/CVPR2025/others/open_set_label_shift_with_test_time_out-of-distribution_reference/](https://en.papernotes.org/CVPR2025/others/open_set_label_shift_with_test_time_out-of-distribution_reference/)  
 
 ## TL;DR
 To address the Open Set Label Shift (OSLS) problem—where the target distribution contains out-of-distribution (OOD) classes unseen in the source distribution and the label distribution shifts—this paper proposes a retrain-free three-stage estimation method. By leveraging an existing in-distribution (ID) classifier and an OOD detector, the method estimates the target-domain label distribution and OOD proportion using the EM algorithm, and subsequently corrects the classifier to adapt to the target distribution.

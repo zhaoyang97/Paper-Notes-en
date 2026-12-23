@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e6a0d638377b5448
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/juli_jailbreak_large_language_models_by_self-introspection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/juli_jailbreak_large_language_models_by_self-introspection/) for clean math rendering, diagrams, and cross-venue search.
+
 # JULI: Jailbreak Large Language Models by Self-Introspection
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.11790](https://arxiv.org/abs/2505.11790)  
 **Code**: [JessonWong/JULI](https://github.com/JessonWong/JULI)  
 **Area**: LLM Alignment  
-**Keywords**: jailbreak, logit bias, API attack, token log probability, BiasNet
+**Keywords**: jailbreak, logit bias, API attack, token log probability, BiasNet  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/juli_jailbreak_large_language_models_by_self-introspection/](https://en.papernotes.org/ICLR2026/llm_alignment/juli_jailbreak_large_language_models_by_self-introspection/)  
 
 ## TL;DR
 This paper reveals the knowledge leakage issue where top-k token log probabilities of aligned LLMs still contain harmful information. It proposes JULI—a BiasNet plugin with less than 1% of the target model's parameters that manipulates logit bias. In API scenarios with access to only top-5 token probabilities, it successfully jailbreaks Gemini-2.5-Pro (Harmful Info Score 4.19/5), achieving a 140x speedup over LINT while doubling the harmfulness.

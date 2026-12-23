@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 30be5b86e39a2ed1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/hanging_in_the_balance_pivotal_moments_in_crisis_counseling_conversations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/hanging_in_the_balance_pivotal_moments_in_crisis_counseling_conversations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hanging in the Balance: Pivotal Moments in Crisis Counseling Conversations
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.03941](https://arxiv.org/abs/2506.03941)  
 **Code**: Yes (integrated into ConvoKit)  
 **Area**: Other  
-**Keywords**: Pivotal Moments, Crisis Counseling, Conversational Forecasting, Suspense, Unsupervised Detection
+**Keywords**: Pivotal Moments, Crisis Counseling, Conversational Forecasting, Suspense, Unsupervised Detection  
+**Web**: [https://en.papernotes.org/ACL2025/others/hanging_in_the_balance_pivotal_moments_in_crisis_counseling_conversations/](https://en.papernotes.org/ACL2025/others/hanging_in_the_balance_pivotal_moments_in_crisis_counseling_conversations/)  
 
 ## TL;DR
 

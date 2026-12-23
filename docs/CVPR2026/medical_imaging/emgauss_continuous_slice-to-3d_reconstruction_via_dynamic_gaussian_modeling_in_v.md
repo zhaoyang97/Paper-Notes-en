@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7c663589c42d88b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/emgauss_continuous_slice-to-3d_reconstruction_via_dynamic_gaussian_modeling_in_v/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/emgauss_continuous_slice-to-3d_reconstruction_via_dynamic_gaussian_modeling_in_v/) for clean math rendering, diagrams, and cross-venue search.
+
 # EMGauss: Continuous Slice-to-3D Reconstruction via Dynamic Gaussian Modeling in Volume Electron Microscopy
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.06684](https://arxiv.org/abs/2512.06684)  
 **Code**: None  
 **Area**: Medical Imaging  
-**Keywords**: 3D Gaussian Splatting, Volume Electron Microscopy, Anisotropic Reconstruction, Dynamic Scene Modeling, Self-supervised Learning
+**Keywords**: 3D Gaussian Splatting, Volume Electron Microscopy, Anisotropic Reconstruction, Dynamic Scene Modeling, Self-supervised Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/emgauss_continuous_slice-to-3d_reconstruction_via_dynamic_gaussian_modeling_in_v/](https://en.papernotes.org/CVPR2026/medical_imaging/emgauss_continuous_slice-to-3d_reconstruction_via_dynamic_gaussian_modeling_in_v/)  
 
 ## TL;DR
 

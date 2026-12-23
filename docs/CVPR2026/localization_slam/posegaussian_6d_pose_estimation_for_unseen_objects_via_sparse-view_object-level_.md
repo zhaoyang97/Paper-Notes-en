@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c834b7bc0d0bac73
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/posegaussian_6d_pose_estimation_for_unseen_objects_via_sparse-view_object-level_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/posegaussian_6d_pose_estimation_for_unseen_objects_via_sparse-view_object-level_/) for clean math rendering, diagrams, and cross-venue search.
+
 # PoseGaussian: 6D Pose Estimation for Unseen Objects via Sparse-View Object-Level 3D Gaussian Splatting
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shi_PoseGaussian_6D_Pose_Estimation_for_Unseen_Objects_via_Sparse-View_Object-Level_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Geometric Matching & Localization  
-**Keywords**: 6D Pose Estimation, Unseen Objects, 3D Gaussian Splatting, Sparse Views, Differentiable Rendering
+**Keywords**: 6D Pose Estimation, Unseen Objects, 3D Gaussian Splatting, Sparse Views, Differentiable Rendering  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/posegaussian_6d_pose_estimation_for_unseen_objects_via_sparse-view_object-level_/](https://en.papernotes.org/CVPR2026/localization_slam/posegaussian_6d_pose_estimation_for_unseen_objects_via_sparse-view_object-level_/)  
 
 ## TL;DR
 Without CAD models, PoseGaussian utilizes only 8 sparse RGB-D reference images. It first initializes an object-level 3DGS using depth priors and suppresses floaters and overfitting with a sparse robust training strategy. Subsequently, a "two-stage learning-guided ICP for initial pose + 3DGS differentiable rendering iterative refinement" framework is employed to estimate the 6D pose of unseen objects, outperforming baselines using 16 views in sparse-view settings on LINEMOD / GenMOP.

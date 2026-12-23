@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e5ec948f4b52ff36
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/decoupling_training-free_guided_diffusion_by_admm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/decoupling_training-free_guided_diffusion_by_admm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decoupling Training-Free Guided Diffusion by ADMM
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.12773](https://arxiv.org/abs/2411.12773)  
 **Code**: None  
 **Area**: Conditional Image Generation / Diffusion Model Guidance  
-**Keywords**: ADMM, Training-Free Guidance, Conditional Generation, Diffusion Models, Proximal Operators
+**Keywords**: ADMM, Training-Free Guidance, Conditional Generation, Diffusion Models, Proximal Operators  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/decoupling_training-free_guided_diffusion_by_admm/](https://en.papernotes.org/CVPR2025/image_generation/decoupling_training-free_guided_diffusion_by_admm/)  
 
 ## TL;DR
 This paper proposes ADMMDiff, which decouples "unconditional generation" and "conditional guidance" in training-free conditional diffusion generation into two independent subproblems using the Alternating Direction Method of Multipliers (ADMM). This automatically balances the two without manual tuning of weight hyperparameters, outperforming existing methods across various conditional generation tasks.

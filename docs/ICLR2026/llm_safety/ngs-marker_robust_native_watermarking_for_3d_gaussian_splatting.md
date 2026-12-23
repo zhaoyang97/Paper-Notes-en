@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5e5a02e6bfe290f4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/ngs-marker_robust_native_watermarking_for_3d_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/ngs-marker_robust_native_watermarking_for_3d_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # NGS-Marker: Robust Native Watermarking for 3D Gaussian Splatting
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 5e5a02e6bfe290f4
 **Code**: To be confirmed  
 **Area**: Safety  
 **Keywords**: 3D Gaussian Splatting, Native Watermarking, Partial Infringement, Progressive Embedding, Copyright Verification  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/ngs-marker_robust_native_watermarking_for_3d_gaussian_splatting/](https://en.papernotes.org/ICLR2026/llm_safety/ngs-marker_robust_native_watermarking_for_3d_gaussian_splatting/)  
 
 ## TL;DR
 NGS-Marker embeds watermarks directly into the 3D Gaussian primitives themselves rather than rendered images. Consequently, even if an attacker extracts a small subset of Gaussians to integrate into a new scene, attribution information can be decoded from any local region, specifically addressing "partial infringement" where existing methods fail.

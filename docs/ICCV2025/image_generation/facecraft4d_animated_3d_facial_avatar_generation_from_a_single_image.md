@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6133b49528008e48
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/facecraft4d_animated_3d_facial_avatar_generation_from_a_single_image/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/facecraft4d_animated_3d_facial_avatar_generation_from_a_single_image/) for clean math rendering, diagrams, and cross-venue search.
+
 # FaceCraft4D: Animated 3D Facial Avatar Generation from a Single Image
 
 **Conference**: ICCV 2025
 **arXiv**: [2504.15179](https://arxiv.org/abs/2504.15179)  
 **Code**: N/A  
 **Area**: Diffusion Models / 3D Vision / Face Generation
-**Keywords**: 4D head generation, single-image-driven, 3D Gaussian, FLAME, multi-view consistency
+**Keywords**: 4D head generation, single-image-driven, 3D Gaussian, FLAME, multi-view consistency  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/facecraft4d_animated_3d_facial_avatar_generation_from_a_single_image/](https://en.papernotes.org/ICCV2025/image_generation/facecraft4d_animated_3d_facial_avatar_generation_from_a_single_image/)  
 
 ## TL;DR
 

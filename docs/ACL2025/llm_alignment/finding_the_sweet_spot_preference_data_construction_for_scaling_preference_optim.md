@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: abd1c3e6844e6e5b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/finding_the_sweet_spot_preference_data_construction_for_scaling_preference_optim/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/finding_the_sweet_spot_preference_data_construction_for_scaling_preference_optim/) for clean math rendering, diagrams, and cross-venue search.
+
 # Finding the Sweet Spot: Preference Data Construction for Scaling Preference Optimization
 
 **Conference**: ACL2025  
@@ -23,6 +26,7 @@ content_hash: abd1c3e6844e6e5b
 **Code**: [XYaoooo/DPO_Pair](https://github.com/XYaoooo/DPO_Pair)  
 **Area**: LLM Alignment  
 **Keywords**: DPO, preference optimization, preference pair construction, reward distribution, scaling, on-policy sampling  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/finding_the_sweet_spot_preference_data_construction_for_scaling_preference_optim/](https://en.papernotes.org/ACL2025/llm_alignment/finding_the_sweet_spot_preference_data_construction_for_scaling_preference_optim/)  
 
 ## TL;DR
 

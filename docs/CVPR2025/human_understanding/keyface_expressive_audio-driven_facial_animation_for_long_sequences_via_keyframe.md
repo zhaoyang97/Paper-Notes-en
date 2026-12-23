@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 6dbe5dfc62ef84d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/keyface_expressive_audio-driven_facial_animation_for_long_sequences_via_keyframe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/keyface_expressive_audio-driven_facial_animation_for_long_sequences_via_keyframe/) for clean math rendering, diagrams, and cross-venue search.
+
 # KeyFace: Expressive Audio-Driven Facial Animation for Long Sequences via KeyFrame Interpolation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.01715](https://arxiv.org/abs/2503.01715)  
 **Code**: See project page  
 **Area**: Human Understanding  
-**Keywords**: Audio-driven facial animation, Diffusion models, Keyframe generation, Long-sequence generation, Emotion modeling, Non-verbal vocalizations
+**Keywords**: Audio-driven facial animation, Diffusion models, Keyframe generation, Long-sequence generation, Emotion modeling, Non-verbal vocalizations  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/keyface_expressive_audio-driven_facial_animation_for_long_sequences_via_keyframe/](https://en.papernotes.org/CVPR2025/human_understanding/keyface_expressive_audio-driven_facial_animation_for_long_sequences_via_keyframe/)  
 
 ## TL;DR
 

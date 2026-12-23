@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 762acd3ca99be0a8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/multi-agent_reinforcement_learning_from_delayed_marketplace_feedback_for_objecti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/multi-agent_reinforcement_learning_from_delayed_marketplace_feedback_for_objecti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Agent Reinforcement Learning from Delayed Marketplace Feedback for Objective-Weight Adaptation in Three-Sided Dispatch
 
 **Conference**: ICML2026  
 **arXiv**: [2606.13604](https://arxiv.org/abs/2606.13604)  
 **Code**: TBD  
 **Area**: Reinforcement Learning / Offline RL / Multi-Agent  
-**Keywords**: Offline Reinforcement Learning, Multi-Agent, Marketplace Dispatch, Delayed Rewards, Switchback Experiments
+**Keywords**: Offline Reinforcement Learning, Multi-Agent, Marketplace Dispatch, Delayed Rewards, Switchback Experiments  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/multi-agent_reinforcement_learning_from_delayed_marketplace_feedback_for_objecti/](https://en.papernotes.org/ICML2026/reinforcement_learning/multi-agent_reinforcement_learning_from_delayed_marketplace_feedback_for_objecti/)  
 
 ## TL;DR
 DoorDash models the "objective weight" regulation of food delivery dispatching as an offline multi-agent reinforcement learning problem. Instead of replacing the existing combinatorial dispatch optimizer, each store-level agent selects a discrete multiplier based on local market states to fine-tune the optimizer's trade-off between "delivery speed vs. bundling efficiency." Using Double DQN with Conservative Q-regularization (CQL), the policy is trained offline from noisy, delayed, and coupled market logs. In a production switchback experiment involving approximately 4,000 geographic regions, the system achieved "increased bundling rates and reduced courier active time without harming customer delivery quality."

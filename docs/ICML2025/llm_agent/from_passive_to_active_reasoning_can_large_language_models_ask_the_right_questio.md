@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3feecd6ebf62067b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_agent/from_passive_to_active_reasoning_can_large_language_models_ask_the_right_questio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_agent/from_passive_to_active_reasoning_can_large_language_models_ask_the_right_questio/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Passive to Active Reasoning: Can Large Language Models Ask the Right Questions under Incomplete Information?
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.08295](https://arxiv.org/abs/2506.08295)  
 **Code**: [https://github.com/tmlr-group/AR-Bench](https://github.com/tmlr-group/AR-Bench)  
 **Area**: LLM Agent  
-**Keywords**: Active Reasoning, benchmark, information acquisition, multi-turn interaction, reasoning evaluation
+**Keywords**: Active Reasoning, benchmark, information acquisition, multi-turn interaction, reasoning evaluation  
+**Web**: [https://en.papernotes.org/ICML2025/llm_agent/from_passive_to_active_reasoning_can_large_language_models_ask_the_right_questio/](https://en.papernotes.org/ICML2025/llm_agent/from_passive_to_active_reasoning_can_large_language_models_ask_the_right_questio/)  
 
 ## TL;DR
 This paper introduces AR-Bench, a benchmark specifically designed to evaluate the active reasoning capabilities of LLMs. It features three task families: detective cases, situation puzzles, and guessing numbers. Experiments reveal that state-of-the-art models such as GPT-4o perform far worse than humans in scenarios where they must actively ask questions to retrieve missing information, exposing a massive gap between passive and active reasoning.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eda9305c1cb16eaf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/object_detection/detr-vip_detection_transformer_with_robust_discriminative_visual_prompts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/object_detection/detr-vip_detection_transformer_with_robust_discriminative_visual_prompts/) for clean math rendering, diagrams, and cross-venue search.
+
 # DETR-ViP: Detection Transformer with Robust Discriminative Visual Prompts
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=2KKDWERRm3](https://openreview.net/forum?id=2KKDWERRm3)  
 **Code**: https://github.com/MIV-XJTU/DETR-ViP  
 **Area**: Object Detection / Open-Vocabulary Detection  
-**Keywords**: Visual Prompt Detection, Open-Vocabulary Detection, Grounding DINO, Prompt Discriminability, Relationship Distillation
+**Keywords**: Visual Prompt Detection, Open-Vocabulary Detection, Grounding DINO, Prompt Discriminability, Relationship Distillation  
+**Web**: [https://en.papernotes.org/ICLR2026/object_detection/detr-vip_detection_transformer_with_robust_discriminative_visual_prompts/](https://en.papernotes.org/ICLR2026/object_detection/detr-vip_detection_transformer_with_robust_discriminative_visual_prompts/)  
 
 ## TL;DR
 DETR-ViP attributes the performance gap between "visual prompts and text prompts" to a lack of global discriminability in visual prompts. By expanding negative samples through global prompt integration, reshaping the visual prompt space topology via text-based relationship distillation, and stabilizing inference with selective fusion, it achieves a new SOTA in visual prompt detection across COCO / LVIS / ODinW / Roboflow100 (surpassing T-Rex2-T by +4.4 AP on COCO).

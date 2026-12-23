@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0b42b261016f6701
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/learning_theory/performative_learning_theory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/learning_theory/performative_learning_theory/) for clean math rendering, diagrams, and cross-venue search.
+
 # Performative Learning Theory
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.04402](https://arxiv.org/abs/2602.04402)  
 **Code**: https://github.com/rodemann/plt-jobseekers (Case study reproduction)  
 **Area**: Learning Theory / Generalization Bounds / Performative Prediction  
-**Keywords**: performative prediction, generalization bounds, Wasserstein distance, self-fulfilling/self-negating prediction, distributionally robust optimization
+**Keywords**: performative prediction, generalization bounds, Wasserstein distance, self-fulfilling/self-negating prediction, distributionally robust optimization  
+**Web**: [https://en.papernotes.org/ICML2026/learning_theory/performative_learning_theory/](https://en.papernotes.org/ICML2026/learning_theory/performative_learning_theory/)  
 
 ## TL;DR
 This paper embeds the "performative prediction" phenomenon—where predictions change the very outcomes they intend to forecast—into statistical learning theory for the first time. It proves upper bounds for generalization error, generalization gap, and excess risk under three scenarios: sample-only, population-only, and joint performative perturbations. The work reveals a fundamental tradeoff between "changing the world" and "learning from the world," as well as an "empirical echo chamber" formed by self-negating populations and self-fulfilling samples in the worst case.

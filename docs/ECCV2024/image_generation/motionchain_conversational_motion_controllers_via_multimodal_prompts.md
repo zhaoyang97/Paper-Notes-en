@@ -10,11 +10,15 @@ date: 2026-05-08
 content_hash: 71b22568a4076e8c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/motionchain_conversational_motion_controllers_via_multimodal_prompts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/motionchain_conversational_motion_controllers_via_multimodal_prompts/) for clean math rendering, diagrams, and cross-venue search.
+
 # MotionChain: Conversational Motion Controllers via Multimodal Prompts
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.01700](https://arxiv.org/abs/2404.01700)  
-**Area**: Multimodal VLM
+**Area**: Multimodal VLM  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/motionchain_conversational_motion_controllers_via_multimodal_prompts/](https://en.papernotes.org/ECCV2024/image_generation/motionchain_conversational_motion_controllers_via_multimodal_prompts/)  
 
 ## TL;DR
 

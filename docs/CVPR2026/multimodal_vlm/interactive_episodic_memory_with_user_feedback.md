@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8932cb4c49dfeac7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/interactive_episodic_memory_with_user_feedback/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/interactive_episodic_memory_with_user_feedback/) for clean math rendering, diagrams, and cross-venue search.
+
 # Interactive Episodic Memory with User Feedback
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.24893](https://arxiv.org/abs/2604.24893)  
 **Code**: https://nsubedi11.github.io/refocus (Project Homepage)  
 **Area**: Multimodal VLM / First-person Video / Episodic Memory Retrieval  
-**Keywords**: Episodic Memory, Natural Language Query Localization, User Feedback, Interactive Retrieval, Plug-and-play Module
+**Keywords**: Episodic Memory, Natural Language Query Localization, User Feedback, Interactive Retrieval, Plug-and-play Module  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/interactive_episodic_memory_with_user_feedback/](https://en.papernotes.org/CVPR2026/multimodal_vlm/interactive_episodic_memory_with_user_feedback/)  
 
 ## TL;DR
 Addressing the challenge of "localizing the moment that answers a query in long egocentric videos" (EM-NLQ), which currently only provides one-shot results without error correction, this paper proposes the interactive EM-QnF task, a synthetic feedback data generation recipe requiring no human annotation, and the plug-and-play feedback alignment module FALM. FALM assigns "alignment scores" to each video segment and re-weights the original model features. This allows existing EM-NLQ models to shift focus to the correct segments based on user feedback without introducing heavy LLMs, achieving R1/R5 gains of up to +4.9/+5.4 across three benchmarks.

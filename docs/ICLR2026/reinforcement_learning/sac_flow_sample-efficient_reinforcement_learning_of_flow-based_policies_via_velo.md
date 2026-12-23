@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dbfb24fa686913a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/sac_flow_sample-efficient_reinforcement_learning_of_flow-based_policies_via_velo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/sac_flow_sample-efficient_reinforcement_learning_of_flow-based_policies_via_velo/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAC Flow: Sample-Efficient Reinforcement Learning of Flow-Based Policies via Velocity-Reparameterized Sequential Modeling
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=zZvWj4JrYj](https://openreview.net/forum?id=zZvWj4JrYj)  
 **Code**: https://anonymous.4open.science/r/SAC-FLOW  
 **Area**: Reinforcement Learning  
-**Keywords**: Flow-based policies, Soft Actor-Critic, Off-policy Reinforcement Learning, Sequential modeling, Robot manipulation
+**Keywords**: Flow-based policies, Soft Actor-Critic, Off-policy Reinforcement Learning, Sequential modeling, Robot manipulation  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/sac_flow_sample-efficient_reinforcement_learning_of_flow-based_policies_via_velo/](https://en.papernotes.org/ICLR2026/reinforcement_learning/sac_flow_sample-efficient_reinforcement_learning_of_flow-based_policies_via_velo/)  
 
 ## TL;DR
 SAC Flow treats the multi-step sampling process of flow-based policies as a residual RNN. By utilizing GRU/Transformer-style velocity networks and noise-augmented rollouts, it enables stable end-to-end training of high-expressivity flow policies via SAC, achieving superior sample efficiency in continuous control and offline-to-online manipulation tasks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 534ee268f07ab9b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/rascene_high-fidelity_3d_scene_imaging_with_mmwave_communication_signals/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/rascene_high-fidelity_3d_scene_imaging_with_mmwave_communication_signals/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rascene: High-Fidelity 3D Scene Imaging with mmWave Communication Signals
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.02603](https://arxiv.org/abs/2604.02603)  
 **Code**: None  
 **Area**: Autonomous Driving / 3D Perception / Integrated Sensing and Communication (ISAC)  
-**Keywords**: mmWave Communication, 3D Scene Imaging, OFDM Signals, Multi-frame Fusion, ISAC
+**Keywords**: mmWave Communication, 3D Scene Imaging, OFDM Signals, Multi-frame Fusion, ISAC  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/rascene_high-fidelity_3d_scene_imaging_with_mmwave_communication_signals/](https://en.papernotes.org/CVPR2026/autonomous_driving/rascene_high-fidelity_3d_scene_imaging_with_mmwave_communication_signals/)  
 
 ## TL;DR
 

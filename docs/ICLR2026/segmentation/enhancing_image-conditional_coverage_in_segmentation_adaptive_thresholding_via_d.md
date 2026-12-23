@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: cfaf438c8ef585d5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/segmentation/enhancing_image-conditional_coverage_in_segmentation_adaptive_thresholding_via_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/segmentation/enhancing_image-conditional_coverage_in_segmentation_adaptive_thresholding_via_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Image-Conditional Coverage in Segmentation: Adaptive Thresholding via Differentiable Miscoverage Loss
 
 **Conference**: ICLR 2026  
 **Code**: [bjbbbb/Conditional-Optimization-for-Adaptive-Thresholding](https://github.com/bjbbbb/Conditional-Optimization-for-Adaptive-Thresholding)  
 **Area**: segmentation  
-**Keywords**: conformal prediction, image-conditional coverage, adaptive thresholding, differentiable miscoverage loss, uncertainty quantification
+**Keywords**: conformal prediction, image-conditional coverage, adaptive thresholding, differentiable miscoverage loss, uncertainty quantification  
+**Web**: [https://en.papernotes.org/ICLR2026/segmentation/enhancing_image-conditional_coverage_in_segmentation_adaptive_thresholding_via_d/](https://en.papernotes.org/ICLR2026/segmentation/enhancing_image-conditional_coverage_in_segmentation_adaptive_thresholding_via_d/)  
 
 ## TL;DR
 

@@ -10,11 +10,15 @@ date: 2026-05-08
 content_hash: 59f7c645d84f2dff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/ziplora_any_subject_in_any_style_by_effectively_merging_loras/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/ziplora_any_subject_in_any_style_by_effectively_merging_loras/) for clean math rendering, diagrams, and cross-venue search.
+
 # ZipLoRA: Any Subject in Any Style by Effectively Merging LoRAs
 
 **Conference**: ECCV 2024  
 **arXiv**: [2311.13600](https://arxiv.org/abs/2311.13600)  
-**Area**: Model Compression
+**Area**: Model Compression  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/ziplora_any_subject_in_any_style_by_effectively_merging_loras/](https://en.papernotes.org/ECCV2024/image_generation/ziplora_any_subject_in_any_style_by_effectively_merging_loras/)  
 
 ## TL;DR
 

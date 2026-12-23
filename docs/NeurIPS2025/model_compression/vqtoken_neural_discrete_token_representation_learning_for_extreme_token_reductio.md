@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a8e9dbcad0647596
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/vqtoken_neural_discrete_token_representation_learning_for_extreme_token_reductio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/vqtoken_neural_discrete_token_representation_learning_for_extreme_token_reductio/) for clean math rendering, diagrams, and cross-venue search.
+
 # VQToken: Neural Discrete Token Representation Learning for Extreme Token Reduction in Video Large Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.16980](https://arxiv.org/abs/2503.16980)  
 **Code**: [https://github.com/](https://github.com/) (available, includes Homepage, GitHub, HuggingFace)  
 **Area**: Model Compression / Video LLM Efficiency
-**Keywords**: token reduction, vector quantization, video LLM, discrete representation, token information density
+**Keywords**: token reduction, vector quantization, video LLM, discrete representation, token information density  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/vqtoken_neural_discrete_token_representation_learning_for_extreme_token_reductio/](https://en.papernotes.org/NeurIPS2025/model_compression/vqtoken_neural_discrete_token_representation_learning_for_extreme_token_reductio/)  
 
 ## TL;DR
 

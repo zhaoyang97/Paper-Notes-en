@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a6e9d822aa0349a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/model_compression/ea-vit_efficient_adaptation_for_elastic_vision_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/model_compression/ea-vit_efficient_adaptation_for_elastic_vision_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # EA-ViT: Efficient Adaptation for Elastic Vision Transformer
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.19360](https://arxiv.org/abs/2507.19360)  
 **Code**: [https://github.com/zcxcf/EA-ViT](https://github.com/zcxcf/EA-ViT)  
 **Area**: Model Compression / Elastic Networks
-**Keywords**: Vision Transformer, Elastic Architecture, Sub-model Selection, Curriculum Learning, Pareto Optimization
+**Keywords**: Vision Transformer, Elastic Architecture, Sub-model Selection, Curriculum Learning, Pareto Optimization  
+**Web**: [https://en.papernotes.org/ICCV2025/model_compression/ea-vit_efficient_adaptation_for_elastic_vision_transformer/](https://en.papernotes.org/ICCV2025/model_compression/ea-vit_efficient_adaptation_for_elastic_vision_transformer/)  
 
 ## TL;DR
 

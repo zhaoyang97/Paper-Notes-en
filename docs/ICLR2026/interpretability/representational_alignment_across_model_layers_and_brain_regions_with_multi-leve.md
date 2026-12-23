@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9f7190d2c342a17e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/representational_alignment_across_model_layers_and_brain_regions_with_multi-leve/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/representational_alignment_across_model_layers_and_brain_regions_with_multi-leve/) for clean math rendering, diagrams, and cross-venue search.
+
 # Representational Alignment Across Model Layers and Brain Regions with Multi-Level Optimal Transport
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xz3hPommuG](https://openreview.net/forum?id=xz3hPommuG)  
 **Code**: TBD  
 **Area**: Interpretability / Representational Similarity / Optimal Transport  
-**Keywords**: Representational Alignment, Optimal Transport, Hierarchical Correspondence, Brain-Model Comparison, Rotation Invariance
+**Keywords**: Representational Alignment, Optimal Transport, Hierarchical Correspondence, Brain-Model Comparison, Rotation Invariance  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/representational_alignment_across_model_layers_and_brain_regions_with_multi-leve/](https://en.papernotes.org/ICLR2026/interpretability/representational_alignment_across_model_layers_and_brain_regions_with_multi-leve/)  
 
 ## TL;DR
 This paper proposes Multi-Level Optimal Transport (MOT), a dual-layer optimal transport framework featuring "inner-layer neuron transport + outer-layer hierarchical transport." It upgrades representational alignment between two networks (or brain regions) from "layer-wise greedy matching" to "globally consistent soft coupling." This approach provides a single network-level alignment score, naturally handles depth inconsistencies, and spontaneously recovers hierarchical structures (e.g., early-to-early and deep-to-deep layer mappings).

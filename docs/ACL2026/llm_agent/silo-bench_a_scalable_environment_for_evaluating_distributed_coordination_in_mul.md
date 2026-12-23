@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2f12d355a86e665f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/silo-bench_a_scalable_environment_for_evaluating_distributed_coordination_in_mul/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/silo-bench_a_scalable_environment_for_evaluating_distributed_coordination_in_mul/) for clean math rendering, diagrams, and cross-venue search.
+
 # SILO-BENCH: A Scalable Environment for Evaluating Distributed Coordination in Multi-Agent LLM Systems
 
 **Conference**: ACL 2026  
 **arXiv**: [2603.01045](https://arxiv.org/abs/2603.01045)  
 **Code**: [https://github.com/jwyjohn/acl26-silo-bench](https://github.com/jwyjohn/acl26-silo-bench)  
 **Area**: LLM Agent  
-**Keywords**: Multi-Agent Collaboration, Information Silos, Distributed Coordination, Communication-Reasoning Gap, Scalable Evaluation
+**Keywords**: Multi-Agent Collaboration, Information Silos, Distributed Coordination, Communication-Reasoning Gap, Scalable Evaluation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/silo-bench_a_scalable_environment_for_evaluating_distributed_coordination_in_mul/](https://en.papernotes.org/ACL2026/llm_agent/silo-bench_a_scalable_environment_for_evaluating_distributed_coordination_in_mul/)  
 
 ## TL;DR
 

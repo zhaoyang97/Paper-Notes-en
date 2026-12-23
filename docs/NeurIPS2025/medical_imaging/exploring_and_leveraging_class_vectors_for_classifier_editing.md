@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: e50e0c2b8710e0df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/exploring_and_leveraging_class_vectors_for_classifier_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/exploring_and_leveraging_class_vectors_for_classifier_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring and Leveraging Class Vectors for Classifier Editing
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2510.11268](https://arxiv.org/abs/2510.11268)  
 **Code**: Yes (based on CLIP ViT)  
 **Area**: Medical Images  
-**Keywords**: Class Vector, Classifier Editing, Latent Space Manipulation, Class Forgetting, Adversarial Defense, Neural Collapse
+**Keywords**: Class Vector, Classifier Editing, Latent Space Manipulation, Class Forgetting, Adversarial Defense, Neural Collapse  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/exploring_and_leveraging_class_vectors_for_classifier_editing/](https://en.papernotes.org/NeurIPS2025/medical_imaging/exploring_and_leveraging_class_vectors_for_classifier_editing/)  
 
 ## TL;DR
 

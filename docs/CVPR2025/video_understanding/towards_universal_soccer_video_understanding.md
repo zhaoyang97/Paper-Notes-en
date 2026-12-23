@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0c1f0d63a8879838
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/towards_universal_soccer_video_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/towards_universal_soccer_video_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Universal Soccer Video Understanding
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.01820](https://arxiv.org/abs/2412.01820)  
 **Code**: [https://jyrao.github.io/UniSoccer/](https://jyrao.github.io/UniSoccer/)  
 **Area**: Video Understanding  
-**Keywords**: Soccer video understanding, Multimodal dataset, Vision encoder, Spatiotemporal attention, Commentary generation
+**Keywords**: Soccer video understanding, Multimodal dataset, Vision encoder, Spatiotemporal attention, Commentary generation  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/towards_universal_soccer_video_understanding/](https://en.papernotes.org/CVPR2025/video_understanding/towards_universal_soccer_video_understanding/)  
 
 ## TL;DR
 

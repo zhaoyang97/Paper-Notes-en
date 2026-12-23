@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 54050a5c0f59b21b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/foleydesigner_immersive_stereo_foley_generation_with_precise_spatio-temporal_ali/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/foleydesigner_immersive_stereo_foley_generation_with_precise_spatio-temporal_ali/) for clean math rendering, diagrams, and cross-venue search.
+
 # FoleyDesigner: Immersive Stereo Foley Generation with Precise Spatio-Temporal Alignment for Film Clips
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_FoleyDesigner_Immersive_Stereo_Foley_Generation_with_Precise_Spatio-Temporal_Alignment_for_CVPR_2026_paper.html)  
 **Code**: https://gekiii996.github.io/FoleyDesigner/ (Project Page)  
 **Area**: Audio Generation / Multimodal  
-**Keywords**: Stereo Foley, Spatio-Temporal Alignment, Diffusion Transformer, Multi-Agent, Tree-of-Thought
+**Keywords**: Stereo Foley, Spatio-Temporal Alignment, Diffusion Transformer, Multi-Agent, Tree-of-Thought  
+**Web**: [https://en.papernotes.org/CVPR2026/others/foleydesigner_immersive_stereo_foley_generation_with_precise_spatio-temporal_ali/](https://en.papernotes.org/CVPR2026/others/foleydesigner_immersive_stereo_foley_generation_with_precise_spatio-temporal_ali/)  
 
 ## TL;DR
 FoleyDesigner mimics the workflow of professional Foley artists by decomposing silent film clips into layered sound events. It uses "depth + azimuth" spatio-temporal clues extracted from visual tracking to drive a DiT diffusion model for frame-level aligned stereo generation. Finally, a multi-agent system handles post-mixing and upmixing to 5.1 surround sound, outperforming existing baselines in spatio-temporal alignment and cinematic Foley quality.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9de821f8b11bd225
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/scalora_optimally_scaled_low-rank_adaptation_for_efficient_high-rank_fine-tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/scalora_optimally_scaled_low-rank_adaptation_for_efficient_high-rank_fine-tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # ScaLoRA: Optimally Scaled Low-Rank Adaptation for Efficient High-Rank Fine-Tuning
 
 **Conference**: ICML 2026  
 **arXiv**: [2510.23818](https://arxiv.org/abs/2510.23818)  
 **Code**: Not explicitly stated (None)  
 **Area**: Model Compression / Parameter-Efficient Fine-Tuning / LoRA Variants  
-**Keywords**: LoRA, High-Rank Update, Column Scaling, AdamW moment equivariance, ScaLoRA
+**Keywords**: LoRA, High-Rank Update, Column Scaling, AdamW moment equivariance, ScaLoRA  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/scalora_optimally_scaled_low-rank_adaptation_for_efficient_high-rank_fine-tuning/](https://en.papernotes.org/ICML2026/model_compression/scalora_optimally_scaled_low-rank_adaptation_for_efficient_high-rank_fine-tuning/)  
 
 ## TL;DR
 The authors prove that LoRA's cumulative updates are trapped in a fixed low-rank subspace and propose ScaLoRA: after merging the old $AB^\top$ into $W^{pt}$ at each step, the adapter is restarted using an **analytically derived optimal "column scaling"**. This allows the first and second moments of AdamW to be transferred equivariantly in $O((m+n)r)$ (eliminating the need for resets or warm-ups), enabling cumulative updates to naturally achieve high rank. ScaLoRA consistently outperforms LoRA, MoRA, HiRA, ReLoRA, and LoRA-GA on DeBERTaV3, LLaMA2-7B, LLaMA3-8B, and Gemma3-12B.

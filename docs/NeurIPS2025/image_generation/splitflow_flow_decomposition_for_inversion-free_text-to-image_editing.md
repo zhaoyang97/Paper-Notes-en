@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bb67a30a8d1ea852
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/splitflow_flow_decomposition_for_inversion-free_text-to-image_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/splitflow_flow_decomposition_for_inversion-free_text-to-image_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # SplitFlow: Flow Decomposition for Inversion-Free Text-to-Image Editing
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.25970](https://arxiv.org/abs/2510.25970)  
 **Code**: [https://github.com/Harvard-AI-and-Robotics-Lab/SplitFlow](https://github.com/Harvard-AI-and-Robotics-Lab/SplitFlow)  
 **Area**: Image Editing / Diffusion Models
-**Keywords**: Rectified Flow, Inversion-Free Editing, Flow Decomposition, Gradient Conflict, Multi-Task Learning
+**Keywords**: Rectified Flow, Inversion-Free Editing, Flow Decomposition, Gradient Conflict, Multi-Task Learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/splitflow_flow_decomposition_for_inversion-free_text-to-image_editing/](https://en.papernotes.org/NeurIPS2025/image_generation/splitflow_flow_decomposition_for_inversion-free_text-to-image_editing/)  
 
 ## TL;DR
 

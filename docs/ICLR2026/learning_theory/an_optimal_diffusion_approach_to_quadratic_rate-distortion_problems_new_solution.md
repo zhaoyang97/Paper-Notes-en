@@ -19,13 +19,17 @@ date: 2026-05-08
 content_hash: fde2e7fd0cabc902
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/an_optimal_diffusion_approach_to_quadratic_rate-distortion_problems_new_solution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/an_optimal_diffusion_approach_to_quadratic_rate-distortion_problems_new_solution/) for clean math rendering, diagrams, and cross-venue search.
+
 # An Optimal Diffusion Approach to Quadratic Rate-Distortion Problems: New Solution and Approximation Methods
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=upReXsENIl](https://openreview.net/forum?id=upReXsENIl)  
 **Code**: https://github.com/ML-group-il/r2d2  
 **Area**: Learning Theory / Information Theory / Rate-Distortion / Stochastic Control / Diffusion Processes  
-**Keywords**: Rate-distortion function, Entropy-regularized optimal transport, Schrödinger bridge, Backward heat equation, Diffusion estimation
+**Keywords**: Rate-distortion function, Entropy-regularized optimal transport, Schrödinger bridge, Backward heat equation, Diffusion estimation  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/an_optimal_diffusion_approach_to_quadratic_rate-distortion_problems_new_solution/](https://en.papernotes.org/ICLR2026/learning_theory/an_optimal_diffusion_approach_to_quadratic_rate-distortion_problems_new_solution/)  
 
 ## TL;DR
 This paper reformulates the calculation of the Rate-Distortion (RD) function for continuous sources under MSE distortion as a "Terminal-Entropy Regulated Stochastic Control" problem. It proves that the rate-distortion tradeoff is equivalent to the control energy-terminal entropy tradeoff and identifies that under regularity conditions, the optimal control is precisely the Stein score of the solution to the backward heat equation. This yields new closed-form solutions for sources like Gaussian mixtures and introduces R2D2, a diffusion neural estimator free from rate upper bound constraints.

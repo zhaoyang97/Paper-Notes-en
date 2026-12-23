@@ -14,6 +14,9 @@ date: 2026-10-30
 content_hash: d3a9b1c7e5f20846
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/reinforcement_world_model_learning_for_llm-based_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/reinforcement_world_model_learning_for_llm-based_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reinforcement World Model Learning for LLM-based Agents
 
 **Conference**: NeurIPS 2026  
@@ -21,7 +24,8 @@ content_hash: d3a9b1c7e5f20846
 **OpenReview**: [https://openreview.net/forum?id=VUh75nf7CQ](https://openreview.net/forum?id=VUh75nf7CQ)  
 **Paper**: [https://arxiv.org/abs/2602.05842](https://arxiv.org/abs/2602.05842)  
 **Area**: LLM Agent  
-**Keywords**: LLM Agent, World Model, Reinforcement Learning, GRPO, Sim-to-Real Alignment
+**Keywords**: LLM Agent, World Model, Reinforcement Learning, GRPO, Sim-to-Real Alignment  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/reinforcement_world_model_learning_for_llm-based_agents/](https://en.papernotes.org/NeurIPS2026/llm_agent/reinforcement_world_model_learning_for_llm-based_agents/)  
 
 ## TL;DR
 Reinforcement World Model Learning (RWML) introduces a self-supervised mid-training paradigm that optimizes action-conditioned textual world models via GRPO with embedding sim-to-real gap rewards, bypassing expert trajectories and task-success rewards while substantially boosting downstream agent planning.

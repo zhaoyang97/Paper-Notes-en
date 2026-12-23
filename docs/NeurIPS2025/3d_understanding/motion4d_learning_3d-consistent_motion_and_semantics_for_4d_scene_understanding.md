@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a6a3f31ff21398ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_understanding/motion4d_learning_3d-consistent_motion_and_semantics_for_4d_scene_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_understanding/motion4d_learning_3d-consistent_motion_and_semantics_for_4d_scene_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Motion4D: Learning 3D-Consistent Motion and Semantics for 4D Scene Understanding
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.03601](https://arxiv.org/abs/2512.03601)  
 **Code**: [GitHub](https://hrzhou2.github.io/motion4d-web/)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 4D scene understanding, 3D Gaussian splatting, motion estimation, semantic segmentation, video object segmentation
+**Keywords**: 4D scene understanding, 3D Gaussian splatting, motion estimation, semantic segmentation, video object segmentation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_understanding/motion4d_learning_3d-consistent_motion_and_semantics_for_4d_scene_understanding/](https://en.papernotes.org/NeurIPS2025/3d_understanding/motion4d_learning_3d-consistent_motion_and_semantics_for_4d_scene_understanding/)  
 
 ## TL;DR
 

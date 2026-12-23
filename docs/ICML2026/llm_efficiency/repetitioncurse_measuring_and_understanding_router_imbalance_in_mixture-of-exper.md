@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 993abd9aceb59c13
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_efficiency/repetitioncurse_measuring_and_understanding_router_imbalance_in_mixture-of-exper/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_efficiency/repetitioncurse_measuring_and_understanding_router_imbalance_in_mixture-of-exper/) for clean math rendering, diagrams, and cross-venue search.
+
 # RepetitionCurse: Measuring and Understanding Router Imbalance in Mixture-of-Experts LLMs under DoS Stress
 
 **Conference**: ICML 2026  
 **arXiv**: [2512.23995](https://arxiv.org/abs/2512.23995)  
 **Code**: To be confirmed  
 **Area**: LLM Efficiency / MoE Systems / Inference Security  
-**Keywords**: MoE Routing Imbalance, Expert Parallelism, DoS Attack, TTFT, Black-box Attack
+**Keywords**: MoE Routing Imbalance, Expert Parallelism, DoS Attack, TTFT, Black-box Attack  
+**Web**: [https://en.papernotes.org/ICML2026/llm_efficiency/repetitioncurse_measuring_and_understanding_router_imbalance_in_mixture-of-exper/](https://en.papernotes.org/ICML2026/llm_efficiency/repetitioncurse_measuring_and_understanding_router_imbalance_in_mixture-of-exper/)  
 
 ## TL;DR
 By providing MoE large models with minimalist OOD prompts such as "repeating the same token N times," the authors discover that the router directs almost all tokens to a fixed small set of top-$k$ experts. Under Expert Parallelism (EP) deployment, this creates a bottleneck on a single card while leaving other GPUs idle, increasing TTFT by 20%–148% on 8-GPU clusters. This effectively turns the MoE parallel accelerator into a DoS attack surface.

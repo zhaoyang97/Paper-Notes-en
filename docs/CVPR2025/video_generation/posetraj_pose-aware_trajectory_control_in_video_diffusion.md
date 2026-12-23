@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6223c542a2ba26dc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/posetraj_pose-aware_trajectory_control_in_video_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/posetraj_pose-aware_trajectory_control_in_video_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # PoseTraj: Pose-Aware Trajectory Control in Video Diffusion
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.16068](https://arxiv.org/abs/2503.16068)  
 **Code**: [Project Homepage](https://robingg1.github.io/Pose-Traj/)  
 **Area**: Object Detection/Video Generation  
-**Keywords**: Trajectory-guided video generation, 6D pose awareness, synthetic data pre-training, camera motion decoupling, 3D bounding box supervision
+**Keywords**: Trajectory-guided video generation, 6D pose awareness, synthetic data pre-training, camera motion decoupling, 3D bounding box supervision  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/posetraj_pose-aware_trajectory_control_in_video_diffusion/](https://en.papernotes.org/CVPR2025/video_generation/posetraj_pose-aware_trajectory_control_in_video_diffusion/)  
 
 ## TL;DR
 

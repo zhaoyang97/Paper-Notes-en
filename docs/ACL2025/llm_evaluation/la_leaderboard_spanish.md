@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4efb648d7ee9402f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/la_leaderboard_spanish/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/la_leaderboard_spanish/) for clean math rendering, diagrams, and cross-venue search.
+
 # La Leaderboard: A Large Language Model Leaderboard for Spanish Varieties and Languages of Spain and Latin America
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 4efb648d7ee9402f
 **Code**: [https://hf.co/spaces/la-leaderboard/la-leaderboard](https://hf.co/spaces/la-leaderboard/la-leaderboard)  
 **Area**: LLM Evaluation  
 **Keywords**: Multilingual Evaluation, Spanish, Leaderboard, Low-Resource Languages, Community-Driven  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/la_leaderboard_spanish/](https://en.papernotes.org/ACL2025/llm_evaluation/la_leaderboard_spanish/)  
 
 ## TL;DR
 This work constructs the first open-source LLM leaderboard for Spanish and Latin American languages, integrating 66 datasets covering Spanish, Catalan, Basque, and Galician, to evaluate 50 models and analyze the relationships between training strategies, compute, and performance.

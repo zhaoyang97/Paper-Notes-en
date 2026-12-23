@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 91c101e0f35070a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/depth_stereo/binomial_self-compensation_for_motion_error_in_dynamic_3d_scanning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/depth_stereo/binomial_self-compensation_for_motion_error_in_dynamic_3d_scanning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Binomial Self-compensation for Motion Error in Dynamic 3D Scanning
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.06693](https://arxiv.org/abs/2404.06693)  
 **Code**: [Available](https://github.com/GeyouZhang/BSC)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Phase-shifting profilometry, dynamic 3D scanning, motion error compensation, binomial self-compensation, structured light
+**Keywords**: Phase-shifting profilometry, dynamic 3D scanning, motion error compensation, binomial self-compensation, structured light  
+**Web**: [https://en.papernotes.org/ECCV2024/depth_stereo/binomial_self-compensation_for_motion_error_in_dynamic_3d_scanning/](https://en.papernotes.org/ECCV2024/depth_stereo/binomial_self-compensation_for_motion_error_in_dynamic_3d_scanning/)  
 
 ## TL;DR
 

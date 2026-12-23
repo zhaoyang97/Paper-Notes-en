@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2a723e6468ac7a00
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_efficiency/via-sd_verification_via_intra-model_routing_for_speculative_decoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_efficiency/via-sd_verification_via_intra-model_routing_for_speculative_decoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # VIA-SD: Verification via Intra-Model Routing for Speculative Decoding
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 2a723e6468ac7a00
 **Code**: https://zju-xyc.github.io/VIA-SD-Project-Page/ (Project Page)  
 **Area**: LLM Efficiency / Speculative Decoding  
 **Keywords**: Speculative Decoding, Hierarchical Verification, Intra-Model Routing, KL Geometry, Inference Acceleration  
+**Web**: [https://en.papernotes.org/ICML2026/llm_efficiency/via-sd_verification_via_intra-model_routing_for_speculative_decoding/](https://en.papernotes.org/ICML2026/llm_efficiency/via-sd_verification_via_intra-model_routing_for_speculative_decoding/)  
 
 ## TL;DR
 Addressing the binary decision bottleneck of "either accept or recompute with the target model" in speculative decoding, VIA-SD routes a lightweight "slim-verifier" from within the full verifier to handle "medium-confidence" tokens. This forms a draft → slim-verifier → full-verifier multi-stage process, reducing rejection rates by 0.10–0.22 and achieving an additional 10–20% speedup over strong speculative decoding baselines across four tasks and multiple model families.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 18242d256b7327c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/relatron_automating_relational_machine_learning_over_relational_databases/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/relatron_automating_relational_machine_learning_over_relational_databases/) for clean math rendering, diagrams, and cross-venue search.
+
 # Relatron: Automating Relational Machine Learning over Relational Databases
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.22552](https://arxiv.org/abs/2602.22552)  
 **Code**: [https://github.com/amazon-science/Automating-Relational-Machine-Learning](https://github.com/amazon-science/Automating-Relational-Machine-Learning)  
 **Area**: Graph Learning / AutoML  
-**Keywords**: Relational Databases, Graph Neural Networks, Deep Feature Synthesis, Architecture Selection, Homophily
+**Keywords**: Relational Databases, Graph Neural Networks, Deep Feature Synthesis, Architecture Selection, Homophily  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/relatron_automating_relational_machine_learning_over_relational_databases/](https://en.papernotes.org/ICLR2026/graph_learning/relatron_automating_relational_machine_learning_over_relational_databases/)  
 
 ## TL;DR
 Ours systematically compares the performance of Relational Deep Learning (RDL/GNN) and Deep Feature Synthesis (DFS) on relational database (RDB) prediction tasks. Finding that both have distinct advantages and are highly task-dependent, the authors propose Relatron—a meta-selector based on task embeddings that achieves automatic architecture selection through RDB task homophily and affinity embeddings, yielding gains up to 18.5% in joint architecture-hyperparameter search.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 49a7f8803ff7fa62
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/sarmae_masked_autoencoder_for_sar_representation_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/sarmae_masked_autoencoder_for_sar_representation_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # SARMAE: Masked Autoencoder for SAR Representation Learning
 
 **Conference**: CVPR2026  
 **arXiv**: [2512.16635](https://arxiv.org/abs/2512.16635)  
 **Code**: [SARMAE](https://github.com/SARMAE/SARMAE)  
 **Area**: Semantic Segmentation / SAR Representation Learning  
-**Keywords**: SAR, Self-supervised Pre-training, Masked Autoencoder, Speckle Noise, Optical-SAR Alignment, Remote Sensing
+**Keywords**: SAR, Self-supervised Pre-training, Masked Autoencoder, Speckle Noise, Optical-SAR Alignment, Remote Sensing  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/sarmae_masked_autoencoder_for_sar_representation_learning/](https://en.papernotes.org/CVPR2026/segmentation/sarmae_masked_autoencoder_for_sar_representation_learning/)  
 
 ## TL;DR
 

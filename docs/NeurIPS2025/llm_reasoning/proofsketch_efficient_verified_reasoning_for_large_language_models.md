@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 41fde0e346ed40a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/proofsketch_efficient_verified_reasoning_for_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/proofsketch_efficient_verified_reasoning_for_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProofSketch: Efficient Verified Reasoning for Large Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.24811](https://arxiv.org/abs/2510.24811)  
 **Code**: [https://github.com/tanishka66/ProofSketch](https://github.com/tanishka66/ProofSketch)  
 **Area**: LLM Reasoning
-**Keywords**: verified reasoning, symbolic closure, sketch generation, token efficiency, logical reasoning
+**Keywords**: verified reasoning, symbolic closure, sketch generation, token efficiency, logical reasoning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/proofsketch_efficient_verified_reasoning_for_large_language_models/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/proofsketch_efficient_verified_reasoning_for_large_language_models/)  
 
 ## TL;DR
 ProofSketch is a framework that combines symbolic closure-based forward reasoning, compact sketch generation, and formal verification in a multi-stage pipeline, achieving formal correctness guarantees for logical reasoning while reducing token consumption.

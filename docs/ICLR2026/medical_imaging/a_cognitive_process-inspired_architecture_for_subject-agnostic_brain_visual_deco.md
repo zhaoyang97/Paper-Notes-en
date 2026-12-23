@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 1cdf6a9e21346e5c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/a_cognitive_process-inspired_architecture_for_subject-agnostic_brain_visual_deco/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/a_cognitive_process-inspired_architecture_for_subject-agnostic_brain_visual_deco/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Cognitive Process-Inspired Architecture for Subject-Agnostic Brain Visual Decoding
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 1cdf6a9e21346e5c
 **Code**: [https://github.com/xmed-lab/VCFLOW](https://github.com/xmed-lab/VCFLOW)  
 **Area**: Brain visual decoding / fMRI-to-video / Neuroscience applications  
 **Keywords**: subject-agnostic brain decoding, fMRI-to-video, ventral-dorsal stream, CLIP hierarchical alignment, contrastive learning, cross-subject generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/a_cognitive_process-inspired_architecture_for_subject-agnostic_brain_visual_deco/](https://en.papernotes.org/ICLR2026/medical_imaging/a_cognitive_process-inspired_architecture_for_subject-agnostic_brain_visual_deco/)  
 
 ## TL;DR
 VCFLOW incorporates the "ventral-dorsal dual-stream" mechanism of the human visual cortex into a decoding model. It decomposes fMRI signals into early visual, ventral, and dorsal streams, aligning them with different hierarchical CLIP features. By using a redistribution adapter to decouple "subject-agnostic semantics" from "subject identity," it achieves fMRI-to-video reconstruction **without retraining on new subjects** for the first time. Compared to subject-specific training, it loses only about 7% accuracy while reducing single-video generation from 12 hours of training to 10 seconds of inference.

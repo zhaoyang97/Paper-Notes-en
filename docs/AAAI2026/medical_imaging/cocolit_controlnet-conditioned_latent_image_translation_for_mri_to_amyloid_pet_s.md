@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f50966ae766d32c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/cocolit_controlnet-conditioned_latent_image_translation_for_mri_to_amyloid_pet_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/cocolit_controlnet-conditioned_latent_image_translation_for_mri_to_amyloid_pet_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoCoLIT: ControlNet-Conditioned Latent Image Translation for MRI to Amyloid PET Synthesis
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.01292](https://arxiv.org/abs/2508.01292)  
 **Code**: [GitHub](https://github.com/brAIn-science/CoCoLIT)  
 **Area**: Medical Imaging
-**Keywords**: MRI-to-PET synthesis, latent diffusion model, ControlNet, Alzheimer's disease, amyloid
+**Keywords**: MRI-to-PET synthesis, latent diffusion model, ControlNet, Alzheimer's disease, amyloid  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/cocolit_controlnet-conditioned_latent_image_translation_for_mri_to_amyloid_pet_s/](https://en.papernotes.org/AAAI2026/medical_imaging/cocolit_controlnet-conditioned_latent_image_translation_for_mri_to_amyloid_pet_s/)  
 
 ## TL;DR
 

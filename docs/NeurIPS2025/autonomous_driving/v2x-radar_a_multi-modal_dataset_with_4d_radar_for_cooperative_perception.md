@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d9775773177c9d0c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/autonomous_driving/v2x-radar_a_multi-modal_dataset_with_4d_radar_for_cooperative_perception/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/autonomous_driving/v2x-radar_a_multi-modal_dataset_with_4d_radar_for_cooperative_perception/) for clean math rendering, diagrams, and cross-venue search.
+
 # V2X-Radar: A Multi-Modal Dataset with 4D Radar for Cooperative Perception
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2411.10962](https://arxiv.org/abs/2411.10962)  
 **Code**: [GitHub](https://github.com/yanglei18/V2X-Radar)  
 **Area**: Autonomous Driving
-**Keywords**: cooperative perception, 4D radar, V2X, multi-modal dataset, 3D object detection
+**Keywords**: cooperative perception, 4D radar, V2X, multi-modal dataset, 3D object detection  
+**Web**: [https://en.papernotes.org/NeurIPS2025/autonomous_driving/v2x-radar_a_multi-modal_dataset_with_4d_radar_for_cooperative_perception/](https://en.papernotes.org/NeurIPS2025/autonomous_driving/v2x-radar_a_multi-modal_dataset_with_4d_radar_for_cooperative_perception/)  
 
 ## TL;DR
 

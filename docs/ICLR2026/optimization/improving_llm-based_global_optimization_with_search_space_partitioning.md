@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 5f040ee1101a4d79
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/improving_llm-based_global_optimization_with_search_space_partitioning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/improving_llm-based_global_optimization_with_search_space_partitioning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving LLM-based Global Optimization with Search Space Partitioning
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 5f040ee1101a4d79
 **Code**: [https://github.com/arberzela/mohollm](https://github.com/arberzela/mohollm)  
 **Area**: optimization  
 **Keywords**: Black-box optimization, Large Language Models, Space Partitioning, KD-tree, Multi-armed Bandit, Bayesian Optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/improving_llm-based_global_optimization_with_search_space_partitioning/](https://en.papernotes.org/ICLR2026/optimization/improving_llm-based_global_optimization_with_search_space_partitioning/)  
 
 ## TL;DR
 HOLLM adaptively partitions the search space into a set of "sub-region meta-arms" using a KD-tree, selects promising local regions via a bandit-style scoring function, and restricts the LLM to sample candidate points only within these small regions. This converts the LLM's weakness in global sampling—characterized by uneven and biased distribution—into a localized low-dimensional sampling advantage, outperforming global LLM sampling and traditional Bayesian optimization on multimodal functions and hyperparameter optimization.

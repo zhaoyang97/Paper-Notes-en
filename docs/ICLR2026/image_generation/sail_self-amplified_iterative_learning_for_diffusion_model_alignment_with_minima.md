@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1201d130e583f88f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/sail_self-amplified_iterative_learning_for_diffusion_model_alignment_with_minima/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/sail_self-amplified_iterative_learning_for_diffusion_model_alignment_with_minima/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAIL: Self-Amplified Iterative Learning for Diffusion Model Alignment with Minimal Human Feedback
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wKdg1DDOrW](https://openreview.net/forum?id=wKdg1DDOrW)  
 **Code**: None  
 **Area**: Diffusion Models / Alignment RLHF  
-**Keywords**: Diffusion model alignment, self-rewarding, iterative bootstrapping, DPO, preference mixup
+**Keywords**: Diffusion model alignment, self-rewarding, iterative bootstrapping, DPO, preference mixup  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/sail_self-amplified_iterative_learning_for_diffusion_model_alignment_with_minima/](https://en.papernotes.org/ICLR2026/image_generation/sail_self-amplified_iterative_learning_for_diffusion_model_alignment_with_minima/)  
 
 ## TL;DR
 SAIL enables a diffusion model to act as its own "teacher": starting from a minimal seed of human-annotated preference data, the model generates its own samples, ranks them using an implicit reward derived from the diffusion loss, and fine-tunes itself in a closed loop. Using only approximately 6% of the preference data, it outperforms DiffusionDPO on HPSv2, Pick-a-Pic, and PartiPrompts.

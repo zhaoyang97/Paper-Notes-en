@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a13787accea60f1a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/robotics/actor-critic_for_continuous_action_chunks_a_reinforcement_le/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/robotics/actor-critic_for_continuous_action_chunks_a_reinforcement_le/) for clean math rendering, diagrams, and cross-venue search.
+
 # Actor-Critic for Continuous Action Chunks: A Reinforcement Learning Framework for Long-Horizon Robotic Manipulation with Sparse Reward
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2508.11143](https://arxiv.org/abs/2508.11143)  
 **Code**: [https://github.com/flyfaerss/ac3](https://github.com/flyfaerss/ac3)  
 **Area**: Robotic Manipulation / Reinforcement Learning
-**Keywords**: action chunking, actor-critic, sparse reward, long-horizon manipulation, self-supervised reward shaping
+**Keywords**: action chunking, actor-critic, sparse reward, long-horizon manipulation, self-supervised reward shaping  
+**Web**: [https://en.papernotes.org/AAAI2026/robotics/actor-critic_for_continuous_action_chunks_a_reinforcement_le/](https://en.papernotes.org/AAAI2026/robotics/actor-critic_for_continuous_action_chunks_a_reinforcement_le/)  
 
 ## TL;DR
 AC3 proposes an actor-critic framework that directly learns continuous action sequences (action chunks), stabilizing long-horizon robotic manipulation under sparse rewards via an asymmetric actor update rule—updating the actor only from successful trajectories—and self-supervised anchor-based intrinsic rewards. The method achieves superior success rates over existing approaches across 25 tasks on BiGym and RLBench.

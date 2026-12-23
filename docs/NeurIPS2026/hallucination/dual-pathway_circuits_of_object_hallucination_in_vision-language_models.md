@@ -13,13 +13,17 @@ date: 2026-12-01
 content_hash: 2605131560000000
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/hallucination/dual-pathway_circuits_of_object_hallucination_in_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/hallucination/dual-pathway_circuits_of_object_hallucination_in_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dual-Pathway Circuits of Object Hallucination in Vision-Language Models
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.13156](https://arxiv.org/abs/2605.13156)  
 **Code**: [https://github.com/jiaxin26/DualPath-VLM](https://github.com/jiaxin26/DualPath-VLM)  
 **Area**: Hallucination  
-**Keywords**: Vision-Language Models, Object Hallucination, Mechanistic Interpretability, Activation Patching, Circuit Intervention
+**Keywords**: Vision-Language Models, Object Hallucination, Mechanistic Interpretability, Activation Patching, Circuit Intervention  
+**Web**: [https://en.papernotes.org/NeurIPS2026/hallucination/dual-pathway_circuits_of_object_hallucination_in_vision-language_models/](https://en.papernotes.org/NeurIPS2026/hallucination/dual-pathway_circuits_of_object_hallucination_in_vision-language_models/)  
 
 ## TL;DR
 Across five architecturally diverse VLMs, this work discovers a universal dual-pathway circuit (grounding vs. hallucination) for visual object hallucination, uncovers that grounding pathways undergo an indirect-effect polarity flip during hallucination, and achieves up to 76% relative hallucination reduction via targeted component-wise output scaling.

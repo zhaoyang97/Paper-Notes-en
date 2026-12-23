@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 54f907dc2ef1270f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/scaling_the_long_video_understanding_of_multimodal_large_language_models_via_vis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/scaling_the_long_video_understanding_of_multimodal_large_language_models_via_vis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling the Long Video Understanding of Multimodal Large Language Models via Visual Memory Mechanism
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.29252](https://arxiv.org/abs/2603.29252)  
 **Code**: [FlexMem](https://github.com/FlexMem)  
 **Area**: Multimodal VLM  
-**Keywords**: Long Video Understanding, Visual Memory, KV Cache Compression, Training-free, Streaming Video
+**Keywords**: Long Video Understanding, Visual Memory, KV Cache Compression, Training-free, Streaming Video  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/scaling_the_long_video_understanding_of_multimodal_large_language_models_via_vis/](https://en.papernotes.org/CVPR2026/multimodal_vlm/scaling_the_long_video_understanding_of_multimodal_large_language_models_via_vis/)  
 
 ## TL;DR
 The authors propose FlexMem, a training-free visual memory mechanism that constructs a visual memory bank through iterative dual-path KV cache compression. Combined with encoding-based and fast-indexing memory retrieval strategies, it enables MLLMs to process long videos exceeding 1000 frames on a single NVIDIA RTX 3090 GPU, significantly outperforming existing efficient video understanding methods.

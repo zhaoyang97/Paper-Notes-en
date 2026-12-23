@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 31c785a08758b861
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/hunyuanportrait_implicit_condition_control_for_enhanced_portrait_animation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/hunyuanportrait_implicit_condition_control_for_enhanced_portrait_animation/) for clean math rendering, diagrams, and cross-venue search.
+
 # HunyuanPortrait: Implicit Condition Control for Enhanced Portrait Animation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.18860](https://arxiv.org/abs/2503.18860)  
 **Code**: Yes (provided on project page)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Portrait Animation, Implicit Motion Representation, Video Diffusion Models, Identity Preservation, Facial Dynamics
+**Keywords**: Portrait Animation, Implicit Motion Representation, Video Diffusion Models, Identity Preservation, Facial Dynamics  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/hunyuanportrait_implicit_condition_control_for_enhanced_portrait_animation/](https://en.papernotes.org/CVPR2025/video_generation/hunyuanportrait_implicit_condition_control_for_enhanced_portrait_animation/)  
 
 ## TL;DR
 HunyuanPortrait proposes the first implicit condition portrait animation framework based on Stable Video Diffusion, achieving high-fidelity control of fine facial dynamics and robust identity consistency through an intensity-aware motion encoder and an ID-aware multi-scale adapter.

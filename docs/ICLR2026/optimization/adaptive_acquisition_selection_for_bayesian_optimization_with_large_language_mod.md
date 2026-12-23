@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bed9936163706892
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/adaptive_acquisition_selection_for_bayesian_optimization_with_large_language_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/adaptive_acquisition_selection_for_bayesian_optimization_with_large_language_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Acquisition Selection for Bayesian Optimization with Large Language Models
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=EPKmSgXvRe](https://openreview.net/forum?id=EPKmSgXvRe)  
 **Code**: TBD  
 **Area**: optimization  
-**Keywords**: Bayesian optimization, acquisition function selection, Large Language Models, zero-shot decision making, state serialization
+**Keywords**: Bayesian optimization, acquisition function selection, Large Language Models, zero-shot decision making, state serialization  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/adaptive_acquisition_selection_for_bayesian_optimization_with_large_language_mod/](https://en.papernotes.org/ICLR2026/optimization/adaptive_acquisition_selection_for_bayesian_optimization_with_large_language_mod/)  
 
 ## TL;DR
 This paper proposes LMABO, which utilizes a pre-trained Large Language Model (LLM) as a "zero-shot online strategist" for the Bayesian Optimization (BO) process. In each iteration, the optimization state is serialized into a structured text prompt, enabling the LLM to select the most suitable acquisition function (AF) from a portfolio. LMABO consistently outperforms static AFs, adaptive portfolios, and other LLM-based baselines across 50 benchmarks.

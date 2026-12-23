@@ -16,12 +16,16 @@ tags:
 - Singular Value Decomposition
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/interpretability/finding_interpretable_prompt-specific_circuits_in_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/interpretability/finding_interpretable_prompt-specific_circuits_in_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Finding Interpretable Prompt-Specific Circuits in Language Models
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2602.13483](https://arxiv.org/abs/2602.13483)  
 **Area**: Interpretability  
-**Keywords**: Mechanistic Interpretability, Attention-Causal Communication, Prompt-Specific Circuits, Indirect Object Identification, Singular Value Decomposition
+**Keywords**: Mechanistic Interpretability, Attention-Causal Communication, Prompt-Specific Circuits, Indirect Object Identification, Singular Value Decomposition  
+**Web**: [https://en.papernotes.org/NeurIPS2026/interpretability/finding_interpretable_prompt-specific_circuits_in_language_models/](https://en.papernotes.org/NeurIPS2026/interpretability/finding_interpretable_prompt-specific_circuits_in_language_models/)  
 
 ## TL;DR
 This paper introduces ACC++, a circuit-tracing method that extracts compact, interpretable per-prompt circuits in a single forward pass without activation patching or surrogate models, by formulating attention-causal communication over post-Softmax integrated gradients and unified bilinear QK representations.

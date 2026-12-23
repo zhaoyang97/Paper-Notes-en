@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: daa5786837e15157
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/denoising_neural_reranker_for_recommender_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/denoising_neural_reranker_for_recommender_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Denoising Neural Reranker for Recommender Systems
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=JlwYkFm91F](https://openreview.net/forum?id=JlwYkFm91F)  
 **Code**: https://github.com/maowenyu-11/DNR  
 **Area**: Recommender Systems / Reranking  
-**Keywords**: Recommender Systems, Multi-stage Reranking, Denoising, Adversarial Learning, Retrieval Scores
+**Keywords**: Recommender Systems, Multi-stage Reranking, Denoising, Adversarial Learning, Retrieval Scores  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/denoising_neural_reranker_for_recommender_systems/](https://en.papernotes.org/ICLR2026/image_restoration/denoising_neural_reranker_for_recommender_systems/)  
 
 ## TL;DR
 This paper points out that retrieval scores in industrial two-stage "retrieval → reranking" pipelines are useful but noisy signals that are often ignored. It reformulates reranking as a denoising task for retrieval scores, utilizing an adversarial noise generator. By jointly training with denoising, adversarial, and distribution regularization objectives, it consistently outperforms existing SOTA reranking methods on three public datasets and an industrial system.

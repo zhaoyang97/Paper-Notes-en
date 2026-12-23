@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ff0c8859d2d34ad2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/composition_of_pretrained_diffusion_models_a_logic-based_calculus/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/composition_of_pretrained_diffusion_models_a_logic-based_calculus/) for clean math rendering, diagrams, and cross-venue search.
+
 # Composition of Pretrained Diffusion Models: A Logic-Based Calculus
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: ff0c8859d2d34ad2
 **Code**: https://github.com/Aalto-QuML/logic-diffusion-composition  
 **Area**: Diffusion Models / Image Generation  
 **Keywords**: Diffusion Composition, Logic Calculus, Dombi Operators, Feynman-Kac Correction, Concept Negation  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/composition_of_pretrained_diffusion_models_a_logic-based_calculus/](https://en.papernotes.org/ICLR2026/image_generation/composition_of_pretrained_diffusion_models_a_logic-based_calculus/)  
 
 ## TL;DR
 This paper elevates the empirical PoE/MoE composition of pretrained diffusion models to a fuzzy logic-based Dombi score calculus. It demonstrates more stable mode coverage and sampling correction in multi-prompt Stable Diffusion, complex SAT-style compositions, and multi-objective molecular generation.

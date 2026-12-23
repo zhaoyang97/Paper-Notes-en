@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 21254bc50b8f9ca9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/beyond_prompt_degradation_prototype-guided_dual-pool_prompting_for_incremental_o/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/beyond_prompt_degradation_prototype-guided_dual-pool_prompting_for_incremental_o/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Prompt Degradation: Prototype-Guided Dual-Pool Prompting for Incremental Object Detection
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.02286](https://arxiv.org/abs/2603.02286)  
 **Code**: [Available](https://github.com/zyt95579/PDP_IOD/tree/main)  
 **Area**: Object Detection  
-**Keywords**: Incremental Object Detection, Prompt Learning, Dual-pool Paradigm, Prototype Pseudo-labeling, Catastrophic Forgetting
+**Keywords**: Incremental Object Detection, Prompt Learning, Dual-pool Paradigm, Prototype Pseudo-labeling, Catastrophic Forgetting  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/beyond_prompt_degradation_prototype-guided_dual-pool_prompting_for_incremental_o/](https://en.papernotes.org/CVPR2026/object_detection/beyond_prompt_degradation_prototype-guided_dual-pool_prompting_for_incremental_o/)  
 
 ## TL;DR
 

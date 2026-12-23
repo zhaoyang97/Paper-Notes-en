@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7ed293c856e7e63b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/collaborative_control_for_geometry-conditioned_pbr_image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/collaborative_control_for_geometry-conditioned_pbr_image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Collaborative Control for Geometry-Conditioned PBR Image Generation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2402.05919](https://arxiv.org/abs/2402.05919)  
 **Code**: [https://unity-research.github.io/holo-gen](https://unity-research.github.io/holo-gen) (Project Page)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: PBR Material Generation, Multimodal Diffusion, Cross-network Control, Geometry-Conditioned Generation, Physically-Based Rendering
+**Keywords**: PBR Material Generation, Multimodal Diffusion, Cross-network Control, Geometry-Conditioned Generation, Physically-Based Rendering  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/collaborative_control_for_geometry-conditioned_pbr_image_generation/](https://en.papernotes.org/ECCV2024/image_generation/collaborative_control_for_geometry-conditioned_pbr_image_generation/)  
 
 ## TL;DR
 

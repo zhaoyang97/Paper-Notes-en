@@ -10,12 +10,16 @@ date: 2026-05-08
 content_hash: 50156020950146c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/zest_zero-shot_material_transfer_from_a_single_image/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/zest_zero-shot_material_transfer_from_a_single_image/) for clean math rendering, diagrams, and cross-venue search.
+
 # ZeST: Zero-Shot Material Transfer from a Single Image
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.06425](https://arxiv.org/abs/2404.06425)  
 **Code**: [Project Page](https://ttchengab.github.io/zest)  
 **Area**: Image Generation  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/zest_zero-shot_material_transfer_from_a_single_image/](https://en.papernotes.org/ECCV2024/image_generation/zest_zero-shot_material_transfer_from_a_single_image/)  
 
 ## TL;DR
 

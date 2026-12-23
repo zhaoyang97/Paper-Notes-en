@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c6da37d4edc4ba36
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/localization_slam/6dgs_6d_pose_estimation_from_a_single_image_and_a_3d_gaussia/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/localization_slam/6dgs_6d_pose_estimation_from_a_single_image_and_a_3d_gaussia/) for clean math rendering, diagrams, and cross-venue search.
+
 # 6DGS: 6D Pose Estimation from a Single Image and a 3D Gaussian Splatting Model
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.15484](https://arxiv.org/abs/2407.15484)  
 **Code**: [https://github.com/mbortolon97/6dgs](https://github.com/mbortolon97/6dgs)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: 6D Pose Estimation, 3D Gaussian Splatting, Ellicell Ray Casting, Closed-Form Solution, No Pose Initialization Required
+**Keywords**: 6D Pose Estimation, 3D Gaussian Splatting, Ellicell Ray Casting, Closed-Form Solution, No Pose Initialization Required  
+**Web**: [https://en.papernotes.org/ECCV2024/localization_slam/6dgs_6d_pose_estimation_from_a_single_image_and_a_3d_gaussia/](https://en.papernotes.org/ECCV2024/localization_slam/6dgs_6d_pose_estimation_from_a_single_image_and_a_3d_gaussia/)  
 
 ## TL;DR
 Proposes 6DGS, which inverts the 3DGS rendering workflow—casting rays uniformly from the surfaces of the ellipsoids (Ellicell), using an attention mechanism to bind rays to target image pixels, and then utilizing weighted least squares to solve for camera pose in closed form. Requiring no iterations or initial poses, it improves rotation accuracy by 12% and translation accuracy by 22% on real-world scenes, achieving near-real-time performance at 15fps.

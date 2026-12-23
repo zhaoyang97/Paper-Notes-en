@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 519ef7c96ae2288f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/robotics/panoaffordancenet_towards_holistic_affordance_grounding_in_360_indoor_environmen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/robotics/panoaffordancenet_towards_holistic_affordance_grounding_in_360_indoor_environmen/) for clean math rendering, diagrams, and cross-venue search.
+
 # PanoAffordanceNet: Towards Holistic Affordance Grounding in 360° Indoor Environments
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.09760](https://arxiv.org/abs/2603.09760)  
 **Code**: [https://github.com/GL-ZHU925/PanoAffordanceNet](https://github.com/GL-ZHU925/PanoAffordanceNet)  
 **Area**: Robotics / 3D Understanding  
-**Keywords**: Panoramic affordance, 360-degree scene, ERP distortion, spherical propagation, one-shot learning
+**Keywords**: Panoramic affordance, 360-degree scene, ERP distortion, spherical propagation, one-shot learning  
+**Web**: [https://en.papernotes.org/CVPR2025/robotics/panoaffordancenet_towards_holistic_affordance_grounding_in_360_indoor_environmen/](https://en.papernotes.org/CVPR2025/robotics/panoaffordancenet_towards_holistic_affordance_grounding_in_360_indoor_environmen/)  
 
 ## TL;DR
 This paper proposes PanoAffordanceNet, the first 360° panoramic affordance grounding framework. It handles ERP latitude-dependent distortion using a Distortion-Aware Spectrum Modulator (DASM), restores sparse activations into topologically continuous areas via an Omnispherical Densification Head (OSDH), suppresses semantic drift with multi-level training objectives, and constructs the first panoramic affordance dataset 360-AGD, comprehensively outperforming existing methods.

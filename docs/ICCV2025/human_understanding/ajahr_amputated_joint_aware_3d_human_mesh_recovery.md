@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d94c1d80633ba3b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/ajahr_amputated_joint_aware_3d_human_mesh_recovery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/ajahr_amputated_joint_aware_3d_human_mesh_recovery/) for clean math rendering, diagrams, and cross-venue search.
+
 # AJAHR: Amputated Joint Aware 3D Human Mesh Recovery
 
 **Conference**: ICCV 2025
 **arXiv**: [2509.19939](https://arxiv.org/abs/2509.19939)  
 **Code**: [chojinie/AJAHR_official](https://github.com/chojinie/AJAHR_official)  
 **Area**: Human Understanding  
-**Keywords**: Human Mesh Recovery, Amputees, SMPL, Synthetic Dataset, Body Part Classifier
+**Keywords**: Human Mesh Recovery, Amputees, SMPL, Synthetic Dataset, Body Part Classifier  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/ajahr_amputated_joint_aware_3d_human_mesh_recovery/](https://en.papernotes.org/ICCV2025/human_understanding/ajahr_amputated_joint_aware_3d_human_mesh_recovery/)  
 
 ## TL;DR
 The first 3D human mesh recovery framework for amputees — by synthesizing 1M+ amputee images (A3D), designing the BPAC-Net amputation classifier to distinguish amputation from occlusion, and employing a dual-tokenizer switching strategy to encode amputation/normal pose priors separately. The method achieves substantial improvements on amputee data (MVE 16.87 lower than TokenHMR on ITW-amputee) while remaining competitive on non-amputee benchmarks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 88d7ae84e3e08382
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/acecoder_acing_coder_rl_via_automated/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/acecoder_acing_coder_rl_via_automated/) for clean math rendering, diagrams, and cross-venue search.
+
 # AceCoder: Acing Coder RL via Automated Test-Case Synthesis
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.01718](https://arxiv.org/abs/2502.01718)  
 **Code**: [https://tiger-ai-lab.github.io/AceCoder](https://tiger-ai-lab.github.io/AceCoder)  
 **Area**: Other  
-**Keywords**: Code Generation, Reinforcement Learning, Reward Model, test case synthesis, R1-style training
+**Keywords**: Code Generation, Reinforcement Learning, Reward Model, test case synthesis, R1-style training  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/acecoder_acing_coder_rl_via_automated/](https://en.papernotes.org/ACL2025/llm_alignment/acecoder_acing_coder_rl_via_automated/)  
 
 ## TL;DR
 The study constructs AceCode-87K (87K coding problems + 1.38M automatically synthesized test cases) to train a code-specific Reward Model (the 7B model outperforms the 340B Nemotron). Best-of-N sampling improves Llama-3.1-8B by 8.9 points on average. Direct R1-style RL from a base model for only 80 steps improves HumanEval+ by 22.5%.

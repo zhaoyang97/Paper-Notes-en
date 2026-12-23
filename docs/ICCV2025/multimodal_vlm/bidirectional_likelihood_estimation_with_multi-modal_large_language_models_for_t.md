@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 94e4740380d7ca4f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/bidirectional_likelihood_estimation_with_multi-modal_large_language_models_for_t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/bidirectional_likelihood_estimation_with_multi-modal_large_language_models_for_t/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bidirectional Likelihood Estimation with Multi-Modal Large Language Models for Text-Video Retrieval
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.23284](https://arxiv.org/abs/2507.23284)  
 **Code**: [github.com/mlvlab/BLiM](https://github.com/mlvlab/BLiM)  
 **Area**: Multimodal Learning / Video Retrieval
-**Keywords**: Text-video retrieval, multimodal large language models, bidirectional likelihood estimation, candidate prior bias, score calibration
+**Keywords**: Text-video retrieval, multimodal large language models, bidirectional likelihood estimation, candidate prior bias, score calibration  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/bidirectional_likelihood_estimation_with_multi-modal_large_language_models_for_t/](https://en.papernotes.org/ICCV2025/multimodal_vlm/bidirectional_likelihood_estimation_with_multi-modal_large_language_models_for_t/)  
 
 ## TL;DR
 

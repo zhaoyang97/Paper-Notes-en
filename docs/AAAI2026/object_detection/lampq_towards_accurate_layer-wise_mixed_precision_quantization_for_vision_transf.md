@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5732d1e5ec08f9fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/object_detection/lampq_towards_accurate_layer-wise_mixed_precision_quantization_for_vision_transf/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/object_detection/lampq_towards_accurate_layer-wise_mixed_precision_quantization_for_vision_transf/) for clean math rendering, diagrams, and cross-venue search.
+
 # LampQ: Towards Accurate Layer-wise Mixed Precision Quantization for Vision Transformers
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.10004](https://arxiv.org/abs/2511.10004)  
 **Code**: None  
 **Area**: Object Detection / Model Compression
-**Keywords**: Mixed Precision Quantization, Vision Transformer, Layer-Adaptive, Fisher Information, Integer Linear Programming
+**Keywords**: Mixed Precision Quantization, Vision Transformer, Layer-Adaptive, Fisher Information, Integer Linear Programming  
+**Web**: [https://en.papernotes.org/AAAI2026/object_detection/lampq_towards_accurate_layer-wise_mixed_precision_quantization_for_vision_transf/](https://en.papernotes.org/AAAI2026/object_detection/lampq_towards_accurate_layer-wise_mixed_precision_quantization_for_vision_transf/)  
 
 ## TL;DR
 

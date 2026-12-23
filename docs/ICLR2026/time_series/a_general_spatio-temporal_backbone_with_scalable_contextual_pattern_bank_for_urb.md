@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: a402ed4d59efe70e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/a_general_spatio-temporal_backbone_with_scalable_contextual_pattern_bank_for_urb/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/a_general_spatio-temporal_backbone_with_scalable_contextual_pattern_bank_for_urb/) for clean math rendering, diagrams, and cross-venue search.
+
 # A General Spatio-Temporal Backbone with Scalable Contextual Pattern Bank for Urban Continual Forecasting
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: a402ed4d59efe70e
 **Code**: [https://github.com/Aoyu-Liu/STBP](https://github.com/Aoyu-Liu/STBP)  
 **Area**: Spatio-Temporal Forecasting / Continual Learning  
 **Keywords**: Continual Learning, Spatio-Temporal Graph Neural Networks, Frequency Domain Analysis, Linear Attention, Catastrophic Forgetting, Urban Traffic Prediction  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/a_general_spatio-temporal_backbone_with_scalable_contextual_pattern_bank_for_urb/](https://en.papernotes.org/ICLR2026/time_series/a_general_spatio-temporal_backbone_with_scalable_contextual_pattern_bank_for_urb/)  
 
 ## TL;DR
 STBP employs a general spatio-temporal backbone based on "frequency domain + linear graph attention" to extract stable and transferable representations, supplemented by an incrementally scalable "contextual pattern bank" acting as prompts. By freezing the backbone and expanding only the pattern bank, the model achieves anti-forgetting, robust modeling, and scalability on urban streaming data with growing nodes and shifting distributions.

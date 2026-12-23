@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8f865119d1e5eed1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/improving_the_straight-through_estimator_with_zeroth-order_information/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/improving_the_straight-through_estimator_with_zeroth-order_information/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving the Straight-Through Estimator with Zeroth-Order Information
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.23926](https://arxiv.org/abs/2510.23926)  
 **Code**: [GitHub](https://github.com/1733116199/fogzo)  
 **Area**: Optimization
-**Keywords**: quantization-aware training, straight-through estimator, zeroth-order optimization, FOGZO, gradient estimation
+**Keywords**: quantization-aware training, straight-through estimator, zeroth-order optimization, FOGZO, gradient estimation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/improving_the_straight-through_estimator_with_zeroth-order_information/](https://en.papernotes.org/NeurIPS2025/optimization/improving_the_straight-through_estimator_with_zeroth-order_information/)  
 
 ## TL;DR
 This paper proposes FOGZO (First-Order-Guided Zeroth-Order Gradient Descent), which injects STE gradients as a bias source into zeroth-order gradient estimation. By retaining the computational efficiency of STE while leveraging zeroth-order information to correct occasional erroneous gradient directions, FOGZO achieves 1–22 point improvements in accuracy/perplexity on DeiT, ResNet, and LLaMA with only 2 additional forward passes.

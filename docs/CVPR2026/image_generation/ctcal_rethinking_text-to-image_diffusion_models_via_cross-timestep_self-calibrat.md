@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d74d35014d304afc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/ctcal_rethinking_text-to-image_diffusion_models_via_cross-timestep_self-calibrat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/ctcal_rethinking_text-to-image_diffusion_models_via_cross-timestep_self-calibrat/) for clean math rendering, diagrams, and cross-venue search.
+
 # CTCal: Rethinking Text-to-Image Diffusion Models via Cross-Timestep Self-Calibration
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.20741](https://arxiv.org/abs/2603.20741)  
 **Code**: [https://github.com/xiefan-guo/ctcal](https://github.com/xiefan-guo/ctcal)  
 **Area**: Image Generation / Text-to-Image Diffusion Models  
-**Keywords**: Text-to-Image Generation, Diffusion Models, Cross-Attention Alignment, Self-Calibration, Compositional Generation
+**Keywords**: Text-to-Image Generation, Diffusion Models, Cross-Attention Alignment, Self-Calibration, Compositional Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/ctcal_rethinking_text-to-image_diffusion_models_via_cross-timestep_self-calibrat/](https://en.papernotes.org/CVPR2026/image_generation/ctcal_rethinking_text-to-image_diffusion_models_via_cross-timestep_self-calibrat/)  
 
 ## TL;DR
 Proposes CTCal (Cross-Timestep Self-Calibration), which utilizes reliable text-image alignment (cross-attention maps) formed at small timesteps (low noise) to calibrate representation learning at large timesteps (high noise). This provide explicit cross-timestep self-supervision for text-to-image generation, outperforming existing methods on T2I-CompBench++ and GenEval.

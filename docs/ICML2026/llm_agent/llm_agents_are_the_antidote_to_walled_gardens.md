@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ebdaeee2562ae031
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/llm_agents_are_the_antidote_to_walled_gardens/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/llm_agents_are_the_antidote_to_walled_gardens/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM Agents Are the Antidote to Walled Gardens
 
 **Conference**: ICML 2026  
 **arXiv**: [2506.23978](https://arxiv.org/abs/2506.23978)  
 **Code**: None (Position Paper)  
 **Area**: LLM Agent / Interoperability / AI Governance  
-**Keywords**: LLM agent, universal interoperability, walled gardens, data portability, agent security
+**Keywords**: LLM agent, universal interoperability, walled gardens, data portability, agent security  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/llm_agents_are_the_antidote_to_walled_gardens/](https://en.papernotes.org/ICML2026/llm_agent/llm_agents_are_the_antidote_to_walled_gardens/)  
 
 ## TL;DR
 This ICML 2026 position paper argues that LLM agents can "bypass" the closed API strategies of dominant platforms through automatic format conversion and human-like UI interaction, achieving "universal interoperability." This dissolves the "walled gardens" created by traditional network effects. However, the ML community must proactively establish agent-friendly interfaces, security mechanisms, and ecological infrastructure to manage the resulting security, legal, and new-layer lock-in risks.

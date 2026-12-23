@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b8835920987d0e62
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/the_polar_express_optimal_matrix_sign_methods_and_their_application_to_the_muon_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/the_polar_express_optimal_matrix_sign_methods_and_their_application_to_the_muon_/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Polar Express: Optimal Matrix Sign Methods and their Application to the Muon Algorithm
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: b8835920987d0e62
 **Code**: https://github.com/NoahAmsel/PolarExpress  
 **Area**: Optimization / Matrix Sign Function / Muon Optimizer  
 **Keywords**: Matrix sign function, Polar decomposition, Muon optimizer, Minimax polynomial, Low-precision training  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/the_polar_express_optimal_matrix_sign_methods_and_their_application_to_the_muon_/](https://en.papernotes.org/ICLR2026/optimization/the_polar_express_optimal_matrix_sign_methods_and_their_application_to_the_muon_/)  
 
 ## TL;DR
 Polar Express transforms the polar decomposition approximation in Muon from heuristic Newton-Schulz coefficient searches into solving for the worst-case error-optimal combination of odd polynomials each round. While remaining purely matrix-multiplication-based and bfloat16-friendly, it allows Muon updates in GPT-2 training to converge faster and more stably toward valid polar factors.

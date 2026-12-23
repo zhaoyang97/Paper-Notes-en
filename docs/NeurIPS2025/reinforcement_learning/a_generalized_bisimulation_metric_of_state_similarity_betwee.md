@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3d3cab45ea48400f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/a_generalized_bisimulation_metric_of_state_similarity_betwee/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/a_generalized_bisimulation_metric_of_state_similarity_betwee/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Generalized Bisimulation Metric of State Similarity between Markov Decision Processes: From Theoretical Propositions to Applications
 
 **Conference**: NeurIPS 2025 (Poster)
 **arXiv**: [2509.18714](https://arxiv.org/abs/2509.18714)  
 **Code**: N/A  
 **Area**: Reinforcement Learning / MDP Theory
-**Keywords**: bisimulation metric, MDP state similarity, policy transfer, state aggregation, Wasserstein distance
+**Keywords**: bisimulation metric, MDP state similarity, policy transfer, state aggregation, Wasserstein distance  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/a_generalized_bisimulation_metric_of_state_similarity_betwee/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/a_generalized_bisimulation_metric_of_state_similarity_betwee/)  
 
 ## TL;DR
 This paper extends the classical bisimulation metric (BSM), which is limited to measuring state similarity within a single MDP, to cross-MDP settings by proposing a Generalized Bisimulation Metric (GBSM). The authors rigorously prove three fundamental metric properties — symmetry, cross-MDP triangle inequality, and an upper bound on same-state distances — and derive tighter error bounds and closed-form sample complexities than standard BSM in three applications: policy transfer, state aggregation, and sampling-based estimation.

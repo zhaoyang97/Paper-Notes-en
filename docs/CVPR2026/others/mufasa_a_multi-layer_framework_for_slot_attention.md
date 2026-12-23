@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: a00a16e8ff196609
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/mufasa_a_multi-layer_framework_for_slot_attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/mufasa_a_multi-layer_framework_for_slot_attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # MUFASA: A Multi-Layer Framework for Slot Attention
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bock_MUFASA_A_Multi-Layer_Framework_for_Slot_Attention_CVPR_2026_paper.html)  
 **Code**: https://visinf.github.io/mufasa/ (Project page available)  
 **Area**: Object-Centric Representation / Self-Supervised Representation Learning  
-**Keywords**: Slot Attention, Object-Centric Learning, Unsupervised Object Segmentation, Multi-Layer Feature Fusion, DINO
+**Keywords**: Slot Attention, Object-Centric Learning, Unsupervised Object Segmentation, Multi-Layer Feature Fusion, DINO  
+**Web**: [https://en.papernotes.org/CVPR2026/others/mufasa_a_multi-layer_framework_for_slot_attention/](https://en.papernotes.org/CVPR2026/others/mufasa_a_multi-layer_framework_for_slot_attention/)  
 
 ## TL;DR
 MUFASA is a plug-and-play multi-layer Slot Attention framework. Instead of performing Slot Attention solely on the features of the last layer of a pre-trained DINO ViT, it simultaneously runs Slot Attention on several final layers. It uses Hungarian matching to align slots across layers and fuses them into a unified set of object-centric representations. This approach pushes methods like DINOSAUR/SPOT to new SOTA performance on VOC/COCO/MOVi-C for unsupervised segmentation, while significantly accelerating training convergence with minimal inference overhead.

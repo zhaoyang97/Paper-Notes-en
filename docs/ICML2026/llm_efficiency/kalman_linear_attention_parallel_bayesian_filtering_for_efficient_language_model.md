@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b3895706e17eb82b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_efficiency/kalman_linear_attention_parallel_bayesian_filtering_for_efficient_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_efficiency/kalman_linear_attention_parallel_bayesian_filtering_for_efficient_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Kalman Linear Attention: Parallel Bayesian Filtering For Efficient Language Modelling and State Tracking
 
 **Conference**: ICML2026  
 **arXiv**: [2602.10743](https://arxiv.org/abs/2602.10743)  
 **Code**: https://github.com/vaisakh-shaj/kalman-linear-attention  
 **Area**: LLM Efficiency / State Space Models / Linear Attention  
-**Keywords**: Kalman Filter, Information Form, Möbius Scan, Uncertainty Gating, State Tracking
+**Keywords**: Kalman Filter, Information Form, Möbius Scan, Uncertainty Gating, State Tracking  
+**Web**: [https://en.papernotes.org/ICML2026/llm_efficiency/kalman_linear_attention_parallel_bayesian_filtering_for_efficient_language_model/](https://en.papernotes.org/ICML2026/llm_efficiency/kalman_linear_attention_parallel_bayesian_filtering_for_efficient_language_model/)  
 
 ## TL;DR
 This work reinterprets sequence mixing as exact Bayesian filtering. By utilizing the "information form" of the Kalman filter, it reformulates the sequential recursive update into a parallelizable prefix scan using Möbius (fractional linear) mappings. The resulting KLA is a plug-and-play, linear-complexity sequence mixing layer that is more expressive than GLA and provides explicit state uncertainty.

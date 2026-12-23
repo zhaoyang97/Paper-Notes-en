@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 91a651ba6f7b4bd0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/mrrope_mixed-radix_rotary_position_embedding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/mrrope_mixed-radix_rotary_position_embedding/) for clean math rendering, diagrams, and cross-venue search.
+
 # MrRoPE: Mixed-radix Rotary Position Embedding
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 91a651ba6f7b4bd0
 **Code**: To be confirmed  
 **Area**: Large Model Pre-training / Long-context Extrapolation  
 **Keywords**: RoPE, Position Encoding, Long-context Extrapolation, Radix Conversion, training-free  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/mrrope_mixed-radix_rotary_position_embedding/](https://en.papernotes.org/ICLR2026/llm_pretraining/mrrope_mixed-radix_rotary_position_embedding/)  
 
 ## TL;DR
 This paper re-examines RoPE from the perspective of "radix conversion" and proposes a unified framework, MrRoPE. It explains extrapolation methods such as PI, NTK, and YaRN as different mixed-radix conversion strategies. Based on this, MrRoPE-Pro (Progressive Radix Conversion) is designed to double the retrieval and dialogue accuracy of YaRN on 128K long contexts without fine-tuning.

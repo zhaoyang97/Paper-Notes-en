@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4230ceb76a5b2860
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/specbranch_speculative_decoding_via_hybrid_drafting_and_rollback-aware_branch_pa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/specbranch_speculative_decoding_via_hybrid_drafting_and_rollback-aware_branch_pa/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpecBranch: Speculative Decoding via Hybrid Drafting and Rollback-Aware Branch Parallelism
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BrnlCSqO6n](https://openreview.net/forum?id=BrnlCSqO6n)  
 **Code**: https://github.com/Sylvan820/Specbranch  
 **Area**: LLM Efficiency  
-**Keywords**: Speculative Decoding, Branch Parallelism, Rollback-Aware, Adaptive Draft Length, Inference Acceleration
+**Keywords**: Speculative Decoding, Branch Parallelism, Rollback-Aware, Adaptive Draft Length, Inference Acceleration  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/specbranch_speculative_decoding_via_hybrid_drafting_and_rollback-aware_branch_pa/](https://en.papernotes.org/ICLR2026/llm_efficiency/specbranch_speculative_decoding_via_hybrid_drafting_and_rollback-aware_branch_pa/)  
 
 ## TL;DR
 Inspired by CPU branch prediction, SpecBranch allows the draft model to generate multiple "speculative branches" in parallel during the target model's verification phase to hedge against rejections. Using a lightweight three-way classifier (H-RAD) that fuses explicit target features with implicit confidence, it adaptively determines draft lengths and branch points. It reduces the rollback rate from 66–90% to below 40%, achieving a 1.8×∼4.5× end-to-end speedup over autoregressive decoding while maintaining a lossless sampling distribution.

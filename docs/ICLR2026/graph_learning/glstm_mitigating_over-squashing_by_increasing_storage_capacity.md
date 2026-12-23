@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: e404b5d1e1b74c98
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/glstm_mitigating_over-squashing_by_increasing_storage_capacity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/glstm_mitigating_over-squashing_by_increasing_storage_capacity/) for clean math rendering, diagrams, and cross-venue search.
+
 # gLSTM: Mitigating Over-Squashing by Increasing Storage Capacity
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: e404b5d1e1b74c98
 **Code**: Committed to open source (PyG GraphGym framework, configuration and plotting code included)  
 **Area**: Graph Neural Networks / Graph Representation Learning  
 **Keywords**: over-squashing, storage capacity, associative memory, xLSTM, fast weight programmers, message passing  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/glstm_mitigating_over-squashing_by_increasing_storage_capacity/](https://en.papernotes.org/ICLR2026/graph_learning/glstm_mitigating_over-squashing_by_increasing_storage_capacity/)  
 
 ## TL;DR
 This paper disentangles GNN over-squashing into two independent failure modes: "sensitivity limitation" and "storage capacity saturation." It proposes the NAR synthetic task to measure capacity bottlenecks separately and introduces the gLSTM architecture, which incorporates associative memory and gating mechanisms from xLSTM into message passing to explicitly increase node storage capacity.

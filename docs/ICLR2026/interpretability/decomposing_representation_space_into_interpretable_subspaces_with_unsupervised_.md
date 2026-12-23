@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: a882da3b5c888af7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/decomposing_representation_space_into_interpretable_subspaces_with_unsupervised_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/decomposing_representation_space_into_interpretable_subspaces_with_unsupervised_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decomposing Representation Space into Interpretable Subspaces with Unsupervised Learning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2508.01916](https://arxiv.org/abs/2508.01916)  
 **Code**: [GitHub](https://github.com/huangxt39/SubspacePartition)  
 **Area**: Explainable AI / Mechanistic Interpretability / Representation Learning  
-**Keywords**: Subspace Decomposition, Representation Interpretation, Neighbor Distance Minimization, Unsupervised Decomposition, Knowledge Localization, Mechanistic Interpretability
+**Keywords**: Subspace Decomposition, Representation Interpretation, Neighbor Distance Minimization, Unsupervised Decomposition, Knowledge Localization, Mechanistic Interpretability  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/decomposing_representation_space_into_interpretable_subspaces_with_unsupervised_/](https://en.papernotes.org/ICLR2026/interpretability/decomposing_representation_space_into_interpretable_subspaces_with_unsupervised_/)  
 
 ## TL;DR
 The authors propose NDM (Neighbor Distance Minimization), an unsupervised method to discover interpretable non-basis-aligned subspaces in neural network representation spaces by minimizing within-subspace neighbor distances. It achieves an average Gini index of 0.71 (high information concentration) on GPT-2 and identifies segregated subspaces for parametric knowledge and in-context knowledge routing on Qwen2.5-1.5B.

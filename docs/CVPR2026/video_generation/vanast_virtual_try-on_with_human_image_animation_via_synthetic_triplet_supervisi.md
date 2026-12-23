@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b937dbdc97b38896
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/vanast_virtual_try-on_with_human_image_animation_via_synthetic_triplet_supervisi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/vanast_virtual_try-on_with_human_image_animation_via_synthetic_triplet_supervisi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vanast: Virtual Try-On with Human Image Animation via Synthetic Triplet Supervision
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.04934](https://arxiv.org/abs/2604.04934)  
 **Code**: [https://hyunsoocha.github.io/vanast/](https://hyunsoocha.github.io/vanast/)  
 **Area**: Video Generation  
-**Keywords**: Virtual Try-On, Human Animation, Synthetic Triplet, Dual Module, Video Diffusion
+**Keywords**: Virtual Try-On, Human Animation, Synthetic Triplet, Dual Module, Video Diffusion  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/vanast_virtual_try-on_with_human_image_animation_via_synthetic_triplet_supervisi/](https://en.papernotes.org/CVPR2026/video_generation/vanast_virtual_try-on_with_human_image_animation_via_synthetic_triplet_supervisi/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 478316e092a9da7f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/aegis_automated_error_generation_and_attribution_for_multi-agent_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/aegis_automated_error_generation_and_attribution_for_multi-agent_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Aegis: Automated Error Generation and Attribution for Multi-Agent Systems
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 478316e092a9da7f
 **Code**: Open source (The paper commits to releasing all code/data/models)  
 **Area**: LLM Agent  
 **Keywords**: Multi-Agent Systems, Error Attribution, Automated Data Synthesis, Error Injection, Contrastive Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/aegis_automated_error_generation_and_attribution_for_multi-agent_systems/](https://en.papernotes.org/ICLR2026/llm_agent/aegis_automated_error_generation_and_attribution_for_multi-agent_systems/)  
 
 ## TL;DR
 Aegis uses an LLM manipulator to "actively inject" successful multi-agent trajectories into labeled failure trajectories, automatically generating 9,533 data entries labeled with "erroneous agent + error mode." This transforms the expensive manual labeling bottleneck into a scalable engineering problem and supports training error attribution models via SFT, RL, and contrastive learning.

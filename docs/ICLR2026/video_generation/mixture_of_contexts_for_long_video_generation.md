@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: 5007c315954be143
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/mixture_of_contexts_for_long_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/mixture_of_contexts_for_long_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mixture of Contexts for Long Video Generation
 
 **Conference**: ICLR 2026  
 **Code**: [https://primecai.github.io/moc/](https://primecai.github.io/moc/)  
 **Area**: Video Generation / Long Video / Sparse Attention  
 **Keywords**: Long Video Generation, Diffusion Transformer, Sparse Attention, Learnable Routing, Long-range Memory, MoC  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/mixture_of_contexts_for_long_video_generation/](https://en.papernotes.org/ICLR2026/video_generation/mixture_of_contexts_for_long_video_generation/)  
 
 ## TL;DR
 The authors reframe long video generation as an "internal information retrieval" problem and propose Mixture of Contexts (MoC) — a parameter-free yet trainable sparse attention routing module. It allows each query to dynamically select a few relevant chunks plus mandatory anchors (text + local window) while using causal masking to avoid feedback loops. This maintains or even improves identity/motion/scene consistency in minute-long videos while pruning 85% of token pairs and reducing attention FLOPs by 7×.

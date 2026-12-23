@@ -14,6 +14,9 @@ content_hash: fdcf21737f789042
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/code_intelligence/datalogbench_evaluating_large_language_models_on_text-to-datalog_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/code_intelligence/datalogbench_evaluating_large_language_models_on_text-to-datalog_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # DatalogBench: Evaluating Large Language Models on Text-to-Datalog Synthesis
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=gQNIsKfOh5](https://openreview.net/forum?id=gQNIsKfOh5)  
 **Code**: [https://github.com/ZJU-PL/DatalogBench](https://github.com/ZJU-PL/DatalogBench)  
 **Area**: Code Intelligence  
-**Keywords**: Text-to-Datalog, Program Synthesis, Declarative Logic Programming, Recursive Reasoning, Code Benchmark
+**Keywords**: Text-to-Datalog, Program Synthesis, Declarative Logic Programming, Recursive Reasoning, Code Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2027/code_intelligence/datalogbench_evaluating_large_language_models_on_text-to-datalog_synthesis/](https://en.papernotes.org/ICLR2027/code_intelligence/datalogbench_evaluating_large_language_models_on_text-to-datalog_synthesis/)  
 
 ## TL;DR
 This paper introduces DatalogBench, a 136-task Soufflé text-to-Datalog synthesis benchmark with mutation-validated held-out execution oracles, evaluating six LLMs and two coding agents to show that direct prompting peaks at 75.7% exact match (dominated by undeclared auxiliary predicate compile errors) while coding agents reach 86.8% and nearly eliminate compile failures yet remain challenged by recursive semantics and decomposition.

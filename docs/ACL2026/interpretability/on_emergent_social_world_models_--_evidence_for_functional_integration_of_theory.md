@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 959722b611ef4435
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/on_emergent_social_world_models_--_evidence_for_functional_integration_of_theory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/on_emergent_social_world_models_--_evidence_for_functional_integration_of_theory/) for clean math rendering, diagrams, and cross-venue search.
+
 # On Emergent Social World Models -- Evidence for Functional Integration of Theory of Mind and Pragmatic Reasoning in Language Models
 
 **Conference**: ACL2026  
 **arXiv**: [2602.10298](https://arxiv.org/abs/2602.10298)  
 **Code**: https://github.com/polina-tsvilodub/lm-emergent-social-world-models  
 **Area**: Interpretability / Social Cognition Evaluation  
-**Keywords**: Theory of Mind, Pragmatic Reasoning, Functional Localization, Causal Ablation, Social World Models
+**Keywords**: Theory of Mind, Pragmatic Reasoning, Functional Localization, Causal Ablation, Social World Models  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/on_emergent_social_world_models_--_evidence_for_functional_integration_of_theory/](https://en.papernotes.org/ACL2026/interpretability/on_emergent_social_world_models_--_evidence_for_functional_integration_of_theory/)  
 
 ## TL;DR
 This paper provides evidence through large-scale behavioral evaluation and cognitive neuroscience-inspired functional localization/ablation experiments that Theory of Mind (ToM) and pragmatic reasoning in language models likely share internal computational mechanisms. It advances the concept of "Social World Models" from mere capability scores to a testable functional integration hypothesis.

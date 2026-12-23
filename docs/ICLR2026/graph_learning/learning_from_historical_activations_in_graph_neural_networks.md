@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: db74462a7a0e47e7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/learning_from_historical_activations_in_graph_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/learning_from_historical_activations_in_graph_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning from Historical Activations in Graph Neural Networks
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: db74462a7a0e47e7
 **Code**: [https://github.com/YanivDorGalron/HISTOGRAPH](https://github.com/YanivDorGalron/HISTOGRAPH)  
 **Area**: Graph Learning / Graph Pooling  
 **Keywords**: GNN, Graph Pooling, Historical Activations, Inter-layer Attention, Over-smoothing, Self-reflection  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/learning_from_historical_activations_in_graph_neural_networks/](https://en.papernotes.org/ICLR2026/graph_learning/learning_from_historical_activations_in_graph_neural_networks/)  
 
 ## TL;DR
 The authors propose HISTOGRAPH, a two-stage attention readout layer that pools the "historical activations" of GNN layers (rather than just the final layer) as a trajectory sequence. By applying inter-layer attention followed by inter-node attention, it significantly mitigates over-smoothing and improves graph classification performance in deep GNNs.

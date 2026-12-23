@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1ccf4d0b0a7ce74b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/when_data_is_the_algorithm_a_systematic_study_and_curation_of_preference_optimiz/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/when_data_is_the_algorithm_a_systematic_study_and_curation_of_preference_optimiz/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Data Is the Algorithm: A Systematic Study and Curation of Preference Optimization Datasets
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bmoh0i1nqE](https://openreview.net/forum?id=bmoh0i1nqE)  
 **Code**: None (6 annotated datasets and the UltraMix mixture are available on HuggingFace)  
 **Area**: Alignment RLHF / Preference Optimization / Data Curation  
-**Keywords**: DPO, preference data, data-centric, reward model, data selection
+**Keywords**: DPO, preference data, data-centric, reward model, data selection  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/when_data_is_the_algorithm_a_systematic_study_and_curation_of_preference_optimiz/](https://en.papernotes.org/ICLR2026/llm_alignment/when_data_is_the_algorithm_a_systematic_study_and_curation_of_preference_optimiz/)  
 
 ## TL;DR
 This paper conducts the first systematic "sample-level" horizontal audit of 5 commonly used open-source DPO preference datasets. By using Magpie to annotate task category/difficulty/input quality and an independent reward model to assign "preference reward" scores to each pair, the authors find that 20–30% of samples contain "chosen responses that are actually inferior to the rejected ones." Based on these diagnostic signals, a curated mixture set, UltraMix, is designed, which is 30% smaller than the strongest single dataset yet achieves superior performance.

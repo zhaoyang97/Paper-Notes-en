@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0b4a8727e94e3056
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/computational_biology/graph_generative_pre-trained_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/computational_biology/graph_generative_pre-trained_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Graph Generative Pre-trained Transformer (G2PT)
 
 **Conference**: ICML2025  
 **arXiv**: [2501.01073](https://arxiv.org/abs/2501.01073)  
 **Code**: [tufts-ml/G2PT](https://github.com/tufts-ml/G2PT)  
 **Area**: Graph Generation / Molecular Design  
-**Keywords**: Graph Generation, Autoregressive Transformer, Edge Sequence Representation, Molecular Generation, Pre-training & Fine-tuning
+**Keywords**: Graph Generation, Autoregressive Transformer, Edge Sequence Representation, Molecular Generation, Pre-training & Fine-tuning  
+**Web**: [https://en.papernotes.org/ICML2025/computational_biology/graph_generative_pre-trained_transformer/](https://en.papernotes.org/ICML2025/computational_biology/graph_generative_pre-trained_transformer/)  
 
 ## TL;DR
 

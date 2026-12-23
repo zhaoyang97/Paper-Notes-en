@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 24a07ce386eb6b5a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/freeret_mllms_as_training-free_retrievers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/freeret_mllms_as_training-free_retrievers/) for clean math rendering, diagrams, and cross-venue search.
+
 # FreeRet: MLLMs as Training-Free Retrievers
 
 **Conference**: ICML 2026  
 **arXiv**: [2509.24621](https://arxiv.org/abs/2509.24621)  
 **Code**: None  
 **Area**: Multimodal VLM / Multimodal Retrieval  
-**Keywords**: Training-free retrieval, MLLM embedding, Lexicalization pressure, LLM framing effect, Two-stage retrieval
+**Keywords**: Training-free retrieval, MLLM embedding, Lexicalization pressure, LLM framing effect, Two-stage retrieval  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/freeret_mllms_as_training-free_retrievers/](https://en.papernotes.org/ICML2026/multimodal_vlm/freeret_mllms_as_training-free_retrievers/)  
 
 ## TL;DR
 FreeRet proposes a fully training-free two-stage multimodal retrieval framework: the first stage bypasses the last MLP layer of the MLLM and utilizes controlled generation prompts to extract semantically faithful embeddings for candidate retrieval; the second stage transforms reranking into a multiple-choice question (MCQ) format to circumvent the LLM framing bias. It outperforms retrieval models trained on tens of millions of paired data points on MMEB.

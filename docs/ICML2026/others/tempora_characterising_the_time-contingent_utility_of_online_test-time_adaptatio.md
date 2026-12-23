@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 0dd3531b5dcd0dff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/tempora_characterising_the_time-contingent_utility_of_online_test-time_adaptatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/tempora_characterising_the_time-contingent_utility_of_online_test-time_adaptatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # TEMPORA: Characterising the Time-Contingent Utility of Online Test-Time Adaptation
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.06136](https://arxiv.org/abs/2602.06136)  
 **Code**: https://github.com/sudotensor/tempora (Available)  
 **Area**: Self-Supervised Learning / Test-Time Adaptation / Evaluation Frameworks  
-**Keywords**: TTA, Latency Constraints, Ranking Instability, Utility Decomposition, Edge Deployment
+**Keywords**: TTA, Latency Constraints, Ranking Instability, Utility Decomposition, Edge Deployment  
+**Web**: [https://en.papernotes.org/ICML2026/others/tempora_characterising_the_time-contingent_utility_of_online_test-time_adaptatio/](https://en.papernotes.org/ICML2026/others/tempora_characterising_the_time-contingent_utility_of_online_test-time_adaptatio/)  
 
 ## TL;DR
 TEMPORA reframes TTA evaluation from "offline accuracy with no latency upper bound" to "serviceable utility under latency constraints." By employing three types of time constraints (discrete, continuous, and amortized) and decomposable utility metrics, over 750 experiments on ImageNet-C × ResNet-50 demonstrate that offline SOTA methods lose their top ranking in 87.9% of latency-constrained scenarios, becoming increasingly impractical as they approach real-world deployment conditions.

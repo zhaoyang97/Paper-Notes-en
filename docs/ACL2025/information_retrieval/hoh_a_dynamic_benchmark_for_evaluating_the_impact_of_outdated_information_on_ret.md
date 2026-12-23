@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8b7bc1b9907d91ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/hoh_a_dynamic_benchmark_for_evaluating_the_impact_of_outdated_information_on_ret/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/hoh_a_dynamic_benchmark_for_evaluating_the_impact_of_outdated_information_on_ret/) for clean math rendering, diagrams, and cross-venue search.
+
 # HoH: A Dynamic Benchmark for Evaluating the Impact of Outdated Information on Retrieval-Augmented Generation
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.04800](https://arxiv.org/abs/2503.04800)  
 **Code**: [GitHub](https://github.com/0russwest0/HoH)  
 **Area**: NLP / RAG  
-**Keywords**: RAG, Outdated Information, Dynamic Benchmark, Time-Sensitive QA, Knowledge Updates
+**Keywords**: RAG, Outdated Information, Dynamic Benchmark, Time-Sensitive QA, Knowledge Updates  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/hoh_a_dynamic_benchmark_for_evaluating_the_impact_of_outdated_information_on_ret/](https://en.papernotes.org/ACL2025/information_retrieval/hoh_a_dynamic_benchmark_for_evaluating_the_impact_of_outdated_information_on_ret/)  
 
 ## TL;DR
 

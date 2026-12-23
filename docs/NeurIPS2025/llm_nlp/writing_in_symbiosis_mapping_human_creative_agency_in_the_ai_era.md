@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4ee20ea0c5c3672e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/writing_in_symbiosis_mapping_human_creative_agency_in_the_ai_era/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/writing_in_symbiosis_mapping_human_creative_agency_in_the_ai_era/) for clean math rendering, diagrams, and cross-venue search.
+
 # Writing in Symbiosis: Mapping Human Creative Agency in the AI Era
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.13697](https://arxiv.org/abs/2512.13697)  
 **Code**: Not yet open-sourced (paper states code available on request)  
 **Area**: LLM/NLP
-**Keywords**: human-AI coevolution, creative writing, stylometric analysis, authorial archetypes, LLM influence detection
+**Keywords**: human-AI coevolution, creative writing, stylometric analysis, authorial archetypes, LLM influence detection  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/writing_in_symbiosis_mapping_human_creative_agency_in_the_ai_era/](https://en.papernotes.org/NeurIPS2025/llm_nlp/writing_in_symbiosis_mapping_human_creative_agency_in_the_ai_era/)  
 
 ## TL;DR
 

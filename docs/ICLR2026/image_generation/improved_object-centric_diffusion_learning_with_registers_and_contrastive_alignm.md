@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 09d6a3bd07b7c5b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/improved_object-centric_diffusion_learning_with_registers_and_contrastive_alignm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/improved_object-centric_diffusion_learning_with_registers_and_contrastive_alignm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improved Object-Centric Diffusion Learning with Registers and Contrastive Alignment (CODA)
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.01224](https://arxiv.org/abs/2601.01224)  
 **Code**: [GitHub](https://github.com/sony/coda)  
 **Area**: Object-Centric Learning / Diffusion Models  
-**Keywords**: Object-Centric Learning, Slot Attention, Register Slots, contrastive learning, compositional generation
+**Keywords**: Object-Centric Learning, Slot Attention, Register Slots, contrastive learning, compositional generation  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/improved_object-centric_diffusion_learning_with_registers_and_contrastive_alignm/](https://en.papernotes.org/ICLR2026/image_generation/improved_object-centric_diffusion_learning_with_registers_and_contrastive_alignm/)  
 
 ## TL;DR
 

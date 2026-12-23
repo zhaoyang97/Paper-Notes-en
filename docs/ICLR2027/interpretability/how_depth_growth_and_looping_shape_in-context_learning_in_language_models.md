@@ -14,13 +14,17 @@ content_hash: de6769d16158ac3f
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/interpretability/how_depth_growth_and_looping_shape_in-context_learning_in_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/interpretability/how_depth_growth_and_looping_shape_in-context_learning_in_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Depth Growth and Looping Shape In-Context Learning in Language Models
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.31421](https://arxiv.org/abs/2610.31421)  
 **OpenReview**: [https://openreview.net/forum?id=MOIKCu9eSG](https://openreview.net/forum?id=MOIKCu9eSG)  
 **Area**: Interpretability  
-**Keywords**: in-context learning, depth growth, looped Transformers, induction heads, function-vector heads
+**Keywords**: in-context learning, depth growth, looped Transformers, induction heads, function-vector heads  
+**Web**: [https://en.papernotes.org/ICLR2027/interpretability/how_depth_growth_and_looping_shape_in-context_learning_in_language_models/](https://en.papernotes.org/ICLR2027/interpretability/how_depth_growth_and_looping_shape_in-context_learning_in_language_models/)  
 
 ## TL;DR
 This paper investigates how depth growth (LIDAS/MIDAS) and parameter-tied looping shape in-context learning (ICL) across 360M–3B pretrained language models and controlled RegBench/Omniglot tasks, showing that both induce a shared inductive bias toward context use (earlier acquisition, stronger retention against weight memorization, and larger long-context/few-shot gains) driven mechanistically by propagating early induction heads across depth and increasing causal reliance on them.

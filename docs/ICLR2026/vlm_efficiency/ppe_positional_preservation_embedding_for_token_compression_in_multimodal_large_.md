@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 073d462d26ce0477
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_efficiency/ppe_positional_preservation_embedding_for_token_compression_in_multimodal_large_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_efficiency/ppe_positional_preservation_embedding_for_token_compression_in_multimodal_large_/) for clean math rendering, diagrams, and cross-venue search.
+
 # PPE: Positional Preservation Embedding for Token Compression in Multimodal Large Language Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.22936](https://arxiv.org/abs/2510.22936)  
 **Code**: [GitHub](https://github.com/MouxiaoHuang/PPE)  
 **Area**: Multimodal VLM/Efficiency  
-**Keywords**: Token Compression, Positional Encoding, RoPE, MLLM Efficiency, Spatio-temporal Preservation
+**Keywords**: Token Compression, Positional Encoding, RoPE, MLLM Efficiency, Spatio-temporal Preservation  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_efficiency/ppe_positional_preservation_embedding_for_token_compression_in_multimodal_large_/](https://en.papernotes.org/ICLR2026/vlm_efficiency/ppe_positional_preservation_embedding_for_token_compression_in_multimodal_large_/)  
 
 ## TL;DR
 

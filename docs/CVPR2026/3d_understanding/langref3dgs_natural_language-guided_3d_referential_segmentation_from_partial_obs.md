@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0f498c55c7faf6e0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/langref3dgs_natural_language-guided_3d_referential_segmentation_from_partial_obs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/langref3dgs_natural_language-guided_3d_referential_segmentation_from_partial_obs/) for clean math rendering, diagrams, and cross-venue search.
+
 # LangRef3DGS: Natural Language-Guided 3D Referential Segmentation from Partial Observations via 3D Gaussian Splatting
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ye_LangRef3DGS_Natural_Language-Guided_3D_Referential_Segmentation_from_Partial_Observations_via_CVPR_2026_paper.html)  
 **Code**: https://github.com/Tap12345/LangGS (Available)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Gaussian Splatting, Language-Guided Segmentation, Open-Vocabulary, Dirichlet Process, Low-Rank Gradient
+**Keywords**: 3D Gaussian Splatting, Language-Guided Segmentation, Open-Vocabulary, Dirichlet Process, Low-Rank Gradient  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/langref3dgs_natural_language-guided_3d_referential_segmentation_from_partial_obs/](https://en.papernotes.org/CVPR2026/3d_understanding/langref3dgs_natural_language-guided_3d_referential_segmentation_from_partial_obs/)  
 
 ## TL;DR
 A continuous semantic field is constructed on the 3D Gaussian Splatting representation. This method utilizes the Dirichlet Process to automatically discover new classes, compresses semantic features using gradient low-rank constraints, and organizes fragmented candidates into "unseen classes" via graph contrastive loss. This enables robust open-vocabulary 3D segmentation guided by natural language prompts, even under partial observation conditions with sparse or occluded RGB-D views.

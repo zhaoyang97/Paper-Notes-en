@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 3d4a1a3f25e61d20
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/marss_radar_semantic_segmentation_via_modular_attention_and_state_space_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/marss_radar_semantic_segmentation_via_modular_attention_and_state_space_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # MARSS: Radar Semantic Segmentation via Modular Attention and State Space Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_MARSS_Radar_Semantic_Segmentation_via_Modular_Attention_and_State_Space_CVPR_2026_paper.html)  
 **Area**: Semantic Segmentation  
-**Keywords**: Radar Semantic Segmentation, Anisotropy, State Space Models (Mamba), Axial Attention, Multi-view Fusion
+**Keywords**: Radar Semantic Segmentation, Anisotropy, State Space Models (Mamba), Axial Attention, Multi-view Fusion  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/marss_radar_semantic_segmentation_via_modular_attention_and_state_space_models/](https://en.papernotes.org/CVPR2026/segmentation/marss_radar_semantic_segmentation_via_modular_attention_and_state_space_models/)  
 
 ## TL;DR
 Addressing the three major characteristics of radar frequency maps—"anisotropy, multi-scale, and sparse noise"—MARSS replaces general CNN/Transformer operators with three modules tailored for radar: the denoising encoder RADE, adaptive multi-scale fusion RFAF, and a State Space Decoder RADM combining Mamba and axial attention. On the CARRADA dataset, it improves RA view mIoU from 44.3% to 46.97% with 9.3M parameters, demonstrating particular robustness for small, fast-moving targets.

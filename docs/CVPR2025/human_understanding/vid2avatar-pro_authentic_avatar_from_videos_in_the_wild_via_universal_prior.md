@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3ad74a9218afcf8b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/vid2avatar-pro_authentic_avatar_from_videos_in_the_wild_via_universal_prior/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/vid2avatar-pro_authentic_avatar_from_videos_in_the_wild_via_universal_prior/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vid2Avatar-Pro: Authentic Avatar from Videos in the Wild via Universal Prior
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.01610](https://arxiv.org/abs/2503.01610)  
 **Code**: None (Meta Internal Project)  
 **Area**: Human Understanding  
-**Keywords**: Monocular video human reconstruction, Universal prior model, 3D Gaussian Splatting, Animatable avatar, Front-back view parameterization
+**Keywords**: Monocular video human reconstruction, Universal prior model, 3D Gaussian Splatting, Animatable avatar, Front-back view parameterization  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/vid2avatar-pro_authentic_avatar_from_videos_in_the_wild_via_universal_prior/](https://en.papernotes.org/CVPR2025/human_understanding/vid2avatar-pro_authentic_avatar_from_videos_in_the_wild_via_universal_prior/)  
 
 ## TL;DR
 

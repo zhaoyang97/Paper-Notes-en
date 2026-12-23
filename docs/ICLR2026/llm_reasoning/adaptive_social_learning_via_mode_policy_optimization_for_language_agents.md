@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 574196797354948c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/adaptive_social_learning_via_mode_policy_optimization_for_language_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/adaptive_social_learning_via_mode_policy_optimization_for_language_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Social Learning via Mode Policy Optimization for Language Agents
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.02156](https://arxiv.org/abs/2505.02156)  
 **Code**: [https://github.com/MozerWang/AMPO](https://github.com/MozerWang/AMPO)  
 **Area**: LLM Reasoning  
-**Keywords**: social intelligence, adaptive reasoning, mode selection, reinforcement-learning, token efficiency
+**Keywords**: social intelligence, adaptive reasoning, mode selection, reinforcement-learning, token efficiency  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/adaptive_social_learning_via_mode_policy_optimization_for_language_agents/](https://en.papernotes.org/ICLR2026/llm_reasoning/adaptive_social_learning_via_mode_policy_optimization_for_language_agents/)  
 
 ## TL;DR
 This paper proposes the Adaptive Social Learning (ASL) framework, featuring four hierarchical reasoning modes (ranging from intuitive response to deep deduction). Through the AMPO algorithm—which integrates mode-level and sample-level advantage estimation—LLM agents adaptively switch reasoning depth based on the complexity of social scenarios. On social intelligence tasks, it outperforms GPT-4o by 15.6% and GRPO by 7.0%, while reducing token usage by 32.8%.

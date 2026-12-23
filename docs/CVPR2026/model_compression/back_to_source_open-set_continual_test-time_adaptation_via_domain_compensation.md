@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e1a236ec6c014fcd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/back_to_source_open-set_continual_test-time_adaptation_via_domain_compensation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/back_to_source_open-set_continual_test-time_adaptation_via_domain_compensation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Back to Source: Open-Set Continual Test-Time Adaptation via Domain Compensation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.21772](https://arxiv.org/abs/2604.21772)  
 **Code**: https://github.com/ekyle0522/DOCO (Available)  
 **Area**: Test-Time Adaptation / Open-Set Recognition / OOD Detection  
-**Keywords**: Test-Time Adaptation, Continual Learning, Open-Set, OOD Detection, Visual Prompt Learning
+**Keywords**: Test-Time Adaptation, Continual Learning, Open-Set, OOD Detection, Visual Prompt Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/back_to_source_open-set_continual_test-time_adaptation_via_domain_compensation/](https://en.papernotes.org/CVPR2026/model_compression/back_to_source_open-set_continual_test-time_adaptation_via_domain_compensation/)  
 
 ## TL;DR
 Aiming at the Open-set Continual Test-Time Adaptation (OCTTA) scenario where "continual domain drift" and "unknown novel classes" occur simultaneously, this paper proposes DOCO. The method first splits the current batch into ID-like and OOD-like subsets. It then learns a visual prompt on the ID samples to "pull" feature statistics back to the source domain. Finally, this prompt is directly reused for OOD samples in the same batch to strip away their domain shift and expose their semantic novelty. This three-step closed-loop mutual assistance achieves an H-score 4.7% higher than the second-best method on ImageNet-C.

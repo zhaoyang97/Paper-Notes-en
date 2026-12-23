@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ee67ca8b402b563d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/storm_synergistic_cross-scale_spatio-temporal_modeling_for_weather_forecasting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/storm_synergistic_cross-scale_spatio-temporal_modeling_for_weather_forecasting/) for clean math rendering, diagrams, and cross-venue search.
+
 # STORM: Synergistic Cross-Scale Spatio-Temporal Modeling for Weather Forecasting
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: ee67ca8b402b563d
 **Code**: https://github.com/h505023992/STORM  
 **Area**: Time Series / Spatio-Temporal Modeling / Weather Forecasting  
 **Keywords**: Weather Forecasting, Multi-scale Modeling, Spatio-Temporal Prediction, ERA5, Long-term Rolling Forecast  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/storm_synergistic_cross-scale_spatio-temporal_modeling_for_weather_forecasting/](https://en.papernotes.org/ICLR2026/time_series/storm_synergistic_cross-scale_spatio-temporal_modeling_for_weather_forecasting/)  
 
 ## TL;DR
 STORM explicitly decomposes global meteorological fields into fine-to-coarse multi-scale representations. Through cross-scale messaging, lightweight temporal evolution encoding, and level-aligned decoding, it simultaneously enhances short-term accuracy and 7-10 day long-term stability for ERA5 global and regional weather forecasting.

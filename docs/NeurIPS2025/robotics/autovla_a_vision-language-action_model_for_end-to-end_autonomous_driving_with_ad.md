@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2f4ca0ac00927114
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/autovla_a_vision-language-action_model_for_end-to-end_autonomous_driving_with_ad/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/autovla_a_vision-language-action_model_for_end-to-end_autonomous_driving_with_ad/) for clean math rendering, diagrams, and cross-venue search.
+
 # AutoVLA: A Vision-Language-Action Model for End-to-End Autonomous Driving with Adaptive Reasoning and Reinforcement Fine-Tuning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.13757](https://arxiv.org/abs/2506.13757)  
 **Code**: [https://autovla.github.io/](https://autovla.github.io/)  
 **Area**: Autonomous Driving / Multimodal VLM
-**Keywords**: Vision-Language-Action Model, End-to-End Autonomous Driving, Action Tokenization, Reinforcement Fine-Tuning, Adaptive Reasoning
+**Keywords**: Vision-Language-Action Model, End-to-End Autonomous Driving, Action Tokenization, Reinforcement Fine-Tuning, Adaptive Reasoning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/autovla_a_vision-language-action_model_for_end-to-end_autonomous_driving_with_ad/](https://en.papernotes.org/NeurIPS2025/robotics/autovla_a_vision-language-action_model_for_end-to-end_autonomous_driving_with_ad/)  
 
 ## TL;DR
 

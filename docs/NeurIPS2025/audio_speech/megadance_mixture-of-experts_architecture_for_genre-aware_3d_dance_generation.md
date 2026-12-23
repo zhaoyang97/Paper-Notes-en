@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8d935671e94254cd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/audio_speech/megadance_mixture-of-experts_architecture_for_genre-aware_3d_dance_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/audio_speech/megadance_mixture-of-experts_architecture_for_genre-aware_3d_dance_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # MEGADance: Mixture-of-Experts Architecture for Genre-Aware 3D Dance Generation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.17543](https://arxiv.org/abs/2505.17543)  
 **Code**: To be released (upon acceptance)  
 **Area**: 3D Dance Generation / Speech & Audio
-**Keywords**: Music-driven dance generation, Mixture-of-Experts (MoE), Mamba-Transformer, Finite Scalar Quantization (FSQ), style-controllable
+**Keywords**: Music-driven dance generation, Mixture-of-Experts (MoE), Mamba-Transformer, Finite Scalar Quantization (FSQ), style-controllable  
+**Web**: [https://en.papernotes.org/NeurIPS2025/audio_speech/megadance_mixture-of-experts_architecture_for_genre-aware_3d_dance_generation/](https://en.papernotes.org/NeurIPS2025/audio_speech/megadance_mixture-of-experts_architecture_for_genre-aware_3d_dance_generation/)  
 
 ## TL;DR
 

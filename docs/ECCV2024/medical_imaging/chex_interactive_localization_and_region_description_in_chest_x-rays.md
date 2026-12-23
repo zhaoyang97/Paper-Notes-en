@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bd79b81eedc88b8b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/medical_imaging/chex_interactive_localization_and_region_description_in_chest_x-rays/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/medical_imaging/chex_interactive_localization_and_region_description_in_chest_x-rays/) for clean math rendering, diagrams, and cross-venue search.
+
 # CheX: Interactive Localization and Region Description in Chest X-rays
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.15770](https://arxiv.org/abs/2404.15770)  
 **Code**: [https://github.com/philip-mueller/chex](https://github.com/philip-mueller/chex)  
 **Area**: Medical Imaging  
-**Keywords**: Chest X-ray, Report Generation, Visual Grounding, Interactive Diagnosis, Multi-task Learning
+**Keywords**: Chest X-ray, Report Generation, Visual Grounding, Interactive Diagnosis, Multi-task Learning  
+**Web**: [https://en.papernotes.org/ECCV2024/medical_imaging/chex_interactive_localization_and_region_description_in_chest_x-rays/](https://en.papernotes.org/ECCV2024/medical_imaging/chex_interactive_localization_and_region_description_in_chest_x-rays/)  
 
 ## TL;DR
 

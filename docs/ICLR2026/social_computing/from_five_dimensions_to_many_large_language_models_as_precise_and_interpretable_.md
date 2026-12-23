@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bc00cd29991b1938
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/social_computing/from_five_dimensions_to_many_large_language_models_as_precise_and_interpretable_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/social_computing/from_five_dimensions_to_many_large_language_models_as_precise_and_interpretable_/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Five Dimensions to Many: Large Language Models as Precise and Interpretable Psychological Profilers
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=JXFnCpXcnY](https://openreview.net/forum?id=JXFnCpXcnY)  
 **Code**: TBD  
 **Area**: Social Computing / Computational Social Science / LLM Psychological Simulation  
-**Keywords**: Big Five, Psychological Structure Reconstruction, Structural Amplification, Idealization Hypothesis, Reasoning Interpretability
+**Keywords**: Big Five, Psychological Structure Reconstruction, Structural Amplification, Idealization Hypothesis, Reasoning Interpretability  
+**Web**: [https://en.papernotes.org/ICLR2026/social_computing/from_five_dimensions_to_many_large_language_models_as_precise_and_interpretable_/](https://en.papernotes.org/ICLR2026/social_computing/from_five_dimensions_to_many_large_language_models_as_precise_and_interpretable_/)  
 
 ## TL;DR
 Provided with only 20 Big Five personality item responses of an individual, LLMs are tasked to role-play and predict that individual's responses to 9 other psychological scales. The results show that the "inter-scale correlation structure" reconstructed by LLMs aligns highly with real human data ($R^2>0.88$). Analysis of reasoning chains reveals a two-stage abstraction process where LLMs compress raw scores into natural language personality summaries before reasoning—indicating genuine psychological reasoning rather than mere semantic pattern matching.

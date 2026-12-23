@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: a48ac8bd6720d93c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/robotics/embodiedsplat_personalized_real-to-sim-to-real_navigation_with_gaussian_splats_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/robotics/embodiedsplat_personalized_real-to-sim-to-real_navigation_with_gaussian_splats_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # EmbodiedSplat: Personalized Real-to-Sim-to-Real Navigation with Gaussian Splats from a Mobile Device
 
 **Conference**: ICCV 2025
 **Code**: [https://gchhablani.github.io/embodied-splat](https://gchhablani.github.io/embodied-splat) (Project Page)  
 **Area**: Robotics  
-**Keywords**: 3D Gaussian Splatting, Embodied Navigation, Sim-to-Real Transfer, Scene Reconstruction, Personalized Policy Training, ImageNav
+**Keywords**: 3D Gaussian Splatting, Embodied Navigation, Sim-to-Real Transfer, Scene Reconstruction, Personalized Policy Training, ImageNav  
+**Web**: [https://en.papernotes.org/ICCV2025/robotics/embodiedsplat_personalized_real-to-sim-to-real_navigation_with_gaussian_splats_f/](https://en.papernotes.org/ICCV2025/robotics/embodiedsplat_personalized_real-to-sim-to-real_navigation_with_gaussian_splats_f/)  
 
 ## TL;DR
 

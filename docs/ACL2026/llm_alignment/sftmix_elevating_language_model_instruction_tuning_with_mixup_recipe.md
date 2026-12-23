@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0b33ef3e503e2ab5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_alignment/sftmix_elevating_language_model_instruction_tuning_with_mixup_recipe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_alignment/sftmix_elevating_language_model_instruction_tuning_with_mixup_recipe/) for clean math rendering, diagrams, and cross-venue search.
+
 # SFTMix: Elevating Language Model Instruction Tuning with Mixup Recipe
 
 **Conference**: ACL 2026  
 **arXiv**: [2410.05248](https://arxiv.org/abs/2410.05248)  
 **Code**: None  
 **Area**: LLM Alignment  
-**Keywords**: Instruction Tuning, Mixup Regularization, Training Dynamics, Confidence Partitioning, Data Utilization Efficiency
+**Keywords**: Instruction Tuning, Mixup Regularization, Training Dynamics, Confidence Partitioning, Data Utilization Efficiency  
+**Web**: [https://en.papernotes.org/ACL2026/llm_alignment/sftmix_elevating_language_model_instruction_tuning_with_mixup_recipe/](https://en.papernotes.org/ACL2026/llm_alignment/sftmix_elevating_language_model_instruction_tuning_with_mixup_recipe/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 48a4c2ada95710c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/stealing_split_learning_bottom_models_by_recovering_embedding_geometry/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/stealing_split_learning_bottom_models_by_recovering_embedding_geometry/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stealing Split Learning Bottom Models by Recovering Embedding Geometry
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Stealing_Split_Learning_Bottom_Models_by_Recovering_Embedding_Geometry_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Vertical Federated Learning, Split Learning, Model Stealing, Contrastive Learning, Embedding Geometry
+**Keywords**: Vertical Federated Learning, Split Learning, Model Stealing, Contrastive Learning, Embedding Geometry  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/stealing_split_learning_bottom_models_by_recovering_embedding_geometry/](https://en.papernotes.org/CVPR2026/llm_safety/stealing_split_learning_bottom_models_by_recovering_embedding_geometry/)  
 
 ## TL;DR
 In the context of split learning for Vertical Federated Learning (VFL), the authors propose VENOM—a "geometry-aware" model stealing attack. Instead of performing point-wise fitting of embedding coordinates seen by the server, VENOM first uses contrastive learning to reconstruct a stable neighborhood geometric space on these embeddings. It then trains a surrogate model to simultaneously align coordinates, feature shapes, and respect the local structure where "near neighbors stay near and far neighbors stay far." This approach bypasses mainstream noise-injection and decoupling defenses, restoring stealing accuracy (especially under the strong Model Rake defense) to usable levels across 6 datasets.

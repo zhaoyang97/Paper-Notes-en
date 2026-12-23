@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 58b20789c436d468
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/conrep4co_contrastive_representation_learning_of_combinatorial_optimization_inst/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/conrep4co_contrastive_representation_learning_of_combinatorial_optimization_inst/) for clean math rendering, diagrams, and cross-venue search.
+
 # ConRep4CO: Contrastive Representation Learning of Combinatorial Optimization Instances across Types
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OXRnvOOiAf](https://openreview.net/forum?id=OXRnvOOiAf)  
 **Code**: https://github.com/Thinklab-SJTU/ConRep4CO  
 **Area**: Combinatorial Optimization / Representation Learning / Contrastive Learning / Graph Neural Networks  
-**Keywords**: Combinatorial Optimization, Contrastive Pre-training, SAT Reduction, Cross-type Representation, Graph Decision Problems
+**Keywords**: Combinatorial Optimization, Contrastive Pre-training, SAT Reduction, Cross-type Representation, Graph Decision Problems  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/conrep4co_contrastive_representation_learning_of_combinatorial_optimization_inst/](https://en.papernotes.org/ICLR2026/optimization/conrep4co_contrastive_representation_learning_of_combinatorial_optimization_inst/)  
 
 ## TL;DR
 ConRep4CO unifies diverse combinatorial optimization (CO) instance types by reducing them to a SAT format as an "intermediary modality." It employs augmentation-free contrastive pre-training using "original instance ↔ its SAT form" as positive pairs to learn cross-problem universal representations. When integrated into specialized neural solvers for MVC, MIS, MC, and MDS, the optimality gap is reduced by an average of 32% to 61%.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 7e1fd063b7dbdefa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/directed_semi-simplicial_learning_with_applications_to_brain_activity_decoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/directed_semi-simplicial_learning_with_applications_to_brain_activity_decoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Directed Semi-Simplicial Learning with Applications to Brain Activity Decoding
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 7e1fd063b7dbdefa
 **Code**: Open-source (Claimed in paper as open-source codebase, link to be confirmed)  
 **Area**: Graph Learning / Topological Deep Learning  
 **Keywords**: Topological Deep Learning, Semi-simplicial sets, Directed higher-order interactions, Brain activity decoding, Neurotopology, Graph Neural Networks  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/directed_semi-simplicial_learning_with_applications_to_brain_activity_decoding/](https://en.papernotes.org/ICLR2026/graph_learning/directed_semi-simplicial_learning_with_applications_to_brain_activity_decoding/)  
 
 ## TL;DR
 This paper proposes Semi-Simplicial Neural Networks (SSNs)—the first topological deep learning model to operate directly on "semi-simplicial sets". By unifying and surpassing various networks on graphs, directed graphs, and simplicial complexes through a relational algebra induced by face maps, it achieves strictly higher theoretical expressivity. It outperforms the runner-up model by up to 27% and message-passing GNNs by up to 50% on brain activity decoding tasks using biologically realistic cortical microcircuits.

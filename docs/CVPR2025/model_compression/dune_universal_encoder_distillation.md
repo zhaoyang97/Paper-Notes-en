@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 75e055492e4293d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/dune_universal_encoder_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/dune_universal_encoder_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # DUNE: Distilling a Universal Encoder from Heterogeneous 2D and 3D Teachers
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.14405](https://arxiv.org/abs/2503.14405)  
 **Code**: [https://europe.naverlabs.com/dune](https://europe.naverlabs.com/dune)  
 **Area**: Model Compression  
-**Keywords**: Multi-Teacher Distillation, Heterogeneous Teachers, Universal Encoder, 2D-3D Unification, DINOv2
+**Keywords**: Multi-Teacher Distillation, Heterogeneous Teachers, Universal Encoder, 2D-3D Unification, DINOv2  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/dune_universal_encoder_distillation/](https://en.papernotes.org/CVPR2025/model_compression/dune_universal_encoder_distillation/)  
 
 ## TL;DR
 

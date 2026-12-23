@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b3eb39e0d4ccdc4e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/trust_--_transformer-driven_u-net_for_sparse_target_recovery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/trust_--_transformer-driven_u-net_for_sparse_target_recovery/) for clean math rendering, diagrams, and cross-venue search.
+
 # TRUST -- Transformer-Driven U-Net for Sparse Target Recovery
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.01112](https://arxiv.org/abs/2506.01112)  
 **Code**: None  
 **Area**: Signal Processing / Image Reconstruction
-**Keywords**: Sparse Recovery, Transformer, U-Net, Inverse Problems, Sensing Matrix Learning
+**Keywords**: Sparse Recovery, Transformer, U-Net, Inverse Problems, Sensing Matrix Learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/trust_--_transformer-driven_u-net_for_sparse_target_recovery/](https://en.papernotes.org/NeurIPS2025/llm_safety/trust_--_transformer-driven_u-net_for_sparse_target_recovery/)  
 
 ## TL;DR
 

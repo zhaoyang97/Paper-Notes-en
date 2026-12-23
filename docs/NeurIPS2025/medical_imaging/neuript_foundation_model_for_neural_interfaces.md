@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d6cb8e565c7c7793
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/neuript_foundation_model_for_neural_interfaces/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/neuript_foundation_model_for_neural_interfaces/) for clean math rendering, diagrams, and cross-venue search.
+
 # NeurIPT: Foundation Model for Neural Interfaces
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.16548](https://arxiv.org/abs/2510.16548)  
 **Code**: [https://github.com/](https://github.com/) (available; project page provided)  
 **Area**: Medical Imaging / Brain–Computer Interfaces
-**Keywords**: EEG foundation model, self-supervised pre-training, Mixture-of-Experts, EEG signals, brain–computer interface
+**Keywords**: EEG foundation model, self-supervised pre-training, Mixture-of-Experts, EEG signals, brain–computer interface  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/neuript_foundation_model_for_neural_interfaces/](https://en.papernotes.org/NeurIPS2025/medical_imaging/neuript_foundation_model_for_neural_interfaces/)  
 
 ## TL;DR
 NeurIPT is an EEG foundation model for diverse brain–computer interface (BCI) applications. Through four key innovations—Amplitude-Aware Masking Pre-training (AAMP), Progressive Mixture-of-Experts (PMoE) architecture, 3D electrode spatial encoding, and Intra- and Inter-Lobe Pooling (IILP)—it achieves state-of-the-art performance across eight downstream BCI tasks.

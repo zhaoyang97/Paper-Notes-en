@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 9d5bee2507dd019c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/florg_federated_fine-tuning_with_low-rank_gram_matrices_and_procrustes_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/florg_federated_fine-tuning_with_low-rank_gram_matrices_and_procrustes_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # FLoRG: Federated Fine-tuning with Low-rank Gram Matrices and Procrustes Alignment
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kntrZOm2AQ](https://openreview.net/forum?id=kntrZOm2AQ)  
 **Code**: TBD  
 **Area**: Efficient Fine-tuning / Federated Learning  
-**Keywords**: Federated Fine-tuning, LoRA, Gram Matrix, Procrustes Alignment, Communication Efficiency, Convergence Analysis
+**Keywords**: Federated Fine-tuning, LoRA, Gram Matrix, Procrustes Alignment, Communication Efficiency, Convergence Analysis  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/florg_federated_fine-tuning_with_low-rank_gram_matrices_and_procrustes_alignment/](https://en.papernotes.org/ICLR2026/llm_efficiency/florg_federated_fine-tuning_with_low-rank_gram_matrices_and_procrustes_alignment/)  
 
 ## TL;DR
 FLoRG reparameterizes the two low-rank matrices of LoRA into a single low-rank matrix and aggregates only its Gram matrix. This transforms server-side aggregation from a "biased bilinear operation" into an "unbiased linear operation." It then employs Procrustes alignment to resolve the drift caused by non-unique decomposition, simultaneously eliminating aggregation errors, reducing communication overhead (up to 2041×), and tightening convergence bounds in federated fine-tuning.

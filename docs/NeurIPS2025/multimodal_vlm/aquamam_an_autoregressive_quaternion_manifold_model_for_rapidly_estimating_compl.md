@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: faa7eca1fecd0274
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/aquamam_an_autoregressive_quaternion_manifold_model_for_rapidly_estimating_compl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/aquamam_an_autoregressive_quaternion_manifold_model_for_rapidly_estimating_compl/) for clean math rendering, diagrams, and cross-venue search.
+
 # AQuaMaM: An Autoregressive, Quaternion Manifold Model for Rapidly Estimating Complex SO(3) Distributions
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2301.08838](https://arxiv.org/abs/2301.08838)  
 **Code**: [GitHub](https://github.com/airalcorn2/aquamam)  
 **Area**: 3D Rotation Estimation / Manifold Probabilistic Modeling
-**Keywords**: SO(3) distribution, quaternion, autoregressive model, mixture of uniforms, pose estimation
+**Keywords**: SO(3) distribution, quaternion, autoregressive model, mixture of uniforms, pose estimation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/aquamam_an_autoregressive_quaternion_manifold_model_for_rapidly_estimating_compl/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/aquamam_an_autoregressive_quaternion_manifold_model_for_rapidly_estimating_compl/)  
 
 ## TL;DR
 

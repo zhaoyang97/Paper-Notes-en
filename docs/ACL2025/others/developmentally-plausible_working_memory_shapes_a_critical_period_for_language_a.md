@@ -13,7 +13,12 @@ date: 2026-05-08
 content_hash: ab4e0e00a5cb3dba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/developmentally-plausible_working_memory_shapes_a_critical_period_for_language_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/developmentally-plausible_working_memory_shapes_a_critical_period_for_language_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Developmentally-plausible Working Memory Shapes a Critical Period for Language Acquisition
+
+**Web**: [https://en.papernotes.org/ACL2025/others/developmentally-plausible_working_memory_shapes_a_critical_period_for_language_a/](https://en.papernotes.org/ACL2025/others/developmentally-plausible_working_memory_shapes_a_critical_period_for_language_a/)  
 
 | Conference | Area | arXiv | Code |
 |------|------|-------|------|

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 914d18d6f55cfe88
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/audio_speech/atri_mitigating_multilingual_audio_text_retrieval_inconsistencies_by_reducing_da/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/audio_speech/atri_mitigating_multilingual_audio_text_retrieval_inconsistencies_by_reducing_da/) for clean math rendering, diagrams, and cross-venue search.
+
 # ATRI: Mitigating Multilingual Audio Text Retrieval Inconsistencies by Reducing Data Distribution Errors
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.14627](https://arxiv.org/abs/2502.14627)  
 **Code**: [github.com/ATRI-ACL/ATRI-ACL](https://github.com/ATRI-ACL/ATRI-ACL)  
 **Area**: Audio/Speech  
-**Keywords**: Multilingual audio-text retrieval, cross-lingual consistency, contrastive learning, modality alignment, data distribution error
+**Keywords**: Multilingual audio-text retrieval, cross-lingual consistency, contrastive learning, modality alignment, data distribution error  
+**Web**: [https://en.papernotes.org/ACL2025/audio_speech/atri_mitigating_multilingual_audio_text_retrieval_inconsistencies_by_reducing_da/](https://en.papernotes.org/ACL2025/audio_speech/atri_mitigating_multilingual_audio_text_retrieval_inconsistencies_by_reducing_da/)  
 
 ## TL;DR
 

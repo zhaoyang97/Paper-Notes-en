@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 569e0d6d8196c134
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/droid-slam_in_the_wild/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/droid-slam_in_the_wild/) for clean math rendering, diagrams, and cross-venue search.
+
 # DROID-W: DROID-SLAM in the Wild
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.19076](https://arxiv.org/abs/2603.19076)  
 **Code**: [MoyangLi00/DROID-W](https://github.com/MoyangLi00/DROID-W.git)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: SLAM, dynamic scenes, uncertainty estimation, bundle adjustment, DINOv2
+**Keywords**: SLAM, dynamic scenes, uncertainty estimation, bundle adjustment, DINOv2  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/droid-slam_in_the_wild/](https://en.papernotes.org/CVPR2026/localization_slam/droid-slam_in_the_wild/)  
 
 ## TL;DR
 

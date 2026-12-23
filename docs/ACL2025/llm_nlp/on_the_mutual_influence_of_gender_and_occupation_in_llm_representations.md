@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a6d5bfdbda59d715
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/on_the_mutual_influence_of_gender_and_occupation_in_llm_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/on_the_mutual_influence_of_gender_and_occupation_in_llm_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Mutual Influence of Gender and Occupation in LLM Representations
 
 **Conference**: ACL2025  
 **arXiv**: [2503.06792](https://arxiv.org/abs/2503.06792)  
 **Code**: No public code  
 **Area**: LLM/NLP  
-**Keywords**: gender bias, occupation stereotype, LLM embeddings, gender direction, first name representation
+**Keywords**: gender bias, occupation stereotype, LLM embeddings, gender direction, first name representation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/on_the_mutual_influence_of_gender_and_occupation_in_llm_representations/](https://en.papernotes.org/ACL2025/llm_nlp/on_the_mutual_influence_of_gender_and_occupation_in_llm_representations/)  
 
 ## TL;DR
 By approximating the gender direction in the LLM embedding space, this study systematically investigates the bidirectional influence between the gender representation of first names and occupational contexts: occupational contexts shift the gender representation of names, while the gender representation of names in turn affects the biased behaviors of LLMs in occupation prediction tasks, though the correlation between the two is only moderate.

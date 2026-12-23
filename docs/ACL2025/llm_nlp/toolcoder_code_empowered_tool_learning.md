@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 89cc71e242bff4a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/toolcoder_code_empowered_tool_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/toolcoder_code_empowered_tool_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # ToolCoder: A Systematic Code-Empowered Tool Learning Framework for Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.11404](https://arxiv.org/abs/2502.11404)  
 **Code**: Yes (mentioned in the paper, see the original text for the specific link)  
 **Area**: LLM/NLP  
-**Keywords**: Tool learning, Code generation, Software engineering, Function calling, Error reflection
+**Keywords**: Tool learning, Code generation, Software engineering, Function calling, Error reflection  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/toolcoder_code_empowered_tool_learning/](https://en.papernotes.org/ACL2025/llm_nlp/toolcoder_code_empowered_tool_learning/)  
 
 ## TL;DR
 This paper proposes the ToolCoder framework, which reformulates tool learning as a code generation task. By drawing on software engineering principles (requirements analysis → modular design → implementation & execution → error debugging → code reuse), it enables LLMs to perform multi-step tool calls by generating and executing Python code, comprehensively outperforming baselines such as ReAct and CodeAct on RestBench and API-Bank.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 70a748937b3010ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/infotok_adaptive_discrete_video_tokenizer_via_information-theoretic_compression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/infotok_adaptive_discrete_video_tokenizer_via_information-theoretic_compression/) for clean math rendering, diagrams, and cross-venue search.
+
 # InfoTok: Adaptive Discrete Video Tokenizer via Information-Theoretic Compression
 
 **Conference**: ICLR 2026 (Oral)  
@@ -23,6 +26,7 @@ content_hash: 70a748937b3010ab
 **Code**: [https://research.nvidia.com/labs/dir/infotok/](https://research.nvidia.com/labs/dir/infotok/)  
 **Area**: Video discrete tokenizer / adaptive compression  
 **Keywords**: video tokenizer, adaptive compression, information theory, ELBO, discrete tokenization, source coding theorem  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/infotok_adaptive_discrete_video_tokenizer_via_information-theoretic_compression/](https://en.papernotes.org/ICLR2026/model_compression/infotok_adaptive_discrete_video_tokenizer_via_information-theoretic_compression/)  
 
 ## TL;DR
 InfoTok introduces Shannon’s source coding theorem into discrete video tokenization, utilizing ELBO to estimate the information volume of each video for adaptive token allocation. It proves that fixed or data-independent tokenizers are biased and suboptimal in representation length. InfoTok reduces token usage by approximately 20%~50% while maintaining the same reconstruction quality, achieving a 2.3× higher compression rate than heuristic adaptive methods (ElasticTok) with 11× less inference overhead.

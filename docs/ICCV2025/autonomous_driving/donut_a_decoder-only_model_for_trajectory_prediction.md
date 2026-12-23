@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: d1bb0332148231b4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/donut_a_decoder-only_model_for_trajectory_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/donut_a_decoder-only_model_for_trajectory_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # DONUT: A Decoder-Only Model for Trajectory Prediction
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.06854](https://arxiv.org/abs/2506.06854)  
 **Code**: [https://vision.rwth-aachen.de/donut](https://vision.rwth-aachen.de/donut)  
 **Area**: Autonomous Driving
-**Keywords**: trajectory prediction, decoder-only, autoregressive model, motion prediction, autonomous driving
+**Keywords**: trajectory prediction, decoder-only, autoregressive model, motion prediction, autonomous driving  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/donut_a_decoder-only_model_for_trajectory_prediction/](https://en.papernotes.org/ICCV2025/autonomous_driving/donut_a_decoder-only_model_for_trajectory_prediction/)  
 
 ## TL;DR
 DONUT draws inspiration from the decoder-only architecture of LLMs and proposes a unified autoregressive model for processing both historical and future trajectories, coupled with an *overprediction* strategy to improve anticipation of the distant future. It achieves state-of-the-art performance on the Argoverse 2 benchmark.

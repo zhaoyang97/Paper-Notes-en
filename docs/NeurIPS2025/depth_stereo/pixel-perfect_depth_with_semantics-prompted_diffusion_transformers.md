@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 47d648bf9491a0af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/depth_stereo/pixel-perfect_depth_with_semantics-prompted_diffusion_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/depth_stereo/pixel-perfect_depth_with_semantics-prompted_diffusion_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pixel-Perfect Depth with Semantics-Prompted Diffusion Transformers
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.07316](https://arxiv.org/abs/2510.07316)  
 **Code**: [Project Page](https://pixel-perfect-depth.github.io)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Monocular Depth Estimation, Pixel-Space Diffusion, DiT, Semantics Prompting, Flying Pixel Removal
+**Keywords**: Monocular Depth Estimation, Pixel-Space Diffusion, DiT, Semantics Prompting, Flying Pixel Removal  
+**Web**: [https://en.papernotes.org/NeurIPS2025/depth_stereo/pixel-perfect_depth_with_semantics-prompted_diffusion_transformers/](https://en.papernotes.org/NeurIPS2025/depth_stereo/pixel-perfect_depth_with_semantics-prompted_diffusion_transformers/)  
 
 ## TL;DR
 

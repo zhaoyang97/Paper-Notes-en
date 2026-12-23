@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 644489793718b728
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/freevis_training-free_video_stylization_with_inconsistent_references/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/freevis_training-free_video_stylization_with_inconsistent_references/) for clean math rendering, diagrams, and cross-venue search.
+
 # FreeViS: Training-free Video Stylization with Inconsistent References
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 644489793718b728
 **Project Page**: [https://xujiacong.github.io/FreeViS/](https://xujiacong.github.io/FreeViS/)  
 **Area**: Video Generation / Video Stylization  
 **Keywords**: Video Stylization, Training-free, Diffusion Inversion, I2V Models, Multi-reference Frames, Optical Flow Guidance  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/freevis_training-free_video_stylization_with_inconsistent_references/](https://en.papernotes.org/ICLR2026/video_generation/freevis_training-free_video_stylization_with_inconsistent_references/)  
 
 ## TL;DR
 FreeViS incorporates multiple "mutually inconsistent" stylized reference frames into a pre-trained I2V diffusion model. Using a trio of isolated attention, high-frequency compensation, and optical flow guidance, it solves propagation errors found in single-reference methods under completely training-free conditions, producing video stylization with rich stylistic details and strong temporal consistency.

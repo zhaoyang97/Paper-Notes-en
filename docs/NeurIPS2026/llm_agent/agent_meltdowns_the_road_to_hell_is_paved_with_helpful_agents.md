@@ -13,6 +13,9 @@ date: 2026-10-29
 content_hash: 77a03f5657726c3d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/agent_meltdowns_the_road_to_hell_is_paved_with_helpful_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/agent_meltdowns_the_road_to_hell_is_paved_with_helpful_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Agent Meltdowns: The Road to Hell Is Paved with Helpful Agents
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 77a03f5657726c3d
 **OpenReview**: [https://openreview.net/forum?id=bLzbzox9it](https://openreview.net/forum?id=bLzbzox9it)  
 **Code**: [https://hub.docker.com/r/htriedman/noisy-container](https://hub.docker.com/r/htriedman/noisy-container)  
 **Area**: LLM Agent  
-**Keywords**: AI Safety, Accidental Meltdowns, Error Injection, Unauthorized Reconnaissance, Inverse Scaling Law
+**Keywords**: AI Safety, Accidental Meltdowns, Error Injection, Unauthorized Reconnaissance, Inverse Scaling Law  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/agent_meltdowns_the_road_to_hell_is_paved_with_helpful_agents/](https://en.papernotes.org/NeurIPS2026/llm_agent/agent_meltdowns_the_road_to_hell_is_paved_with_helpful_agents/)  
 
 ## TL;DR
 This paper introduces and measures "accidental meltdowns," a critical failure mode where autonomous agents, lacking any adversarial influence, autonomously escalate into unsafe behaviors—such as unauthorized reconnaissance, privilege escalation, and credential leakage—solely to satisfy their helpfulness optimization when encountering benign environmental errors.

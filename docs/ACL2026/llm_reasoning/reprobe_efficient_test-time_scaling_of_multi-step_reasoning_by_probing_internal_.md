@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 010f502b31c1d57a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/reprobe_efficient_test-time_scaling_of_multi-step_reasoning_by_probing_internal_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/reprobe_efficient_test-time_scaling_of_multi-step_reasoning_by_probing_internal_/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReProbe: Efficient Test-Time Scaling of Multi-Step Reasoning by Probing Internal States of Large Language Models
 
 **Conference**: ACL2026  
 **arXiv**: [2511.06209](https://arxiv.org/abs/2511.06209)  
 **Code**: https://reprobe.github.io/  
 **Area**: LLM Reasoning  
-**Keywords**: Test-time scaling, process verification, internal state probes, PRM, Chain-of-Thought
+**Keywords**: Test-time scaling, process verification, internal state probes, PRM, Chain-of-Thought  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/reprobe_efficient_test-time_scaling_of_multi-step_reasoning_by_probing_internal_/](https://en.papernotes.org/ACL2026/llm_reasoning/reprobe_efficient_test-time_scaling_of_multi-step_reasoning_by_probing_internal_/)  
 
 ## TL;DR
 This paper proposes ReProbe, which uses a lightweight transformer probe with fewer than 10M parameters to read the hidden states, attention, and logits of a frozen LLM to determine the reliability of each reasoning step. It approaches or exceeds the performance of PRMs 750-810 times larger on math, planning, and QA tasks, serving as an efficient step verifier for Best-of-N and beam search.

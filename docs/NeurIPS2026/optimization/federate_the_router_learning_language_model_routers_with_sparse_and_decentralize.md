@@ -15,13 +15,17 @@ date: 2026-10-30
 content_hash: 085828b9c3e596c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/optimization/federate_the_router_learning_language_model_routers_with_sparse_and_decentralize/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/optimization/federate_the_router_learning_language_model_routers_with_sparse_and_decentralize/) for clean math rendering, diagrams, and cross-venue search.
+
 # Federate the Router: Learning Language Model Routers with Sparse and Decentralized Evaluations
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2601.22318](https://arxiv.org/abs/2601.22318)  
 **OpenReview**: [https://openreview.net/forum?id=MABQINnqfs](https://openreview.net/forum?id=MABQINnqfs)  
 **Area**: Optimization  
-**Keywords**: large language model routing, federated learning, sparse evaluations, parametric router, nonparametric router
+**Keywords**: large language model routing, federated learning, sparse evaluations, parametric router, nonparametric router  
+**Web**: [https://en.papernotes.org/NeurIPS2026/optimization/federate_the_router_learning_language_model_routers_with_sparse_and_decentralize/](https://en.papernotes.org/NeurIPS2026/optimization/federate_the_router_learning_language_model_routers_with_sparse_and_decentralize/)  
 
 ## TL;DR
 This paper introduces the first federated learning framework for LLM query routing, enabling decentralized clients to collaboratively train parametric MLP routers and nonparametric K-Means routers using strictly local, sparse, and biased offline query-model evaluation logs, significantly advancing the accuracy-cost Pareto frontier while preserving prompt privacy.

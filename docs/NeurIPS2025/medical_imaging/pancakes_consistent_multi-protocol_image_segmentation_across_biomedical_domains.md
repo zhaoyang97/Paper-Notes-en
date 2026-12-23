@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0018f7e9a6653997
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/pancakes_consistent_multi-protocol_image_segmentation_across_biomedical_domains/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/pancakes_consistent_multi-protocol_image_segmentation_across_biomedical_domains/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pancakes: Consistent Multi-Protocol Image Segmentation Across Biomedical Domains
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.13534](https://arxiv.org/abs/2512.13534)  
 **Code**: Unavailable  
 **Area**: Medical Imaging / Image Segmentation
-**Keywords**: Multi-protocol segmentation, semantic consistency, foundation models, biomedical imaging, unsupervised segmentation
+**Keywords**: Multi-protocol segmentation, semantic consistency, foundation models, biomedical imaging, unsupervised segmentation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/pancakes_consistent_multi-protocol_image_segmentation_across_biomedical_domains/](https://en.papernotes.org/NeurIPS2025/medical_imaging/pancakes_consistent_multi-protocol_image_segmentation_across_biomedical_domains/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f1c71a9beb03383c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/praxisvlm_visiongrounded_decision_making_via_textdriven_rein/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/praxisvlm_visiongrounded_decision_making_via_textdriven_rein/) for clean math rendering, diagrams, and cross-venue search.
+
 # Praxis-VLM: Vision-Grounded Decision Making via Text-Driven Reinforcement Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.16965](https://arxiv.org/abs/2503.16965)  
 **Code**: [https://github.com/Derekkk/Praxis-VLM](https://github.com/Derekkk/Praxis-VLM)  
 **Area**: Multimodal VLM / Agent Decision-Making / Reinforcement Learning
-**Keywords**: VLM decision-making, text-driven RL, GRPO, cross-modal transfer, embodied reasoning
+**Keywords**: VLM decision-making, text-driven RL, GRPO, cross-modal transfer, embodied reasoning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/praxisvlm_visiongrounded_decision_making_via_textdriven_rein/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/praxisvlm_visiongrounded_decision_making_via_textdriven_rein/)  
 
 ## TL;DR
 

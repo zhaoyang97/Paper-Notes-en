@@ -13,6 +13,9 @@ tags:
   - "feature delta"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_nlp/which_way_did_it_move_diagnosing_and_overcoming_directional_motion_blindness_in_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_nlp/which_way_did_it_move_diagnosing_and_overcoming_directional_motion_blindness_in_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Which Way Did It Move? Diagnosing and Overcoming Directional Motion Blindness in Video-LLMs
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **Paper**: [https://arxiv.org/abs/2605.22823](https://arxiv.org/abs/2605.22823)  
 **Code**: [https://github.com/KHU-VLL/DeltaDirect](https://github.com/KHU-VLL/DeltaDirect)  
 **Area**: Video Understanding  
-**Keywords**: Video-LLM, directional motion blindness, concept vector analysis, projector supervision, feature delta
+**Keywords**: Video-LLM, directional motion blindness, concept vector analysis, projector supervision, feature delta  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_nlp/which_way_did_it_move_diagnosing_and_overcoming_directional_motion_blindness_in_/](https://en.papernotes.org/NeurIPS2026/llm_nlp/which_way_did_it_move_diagnosing_and_overcoming_directional_motion_blindness_in_/)  
 
 ## TL;DR
 The paper reveals that current Video-LLMs suffer from "directional motion blindness" on elementary image-plane motion directions, diagnoses this as a "direction binding gap" where the internal linear signal fails to bind to verbal answer options, and introduces DeltaDirect, a training-only objective that predicts normalized 2-D motion vectors from adjacent-frame projector feature deltas with zero inference overhead.

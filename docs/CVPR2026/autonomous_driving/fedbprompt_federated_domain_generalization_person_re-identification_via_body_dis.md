@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 0312c8af56f3a1c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/fedbprompt_federated_domain_generalization_person_re-identification_via_body_dis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/fedbprompt_federated_domain_generalization_person_re-identification_via_body_dis/) for clean math rendering, diagrams, and cross-venue search.
+
 # FedBPrompt: Federated Domain Generalization Person Re-Identification via Body Distribution Aware Visual Prompts
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.12912](https://arxiv.org/abs/2603.12912)  
 **Code**: [leavlong/FedBPrompt](https://github.com/leavlong/FedBPrompt)  
 **Area**: Autonomous Driving  
-**Keywords**: FedDG-ReID, Visual Prompts, Body Part Alignment, Parameter-Efficient Fine-Tuning, ViT, Federated Aggregation
+**Keywords**: FedDG-ReID, Visual Prompts, Body Part Alignment, Parameter-Efficient Fine-Tuning, ViT, Federated Aggregation  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/fedbprompt_federated_domain_generalization_person_re-identification_via_body_dis/](https://en.papernotes.org/CVPR2026/autonomous_driving/fedbprompt_federated_domain_generalization_person_re-identification_via_body_dis/)  
 
 ## TL;DR
 

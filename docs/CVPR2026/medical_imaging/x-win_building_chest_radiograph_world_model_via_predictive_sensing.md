@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9ddecfa3554c69b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/x-win_building_chest_radiograph_world_model_via_predictive_sensing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/x-win_building_chest_radiograph_world_model_via_predictive_sensing/) for clean math rendering, diagrams, and cross-venue search.
+
 # X-WIN: Building Chest Radiograph World Model via Predictive Sensing
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 9ddecfa3554c69b9
 **Code**: None  
 **Area**: Medical Imaging  
 **Keywords**: World Model, Chest Radiograph Representation Learning, CT Knowledge Distillation, Contrastive Learning, Domain Adaptation  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/x-win_building_chest_radiograph_world_model_via_predictive_sensing/](https://en.papernotes.org/CVPR2026/medical_imaging/x-win_building_chest_radiograph_world_model_via_predictive_sensing/)  
 
 ## TL;DR
 

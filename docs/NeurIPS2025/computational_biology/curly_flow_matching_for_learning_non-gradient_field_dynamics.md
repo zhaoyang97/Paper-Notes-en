@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 02a51030323f87ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/curly_flow_matching_for_learning_non-gradient_field_dynamics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/curly_flow_matching_for_learning_non-gradient_field_dynamics/) for clean math rendering, diagrams, and cross-venue search.
+
 # Curly Flow Matching for Learning Non-gradient Field Dynamics
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2510.26645](https://arxiv.org/abs/2510.26645)  
 **Code**: [GitHub](https://github.com/kpetrovicc/curly-flow-matching)  
 **Area**: Computational Biology  
-**Keywords**: Flow Matching, Schrödinger Bridge, Non-gradient Field Dynamics, Trajectory Inference, Optimal Transport
+**Keywords**: Flow Matching, Schrödinger Bridge, Non-gradient Field Dynamics, Trajectory Inference, Optimal Transport  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/curly_flow_matching_for_learning_non-gradient_field_dynamics/](https://en.papernotes.org/NeurIPS2025/computational_biology/curly_flow_matching_for_learning_non-gradient_field_dynamics/)  
 
 ## TL;DR
 

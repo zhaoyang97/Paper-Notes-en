@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6e59f1cac2c35335
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/energyaction_unimanual_to_bimanual_composition_with_energy-based_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/energyaction_unimanual_to_bimanual_composition_with_energy-based_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # EnergyAction: Unimanual to Bimanual Composition with Energy-Based Models
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 6e59f1cac2c35335
 **Code**: https://github.com/codeshop715/EnergyAction  
 **Area**: Robotics / Embodied AI  
 **Keywords**: Bimanual Manipulation, Energy-Based Models (EBM), Compositional Transfer, Flow Matching, Adaptive Denoising  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/energyaction_unimanual_to_bimanual_composition_with_energy-based_models/](https://en.papernotes.org/CVPR2026/robotics/energyaction_unimanual_to_bimanual_composition_with_energy-based_models/)  
 
 ## TL;DR
 Two pre-trained unimanual policies are treated as energy functions and "composed" into a bimanual policy via energy summation. Spatiotemporal coordination is ensured through energy constraints, and an energy-aware adaptive denoising scheme determines the number of steps. This achieves coordinated bimanual manipulation with minimal dual-arm demonstration data (77.3% success rate on RLBench2 with only 20 demonstrations, outperforming the runner-up by 32.5%).

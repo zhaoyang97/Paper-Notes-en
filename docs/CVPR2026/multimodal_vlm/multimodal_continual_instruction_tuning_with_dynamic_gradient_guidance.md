@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6e269da8d7120117
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/multimodal_continual_instruction_tuning_with_dynamic_gradient_guidance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/multimodal_continual_instruction_tuning_with_dynamic_gradient_guidance/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multimodal Continual Instruction Tuning with Dynamic Gradient Guidance
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Multimodal_Continual_Instruction_Tuning_with_Dynamic_Gradient_Guidance_CVPR_2026_paper.html)  
 **Code**: https://github.com/lisongze/DGG  
 **Area**: Multimodal VLM / Continual Learning  
-**Keywords**: Multimodal Continual Instruction Tuning, Catastrophic Forgetting, Gradient Approximation, Replay, Bernoulli Sampling
+**Keywords**: Multimodal Continual Instruction Tuning, Catastrophic Forgetting, Gradient Approximation, Replay, Bernoulli Sampling  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/multimodal_continual_instruction_tuning_with_dynamic_gradient_guidance/](https://en.papernotes.org/CVPR2026/multimodal_vlm/multimodal_continual_instruction_tuning_with_dynamic_gradient_guidance/)  
 
 ## TL;DR
 This work redefines catastrophic forgetting in Multimodal Continual Instruction Tuning (MCIT) as the "absence of gradients from old tasks during new task training." DGG approximates the old task gradients using a "direction vector from current parameters to the optimal parameters of previous tasks," adds this to the real gradients from a limited replay buffer, and dynamically regulates the update frequency using Bernoulli sampling. Without **expanding the model**, DGG achieves SOTA on VQAv2 and UCIT.

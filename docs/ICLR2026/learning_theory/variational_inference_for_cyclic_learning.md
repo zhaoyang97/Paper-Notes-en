@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 80eee1605ddf87a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/variational_inference_for_cyclic_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/variational_inference_for_cyclic_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Variational Inference for Cyclic Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=c1jWNZ1Zqg](https://openreview.net/forum?id=c1jWNZ1Zqg)  
 **Code**: Yes (CycleGN and CycleTrack source code is public, though specific links are not provided in the paper)  
 **Area**: Learning Theory / Weakly Supervised Learning / Variational Inference  
-**Keywords**: Cyclic Consistency, Variational Inference, ELBO, EM Algorithm, Unsupervised Tracking
+**Keywords**: Cyclic Consistency, Variational Inference, ELBO, EM Algorithm, Unsupervised Tracking  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/variational_inference_for_cyclic_learning/](https://en.papernotes.org/ICLR2026/learning_theory/variational_inference_for_cyclic_learning/)  
 
 ## TL;DR
 This paper treats intermediate data points in cyclic learning as latent variables and formulates cross-domain mappings as conditional probabilities. By doing so, it derives the "cycle-consistency" objective as an Evidence Lower Bound (ELBO) using variational inference. Based on this, two general training strategies are proposed: single-step joint optimization and EM-based alternating optimization. This framework not only provides a theoretical explanation for CycleGAN (introducing CycleGN as a GAN-free alternative) but also achieves SOTA performance in unsupervised tracking with CycleTrack / CycleTrack-EM.

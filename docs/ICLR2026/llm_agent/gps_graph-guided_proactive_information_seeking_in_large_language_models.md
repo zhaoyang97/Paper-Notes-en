@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 129497a74a64ec67
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/gps_graph-guided_proactive_information_seeking_in_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/gps_graph-guided_proactive_information_seeking_in_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # GPS: Graph-guided Proactive Information Seeking in Large Language Models
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 129497a74a64ec67
 **Code**: [https://github.com/lrq111/GPS](https://github.com/lrq111/GPS)  
 **Area**: LLM Agent / Proactive Clarification / RAG  
 **Keywords**: Proactive Information Seeking, Clarification Questions, Conditional Reasoning DAG, RAG, Reinforcement Learning, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/gps_graph-guided_proactive_information_seeking_in_large_language_models/](https://en.papernotes.org/ICLR2026/llm_agent/gps_graph-guided_proactive_information_seeking_in_large_language_models/)  
 
 ## TL;DR
 GPS explicitly models the implicit "if-then rules" in retrieved documents as a logically complete Directed Acyclic Graph (DAG), utilizes dynamic traversal and pruning for on-demand questioning, and optimizes a Reasoner LLM via Group Relative Policy Optimization (GRPO) with hybrid rewards to generate high-quality DAGs, enabling LLMs to ask accurate questions efficiently when faced with underspecified user queries.

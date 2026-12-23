@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 3373756781c29428
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/dual-kernel_adapter_expanding_spatial_horizons_for_data-constrained_medical_imag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/dual-kernel_adapter_expanding_spatial_horizons_for_data-constrained_medical_imag/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dual-Kernel Adapter: Expanding Spatial Horizons for Data-Constrained Medical Image Analysis
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Z6KGt1veeP](https://openreview.net/forum?id=Z6KGt1veeP)  
 **Code**: https://github.com/misswayguy/DKA  
 **Area**: Medical Imaging / Parameter-Efficient Fine-Tuning  
-**Keywords**: Adapter, Effective Receptive Field, Large Kernel Convolution, Low-data, Medical Imaging
+**Keywords**: Adapter, Effective Receptive Field, Large Kernel Convolution, Low-data, Medical Imaging  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/dual-kernel_adapter_expanding_spatial_horizons_for_data-constrained_medical_imag/](https://en.papernotes.org/ICLR2026/medical_imaging/dual-kernel_adapter_expanding_spatial_horizons_for_data-constrained_medical_imag/)  
 
 ## TL;DR
 The authors first systematically demonstrate that in data-scarce medical imaging scenarios, standard Adapters are not only ineffective but can even perform worse than pure linear probing. The root cause is identified as the sharp contraction of the Effective Receptive Field (ERF) of the Adapter when training data is limited. Based on this, the Dual-Kernel Adapter (DKA) is proposed, which utilizes a parallel fusion of a large-kernel ($51 \times 51$) depthwise convolution to expand the ERF and a small-kernel ($5 \times 5$) depthwise convolution to preserve local details. DKA achieves new SOTA results across classification and segmentation tasks using both natural-image and medical-image pre-trained backbones.

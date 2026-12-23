@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3baa000cf84823e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/motionenhancer_leveraging_video_diffusion_for_motion-enhanced_vision-language_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/motionenhancer_leveraging_video_diffusion_for_motion-enhanced_vision-language_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # MotionEnhancer: Leveraging Video Diffusion for Motion-Enhanced Vision-Language Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2606.06853](https://arxiv.org/abs/2606.06853)  
 **Code**: https://motion-enhancer.github.io/ (Project Page)  
 **Area**: Video Understanding / Multimodal VLM / Diffusion Models  
-**Keywords**: Video Motion Understanding, Video Diffusion Models, Attention Alignment, Knowledge Distillation, Parameter-free Modules
+**Keywords**: Video Motion Understanding, Video Diffusion Models, Attention Alignment, Knowledge Distillation, Parameter-free Modules  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/motionenhancer_leveraging_video_diffusion_for_motion-enhanced_vision-language_mo/](https://en.papernotes.org/CVPR2026/video_understanding/motionenhancer_leveraging_video_diffusion_for_motion-enhanced_vision-language_mo/)  
 
 ## TL;DR
 The authors distill the "motion priors" naturally encoded in Video Diffusion Models (VDMs) to serve as auxiliary supervision for aligning VLM text-visual attention. This significantly enhances the VLM's fine-grained motion understanding without adding trainable parameters or modifying the architecture.

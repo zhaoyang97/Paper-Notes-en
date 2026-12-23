@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e922e222ef733c6b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/solving_a_nonlinear_blind_inverse_problem_for_tagged_mri_with_physics_and_deep_g/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/solving_a_nonlinear_blind_inverse_problem_for_tagged_mri_with_physics_and_deep_g/) for clean math rendering, diagrams, and cross-venue search.
+
 # Solving a Nonlinear Blind Inverse Problem for Tagged MRI with Physics and Deep Generative Priors
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.00882](https://arxiv.org/abs/2603.00882)  
 **Code**: None  
 **Area**: Medical Imaging  
-**Keywords**: Tagged MRI, Inverse Problem, Diffusion Prior, Motion Estimation, Image Super-resolution
+**Keywords**: Tagged MRI, Inverse Problem, Diffusion Prior, Motion Estimation, Image Super-resolution  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/solving_a_nonlinear_blind_inverse_problem_for_tagged_mri_with_physics_and_deep_g/](https://en.papernotes.org/CVPR2026/medical_imaging/solving_a_nonlinear_blind_inverse_problem_for_tagged_mri_with_physics_and_deep_g/)  
 
 ## TL;DR
 

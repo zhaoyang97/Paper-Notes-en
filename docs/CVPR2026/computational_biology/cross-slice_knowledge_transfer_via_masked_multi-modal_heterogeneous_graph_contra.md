@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b01bf2f0e766048c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/computational_biology/cross-slice_knowledge_transfer_via_masked_multi-modal_heterogeneous_graph_contra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/computational_biology/cross-slice_knowledge_transfer_via_masked_multi-modal_heterogeneous_graph_contra/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-Slice Knowledge Transfer via Masked Multi-Modal Heterogeneous Graph Contrastive Learning for Spatial Gene Expression Inference
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.22821](https://arxiv.org/abs/2603.22821)  
 **Code**: [https://github.com/wenwenmin/SpaHGC](https://github.com/wenwenmin/SpaHGC)  
 **Area**: Medical Image Analysis / Spatial Transcriptomics  
-**Keywords**: Spatial Transcriptomics, Heterogeneous Graph Learning, Cross-Slice Knowledge Transfer, Contrastive Learning, Gene Expression Prediction
+**Keywords**: Spatial Transcriptomics, Heterogeneous Graph Learning, Cross-Slice Knowledge Transfer, Contrastive Learning, Gene Expression Prediction  
+**Web**: [https://en.papernotes.org/CVPR2026/computational_biology/cross-slice_knowledge_transfer_via_masked_multi-modal_heterogeneous_graph_contra/](https://en.papernotes.org/CVPR2026/computational_biology/cross-slice_knowledge_transfer_via_masked_multi-modal_heterogeneous_graph_contra/)  
 
 ## TL;DR
 SpaHGC is proposed, a multi-modal heterogeneous graph-based framework that integrates intra-target slice, cross-slice, and intra-reference slice subgraphs. Combined with masked graph contrastive learning and a cross-node dual attention mechanism, it predicts spatial gene expression from H&E pathology images, achieving a PCC improvement of 7.3%-27.1% across seven datasets.

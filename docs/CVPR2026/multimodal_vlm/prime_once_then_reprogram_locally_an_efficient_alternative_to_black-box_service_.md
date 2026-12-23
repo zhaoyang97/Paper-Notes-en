@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6939b1c0f7276ad7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/prime_once_then_reprogram_locally_an_efficient_alternative_to_black-box_service_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/prime_once_then_reprogram_locally_an_efficient_alternative_to_black-box_service_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prime Once, then Reprogram Locally: An Efficient Alternative to Black-Box Service Model Adaptation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.01474](https://arxiv.org/abs/2604.01474)  
 **Code**: [https://github.com/yunbeizhang/AReS](https://github.com/yunbeizhang/AReS)  
 **Area**: Multimodal VLM  
-**Keywords**: Model-as-a-Service, Black-box Adaptation, Visual Reprogramming, Zero-order Optimization, API Efficiency
+**Keywords**: Model-as-a-Service, Black-box Adaptation, Visual Reprogramming, Zero-order Optimization, API Efficiency  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/prime_once_then_reprogram_locally_an_efficient_alternative_to_black-box_service_/](https://en.papernotes.org/CVPR2026/multimodal_vlm/prime_once_then_reprogram_locally_an_efficient_alternative_to_black-box_service_/)  
 
 ## TL;DR
 

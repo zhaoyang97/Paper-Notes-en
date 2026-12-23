@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2eb412bbe5a52734
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/dynamic_label_noise_suppression_with_optimal_teacher_pool_for_facial_expression_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/dynamic_label_noise_suppression_with_optimal_teacher_pool_for_facial_expression_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic Label Noise Suppression with Optimal Teacher Pool for Facial Expression Recognition
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Dynamic_Label_Noise_Suppression_with_Optimal_Teacher_Pool_for_Facial_CVPR_2026_paper.html)  
 **Code**: None (Not provided by the paper)  
 **Area**: Human Understanding / Facial Expression Recognition  
-**Keywords**: Facial Expression Recognition, Learning with Noisy Labels, Teacher-Student Network, Label Smoothing, Confidence Weighting
+**Keywords**: Facial Expression Recognition, Learning with Noisy Labels, Teacher-Student Network, Label Smoothing, Confidence Weighting  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/dynamic_label_noise_suppression_with_optimal_teacher_pool_for_facial_expression_/](https://en.papernotes.org/CVPR2026/human_understanding/dynamic_label_noise_suppression_with_optimal_teacher_pool_for_facial_expression_/)  
 
 ## TL;DR
 To address the prevalent label noise in Facial Expression Recognition (FER) datasets, this paper proposes the OTP-NS framework. It replaces a single EMA teacher with an "Optimal Teacher Pool" to break parameter coupling and noise accumulation between the teacher and student. Additionally, two sample-level denoising components, Similarity-Aware Label Smoothing (SALS) and Centroid Confidence Weighting (CWL), are integrated. The method outperforms existing SOTA across various noise ratios on multiple benchmarks with zero additional inference overhead.

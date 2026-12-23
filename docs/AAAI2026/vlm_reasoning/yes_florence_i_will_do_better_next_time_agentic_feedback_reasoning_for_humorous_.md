@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6cf4e5613cb5940b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/vlm_reasoning/yes_florence_i_will_do_better_next_time_agentic_feedback_reasoning_for_humorous_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/vlm_reasoning/yes_florence_i_will_do_better_next_time_agentic_feedback_reasoning_for_humorous_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Yes FLoReNce, I Will Do Better Next Time! Agentic Feedback Reasoning for Humorous Meme Detection
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2601.07232](https://arxiv.org/abs/2601.07232)  
 **Code**: None  
 **Area**: Multimodal VLM
-**Keywords**: humorous meme detection, feedback-loop reasoning, non-parametric knowledge base, PID controller, vision-language model
+**Keywords**: humorous meme detection, feedback-loop reasoning, non-parametric knowledge base, PID controller, vision-language model  
+**Web**: [https://en.papernotes.org/AAAI2026/vlm_reasoning/yes_florence_i_will_do_better_next_time_agentic_feedback_reasoning_for_humorous_/](https://en.papernotes.org/AAAI2026/vlm_reasoning/yes_florence_i_will_do_better_next_time_agentic_feedback_reasoning_for_humorous_/)  
 
 ## TL;DR
 

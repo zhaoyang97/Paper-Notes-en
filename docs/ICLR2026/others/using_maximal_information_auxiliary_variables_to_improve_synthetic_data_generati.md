@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: dc1b45a624a34e17
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/using_maximal_information_auxiliary_variables_to_improve_synthetic_data_generati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/using_maximal_information_auxiliary_variables_to_improve_synthetic_data_generati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Using maximal information auxiliary variables to improve synthetic data generation based on TabPFN foundation models
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=6PkiUAcTWF](https://openreview.net/forum?id=6PkiUAcTWF)  
 **Code**: https://github.com/echaibub/MIAV  
 **Area**: Tabular Synthetic Data Generation  
-**Keywords**: TabPFN, Tabular Synthetic Data Generation, Maximal Information Auxiliary Variables, Privacy Protection, In-context Learning
+**Keywords**: TabPFN, Tabular Synthetic Data Generation, Maximal Information Auxiliary Variables, Privacy Protection, In-context Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/others/using_maximal_information_auxiliary_variables_to_improve_synthetic_data_generati/](https://en.papernotes.org/ICLR2026/others/using_maximal_information_auxiliary_variables_to_improve_synthetic_data_generati/)  
 
 ## TL;DR
 This paper identifies that direct use of TabPFN for tabular synthetic data generation fails on weakly correlated variables. It proposes Maximal Information Auxiliary Variables (MIAV): by rank-matching random noise to real variables as auxiliary inputs, TabPFN only needs to learn the univariate relationship between $X_j$ and $M_j$, enabling stable and efficient generation of synthetic data that preserves marginal distributions and association structures.

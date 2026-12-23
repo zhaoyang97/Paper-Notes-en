@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 90fbd31e37474563
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/dualreg_dual-space_filtering_and_reinforcement_for_rigid_registration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/dualreg_dual-space_filtering_and_reinforcement_for_rigid_registration/) for clean math rendering, diagrams, and cross-venue search.
+
 # DualReg: Dual-Space Filtering and Reinforcement for Rigid Registration
 
 **Conference**: CVPR 2026  
 **arXiv**: [2508.17034](https://arxiv.org/abs/2508.17034)  
 **Code**: [https://ustc3dv.github.io/DualReg/](https://ustc3dv.github.io/DualReg/) (Project page available)  
 **Area**: Model Compression  
-**Keywords**: Rigid registration, dual-space optimization, RANSAC, point cloud correspondence, geometric proxy
+**Keywords**: Rigid registration, dual-space optimization, RANSAC, point cloud correspondence, geometric proxy  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/dualreg_dual-space_filtering_and_reinforcement_for_rigid_registration/](https://en.papernotes.org/CVPR2026/model_compression/dualreg_dual-space_filtering_and_reinforcement_for_rigid_registration/)  
 
 ## TL;DR
 

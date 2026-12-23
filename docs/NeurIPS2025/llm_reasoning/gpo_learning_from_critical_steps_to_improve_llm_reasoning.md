@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d0a12cd4fe5fb255
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/gpo_learning_from_critical_steps_to_improve_llm_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/gpo_learning_from_critical_steps_to_improve_llm_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # GPO: Learning from Critical Steps to Improve LLM Reasoning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.16456](https://arxiv.org/abs/2509.16456)  
 **Code**: Available (provided with the paper)  
 **Area**: LLM Reasoning
-**Keywords**: Critical step identification, reinforcement learning, reasoning optimization, advantage function, process-level optimization
+**Keywords**: Critical step identification, reinforcement learning, reasoning optimization, advantage function, process-level optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/gpo_learning_from_critical_steps_to_improve_llm_reasoning/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/gpo_learning_from_critical_steps_to_improve_llm_reasoning/)  
 
 ## TL;DR
 GPO estimates the advantage function for each step in a reasoning trajectory via Monte Carlo simulation to identify "critical steps" (the turning points where the model makes errors), then resets from those critical steps and resamples new trajectories for training. This plug-and-play approach consistently improves multiple optimization algorithms—including PPO, DPO, KTO, SimPO, and ORPO—on reasoning tasks.

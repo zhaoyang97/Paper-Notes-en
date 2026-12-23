@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 68503753779fd7d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/re-thinking_temporal_search_for_long-form_video_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/re-thinking_temporal_search_for_long-form_video_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # T*: Re-thinking Temporal Search for Long-Form Video Understanding
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.02259](https://arxiv.org/abs/2504.02259)  
 **Code**: [https://github.com/longvideohaystack/tstar](https://github.com/longvideohaystack/tstar)  
 **Area**: Video Understanding  
-**Keywords**: Long-form Video Understanding, Keyframe Search, Temporal Localization, Adaptive Zooming, LV-Haystack
+**Keywords**: Long-form Video Understanding, Keyframe Search, Temporal Localization, Adaptive Zooming, LV-Haystack  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/re-thinking_temporal_search_for_long-form_video_understanding/](https://en.papernotes.org/CVPR2025/video_understanding/re-thinking_temporal_search_for_long-form_video_understanding/)  
 
 ## TL;DR
 

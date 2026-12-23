@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d63771e7e42be36f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/less_is_more_data-efficient_adaptation_for_controllable_text-to-video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/less_is_more_data-efficient_adaptation_for_controllable_text-to-video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Less is More: Data-Efficient Adaptation for Controllable Text-to-Video Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cheng_Less_is_More_Data-Efficient_Adaptation_for_Controllable_Text-to-Video_Generation_CVPR_2026_paper.html)  
 **Code**: https://github.com/csh-apprentice/Less_Is_More  
 **Area**: Video Generation / Controllable Text-to-Video  
-**Keywords**: Text-to-Video, Controllable Generation, Data-Efficient Fine-Tuning, Catastrophic Forgetting, LoRA
+**Keywords**: Text-to-Video, Controllable Generation, Data-Efficient Fine-Tuning, Catastrophic Forgetting, LoRA  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/less_is_more_data-efficient_adaptation_for_controllable_text-to-video_generation/](https://en.papernotes.org/CVPR2026/video_generation/less_is_more_data-efficient_adaptation_for_controllable_text-to-video_generation/)  
 
 ## TL;DR
 When adding continuous control over physical camera parameters such as shutter speed, aperture, and color temperature to pre-trained text-to-video models (WAN 2.1), this paper finds that fine-tuning with sparse, low-fidelity synthetic data performs better than using photorealistic data. This is because photorealistic data destroys the backbone's pre-trained priors, leading to "content collapse," whereas simple synthetic data merely "coaxes out" existing priors. High-fidelity controllable generation is achieved through a design incorporating "decoupled cross-attention + joint LoRA training + inference-time pruning."

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3c0f8597f3804d0f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_evaluation/aaar-10_assessing_ais_potential_to_assist_research/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_evaluation/aaar-10_assessing_ais_potential_to_assist_research/) for clean math rendering, diagrams, and cross-venue search.
+
 # AAAR-1.0: Assessing AI's Potential to Assist Research
 
 **Conference**: ICML 2025  
 **arXiv**: [2410.22394](https://arxiv.org/abs/2410.22394)  
 **Code**: [https://renzelou.github.io/AAAR-1.0/](https://renzelou.github.io/AAAR-1.0/)  
 **Area**: Human Understanding  
-**Keywords**: LLM Evaluation Benchmark, AI-Assisted Scientific Research, Paper Peer Review, Experimental Design, Research Capability Assessment
+**Keywords**: LLM Evaluation Benchmark, AI-Assisted Scientific Research, Paper Peer Review, Experimental Design, Research Capability Assessment  
+**Web**: [https://en.papernotes.org/ICML2025/llm_evaluation/aaar-10_assessing_ais_potential_to_assist_research/](https://en.papernotes.org/ICML2025/llm_evaluation/aaar-10_assessing_ais_potential_to_assist_research/)  
 
 ## TL;DR
 

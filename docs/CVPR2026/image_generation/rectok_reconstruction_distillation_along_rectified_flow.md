@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5a62b3c050909afd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/rectok_reconstruction_distillation_along_rectified_flow/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/rectok_reconstruction_distillation_along_rectified_flow/) for clean math rendering, diagrams, and cross-venue search.
+
 # RecTok: Reconstruction Distillation along Rectified Flow
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 5a62b3c050909afd
 **Code**: https://shi-qingyu.github.io/rectok.github.io/  
 **Area**: Image Generation / Diffusion Models / Visual Tokenizer  
 **Keywords**: Visual tokenizer, Flow Matching, Semantic Distillation, High-dimensional latent space, Diffusion models  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/rectok_reconstruction_distillation_along_rectified_flow/](https://en.papernotes.org/CVPR2026/image_generation/rectok_reconstruction_distillation_along_rectified_flow/)  
 
 ## TL;DR
 To address the paradox where higher latent dimensions in visual tokenizers lead to poorer generation quality, this paper proposes RecTok. Instead of injecting semantics only into clean latents $x_0$, it performs Flow Semantic Distillation (FSD) and Masked Reconstruction Alignment Distillation (RAD) along the entire forward trajectory $\{x_t\}$ of the rectified flow. This breaks the dimension bottleneck, allowing reconstruction, generation, and discriminative performance to improve consistently with dimensionality. It achieves a SOTA gFID of 1.34 on ImageNet 256 without CFG, with convergence 7.75x faster than previous methods.

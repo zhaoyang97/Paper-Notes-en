@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e249ce6372e616de
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_generation/segmentdreamer_towards_high-fidelity_text-to-3d_synthesis_with_segmented_consist/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_generation/segmentdreamer_towards_high-fidelity_text-to-3d_synthesis_with_segmented_consist/) for clean math rendering, diagrams, and cross-venue search.
+
 # SegmentDreamer: Towards High-Fidelity Text-to-3D Synthesis with Segmented Consistency Trajectory Distillation
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.05256](https://arxiv.org/abs/2507.05256)  
 **Code**: [https://zjhJOJO.github.io/segmentdreamer](https://zjhJOJO.github.io/segmentdreamer)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Text-to-3D Generation, Consistency Distillation, Score Distillation, 3D Gaussian Splatting, Diffusion Models
+**Keywords**: Text-to-3D Generation, Consistency Distillation, Score Distillation, 3D Gaussian Splatting, Diffusion Models  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_generation/segmentdreamer_towards_high-fidelity_text-to-3d_synthesis_with_segmented_consist/](https://en.papernotes.org/ICCV2025/3d_generation/segmentdreamer_towards_high-fidelity_text-to-3d_synthesis_with_segmented_consist/)  
 
 ## TL;DR
 This paper proposes SegmentDreamer, which reformulates the SDS loss via Segmented Consistency Trajectory Distillation (SCTD) to address the imbalance between self-consistency and cross-consistency in existing consistency distillation (CD) methods, enabling high-fidelity 3D asset generation via 3DGS in ~32 minutes on a single A100 GPU.

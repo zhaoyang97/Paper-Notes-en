@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 364b6e462d6db42f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/visionarena_230k_real_world_user-vlm_conversations_with_preference_labels/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/visionarena_230k_real_world_user-vlm_conversations_with_preference_labels/) for clean math rendering, diagrams, and cross-venue search.
+
 # VisionArena: 230K Real World User-VLM Conversations with Preference Labels
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.08687](https://arxiv.org/abs/2412.08687)  
 **Code**: [https://huggingface.co/lmarena-ai](https://huggingface.co/lmarena-ai)  
 **Area**: Recommendation Systems / VLM Evaluation  
-**Keywords**: Vision-Language Models, Human Preferences, Benchmarking, Real-World User Interactions, Chatbot Arena
+**Keywords**: Vision-Language Models, Human Preferences, Benchmarking, Real-World User Interactions, Chatbot Arena  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/visionarena_230k_real_world_user-vlm_conversations_with_preference_labels/](https://en.papernotes.org/CVPR2025/multimodal_vlm/visionarena_230k_real_world_user-vlm_conversations_with_preference_labels/)  
 
 ## TL;DR
 VisionArena constructs a large-scale dataset containing 230K real-world user-VLM interaction records (including preference labels), covering 73K users, 45 VLMs, and 138 languages. It reveals the current limitations of VLMs in spatial reasoning and planning tasks, and demonstrates that fine-tuning on real dialogue data significantly outperforms LLaVA-Instruct.

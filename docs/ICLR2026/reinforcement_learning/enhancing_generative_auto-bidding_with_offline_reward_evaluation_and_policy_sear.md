@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: ef21c6a274f0b7a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/enhancing_generative_auto-bidding_with_offline_reward_evaluation_and_policy_sear/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/enhancing_generative_auto-bidding_with_offline_reward_evaluation_and_policy_sear/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Generative Auto-bidding with Offline Reward Evaluation and Policy Search
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: ef21c6a274f0b7a9
 **Code**: To be confirmed  
 **Area**: Offline Reinforcement Learning / Generative Decision Making / Computational Advertising (Auto-bidding)  
 **Keywords**: auto-bidding, generative planning, offline RL, trajectory evaluator, KL-Lipschitz constraint, score maximization  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/enhancing_generative_auto-bidding_with_offline_reward_evaluation_and_policy_sear/](https://en.papernotes.org/ICLR2026/reinforcement_learning/enhancing_generative_auto-bidding_with_offline_reward_evaluation_and_policy_sear/)  
 
 ## TL;DR
 Ours proposes AIGB-Pearl, equipping "Generative Auto-bidding" (AIGB) with a trajectory evaluator as an offline reward signal. It utilizes a theoretically guaranteed **KL-Lipschitz constrained score-maximization** to enable the generative planner to safely explore high-quality trajectories beyond the offline dataset, thereby breaking the performance ceiling of pure imitation learning.

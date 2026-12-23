@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 143b77e4d9d3d8d5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/hellaswag-pro_a_large-scale_bilingual_benchmark_for_evaluating_the_robustness_of/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/hellaswag-pro_a_large-scale_bilingual_benchmark_for_evaluating_the_robustness_of/) for clean math rendering, diagrams, and cross-venue search.
+
 # HellaSwag-Pro: A Large-Scale Bilingual Benchmark for Evaluating the Robustness of LLMs in Commonsense Reasoning
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.11393](https://arxiv.org/abs/2502.11393)  
 **Code**: None  
 **Area**: LLM Evaluation  
-**Keywords**: commonsense reasoning, robustness evaluation, bilingual benchmark, question variants, HellaSwag
+**Keywords**: commonsense reasoning, robustness evaluation, bilingual benchmark, question variants, HellaSwag  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/hellaswag-pro_a_large-scale_bilingual_benchmark_for_evaluating_the_robustness_of/](https://en.papernotes.org/ACL2025/llm_evaluation/hellaswag-pro_a_large-scale_bilingual_benchmark_for_evaluating_the_robustness_of/)  
 
 ## TL;DR
 

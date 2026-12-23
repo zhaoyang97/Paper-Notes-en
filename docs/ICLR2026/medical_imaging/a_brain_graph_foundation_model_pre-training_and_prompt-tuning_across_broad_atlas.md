@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f3bd4eeadfa47217
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/a_brain_graph_foundation_model_pre-training_and_prompt-tuning_across_broad_atlas/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/a_brain_graph_foundation_model_pre-training_and_prompt-tuning_across_broad_atlas/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Brain Graph Foundation Model: Pre-Training and Prompt-Tuning across Broad Atlases and Disorders
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=PeGHkAaRxs](https://openreview.net/forum?id=PeGHkAaRxs)  
 **Code**: https://github.com/weixinxu666/BrainGFM  
 **Area**: Medical Imaging / Brain Imaging / Graph Foundation Models  
-**Keywords**: fMRI, Brain Graph Foundation Model, Graph Pre-training, Graph Prompting, Meta-learning, Zero-shot Diagnosis
+**Keywords**: fMRI, Brain Graph Foundation Model, Graph Pre-training, Graph Prompting, Meta-learning, Zero-shot Diagnosis  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/a_brain_graph_foundation_model_pre-training_and_prompt-tuning_across_broad_atlas/](https://en.papernotes.org/ICLR2026/medical_imaging/a_brain_graph_foundation_model_pre-training_and_prompt-tuning_across_broad_atlas/)  
 
 ## TL;DR
 BrainGFM models fMRI brain networks as graphs and employs "Graph Contrastive Learning + Graph Masked Autoencoding" for large-scale pre-training on 400,000 brain graphs across 27 datasets and 8 brain atlases. By using meta-learning optimized graph prompts for few-shot adaptation and BioClinicalBERT-encoded language prompts for zero-shot transfer, a frozen foundation model can perform direct diagnosis across diverse atlases, brain disorders, and task settings.

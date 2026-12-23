@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 3049673fba6637a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/exposing_mixture_and_annotating_confusion_for_active_universal_test-time_adaptat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/exposing_mixture_and_annotating_confusion_for_active_universal_test-time_adaptat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exposing Mixture and Annotating Confusion for Active Universal Test-Time Adaptation
 
 **Conference**: ICLR 2026  
@@ -21,6 +24,7 @@ content_hash: 3049673fba6637a0
 **Code**: To be confirmed  
 **Area**: Test-Time Adaptation / Active Learning / Transfer Learning  
 **Keywords**: Universal Test-Time Adaptation, Active Learning, Dual Shift, Gaussian Mixture Model, Open-Set Recognition  
+**Web**: [https://en.papernotes.org/ICLR2026/others/exposing_mixture_and_annotating_confusion_for_active_universal_test-time_adaptat/](https://en.papernotes.org/ICLR2026/others/exposing_mixture_and_annotating_confusion_for_active_universal_test-time_adaptat/)  
 
 ## TL;DR
 This paper proposes a new paradigm of Active Universal Test-Time Adaptation (AUTTA) and introduces the EMAC method to incorporate sparse human annotations during testing. It decouples domain and class shifts using SVD + GMM to expose samples in the "mixed region," employs a reward-driven strategy to select representative samples for annotation, and utilizes a clustering contrastive loss to balance annotations and pseudo-labels, achieving SOTA performance under dual shifts.

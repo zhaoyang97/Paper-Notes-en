@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c71a12e2b3c375d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/freescale_unleashing_the_resolution_of_diffusion_models_via_tuning-free_scale_fu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/freescale_unleashing_the_resolution_of_diffusion_models_via_tuning-free_scale_fu/) for clean math rendering, diagrams, and cross-venue search.
+
 # FreeScale: Unleashing the Resolution of Diffusion Models via Tuning-Free Scale Fusion
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.09626](https://arxiv.org/abs/2412.09626)  
 **Code**: [http://haonanqiu.com/projects/FreeScale.html](http://haonanqiu.com/projects/FreeScale.html)  
 **Area**: Image Generation
-**Keywords**: High-resolution generation, diffusion models, training-free, scale fusion, frequency decomposition
+**Keywords**: High-resolution generation, diffusion models, training-free, scale fusion, frequency decomposition  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/freescale_unleashing_the_resolution_of_diffusion_models_via_tuning-free_scale_fu/](https://en.papernotes.org/ICCV2025/image_generation/freescale_unleashing_the_resolution_of_diffusion_models_via_tuning-free_scale_fu/)  
 
 ## TL;DR
 

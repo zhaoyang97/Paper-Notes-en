@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 102f2a18957da5ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/towards_stable_self-supervised_object_representations_in_unconstrained_egocentri/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/towards_stable_self-supervised_object_representations_in_unconstrained_egocentri/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Stable Self-Supervised Object Representations in Unconstrained Egocentric Video
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tan_Towards_Stable_Self-Supervised_Object_Representations_in_Unconstrained_Egocentric_Video_CVPR_2026_paper.html)  
 **Area**: Self-Supervised / Representation Learning  
-**Keywords**: Egocentric Video, Self-Supervised, Object Discovery, Temporal Consistency, Depth Regularization
+**Keywords**: Egocentric Video, Self-Supervised, Object Discovery, Temporal Consistency, Depth Regularization  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/towards_stable_self-supervised_object_representations_in_unconstrained_egocentri/](https://en.papernotes.org/CVPR2026/self_supervised/towards_stable_self-supervised_object_representations_in_unconstrained_egocentri/)  
 
 ## TL;DR
 EgoViT employs a teacher-student ViT framework to jointly optimize three mechanisms—"proto-object discovery + depth geometric regularization + teacher-filtered temporal consistency"—from unlabeled egocentric videos. It achieves an +8.0% improvement in unsupervised object discovery CorLoc and a +4.8% increase in semantic segmentation mIoU.

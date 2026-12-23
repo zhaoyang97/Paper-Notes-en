@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ffcadbca44ac1f05
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/evospark_endogenous_interactive_agent_societies_for_unified_long-horizon_narrati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/evospark_endogenous_interactive_agent_societies_for_unified_long-horizon_narrati/) for clean math rendering, diagrams, and cross-venue search.
+
 # EvoSpark: Endogenous Interactive Agent Societies for Unified Long-Horizon Narrative Evolution
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.12776](https://arxiv.org/abs/2604.12776)  
 **Code**: None  
 **Area**: LLM Agent  
-**Keywords**: Multi-agent Narrative, Long-horizon Story Evolution, Social Memory Metabolism, Spatial Alignment, Emergent Characters
+**Keywords**: Multi-agent Narrative, Long-horizon Story Evolution, Social Memory Metabolism, Spatial Alignment, Emergent Characters  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/evospark_endogenous_interactive_agent_societies_for_unified_long-horizon_narrati/](https://en.papernotes.org/ACL2026/llm_agent/evospark_endogenous_interactive_agent_societies_for_unified_long-horizon_narrati/)  
 
 ## TL;DR
 EvoSpark proposes a multi-agent framework for long-horizon narrative evolution. It addresses social memory stacking and narrative-spatial misalignment through three designs: hierarchical recursive memory (RSB for social cognitive metabolism), Generative Mise-en-scène (GMS for character-location-plot alignment), and the Emergent Character Grounding Protocol (ECGP to transform LLM hallucinations into persistent characters).

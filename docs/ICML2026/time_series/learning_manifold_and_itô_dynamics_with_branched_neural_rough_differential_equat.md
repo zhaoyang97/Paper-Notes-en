@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 547894ea56ffd8d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/time_series/learning_manifold_and_itô_dynamics_with_branched_neural_rough_differential_equat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/time_series/learning_manifold_and_itô_dynamics_with_branched_neural_rough_differential_equat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Manifold and Itô Dynamics with Branched Neural Rough Differential Equations
 
 **Conference**: ICML2026  
 **arXiv**: [2606.05272](https://arxiv.org/abs/2606.05272)  
 **Code**: Roughrax (JAX package, released by the authors)  
 **Area**: Time Series / Continuous-time Dynamics Modeling  
-**Keywords**: Neural Rough Differential Equations, Branched Rough Paths, Itô Calculus, Manifold Dynamics, Signature Kernels
+**Keywords**: Neural Rough Differential Equations, Branched Rough Paths, Itô Calculus, Manifold Dynamics, Signature Kernels  
+**Web**: [https://en.papernotes.org/ICML2026/time_series/learning_manifold_and_itô_dynamics_with_branched_neural_rough_differential_equat/](https://en.papernotes.org/ICML2026/time_series/learning_manifold_and_itô_dynamics_with_branched_neural_rough_differential_equat/)  
 
 ## TL;DR
 Neural Rough Differential Equations (NRDE) can only handle Stratonovich dynamics due to their reliance on shuffle algebra. This paper replaces the log-ODE step of NRDE with **geometric numerical integration on Hopf algebras**: using Grossman–Larson rooted tree algebra for Euclidean Itô, Munthe–Kaas–Wright planar rooted tree algebra for ordered covariant derivatives on manifolds, and reserving shuffle algebra for classical Stratonovich. This generalizes signature methods to Itô and manifold-valued dynamics for the first time, complemented by a branched signature kernel objective that makes quadratic variation terms visible during training.

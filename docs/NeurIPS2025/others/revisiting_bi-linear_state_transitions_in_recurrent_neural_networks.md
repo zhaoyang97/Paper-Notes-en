@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 06ed47370d23546f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/revisiting_bi-linear_state_transitions_in_recurrent_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/revisiting_bi-linear_state_transitions_in_recurrent_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting Bi-Linear State Transitions in Recurrent Neural Networks
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.21749](https://arxiv.org/abs/2505.21749)  
 **Code**: None  
 **Area**: Sequence Modeling / Recurrent Neural Networks
-**Keywords**: Bilinear RNN, State Tracking, Finite Automata, Multiplicative Interaction, Parity
+**Keywords**: Bilinear RNN, State Tracking, Finite Automata, Multiplicative Interaction, Parity  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/revisiting_bi-linear_state_transitions_in_recurrent_neural_networks/](https://en.papernotes.org/NeurIPS2025/others/revisiting_bi-linear_state_transitions_in_recurrent_neural_networks/)  
 
 ## TL;DR
 

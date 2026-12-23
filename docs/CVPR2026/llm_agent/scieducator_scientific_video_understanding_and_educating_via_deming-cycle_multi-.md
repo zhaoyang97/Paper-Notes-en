@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fbbf427948aa3ec7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_agent/scieducator_scientific_video_understanding_and_educating_via_deming-cycle_multi-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_agent/scieducator_scientific_video_understanding_and_educating_via_deming-cycle_multi-/) for clean math rendering, diagrams, and cross-venue search.
+
 # SciEducator: Scientific Video Understanding and Educating via Deming-Cycle Multi-Agent System
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_SciEducator_Scientific_Video_Understanding_and_Educating_via_Deming-Cycle_Multi-Agent_System_CVPR_2026_paper.html)  
 **Code**: To be confirmed (Paper states it will be open-sourced)  
 **Area**: Agent / Video Understanding / Multimodal VLM  
-**Keywords**: Multi-Agent System, Scientific Video Understanding, Deming Cycle (PDSA), Self-Evolving Workflow, Science Education Content Generation
+**Keywords**: Multi-Agent System, Scientific Video Understanding, Deming Cycle (PDSA), Self-Evolving Workflow, Science Education Content Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_agent/scieducator_scientific_video_understanding_and_educating_via_deming-cycle_multi-/](https://en.papernotes.org/CVPR2026/llm_agent/scieducator_scientific_video_understanding_and_educating_via_deming-cycle_multi-/)  
 
 ## TL;DR
 SciEducator transforms the Deming Cycle (Plan–Do–Study–Act) from management science into a self-evolving multi-agent closed loop. By iteratively performing "planning–execution–review–improvement," the system understands scientific experiment videos and generates multi-modal educational handbooks for children. On the self-constructed SciVBench, it significantly outperforms closed-source MLLMs like GPT-4o and Gemini, as well as existing video agents.

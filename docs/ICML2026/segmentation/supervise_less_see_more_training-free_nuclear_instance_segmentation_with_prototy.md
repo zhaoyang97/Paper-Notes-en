@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1580aa14d8a682cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/segmentation/supervise_less_see_more_training-free_nuclear_instance_segmentation_with_prototy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/segmentation/supervise_less_see_more_training-free_nuclear_instance_segmentation_with_prototy/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPROUT: Supervise Less, See More — Training-free Nuclear Instance Segmentation with Prototype-Guided Prompting
 
 **Conference**: ICML 2026  
 **arXiv**: [2511.19953](https://arxiv.org/abs/2511.19953)  
 **Code**: https://github.com/Y-Research-SBU/SPROUT  
 **Area**: Medical Imaging / Pathology / SAM Prompt Engineering  
-**Keywords**: Nuclei Segmentation, SAM Prompting, H&E Staining Prior, Partial Optimal Transport, Training-free
+**Keywords**: Nuclei Segmentation, SAM Prompting, H&E Staining Prior, Partial Optimal Transport, Training-free  
+**Web**: [https://en.papernotes.org/ICML2026/segmentation/supervise_less_see_more_training-free_nuclear_instance_segmentation_with_prototy/](https://en.papernotes.org/ICML2026/segmentation/supervise_less_see_more_training-free_nuclear_instance_segmentation_with_prototy/)  
 
 ## TL;DR
 SPROUT is the first fully training-free, zero-annotation framework for pathological nuclei segmentation. It utilizes H&E staining priors to self-construct high-confidence foreground/background regions on each slide → extracts prototypes → performs feature-prototype soft alignment via Partial Optimal Transport (POT) → outputs positive/negative point prompts for SAM. On benchmarks like MoNuSeg, its AJI is 8.2% higher than training-based methods.

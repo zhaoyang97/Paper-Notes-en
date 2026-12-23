@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 55d74ceb1173681e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/learning_theory/reliably_detecting_model_failures_in_deployment_without_labels/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/learning_theory/reliably_detecting_model_failures_in_deployment_without_labels/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reliably Detecting Model Failures in Deployment Without Labels
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.05047](https://arxiv.org/abs/2506.05047)  
 **Code**: [GitHub](https://github.com/teivng/d3m)  
 **Area**: Model Monitoring / Distribution Shift Detection / Trustworthy AI
-**Keywords**: Post-deployment degradation monitoring, model disagreement, variational Bayes, label-free detection, clinical AI
+**Keywords**: Post-deployment degradation monitoring, model disagreement, variational Bayes, label-free detection, clinical AI  
+**Web**: [https://en.papernotes.org/NeurIPS2025/learning_theory/reliably_detecting_model_failures_in_deployment_without_labels/](https://en.papernotes.org/NeurIPS2025/learning_theory/reliably_detecting_model_failures_in_deployment_without_labels/)  
 
 ## TL;DR
 

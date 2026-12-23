@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d5c257dcaa21aa65
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_nlp/automated_formal_proofs_of_combinatorial_identities_via_wilf-zeilberger_guidance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_nlp/automated_formal_proofs_of_combinatorial_identities_via_wilf-zeilberger_guidance/) for clean math rendering, diagrams, and cross-venue search.
+
 # Automated Formal Proofs of Combinatorial Identities via Wilf–Zeilberger Guidance and LLMs
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.04472](https://arxiv.org/abs/2605.04472)  
 **Code**: Not yet public  
 **Area**: LLM Reasoning / Automated Theorem Proving / Neuro-symbolic  
-**Keywords**: Lean 4, Combinatorial Identities, Wilf-Zeilberger, Neuro-symbolic, DAPO
+**Keywords**: Lean 4, Combinatorial Identities, Wilf-Zeilberger, Neuro-symbolic, DAPO  
+**Web**: [https://en.papernotes.org/ICML2026/llm_nlp/automated_formal_proofs_of_combinatorial_identities_via_wilf-zeilberger_guidance/](https://en.papernotes.org/ICML2026/llm_nlp/automated_formal_proofs_of_combinatorial_identities_via_wilf-zeilberger_guidance/)  
 
 ## TL;DR
 WZ-LLM compiles the classic Wilf–Zeilberger symbolic proof pipeline into an executable proof skeleton (recurrence + boundary conditions + side conditions) in Lean 4. These components are discharged by WZ-Prover, a specialized model trained via SFT + expert-iteration + DAPO. On 100 classic combinatorial identities, it improves the pass@32 from Goedel-Prover-V2's 9% to 34%.

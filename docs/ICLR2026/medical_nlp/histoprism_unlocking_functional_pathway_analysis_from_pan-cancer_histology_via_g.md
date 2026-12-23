@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2557f8a9d67e1a16
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_nlp/histoprism_unlocking_functional_pathway_analysis_from_pan-cancer_histology_via_g/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_nlp/histoprism_unlocking_functional_pathway_analysis_from_pan-cancer_histology_via_g/) for clean math rendering, diagrams, and cross-venue search.
+
 # HistoPrism: Unlocking Functional Pathway Analysis from Pan-Cancer Histology via Gene Expression Prediction
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.21560](https://arxiv.org/abs/2601.21560)  
 **Code**: [GitHub](https://github.com/susuhu/HistoPrism)  
 **Area**: Computational Biology  
-**Keywords**: Spatial Transcriptomics, Gene Expression Prediction, Pan-Cancer, Pathway Analysis, Transformer
+**Keywords**: Spatial Transcriptomics, Gene Expression Prediction, Pan-Cancer, Pathway Analysis, Transformer  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_nlp/histoprism_unlocking_functional_pathway_analysis_from_pan-cancer_histology_via_g/](https://en.papernotes.org/ICLR2026/medical_nlp/histoprism_unlocking_functional_pathway_analysis_from_pan-cancer_histology_via_g/)  
 
 ## TL;DR
 

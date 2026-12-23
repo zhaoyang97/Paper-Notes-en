@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f2e47aab4b61abab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/pose-rft_aligning_mllms_for_3d_pose_generation_via_hybrid_action_reinforcement_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/pose-rft_aligning_mllms_for_3d_pose_generation_via_hybrid_action_reinforcement_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pose-RFT: Aligning MLLMs for 3D Pose Generation via Hybrid Action Reinforcement Fine-Tuning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ea1U1MgbdT](https://openreview.net/forum?id=ea1U1MgbdT)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM / 3D Human Pose / Reinforcement Fine-tuning  
-**Keywords**: 3D Human Pose Generation, MLLM, Reinforcement Fine-Tuning, Hybrid Action Space, SMPL
+**Keywords**: 3D Human Pose Generation, MLLM, Reinforcement Fine-Tuning, Hybrid Action Space, SMPL  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/pose-rft_aligning_mllms_for_3d_pose_generation_via_hybrid_action_reinforcement_f/](https://en.papernotes.org/ICLR2026/human_understanding/pose-rft_aligning_mllms_for_3d_pose_generation_via_hybrid_action_reinforcement_f/)  
 
 ## TL;DR
 Addressing the alignment gap where pose-specific MLLMs are forced into "average solutions" under supervised fine-tuning due to one-to-many ambiguity, this paper proposes Pose-RFT. It reformulates 3D human pose generation as a hybrid action reinforcement learning problem of "discrete text + continuous pose," utilizes the HyGRPO algorithm to optimize both output types separately, and incorporates four task-specific rewards, significantly outperforming existing pose-specific MLLMs on multiple benchmarks.

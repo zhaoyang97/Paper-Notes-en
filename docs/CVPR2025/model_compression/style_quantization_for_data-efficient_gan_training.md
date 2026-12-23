@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8c10eb3402c924e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/style_quantization_for_data-efficient_gan_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/style_quantization_for_data-efficient_gan_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Style Quantization for Data-Efficient GAN Training
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.24282](https://arxiv.org/abs/2503.24282)  
 **Code**: None  
 **Area**: Model Compression  
-**Keywords**: Few-shot GAN Training, Style Space Quantization, Consistency Regularization, Codebook Learning, Optimal Transport
+**Keywords**: Few-shot GAN Training, Style Space Quantization, Consistency Regularization, Codebook Learning, Optimal Transport  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/style_quantization_for_data-efficient_gan_training/](https://en.papernotes.org/CVPR2025/model_compression/style_quantization_for_data-efficient_gan_training/)  
 
 ## TL;DR
 

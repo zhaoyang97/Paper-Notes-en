@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f7aaf568e58429f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/diving_into_self-evolving_training_for_multimodal_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/diving_into_self-evolving_training_for_multimodal_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diving into Self-Evolving Training for Multimodal Reasoning
 
 **Conference**: ICML 2025  
 **arXiv**: [2412.17451](https://arxiv.org/abs/2412.17451)  
 **Code**: [https://mstar-lmm.github.io](https://mstar-lmm.github.io)  
 **Area**: Reinforcement Learning  
-**Keywords**: Self-Evolving Training, Multimodal Reasoning, Process Reward Model, Exploration-Exploitation Balance, Adaptive Temperature
+**Keywords**: Self-Evolving Training, Multimodal Reasoning, Process Reward Model, Exploration-Exploitation Balance, Adaptive Temperature  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/diving_into_self-evolving_training_for_multimodal_reasoning/](https://en.papernotes.org/ICML2025/reinforcement_learning/diving_into_self-evolving_training_for_multimodal_reasoning/)  
 
 ## TL;DR
 

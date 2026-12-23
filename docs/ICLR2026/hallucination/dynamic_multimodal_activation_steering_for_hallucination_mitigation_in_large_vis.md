@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 97000865de083c1e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/hallucination/dynamic_multimodal_activation_steering_for_hallucination_mitigation_in_large_vis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/hallucination/dynamic_multimodal_activation_steering_for_hallucination_mitigation_in_large_vis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic Multimodal Activation Steering for Hallucination Mitigation in Large Vision-Language Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.21704](https://arxiv.org/abs/2602.21704)  
 **Code**: None  
 **Area**: Hallucination Detection  
-**Keywords**: Hallucination Mitigation, Activation Engineering, Attention Head Intervention, Training-free Method, Large Vision-Language Models (LVLMs)
+**Keywords**: Hallucination Mitigation, Activation Engineering, Attention Head Intervention, Training-free Method, Large Vision-Language Models (LVLMs)  
+**Web**: [https://en.papernotes.org/ICLR2026/hallucination/dynamic_multimodal_activation_steering_for_hallucination_mitigation_in_large_vis/](https://en.papernotes.org/ICLR2026/hallucination/dynamic_multimodal_activation_steering_for_hallucination_mitigation_in_large_vis/)  
 
 ## TL;DR
 Proposes Dynamic Multimodal Activation Steering (DMAS), which dynamically selects relevant steering vectors from a semantic-based truthfulness database and vision-aware vectors to intervene in critical attention heads during inference. It significantly mitigates LVLM hallucinations without training, improving MME by 94.66 points and reducing the CHAIR hallucination rate by 20.2%.

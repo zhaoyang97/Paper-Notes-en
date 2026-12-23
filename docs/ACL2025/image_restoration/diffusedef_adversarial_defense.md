@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 42dddc9cd68649ce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/image_restoration/diffusedef_adversarial_defense/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/image_restoration/diffusedef_adversarial_defense/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiffuseDef: Improved Robustness to Adversarial Attacks via Iterative Denoising
 
 **Conference**: ACL 2025  
@@ -22,7 +25,8 @@ content_hash: 42dddc9cd68649ce
 **Code**: [https://github.com/Nickeilf/DiffuseDef](https://github.com/Nickeilf/DiffuseDef)  
 **Institution**: Imperial College London (LAMA Lab)
 **Area**: Image Restoration  
-**Keywords**: Adversarial Defense, Diffusion Models, Textual Adversarial Attacks, Hidden State Denoising, Ensemble Robustness
+**Keywords**: Adversarial Defense, Diffusion Models, Textual Adversarial Attacks, Hidden State Denoising, Ensemble Robustness  
+**Web**: [https://en.papernotes.org/ACL2025/image_restoration/diffusedef_adversarial_defense/](https://en.papernotes.org/ACL2025/image_restoration/diffusedef_adversarial_defense/)  
 
 ## TL;DR
 

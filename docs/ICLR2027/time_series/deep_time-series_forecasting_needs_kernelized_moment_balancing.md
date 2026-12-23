@@ -14,6 +14,9 @@ content_hash: 11a4ea9958ae6f3b
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/time_series/deep_time-series_forecasting_needs_kernelized_moment_balancing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/time_series/deep_time-series_forecasting_needs_kernelized_moment_balancing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deep Time-series Forecasting Needs Kernelized Moment Balancing
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=ljPSxZ0wVZ](https://openreview.net/forum?id=ljPSxZ0wVZ)  
 **Code**: [https://anonymous.4open.science/r/KMB-DF-403C](https://anonymous.4open.science/r/KMB-DF-403C)  
 **Area**: Time Series  
-**Keywords**: Time Series Forecasting, Kernelized Moment Balancing, Distribution Balancing, Label Autocorrelation, RKHS
+**Keywords**: Time Series Forecasting, Kernelized Moment Balancing, Distribution Balancing, Label Autocorrelation, RKHS  
+**Web**: [https://en.papernotes.org/ICLR2027/time_series/deep_time-series_forecasting_needs_kernelized_moment_balancing/](https://en.papernotes.org/ICLR2027/time_series/deep_time-series_forecasting_needs_kernelized_moment_balancing/)  
 
 ## TL;DR
 To overcome the inability of existing time-series forecasting losses to achieve full distribution balance beyond one or two predefined transformations, this paper proposes KMB-DF, a model-agnostic objective that adaptively selects the top-$K$ most informative exponential kernel balancing functions in an RKHS with soft-margin hinge relaxation, achieving state-of-the-art accuracy across 7 benchmarks and 5 forecasting backbones.

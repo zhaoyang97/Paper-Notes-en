@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b516999e9bd5c333
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/stat_skill-targeted_adaptive_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/stat_skill-targeted_adaptive_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # STAT: Skill-Targeted Adaptive Training
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: b516999e9bd5c333
 **Code**: https://github.com/princeton-pli/STAT  
 **Area**: LLM Reasoning / Data Selection / SFT  
 **Keywords**: Skill-targeted training, Missing skill profile, SFT saturation, Meta-cognitive teacher, Mathematical reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/stat_skill-targeted_adaptive_training/](https://en.papernotes.org/ICLR2026/llm_reasoning/stat_skill-targeted_adaptive_training/)  
 
 ## TL;DR
 Utilizing a stronger LLM as a "teacher" to diagnose **exactly which skills** a student model lacks in mathematics, followed by reweighting or synthesizing training data for SFT. This allows small models already "saturated" on MATH to continue improving (+7.5% max on MATH, +4.6% avg OOD) and shows additive benefits when combined with subsequent GRPO reinforcement learning.

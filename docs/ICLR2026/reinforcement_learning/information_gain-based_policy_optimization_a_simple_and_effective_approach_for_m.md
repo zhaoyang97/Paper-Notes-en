@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: 5f63d771d2f5abd4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/information_gain-based_policy_optimization_a_simple_and_effective_approach_for_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/information_gain-based_policy_optimization_a_simple_and_effective_approach_for_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Information Gain-based Policy Optimization: A Simple and Effective Approach for Multi-Turn Search Agents
 
 **Conference**: ICLR 2026  
 **Code**: [https://github.com/GuoqingWang1/IGPO](https://github.com/GuoqingWang1/IGPO)  
 **Area**: Reinforcement Learning / Agentic RL / Multi-Turn Search Agents  
 **Keywords**: Information Gain, Process Rewards, GRPO, Multi-Turn Search Agents, Dense Rewards, Credit Assignment  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/information_gain-based_policy_optimization_a_simple_and_effective_approach_for_m/](https://en.papernotes.org/ICLR2026/reinforcement_learning/information_gain-based_policy_optimization_a_simple_and_effective_approach_for_m/)  
 
 ## TL;DR
 IGPO treats each turn of agent-environment interaction as a process of "approximating the ground truth." It uses the increment in the model's own confidence regarding the ground truth as a turn-level dense reward. This approach mitigates the advantage collapse issue caused by sparse outcome rewards in multi-turn RL without requiring external reward models or Monte Carlo estimation.

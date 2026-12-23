@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2b10e88501cfc132
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/optical_flow_matching_reframing_optical_flow_as_continuous_transport_dynamics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/optical_flow_matching_reframing_optical_flow_as_continuous_transport_dynamics/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optical Flow Matching: Reframing Optical Flow as Continuous Transport Dynamics
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 2b10e88501cfc132
 **Code**: https://github.com/LA30/OFM (Available)  
 **Area**: Geometric Matching & Localization  
 **Keywords**: Optical Flow Estimation, Flow Matching, Continuous Transport, ODE Solving, Velocity Field  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/optical_flow_matching_reframing_optical_flow_as_continuous_transport_dynamics/](https://en.papernotes.org/CVPR2026/localization_slam/optical_flow_matching_reframing_optical_flow_as_continuous_transport_dynamics/)  
 
 ## TL;DR
 This work reframes optical flow from "discrete displacement regression between two frames" to "learning a velocity field for continuous transport of pixel coordinates over time." By employing a Triangular Velocity Synergetics (TVS) technique, the theoretical objectives of Flow Matching are aligned with the supervision signals usable by optical flow networks, achieving SOTA accuracy on Sintel / KITTI / Spring datasets alongside stronger cross-dataset generalization.

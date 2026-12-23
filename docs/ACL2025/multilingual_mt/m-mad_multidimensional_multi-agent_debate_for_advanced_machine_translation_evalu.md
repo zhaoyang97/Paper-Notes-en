@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 127d0940ece1aebd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/m-mad_multidimensional_multi-agent_debate_for_advanced_machine_translation_evalu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/m-mad_multidimensional_multi-agent_debate_for_advanced_machine_translation_evalu/) for clean math rendering, diagrams, and cross-venue search.
+
 # M-MAD: Multidimensional Multi-Agent Debate for Advanced Machine Translation Evaluation
 
 **Conference**: ACL2025  
 **arXiv**: [2412.20127](https://arxiv.org/abs/2412.20127)  
 **Code**: [SU-JIAYUAN/M-MAD](https://github.com/SU-JIAYUAN/M-MAD)  
 **Area**: Multilingual Translation  
-**Keywords**: Machine Translation Evaluation, Multi-Agent Debate, LLM-as-a-judge, MQM, Multidimensional Evaluation
+**Keywords**: Machine Translation Evaluation, Multi-Agent Debate, LLM-as-a-judge, MQM, Multidimensional Evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/m-mad_multidimensional_multi-agent_debate_for_advanced_machine_translation_evalu/](https://en.papernotes.org/ACL2025/multilingual_mt/m-mad_multidimensional_multi-agent_debate_for_advanced_machine_translation_evalu/)  
 
 ## TL;DR
 

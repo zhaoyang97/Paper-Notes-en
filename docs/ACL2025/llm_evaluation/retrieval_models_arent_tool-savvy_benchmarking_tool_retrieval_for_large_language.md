@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 5d299f15072e4d95
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/retrieval_models_arent_tool-savvy_benchmarking_tool_retrieval_for_large_language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/retrieval_models_arent_tool-savvy_benchmarking_tool_retrieval_for_large_language/) for clean math rendering, diagrams, and cross-venue search.
+
 # Retrieval Models Aren't Tool-Savvy: Benchmarking Tool Retrieval for Large Language Models
 
 ## Paper Information
@@ -18,6 +21,7 @@ content_hash: 5d299f15072e4d95
 - **Code**: [https://github.com/shizhl/Tool-Retrieval-Benchmark](https://github.com/shizhl/Tool-Retrieval-Benchmark)
 - **Area**: LLM Evaluation
 - **Keywords**: Tool Retrieval, Tool Learning, Information Retrieval, Benchmark, LLM Agent
+- **Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/retrieval_models_arent_tool-savvy_benchmarking_tool_retrieval_for_large_language/](https://en.papernotes.org/ACL2025/llm_evaluation/retrieval_models_arent_tool-savvy_benchmarking_tool_retrieval_for_large_language/)
 
 ## TL;DR
 

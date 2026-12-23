@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: d8650b74e1a4d790
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/openagentsafety_a_comprehensive_framework_for_evaluating_real-world_ai_agent_saf/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/openagentsafety_a_comprehensive_framework_for_evaluating_real-world_ai_agent_saf/) for clean math rendering, diagrams, and cross-venue search.
+
 # OpenAgentSafety: A Comprehensive Framework for Evaluating Real-World AI Agent Safety
 
 **Conference**: ICLR 2026  
 **arXiv**: [2507.06134](https://arxiv.org/abs/2507.06134)  
 **Code**: [GitHub](https://github.com/Open-Agent-Safety/OpenAgentSafety)  
 **Area**: LLM Agent  
-**Keywords**: AI agent safety, benchmark, multi-turn evaluation, tool-use safety, LLM agent, red teaming, rule-based evaluation
+**Keywords**: AI agent safety, benchmark, multi-turn evaluation, tool-use safety, LLM agent, red teaming, rule-based evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/openagentsafety_a_comprehensive_framework_for_evaluating_real-world_ai_agent_saf/](https://en.papernotes.org/ICLR2026/llm_agent/openagentsafety_a_comprehensive_framework_for_evaluating_real-world_ai_agent_saf/)  
 
 ## TL;DR
 

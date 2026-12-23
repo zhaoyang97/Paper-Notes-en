@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: c5c8fe1c8a3209f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/strandhead_text_to_hair-disentangled_3d_head_avatars_using_human-centric_priors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/strandhead_text_to_hair-disentangled_3d_head_avatars_using_human-centric_priors/) for clean math rendering, diagrams, and cross-venue search.
+
 # StrandHead: Text to Hair-Disentangled 3D Head Avatars Using Human-Centric Priors
 
 ## Paper Information
@@ -17,6 +20,7 @@ content_hash: c5c8fe1c8a3209f5
 - **Code**: [https://xiaokunsun.github.io/StrandHead.github.io/](https://xiaokunsun.github.io/StrandHead.github.io/)
 - **Area**: 3D Vision / 3D Head Generation
 - **Keywords**: Text-to-3D, Hair Strand Generation, Score Distillation, Differentiable Rendering, 3D Avatar
+- **Web**: [https://en.papernotes.org/ICCV2025/human_understanding/strandhead_text_to_hair-disentangled_3d_head_avatars_using_human-centric_priors/](https://en.papernotes.org/ICCV2025/human_understanding/strandhead_text_to_hair-disentangled_3d_head_avatars_using_human-centric_priors/)
 
 ## TL;DR
 This paper presents StrandHead, the first framework for generating strand-level 3D head avatars by distilling human-centric 2D diffusion priors. It introduces a differentiable prismatization algorithm to convert hair strands into watertight meshes with gradient backpropagation, and designs regularization losses based on statistical geometric priors of hair strands to ensure hairstyle realism.

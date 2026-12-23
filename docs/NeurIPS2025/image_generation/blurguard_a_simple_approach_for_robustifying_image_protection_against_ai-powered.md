@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1fc1263ac2447323
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/blurguard_a_simple_approach_for_robustifying_image_protection_against_ai-powered/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/blurguard_a_simple_approach_for_robustifying_image_protection_against_ai-powered/) for clean math rendering, diagrams, and cross-venue search.
+
 # BlurGuard: A Simple Approach for Robustifying Image Protection Against AI-Powered Edit
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.00143](https://arxiv.org/abs/2511.00143)  
 **Code**: Available  
 **Area**: Image Security / Adversarial Perturbation
-**Keywords**: Image protection, adversarial perturbation, AI editing defense, blur preprocessing, diffusion models
+**Keywords**: Image protection, adversarial perturbation, AI editing defense, blur preprocessing, diffusion models  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/blurguard_a_simple_approach_for_robustifying_image_protection_against_ai-powered/](https://en.papernotes.org/NeurIPS2025/image_generation/blurguard_a_simple_approach_for_robustifying_image_protection_against_ai-powered/)  
 
 ## TL;DR
 This paper proposes BlurGuard—a method that applies mild blurring to an image prior to adversarial perturbation generation, causing the perturbation to couple with low-frequency structures and thereby resist post-processing operations such as JPEG compression and Gaussian noise. This approach more effectively prevents AI editing tools such as Stable Diffusion from tampering with protected images, achieving over 20% improvement in protection success rate compared to the non-blurred baseline.

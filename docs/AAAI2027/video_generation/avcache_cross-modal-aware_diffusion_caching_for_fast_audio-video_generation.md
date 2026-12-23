@@ -12,12 +12,16 @@ tags:
 content_hash: a48c9f42f502fee1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/video_generation/avcache_cross-modal-aware_diffusion_caching_for_fast_audio-video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/video_generation/avcache_cross-modal-aware_diffusion_caching_for_fast_audio-video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # AVCache: Cross-Modal-Aware Diffusion Caching for Fast Audio-Video Generation
 
 **Conference**: AAAI2027 (acceptance reported by the authors; not verified against an official list)  
 **arXiv**: [2612.11383](https://arxiv.org/abs/2612.11383)  
 **Area**: Video Generation  
 **Keywords**: joint audio-video generation, diffusion caching, cross-modal attention, Kalman filtering, token selection  
+**Web**: [https://en.papernotes.org/AAAI2027/video_generation/avcache_cross-modal-aware_diffusion_caching_for_fast_audio-video_generation/](https://en.papernotes.org/AAAI2027/video_generation/avcache_cross-modal-aware_diffusion_caching_for_fast_audio-video_generation/)  
 
 ## TL;DR
 

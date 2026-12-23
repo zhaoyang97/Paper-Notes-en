@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: cdfb74acd2a6277d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/contextual_integrity_in_llms_via_reasoning_and_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/contextual_integrity_in_llms_via_reasoning_and_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Contextual Integrity in LLMs via Reasoning and Reinforcement Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.04245](https://arxiv.org/abs/2506.04245)  
 **Code**: [EricGLan/CI-RL](https://github.com/EricGLan/CI-RL)  
 **Area**: AI Safety
-**Keywords**: contextual integrity, privacy, reinforcement-learning, GRPO, chain-of-thought, information disclosure
+**Keywords**: contextual integrity, privacy, reinforcement-learning, GRPO, chain-of-thought, information disclosure  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/contextual_integrity_in_llms_via_reasoning_and_reinforcement_learning/](https://en.papernotes.org/NeurIPS2025/llm_safety/contextual_integrity_in_llms_via_reasoning_and_reinforcement_learning/)  
 
 ## TL;DR
 

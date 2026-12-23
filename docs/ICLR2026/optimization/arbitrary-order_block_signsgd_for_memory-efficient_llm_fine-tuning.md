@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ecec72c0bf1cea03
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/arbitrary-order_block_signsgd_for_memory-efficient_llm_fine-tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/arbitrary-order_block_signsgd_for_memory-efficient_llm_fine-tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Arbitrary-Order Block SignSGD for Memory-Efficient LLM Fine-Tuning
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=NQsdnYkCar](https://openreview.net/forum?id=NQsdnYkCar)  
 **Code**: https://github.com/yijiezcn/ABSignSGD  
 **Area**: Optimization Algorithms / Efficient LLM Fine-tuning  
-**Keywords**: SignSGD, Block Coordinate Update, Full-parameter Fine-tuning, Memory-efficient, Convergence Analysis
+**Keywords**: SignSGD, Block Coordinate Update, Full-parameter Fine-tuning, Memory-efficient, Convergence Analysis  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/arbitrary-order_block_signsgd_for_memory-efficient_llm_fine-tuning/](https://en.papernotes.org/ICLR2026/optimization/arbitrary-order_block_signsgd_for_memory-efficient_llm_fine-tuning/)  
 
 ## TL;DR
 This paper proposes ABSignSGD, an optimizer combining SignSGD with "arbitrary-order block coordinate updates." By updating only one Transformer layer block per step, storing only that block's state, and using sign-based updates, it compresses the GPU memory of full-parameter fine-tuning to near-inference levels. It further incorporates a depth-biased block selection strategy to save an additional 20% runtime. A unified $O(1/\sqrt{K})$ convergence proof and a multi-agent majority-vote variant (reducing communication by 960× via sign-only transmission) are provided.

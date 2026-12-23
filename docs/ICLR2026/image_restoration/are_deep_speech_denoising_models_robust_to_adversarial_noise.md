@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 00f9b10bfcc1595d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/are_deep_speech_denoising_models_robust_to_adversarial_noise/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/are_deep_speech_denoising_models_robust_to_adversarial_noise/) for clean math rendering, diagrams, and cross-venue search.
+
 # Are Deep Speech Denoising Models Robust to Adversarial Noise?
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 00f9b10bfcc1595d
 **Code**: [GitHub](https://github.com/audiolabs/speech-denoising-adversarial) (UMass Amherst + Dolby Labs)  
 **Area**: Speech Restoration  
 **Keywords**: Adversarial Attack, Speech Denoising, Psychoacoustic Masking, DNS, Adversarial Robustness, PGD  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/are_deep_speech_denoising_models_robust_to_adversarial_noise/](https://en.papernotes.org/ICLR2026/image_restoration/are_deep_speech_denoising_models_robust_to_adversarial_noise/)  
 
 ## TL;DR
 This paper presents the first systematic evaluation of the robustness of 4 SOTA Deep Speech Denoising (DNS) models against adversarial noise. By generating imperceptible adversarial perturbations through psychoacoustic-constrained PGD attacks, the authors demonstrate that Demucs, Full-SubNet+, FRCRN, and MP-SENet can be forced to output completely unintelligible gibberish. The experiments cover various acoustic conditions and human evaluations, while revealing limitations of targeted attacks, universal perturbations, and cross-model transfer.

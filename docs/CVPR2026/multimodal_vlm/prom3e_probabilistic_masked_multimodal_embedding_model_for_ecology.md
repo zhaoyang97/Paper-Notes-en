@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 317439b839ae0eb5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/prom3e_probabilistic_masked_multimodal_embedding_model_for_ecology/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/prom3e_probabilistic_masked_multimodal_embedding_model_for_ecology/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProM3E: Probabilistic Masked MultiModal Embedding Model for Ecology
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sastry_ProM3E_Probabilistic_Masked_MultiModal_Embedding_Model_for_Ecology_CVPR_2026_paper.html)  
 **Code**: https://vishu26.github.io/prom3e (Open source committed)  
 **Area**: Information Retrieval / Multimodal Representation Learning  
-**Keywords**: Any-to-any generation, Masked modality reconstruction, Probabilistic embedding, Modality inversion retrieval, Ecology multimodality
+**Keywords**: Any-to-any generation, Masked modality reconstruction, Probabilistic embedding, Modality inversion retrieval, Ecology multimodality  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/prom3e_probabilistic_masked_multimodal_embedding_model_for_ecology/](https://en.papernotes.org/CVPR2026/multimodal_vlm/prom3e_probabilistic_masked_multimodal_embedding_model_for_ecology/)  
 
 ## TL;DR
 ProM3E utilizes an "align-then-fuse" two-stage framework to train a Masked Variational Autoencoder (MVAE) within the embedding space. By inferring Gaussian distribution representations of missing modalities from a small subset of visible modalities, it supports any-to-any modality generation, modality inversion retrieval, and uncertainty analysis regarding "which modalities to fuse." It comprehensively outperforms TaxaBind on ecological multimodal tasks.

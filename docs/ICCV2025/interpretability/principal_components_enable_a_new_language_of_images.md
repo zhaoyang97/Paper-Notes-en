@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ad278930d2b3144d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/interpretability/principal_components_enable_a_new_language_of_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/interpretability/principal_components_enable_a_new_language_of_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # "Principal Components" Enable A New Language of Images
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.08685](https://arxiv.org/abs/2503.08685)  
 **Code**: [https://github.com/visual-gen/semanticist](https://github.com/visual-gen/semanticist)  
 **Area**: Visual Tokenization
-**Keywords**: visual tokenizer, principal component analysis, causal token sequence, diffusion decoder, autoregressive generation
+**Keywords**: visual tokenizer, principal component analysis, causal token sequence, diffusion decoder, autoregressive generation  
+**Web**: [https://en.papernotes.org/ICCV2025/interpretability/principal_components_enable_a_new_language_of_images/](https://en.papernotes.org/ICCV2025/interpretability/principal_components_enable_a_new_language_of_images/)  
 
 ## TL;DR
 

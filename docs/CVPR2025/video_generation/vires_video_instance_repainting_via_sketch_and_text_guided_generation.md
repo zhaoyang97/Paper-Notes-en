@@ -11,12 +11,16 @@ date: 2026-05-08
 content_hash: df897688aa4d6a20
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/vires_video_instance_repainting_via_sketch_and_text_guided_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/vires_video_instance_repainting_via_sketch_and_text_guided_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # VIRES: Video Instance Repainting via Sketch and Text Guided Generation
 
 **Conference**: CVPR 2025  
 **Code**: TBD  
 **Area**: LLM Pre-training  
-**Keywords**: TBD
+**Keywords**: TBD  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/vires_video_instance_repainting_via_sketch_and_text_guided_generation/](https://en.papernotes.org/CVPR2025/video_generation/vires_video_instance_repainting_via_sketch_and_text_guided_generation/)  
 
 ## TL;DR
 > Based on abstract: We introduce VIRES, a video instance repainting method with sketch and text guidance, enabling video instance repainting, replacement, generation, and removal. Existing approaches struggle with temporal consistency and accurate alignment with the provided sketch sequence. VIRES leverages the generat

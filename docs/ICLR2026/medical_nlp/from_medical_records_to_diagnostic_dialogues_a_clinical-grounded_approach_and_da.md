@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: e39044d1c16c9655
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_nlp/from_medical_records_to_diagnostic_dialogues_a_clinical-grounded_approach_and_da/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_nlp/from_medical_records_to_diagnostic_dialogues_a_clinical-grounded_approach_and_da/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Medical Records to Diagnostic Dialogues: A Clinical-Grounded Approach and Dataset for Psychiatric Comorbidity
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: e39044d1c16c9655
 **Code**: To be confirmed  
 **Area**: Medical NLP / Psychiatric Diagnostic Dialogue / Dataset  
 **Keywords**: Psychiatric comorbidity, diagnostic dialogue generation, multi-agent, synthetic EMR, SCID-5, hierarchical state machine  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_nlp/from_medical_records_to_diagnostic_dialogues_a_clinical-grounded_approach_and_da/](https://en.papernotes.org/ICLR2026/medical_nlp/from_medical_records_to_diagnostic_dialogues_a_clinical-grounded_approach_and_da/)  
 
 ## TL;DR
 This paper proposes a two-stage pipeline of "social media posts $\rightarrow$ structured electronic medical records (EMR) $\rightarrow$ multi-agent diagnostic dialogues." By adapting the SCID-5 clinical interview protocol into a Hierarchical Diagnostic State Machine (HDSM) and a Diagnostic Context Tree (DCT), the authors construct PsyCoTalk—the first large-scale psychiatric comorbidity diagnostic dialogue dataset (3,000 multi-turn dialogues)—validated by practicing psychiatrists for clinical authenticity.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 77eb8a27abb6a1b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/learning_distributions_over_permutations_and_rankings_with_factorized_representa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/learning_distributions_over_permutations_and_rankings_with_factorized_representa/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Distributions over Permutations and Rankings with Factorized Representations
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 77eb8a27abb6a1b0
 **Code**: To be confirmed  
 **Area**: Probabilistic Methods / Learning Distributions over Permutations  
 **Keywords**: Permutation Distributions, Lehmer Code, Fisher-Yates, Insertion Vector, Masked Language Modeling, Learning to Rank  
+**Web**: [https://en.papernotes.org/ICLR2026/others/learning_distributions_over_permutations_and_rankings_with_factorized_representa/](https://en.papernotes.org/ICLR2026/others/learning_distributions_over_permutations_and_rankings_with_factorized_representa/)  
 
 ## TL;DR
 By replacing permutations with "factorized representations" (Lehmer code / Fisher-Yates / Insertion vectors) that correspond one-to-one with the symmetric group, the model can use standard masked language modeling or autoregressive cross-entropy to learn **arbitrary** permutation distributions. These models **always generate valid permutations** during sampling and can trade off expressivity for inference speed (NFE) without retraining.

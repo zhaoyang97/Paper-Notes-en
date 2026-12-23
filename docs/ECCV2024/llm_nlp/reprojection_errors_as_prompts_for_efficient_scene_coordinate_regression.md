@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dadb6836ad0a72f3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_nlp/reprojection_errors_as_prompts_for_efficient_scene_coordinate_regression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_nlp/reprojection_errors_as_prompts_for_efficient_scene_coordinate_regression/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reprojection Errors as Prompts for Efficient Scene Coordinate Regression
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.04178](https://arxiv.org/abs/2409.04178)  
 **Code**: [https://tingru0203.github.io/egfs](https://tingru0203.github.io/egfs)  
 **Area**: LLM/NLP  
-**Keywords**: scene coordinate regression, visual grounding, SAM, feature selection, confidence map
+**Keywords**: scene coordinate regression, visual grounding, SAM, feature selection, confidence map  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_nlp/reprojection_errors_as_prompts_for_efficient_scene_coordinate_regression/](https://en.papernotes.org/ECCV2024/llm_nlp/reprojection_errors_as_prompts_for_efficient_scene_coordinate_regression/)  
 
 ## TL;DR
 

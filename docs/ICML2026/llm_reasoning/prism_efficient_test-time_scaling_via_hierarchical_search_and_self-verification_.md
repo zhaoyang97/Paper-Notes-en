@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 02802db236add888
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/prism_efficient_test-time_scaling_via_hierarchical_search_and_self-verification_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/prism_efficient_test-time_scaling_via_hierarchical_search_and_self-verification_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prism: Efficient Test-Time Scaling via Hierarchical Search and Self-Verification for Discrete Diffusion Language Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.01842](https://arxiv.org/abs/2602.01842)  
 **Code**: https://github.com/viiika/Prism  
 **Area**: LLM Inference / Test-time scaling / Discrete Diffusion Language Models  
-**Keywords**: dLLM, test-time scaling, hierarchical trajectory search, self-verification, partial remask
+**Keywords**: dLLM, test-time scaling, hierarchical trajectory search, self-verification, partial remask  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/prism_efficient_test-time_scaling_via_hierarchical_search_and_self-verification_/](https://en.papernotes.org/ICML2026/llm_reasoning/prism_efficient_test-time_scaling_via_hierarchical_search_and_self-verification_/)  
 
 ## TL;DR
 The authors decompose the problem of "efficient test-time scaling for discrete diffusion language models (dLLMs)" into three components: Hierarchical Trajectory Search (HTS) to allocate computation via an "exploration → progressive pruning → refinement" schedule, local branching via partial remasking to preserve high-confidence "logic skeletons," and using the dLLM itself as a Yes/No validator (SVF). Ultimately, Prism achieves comparable or superior accuracy to best-of-$N$ with significantly fewer Number of Function Evaluations (NFE) across four math and code benchmarks on three dLLMs.

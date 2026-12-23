@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9aad32c929a3f80a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/spatialdreamer_self-supervised_stereo_video_synthesis_from_monocular_input/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/spatialdreamer_self-supervised_stereo_video_synthesis_from_monocular_input/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpatialDreamer: Self-supervised Stereo Video Synthesis from Monocular Input
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.11934](https://arxiv.org/abs/2411.11934)  
 **Code**: None  
 **Area**: Video Generation  
-**Keywords**: Stereo Video Synthesis, Self-supervised Learning, Video Diffusion Models, Spatiotemporal Consistency, Novel View Synthesis
+**Keywords**: Stereo Video Synthesis, Self-supervised Learning, Video Diffusion Models, Spatiotemporal Consistency, Novel View Synthesis  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/spatialdreamer_self-supervised_stereo_video_synthesis_from_monocular_input/](https://en.papernotes.org/CVPR2025/video_generation/spatialdreamer_self-supervised_stereo_video_synthesis_from_monocular_input/)  
 
 ## TL;DR
 

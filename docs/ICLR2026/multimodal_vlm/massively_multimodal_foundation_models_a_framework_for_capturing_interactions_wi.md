@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 6d7bb9546aa32bdf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/massively_multimodal_foundation_models_a_framework_for_capturing_interactions_wi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/massively_multimodal_foundation_models_a_framework_for_capturing_interactions_wi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Massively Multimodal Foundation Models: A Framework for Capturing Interactions with Specialized Mixture-of-Experts
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qF9WJxvHX8](https://openreview.net/forum?id=qF9WJxvHX8)  
 **Code**: TBD  
 **Area**: Multimodal Learning / Mixture-of-Experts / Massively Multimodal Fusion  
-**Keywords**: Massively Multimodal, Temporal Multimodal Interactions, Partial Information Decomposition, RUS, Mixture-of-Experts, Interaction-aware Routing
+**Keywords**: Massively Multimodal, Temporal Multimodal Interactions, Partial Information Decomposition, RUS, Mixture-of-Experts, Interaction-aware Routing  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/massively_multimodal_foundation_models_a_framework_for_capturing_interactions_wi/](https://en.papernotes.org/ICLR2026/multimodal_vlm/massively_multimodal_foundation_models_a_framework_for_capturing_interactions_wi/)  
 
 ## TL;DR
 This paper proposes the MERGE framework, which decomposes multimodal interactions into "Redundant/Unique/Synergistic (RUS)" signals across time lags using directed information. These signals then guide Mixture-of-Experts (MoE) routing—directing similar modalities to the same experts, unique modalities to different experts, and synergistic modalities to specialized cross-modal experts—significantly enhancing performance and producing interpretable expert specialization in "massively multimodal" scenarios involving dozens of heterogeneous inputs like sensors, imaging, and text.

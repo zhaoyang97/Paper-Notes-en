@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 185dc8282db805a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/talking_points_describing_and_localizing_pixels/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/talking_points_describing_and_localizing_pixels/) for clean math rendering, diagrams, and cross-venue search.
+
 # Talking Points: Describing and Localizing Pixels
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 185dc8282db805a6
 **Code**: https://matanr.github.io/Talking Points  
 **Area**: Multimodal VLM / Pixel-level Visual-Language Grounding  
 **Keywords**: Pixel-level grounding, Keypoint description, VLM, Point localization, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/talking_points_describing_and_localizing_pixels/](https://en.papernotes.org/ICLR2026/multimodal_vlm/talking_points_describing_and_localizing_pixels/)  
 
 ## TL;DR
 This paper introduces TalkingPoints, which utilizes a Point Descriptor to describe individual pixels or keypoints in an image using coarse-to-fine natural language, and a Point Localizer to regress pixel coordinates from descriptions. It evaluates and trains "whether a point is clearly described" based on localization accuracy.

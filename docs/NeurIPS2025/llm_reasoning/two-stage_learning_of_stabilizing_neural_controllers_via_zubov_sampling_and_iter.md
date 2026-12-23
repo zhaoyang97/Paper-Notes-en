@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 59229f4b3b2301e0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/two-stage_learning_of_stabilizing_neural_controllers_via_zubov_sampling_and_iter/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/two-stage_learning_of_stabilizing_neural_controllers_via_zubov_sampling_and_iter/) for clean math rendering, diagrams, and cross-venue search.
+
 # Two-Stage Learning of Stabilizing Neural Controllers via Zubov Sampling and Iterative Domain Expansion
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.01356](https://arxiv.org/abs/2506.01356)  
 **Code**: [GitHub](https://github.com/Verified-Intelligence/Two-Stage_Neural_Controller_Training)  
 **Area**: LLM Reasoning
-**Keywords**: neural controller, Lyapunov function, region of attraction, Zubov theorem, neural network verification
+**Keywords**: neural controller, Lyapunov function, region of attraction, Zubov theorem, neural network verification  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/two-stage_learning_of_stabilizing_neural_controllers_via_zubov_sampling_and_iter/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/two-stage_learning_of_stabilizing_neural_controllers_via_zubov_sampling_and_iter/)  
 
 ## TL;DR
 A two-stage training framework is proposed: the first stage estimates the region of attraction (ROA) via Zubov-guided sampling and dynamic domain expansion, while the second stage refines the result through CEGIS-based counterexample-driven training. The framework jointly learns a neural network controller and a Lyapunov function, achieving ROA volumes 5 to $1.5 \times 10^5$ times larger than baselines and verification speeds 40–10000× faster than dReal.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 68b406f6a1bd238d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/vlm_reasoning/reason_then_re-reason_cross-view_revisiting_improves_spatial_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/vlm_reasoning/reason_then_re-reason_cross-view_revisiting_improves_spatial_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reason, Then Re-reason: Cross-view Revisiting Improves Spatial Reasoning
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.11683](https://arxiv.org/abs/2606.11683)  
 **Code**: https://zhenjiemao.github.io/ReRe/ (Project Page)  
 **Area**: Multimodal VLM / Spatial Reasoning / Egocentric Video Understanding  
-**Keywords**: Spatial Reasoning, MLLM, Cross-view Verification, New View Synthesis, Training-free Inference
+**Keywords**: Spatial Reasoning, MLLM, Cross-view Verification, New View Synthesis, Training-free Inference  
+**Web**: [https://en.papernotes.org/ICML2026/vlm_reasoning/reason_then_re-reason_cross-view_revisiting_improves_spatial_reasoning/](https://en.papernotes.org/ICML2026/vlm_reasoning/reason_then_re-reason_cross-view_revisiting_improves_spatial_reasoning/)  
 
 ## TL;DR
 To address the issue where egocentric video spatial reasoning is "trapped by camera trajectories and relies on semantic priors to guess geometry," this paper proposes the training-free ReRe framework. It first forms a spatial hypothesis on the original video (Reason), then verifies or corrects the hypothesis using a new "oblique overview" video rendered from 3D geometry (Re-reason), enabling open-source MLLMs to approach closed-source SOTA on VSI-Bench / STI-Bench.

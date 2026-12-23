@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1f521b623a98a49e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/audio_speech/audio_dialogue_benchmark/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/audio_speech/audio_dialogue_benchmark/) for clean math rendering, diagrams, and cross-venue search.
+
 # Benchmarking Open-ended Audio Dialogue Understanding for Large Audio-Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.05167](https://arxiv.org/abs/2412.05167)  
 **Code**: [Project Page](https://adu-bench.github.io/)  
 **Area**: Audio & Speech / Multimodal Evaluation  
-**Keywords**: Large Audio-Language Models, audio dialogue, LALM, benchmark, ambiguity handling
+**Keywords**: Large Audio-Language Models, audio dialogue, LALM, benchmark, ambiguity handling  
+**Web**: [https://en.papernotes.org/ACL2025/audio_speech/audio_dialogue_benchmark/](https://en.papernotes.org/ACL2025/audio_speech/audio_dialogue_benchmark/)  
 
 ## TL;DR
 

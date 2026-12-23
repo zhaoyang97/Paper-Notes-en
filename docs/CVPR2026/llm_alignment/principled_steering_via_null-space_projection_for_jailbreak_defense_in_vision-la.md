@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7e4b953c485f5157
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_alignment/principled_steering_via_null-space_projection_for_jailbreak_defense_in_vision-la/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_alignment/principled_steering_via_null-space_projection_for_jailbreak_defense_in_vision-la/) for clean math rendering, diagrams, and cross-venue search.
+
 # Principled Steering via Null-space Projection for Jailbreak Defense in Vision-Language Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.22094](https://arxiv.org/abs/2603.22094)  
 **Code**: None  
 **Area**: LLM Alignment / VLM Safety  
-**Keywords**: Jailbreak Defense, Activation Steering, Null-space Projection, VLM Safety, Test-time Defense
+**Keywords**: Jailbreak Defense, Activation Steering, Null-space Projection, VLM Safety, Test-time Defense  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_alignment/principled_steering_via_null-space_projection_for_jailbreak_defense_in_vision-la/](https://en.papernotes.org/CVPR2026/llm_alignment/principled_steering_via_null-space_projection_for_jailbreak_defense_in_vision-la/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f43911d7d379571e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/dkdm_data-free_knowledge_distillation_for_diffusion_models_with_any_architecture/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/dkdm_data-free_knowledge_distillation_for_diffusion_models_with_any_architecture/) for clean math rendering, diagrams, and cross-venue search.
+
 # DKDM: Data-Free Knowledge Distillation for Diffusion Models with Any Architecture
 
 **Conference**: CVPR 2025  
 **arXiv**: [2409.03550](https://arxiv.org/abs/2409.03550)  
 **Code**: [https://github.com/qianlong0502/DKDM](https://github.com/qianlong0502/DKDM)  
 **Area**: Diffusion Models  
-**Keywords**: Data-Free Knowledge Distillation, Diffusion Models, Dynamic Iterative Distillation, Cross-Architecture Distillation, Generative Model Compression
+**Keywords**: Data-Free Knowledge Distillation, Diffusion Models, Dynamic Iterative Distillation, Cross-Architecture Distillation, Generative Model Compression  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/dkdm_data-free_knowledge_distillation_for_diffusion_models_with_any_architecture/](https://en.papernotes.org/CVPR2025/model_compression/dkdm_data-free_knowledge_distillation_for_diffusion_models_with_any_architecture/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b8068026661e0018
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/continualflow_learning_and_unlearning_with_neural_flow_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/continualflow_learning_and_unlearning_with_neural_flow_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # ContinualFlow: Learning and Unlearning with Neural Flow Matching
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.18747](https://arxiv.org/abs/2506.18747)  
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: Flow Matching, Machine Unlearning, Energy Function, Optimal Transport, Generative Models
+**Keywords**: Flow Matching, Machine Unlearning, Energy Function, Optimal Transport, Generative Models  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/continualflow_learning_and_unlearning_with_neural_flow_matching/](https://en.papernotes.org/ICML2025/image_generation/continualflow_learning_and_unlearning_with_neural_flow_matching/)  
 
 ## TL;DR
 

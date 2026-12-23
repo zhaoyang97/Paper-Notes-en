@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 732325c3e722e576
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/social_computing/measuring_and_mitigating_rapport_bias_of_large_language_models_under_multi-agent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/social_computing/measuring_and_mitigating_rapport_bias_of_large_language_models_under_multi-agent/) for clean math rendering, diagrams, and cross-venue search.
+
 # Measuring and Mitigating Rapport Bias of Large Language Models under Multi-Agent Social Interactions
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 732325c3e722e576
 **Code**: [https://anonymous.4open.science/r/KAIROS-4F71](https://anonymous.4open.science/r/KAIROS-4F71)  
 **Area**: Social Computing / Multi-Agent Systems / LLM Social Bias  
 **Keywords**: Multi-agent, rapport bias, conformity bias, social robustness, GRPO, KAIROS benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/social_computing/measuring_and_mitigating_rapport_bias_of_large_language_models_under_multi-agent/](https://en.papernotes.org/ICLR2026/social_computing/measuring_and_mitigating_rapport_bias_of_large_language_models_under_multi-agent/)  
 
 ## TL;DR
 This paper introduces the KAIROS benchmark, which precisely controls the three axes of "historical rapport × current peer behavior × model confidence" within a quiz-based multi-agent collaboration scenario. It systematically characterizes the decision-making shifts of LLMs under social pressure and finds that only GRPO incorporating multi-agent context and outcome-based rewards can improve accuracy while maintaining social robustness.

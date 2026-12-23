@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bfea47525b85e6ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/plana3r_zero-shot_metric_planar_3d_reconstruction_via_feed-forward_planar_splatt/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/plana3r_zero-shot_metric_planar_3d_reconstruction_via_feed-forward_planar_splatt/) for clean math rendering, diagrams, and cross-venue search.
+
 # Plana3R: Zero-shot Metric Planar 3D Reconstruction via Feed-Forward Planar Splatting
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.18714](https://arxiv.org/abs/2510.18714)  
 **Code**: [Project Page](https://lck666666.github.io/plana3r/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Planar 3D reconstruction, metric reconstruction, planar splatting, indoor scenes, feed-forward model
+**Keywords**: Planar 3D reconstruction, metric reconstruction, planar splatting, indoor scenes, feed-forward model  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_reconstruction/plana3r_zero-shot_metric_planar_3d_reconstruction_via_feed-forward_planar_splatt/](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/plana3r_zero-shot_metric_planar_3d_reconstruction_via_feed-forward_planar_splatt/)  
 
 ## TL;DR
 

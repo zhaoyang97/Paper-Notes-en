@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 7fb38f67c80495ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/coachme_sport_instruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/coachme_sport_instruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoachMe: Decoding Sport Elements with a Reference-Based Coaching Instruction Generation Model
 
 **Conference**: ACL 2025  
@@ -21,6 +24,7 @@ content_hash: 7fb38f67c80495ac
 **Code**: [https://motionxperts.github.io/](https://motionxperts.github.io/)  
 **Area**: Others  
 **Keywords**: sports instruction generation, pose analysis, reference comparison, motion understanding, graph convolutional networks  
+**Web**: [https://en.papernotes.org/ACL2025/others/coachme_sport_instruction/](https://en.papernotes.org/ACL2025/others/coachme_sport_instruction/)  
 
 ## TL;DR
 CoachMe is proposed to automatically generate sports-specific coaching instruction texts by comparing the differences (across both temporal and physical dimensions) between the learner's motion and a reference motion, outperforming GPT-4o by 31.6% in figure skating and 58.3% in boxing (according to G-Eval).

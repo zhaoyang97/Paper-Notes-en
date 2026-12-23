@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f360411556b7b259
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_generation/armesh_autoregressive_mesh_generation_via_next-level-of-detail_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_generation/armesh_autoregressive_mesh_generation_via_next-level-of-detail_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # ARMesh: Autoregressive Mesh Generation via Next-Level-of-Detail Prediction
 
 **Conference**: NeurIPS 2025
@@ -22,7 +25,8 @@ content_hash: f360411556b7b259
 **Code**: [Project Page](https://jblei.site/proj/armesh)  
 **Area**: 3D Generation & Editing  
 **Keywords**: 3D mesh generation, autoregressive model, level-of-detail, mesh simplification, simplicial complex
-**Institution**: The Chinese University of Hong Kong (Shenzhen), The University of Hong Kong, Tencent Hunyuan
+**Institution**: The Chinese University of Hong Kong (Shenzhen), The University of Hong Kong, Tencent Hunyuan  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_generation/armesh_autoregressive_mesh_generation_via_next-level-of-detail_prediction/](https://en.papernotes.org/NeurIPS2025/3d_generation/armesh_autoregressive_mesh_generation_via_next-level-of-detail_prediction/)  
 
 ## TL;DR
 

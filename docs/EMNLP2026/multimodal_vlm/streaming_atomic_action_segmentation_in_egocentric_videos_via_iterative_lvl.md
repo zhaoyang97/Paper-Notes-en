@@ -15,12 +15,16 @@ date: 2026-11-10
 content_hash: d1a9491229a16b7e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/multimodal_vlm/streaming_atomic_action_segmentation_in_egocentric_videos_via_iterative_lvl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/multimodal_vlm/streaming_atomic_action_segmentation_in_egocentric_videos_via_iterative_lvl/) for clean math rendering, diagrams, and cross-venue search.
+
 # Streaming Atomic Action Segmentation in Egocentric Videos via Iterative LVLM-to-Streaming Distillation
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1163/)  
 **Area**: Multimodal VLM  
-**Keywords**: Streaming Video Understanding, Egocentric Action Segmentation, Atomic Actions, Large Vision-Language Models, Iterative Streaming Distillation
+**Keywords**: Streaming Video Understanding, Egocentric Action Segmentation, Atomic Actions, Large Vision-Language Models, Iterative Streaming Distillation  
+**Web**: [https://en.papernotes.org/EMNLP2026/multimodal_vlm/streaming_atomic_action_segmentation_in_egocentric_videos_via_iterative_lvl/](https://en.papernotes.org/EMNLP2026/multimodal_vlm/streaming_atomic_action_segmentation_in_egocentric_videos_via_iterative_lvl/)  
 
 ## TL;DR
 CoTT structures offline LVLM reasoning into Chains of Temporal Transitions to extract dense atomic action pseudo-labels from unlabeled egocentric videos, distills them into a lightweight causal online model (CoTT-Lite), and leverages iterative bootstrapping to surpass its teacher and achieve competitive streaming segmentation performance without human temporal annotations.

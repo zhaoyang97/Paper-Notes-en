@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ca317ae40cf45553
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/anyecg-chat_a_generalist_ecg-mllm_for_flexible_ecg_input_and/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/anyecg-chat_a_generalist_ecg-mllm_for_flexible_ecg_input_and/) for clean math rendering, diagrams, and cross-venue search.
+
 # anyECG-chat: A Generalist ECG-MLLM for Flexible ECG Input and Multi-Task Understanding
 
 **Conference**: AAAI 2026
 **arXiv**: [2506.00942v2](https://arxiv.org/abs/2506.00942v2)  
 **Code**: [https://github.com/CuCl-2/anyECG-chat](https://github.com/CuCl-2/anyECG-chat)  
 **Area**: Multimodal VLM
-**Keywords**: ECG-MLLM, electrocardiogram, multi-task understanding, dynamic input, curriculum learning
+**Keywords**: ECG-MLLM, electrocardiogram, multi-task understanding, dynamic input, curriculum learning  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/anyecg-chat_a_generalist_ecg-mllm_for_flexible_ecg_input_and/](https://en.papernotes.org/AAAI2026/multimodal_vlm/anyecg-chat_a_generalist_ecg-mllm_for_flexible_ecg_input_and/)  
 
 ## TL;DR
 This work constructs the anyECG dataset (covering three tasks: report generation, waveform localization, and multi-ECG comparison) and proposes the anyECG-chat model. Through a dynamic ECG input mechanism supporting variable-length, few-lead, and multi-ECG inputs, and a three-stage curriculum learning strategy, anyECG-chat comprehensively outperforms existing ECG-MLLMs in OOD generalization for report generation, second-level anomalous waveform localization, and multi-ECG comparative analysis.

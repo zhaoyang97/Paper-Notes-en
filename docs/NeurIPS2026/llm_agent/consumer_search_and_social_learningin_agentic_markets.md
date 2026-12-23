@@ -13,12 +13,16 @@ date: 2026-12-01
 content_hash: 2603258930000000
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/consumer_search_and_social_learningin_agentic_markets/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/consumer_search_and_social_learningin_agentic_markets/) for clean math rendering, diagrams, and cross-venue search.
+
 # Consumer Search and Social Learning in Agentic Markets
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2603.25893](https://arxiv.org/abs/2603.25893)  
 **Area**: LLM Agent  
-**Keywords**: Agentic Markets, Consumer Search, Social Learning, Pandora's Box Problem, Information Design
+**Keywords**: Agentic Markets, Consumer Search, Social Learning, Pandora's Box Problem, Information Design  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/consumer_search_and_social_learningin_agentic_markets/](https://en.papernotes.org/NeurIPS2026/llm_agent/consumer_search_and_social_learningin_agentic_markets/)  
 
 ## TL;DR
 This paper introduces a microeconomic theoretical model of sequential consumer search and market-wide social learning in AI-mediated agentic markets, characterizing the optimal index-based search policy and demonstrating that while cheaper search consistently expands the learned firm pool and consumer surplus, more informative search under aggregate feedback can paradoxically trigger premature abandonment of viable firms and diminish long-run market welfare.

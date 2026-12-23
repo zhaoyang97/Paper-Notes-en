@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 086aaa96094dc8ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/audio_speech/sortformer_a_novel_approach_for_permutation-resolved_speaker_supervision_in_spee/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/audio_speech/sortformer_a_novel_approach_for_permutation-resolved_speaker_supervision_in_spee/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sortformer: A Novel Approach for Permutation-Resolved Speaker Supervision in Speech-to-Text Systems
 
 **Conference**: ICML 2025  
 **arXiv**: [2409.06656](https://arxiv.org/abs/2409.06656)  
 **Code**: [NVIDIA NeMo Framework](https://huggingface.co/nvidia/diar_sortformer_4spk-v1)  
 **Area**: Speech/Speaker Diarization  
-**Keywords**: Speaker Diarization, Multi-Speaker ASR, Permutation Invariant Training, Arrival Time Sorting, Sort Loss, End-to-End Diarization
+**Keywords**: Speaker Diarization, Multi-Speaker ASR, Permutation Invariant Training, Arrival Time Sorting, Sort Loss, End-to-End Diarization  
+**Web**: [https://en.papernotes.org/ICML2025/audio_speech/sortformer_a_novel_approach_for_permutation-resolved_speaker_supervision_in_spee/](https://en.papernotes.org/ICML2025/audio_speech/sortformer_a_novel_approach_for_permutation-resolved_speaker_supervision_in_spee/)  
 
 ## TL;DR
 

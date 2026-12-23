@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b7ef7e782ba4803d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/optimization/conditional_factuality_controlled_llms_with_generalization_certificates_via_conf/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/optimization/conditional_factuality_controlled_llms_with_generalization_certificates_via_conf/) for clean math rendering, diagrams, and cross-venue search.
+
 # Conditional Factuality Controlled LLMs with Generalization Certificates via Conformal Sampling
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.27403](https://arxiv.org/abs/2603.27403)  
 **Code**: [GitHub](https://github.com/) (Mentioned in paper)  
 **Area**: Optimization  
-**Keywords**: Conformal Prediction, Conditional Coverage, LLM Hallucination Control, Set-valued Prediction, PAC Guarantees
+**Keywords**: Conformal Prediction, Conditional Coverage, LLM Hallucination Control, Set-valued Prediction, PAC Guarantees  
+**Web**: [https://en.papernotes.org/CVPR2026/optimization/conditional_factuality_controlled_llms_with_generalization_certificates_via_conf/](https://en.papernotes.org/CVPR2026/optimization/conditional_factuality_controlled_llms_with_generalization_certificates_via_conf/)  
 
 ## TL;DR
 

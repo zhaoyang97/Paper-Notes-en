@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 091d5c771f20895f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/generative_adversarial_post-training_mitigates_reward_hacking_in_live_human-ai_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/generative_adversarial_post-training_mitigates_reward_hacking_in_live_human-ai_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generative Adversarial Post-Training Mitigates Reward Hacking in Live Human-AI Music Interaction
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FXm5U16vxD](https://openreview.net/forum?id=FXm5U16vxD)  
 **Code**: [https://github.com/lukewys/realchords-pytorch](https://github.com/lukewys/realchords-pytorch)  
 **Area**: Safety  
-**Keywords**: Reward Hacking, RL Post-Training, Generative Adversarial, Discriminator, Real-time Music Accompaniment, Diversity Collapse
+**Keywords**: Reward Hacking, RL Post-Training, Generative Adversarial, Discriminator, Real-time Music Accompaniment, Diversity Collapse  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/generative_adversarial_post-training_mitigates_reward_hacking_in_live_human-ai_m/](https://en.papernotes.org/ICLR2026/llm_safety/generative_adversarial_post-training_mitigates_reward_hacking_in_live_human-ai_m/)  
 
 ## TL;DR
 Addressing the reward hacking issue in real-time melody-chord accompaniment—where RL post-training "collapses into repetitive chords to exploit consistency rewards"—this paper proposes **GAPT**. It utilizes a discriminator that co-evolves with the policy to provide an adversarial reward representing "authenticity relative to real data." Combined with a two-stage adaptive update schedule, it restores output diversity to near-dataset levels without sacrificing harmonic consistency. In a real-time jamming user study with 12 professional musicians, it significantly improved adaptation speed and the sense of agency.

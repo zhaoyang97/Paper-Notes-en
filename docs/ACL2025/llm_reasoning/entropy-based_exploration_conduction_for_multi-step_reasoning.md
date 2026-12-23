@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f6056af397ee2108
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/entropy-based_exploration_conduction_for_multi-step_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/entropy-based_exploration_conduction_for_multi-step_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Entropy-based Exploration Conduction for Multi-step Reasoning
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: f6056af397ee2108
 **Code**: None  
 **Area**: LLM Reasoning  
 **Keywords**: Multi-step Reasoning, Entropy, Exploration Depth, Dynamic Adjustment, \epsilon-greedy  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/entropy-based_exploration_conduction_for_multi-step_reasoning/](https://en.papernotes.org/ACL2025/llm_reasoning/entropy-based_exploration_conduction_for_multi-step_reasoning/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: da9cc9554d09ed8e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/language_model_as_planner_and_formalizer_under_constraints/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/language_model_as_planner_and_formalizer_under_constraints/) for clean math rendering, diagrams, and cross-venue search.
+
 # Language Model as Planner and Formalizer under Constraints
 
 **Conference**: ACL 2026  
 **arXiv**: [2510.05486](https://arxiv.org/abs/2510.05486)  
 **Code**: [GitHub](https://github.com/CassieHuang22/LLM-as-Formalizer-constraints)  
 **Area**: LLM Evaluation  
-**Keywords**: Constrained Planning, LLM-as-Planner, LLM-as-Formalizer, Benchmarking, PDDL
+**Keywords**: Constrained Planning, LLM-as-Planner, LLM-as-Formalizer, Benchmarking, PDDL  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/language_model_as_planner_and_formalizer_under_constraints/](https://en.papernotes.org/ACL2026/llm_reasoning/language_model_as_planner_and_formalizer_under_constraints/)  
 
 ## TL;DR
 

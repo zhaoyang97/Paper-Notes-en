@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 137a87afb456ba0d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/reattnclip_training-free_open-vocabulary_remote_sensing_image_segmentation_via_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/reattnclip_training-free_open-vocabulary_remote_sensing_image_segmentation_via_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReAttnCLIP: Training-Free Open-Vocabulary Remote Sensing Image Segmentation via Re-defined Attention in CLIP
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Niu_ReAttnCLIP_Training-Free_Open-Vocabulary_Remote_Sensing_Image_Segmentation_via_Re-defined_Attention_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Semantic Segmentation / Open-Vocabulary / Remote Sensing  
-**Keywords**: Open-vocabulary segmentation, Remote sensing, CLIP, Training-free, Attention redefinition
+**Keywords**: Open-vocabulary segmentation, Remote sensing, CLIP, Training-free, Attention redefinition  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/reattnclip_training-free_open-vocabulary_remote_sensing_image_segmentation_via_r/](https://en.papernotes.org/CVPR2026/segmentation/reattnclip_training-free_open-vocabulary_remote_sensing_image_segmentation_via_r/)  
 
 ## TL;DR
 ReAttnCLIP decomposes the attention map of the final CLIP layer into three components—"patch↔patch, [CLS]→patch, and patch→[CLS]"—and applies specialized modifications to each. It replaces patch-patch attention with raw patch embedding similarity (enhanced by rotation and middle-layer fusion), reconstructs a more informative global [CLS] representation using middle-layer attention, and zeros out the [CLS]-to-patch column. Without any training, it achieves SOTA performance across 10 remote sensing datasets (Ours +1.7% in open-vocabulary mean IoU and +1.1% in object extraction).

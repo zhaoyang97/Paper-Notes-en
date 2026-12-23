@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 37c2a9754e83eda0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/prompting_future_driven_diffusion_model_for_hand_motion_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/prompting_future_driven_diffusion_model_for_hand_motion_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prompting Future Driven Diffusion Model for Hand Motion Prediction
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: Diffusion Models / Hand Motion Prediction  
-**Keywords**: Hand Motion Prediction, Diffusion Models, Prompt Learning, First-person/Third-person, Future-driven
+**Keywords**: Hand Motion Prediction, Diffusion Models, Prompt Learning, First-person/Third-person, Future-driven  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/prompting_future_driven_diffusion_model_for_hand_motion_prediction/](https://en.papernotes.org/ECCV2024/image_generation/prompting_future_driven_diffusion_model_for_hand_motion_prediction/)  
 
 ## TL;DR
 This paper proposes PromptFDDM, a prompt-based future-driven diffusion model for hand motion prediction. By combining a Spatial-Temporal Extractor Network (STEN) with the guidance mechanism of a Ground Truth Extractor Network (GTEN) and a Reference Data Generation Network (RDGN), alongside interactive prompt augmentation, the model achieves SOTA performance in both first-person and third-person hand motion prediction.

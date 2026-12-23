@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: 00852e2489baefc6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/cryptoface_end-to-end_encrypted_face_recognition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/cryptoface_end-to-end_encrypted_face_recognition/) for clean math rendering, diagrams, and cross-venue search.
+
 # CryptoFace: End-to-End Encrypted Face Recognition
+
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/cryptoface_end-to-end_encrypted_face_recognition/](https://en.papernotes.org/CVPR2025/human_understanding/cryptoface_end-to-end_encrypted_face_recognition/)  
 
 | Property | Value |
 |------|------|

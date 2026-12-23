@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ac348a30aa53375b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_understanding/vamos_versatile_action_models_for_video_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_understanding/vamos_versatile_action_models_for_video_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vamos: Versatile Action Models for Video Understanding
 
 **Conference**: ECCV 2024  
 **arXiv**: [2311.13627](https://arxiv.org/abs/2311.13627)  
 **Code**: [https://brown-palm.github.io/Vamos/](https://brown-palm.github.io/Vamos/)  
 **Area**: Video Understanding  
-**Keywords**: Text Representation, Large Language Models, Video Question Answering, Action Forecasting, Token Bottleneck
+**Keywords**: Text Representation, Large Language Models, Video Question Answering, Action Forecasting, Token Bottleneck  
+**Web**: [https://en.papernotes.org/ECCV2024/video_understanding/vamos_versatile_action_models_for_video_understanding/](https://en.papernotes.org/ECCV2024/video_understanding/vamos_versatile_action_models_for_video_understanding/)  
 
 ## TL;DR
 

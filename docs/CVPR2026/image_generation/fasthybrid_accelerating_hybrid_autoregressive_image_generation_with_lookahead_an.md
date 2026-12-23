@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 63d24dc2e1404db7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/fasthybrid_accelerating_hybrid_autoregressive_image_generation_with_lookahead_an/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/fasthybrid_accelerating_hybrid_autoregressive_image_generation_with_lookahead_an/) for clean math rendering, diagrams, and cross-venue search.
+
 # FastHybrid: Accelerating Hybrid Autoregressive Image Generation with Lookahead and Guided Decoding
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 63d24dc2e1404db7
 **Code**: None  
 **Area**: Autoregressive Image Generation / Diffusion Models / Inference Acceleration  
 **Keywords**: Hybrid Autoregressive Generation, Lookahead Decoding, Guided Diffusion Sampling, Inference Acceleration, MAR  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/fasthybrid_accelerating_hybrid_autoregressive_image_generation_with_lookahead_an/](https://en.papernotes.org/CVPR2026/image_generation/fasthybrid_accelerating_hybrid_autoregressive_image_generation_with_lookahead_an/)  
 
 ## TL;DR
 Addressing the bottleneck of slow diffusion denoising in "Autoregressive + Diffusion Head" hybrid image generation, FastHybrid utilizes a **lookahead branch to parallelly pre-decode several future tokens** and an **autoregressive branch to verify/correct them via cosine similarity**. By employing **guided diffusion sampling**, the denoising steps for verified tokens are compressed from 100 to 10, achieving up to 1.97× inference acceleration for MAR without training, with an FID degradation of only approximately 0.11.

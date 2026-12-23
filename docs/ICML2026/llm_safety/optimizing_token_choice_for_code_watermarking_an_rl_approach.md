@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 390fcfe6a5bf2fde
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/optimizing_token_choice_for_code_watermarking_an_rl_approach/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/optimizing_token_choice_for_code_watermarking_an_rl_approach/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optimizing Token Choice for Code Watermarking: An RL Approach
 
 **Conference**: ICML 2026  
 **arXiv**: [2508.11925](https://arxiv.org/abs/2508.11925)  
 **Code**: https://github.com/TimeLovercc/CodeTracer (Available)  
 **Area**: Safety  
-**Keywords**: Code Watermarking, GRPO, Gumbel-Top-k, Straight-Through Estimator, z-score
+**Keywords**: Code Watermarking, GRPO, Gumbel-Top-k, Straight-Through Estimator, z-score  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/optimizing_token_choice_for_code_watermarking_an_rl_approach/](https://en.papernotes.org/ICML2026/llm_safety/optimizing_token_choice_for_code_watermarking_an_rl_approach/)  
 
 ## TL;DR
 CodeTracer attaches a small watermark policy network alongside a frozen code LLM, utilizing GRPO with dual rewards (execution pass + z-score) and Gumbel-Top-k straight-through estimation to jointly learn where to watermark and which green tokens to select. It improves detection AUROC from ~70% to ~78% while maintaining near-baseline Pass@1 performance.

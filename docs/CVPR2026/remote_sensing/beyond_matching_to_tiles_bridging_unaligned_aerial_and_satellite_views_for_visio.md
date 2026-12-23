@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9b8f768d547747a8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/beyond_matching_to_tiles_bridging_unaligned_aerial_and_satellite_views_for_visio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/beyond_matching_to_tiles_bridging_unaligned_aerial_and_satellite_views_for_visio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Matching to Tiles: Bridging Unaligned Aerial and Satellite Views for Vision-Only UAV Navigation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 9b8f768d547747a8
 **Code**: https://github.com/liukejia121/bearinguav  
 **Area**: Remote Sensing / Cross-View Geo-localization  
 **Keywords**: Cross-View Geo-localization, UAV Navigation, Joint Position-Heading Regression, Cross-Attention, GNSS-denied  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/beyond_matching_to_tiles_bridging_unaligned_aerial_and_satellite_views_for_visio/](https://en.papernotes.org/CVPR2026/remote_sensing/beyond_matching_to_tiles_bridging_unaligned_aerial_and_satellite_views_for_visio/)  
 
 ## TL;DR
 Bearing-UAV abandons the "matching a UAV view to a specific satellite tile" paradigm. Instead, it utilizes 4 adjacent satellite tiles and 1 UAV view to directly **regress** the absolute coordinates and heading angle of the UAV. In scenarios with misalignment, sparse features, and cross-view discrepancies, it reduces errors by an order of magnitude compared to retrieval/matching methods (UAV view MLE reduced from ~30 m to 8.6 m) and integrates heading prediction into end-to-end navigation.

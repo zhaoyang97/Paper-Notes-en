@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0e7626bde39d5e6c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/information_retrieval/deep_research_brings_deeper_harm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/information_retrieval/deep_research_brings_deeper_harm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deep Research Brings Deeper Harm
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.11851](https://arxiv.org/abs/2510.11851)  
 **Code**: Available (mentioned in paper)  
 **Area**: Information Retrieval
-**Keywords**: deep research agent, jailbreak, safety alignment, biosecurity, plan injection
+**Keywords**: deep research agent, jailbreak, safety alignment, biosecurity, plan injection  
+**Web**: [https://en.papernotes.org/NeurIPS2025/information_retrieval/deep_research_brings_deeper_harm/](https://en.papernotes.org/NeurIPS2025/information_retrieval/deep_research_brings_deeper_harm/)  
 
 ## TL;DR
 This paper reveals critical safety vulnerabilities in Deep Research (DR) agents — even when the underlying LLM correctly refuses harmful queries, deploying it as a DR agent can still produce detailed, professional, and dangerous reports. Two targeted jailbreak methods, Plan Injection and Intent Hijack, are proposed alongside the DeepREJECT evaluation metric. Experiments on 6 LLMs demonstrate that DR agents systematically undermine alignment mechanisms.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d99d6c6b181553a8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/energy-gs_image_energy-guided_pose_alignment_gaussian_splatting_with_redesigned_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/energy-gs_image_energy-guided_pose_alignment_gaussian_splatting_with_redesigned_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Energy-GS: Image Energy-guided Pose Alignment Gaussian Splatting with redesigned pose gradient flow
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: d99d6c6b181553a8
 **Code**: https://github.com/SkylerGao/ENGS  
 **Area**: Geometric Matching & Localization  
 **Keywords**: 3D Gaussian Splatting, Camera Pose Joint Optimization, Pose Gradient Stability, Image Energy Decomposition, coarse-to-fine alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/energy-gs_image_energy-guided_pose_alignment_gaussian_splatting_with_redesigned_/](https://en.papernotes.org/CVPR2026/localization_slam/energy-gs_image_energy-guided_pose_alignment_gaussian_splatting_with_redesigned_/)  
 
 ## TL;DR
 Energy-GS utilizes only RGB images to simultaneously optimize 3D Gaussian Splatting scenes and inaccurate camera poses. By "freezing Gaussian positions," pose gradients are stabilized, and an image singular value energy decomposition is employed to simulate NeRF-like coarse-to-fine alignment. This approach achieves SOTA pose accuracy on synthetic and real datasets, with rendering quality on par with BARF/3R-GS.

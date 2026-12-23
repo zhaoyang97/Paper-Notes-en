@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: aba82c83d846fe67
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/seeing_through_the_prism_compound_controllable_restoration_of_scientific_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/seeing_through_the_prism_compound_controllable_restoration_of_scientific_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seeing Through the PRISM: Compound & Controllable Restoration of Scientific Images
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: aba82c83d846fe67
 **Code**: Available (Claimed open-source in the paper, link not provided in the cache)  
 **Area**: Image Restoration / Scientific Image Restoration  
 **Keywords**: Compound Degradation, Controllable Image Restoration, Conditional Diffusion, Contrastive Disentanglement, Scientific Images  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/seeing_through_the_prism_compound_controllable_restoration_of_scientific_images/](https://en.papernotes.org/ICLR2026/image_restoration/seeing_through_the_prism_compound_controllable_restoration_of_scientific_images/)  
 
 ## TL;DR
 PRISM combines compound degradation samples, weighted contrastive disentangled CLIP representations, and text-conditional diffusion. This allows scientific images to undergo joint restoration of multiple mixed degradations in a single pass or selective correction based on expert prompts, outperforming existing all-in-one, diffusion, and composite restoration baselines in fidelity metrics, zero-shot compound restoration, and downstream scientific tasks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a42466949f19df5d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/compose_and_fuse_revisiting_the_foundational_bottlenecks_in_multimodal_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/compose_and_fuse_revisiting_the_foundational_bottlenecks_in_multimodal_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Compose and Fuse: Revisiting the Foundational Bottlenecks in Multimodal Reasoning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=oIvIsK5AwB](https://openreview.net/forum?id=oIvIsK5AwB)  
 **Code**: To be confirmed (stated as attached in the paper)  
 **Area**: Multimodal VLM / LLM Reasoning  
-**Keywords**: Multimodal reasoning, modality fusion, logical reasoning evaluation, interpretability, attention analysis
+**Keywords**: Multimodal reasoning, modality fusion, logical reasoning evaluation, interpretability, attention analysis  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/compose_and_fuse_revisiting_the_foundational_bottlenecks_in_multimodal_reasoning/](https://en.papernotes.org/ICLR2026/vlm_reasoning/compose_and_fuse_revisiting_the_foundational_bottlenecks_in_multimodal_reasoning/)  
 
 ## TL;DR
 This paper employs an evaluation framework based on propositional logic and "six interaction modes" that split facts across modalities. It systematically demonstrates that the true bottleneck of Multimodal Large Language Model (MLLM) reasoning lies in "integration" rather than "perception." Through attention probes and causal interventions, two root causes are identified: the **task-composition bottleneck** (identification and reasoning cannot be jointly performed in a single forward pass) and the **fusion bottleneck** (modality fusion in early layers introduces bias). The authors also provide two lightweight remedies: "two-step prompting" and "early-layer attention warming."

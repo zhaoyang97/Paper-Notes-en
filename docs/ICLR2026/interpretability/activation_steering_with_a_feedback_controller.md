@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 01c434f8e0f4d7d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/activation_steering_with_a_feedback_controller/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/activation_steering_with_a_feedback_controller/) for clean math rendering, diagrams, and cross-venue search.
+
 # Activation Steering with a Feedback Controller
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=vzkEX2SwFD](https://openreview.net/forum?id=vzkEX2SwFD)  
 **Code**: https://github.com/dungnvnus/pid-steering  
 **Area**: Interpretability / Activation Steering  
-**Keywords**: Activation Steering, Control Theory, PID Controller, Steady-state Error, Safety Alignment
+**Keywords**: Activation Steering, Control Theory, PID Controller, Steady-state Error, Safety Alignment  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/activation_steering_with_a_feedback_controller/](https://en.papernotes.org/ICLR2026/interpretability/activation_steering_with_a_feedback_controller/)  
 
 ## TL;DR
 This paper reinterprets LLM activation steering as a feedback control problem in control theory. It proves that mainstream methods such as ActAdd, DirAblate, and Mean-AcT are essentially Proportional (P) controllers and thus possess inherent steady-state errors. Consequently, it proposes using a full PID controller to calculate steering vectors (PID Steering), which consistently outperforms original methods in tasks like detoxification, jailbreaking, and image style control.

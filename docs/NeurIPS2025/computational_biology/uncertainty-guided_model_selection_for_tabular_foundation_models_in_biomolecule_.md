@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 28122ee9cf8a99c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/uncertainty-guided_model_selection_for_tabular_foundation_models_in_biomolecule_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/uncertainty-guided_model_selection_for_tabular_foundation_models_in_biomolecule_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Uncertainty-Guided Model Selection for Tabular Foundation Models in Biomolecule Efficacy Prediction
 
 **Conference**: NeurIPS 2025 (Workshop: Multi-modal Foundation Models for Life Sciences)  
 **arXiv**: [2510.02476](https://arxiv.org/abs/2510.02476)  
 **Code**: None  
 **Area**: Bioinformatics, Tabular Foundation Models  
-**Keywords**: TabPFN, siRNA efficacy prediction, uncertainty-guided selection, posterior ensemble, model selection
+**Keywords**: TabPFN, siRNA efficacy prediction, uncertainty-guided selection, posterior ensemble, model selection  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/uncertainty-guided_model_selection_for_tabular_foundation_models_in_biomolecule_/](https://en.papernotes.org/NeurIPS2025/computational_biology/uncertainty-guided_model_selection_for_tabular_foundation_models_in_biomolecule_/)  
 
 ## TL;DR
 

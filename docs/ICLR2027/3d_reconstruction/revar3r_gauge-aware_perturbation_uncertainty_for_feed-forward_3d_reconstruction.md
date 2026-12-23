@@ -14,13 +14,17 @@ content_hash: 03ab802da0f4bcd6
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/3d_reconstruction/revar3r_gauge-aware_perturbation_uncertainty_for_feed-forward_3d_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/3d_reconstruction/revar3r_gauge-aware_perturbation_uncertainty_for_feed-forward_3d_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReVar3R: Gauge-Aware Perturbation Uncertainty for Feed-Forward 3D Reconstruction
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.07883](https://arxiv.org/abs/2610.07883)  
 **OpenReview**: [https://openreview.net/forum?id=mBhT7xduiY](https://openreview.net/forum?id=mBhT7xduiY)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Feed-Forward 3D Reconstruction, Uncertainty Estimation, Gauge Freedom, Similarity Alignment, Perturbation Ensemble
+**Keywords**: Feed-Forward 3D Reconstruction, Uncertainty Estimation, Gauge Freedom, Similarity Alignment, Perturbation Ensemble  
+**Web**: [https://en.papernotes.org/ICLR2027/3d_reconstruction/revar3r_gauge-aware_perturbation_uncertainty_for_feed-forward_3d_reconstruction/](https://en.papernotes.org/ICLR2027/3d_reconstruction/revar3r_gauge-aware_perturbation_uncertainty_for_feed-forward_3d_reconstruction/)  
 
 ## TL;DR
 To resolve the failure of naive perturbation variance on frozen feed-forward 3D point-map models caused by unobserved $\mathrm{Sim}(3)$ coordinate-frame freedom, this paper derives a closed-form gauge-contamination term that grows with scene extent and proposes ReVar3R, a training-free output-side estimator that robustly registers perturbed predictions to a shared similarity frame before computing per-point variance, lowering AUSE below built-in confidence in 15/18 backbone-dataset conditions.

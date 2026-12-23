@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 54224dae8a109037
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/apet_approximation-error_guided_token_compression_for_efficient_vlms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/apet_approximation-error_guided_token_compression_for_efficient_vlms/) for clean math rendering, diagrams, and cross-venue search.
+
 # ApET: Approximation-Error Guided Token Compression for Efficient VLMs
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.19870](https://arxiv.org/abs/2602.19870)  
 **Code**: [MaQianKun0/ApET](https://github.com/MaQianKun0/ApET)  
 **Area**: Multimodal VLM  
-**Keywords**: Token Compression, Visual Token Redundancy, Approximation Error, FlashAttention Compatibility, VLM Acceleration
+**Keywords**: Token Compression, Visual Token Redundancy, Approximation Error, FlashAttention Compatibility, VLM Acceleration  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/apet_approximation-error_guided_token_compression_for_efficient_vlms/](https://en.papernotes.org/CVPR2026/vlm_efficiency/apet_approximation-error_guided_token_compression_for_efficient_vlms/)  
 
 ## TL;DR
 

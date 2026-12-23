@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 2f9d0e0b63d753b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/object_detection/scatterad_temporal-topological_scattering_mechanism_for_time_series_anomaly_dete/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/object_detection/scatterad_temporal-topological_scattering_mechanism_for_time_series_anomaly_dete/) for clean math rendering, diagrams, and cross-venue search.
+
 # ScatterAD: Temporal-Topological Scattering Mechanism for Time Series Anomaly Detection
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.24414](https://arxiv.org/abs/2509.24414)  
 **Code**: [GitHub](https://github.com/jk-sounds/ScatterAD)  
 **Area**: Time Series / Anomaly Detection
-**Keywords**: time series anomaly detection, scattering mechanism, information bottleneck, temporal-topological fusion, contrastive learning, hypersphere
+**Keywords**: time series anomaly detection, scattering mechanism, information bottleneck, temporal-topological fusion, contrastive learning, hypersphere  
+**Web**: [https://en.papernotes.org/NeurIPS2025/object_detection/scatterad_temporal-topological_scattering_mechanism_for_time_series_anomaly_dete/](https://en.papernotes.org/NeurIPS2025/object_detection/scatterad_temporal-topological_scattering_mechanism_for_time_series_anomaly_dete/)  
 
 ## TL;DR
 This paper proposes *scattering* as a novel inductive bias for anomaly detection — anomalous samples are more dispersed than normal samples in the high-dimensional representation space. A dual-encoder architecture (temporal + topological) combined with hyperspherical scattering center constraints and contrastive fusion is used to learn joint temporal-topological representations, achieving best performance in 15/24 settings across 6 industrial IoT datasets.

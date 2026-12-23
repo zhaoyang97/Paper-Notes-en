@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4a946bb45949e340
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/a_deep_learning_model_of_mental_rotation_informed_by_interactive_vr_experiments/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/a_deep_learning_model_of_mental_rotation_informed_by_interactive_vr_experiments/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Deep Learning Model of Mental Rotation Informed by Interactive VR Experiments
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 4a946bb45949e340
 **Code**: https://github.com/rkhz/menrot  
 **Area**: Robotics / Spatial Reasoning / Cognitive Modeling  
 **Keywords**: mental rotation, VR interaction, equivariant representations, neuro-symbolic models, spatial reasoning  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/a_deep_learning_model_of_mental_rotation_informed_by_interactive_vr_experiments/](https://en.papernotes.org/ICML2026/interpretability/a_deep_learning_model_of_mental_rotation_informed_by_interactive_vr_experiments/)  
 
 ## TL;DR
 This paper constrains model design using VR interactive experiments and proposes a mental rotation model composed of a 3D equivariant spatial encoder, a neuro-symbolic object encoder, and an MLP for action decision-making. The model replicates human mental rotation behavior in terms of accuracy, number of actions, and partial response time trends.

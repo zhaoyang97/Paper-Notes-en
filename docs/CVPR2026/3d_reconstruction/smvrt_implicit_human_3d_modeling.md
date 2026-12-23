@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9d5413fb2a0e2738
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/smvrt_implicit_human_3d_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/smvrt_implicit_human_3d_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # SMVRT: Implicit Human 3D Modeling Using Sparse Multi-View Volumetric Reconstruction with Transformer Fusion
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fan_SMVRT_Implicit_Human_3D_Modeling_Using_Sparse_Multi_View_Volumetric_Reconstruction_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Sparse Multi-View, Implicit Occupancy Field, 3D Human Reconstruction, Transformer Feature Fusion, Voxel Grid
+**Keywords**: Sparse Multi-View, Implicit Occupancy Field, 3D Human Reconstruction, Transformer Feature Fusion, Voxel Grid  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/smvrt_implicit_human_3d_modeling/](https://en.papernotes.org/CVPR2026/3d_reconstruction/smvrt_implicit_human_3d_modeling/)  
 
 ## TL;DR
 SMVRT utilizes an end-to-end, template-free implicit occupancy field network to reconstruct clothed humans from sparse multi-view inputs (2–8 images). The core innovation lies in placing Transformer fusion modules across three stages: 2D encoding, 2D-to-3D voxel construction, and query point decoding. This allows the network to "select the most reliable views and features," effectively halving the Chamfer distance of prior SOTA methods on datasets like THUman2.0/2.1, MultiGarment, and MultiHuman.

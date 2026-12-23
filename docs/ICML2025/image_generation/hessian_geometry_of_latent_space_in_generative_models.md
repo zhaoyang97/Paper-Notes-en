@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: dd248102273b904e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/hessian_geometry_of_latent_space_in_generative_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/hessian_geometry_of_latent_space_in_generative_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hessian Geometry of Latent Space in Generative Models
 
 **Conference**: ICML2025  
 **arXiv**: [2506.10632](https://arxiv.org/abs/2506.10632)  
 **Code**: [GitHub](https://github.com/alobashev/hessian-geometry-of-diffusion-models)  
 **Area**: Generative Model Theory / Information Geometry  
-**Keywords**: Fisher Information Metric, Hessian Geometry, Latent Space Analysis, Phase Transition, Diffusion Models, Geodesics
+**Keywords**: Fisher Information Metric, Hessian Geometry, Latent Space Analysis, Phase Transition, Diffusion Models, Geodesics  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/hessian_geometry_of_latent_space_in_generative_models/](https://en.papernotes.org/ICML2025/image_generation/hessian_geometry_of_latent_space_in_generative_models/)  
 
 ## TL;DR
 

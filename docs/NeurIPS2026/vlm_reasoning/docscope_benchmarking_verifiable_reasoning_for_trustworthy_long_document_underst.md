@@ -13,13 +13,17 @@ tags:
   - "Fine-Grained Audit"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/docscope_benchmarking_verifiable_reasoning_for_trustworthy_long_document_underst/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/docscope_benchmarking_verifiable_reasoning_for_trustworthy_long_document_underst/) for clean math rendering, diagrams, and cross-venue search.
+
 # DocScope: Benchmarking Verifiable Reasoning for Trustworthy Long-Document Understanding
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.08888](https://arxiv.org/abs/2605.08888)  
 **Code**: [https://github.com/MiliLab/DocScope](https://github.com/MiliLab/DocScope)  
 **Area**: VLM Reasoning  
-**Keywords**: Multimodal Large Language Models, Long-Document QA, Verifiable Reasoning, Evidence Grounding, Fine-Grained Audit
+**Keywords**: Multimodal Large Language Models, Long-Document QA, Verifiable Reasoning, Evidence Grounding, Fine-Grained Audit  
+**Web**: [https://en.papernotes.org/NeurIPS2026/vlm_reasoning/docscope_benchmarking_verifiable_reasoning_for_trustworthy_long_document_underst/](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/docscope_benchmarking_verifiable_reasoning_for_trustworthy_long_document_underst/)  
 
 ## TL;DR
 DocScope formulates long-document QA as a four-stage structured reasoning trajectory prediction task (pages, bounding boxes, facts, answer) and shows that even among correct answers, the complete evidence-chain rate tops out at only 29%, demonstrating that end-to-end accuracy cannot proxy for reasoning verifiability.

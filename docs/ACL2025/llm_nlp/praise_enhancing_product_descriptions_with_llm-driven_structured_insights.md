@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6ddb7646ea814fe6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/praise_enhancing_product_descriptions_with_llm-driven_structured_insights/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/praise_enhancing_product_descriptions_with_llm-driven_structured_insights/) for clean math rendering, diagrams, and cross-venue search.
+
 # PRAISE: Enhancing Product Descriptions with LLM-Driven Structured Insights
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.17314](https://arxiv.org/abs/2506.17314)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: product description, attribute extraction, multi-step pipeline, e-commerce, Gemini
+**Keywords**: product description, attribute extraction, multi-step pipeline, e-commerce, Gemini  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/praise_enhancing_product_descriptions_with_llm-driven_structured_insights/](https://en.papernotes.org/ACL2025/llm_nlp/praise_enhancing_product_descriptions_with_llm-driven_structured_insights/)  
 
 ## TL;DR
 This paper proposes PRAISE, a 4-step LLM pipeline (Attribute Extraction → Cross-Product Comparison → Semantic Grouping → Structured Presentation) that automatically generates structured insights from Amazon product descriptions using Gemini 2.0 Flash. Validated on 90 products across 9 categories, the multi-step pipeline significantly outperforms single-shot generation. The extraction quality is highly correlated with product subjectivity (Arts & Crafts F1=0.82 vs. Books F1=0.36), requiring only $2R+1$ API calls per product.

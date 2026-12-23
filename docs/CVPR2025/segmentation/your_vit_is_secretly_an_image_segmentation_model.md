@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b1214f639cd203b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/your_vit_is_secretly_an_image_segmentation_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/your_vit_is_secretly_an_image_segmentation_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Your ViT is Secretly an Image Segmentation Model
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.19108](https://arxiv.org/abs/2503.19108)  
 **Code**: [https://www.tue-mps.org/eomt/](https://www.tue-mps.org/eomt/)  
 **Area**: Segmentation  
-**Keywords**: Vision Transformer, Image Segmentation, Encoder-only Architecture, Mask Annealing, DINOv2
+**Keywords**: Vision Transformer, Image Segmentation, Encoder-only Architecture, Mask Annealing, DINOv2  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/your_vit_is_secretly_an_image_segmentation_model/](https://en.papernotes.org/CVPR2025/segmentation/your_vit_is_secretly_an_image_segmentation_model/)  
 
 ## TL;DR
 This paper proposes the Encoder-only Mask Transformer (EoMT), demonstrating that with large-scale pre-training and sufficiently large models, plain ViT can achieve high-quality image segmentation without task-specific components such as CNN adapters, pixel decoders, and Transformer decoders, while being up to 4x faster.

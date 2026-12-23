@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 978f982905315da0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/hallucination/mitigating_hallucinations_in_large_vision-language_models_without_performance_de/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/hallucination/mitigating_hallucinations_in_large_vision-language_models_without_performance_de/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mitigating Hallucinations in Large Vision-Language Models without Performance Degradation
 
 **Conference**: ACL 2026 Oral  
 **arXiv**: [2604.20366](https://arxiv.org/abs/2604.20366)  
 **Code**: None  
 **Area**: Hallucination Detection  
-**Keywords**: Large Vision-Language Models, Object Hallucination, Representation Intervention, Orthogonal Projection, Selective Parameter Editing
+**Keywords**: Large Vision-Language Models, Object Hallucination, Representation Intervention, Orthogonal Projection, Selective Parameter Editing  
+**Web**: [https://en.papernotes.org/ACL2026/hallucination/mitigating_hallucinations_in_large_vision-language_models_without_performance_de/](https://en.papernotes.org/ACL2026/hallucination/mitigating_hallucinations_in_large_vision-language_models_without_performance_de/)  
 
 ## TL;DR
 This paper proposes the MPD framework, which decouples hallucination components through semantic-aware orthogonal subspace projection and selectively updates a small number of parameters most relevant to hallucinations. While reducing hallucinations by 23.4%, it maintains 97.4% of general generation capability without introducing additional inference overhead.

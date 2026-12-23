@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 3570eb03dc0c3eec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/optimization/aligned_but_blind_implicit_bias/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/optimization/aligned_but_blind_implicit_bias/) for clean math rendering, diagrams, and cross-venue search.
+
 # Aligned but Blind: Alignment Increases Implicit Bias by Reducing Awareness of Race
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.00253](https://arxiv.org/abs/2506.00253)  
 **Code**: [https://github.com/slhleosun/aligned-but-blind](https://github.com/slhleosun/aligned-but-blind)  
 **Area**: Other  
-**Keywords**: implicit bias, race blindness, alignment side-effect, activation patching, bias mitigation, LoRA intervention
+**Keywords**: implicit bias, race blindness, alignment side-effect, activation patching, bias mitigation, LoRA intervention  
+**Web**: [https://en.papernotes.org/ACL2025/optimization/aligned_but_blind_implicit_bias/](https://en.papernotes.org/ACL2025/optimization/aligned_but_blind_implicit_bias/)  
 
 ## TL;DR
 

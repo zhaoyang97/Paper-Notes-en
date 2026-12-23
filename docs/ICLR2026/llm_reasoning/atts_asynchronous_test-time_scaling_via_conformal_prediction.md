@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 15ddac67c8f94dd6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/atts_asynchronous_test-time_scaling_via_conformal_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/atts_asynchronous_test-time_scaling_via_conformal_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # ATTS: Asynchronous Test-Time Scaling via Conformal Prediction
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.15148](https://arxiv.org/abs/2509.15148)  
 **Code**: [https://github.com/menik1126/Asynchronous-Test-Time-Scaling](https://github.com/menik1126/Asynchronous-Test-Time-Scaling)  
 **Area**: LLM Inference  
-**Keywords**: Test-time scaling, speculative decoding, conformal prediction, asynchronous inference, rejection sampling
+**Keywords**: Test-time scaling, speculative decoding, conformal prediction, asynchronous inference, rejection sampling  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/atts_asynchronous_test-time_scaling_via_conformal_prediction/](https://en.papernotes.org/ICLR2026/llm_reasoning/atts_asynchronous_test-time_scaling_via_conformal_prediction/)  
 
 ## TL;DR
 This paper proposes ATTS, an asynchronous test-time scaling framework based on conformal prediction. By reframing rejection sampling as a hypothesis testing process to eliminate synchronization overhead, it achieves up to 56.7x speedup and 4.14x throughput improvement on mathematical reasoning tasks such as MATH and AIME without accuracy loss. A 1.5B/70B draft/target model combination reaches the AIME performance level of o3-mini (high).

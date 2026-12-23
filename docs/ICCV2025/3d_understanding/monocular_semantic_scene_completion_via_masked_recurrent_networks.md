@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0f10329eb65606d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_understanding/monocular_semantic_scene_completion_via_masked_recurrent_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_understanding/monocular_semantic_scene_completion_via_masked_recurrent_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Monocular Semantic Scene Completion via Masked Recurrent Networks
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.17661](https://arxiv.org/abs/2507.17661)  
 **Code**: [alanWXZ/MonoMRN](https://github.com/alanWXZ/MonoMRN)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Semantic Scene Completion, Monocular Vision, Recurrent Neural Networks, Sparse Computation, 3D Scene Understanding
+**Keywords**: Semantic Scene Completion, Monocular Vision, Recurrent Neural Networks, Sparse Computation, 3D Scene Understanding  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_understanding/monocular_semantic_scene_completion_via_masked_recurrent_networks/](https://en.papernotes.org/ICCV2025/3d_understanding/monocular_semantic_scene_completion_via_masked_recurrent_networks/)  
 
 ## TL;DR
 

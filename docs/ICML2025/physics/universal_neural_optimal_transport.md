@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 20efef7017fe19d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/physics/universal_neural_optimal_transport/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/physics/universal_neural_optimal_transport/) for clean math rendering, diagrams, and cross-venue search.
+
 # Universal Neural Optimal Transport
 
 **Conference**: ICML2025  
 **arXiv**: [2212.00133](https://arxiv.org/abs/2212.00133)  
 **Code**: [GregorKornhardt/UNOT](https://github.com/GregorKornhardt/UNOT)  
 **Area**: Optimal Transport  
-**Keywords**: Optimal Transport, Fourier Neural Operator, Sinkhorn Algorithm, Dual Potential, Adversarial Training, Bootstrap Loss
+**Keywords**: Optimal Transport, Fourier Neural Operator, Sinkhorn Algorithm, Dual Potential, Adversarial Training, Bootstrap Loss  
+**Web**: [https://en.papernotes.org/ICML2025/physics/universal_neural_optimal_transport/](https://en.papernotes.org/ICML2025/physics/universal_neural_optimal_transport/)  
 
 ## TL;DR
 

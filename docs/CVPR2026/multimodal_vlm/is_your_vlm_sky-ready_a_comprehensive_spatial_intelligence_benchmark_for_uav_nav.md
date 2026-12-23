@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9e2e25489a727bca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/is_your_vlm_sky-ready_a_comprehensive_spatial_intelligence_benchmark_for_uav_nav/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/is_your_vlm_sky-ready_a_comprehensive_spatial_intelligence_benchmark_for_uav_nav/) for clean math rendering, diagrams, and cross-venue search.
+
 # Is your VLM Sky-Ready? A Comprehensive Spatial Intelligence Benchmark for UAV Navigation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_Is_your_VLM_Sky-Ready_A_Comprehensive_Spatial_Intelligence_Benchmark_for_CVPR_2026_paper.html)  
 **Code**: https://github.com/linglingxiansen/SpatialSKy  
 **Area**: Multimodal VLM  
-**Keywords**: UAV Navigation, Spatial Intelligence, VLM benchmark, SFT+GRPO, Aerial Perspective
+**Keywords**: UAV Navigation, Spatial Intelligence, VLM benchmark, SFT+GRPO, Aerial Perspective  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/is_your_vlm_sky-ready_a_comprehensive_spatial_intelligence_benchmark_for_uav_nav/](https://en.papernotes.org/CVPR2026/multimodal_vlm/is_your_vlm_sky-ready_a_comprehensive_spatial_intelligence_benchmark_for_uav_nav/)  
 
 ## TL;DR
 This work constructs the first spatial intelligence evaluation benchmark for Unmanned Aerial Vehicle (UAV) perspectives, SpatialSky-Bench (13 fine-grained tasks in 2 categories), accompanied by a 1-million-sample automatically generated training set SpatialSky-Dataset. By employing "SFT + GRPO reinforcement fine-tuning," the authors develop a specialized model, Sky-VLM, which achieves an average score of 53.30, surpassing the strongest baseline GPT-5 (23.07) by 139.6%.

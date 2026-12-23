@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 08d8bcc582c0dbc5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/vlm_reasoning/learn_to_think_improving_multimodal_reasoning_through_vision-aware_self-improvem/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/vlm_reasoning/learn_to_think_improving_multimodal_reasoning_through_vision-aware_self-improvem/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learn to Think: Improving Multimodal Reasoning through Vision-Aware Self-Improvement Training
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.11931](https://arxiv.org/abs/2605.11931)  
 **Code**: Not mentioned  
 **Area**: Multimodal VLM / LLM Reasoning / Self-improvement  
-**Keywords**: Multimodal reasoning, Self-improvement training, Visual attention, prefix resampling, DPO
+**Keywords**: Multimodal reasoning, Self-improvement training, Visual attention, prefix resampling, DPO  
+**Web**: [https://en.papernotes.org/ICML2026/vlm_reasoning/learn_to_think_improving_multimodal_reasoning_through_vision-aware_self-improvem/](https://en.papernotes.org/ICML2026/vlm_reasoning/learn_to_think_improving_multimodal_reasoning_through_vision-aware_self-improvem/)  
 
 ## TL;DR
 VISTA transforms self-improvement training for Multimodal Large Language Models (MLLMs) into a two-stage pipeline: "supplementing samples for difficult problems via prefix resampling" and "filtering pseudo-positives through Vision-aware Attention Score (VAS)." This approach achieves an average improvement of +13.66% in mathematical and medical multimodal reasoning on Qwen2.5-VL-3B.

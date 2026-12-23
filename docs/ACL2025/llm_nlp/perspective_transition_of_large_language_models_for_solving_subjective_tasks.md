@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 019d0cb8e9dd13f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/perspective_transition_of_large_language_models_for_solving_subjective_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/perspective_transition_of_large_language_models_for_solving_subjective_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Perspective Transition of Large Language Models for Solving Subjective Tasks
 
 **Conference**: ACL 2025  
 **arXiv**: [2501.09265](https://arxiv.org/abs/2501.09265)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: Perspective Transition, Subjective Tasks, Confidence Ranking, ICL, Metaphor/Sarcasm/Stance Detection
+**Keywords**: Perspective Transition, Subjective Tasks, Confidence Ranking, ICL, Metaphor/Sarcasm/Stance Detection  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/perspective_transition_of_large_language_models_for_solving_subjective_tasks/](https://en.papernotes.org/ACL2025/llm_nlp/perspective_transition_of_large_language_models_for_solving_subjective_tasks/)  
 
 ## TL;DR
 

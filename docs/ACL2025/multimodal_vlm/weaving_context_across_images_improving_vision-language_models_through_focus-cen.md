@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 694bd8846ec36cee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/weaving_context_across_images_improving_vision-language_models_through_focus-cen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/weaving_context_across_images_improving_vision-language_models_through_focus-cen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Weaving Context Across Images: Improving Vision-Language Models through Focus-Centric Visual Chains
 
 **Conference**: ACL 2025  
 **arXiv**: [2504.20199](https://arxiv.org/abs/2504.20199)  
 **Code**: [GitHub - VISC](https://github.com/zhangjuntian/VISC)  
 **Area**: Multimodal VLMs  
-**Keywords**: Multi-image Reasoning, Vision-Language Models, Data Synthesis, Chain-of-Thought, Multimodal Reasoning
+**Keywords**: Multi-image Reasoning, Vision-Language Models, Data Synthesis, Chain-of-Thought, Multimodal Reasoning  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/weaving_context_across_images_improving_vision-language_models_through_focus-cen/](https://en.papernotes.org/ACL2025/multimodal_vlm/weaving_context_across_images_improving_vision-language_models_through_focus-cen/)  
 
 ## TL;DR
 

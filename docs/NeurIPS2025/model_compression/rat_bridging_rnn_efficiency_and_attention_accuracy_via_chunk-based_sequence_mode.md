@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b65437770bcd2be1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/rat_bridging_rnn_efficiency_and_attention_accuracy_via_chunk-based_sequence_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/rat_bridging_rnn_efficiency_and_attention_accuracy_via_chunk-based_sequence_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # RAT: Bridging RNN Efficiency and Attention Accuracy via Chunk-based Sequence Modeling
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.04416](https://arxiv.org/abs/2507.04416)  
 **Code**: [GitHub](https://github.com/CLAIRE-Labo/RAT)  
 **Area**: Model Compression
-**Keywords**: Efficient Sequence Modeling, Chunk-based Architecture, RNN-Attention Hybrid, Long Context, Linear Complexity
+**Keywords**: Efficient Sequence Modeling, Chunk-based Architecture, RNN-Attention Hybrid, Long Context, Linear Complexity  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/rat_bridging_rnn_efficiency_and_attention_accuracy_via_chunk-based_sequence_mode/](https://en.papernotes.org/NeurIPS2025/model_compression/rat_bridging_rnn_efficiency_and_attention_accuracy_via_chunk-based_sequence_mode/)  
 
 ## TL;DR
 

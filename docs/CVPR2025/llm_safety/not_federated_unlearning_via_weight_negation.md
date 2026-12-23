@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 160d6ea14637ceb5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_safety/not_federated_unlearning_via_weight_negation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_safety/not_federated_unlearning_via_weight_negation/) for clean math rendering, diagrams, and cross-venue search.
+
 # NoT: Federated Unlearning via Weight Negation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.05657](https://arxiv.org/abs/2503.05657)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Federated Unlearning, Weight Negation, Inter-layer Co-adaptation, Privacy Protection, Model Perturbation
+**Keywords**: Federated Unlearning, Weight Negation, Inter-layer Co-adaptation, Privacy Protection, Model Perturbation  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_safety/not_federated_unlearning_via_weight_negation/](https://en.papernotes.org/CVPR2025/llm_safety/not_federated_unlearning_via_weight_negation/)  
 
 ## TL;DR
 This paper proposes the NoT algorithm, which achieves unlearning by multiplying the weights of specific layers of the global model by -1 (negating) to disrupt inter-layer co-adaptation, followed by fine-tuning with retained data to recover performance. It requires no extra storage or access to target data, and significantly outperforms seven baseline methods on CIFAR-10/100 and Caltech-101 with the lowest communication and computational overheads.

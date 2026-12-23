@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: 01383ee03231747c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/reinforcement_learning/learning_while_scheduling_jobs_under_context-dependent_service_rates_an_anytime_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/reinforcement_learning/learning_while_scheduling_jobs_under_context-dependent_service_rates_an_anytime_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning While Scheduling Jobs under Context-Dependent Service Rates: An Anytime Rate-Optimal Algorithm
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.06006](https://arxiv.org/abs/2610.06006)  
 **OpenReview**: [https://openreview.net/forum?id=ZZ2jyq4qFC](https://openreview.net/forum?id=ZZ2jyq4qFC)  
 **Area**: Reinforcement Learning  
-**Keywords**: contextual queueing bandits, logistic bandits, queue length regret, anytime rate-optimal algorithm, capacity slack
+**Keywords**: contextual queueing bandits, logistic bandits, queue length regret, anytime rate-optimal algorithm, capacity slack  
+**Web**: [https://en.papernotes.org/ICLR2027/reinforcement_learning/learning_while_scheduling_jobs_under_context-dependent_service_rates_an_anytime_/](https://en.papernotes.org/ICLR2027/reinforcement_learning/learning_while_scheduling_jobs_under_context-dependent_service_rates_an_anytime_/)  
 
 ## TL;DR
 This paper introduces WISE, an anytime horizon-free algorithm for contextual queueing bandits that achieves rate-optimal $\widetilde{\mathcal{O}}(t^{-1/2})$ queue length regret under a weaker capacity slack condition and no feature covariance lower bound, while also proving sharpened minimax lower bounds including the first $\epsilon^{-2}$ capacity-slack lower bound.

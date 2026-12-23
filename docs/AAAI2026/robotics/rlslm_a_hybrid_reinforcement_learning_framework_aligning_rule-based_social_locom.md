@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ff1547eede06e739
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/robotics/rlslm_a_hybrid_reinforcement_learning_framework_aligning_rule-based_social_locom/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/robotics/rlslm_a_hybrid_reinforcement_learning_framework_aligning_rule-based_social_locom/) for clean math rendering, diagrams, and cross-venue search.
+
 # RLSLM: A Hybrid Reinforcement Learning Framework Aligning Rule-Based Social Locomotion Model with Human Social Norms
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.11323](https://arxiv.org/abs/2511.11323)  
 **Code**: [github.com/kouyitian/RLSLM](https://github.com/kouyitian/RLSLM)  
 **Area**: Reinforcement Learning
-**Keywords**: Social Navigation, Reinforcement Learning, Social Locomotion Model, VR Experiment, Human-Robot Interaction
+**Keywords**: Social Navigation, Reinforcement Learning, Social Locomotion Model, VR Experiment, Human-Robot Interaction  
+**Web**: [https://en.papernotes.org/AAAI2026/robotics/rlslm_a_hybrid_reinforcement_learning_framework_aligning_rule-based_social_locom/](https://en.papernotes.org/AAAI2026/robotics/rlslm_a_hybrid_reinforcement_learning_framework_aligning_rule-based_social_locom/)  
 
 ## TL;DR
 

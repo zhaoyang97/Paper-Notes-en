@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 1539efb9f67271a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/learned_meta-tokens_for_language_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/learned_meta-tokens_for_language_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learned Meta-Tokens for Language Modeling
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 1539efb9f67271a0
 **Code**: TBD  
 **Area**: LLM Pre-training / Long Context / Mechanistic Interpretability  
 **Keywords**: meta-token, meta-attention, length generalization, positional encoding sharpening, context compression, rate-distortion  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/learned_meta-tokens_for_language_modeling/](https://en.papernotes.org/ICLR2026/llm_pretraining/learned_meta-tokens_for_language_modeling/)  
 
 ## TL;DR
 During pre-training, a set of learnable **meta-tokens** is randomly injected into sequences, paired with a sparse **meta-attention** that flows exclusively between meta-tokens. This enables these tokens to compress and "cache" previous context as content anchors, allowing small models trained on <100B tokens to achieve length generalization up to 2× the context window, while providing an information-theoretic explanation of "meta-tokens sharpening positional encodings."

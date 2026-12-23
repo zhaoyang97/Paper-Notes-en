@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bbd26126d776c512
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_efficiency/from_shortcut_to_induction_head_how_data_diversity_shapes_algorithm_selection_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_efficiency/from_shortcut_to_induction_head_how_data_diversity_shapes_algorithm_selection_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Shortcut to Induction Head: How Data Diversity Shapes Algorithm Selection in Transformers
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.18634](https://arxiv.org/abs/2512.18634)  
 **Code**: None  
 **Area**: LLM Efficiency / Mechanistic Interpretability
-**Keywords**: Induction Head, Positional Shortcut, Data Diversity, Algorithm Selection, OOD Generalization
+**Keywords**: Induction Head, Positional Shortcut, Data Diversity, Algorithm Selection, OOD Generalization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_efficiency/from_shortcut_to_induction_head_how_data_diversity_shapes_algorithm_selection_in/](https://en.papernotes.org/NeurIPS2025/llm_efficiency/from_shortcut_to_induction_head_how_data_diversity_shapes_algorithm_selection_in/)  
 
 ## TL;DR
 This paper provides rigorous theoretical analysis demonstrating that the diversity of pretraining data—characterized by the *max-sum ratio*—determines whether a single-layer Transformer learns a generalizable induction head or a non-OOD-generalizing positional shortcut, and derives a closed-form optimal pretraining distribution that promotes induction head formation.

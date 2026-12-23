@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2bb43a6cb3a99391
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/segment_anything_even_occluded/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/segment_anything_even_occluded/) for clean math rendering, diagrams, and cross-venue search.
+
 # Segment Anything, Even Occluded
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.06261](https://arxiv.org/abs/2503.06261)  
 **Code**: None  
 **Area**: Autonomous Driving  
-**Keywords**: Occlusion Segmentation, SAM Adaptation, Synthetic Dataset, Zero-shot Generalization, Foundation Models
+**Keywords**: Occlusion Segmentation, SAM Adaptation, Synthetic Dataset, Zero-shot Generalization, Foundation Models  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/segment_anything_even_occluded/](https://en.papernotes.org/CVPR2025/autonomous_driving/segment_anything_even_occluded/)  
 
 ## TL;DR
 

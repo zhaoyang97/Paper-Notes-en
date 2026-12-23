@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dbcc10e37310b6d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/pour_a_provably_optimal_method_for_unlearning_representations_via_neural_collaps/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/pour_a_provably_optimal_method_for_unlearning_representations_via_neural_collaps/) for clean math rendering, diagrams, and cross-venue search.
+
 # POUR: A Provably Optimal Method for Unlearning Representations via Neural Collapse
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.19339](https://arxiv.org/abs/2511.19339)  
 **Code**: https://github.com/ale256/representation_unlearning (Available)  
 **Area**: Safety  
-**Keywords**: Machine Unlearning, Representation Unlearning, Neural Collapse, ETF, Orthogonal Projection
+**Keywords**: Machine Unlearning, Representation Unlearning, Neural Collapse, ETF, Orthogonal Projection  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/pour_a_provably_optimal_method_for_unlearning_representations_via_neural_collaps/](https://en.papernotes.org/CVPR2026/llm_safety/pour_a_provably_optimal_method_for_unlearning_representations_via_neural_collaps/)  
 
 ## TL;DR
 Aiming at the problem where existing machine unlearning methods only modify the classification head while forgotten class information remains in the features, this paper elevates "unlearning" to the representation level. Using the geometry of the simplex-ETF in Neural Collapse, it proves that "removing a class = orthogonal projection along its direction results in an ETF remaining an ETF." This result yields the closed-form projection operator POUR-P and its distillation variant POUR-D. These methods refresh both class-level and representation-level unlearning metrics on CIFAR-10/100 and PathMNIST, and provide a formal proof of optimality under the definition of representation-level weak unlearning.

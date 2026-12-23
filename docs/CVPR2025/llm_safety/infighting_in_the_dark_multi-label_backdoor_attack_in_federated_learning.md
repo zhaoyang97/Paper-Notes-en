@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 00fa2913f59e552b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_safety/infighting_in_the_dark_multi-label_backdoor_attack_in_federated_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_safety/infighting_in_the_dark_multi-label_backdoor_attack_in_federated_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Infighting in the Dark: Multi-Label Backdoor Attack in Federated Learning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2409.19601](https://arxiv.org/abs/2409.19601)  
 **Code**: Mentioned to be open-source in the paper  
 **Area**: Safety  
-**Keywords**: Federated learning, backdoor attack, multi-label backdoor, in-distribution mapping, adversarial adaptation
+**Keywords**: Federated learning, backdoor attack, multi-label backdoor, in-distribution mapping, adversarial adaptation  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_safety/infighting_in_the_dark_multi-label_backdoor_attack_in_federated_learning/](https://en.papernotes.org/CVPR2025/llm_safety/infighting_in_the_dark_multi-label_backdoor_attack_in_federated_learning/)  
 
 ## TL;DR
 

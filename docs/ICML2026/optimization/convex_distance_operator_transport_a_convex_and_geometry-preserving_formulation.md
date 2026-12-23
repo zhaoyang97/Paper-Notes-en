@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c4e660f4c74ac518
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/convex_distance_operator_transport_a_convex_and_geometry-preserving_formulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/convex_distance_operator_transport_a_convex_and_geometry-preserving_formulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Convex Distance Operator Transport: A Convex and Geometry-Preserving Formulation
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.02047](https://arxiv.org/abs/2606.02047)  
 **Code**: N/A  
 **Area**: Optimization  
-**Keywords**: Optimal Transport, Gromov–Wasserstein, Distance Operator, Convex Optimization, Frank–Wolfe
+**Keywords**: Optimal Transport, Gromov–Wasserstein, Distance Operator, Convex Optimization, Frank–Wolfe  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/convex_distance_operator_transport_a_convex_and_geometry-preserving_formulation/](https://en.papernotes.org/ICML2026/optimization/convex_distance_operator_transport_a_convex_and_geometry-preserving_formulation/)  
 
 ## TL;DR
 This paper proposes CDOT (Convex Distance Operator Transport). By "operatorizing" the distance matrices and coupling of each metric space and replacing the non-convex squared pairwise distance difference in FGW with $\|D_X T_\pi - T_\pi D_Y\|_{\mathrm{HS}}^2$, it achieves a framework for heterogeneous space alignment that is **strictly convex with respect to the coupling $\pi$**, while remaining a valid pseudo-metric and possessing finite-sample risk bounds.

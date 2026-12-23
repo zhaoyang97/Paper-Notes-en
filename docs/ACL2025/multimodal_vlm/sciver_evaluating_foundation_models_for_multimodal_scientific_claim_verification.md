@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ad92e0c27d509e7f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/sciver_evaluating_foundation_models_for_multimodal_scientific_claim_verification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/sciver_evaluating_foundation_models_for_multimodal_scientific_claim_verification/) for clean math rendering, diagrams, and cross-venue search.
+
 # SciVer: Evaluating Foundation Models for Multimodal Scientific Claim Verification
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.15569](https://arxiv.org/abs/2506.15569)  
 **Code**: [QDRhhhh/SciVer](https://github.com/QDRhhhh/SciVer)  
 **Area**: Multimodal VLM / Scientific Literature Understanding  
-**Keywords**: Scientific Claim Verification, Multimodal Reasoning, Benchmark Evaluation, Foundation Models, Evidence Annotation
+**Keywords**: Scientific Claim Verification, Multimodal Reasoning, Benchmark Evaluation, Foundation Models, Evidence Annotation  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/sciver_evaluating_foundation_models_for_multimodal_scientific_claim_verification/](https://en.papernotes.org/ACL2025/multimodal_vlm/sciver_evaluating_foundation_models_for_multimodal_scientific_claim_verification/)  
 
 ## TL;DR
 

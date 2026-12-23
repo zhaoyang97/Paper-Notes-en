@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3390f08e26388520
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/quamo_quaternion_motion_kinematics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/quamo_quaternion_motion_kinematics/) for clean math rendering, diagrams, and cross-venue search.
+
 # QuaMo: Quaternion Motions for Vision-based 3D Human Kinematics Capture
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.19580](https://arxiv.org/abs/2601.19580)  
 **Code**: Yes (mentioned as "available" in the paper, links to be public)  
 **Area**: Human Understanding / 3D Vision  
-**Keywords**: Quaternion Kinematics, 3D Human Motion Capture, State-Space Models, PD Controller, Acceleration Enhancement
+**Keywords**: Quaternion Kinematics, 3D Human Motion Capture, State-Space Models, PD Controller, Acceleration Enhancement  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/quamo_quaternion_motion_kinematics/](https://en.papernotes.org/ICLR2026/human_understanding/quamo_quaternion_motion_kinematics/)  
 
 ## TL;DR
 

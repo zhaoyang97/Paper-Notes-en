@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 1cae26b1914b1b4c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/hallucination/zero-source_llm_hallucination_detection_with_human-like_criteria_probing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/hallucination/zero-source_llm_hallucination_detection_with_human-like_criteria_probing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Zero-source LLM Hallucination Detection with Human-like Criteria Probing
 
 **Conference**: ICML2026  
 **arXiv**: [2606.12900](https://arxiv.org/abs/2606.12900)  
 **Code**: https://github.com/TRISKEL10N/HCPD  
 **Area**: Hallucination Detection / LLM Safety  
-**Keywords**: Hallucination Detection, Zero-source constraints, Multi-criteria probing, GRPO, Weakly supervised alignment
+**Keywords**: Hallucination Detection, Zero-source constraints, Multi-criteria probing, GRPO, Weakly supervised alignment  
+**Web**: [https://en.papernotes.org/ICML2026/hallucination/zero-source_llm_hallucination_detection_with_human-like_criteria_probing/](https://en.papernotes.org/ICML2026/hallucination/zero-source_llm_hallucination_detection_with_human-like_criteria_probing/)  
 
 ## TL;DR
 HCPD treats "zero-source hallucination detection" (where only Q&A pairs are available, without access to internal model states or external knowledge bases) as a multi-criteria probe mimicking human evaluation. An LLM agent adaptively generates a set of interpretable evaluation criteria, assigns weights, scores per criterion, and computes a weighted trustworthiness score. Using weakly supervised semantic consistency and GRPO to train the agent, and multi-sampling aggregation during inference, the method significantly outperforms existing approaches in AUROC across four QA datasets and multiple target models.

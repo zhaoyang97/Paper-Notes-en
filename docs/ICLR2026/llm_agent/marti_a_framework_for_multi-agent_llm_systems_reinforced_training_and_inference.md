@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0473ec944bea8ad2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/marti_a_framework_for_multi-agent_llm_systems_reinforced_training_and_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/marti_a_framework_for_multi-agent_llm_systems_reinforced_training_and_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # MARTI: A Framework for Multi-Agent LLM Systems Reinforced Training and Inference
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 0473ec944bea8ad2
 **Code**: [https://github.com/TsinghuaC3I/MARTI](https://github.com/TsinghuaC3I/MARTI)  
 **Area**: LLM Agent  
 **Keywords**: Multi-Agent System, Reinforcement Learning, LLM Reasoning, Credit Assignment, Reward Shaping  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/marti_a_framework_for_multi-agent_llm_systems_reinforced_training_and_inference/](https://en.papernotes.org/ICLR2026/llm_agent/marti_a_framework_for_multi-agent_llm_systems_reinforced_training_and_inference/)  
 
 ## TL;DR
 MARTI unifies "multi-agent reasoning" and "distributed RL training" into an open-source framework. By utilizing centralized environment interaction and reward allocation, it dispatches each agent's trajectories and rewards back to their respective policy trainers. This enables multiple LLM agents to be trained together via RL during collaboration, achieving a higher mathematical reasoning upper bound than a single agent under the same inference budget.

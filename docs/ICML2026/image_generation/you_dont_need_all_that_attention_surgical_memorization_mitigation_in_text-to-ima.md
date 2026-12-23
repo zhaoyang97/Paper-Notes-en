@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 69eec7acc71f2055
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/you_dont_need_all_that_attention_surgical_memorization_mitigation_in_text-to-ima/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/you_dont_need_all_that_attention_surgical_memorization_mitigation_in_text-to-ima/) for clean math rendering, diagrams, and cross-venue search.
+
 # You Don't Need All That Attention: Surgical Memorization Mitigation in Text-to-Image Diffusion Models
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 69eec7acc71f2055
 **Code**: https://github.com/kairanzhao/GUARD  
 **Area**: Image Generation / Diffusion Models / Memorization Mitigation  
 **Keywords**: Text-to-Image Diffusion Models, Training Data Memorization, Inference-time Mitigation, cross-attention, GUARD  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/you_dont_need_all_that_attention_surgical_memorization_mitigation_in_text-to-ima/](https://en.papernotes.org/ICML2026/image_generation/you_dont_need_all_that_attention_surgical_memorization_mitigation_in_text-to-ima/)  
 
 ## TL;DR
 This paper proposes GUARD, an inference-time framework for mitigating memorization in text-to-image diffusion models. By introducing "repulsion" from the original memorized prompt and "attraction" toward a safe conditional prediction into the standard classifier-free guidance, and instantiating the positive target through dynamic cross-attention spike detection and attenuation, GUARD reduces the replication of training images while maintaining image quality and prompt alignment.

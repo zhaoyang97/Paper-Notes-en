@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 10b4b53b98243246
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/mvlm_template-free_tracking_via_vision-language_margin_confidence_and_memory-gat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/mvlm_template-free_tracking_via_vision-language_margin_confidence_and_memory-gat/) for clean math rendering, diagrams, and cross-venue search.
+
 # MVLM: Template-Free Tracking via Vision-Language Margin Confidence and Memory-Gated Tracking
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Park_MVLM_Template-Free_Tracking_via_Vision-Language_Margin_Confidence_and_Memory-Gated_Tracking_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://mvlm-tft.github.io)  
 **Area**: Multimodal VLM / Visual Tracking  
-**Keywords**: Template-free tracking, language-guided, vision-language correlation, confidence gating, relocalization
+**Keywords**: Template-free tracking, language-guided, vision-language correlation, confidence gating, relocalization  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/mvlm_template-free_tracking_via_vision-language_margin_confidence_and_memory-gat/](https://en.papernotes.org/CVPR2026/multimodal_vlm/mvlm_template-free_tracking_via_vision-language_margin_confidence_and_memory-gat/)  
 
 ## TL;DR
 MVLM proposes a single-object tracking paradigm that **uses only natural language without any initial bounding boxes or visual templates**: it localizes targets through vision-language correlation and designs a confidence metric that integrates "correlation margin + classification margin + temporal memory" to dynamically switch between "compact ROI local search" and "full-image relocalization," achieving state-of-the-art (SOTA) pure language-based tracking on TNL2K, LaSOT, OTB99, and MGIT benchmarks.

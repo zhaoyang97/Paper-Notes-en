@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a4b6bc54fffe3643
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/unit_unified_multimodal_chain-of-thought_test-time_scaling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/unit_unified_multimodal_chain-of-thought_test-time_scaling/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniT: Unified Multimodal Chain-of-Thought Test-time Scaling
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: a4b6bc54fffe3643
 **Code**: TBD  
 **Area**: Multimodal VLM  
 **Keywords**: Unified Multimodal Model, Test-time Scaling, Multimodal Chain-of-Thought, Iterative Refinement, Agentic Data Synthesis  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/unit_unified_multimodal_chain-of-thought_test-time_scaling/](https://en.papernotes.org/CVPR2026/vlm_reasoning/unit_unified_multimodal_chain-of-thought_test-time_scaling/)  
 
 ## TL;DR
 UniT transfers "test-time scaling" from language models to unified multimodal models. By using a multi-model agent pipeline to synthesize "generate→reflect→refine" multi-round Chain-of-Thought (CoT) data, it finetunes a single unified model (Bagel) to iteratively generate, verify, and correct images during inference. Controlled by "budget forcing" over the number of generation rounds, UniT achieves significant improvements in compositional generation, multi-round editing, and visual reasoning.

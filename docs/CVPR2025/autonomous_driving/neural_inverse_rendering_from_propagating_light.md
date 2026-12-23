@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: edd88afec54eee70
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/neural_inverse_rendering_from_propagating_light/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/neural_inverse_rendering_from_propagating_light/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Inverse Rendering from Propagating Light
 
 **Conference**: CVPR 2025  
 **arXiv**: [2506.05347](https://arxiv.org/abs/2506.05347)  
 **Code**: [https://anaghmalik.com/InvProp](https://anaghmalik.com/InvProp)  
 **Area**: Autonomous Driving  
-**Keywords**: Time-Resolved Inverse Rendering, LiDAR, Indirect Illumination, Radiance Caching, Physics-Based Rendering
+**Keywords**: Time-Resolved Inverse Rendering, LiDAR, Indirect Illumination, Radiance Caching, Physics-Based Rendering  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/neural_inverse_rendering_from_propagating_light/](https://en.papernotes.org/CVPR2025/autonomous_driving/neural_inverse_rendering_from_propagating_light/)  
 
 ## TL;DR
 

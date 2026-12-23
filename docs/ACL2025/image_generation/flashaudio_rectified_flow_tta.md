@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 74c16ecd811286e1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/image_generation/flashaudio_rectified_flow_tta/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/image_generation/flashaudio_rectified_flow_tta/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlashAudio: Rectified Flows for Fast and High-Fidelity Text-to-Audio Generation
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 74c16ecd811286e1
 **Code**: [https://github.com/liuhuadai/FlashAudio](https://github.com/liuhuadai/FlashAudio)  
 **Area**: Image Generation  
 **Keywords**: Text-to-Audio, Rectified Flow, Fast Generation, Diffusion Model Acceleration, Single-Step Generation  
+**Web**: [https://en.papernotes.org/ACL2025/image_generation/flashaudio_rectified_flow_tta/](https://en.papernotes.org/ACL2025/image_generation/flashaudio_rectified_flow_tta/)  
 
 ## TL;DR
 This paper introduces Rectified Flow to text-to-audio generation. By leveraging bifocal samplers to optimize timestep distribution, immiscible flow to minimize total data-noise distance, and anchored optimization to correct CFG guidance errors, the proposed method achieves single-step generation with a FAD of 1.49, outperforming 100-step diffusion models while reaching a generation speed of 400x real-time.

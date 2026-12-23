@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fe7a681357afa70c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_alignment/laser_learning_to_adaptively_select_reward_models_with_multi-armed_bandits/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_alignment/laser_learning_to_adaptively_select_reward_models_with_multi-armed_bandits/) for clean math rendering, diagrams, and cross-venue search.
+
 # LASeR: Learning to Adaptively Select Reward Models with Multi-Armed Bandits
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2410.01735](https://arxiv.org/abs/2410.01735)  
 **Code**: [https://github.com/duykhuongnguyen/LASeR-MAB](https://github.com/duykhuongnguyen/LASeR-MAB)  
 **Area**: Alignment / RLHF
-**Keywords**: reward model selection, multi-armed bandits, iterative training, DPO, multi-RM alignment
+**Keywords**: reward model selection, multi-armed bandits, iterative training, DPO, multi-RM alignment  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_alignment/laser_learning_to_adaptively_select_reward_models_with_multi-armed_bandits/](https://en.papernotes.org/NeurIPS2025/llm_alignment/laser_learning_to_adaptively_select_reward_models_with_multi-armed_bandits/)  
 
 ## TL;DR
 

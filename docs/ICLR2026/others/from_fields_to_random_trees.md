@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b0572c7aecf5dff7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/from_fields_to_random_trees/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/from_fields_to_random_trees/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Fields to Random Trees
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: b0572c7aecf5dff7
 **Code**: [https://github.com/LOGO-CUHKSZ/From-fields-to-random-trees](https://github.com/LOGO-CUHKSZ/From-fields-to-random-trees)  
 **Area**: Probabilistic Graphical Models / Combinatorial Optimization  
 **Keywords**: MRF, MAP inference, Random Spanning Trees, Belief Propagation, Effective Resistance, Wilson's Algorithm  
+**Web**: [https://en.papernotes.org/ICLR2026/others/from_fields_to_random_trees/](https://en.papernotes.org/ICLR2026/others/from_fields_to_random_trees/)  
 
 ## TL;DR
 This paper proposes the SPT method: by **uniformly sampling random spanning trees** from the underlying graph of a Markov Random Field (MRF) to break loops, the originally NP-hard MAP inference is decomposed into a series of exactly solvable subproblems on trees. After correcting edge weights using effective resistance and merging results, SPT significantly outperforms LBP / TRBP on sparse and locally connected graphs.

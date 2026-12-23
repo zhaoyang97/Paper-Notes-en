@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bdd221d61d4a8319
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/dissecting_and_mitigating_diffusion_bias_via_mechanistic_interpretability/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/dissecting_and_mitigating_diffusion_bias_via_mechanistic_interpretability/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dissecting and Mitigating Diffusion Bias via Mechanistic Interpretability
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.20483](https://arxiv.org/abs/2503.20483)  
 **Code**: [Project Page](https://foundation-model-research.github.io/difflens)  
 **Area**: Image Generation  
-**Keywords**: Diffusion bias, mechanistic interpretability, sparse autoencoders, bias features, bias mitigation
+**Keywords**: Diffusion bias, mechanistic interpretability, sparse autoencoders, bias features, bias mitigation  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/dissecting_and_mitigating_diffusion_bias_via_mechanistic_interpretability/](https://en.papernotes.org/CVPR2025/image_generation/dissecting_and_mitigating_diffusion_bias_via_mechanistic_interpretability/)  
 
 ## TL;DR
 This paper proposes the DiffLens framework, which disentangles the internal neurons of diffusion models into a monosemantic feature space using sparse autoencoders (k-SAEs), and then localizes specific features driving bias generation through gradient-based attribution. This enables fine-grained control and mitigation of social biases such as gender and race while maintaining image quality.

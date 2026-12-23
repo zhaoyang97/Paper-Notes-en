@@ -15,6 +15,9 @@ date: 2026-10-30
 content_hash: c701c9c4501eb86a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_safety/textseal_a_localized_llm_watermark_for_provenance_distillation_protection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_safety/textseal_a_localized_llm_watermark_for_provenance_distillation_protection/) for clean math rendering, diagrams, and cross-venue search.
+
 # TextSeal: A Localized LLM Watermark for Provenance & Distillation Protection
 
 **Conference**: NeurIPS 2026  
@@ -23,6 +26,7 @@ content_hash: c701c9c4501eb86a
 **Code**: [https://github.com/facebookresearch/textseal](https://github.com/facebookresearch/textseal)  
 **Area**: Safety  
 **Keywords**: LLM watermarking, distortion-free sampling, dual-key routing, entropy-weighted detection, multi-region localization, distillation radioactivity  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_safety/textseal_a_localized_llm_watermark_for_provenance_distillation_protection/](https://en.papernotes.org/NeurIPS2026/llm_safety/textseal_a_localized_llm_watermark_for_provenance_distillation_protection/)  
 
 ## TL;DR
 

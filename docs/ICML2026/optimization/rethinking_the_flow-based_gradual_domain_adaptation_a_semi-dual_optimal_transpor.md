@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1e279f8b6d1cadb4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/rethinking_the_flow-based_gradual_domain_adaptation_a_semi-dual_optimal_transpor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/rethinking_the_flow-based_gradual_domain_adaptation_a_semi-dual_optimal_transpor/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking the Flow-Based Gradual Domain Adaptation: A Semi-Dual Optimal Transport Perspective
 
 **Conference**: ICML2026  
 **arXiv**: [2602.01179](https://arxiv.org/abs/2602.01179)  
 **Code**: To be confirmed  
 **Area**: Optimization / Optimal Transport / Gradual Domain Adaptation  
-**Keywords**: Gradual Domain Adaptation, Semi-Dual Optimal Transport, Gradient Flow, Entropy Regularization, Adversarial Training Stability
+**Keywords**: Gradual Domain Adaptation, Semi-Dual Optimal Transport, Gradient Flow, Entropy Regularization, Adversarial Training Stability  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/rethinking_the_flow-based_gradual_domain_adaptation_a_semi-dual_optimal_transpor/](https://en.papernotes.org/ICML2026/optimization/rethinking_the_flow-based_gradual_domain_adaptation_a_semi-dual_optimal_transpor/)  
 
 ## TL;DR
 This paper reformulates flow-based Gradual Domain Adaptation (GDA), which typically constructs intermediate domains, as an Entropy-regularized Semi-dual Unbalanced Optimal Transport (E-SUOT) problem. By **bypassing explicit Probability Density Function (PDF) estimation** of the target domain and directly learning a sequence of transport maps to push source samples toward the target, the method consistently outperforms existing GDA/UDA approaches on Portraits, MNIST-rot, and Office-Home.

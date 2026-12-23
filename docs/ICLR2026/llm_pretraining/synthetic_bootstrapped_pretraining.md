@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0c04886ce4a4f946
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/synthetic_bootstrapped_pretraining/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/synthetic_bootstrapped_pretraining/) for clean math rendering, diagrams, and cross-venue search.
+
 # Synthetic Bootstrapped Pretraining
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5CfsI9FoAs](https://openreview.net/forum?id=5CfsI9FoAs)  
 **Code**: None  
 **Area**: LLM Pretraining / Synthetic Data / Data Efficiency  
-**Keywords**: Synthetic Pretraining, Inter-document Correlation, Bootstrapping, Conditional Synthesizer, Bayesian Concept Model
+**Keywords**: Synthetic Pretraining, Inter-document Correlation, Bootstrapping, Conditional Synthesizer, Bayesian Concept Model  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/synthetic_bootstrapped_pretraining/](https://en.papernotes.org/ICLR2026/llm_pretraining/synthetic_bootstrapped_pretraining/)  
 
 ## TL;DR
 SBP (Synthetic Bootstrapped Pretraining) extracts semantically similar document pairs from pretraining corpora, trains a conditional synthesizer to "generate related $d_2$ given $d_1$," and then scales it across the entire corpus to synthesize a large volume of new documents for joint pretraining with real data. In compute-matched 1T token settings for 3B and 6B models, it consistently exceeds strong repetition baselines and recovers up to approximately 60% of the gains achieved by an oracle (which has 20x more unique data).

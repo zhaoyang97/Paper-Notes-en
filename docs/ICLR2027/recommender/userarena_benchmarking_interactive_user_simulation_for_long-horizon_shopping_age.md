@@ -14,6 +14,9 @@ content_hash: c146784194bd74ea
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/recommender/userarena_benchmarking_interactive_user_simulation_for_long-horizon_shopping_age/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/recommender/userarena_benchmarking_interactive_user_simulation_for_long-horizon_shopping_age/) for clean math rendering, diagrams, and cross-venue search.
+
 # UserArena: Benchmarking Interactive User Simulation for Long-Horizon Shopping Agents
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=E3oxNn1S47](https://openreview.net/forum?id=E3oxNn1S47)  
 **Code**: [https://github.com/RecGPT-Team/UserArena](https://github.com/RecGPT-Team/UserArena)  
 **Area**: Recommender Systems  
-**Keywords**: User Simulation, Agentic Recommendation, Long-Horizon Benchmark, On-Policy Trajectory Distillation, Offline A/B Validation
+**Keywords**: User Simulation, Agentic Recommendation, Long-Horizon Benchmark, On-Policy Trajectory Distillation, Offline A/B Validation  
+**Web**: [https://en.papernotes.org/ICLR2027/recommender/userarena_benchmarking_interactive_user_simulation_for_long-horizon_shopping_age/](https://en.papernotes.org/ICLR2027/recommender/userarena_benchmarking_interactive_user_simulation_for_long-horizon_shopping_age/)  
 
 ## TL;DR
 This paper introduces UserArena, a real-world e-commerce interactive benchmark with cross-session trajectories, a five-level fidelity protocol, and production A/B validation, and proposes On-Policy Trajectory Distillation (OPTD) to provide intent-guided, trust-region-regularized token-level supervision on student rollouts, achieving the strongest single/cross-session fidelity and closest reproduction of online ranking-policy effects.

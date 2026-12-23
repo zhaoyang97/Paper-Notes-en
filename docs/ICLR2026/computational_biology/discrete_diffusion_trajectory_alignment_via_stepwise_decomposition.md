@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 879ceacd9a568b39
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/discrete_diffusion_trajectory_alignment_via_stepwise_decomposition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/discrete_diffusion_trajectory_alignment_via_stepwise_decomposition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Discrete Diffusion Trajectory Alignment via Stepwise Decomposition
 
 **Conference**: ICLR2026  
@@ -23,6 +26,7 @@ content_hash: 879ceacd9a568b39
 **Area**: Computational Biology  
 **Keywords**: discrete diffusion, preference optimization, RLHF, trajectory alignment, stepwise decomposition  
 **Authors**: Jiaqi Han, Austin Wang, Minkai Xu, Wenda Chu, Meihua Dang, Haotian Ye, Huayu Chen, Yisong Yue, Stefano Ermon (Stanford, Caltech, Tsinghua)  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/discrete_diffusion_trajectory_alignment_via_stepwise_decomposition/](https://en.papernotes.org/ICLR2026/computational_biology/discrete_diffusion_trajectory_alignment_via_stepwise_decomposition/)  
 
 ## TL;DR
 

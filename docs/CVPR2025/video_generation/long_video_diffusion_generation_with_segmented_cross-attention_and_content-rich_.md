@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 037592c2e9d220fb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/long_video_diffusion_generation_with_segmented_cross-attention_and_content-rich_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/long_video_diffusion_generation_with_segmented_cross-attention_and_content-rich_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Presto: Long Video Diffusion Generation with Segmented Cross-Attention and Content-Rich Video Data Curation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.01316](https://arxiv.org/abs/2412.01316)  
 **Code**: [https://presto-video.github.io](https://presto-video.github.io) (Project Page)  
 **Area**: Diffusion Models / Video Generation  
-**Keywords**: Long Video Generation, Segmented Cross-Attention, Video Data Curation, DiT
+**Keywords**: Long Video Generation, Segmented Cross-Attention, Video Data Curation, DiT  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/long_video_diffusion_generation_with_segmented_cross-attention_and_content-rich_/](https://en.papernotes.org/CVPR2025/video_generation/long_video_diffusion_generation_with_segmented_cross-attention_and_content-rich_/)  
 
 ## TL;DR
 

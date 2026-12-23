@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d8272a3b8516aba7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/graspall_adaptive_structural_compensation_from_illumination_variation_for_roboti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/graspall_adaptive_structural_compensation_from_illumination_variation_for_roboti/) for clean math rendering, diagrams, and cross-venue search.
+
 # GraspALL: Adaptive Structural Compensation from Illumination Variation for Robotic Garment Grasping in Any Low-Light Conditions
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: d8272a3b8516aba7
 **Code**: https://github.com/Zhonghaifeng6/GraspALL (Available)  
 **Area**: Robotics / Embodied AI  
 **Keywords**: Garment Grasping, Illumination Adaptation, Multimodal Fusion, RGB-D, Service Robots  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/graspall_adaptive_structural_compensation_from_illumination_variation_for_roboti/](https://en.papernotes.org/CVPR2026/robotics/graspall_adaptive_structural_compensation_from_illumination_variation_for_roboti/)  
 
 ## TL;DR
 GraspALL encodes continuously varying illumination into a set of learnable "luminance curves," using estimated light levels to **dynamically regulate** the fusion weights of RGB and depth (non-RGB) features. This generates illumination-consistent garment grasping representations under arbitrary low-light conditions, improving the grasp success rate by 32–44% over baselines on a self-constructed multi-illumination garment dataset.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9d4bd12eef00a57a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/can_we_further_elicit_reasoning_in_llms_critic-guided_planning_with_retrieval-au/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/can_we_further_elicit_reasoning_in_llms_critic-guided_planning_with_retrieval-au/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can We Further Elicit Reasoning in LLMs? Critic-Guided Planning with Retrieval-Augmentation for Solving Challenging Tasks
 
 **Conference**: ACL 2025  
 **Link**: [ACL Anthology](https://aclanthology.org/2025.acl-long.1244/)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: Critic-Guided Planning, Retrieval-Augmentation, Monte Carlo Tree Search, Sub-goal Decomposition, Competitive Programming
+**Keywords**: Critic-Guided Planning, Retrieval-Augmentation, Monte Carlo Tree Search, Sub-goal Decomposition, Competitive Programming  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/can_we_further_elicit_reasoning_in_llms_critic-guided_planning_with_retrieval-au/](https://en.papernotes.org/ACL2025/llm_nlp/can_we_further_elicit_reasoning_in_llms_critic-guided_planning_with_retrieval-au/)  
 
 ## TL;DR
 

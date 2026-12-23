@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4297d04eda104b6f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/dataset_distillation_for_pre-trained_self-supervised_vision_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/dataset_distillation_for_pre-trained_self-supervised_vision_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dataset Distillation for Pre-Trained Self-Supervised Vision Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.16674](https://arxiv.org/abs/2511.16674)  
 **Code**: [https://georgecazenavette.github.io/linear-gm](https://georgecazenavette.github.io/linear-gm)  
 **Area**: Interpretability
-**Keywords**: dataset distillation, self-supervised learning, linear probing, gradient matching, CLIP/DINO
+**Keywords**: dataset distillation, self-supervised learning, linear probing, gradient matching, CLIP/DINO  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/dataset_distillation_for_pre-trained_self-supervised_vision_models/](https://en.papernotes.org/NeurIPS2025/interpretability/dataset_distillation_for_pre-trained_self-supervised_vision_models/)  
 
 ## TL;DR
 This paper proposes Linear Gradient Matching, a dataset distillation method for pre-trained self-supervised vision models. A single synthetic image per class suffices to train a linear classifier approaching full-dataset performance, and the distilled images transfer across model architectures.

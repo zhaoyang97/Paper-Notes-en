@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 99f5ad3ef040c6de
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/learning_to_see_and_act_task-aware_virtual_view_exploration_for_robotic_manipula/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/learning_to_see_and_act_task-aware_virtual_view_exploration_for_robotic_manipula/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to See and Act: Task-Aware Virtual View Exploration for Robotic Manipulation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2508.05186](https://arxiv.org/abs/2508.05186)  
 **Code**: [Yes](https://github.com/) (TAVP)  
 **Area**: Robotics/Embodied AI  
-**Keywords**: View Exploration, Multi-task Manipulation, Mixture-of-Experts, Virtual View Rendering, Reinforcement Learning
+**Keywords**: View Exploration, Multi-task Manipulation, Mixture-of-Experts, Virtual View Rendering, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/learning_to_see_and_act_task-aware_virtual_view_exploration_for_robotic_manipula/](https://en.papernotes.org/CVPR2026/robotics/learning_to_see_and_act_task-aware_virtual_view_exploration_for_robotic_manipula/)  
 
 ## TL;DR
 

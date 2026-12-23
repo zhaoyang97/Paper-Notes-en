@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 60b109e117e79246
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/foam_frequency_and_operator_error-based_adaptive_damping_method_for_reducing_sta/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/foam_frequency_and_operator_error-based_adaptive_damping_method_for_reducing_sta/) for clean math rendering, diagrams, and cross-venue search.
+
 # FOAM: Frequency and Operator Error-Based Adaptive Damping Method for Reducing Staleness-Oriented Error for Shampoo
 
 **Conference**: ICML2026  
 **arXiv**: [2606.02365](https://arxiv.org/abs/2606.02365)  
 **Code**: https://github.com/REAL-KENTECH/FOAM.git (Available)  
 **Area**: Optimizer / Second-order Preconditioning / Numerical Stability  
-**Keywords**: Shampoo, Adaptive Damping, EVD Frequency, Preconditioner Staleness, Kronecker Decomposition
+**Keywords**: Shampoo, Adaptive Damping, EVD Frequency, Preconditioner Staleness, Kronecker Decomposition  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/foam_frequency_and_operator_error-based_adaptive_damping_method_for_reducing_sta/](https://en.papernotes.org/ICML2026/optimization/foam_frequency_and_operator_error-based_adaptive_damping_method_for_reducing_sta/)  
 
 ## TL;DR
 FOAM couples Shampoo's damping coefficient $\epsilon$ and eigenvalue decomposition (EVD) trigger frequency into a feedback control loop via a "relative operator error proxy $h_t$" that can be cheaply estimated in the stale eigenspace. It reduces EVD calls by over 80% on large model training while maintaining convergence quality.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2ace5c69ace3e042
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/revisionllm_recursive_vision-language_model_for_temporal_grounding_in_hour-long_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/revisionllm_recursive_vision-language_model_for_temporal_grounding_in_hour-long_/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReVisionLLM: Recursive Vision-Language Model for Temporal Grounding in Hour-Long Videos
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.14901](https://arxiv.org/abs/2411.14901)  
 **Code**: [https://github.com/Tanveer81/ReVisionLLM](https://github.com/Tanveer81/ReVisionLLM)  
 **Area**: Multimodal VLM  
-**Keywords**: Long-form Video Temporal Grounding, Recursive Vision-Language Model, Hierarchical Adapter, Progressive Training, Video Understanding
+**Keywords**: Long-form Video Temporal Grounding, Recursive Vision-Language Model, Hierarchical Adapter, Progressive Training, Video Understanding  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/revisionllm_recursive_vision-language_model_for_temporal_grounding_in_hour-long_/](https://en.papernotes.org/CVPR2025/multimodal_vlm/revisionllm_recursive_vision-language_model_for_temporal_grounding_in_hour-long_/)  
 
 ## TL;DR
 

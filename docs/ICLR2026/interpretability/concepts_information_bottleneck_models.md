@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 48f08a44e2bde478
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/concepts_information_bottleneck_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/concepts_information_bottleneck_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Concepts' Information Bottleneck Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.14626](https://arxiv.org/abs/2602.14626)  
 **Code**: Yes (mentioned in paper)  
 **Area**: Interpretability  
-**Keywords**: Concept Bottleneck Models, Information Bottleneck, Interpretability, Regularization, Concept Leakage
+**Keywords**: Concept Bottleneck Models, Information Bottleneck, Interpretability, Regularization, Concept Leakage  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/concepts_information_bottleneck_models/](https://en.papernotes.org/ICLR2026/interpretability/concepts_information_bottleneck_models/)  
 
 ## TL;DR
 Information Bottleneck (IB) regularization is introduced at the concept layer of Concept Bottleneck Models (CBM) to learn minimal sufficient concept representations by penalizing $I(X;C)$ while preserving $I(C;Y)$. This consistently improves predictive performance and concept intervention reliability across six CBM variants and three benchmarks.

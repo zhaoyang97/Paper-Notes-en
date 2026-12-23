@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: fcafa743e2bd4564
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/hearing_the_room_through_the_shape_of_the_drum_modal-guided_sound_recovery_from_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/hearing_the_room_through_the_shape_of_the_drum_modal-guided_sound_recovery_from_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hearing the Room Through the Shape of the Drum: Modal-Guided Sound Recovery from Multi-Point Surface Vibrations
 
 **Conference**: CVPR 2026  
 **Paper**: [Project Page / CVF Open Access](https://shaibagon.github.io/hearing_the_shape_of_the_drum)  
 **Code**: None (Project page only, includes audio demos)  
 **Area**: Visual Sound Recovery / Computational Imaging / Multi-modal  
-**Keywords**: Speckle vibrometry, visual microphone, vibration modes, physical forward model, sound recovery
+**Keywords**: Speckle vibrometry, visual microphone, vibration modes, physical forward model, sound recovery  
+**Web**: [https://en.papernotes.org/CVPR2026/others/hearing_the_room_through_the_shape_of_the_drum_modal-guided_sound_recovery_from_/](https://en.papernotes.org/CVPR2026/others/hearing_the_room_through_the_shape_of_the_drum_modal-guided_sound_recovery_from_/)  
 
 ## TL;DR
 Addressing "hard" objects with poor response and strong resonance (drumheads, laptops, photo frames), this work utilizes speckle vibrometry to capture dual-axis vibrations from a 10×10 grid on the object surface. A physical forward model is derived to link "scene sound → multi-point vibrations" using the object's vibration modes as a bridge. By inverting this model via optimization, dozens of noisy vibration channels are fused into a single denoised, de-resonated sound, achieving quality significantly superior to single-point speckle vibrometry and classical signal processing fusion (averaging, delay-and-sum).

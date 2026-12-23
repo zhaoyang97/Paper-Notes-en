@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: d8dde9aeac7a1b54
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/limited_generalizability_in_argument_mining_state-of-the-art_models_learn_datase/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/limited_generalizability_in_argument_mining_state-of-the-art_models_learn_datase/) for clean math rendering, diagrams, and cross-venue search.
+
 # Limited Generalizability in Argument Mining: State-Of-The-Art Models Learn Datasets, Not Arguments
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.22137](https://arxiv.org/abs/2505.22137)  
 **Code**: [Limited-Generalizability](https://github.com/marcfeger/Limited-Generalizability)  
 **Area**: Other  
-**Keywords**: argument mining, generalization, shortcut learning, cross-dataset evaluation, BERT transformers
+**Keywords**: argument mining, generalization, shortcut learning, cross-dataset evaluation, BERT transformers  
+**Web**: [https://en.papernotes.org/ACL2025/others/limited_generalizability_in_argument_mining_state-of-the-art_models_learn_datase/](https://en.papernotes.org/ACL2025/others/limited_generalizability_in_argument_mining_state-of-the-art_models_learn_datase/)  
 
 ## TL;DR
 

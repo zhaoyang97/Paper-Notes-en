@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 235d8ca4de6082f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/foundhand_large-scale_domain-specific_learning_for_controllable_hand_image_gener/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/foundhand_large-scale_domain-specific_learning_for_controllable_hand_image_gener/) for clean math rendering, diagrams, and cross-venue search.
+
 # FoundHand: Large-Scale Domain-Specific Learning for Controllable Hand Image Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.02690](https://arxiv.org/abs/2412.02690)  
 **Code**: [https://ivl.cs.brown.edu/research/foundhand.html](https://ivl.cs.brown.edu/research/foundhand.html)  
 **Area**: Diffusion Models / Image Generation / 3D Vision  
-**Keywords**: Hand Image Generation, Domain-Specific Diffusion Models, 2D Keypoint Control, Hand Gesture Transfer, Novel View Synthesis
+**Keywords**: Hand Image Generation, Domain-Specific Diffusion Models, 2D Keypoint Control, Hand Gesture Transfer, Novel View Synthesis  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/foundhand_large-scale_domain-specific_learning_for_controllable_hand_image_gener/](https://en.papernotes.org/CVPR2025/image_generation/foundhand_large-scale_domain-specific_learning_for_controllable_hand_image_gener/)  
 
 ## TL;DR
 This paper proposes FoundHand, a domain-specific diffusion model trained on a tens-of-millions-scale hand dataset (FoundHand-10M). By employing 2D keypoint heatmaps as a universal control representation, FoundHand achieves precise control over hand poses/viewpoints and preserves identity appearance, demonstrating zero-shot emergent capabilities such as correcting deformed hands, video generation, and hand-object interaction videos.

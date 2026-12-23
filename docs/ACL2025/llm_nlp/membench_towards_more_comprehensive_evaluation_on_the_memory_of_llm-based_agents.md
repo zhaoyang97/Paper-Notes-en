@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0c9487d0a1a80dd8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/membench_towards_more_comprehensive_evaluation_on_the_memory_of_llm-based_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/membench_towards_more_comprehensive_evaluation_on_the_memory_of_llm-based_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # MemBench: Towards More Comprehensive Evaluation on the Memory of LLM-based Agents
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.21605](https://arxiv.org/abs/2506.21605)  
 **Code**: [https://github.com/import-myself/Membench](https://github.com/import-myself/Membench)  
 **Area**: LLM NLP / Agent Memory  
-**Keywords**: memory evaluation, LLM agent, reflective memory, factual memory, benchmark
+**Keywords**: memory evaluation, LLM agent, reflective memory, factual memory, benchmark  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/membench_towards_more_comprehensive_evaluation_on_the_memory_of_llm-based_agents/](https://en.papernotes.org/ACL2025/llm_nlp/membench_towards_more_comprehensive_evaluation_on_the_memory_of_llm-based_agents/)  
 
 ## TL;DR
 This work constructs MemBench, the first evaluation benchmark for LLM Agent memory capabilities that simultaneously covers two interaction scenarios (participation/observation), two memory levels (factual/reflective), and four evaluation metrics (accuracy/recall/capacity/efficiency). Evaluations across seven memory mechanisms demonstrate that simple RetrievalMemory performs best under large-scale memory conditions ($100\text{K}$ tokens) with an accuracy of $0.833$, while complex mechanisms (MemGPT, GenerativeAgent) fail to show advantages.

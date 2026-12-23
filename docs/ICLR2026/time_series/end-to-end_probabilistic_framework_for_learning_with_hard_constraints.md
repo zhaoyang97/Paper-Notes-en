@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0ffa96349b190665
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/end-to-end_probabilistic_framework_for_learning_with_hard_constraints/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/end-to-end_probabilistic_framework_for_learning_with_hard_constraints/) for clean math rendering, diagrams, and cross-venue search.
+
 # End-to-End Probabilistic Framework for Learning with Hard Constraints
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=RPowYXiRmW](https://openreview.net/forum?id=RPowYXiRmW)  
 **Code**: [amazon-science/probharde2e](https://github.com/amazon-science/probharde2e)  
 **Area**: Time Series / Scientific Machine Learning  
-**Keywords**: Hard constraints, probabilistic forecasting, differentiable projection layer, CRPS, uncertainty quantification
+**Keywords**: Hard constraints, probabilistic forecasting, differentiable projection layer, CRPS, uncertainty quantification  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/end-to-end_probabilistic_framework_for_learning_with_hard_constraints/](https://en.papernotes.org/ICLR2026/time_series/end-to-end_probabilistic_framework_for_learning_with_hard_constraints/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 26fff90230cfb69e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_generation/gvgen_text-to-3d_generation_with_volumetric_representation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_generation/gvgen_text-to-3d_generation_with_volumetric_representation/) for clean math rendering, diagrams, and cross-venue search.
+
 # GVGEN: Text-to-3D Generation with Volumetric Representation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.12957](https://arxiv.org/abs/2403.12957)  
 **Code**: [https://gvgen.github.io/](https://gvgen.github.io/)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Text-to-3D, 3D Gaussian, Volumetric Representation, Feed-forward Generation, Diffusion Model
+**Keywords**: Text-to-3D, 3D Gaussian, Volumetric Representation, Feed-forward Generation, Diffusion Model  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_generation/gvgen_text-to-3d_generation_with_volumetric_representation/](https://en.papernotes.org/ECCV2024/3d_generation/gvgen_text-to-3d_generation_with_volumetric_representation/)  
 
 ## TL;DR
 

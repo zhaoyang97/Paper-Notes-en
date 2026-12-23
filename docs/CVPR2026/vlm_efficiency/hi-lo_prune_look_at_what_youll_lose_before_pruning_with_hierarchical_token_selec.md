@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2976bd39bffbd24d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/hi-lo_prune_look_at_what_youll_lose_before_pruning_with_hierarchical_token_selec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/hi-lo_prune_look_at_what_youll_lose_before_pruning_with_hierarchical_token_selec/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hi-Lo Prune: Look at What You'll Lose before Pruning with Hierarchical Token Selection  
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 2976bd39bffbd24d
 **Code**: https://github.com/sealost/Hi-Lo_Prune  
 **Area**: Model Compression / Multimodal VLM / Inference Acceleration  
 **Keywords**: Visual token pruning, training-free, multimodal large models, attention fusion, inference acceleration  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/hi-lo_prune_look_at_what_youll_lose_before_pruning_with_hierarchical_token_selec/](https://en.papernotes.org/CVPR2026/vlm_efficiency/hi-lo_prune_look_at_what_youll_lose_before_pruning_with_hierarchical_token_selec/)  
 
 ## TL;DR  
 To address the high inference cost caused by excessive visual tokens in Multimodal Large Language Models (MLLMs), this paper proposes a training-free pruning method, Hi-Lo Prune. Following the core philosophy of "look at what you'll lose before pruning," it employs a coarse-to-fine hierarchical selection to define a preserved token set and a "most valuable discarded token" candidate set. Prune-Aware Fusion then migrates information from the candidate set to the preserved set in shallow layers via augmented attention, followed by a one-time removal of remaining tokens at a designated layer. This approach consistently outperforms existing methods on Qwen2/2.5/3-VL and LLaVA, even when pruning 90% of tokens.  

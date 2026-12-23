@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dc41fd2d11b7545a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/code_intelligence/mose_hierarchical_self-distillation_enhances_early_layer_embeddings/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/code_intelligence/mose_hierarchical_self-distillation_enhances_early_layer_embeddings/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoSE: Hierarchical Self-Distillation Enhances Early Layer Embeddings
 
 **Conference**: AAAI 2026
 **arXiv**: [2503.03008](https://arxiv.org/abs/2503.03008)  
 **Code**: [HuggingFace](https://huggingface.co/modularStarEncoder)  
 **Area**: Code Intelligence
-**Keywords**: Self-distillation, Multi-exit network, Code retrieval, Early exit, Modular deployment
+**Keywords**: Self-distillation, Multi-exit network, Code retrieval, Early exit, Modular deployment  
+**Web**: [https://en.papernotes.org/AAAI2026/code_intelligence/mose_hierarchical_self-distillation_enhances_early_layer_embeddings/](https://en.papernotes.org/AAAI2026/code_intelligence/mose_hierarchical_self-distillation_enhances_early_layer_embeddings/)  
 
 ## TL;DR
 This paper proposes ModularStarEncoder (MoSE), a 1B-parameter multi-exit encoder that significantly enhances early-layer representations via a novel self-distillation mechanism in which higher layers guide the training of lower layers. MoSE surpasses all open-source models on code understanding tasks such as CodeSearchNet while supporting flexible compute–accuracy tradeoff deployment.

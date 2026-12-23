@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 9d8616df3b41472d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/fq-petr_fully_quantized_position_embedding_transformation_fo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/fq-petr_fully_quantized_position_embedding_transformation_fo/) for clean math rendering, diagrams, and cross-venue search.
+
 # FQ-PETR: Fully Quantized Position Embedding Transformation for Multi-View 3D Object Detection
 
 **Conference**: AAAI 2026
 **arXiv**: [2502.15488](https://arxiv.org/abs/2502.15488)  
 **Code**: [https://github.com/JiangYongYu1/FQ-PETR](https://github.com/JiangYongYu1/FQ-PETR)  
 **Area**: Autonomous Driving
-**Keywords**: 3D Object Detection, Quantization, PETR, Position Encoding, Autonomous Driving
+**Keywords**: 3D Object Detection, Quantization, PETR, Position Encoding, Autonomous Driving  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/fq-petr_fully_quantized_position_embedding_transformation_fo/](https://en.papernotes.org/AAAI2026/autonomous_driving/fq-petr_fully_quantized_position_embedding_transformation_fo/)  
 
 ## TL;DR
 This work presents the first fully INT8-quantized deployment of PETR-series 3D detectors. It introduces three key components: a quantization-friendly LiDAR-ray position encoding (QFPE) to resolve multi-modal feature magnitude mismatch, a dual-lookup table (DULUT) for efficient approximation of nonlinear operators, and quantization after numerical stabilization (QANS) to prevent softmax attention distortion. Across PETR/StreamPETR/PETRv2/MV2D, W8A8 quantization incurs less than 1% mAP loss while reducing latency by 75% (3.9× speedup).

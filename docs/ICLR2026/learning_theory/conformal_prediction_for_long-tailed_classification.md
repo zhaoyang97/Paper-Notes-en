@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 4a2fda768df701d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/conformal_prediction_for_long-tailed_classification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/conformal_prediction_for_long-tailed_classification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Conformal Prediction for Long-Tailed Classification
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=8L83ZbFDjk](https://openreview.net/forum?id=8L83ZbFDjk)  
 **Code**: https://github.com/tiffanyding/long-tail-conformal  
 **Area**: Learning Theory / Uncertainty Quantification / Conformal Prediction  
-**Keywords**: Conformal Prediction, Long-tailed Classification, Class-conditional Coverage, Prediction Sets, Coverage-size Trade-off
+**Keywords**: Conformal Prediction, Long-tailed Classification, Class-conditional Coverage, Prediction Sets, Coverage-size Trade-off  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/conformal_prediction_for_long-tailed_classification/](https://en.papernotes.org/ICLR2026/learning_theory/conformal_prediction_for_long-tailed_classification/)  
 
 ## TL;DR
 To address the dilemma in long-tailed classification where prediction sets are either small but miss rare classes or have good coverage but are excessively large, this paper proposes two conformal prediction methods that maintain marginal coverage guarantees: a new scoring function, PAS (Prevalence-Adjusted Softmax, which optimally trades off set size and macro-coverage), and a new procedure, INTERP-Q (Linearly interpolating Classwise and Standard quantile thresholds to slide along the trade-off). These methods significantly improve the trade-off between set size and class-conditional coverage on Pl@ntNet-300K (1081 classes) and iNaturalist-2018 (8142 classes).

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 318545d36d39482f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/the_persistence_of_neural_collapse_despite_low-rank_bias/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/the_persistence_of_neural_collapse_despite_low-rank_bias/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Persistence of Neural Collapse Despite Low-Rank Bias
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2410.23169](https://arxiv.org/abs/2410.23169)  
 **Code**: None  
 **Area**: Deep Learning Theory
-**Keywords**: Neural Collapse, Low-Rank Bias, Deep Unconstrained Feature Model, Loss Landscape, Schatten Quasi-Norm
+**Keywords**: Neural Collapse, Low-Rank Bias, Deep Unconstrained Feature Model, Loss Landscape, Schatten Quasi-Norm  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/the_persistence_of_neural_collapse_despite_low-rank_bias/](https://en.papernotes.org/NeurIPS2025/others/the_persistence_of_neural_collapse_despite_low-rank_bias/)  
 
 ## TL;DR
 

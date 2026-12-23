@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: d473205f4c2b415c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/improving_the_trade-off_between_watermark_strength_and_speculative_sampling_effi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/improving_the_trade-off_between_watermark_strength_and_speculative_sampling_effi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving the Trade-off Between Watermark Strength and Speculative Sampling Efficiency for Language Models
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: d473205f4c2b415c
 **Code**: [GitHub](https://github.com/hwq0726/watermark-tradeoff)  
 **Area**: AI Safety  
 **Keywords**: LLM Watermarking, Speculative Sampling, Watermark Strength, Sampling Efficiency, Pareto Frontier, Pseudo-random Acceptance  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/improving_the_trade-off_between_watermark_strength_and_speculative_sampling_effi/](https://en.papernotes.org/ICLR2026/llm_safety/improving_the_trade-off_between_watermark_strength_and_speculative_sampling_effi/)  
 
 ## TL;DR
 

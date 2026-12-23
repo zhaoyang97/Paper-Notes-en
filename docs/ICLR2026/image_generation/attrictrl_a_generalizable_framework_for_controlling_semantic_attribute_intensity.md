@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 7c32462a84baeea6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/attrictrl_a_generalizable_framework_for_controlling_semantic_attribute_intensity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/attrictrl_a_generalizable_framework_for_controlling_semantic_attribute_intensity/) for clean math rendering, diagrams, and cross-venue search.
+
 # AttriCtrl: A Generalizable Framework for Controlling Semantic Attribute Intensity in Diffusion Models
 
 **Conference**: ICLR 2026  
 **Code**: [https://github.com/CD22104/AttriCtrl](https://github.com/CD22104/AttriCtrl)  
 **Area**: Image Generation / Controllable Diffusion  
 **Keywords**: Diffusion Models, Aesthetic Attribute Control, Continuous Intensity Adjustment, Value Encoder, Plug-and-play Adapter  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/attrictrl_a_generalizable_framework_for_controlling_semantic_attribute_intensity/](https://en.papernotes.org/ICLR2026/image_generation/attrictrl_a_generalizable_framework_for_controlling_semantic_attribute_intensity/)  
 
 ## TL;DR
 AttriCtrl quantifies aesthetic attributes such as "brightness/detail/realism/safety" into a unified scalar range of $[0,1]$. By leveraging a lightweight "Value Encoder" to translate these numerical values into token sequences for injection into diffusion models, users can perform continuous, decoupled, and plug-and-play intensity control over single or multiple semantic attributes like adjusting a knob.

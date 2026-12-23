@@ -17,6 +17,9 @@ tags:
 - Efficient Video Understanding
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/adacodec_a_predictive_visual_code_for_video_mllms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/adacodec_a_predictive_visual_code_for_video_mllms/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdaCodec: A Predictive Visual Code for Video MLLMs
 
 **Conference**: NeurIPS 2026  
@@ -24,7 +27,8 @@ tags:
 **Paper**: [https://arxiv.org/abs/2606.02569](https://arxiv.org/abs/2606.02569)  
 **Code**: [https://HaowenHou.github.io/AdaCodec-Page/](https://HaowenHou.github.io/AdaCodec-Page/)  
 **Area**: Multimodal VLM  
-**Keywords**: Video MLLM, Predictive Coding, Motion and Residual Representation, Adaptive GOP, Efficient Video Understanding
+**Keywords**: Video MLLM, Predictive Coding, Motion and Residual Representation, Adaptive GOP, Efficient Video Understanding  
+**Web**: [https://en.papernotes.org/NeurIPS2026/multimodal_vlm/adacodec_a_predictive_visual_code_for_video_mllms/](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/adacodec_a_predictive_visual_code_for_video_mllms/)  
 
 ## TL;DR
 AdaCodec represents reference frames with full ViT tokens and predictable frames with compact motion-and-residual P-tokens. It uses 84.7% fewer visual tokens and reduces time to first token in an efficiency study on five general video benchmarks, and it beats the per-frame RGB baseline on all eleven benchmarks at comparable token budgets.

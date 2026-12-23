@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 61f60f6c0f6ab17d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/hallucination/exposing_and_evaluating_hallucinations_for_gui_grounding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/hallucination/exposing_and_evaluating_hallucinations_for_gui_grounding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluating and Easing Hallucinations for GUI Grounding
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 61f60f6c0f6ab17d
 **Code**: https://github.com/aibench/GUI-HalluBench  
 **Area**: Multimodal VLM / GUI Agent / Hallucination Evaluation  
 **Keywords**: GUI grounding, hallucination evaluation, multimodal large models, benchmark, bilingual  
+**Web**: [https://en.papernotes.org/CVPR2026/hallucination/exposing_and_evaluating_hallucinations_for_gui_grounding/](https://en.papernotes.org/CVPR2026/hallucination/exposing_and_evaluating_hallucinations_for_gui_grounding/)  
 
 ## TL;DR
 This paper presents the first systematic study of hallucinations in GUI grounding, categorizing them into "confusion hallucinations" (misidentifying similar elements) and "fabrication hallucinations" (inventing non-existent coordinates). The authors construct GUI-HalluBench, a bilingual dataset with dual subsets, to diagnose the correlation between hallucinations and parsing capabilities. They propose a training-free Parsing-guided Prompt (PGP) and a Hallucination-aware Fine-Tuning (HFT) solution. Experiments demonstrate that stronger parsing leads to fewer hallucinations, with HFT yielding an absolute improvement of approximately 7%.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e3e387ecafe1d1bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/up2you_fast_reconstruction_of_yourself_from_unconstrained_photo_collections/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/up2you_fast_reconstruction_of_yourself_from_unconstrained_photo_collections/) for clean math rendering, diagrams, and cross-venue search.
+
 # UP2You: Fast Reconstruction of Yourself from Unconstrained Photo Collections
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: e3e387ecafe1d1bb
 **Code**: The paper states models and code will be open-sourced (link not yet provided)  
 **Area**: Human Understanding  
 **Keywords**: Dressed human reconstruction, unconstrained photos, data corrector, pose-aware feature aggregation, SMPL-X  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/up2you_fast_reconstruction_of_yourself_from_unconstrained_photo_collections/](https://en.papernotes.org/ICLR2026/human_understanding/up2you_fast_reconstruction_of_yourself_from_unconstrained_photo_collections/)  
 
 ## TL;DR
 UP2You proposes a "data corrector" paradigm that transforms a collection of unconstrained photos with varying poses, viewpoints, crops, and occlusions into clean orthogonal multi-view RGB and normal maps via a single forward pass in seconds. These are then processed by traditional reconstruction algorithms to generate high-fidelity textured human meshes. The entire pipeline takes 1.5 minutes with nearly constant memory usage, outperforming previous optimization-based methods that require hours.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5d1c92ab1dd21fd2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/medical_nlp/mhgraphbench_knowledge_graph-grounded_benchmarking_of_mental_health_knowledge_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/medical_nlp/mhgraphbench_knowledge_graph-grounded_benchmarking_of_mental_health_knowledge_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # MHGraphBench: Knowledge Graph-Grounded Benchmarking of Mental Health Knowledge in Large Language Models
 
 **Conference**: ACL2026  
 **arXiv**: [2605.15589](https://arxiv.org/abs/2605.15589)  
 **Code**: None (open-source repository not provided in cache)  
 **Area**: Medical NLP  
-**Keywords**: Mental Health, Knowledge Graph, PrimeKG, Relation Judgment, Two-hop Reasoning
+**Keywords**: Mental Health, Knowledge Graph, PrimeKG, Relation Judgment, Two-hop Reasoning  
+**Web**: [https://en.papernotes.org/ACL2026/medical_nlp/mhgraphbench_knowledge_graph-grounded_benchmarking_of_mental_health_knowledge_in/](https://en.papernotes.org/ACL2026/medical_nlp/mhgraphbench_knowledge_graph-grounded_benchmarking_of_mental_health_knowledge_in/)  
 
 ## TL;DR
 MHGraphBench automatically constructs 9 categories of multiple-choice tasks from the mental health subgraph of PrimeKG. It finds that LLMs achieve near-perfect scores in entity recognition but remain significantly deficient in drug-disease relationship judgment, contraindication boundaries, and two-hop KG reasoning.

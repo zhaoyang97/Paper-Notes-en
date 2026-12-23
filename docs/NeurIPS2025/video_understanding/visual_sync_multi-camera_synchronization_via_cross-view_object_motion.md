@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3aa5154dbf9626d6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_understanding/visual_sync_multi-camera_synchronization_via_cross-view_object_motion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_understanding/visual_sync_multi-camera_synchronization_via_cross-view_object_motion/) for clean math rendering, diagrams, and cross-venue search.
+
 # VisualSync: Multi-Camera Synchronization via Cross-View Object Motion
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.02017](https://arxiv.org/abs/2512.02017)  
 **Code**: [Project Page](https://stevenlsw.github.io/visualsync)  
 **Area**: Video Understanding  
-**Keywords**: multi-camera synchronization, epipolar geometry, video alignment, dynamic scene reconstruction, temporal offset estimation
+**Keywords**: multi-camera synchronization, epipolar geometry, video alignment, dynamic scene reconstruction, temporal offset estimation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_understanding/visual_sync_multi-camera_synchronization_via_cross-view_object_motion/](https://en.papernotes.org/NeurIPS2025/video_understanding/visual_sync_multi-camera_synchronization_via_cross-view_object_motion/)  
 
 ## TL;DR
 

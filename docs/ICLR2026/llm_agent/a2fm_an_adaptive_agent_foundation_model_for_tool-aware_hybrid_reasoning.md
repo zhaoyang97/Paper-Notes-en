@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 01812d4191a6ffd6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/a2fm_an_adaptive_agent_foundation_model_for_tool-aware_hybrid_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/a2fm_an_adaptive_agent_foundation_model_for_tool-aware_hybrid_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # A$^2$FM: An Adaptive Agent Foundation Model for Tool-Aware Hybrid Reasoning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 01812d4191a6ffd6
 **Code**: To be confirmed  
 **Area**: LLM Agent / Hybrid Reasoning  
 **Keywords**: Adaptive Routing, Tool-Use, Hybrid Reasoning, Reinforcement Learning, Cost-Efficiency  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/a2fm_an_adaptive_agent_foundation_model_for_tool-aware_hybrid_reasoning/](https://en.papernotes.org/ICLR2026/llm_agent/a2fm_an_adaptive_agent_foundation_model_for_tool-aware_hybrid_reasoning/)  
 
 ## TL;DR
 A2FM integrates three execution modes—instant, reasoning, and agentic—into a single backbone. It first learns the optimal routing path and then aligns mode-specific trajectories. By employing a cost-regularized reinforcement learning method (APO), the model avoids unnecessary computation for simple queries while maintaining accuracy for complex ones, reducing the cost per correct answer by approximately 45% on a 32B scale.

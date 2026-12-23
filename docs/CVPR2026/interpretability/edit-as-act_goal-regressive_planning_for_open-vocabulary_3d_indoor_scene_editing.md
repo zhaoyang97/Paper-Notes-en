@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5ad7165e2d5ea716
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/interpretability/edit-as-act_goal-regressive_planning_for_open-vocabulary_3d_indoor_scene_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/interpretability/edit-as-act_goal-regressive_planning_for_open-vocabulary_3d_indoor_scene_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Edit-As-Act: Goal-Regressive Planning for Open-Vocabulary 3D Indoor Scene Editing
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.17583](https://arxiv.org/abs/2603.17583)  
 **Code**: [GitHub](https://seongraenoh.github.io/edit-as-act/)  
 **Area**: Interpretability  
-**Keywords**: 3D scene editing, goal regression, PDDL, LLM planning, symbolic reasoning
+**Keywords**: 3D scene editing, goal regression, PDDL, LLM planning, symbolic reasoning  
+**Web**: [https://en.papernotes.org/CVPR2026/interpretability/edit-as-act_goal-regressive_planning_for_open-vocabulary_3d_indoor_scene_editing/](https://en.papernotes.org/CVPR2026/interpretability/edit-as-act_goal-regressive_planning_for_open-vocabulary_3d_indoor_scene_editing/)  
 
 ## TL;DR
 This work redefines open-vocabulary 3D indoor scene editing as a goal-regressive planning problem. It introduces the PDDL-style symbolic language EditLang and an LLM-driven Planner-Validator loop to derive minimal editing sequences from target states. The method achieves the best balance across instruction faithfulness (69.1%), semantic consistency (86.6%), and physical plausibility (91.7%) across 63 editing tasks.

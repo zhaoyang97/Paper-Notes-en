@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 3ee1c1d6825c4345
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/rethinking_code_similarity_for_automated_algorithm_design_with_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/rethinking_code_similarity_for_automated_algorithm_design_with_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Code Similarity for Automated Algorithm Design with LLMs
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.02787](https://arxiv.org/abs/2603.02787) ⚠️ arXiv ID and code link are pending verification; refer to the original text.  
 **Code**: [https://github.com/RayZhhh/behavesim](https://github.com/RayZhhh/behavesim)  
 **Area**: LLM / Automated Algorithm Design / Code Similarity  
-**Keywords**: LLM-AAD, Code Similarity, Behavioral Similarity, Dynamic Time Warping, FunSearch, EoH, Algorithmic Diversity
+**Keywords**: LLM-AAD, Code Similarity, Behavioral Similarity, Dynamic Time Warping, FunSearch, EoH, Algorithmic Diversity  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/rethinking_code_similarity_for_automated_algorithm_design_with_llms/](https://en.papernotes.org/ICLR2026/llm_nlp/rethinking_code_similarity_for_automated_algorithm_design_with_llms/)  
 
 ## TL;DR
 This paper proposes BehaveSim, an algorithmic similarity metric based on "Problem Solving Trajectories" (PSTrajs) and Dynamic Time Warping (DTW). It measures algorithmic differences at the execution behavior level rather than the syntax or output level. Integrating BehaveSim into LLM-AAD frameworks like FunSearch/EoH significantly enhances performance.

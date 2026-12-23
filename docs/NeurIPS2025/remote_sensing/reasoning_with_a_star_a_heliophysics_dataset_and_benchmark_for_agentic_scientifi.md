@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9e582a26fccd47a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/remote_sensing/reasoning_with_a_star_a_heliophysics_dataset_and_benchmark_for_agentic_scientifi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/remote_sensing/reasoning_with_a_star_a_heliophysics_dataset_and_benchmark_for_agentic_scientifi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reasoning With a Star: A Heliophysics Dataset and Benchmark for Agentic Scientific Reasoning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.20694](https://arxiv.org/abs/2511.20694)  
 **Code**: HuggingFace - SpaceML/ReasoningWithAStar  
 **Area**: Remote Sensing  
-**Keywords**: scientific reasoning, multi-agent, heliophysics, systems engineering, benchmark
+**Keywords**: scientific reasoning, multi-agent, heliophysics, systems engineering, benchmark  
+**Web**: [https://en.papernotes.org/NeurIPS2025/remote_sensing/reasoning_with_a_star_a_heliophysics_dataset_and_benchmark_for_agentic_scientifi/](https://en.papernotes.org/NeurIPS2025/remote_sensing/reasoning_with_a_star_a_heliophysics_dataset_and_benchmark_for_agentic_scientifi/)  
 
 ## TL;DR
 This paper introduces Reasoning With a Star (RWS), a 158-question scientific reasoning benchmark derived from NASA heliophysics summer school problem sets, spanning three answer types (numeric/symbolic/textual). Paired with a unit-aware grader, it evaluates four multi-agent coordination paradigms (HMAW/PACE/PHASE/SCHEMA) and finds that no single paradigm dominates across all tasks — the systems-engineering-inspired SCHEMA achieves the strongest performance on tasks requiring rigorous constraint validation.

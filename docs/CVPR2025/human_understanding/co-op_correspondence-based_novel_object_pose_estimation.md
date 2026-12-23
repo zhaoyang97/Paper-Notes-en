@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fef38044c2aed236
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/co-op_correspondence-based_novel_object_pose_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/co-op_correspondence-based_novel_object_pose_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Co-op: Correspondence-based Novel Object Pose Estimation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.17731](https://arxiv.org/abs/2503.17731)  
 **Code**: Yes (inference, NAVER LABS)  
 **Area**: Human Understanding  
-**Keywords**: 6DoF Pose Estimation, Novel Object Generalization, Correspondence Matching, Hybrid Representation, Probabilistic Flow Regression
+**Keywords**: 6DoF Pose Estimation, Novel Object Generalization, Correspondence Matching, Hybrid Representation, Probabilistic Flow Regression  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/co-op_correspondence-based_novel_object_pose_estimation/](https://en.papernotes.org/CVPR2025/human_understanding/co-op_correspondence-based_novel_object_pose_estimation/)  
 
 ## TL;DR
 This paper proposes Co-op, a correspondence-based 6DoF pose estimation framework for novel objects. In the coarse estimation stage, a hybrid representation (patch-level classification + offset regression) is used to estimate the initial pose quickly and accurately with only 42 templates. In the refinement stage, probabilistic flow regression combined with differentiable PnP is utilized for end-to-end optimization, significantly outperforming existing methods on seven core datasets of the BOP Challenge.

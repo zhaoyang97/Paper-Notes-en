@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 691d35e5eada59c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/dyset_a_dynamic_masked_self-distillation_approach_for_robust_trajectory_predicti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/dyset_a_dynamic_masked_self-distillation_approach_for_robust_trajectory_predicti/) for clean math rendering, diagrams, and cross-venue search.
+
 # DySeT: A Dynamic Masked Self-distillation Approach for Robust Trajectory Prediction
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: Autonomous Driving  
-**Keywords**: Trajectory prediction, self-distillation, masked pre-training, dynamic sampling, robustness
+**Keywords**: Trajectory prediction, self-distillation, masked pre-training, dynamic sampling, robustness  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/dyset_a_dynamic_masked_self-distillation_approach_for_robust_trajectory_predicti/](https://en.papernotes.org/ECCV2024/autonomous_driving/dyset_a_dynamic_masked_self-distillation_approach_for_robust_trajectory_predicti/)  
 
 ## TL;DR
 

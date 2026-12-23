@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 15d8ba1e57f426e7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/differentially_private_equilibrium_finding_in_polymatrix_games/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/differentially_private_equilibrium_finding_in_polymatrix_games/) for clean math rendering, diagrams, and cross-venue search.
+
 # Differentially Private Equilibrium Finding in Polymatrix Games
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 15d8ba1e57f426e7
 **Code**: TBD  
 **Area**: Learning Theory / Differential Privacy / Game Theory  
 **Keywords**: Differential Privacy, Polymatrix Games, Nash Equilibrium, Coarse Correlated Equilibrium, Distributed Optimization, Impossibility Bounds  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/differentially_private_equilibrium_finding_in_polymatrix_games/](https://en.papernotes.org/ICLR2026/learning_theory/differentially_private_equilibrium_finding_in_polymatrix_games/)  
 
 ## TL;DR
 This paper characterizes the boundaries of **distributed equilibrium finding in polymatrix games that simultaneously satisfy high accuracy and low differential privacy budgets**. It proves that this is impossible if an adversary monitors all channels or if accuracy is measured by Euclidean distance. However, by replacing the distance metric with exploitability and assuming the adversary monitors limited channels, the authors propose an adaptive regularization algorithm where the Nash gap and privacy budget **both vanish as the number of players increases**.

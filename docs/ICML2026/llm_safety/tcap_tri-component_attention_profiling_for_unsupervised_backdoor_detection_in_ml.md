@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c67526a43769e8ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/tcap_tri-component_attention_profiling_for_unsupervised_backdoor_detection_in_ml/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/tcap_tri-component_attention_profiling_for_unsupervised_backdoor_detection_in_ml/) for clean math rendering, diagrams, and cross-venue search.
+
 # TCAP: Tri-Component Attention Profiling for Unsupervised Backdoor Detection in MLLM Fine-Tuning
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.21692](https://arxiv.org/abs/2601.21692)  
 **Code**: https://github.com/m1ng2u/TCAP (Available)  
 **Area**: Safety  
-**Keywords**: Backdoor Defense, MLLM Fine-tuning, Attention Allocation, Gaussian Mixture Model, EM Voting
+**Keywords**: Backdoor Defense, MLLM Fine-tuning, Attention Allocation, Gaussian Mixture Model, EM Voting  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/tcap_tri-component_attention_profiling_for_unsupervised_backdoor_detection_in_ml/](https://en.papernotes.org/ICML2026/llm_safety/tcap_tri-component_attention_profiling_for_unsupervised_backdoor_detection_in_ml/)  
 
 ## TL;DR
 Addressing the issue of poisoned fine-tuning in Multi-modal Large Language Models (MLLM) under Fine-Tuning-as-a-Service (FTaaS) scenarios, this paper identifies a universal fingerprint: triggered samples cause "abnormal polarization of attention for the first generated token across system, vision, and text components." Based on this, the unsupervised TCAP framework is proposed: it uses a Gaussian Mixture Model (GMM) to identify trigger-responsive attention heads based on system attention, followed by EM-based Dawid–Skene voting for aggregation. Across 5 trigger patterns, 3 MLLMs, and 5 datasets, it reduces the Attack Success Rate (ASR) from 90%+ to ~0% with almost no loss in Clean Performance.

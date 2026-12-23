@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ebfb239dc9859f9f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/when_should_an_ai_scientist_stop_verifiable_experiment_steering_and_refusal_for_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/when_should_an_ai_scientist_stop_verifiable_experiment_steering_and_refusal_for_/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Should an AI Scientist Stop? Verifiable Experiment Steering and Refusal for Autonomous Discovery
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.07576](https://arxiv.org/abs/2606.07576)  
 **Code**: To be confirmed  
 **Area**: Safety  
-**Keywords**: Autonomous Scientific Discovery, Bayesian Optimal Experimental Design (BOED), Model Discrimination, Refusal, Governance
+**Keywords**: Autonomous Scientific Discovery, Bayesian Optimal Experimental Design (BOED), Model Discrimination, Refusal, Governance  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/when_should_an_ai_scientist_stop_verifiable_experiment_steering_and_refusal_for_/](https://en.papernotes.org/ICML2026/llm_safety/when_should_an_ai_scientist_stop_verifiable_experiment_steering_and_refusal_for_/)  
 
 ## TL;DR
 This paper introduces **Cartograph**, a verification layer integrated into the autonomous "AI Scientist" loop. It utilizes a unified "unresolved subspace" object to simultaneously address three tasks: selecting the most disambiguating experiment (select), determining when a problem is solved (resolve), and—crucially—**refusing** to provide conclusions when the model library itself is structurally incorrect (refuse), with the ability to **revoke** earlier decisions if subsequent residuals expose a mismatch.

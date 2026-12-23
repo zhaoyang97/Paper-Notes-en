@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: d2250b15f1d0b908
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/interpretability/sparserm_a_lightweight_preference_modeling_with_sparse_autoencoder/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/interpretability/sparserm_a_lightweight_preference_modeling_with_sparse_autoencoder/) for clean math rendering, diagrams, and cross-venue search.
+
 # SparseRM: A Lightweight Preference Modeling with Sparse Autoencoder
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.07896](https://arxiv.org/abs/2511.07896)  
 **Code**: [github.com/ldc111521/SparseRM](https://github.com/ldc111521/SparseRM)  
 **Area**: Model Compression
-**Keywords**: Sparse Autoencoder, Reward Model, Preference Modeling, LLM Alignment, Interpretability
+**Keywords**: Sparse Autoencoder, Reward Model, Preference Modeling, LLM Alignment, Interpretability  
+**Web**: [https://en.papernotes.org/AAAI2026/interpretability/sparserm_a_lightweight_preference_modeling_with_sparse_autoencoder/](https://en.papernotes.org/AAAI2026/interpretability/sparserm_a_lightweight_preference_modeling_with_sparse_autoencoder/)  
 
 ## TL;DR
 SparseRM leverages sparse autoencoders (SAE) to extract preference-relevant directions from LLM intermediate representations, constructing a lightweight reward model via projection vectors. With fewer than 1% trainable parameters, it surpasses most mainstream reward models and demonstrates stronger generalization in online iterative alignment frameworks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c02538f0f72b3991
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/verify_a_novel_multi-domain_dataset_grounding_ltl_in_contextual_natural_language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/verify_a_novel_multi-domain_dataset_grounding_ltl_in_contextual_natural_language/) for clean math rendering, diagrams, and cross-venue search.
+
 # VERIFY: A Novel Multi-Domain Dataset Grounding LTL in Contextual Natural Language via Provable Intermediate Logic
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NChBLvOr7I](https://openreview.net/forum?id=NChBLvOr7I)  
 **Code**: https://github.com/sedislab/Verify (Data also released on HuggingFace / Kaggle)  
 **Area**: NLP Understanding / Semantic Parsing / Formal Methods  
-**Keywords**: Linear Temporal Logic, Dataset, Intermediate Representation, Semantic Parsing, LLM Generation
+**Keywords**: Linear Temporal Logic, Dataset, Intermediate Representation, Semantic Parsing, LLM Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/verify_a_novel_multi-domain_dataset_grounding_ltl_in_contextual_natural_language/](https://en.papernotes.org/ICLR2026/llm_nlp/verify_a_novel_multi-domain_dataset_grounding_ltl_in_contextual_natural_language/)  
 
 ## TL;DR
 VERIFY constructs the first large-scale (200k+ triplets, 13 domains) three-layer aligned dataset of "LTL Formula — Intermediate Technical Language (ITL) — Contextual Natural Language." By employing a pipeline including "enumeration + model checking + provably complete deterministic mapping + LLM generation + multi-level verification," it ensures formal correctness and semantic fidelity. Baselines using T5/Llama/CodeLlama reveal the core challenge: the NL→LTL direction remains extremely difficult (best semantic equivalence is only 31.5%).

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: edf58303f8a5319c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/gaussian_certified_unlearning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/gaussian_certified_unlearning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gaussian Certified Unlearning in High Dimensions: A Hypothesis Testing Approach
 
 **Conference**: ICLR 2026 Oral  
 **arXiv**: [2510.13094](https://arxiv.org/abs/2510.13094)  
 **Code**: [Anonymous Repository](https://anonymous.4open.science/r/unlearning-E14D)  
 **Area**: AI Safety / Machine Unlearning / High-dimensional Statistics  
-**Keywords**: machine unlearning, Gaussian certifiability, hypothesis testing, high-dimensional statistics, Newton method, privacy
+**Keywords**: machine unlearning, Gaussian certifiability, hypothesis testing, high-dimensional statistics, Newton method, privacy  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/gaussian_certified_unlearning/](https://en.papernotes.org/ICLR2026/llm_safety/gaussian_certified_unlearning/)  
 
 ## TL;DR
 

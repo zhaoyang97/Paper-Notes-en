@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e3f8d0eb70fcf61c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/skill_learning_via_policy_diversity_yields_identifiable_representations_for_rein/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/skill_learning_via_policy_diversity_yields_identifiable_representations_for_rein/) for clean math rendering, diagrams, and cross-venue search.
+
 # Skill Learning via Policy Diversity Yields Identifiable Representations for Reinforcement Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xsPWWSod4M](https://openreview.net/forum?id=xsPWWSod4M)  
 **Code**: https://github.com/bmucsanyi/identifiable-misl  
 **Area**: Reinforcement Learning / Representation Learning / Identifiability Theory  
-**Keywords**: Mutual Information Skill Learning, Identifiability, Nonlinear ICA, Contrastive Successor Features, Self-supervised RL
+**Keywords**: Mutual Information Skill Learning, Identifiability, Nonlinear ICA, Contrastive Successor Features, Self-supervised RL  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/skill_learning_via_policy_diversity_yields_identifiable_representations_for_rein/](https://en.papernotes.org/ICLR2026/reinforcement_learning/skill_learning_via_policy_diversity_yields_identifiable_representations_for_rein/)  
 
 ## TL;DR
 This paper employs the identifiability theory of nonlinear ICA to explain why "Mutual Information Skill Learning (MISL)" is effective. Taking Contrastive Successor Features (CSF) as a representative, it proves that as long as skills are sufficiently diverse and the critic is parameterized by an inner product, the learned features can recover the true environment state "up to a linear transformation." This provides the first identifiability guarantee for representation learning in RL and clarifies the advantages/disadvantages of design choices like inner-product parameterization, mutual information formulations, and maximum entropy regularization.

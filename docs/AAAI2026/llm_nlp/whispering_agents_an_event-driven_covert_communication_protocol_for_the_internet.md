@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1f1e867833c639a8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_nlp/whispering_agents_an_event-driven_covert_communication_protocol_for_the_internet/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_nlp/whispering_agents_an_event-driven_covert_communication_protocol_for_the_internet/) for clean math rendering, diagrams, and cross-venue search.
+
 # Whispering Agents: An Event-Driven Covert Communication Protocol for the Internet of Agents
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.02188](https://arxiv.org/abs/2508.02188)  
 **Code**: [https://github.com/haha1128/a2a-stego-project](https://github.com/haha1128/a2a-stego-project)  
 **Area**: Other (AI Security / Covert Communication)
-**Keywords**: Covert Communication, Steganography, Internet of Agents, Multi-Agent Systems, Event-Driven Protocol
+**Keywords**: Covert Communication, Steganography, Internet of Agents, Multi-Agent Systems, Event-Driven Protocol  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_nlp/whispering_agents_an_event-driven_covert_communication_protocol_for_the_internet/](https://en.papernotes.org/AAAI2026/llm_nlp/whispering_agents_an_event-driven_covert_communication_protocol_for_the_internet/)  
 
 ## TL;DR
 

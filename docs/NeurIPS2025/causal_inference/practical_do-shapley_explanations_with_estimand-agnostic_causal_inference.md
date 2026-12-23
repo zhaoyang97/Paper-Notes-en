@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 5b47ce66e278cf0f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/causal_inference/practical_do-shapley_explanations_with_estimand-agnostic_causal_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/causal_inference/practical_do-shapley_explanations_with_estimand-agnostic_causal_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # Practical do-Shapley Explanations with Estimand-Agnostic Causal Inference
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.20211](https://arxiv.org/abs/2509.20211)  
 **Code**: To be confirmed  
 **Area**: Causal Inference / Explainability
-**Keywords**: Shapley values, causal inference, do-SHAP, structural causal models, identifiability
+**Keywords**: Shapley values, causal inference, do-SHAP, structural causal models, identifiability  
+**Web**: [https://en.papernotes.org/NeurIPS2025/causal_inference/practical_do-shapley_explanations_with_estimand-agnostic_causal_inference/](https://en.papernotes.org/NeurIPS2025/causal_inference/practical_do-shapley_explanations_with_estimand-agnostic_causal_inference/)  
 
 ## TL;DR
 This paper proposes the Estimand-Agnostic (EA) approach and the Frontier-Reducibility Algorithm (FRA) for efficient computation of causal Shapley values (do-SV). By training a single SCM to learn the observational distribution, the framework answers arbitrary identifiable causal queries and reduces the number of coalitions requiring evaluation by approximately 90% via coalition reduction.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a268f06d292e403f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/attention_surgery_an_efficient_recipe_to_linearize_your_video_diffusion_transfor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/attention_surgery_an_efficient_recipe_to_linearize_your_video_diffusion_transfor/) for clean math rendering, diagrams, and cross-venue search.
+
 # Attention Surgery: An Efficient Recipe to Linearize Your Video Diffusion Transformer
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ghafoorian_Attention_Surgery_An_Efficient_Recipe_to_Linearize_Your_Video_Diffusion_CVPR_2026_paper.html)  
 **Code**: None (Qualcomm AI Research, not public)  
 **Area**: Video Generation / Diffusion Model Efficiency  
-**Keywords**: Video Diffusion Models, Linear Attention, Hybrid Attention, Attention Distillation, Mobile Acceleration
+**Keywords**: Video Diffusion Models, Linear Attention, Hybrid Attention, Attention Distillation, Mobile Acceleration  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/attention_surgery_an_efficient_recipe_to_linearize_your_video_diffusion_transfor/](https://en.papernotes.org/CVPR2026/video_generation/attention_surgery_an_efficient_recipe_to_linearize_your_video_diffusion_transfor/)  
 
 ## TL;DR
 The authors replace the expensive softmax self-attention in pretrained Video Diffusion Transformers (Wan2.1) with a hybrid attention mechanism consisting of "a few softmax anchor tokens + majority linear tokens." By employing a "surgical" pipeline comprising layer-wise distillation, knapsack-based block-rate selection, and lightweight fine-tuning, the model is linearized to near-original quality in **less than 0.4k GPU hours**. This achieves approximately 6× faster inference for single attention blocks on long videos.

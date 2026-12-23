@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c4766b79f4e881b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/realiz3d_3d_generation_made_photorealistic_via_domain-aware_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/realiz3d_3d_generation_made_photorealistic_via_domain-aware_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Realiz3D: 3D Generation Made Photorealistic via Domain-Aware Learning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.13852](https://arxiv.org/abs/2605.13852)  
 **Code**: None (Visualization results available on project page)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Domain Adaptation, 3D Controllable Generation, Multi-view, Domain Shifter, Domain Leakage
+**Keywords**: Domain Adaptation, 3D Controllable Generation, Multi-view, Domain Shifter, Domain Leakage  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/realiz3d_3d_generation_made_photorealistic_via_domain-aware_learning/](https://en.papernotes.org/CVPR2026/3d_generation/realiz3d_3d_generation_made_photorealistic_via_domain-aware_learning/)  
 
 ## TL;DR
 Addressing the issue where photorealism is lost when fine-tuning diffusion models on synthetic 3D renders to achieve 3D controllability, this paper decouples "domain identity (real/synthetic)" from "3D control signals" using a lightweight Domain Shifter (low-rank residual adapter). Combined with layer-aware training and domain reassignment, the control capability is transferred from the synthetic domain to the real domain. This results in strong 3D consistency and significantly higher photorealism in both multi-view texture generation and text-to-multi-view tasks.

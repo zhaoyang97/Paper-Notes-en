@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 49ec6c5846540a12
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/rethinking_vlms_for_image_forgery_detection_and_localization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/rethinking_vlms_for_image_forgery_detection_and_localization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking VLMs for Image Forgery Detection and Localization
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12930](https://arxiv.org/abs/2603.12930)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM  
-**Keywords**: Image Forgery Detection and Localization, VLM, SAM, ViT, Interpretability, Tampering Detection
+**Keywords**: Image Forgery Detection and Localization, VLM, SAM, ViT, Interpretability, Tampering Detection  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/rethinking_vlms_for_image_forgery_detection_and_localization/](https://en.papernotes.org/CVPR2025/multimodal_vlm/rethinking_vlms_for_image_forgery_detection_and_localization/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bc3fa454019a04d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/moral_values_western/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/moral_values_western/) for clean math rendering, diagrams, and cross-venue search.
+
 # Comparing Moral Values in Western English-speaking Societies and LLMs with Word Associations
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.19674](https://arxiv.org/abs/2505.19674)  
 **Code**: [https://github.com/ChunhuaLiu596/Word_Association_Generation](https://github.com/ChunhuaLiu596/Word_Association_Generation)  
 **Area**: LLM/NLP / AI Safety  
-**Keywords**: Moral Alignment, Word Association, Moral Foundations Theory, Mental Lexicon, Global Moral Network
+**Keywords**: Moral Alignment, Word Association, Moral Foundations Theory, Mental Lexicon, Global Moral Network  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/moral_values_western/](https://en.papernotes.org/ACL2025/llm_nlp/moral_values_western/)  
 
 ## TL;DR
 

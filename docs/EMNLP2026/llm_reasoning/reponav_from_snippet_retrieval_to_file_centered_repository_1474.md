@@ -15,13 +15,17 @@ date: 2026-11-10
 content_hash: 456ba5bf0b0db50c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/reponav_from_snippet_retrieval_to_file_centered_repository_1474/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/reponav_from_snippet_retrieval_to_file_centered_repository_1474/) for clean math rendering, diagrams, and cross-venue search.
+
 # RepoNav: From Snippet Retrieval to File-Centered Repository Navigation for Code Agents
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1474/)  
 **Code**: [https://github.com/CCChz233/reponav](https://github.com/CCChz233/reponav)  
 **Area**: LLM Reasoning  
-**Keywords**: Code Agents, Repository Navigation, Code Retrieval, Structured Scaffold, Fine-Grained Localization
+**Keywords**: Code Agents, Repository Navigation, Code Retrieval, Structured Scaffold, Fine-Grained Localization  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/reponav_from_snippet_retrieval_to_file_centered_repository_1474/](https://en.papernotes.org/EMNLP2026/llm_reasoning/reponav_from_snippet_retrieval_to_file_centered_repository_1474/)  
 
 ## TL;DR
 Addressing the pervasive "file-to-function gap" where code agents successfully surface the correct file but fail to locate the target function, RepoNav introduces a lightweight post-retrieval interface that reorganizes flat snippets into file-centered tree scaffolds paired with an on-demand symbol browsing tool, significantly boosting function-level localization across seven LLMs without requiring repository-wide graph indexing.

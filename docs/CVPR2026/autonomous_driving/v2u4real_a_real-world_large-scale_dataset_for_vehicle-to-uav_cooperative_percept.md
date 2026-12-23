@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9416ea0741da2445
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/v2u4real_a_real-world_large-scale_dataset_for_vehicle-to-uav_cooperative_percept/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/v2u4real_a_real-world_large-scale_dataset_for_vehicle-to-uav_cooperative_percept/) for clean math rendering, diagrams, and cross-venue search.
+
 # V2U4Real: A Real-world Large-scale Dataset for Vehicle-to-UAV Cooperative Perception
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_V2U4Real_A_Real-world_Large-scale_Dataset_for_Vehicle-to-UAV_Cooperative_Perception_CVPR_2026_paper.html)  
 **Code**: https://github.com/VjiaLi/V2U4Real  
 **Area**: Autonomous Driving / Cooperative Perception / 3D Object Detection  
-**Keywords**: Vehicle-to-UAV Cooperation, V2U, Real-world Dataset, 3D Object Detection, Multi-agent Tracking
+**Keywords**: Vehicle-to-UAV Cooperation, V2U, Real-world Dataset, 3D Object Detection, Multi-agent Tracking  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/v2u4real_a_real-world_large-scale_dataset_for_vehicle-to-uav_cooperative_percept/](https://en.papernotes.org/CVPR2026/autonomous_driving/v2u4real_a_real-world_large-scale_dataset_for_vehicle-to-uav_cooperative_percept/)  
 
 ## TL;DR
 V2U4Real is the first real-world, large-scale, multi-modal dataset for Vehicle-to-UAV (V2U) cooperative perception. Collected by a ground vehicle and a UAV equipped with multi-beam LiDAR and RGB cameras, it provides 56k LiDAR frames, 56k images, and 700k manual 3D bounding box annotations. Benchmarks for single-agent/cooperative 3D detection and tracking demonstrate that the bird's-eye view (BEV) from UAVs significantly enhances perception robustness in long-range and occluded scenarios.

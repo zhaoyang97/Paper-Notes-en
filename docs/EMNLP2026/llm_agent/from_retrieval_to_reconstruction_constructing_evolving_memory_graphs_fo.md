@@ -13,13 +13,17 @@ date: 2026-11-10
 content_hash: 965b3c97ac0fabe1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_agent/from_retrieval_to_reconstruction_constructing_evolving_memory_graphs_fo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_agent/from_retrieval_to_reconstruction_constructing_evolving_memory_graphs_fo/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Retrieval to Reconstruction: Constructing Evolvable Cognitive Memory for Long-Term Dialogue
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1014/)  
 **Code**: [https://github.com/Silent-Rain02/CogMem](https://github.com/Silent-Rain02/CogMem)  
 **Area**: LLM Agent  
-**Keywords**: cognitive memory architecture, long-term dialogue, agentic active recall, memory consolidation, theory of mind
+**Keywords**: cognitive memory architecture, long-term dialogue, agentic active recall, memory consolidation, theory of mind  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_agent/from_retrieval_to_reconstruction_constructing_evolving_memory_graphs_fo/](https://en.papernotes.org/EMNLP2026/llm_agent/from_retrieval_to_reconstruction_constructing_evolving_memory_graphs_fo/)  
 
 ## TL;DR
 Addressing the critical flaw of semantic collapse between subjective claims and factual records in flat dialogue RAG, CogMem introduces a training-free cognitive architecture governed by the PEC2F graph schema, offline CLS-inspired memory consolidation, and ReAct-driven deterministic graph operators that reconstruct evidence across long conversational sessions.

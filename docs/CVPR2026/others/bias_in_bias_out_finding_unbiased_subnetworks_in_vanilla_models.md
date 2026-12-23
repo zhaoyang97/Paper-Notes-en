@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: f01019c83cc413ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/bias_in_bias_out_finding_unbiased_subnetworks_in_vanilla_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/bias_in_bias_out_finding_unbiased_subnetworks_in_vanilla_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bias In, Bias Out? Finding Unbiased Subnetworks in Vanilla Models
 
 **Conference**: CVPR 2026  
@@ -21,6 +24,7 @@ content_hash: f01019c83cc413ec
 **Code**: https://github.com/ivanluizmatos/BISE  
 **Area**: Model Debiasing / Structured Pruning  
 **Keywords**: Algorithmic Bias, Subnetwork Extraction, Structured Pruning, Mutual Information Regularization, Fairness  
+**Web**: [https://en.papernotes.org/CVPR2026/others/bias_in_bias_out_finding_unbiased_subnetworks_in_vanilla_models/](https://en.papernotes.org/CVPR2026/others/bias_in_bias_out_finding_unbiased_subnetworks_in_vanilla_models/)  
 
 ## TL;DR
 BISE proposes that a biased model trained normally (vanilla) on biased data actually **already contains a relatively unbiased subnetwork**. By freezing the original parameters and learning a set of structured pruning masks, combined with "reweighted cross-entropy + biased mutual information regularization" to prune neurons relying on shortcut features, this subnetwork can be extracted without retraining or additional unbiased datasets. Performance is on par with SOTA debiasing methods, can exceed them after fine-tuning, and the model becomes smaller and faster.

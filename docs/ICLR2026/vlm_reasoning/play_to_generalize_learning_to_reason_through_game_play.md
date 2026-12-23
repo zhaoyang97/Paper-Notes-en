@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5a02fc6a1c39d64e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/play_to_generalize_learning_to_reason_through_game_play/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/play_to_generalize_learning_to_reason_through_game_play/) for clean math rendering, diagrams, and cross-venue search.
+
 # Play to Generalize: Learning to Reason Through Game Play
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=u1tsgXPh2o](https://openreview.net/forum?id=u1tsgXPh2o)  
 **Code**: https://yunfeixie233.github.io/ViGaL  
 **Area**: Multimodal VLM / LLM Reasoning  
-**Keywords**: Multimodal Large Models, Reinforcement Learning, Post-training on Games, Cross-domain Generalization, Surrogate Tasks
+**Keywords**: Multimodal Large Models, Reinforcement Learning, Post-training on Games, Cross-domain Generalization, Surrogate Tasks  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/play_to_generalize_learning_to_reason_through_game_play/](https://en.papernotes.org/ICLR2026/vlm_reasoning/play_to_generalize_learning_to_reason_through_game_play/)  
 
 ## TL;DR
 By applying Reinforcement Learning (RL) to let a 7B multimodal large model (MLLM) play arcade games like Snake and 3D rotation recognition—without ever touching math problems, formulas, or diagrams—the model outperforms similarly sized models trained specifically on mathematical data in multimodal reasoning benchmarks like MathVista and MMMU, while preserving general vision capabilities.

@@ -13,6 +13,9 @@ date: 2026-10-28
 content_hash: 6cefe0533090fb29
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/interpretability/navigating_by_old_maps_the_pitfalls_of_static_mechanistic_localization_in_llm_po/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/interpretability/navigating_by_old_maps_the_pitfalls_of_static_mechanistic_localization_in_llm_po/) for clean math rendering, diagrams, and cross-venue search.
+
 # Navigating by Old Maps: The Pitfalls of Static Mechanistic Localization in LLM Post-Training
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 6cefe0533090fb29
 **OpenReview**: [https://openreview.net/forum?id=mpKLCN943S](https://openreview.net/forum?id=mpKLCN943S)  
 **Code**: [https://github.com/Zodiark-ch/MechLocalization](https://github.com/Zodiark-ch/MechLocalization)  
 **Area**: Interpretability  
-**Keywords**: Mechanistic Interpretability, Post-Training Optimization, Circuit Discovery, Static Localization Lag, Free Evolution
+**Keywords**: Mechanistic Interpretability, Post-Training Optimization, Circuit Discovery, Static Localization Lag, Free Evolution  
+**Web**: [https://en.papernotes.org/NeurIPS2026/interpretability/navigating_by_old_maps_the_pitfalls_of_static_mechanistic_localization_in_llm_po/](https://en.papernotes.org/NeurIPS2026/interpretability/navigating_by_old_maps_the_pitfalls_of_static_mechanistic_localization_in_llm_po/)  
 
 ## TL;DR
 By systematically tracking the structural evolution of Transformer circuits throughout supervised fine-tuning, this paper demonstrates that neural mechanisms inherently undergo free evolution, causing static mechanistic localization to suffer from severe temporal latency and exposing its perceived effectiveness on knowledge tasks as an illusion.

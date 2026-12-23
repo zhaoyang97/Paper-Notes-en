@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c22846d0ea08f453
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/vlm_reasoning/navgpt-2_unleashing_navigational_reasoning_capability_for_large_vision-language_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/vlm_reasoning/navgpt-2_unleashing_navigational_reasoning_capability_for_large_vision-language_/) for clean math rendering, diagrams, and cross-venue search.
+
 # NavGPT-2: Unleashing Navigational Reasoning Capability for Large Vision-Language Models
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.12366](https://arxiv.org/abs/2407.12366)  
 **Code**: [GitHub](https://github.com/GengzeZhou/NavGPT-2)  
 **Area**: Multimodal VLMs  
-**Keywords**: Vision-Language Navigation, Large Language Models, Navigational Reasoning, Topological Map Policy, InstructBLIP
+**Keywords**: Vision-Language Navigation, Large Language Models, Navigational Reasoning, Topological Map Policy, InstructBLIP  
+**Web**: [https://en.papernotes.org/ECCV2024/vlm_reasoning/navgpt-2_unleashing_navigational_reasoning_capability_for_large_vision-language_/](https://en.papernotes.org/ECCV2024/vlm_reasoning/navgpt-2_unleashing_navigational_reasoning_capability_for_large_vision-language_/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d377ccfd0e7f0376
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/information_retrieval/lare_low-attention_region_encoding_for_text-image_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/information_retrieval/lare_low-attention_region_encoding_for_text-image_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # LARE: Low-Attention Region Encoding for Text–Image Retrieval
 
 **Conference**: ICML2026  
 **arXiv**: [2606.18885](https://arxiv.org/abs/2606.18885)  
 **Code**: https://github.com/AbdulmalikDS/LARE  
 **Area**: Information Retrieval / Multimodal VLM  
-**Keywords**: Text–Image Retrieval, Low-Attention Regions, Training-free, Attention Inversion, Dense Scenes
+**Keywords**: Text–Image Retrieval, Low-Attention Regions, Training-free, Attention Inversion, Dense Scenes  
+**Web**: [https://en.papernotes.org/ICML2026/information_retrieval/lare_low-attention_region_encoding_for_text-image_retrieval/](https://en.papernotes.org/ICML2026/information_retrieval/lare_low-attention_region_encoding_for_text-image_retrieval/)  
 
 ## TL;DR
 LARE is a **training-free** text–image retrieval framework: it extracts "low-attention" regions from a frozen vision encoder, re-encodes them, and integrates them into global similarity scores via confidence gating. This significantly improves recall for CLIP/SigLIP-style dual-encoders in crowded scenes with small or rare objects while maintaining performance on standard datasets.

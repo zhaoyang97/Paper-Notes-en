@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 99e860cc71156c97
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/multivariate_gaussian_representation_learning_for_medical_action_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/multivariate_gaussian_representation_learning_for_medical_action_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multivariate Gaussian Representation Learning for Medical Action Evaluation
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.10060](https://arxiv.org/abs/2511.10060)  
 **Code**: [https://github.com/HaoxianLiu/GaussMedAct](https://github.com/HaoxianLiu/GaussMedAct)  
 **Area**: Medical Imaging / Action Recognition
-**Keywords**: CPR Assessment, Gaussian Mixture Model, Skeleton-based Action Recognition, Spatiotemporal Representation, Medical Dataset
+**Keywords**: CPR Assessment, Gaussian Mixture Model, Skeleton-based Action Recognition, Spatiotemporal Representation, Medical Dataset  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/multivariate_gaussian_representation_learning_for_medical_action_evaluation/](https://en.papernotes.org/AAAI2026/medical_imaging/multivariate_gaussian_representation_learning_for_medical_action_evaluation/)  
 
 ## TL;DR
 

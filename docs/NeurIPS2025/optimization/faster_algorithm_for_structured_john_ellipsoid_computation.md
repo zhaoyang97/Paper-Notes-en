@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: ecbdb3485a803706
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/faster_algorithm_for_structured_john_ellipsoid_computation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/faster_algorithm_for_structured_john_ellipsoid_computation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Faster Algorithms for Structured John Ellipsoid Computation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2211.14407](https://arxiv.org/abs/2211.14407)  
 **Code**: None  
 **Area**: Convex Optimization / Algorithm Design
-**Keywords**: John ellipsoid, convex optimization, input sparsity, treewidth, non-negative matrix factorization, Lewis weights, leverage scores
+**Keywords**: John ellipsoid, convex optimization, input sparsity, treewidth, non-negative matrix factorization, Lewis weights, leverage scores  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/faster_algorithm_for_structured_john_ellipsoid_computation/](https://en.papernotes.org/NeurIPS2025/optimization/faster_algorithm_for_structured_john_ellipsoid_computation/)  
 
 ## TL;DR
 For computing the John ellipsoid of a symmetric convex polytope $P = \{x \in \mathbb{R}^d : -\mathbf{1}_n \leq Ax \leq \mathbf{1}_n\}$, this paper proposes two fast algorithms: a near-input-sparsity algorithm based on sketching with per-iteration cost $\widetilde{O}(\text{nnz}(A) + d^\omega)$, and a treewidth-based algorithm with per-iteration cost $O(n\tau^2)$, both significantly improving upon the prior state-of-the-art cost of $O(nd^2)$.

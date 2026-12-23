@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: bd6543ca9482b5cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/identifiability_challenges_in_sparse_linear_ordinary_differential_equations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/identifiability_challenges_in_sparse_linear_ordinary_differential_equations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Identifiability Challenges in Sparse Linear Ordinary Differential Equations
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: bd6543ca9482b5cb
 **Code**: https://github.com/ceciliacasolo/ode-identifiability  
 **Area**: Learning Theory / Dynamical Systems Identifiability  
 **Keywords**: Sparse linear ODEs, Identifiability, Dynamical systems, Matrix rank, Near-unidentifiability  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/identifiability_challenges_in_sparse_linear_ordinary_differential_equations/](https://en.papernotes.org/ICLR2026/learning_theory/identifiability_challenges_in_sparse_linear_ordinary_differential_equations/)  
 
 ## TL;DR
 

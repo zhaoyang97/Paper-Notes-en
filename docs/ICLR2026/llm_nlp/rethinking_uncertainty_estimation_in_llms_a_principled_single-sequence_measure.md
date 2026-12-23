@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0962fbedfee7b61e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/rethinking_uncertainty_estimation_in_llms_a_principled_single-sequence_measure/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/rethinking_uncertainty_estimation_in_llms_a_principled_single-sequence_measure/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Uncertainty Estimation in LLMs: A Principled Single-Sequence Measure
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 0962fbedfee7b61e
 **Code**: None  
 **Area**: LLM (Other)  
 **Keywords**: Uncertainty Estimation, Greedy Decoding, Negative Log-Likelihood, proper scoring rules, LLM  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/rethinking_uncertainty_estimation_in_llms_a_principled_single-sequence_measure/](https://en.papernotes.org/ICLR2026/llm_nlp/rethinking_uncertainty_estimation_in_llms_a_principled_single-sequence_measure/)  
 
 ## TL;DR
 Starting from the framework of proper scoring rules, this work proves that the negative log-likelihood of the maximum probability output sequence (MSP) is a theoretically sound uncertainty measure. It proposes G-NLL—which approximates this measure using a single greedy decoding pass—matching or exceeding state-of-the-art (SOTA) sampling-based methods across multiple scenarios.

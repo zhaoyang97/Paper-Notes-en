@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0b6bfb723736c1e6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/causal_inference/social_debiasing_for_fair_multi-modal_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/causal_inference/social_debiasing_for_fair_multi-modal_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Social Debiasing for Fair Multi-modal LLMs
 
 **Conference**: ICCV 2025
 **arXiv**: [2408.06569](https://arxiv.org/abs/2408.06569)  
 **Code**: Available (project page)  
 **Area**: Causal Inference / Fairness
-**Keywords**: Social bias, multimodal large language models, anti-stereotyping, fairness, data debiasing
+**Keywords**: Social bias, multimodal large language models, anti-stereotyping, fairness, data debiasing  
+**Web**: [https://en.papernotes.org/ICCV2025/causal_inference/social_debiasing_for_fair_multi-modal_llms/](https://en.papernotes.org/ICCV2025/causal_inference/social_debiasing_for_fair_multi-modal_llms/)  
 
 ## TL;DR
 

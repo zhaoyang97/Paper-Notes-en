@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 835cc9398037616e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/rethinking_llm_evaluation_can_we_evaluate_llms_with_200_less_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/rethinking_llm_evaluation_can_we_evaluate_llms_with_200_less_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking LLM Evaluation: Can We Evaluate LLMs with 200× Less Data?
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lZlZjSxdio](https://openreview.net/forum?id=lZlZjSxdio)  
 **Code**: https://github.com/gszfwsb/EssenceBench  
 **Area**: LLM Efficiency / Benchmark Compression  
-**Keywords**: Benchmark Compression, Subset Selection, Rank Preservation, Genetic Algorithm, Redundancy Analysis
+**Keywords**: Benchmark Compression, Subset Selection, Rank Preservation, Genetic Algorithm, Redundancy Analysis  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/rethinking_llm_evaluation_can_we_evaluate_llms_with_200_less_data/](https://en.papernotes.org/ICLR2026/llm_evaluation/rethinking_llm_evaluation_can_we_evaluate_llms_with_200_less_data/)  
 
 ## TL;DR
 To address the bottleneck of expensive LLM benchmarking across numerous models, this paper reframes benchmark compression as a subset optimization problem aimed at "preserving overall leaderboard ranking." The proposed EssenceBench utilizes a three-step pipeline: dual-redundancy filtering (text + rank), genetic algorithm search with a fixed proxy predictor, and attribution-guided refinement. On HellaSwag (10,000 samples), it controls model ranking error within 5% using only 50 samples, achieving 200× compression.

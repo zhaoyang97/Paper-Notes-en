@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 89c2f436317277a8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/interpretability/towards_explainable_temporal_reasoning_in_large_language_models_a_structure-awar/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/interpretability/towards_explainable_temporal_reasoning_in_large_language_models_a_structure-awar/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Explainable Temporal Reasoning in Large Language Models: A Structure-Aware Generative Framework
 
 **Conference**: ACL2025  
 **arXiv**: [2505.15245](https://arxiv.org/abs/2505.15245)  
 **Code**: [carryTatum/GETER](https://github.com/carryTatum/GETER)  
 **Area**: Explainability  
-**Keywords**: Temporal Reasoning, Explainability, Temporal Knowledge Graphs, Graph Structure and Text Alignment, Instruction Tuning
+**Keywords**: Temporal Reasoning, Explainability, Temporal Knowledge Graphs, Graph Structure and Text Alignment, Instruction Tuning  
+**Web**: [https://en.papernotes.org/ACL2025/interpretability/towards_explainable_temporal_reasoning_in_large_language_models_a_structure-awar/](https://en.papernotes.org/ACL2025/interpretability/towards_explainable_temporal_reasoning_in_large_language_models_a_structure-awar/)  
 
 ## TL;DR
 

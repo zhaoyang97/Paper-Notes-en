@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 645be4f9e326916a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/dice_staleness-centric_optimizations_for_parallel_diffusion_moe_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/dice_staleness-centric_optimizations_for_parallel_diffusion_moe_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # DICE: Staleness-Centric Optimizations for Parallel Diffusion MoE Inference
 
 **Conference**: ICCV 2025
 **arXiv**: [2411.16786](https://arxiv.org/abs/2411.16786)  
 **Code**: [https://github.com/Cobalt-27/DICE](https://github.com/Cobalt-27/DICE)  
 **Area**: Image Generation / Parallel Inference for Diffusion Models
-**Keywords**: MoE, Diffusion Models, Expert Parallelism, Staleness Optimization, Communication Optimization
+**Keywords**: MoE, Diffusion Models, Expert Parallelism, Staleness Optimization, Communication Optimization  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/dice_staleness-centric_optimizations_for_parallel_diffusion_moe_inference/](https://en.papernotes.org/ICCV2025/image_generation/dice_staleness-centric_optimizations_for_parallel_diffusion_moe_inference/)  
 
 ## TL;DR
 

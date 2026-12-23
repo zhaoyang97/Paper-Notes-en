@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ce3ce589538c756e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/gradpower_powering_gradients_for_faster_language_model_pre-training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/gradpower_powering_gradients_for_faster_language_model_pre-training/) for clean math rendering, diagrams, and cross-venue search.
+
 # GradPower: Powering Gradients for Faster Language Model Pre-Training
 
 **Conference**: ICML 2026  
 **arXiv**: [2505.24275](https://arxiv.org/abs/2505.24275)  
 **Code**: Repository link not explicitly provided in the paper  
 **Area**: LLM Pre-training / Optimizer / Training Acceleration  
-**Keywords**: Gradient Transformation, AdamW, Muon, MoE Pre-training, wsd scheduling
+**Keywords**: Gradient Transformation, AdamW, Muon, MoE Pre-training, wsd scheduling  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/gradpower_powering_gradients_for_faster_language_model_pre-training/](https://en.papernotes.org/ICML2026/model_compression/gradpower_powering_gradients_for_faster_language_model_pre-training/)  
 
 ## TL;DR
 GradPower applies an element-wise "sign-preserving power" transformation $\varphi_p(g_i)=\mathrm{sign}(g_i)\,|g_i|^p$ to raw gradients before feeding them into any gradient-based optimizer. With just one additional line of code and without altering internal AdamW/Muon logic or hyperparameters, it consistently achieves lower final loss across multiple scales of LLaMA and Qwen2MoE (66M to 2B). The gains are most significant under MoE architectures and wsd learning rate schedules.

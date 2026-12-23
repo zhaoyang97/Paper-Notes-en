@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ef41d870dc446406
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/divide_harmonize_then_conquer_it_shooting_multi-commodity_flow_problems_with_mul/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/divide_harmonize_then_conquer_it_shooting_multi-commodity_flow_problems_with_mul/) for clean math rendering, diagrams, and cross-venue search.
+
 # Divide, Harmonize, Then Conquer It: Shooting Multi-Commodity Flow Problems with Multimodal Language Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.11057](https://arxiv.org/abs/2602.11057)  
 **Code**: [GitHub](https://github.com/Y-debug-sys/Pram)  
 **Area**: Reinforcement Learning  
-**Keywords**: Multi-commodity flow, multimodal language models, multi-agent reinforcement learning, network optimization, partition-based solving
+**Keywords**: Multi-commodity flow, multimodal language models, multi-agent reinforcement learning, network optimization, partition-based solving  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/divide_harmonize_then_conquer_it_shooting_multi-commodity_flow_problems_with_mul/](https://en.papernotes.org/ICLR2026/reinforcement_learning/divide_harmonize_then_conquer_it_shooting_multi-commodity_flow_problems_with_mul/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 79b1e80c231b5a75
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/interpretability/creward_a_type-specific_creativity_reward_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/interpretability/creward_a_type-specific_creativity_reward_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # CREward: A Type-Specific Creativity Reward Model
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.19995](https://arxiv.org/abs/2511.19995)  
 **Code**: https://han-j-y.github.io/creward_prj/ (Available)  
 **Area**: Interpretability / Creativity Evaluation / Reward Models / Image Generation  
-**Keywords**: Creativity Metric, Type-Specific Reward Model, LVLM Annotation, Preference Learning, LoRA slider
+**Keywords**: Creativity Metric, Type-Specific Reward Model, LVLM Annotation, Preference Learning, LoRA slider  
+**Web**: [https://en.papernotes.org/CVPR2026/interpretability/creward_a_type-specific_creativity_reward_model/](https://en.papernotes.org/CVPR2026/interpretability/creward_a_type-specific_creativity_reward_model/)  
 
 ## TL;DR
 This paper decomposes "visual creativity" along the image formation pipeline into three interpretable axes: **Geometry / Material / Texture**. It first establishes a human benchmark, CreBench, via expert pairwise comparisons to confirm that Large Vision-Language Models (LVLMs) align closely with human judgment regarding creativity. Subsequently, a lightweight type-specific reward model, CREward (comprising a frozen visual backbone and MLP heads), is distilled from LVLM-generated preference labels. This model is applied across three domains: creativity evaluation, creative sample filtering / LoRA slider-guided generation, and Grad-CAM based interpretability.

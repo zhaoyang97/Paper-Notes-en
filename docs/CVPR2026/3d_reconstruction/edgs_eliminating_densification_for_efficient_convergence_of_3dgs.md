@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c4c1c27f529a7381
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/edgs_eliminating_densification_for_efficient_convergence_of_3dgs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/edgs_eliminating_densification_for_efficient_convergence_of_3dgs/) for clean math rendering, diagrams, and cross-venue search.
+
 # EDGS: Eliminating Densification for Efficient Convergence of 3DGS
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kotovenko_EDGS_Eliminating_Densification_for_Efficient_Convergence_of_3DGS_CVPR_2026_paper.html)  
 **Code**: https://compvis.github.io/EDGS (Project Page)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Dense Initialization, Densification, Triangulation, Novel View Synthesis
+**Keywords**: 3D Gaussian Splatting, Dense Initialization, Densification, Triangulation, Novel View Synthesis  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/edgs_eliminating_densification_for_efficient_convergence_of_3dgs/](https://en.papernotes.org/CVPR2026/3d_reconstruction/edgs_eliminating_densification_for_efficient_convergence_of_3dgs/)  
 
 ## TL;DR
 EDGS completely eliminates the slow "progressive densification during training" process in 3DGS. Instead, it triangulates a massive set of Gaussians with already known positions, colors, and scales at the very beginning using dense 2D correspondences. This achieves the quality of original 3DGS in just 15% of the training time, and further training reduces the LPIPS by an additional 35%.

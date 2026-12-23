@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 2ea8ec8fda8aa311
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/sampling-aware_quantization_for_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/sampling-aware_quantization_for_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sampling-Aware Quantization for Diffusion Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zeng_Sampling-Aware_Quantization_for_Diffusion_Models_CVPR_2026_paper.html)  
 **Code**: https://github.com/TaylorJocelyn/Sampling-aware-Quantization  
 **Area**: Model Compression / Diffusion Models / Quantization  
-**Keywords**: Diffusion Model Quantization, High-order Samplers, Probability Flow ODE, Trajectory Alignment, PTQ, QLoRA
+**Keywords**: Diffusion Model Quantization, High-order Samplers, Probability Flow ODE, Trajectory Alignment, PTQ, QLoRA  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/sampling-aware_quantization_for_diffusion_models/](https://en.papernotes.org/CVPR2026/model_compression/sampling-aware_quantization_for_diffusion_models/)  
 
 ## TL;DR
 This paper points out that the two acceleration paths for diffusion models—"fast samplers" and "network quantization"—conflict when used together: quantization noise perturbs the directional estimation of high-order samplers at each step, causing the smooth Probability Flow ODE to degrade into a variance-exploding SDE. The authors propose "Sampling-Aware Quantization," which uses a Mixed-Order Trajectory Alignment objective to align quantized first-order directional trajectories with full-precision high-order directional trajectories. This linearizes the probability flow, allowing for dual acceleration of "sampling speedup + model compression" under sparse steps with almost no quality degradation.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 59f90dd6b17bb9da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/when_more_is_less_understanding_chain-of-thought_length_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/when_more_is_less_understanding_chain-of-thought_length_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # When More Is Less: Understanding Chain-of-Thought Length in LLMs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=6QDFsYxtI1](https://openreview.net/forum?id=6QDFsYxtI1)  
 **Code**: https://github.com/PKU-ML/CoT-Length  
 **Area**: LLM Reasoning  
-**Keywords**: Chain-of-Thought, CoT length, error accumulation, overthinking, RL calibration
+**Keywords**: Chain-of-Thought, CoT length, error accumulation, overthinking, RL calibration  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/when_more_is_less_understanding_chain-of-thought_length_in_llms/](https://en.papernotes.org/ICLR2026/llm_reasoning/when_more_is_less_understanding_chain-of-thought_length_in_llms/)  
 
 ## TL;DR
 This paper systematically reveals that the belief "the longer the Chain-of-Thought, the better" is a misconception—task accuracy follows an **inverted U-shaped** curve relative to CoT length. There exists an **optimal length** that shortens as model capability increases and task difficulty decreases. The authors explain this phenomenon using a theoretical model of error accumulation, derive a scaling law, and provide two practical recipes: "constructing training data based on optimal length" and "length-filtered voting during inference."

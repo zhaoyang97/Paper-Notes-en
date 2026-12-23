@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 4aae1af622b33cd2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/tpru_advancing_temporal_and_procedural_understanding_in_large_multimodal_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/tpru_advancing_temporal_and_procedural_understanding_in_large_multimodal_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # TPRU: Advancing Temporal and Procedural Understanding in Large Multimodal Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.18884](https://arxiv.org/abs/2602.18884)  
 **Code**: [https://github.com/Stephen-gzk/TPRU/](https://github.com/Stephen-gzk/TPRU/)  
 **Area**: Reinforcement Learning / Multimodal Large Models  
-**Keywords**: Temporal Understanding, Procedural Reasoning, Multi-image Understanding, RL Fine-tuning, MLLM, Embodied AI
+**Keywords**: Temporal Understanding, Procedural Reasoning, Multi-image Understanding, RL Fine-tuning, MLLM, Embodied AI  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/tpru_advancing_temporal_and_procedural_understanding_in_large_multimodal_models/](https://en.papernotes.org/ICLR2026/robotics/tpru_advancing_temporal_and_procedural_understanding_in_large_multimodal_models/)  
 
 ## TL;DR
 TPRU constructs a large-scale multi-image temporal understanding dataset (24,750 QA pairs, 126,000 images) covering 3 complementary tasks (Temporal Ordering, Next-Frame Prediction, and Previous-Frame Review) across 4 embodied scenarios. Through reinforcement learning fine-tuning, the 7B model surpasses GPT-4o in temporal understanding.

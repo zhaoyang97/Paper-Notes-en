@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: da3c757c87a417ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/computational_biology/predicting_spatial_transcriptomics_from_histology_images_via_high-order_multi-ce/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/computational_biology/predicting_spatial_transcriptomics_from_histology_images_via_high-order_multi-ce/) for clean math rendering, diagrams, and cross-venue search.
+
 # Predicting Spatial Transcriptomics from Histology Images via High-Order Multi-Cell Interaction Modeling
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Predicting_Spatial_Transcriptomics_from_Histology_Images_via_High-Order_Multi-Cell_Interaction_CVPR_2026_paper.html)  
 **Code**: None (Not provided in the original paper)  
 **Area**: Computational Biology / Spatial Transcriptomics / Pathological Imaging  
-**Keywords**: Spatial Transcriptomics, Multi-cell Interaction, Many-body Attention, Flow Matching, Gene Expression Prediction
+**Keywords**: Spatial Transcriptomics, Multi-cell Interaction, Many-body Attention, Flow Matching, Gene Expression Prediction  
+**Web**: [https://en.papernotes.org/CVPR2026/computational_biology/predicting_spatial_transcriptomics_from_histology_images_via_high-order_multi-ce/](https://en.papernotes.org/CVPR2026/computational_biology/predicting_spatial_transcriptomics_from_histology_images_via_high-order_multi-ce/)  
 
 ## TL;DR
 Addressing the limitation that existing methods for predicting spatial gene expression from H&E images only model single spots or pairwise neighbors—failing to capture many-to-many synergistic/antagonistic effects among multiple cells—MCToGene proposes **many-body attention** to explicitly model high-order cross-cell interactions. By utilizing a **hierarchical coupling module** to link pairwise and many-body attention, it controls combinatorial explosion, achieving an approximately 7.85% improvement over the strongest baselines on HEST-1k and STImage-1K4M.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1e0238681badd235
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/segmentation/qmamba_on_first_exploration_of_vision_mamba_for_image_quality_assessment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/segmentation/qmamba_on_first_exploration_of_vision_mamba_for_image_quality_assessment/) for clean math rendering, diagrams, and cross-venue search.
+
 # QMamba: On First Exploration of Vision Mamba for Image Quality Assessment
 
 **Conference**: ICML2025  
 **arXiv**: [2406.09546](https://arxiv.org/abs/2406.09546)  
 **Code**: [GitHub](https://github.com/bingo-G/QMamba)  
 **Area**: Image Segmentation  
-**Keywords**: State Space Model, Mamba, Image Quality Assessment, transfer learning, prompt tuning
+**Keywords**: State Space Model, Mamba, Image Quality Assessment, transfer learning, prompt tuning  
+**Web**: [https://en.papernotes.org/ICML2025/segmentation/qmamba_on_first_exploration_of_vision_mamba_for_image_quality_assessment/](https://en.papernotes.org/ICML2025/segmentation/qmamba_on_first_exploration_of_vision_mamba_for_image_quality_assessment/)  
 
 ## TL;DR
 

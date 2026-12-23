@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a3841f0509118fd1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/diffrefiner_coarse_to_fine_trajectory_planning_via_diffusion_refinement_with_sem/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/diffrefiner_coarse_to_fine_trajectory_planning_via_diffusion_refinement_with_sem/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiffRefiner: Coarse to Fine Trajectory Planning via Diffusion Refinement with Semantic Interaction for End to End Autonomous Driving
 
 **Conference**: AAAI2026  
 **arXiv**: [2511.17150](https://arxiv.org/abs/2511.17150)  
 **Code**: [nullmax-vision/DiffRefiner](https://github.com/nullmax-vision/DiffRefiner)  
 **Area**: Autonomous Driving  
-**Keywords**: end-to-end autonomous driving, diffusion model, trajectory planning, coarse-to-fine, semantic interaction
+**Keywords**: end-to-end autonomous driving, diffusion model, trajectory planning, coarse-to-fine, semantic interaction  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/diffrefiner_coarse_to_fine_trajectory_planning_via_diffusion_refinement_with_sem/](https://en.papernotes.org/AAAI2026/autonomous_driving/diffrefiner_coarse_to_fine_trajectory_planning_via_diffusion_refinement_with_sem/)  
 
 ## TL;DR
 

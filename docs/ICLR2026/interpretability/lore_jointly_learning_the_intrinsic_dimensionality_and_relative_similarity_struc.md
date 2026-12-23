@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: a152c8c41ca0d681
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/lore_jointly_learning_the_intrinsic_dimensionality_and_relative_similarity_struc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/lore_jointly_learning_the_intrinsic_dimensionality_and_relative_similarity_struc/) for clean math rendering, diagrams, and cross-venue search.
+
 # LORE: Jointly Learning the Intrinsic Dimensionality and Relative Similarity Structure from Ordinal Data
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.04192](https://arxiv.org/abs/2602.04192)  
 **Code**: [GitHub](https://github.com/vivek2000anand/lore_iclr)  
 **Area**: Representation Learning / Perceptual Modeling  
-**Keywords**: Ordinal Embedding, Intrinsic Dimensionality Recovery, Schatten-p Quasi-norm, Triplet Comparison, Perceptual Space, Low-rank Regularization
+**Keywords**: Ordinal Embedding, Intrinsic Dimensionality Recovery, Schatten-p Quasi-norm, Triplet Comparison, Perceptual Space, Low-rank Regularization  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/lore_jointly_learning_the_intrinsic_dimensionality_and_relative_similarity_struc/](https://en.papernotes.org/ICLR2026/interpretability/lore_jointly_learning_the_intrinsic_dimensionality_and_relative_similarity_struc/)  
 
 ## TL;DR
 The authors propose LORE, the first framework to jointly learn embedding representations and intrinsic dimensionality from ordinal triplet comparisons. By replacing traditional pre-specified dimensionality strategies with a non-convex Schatten-p quasi-norm ($p<1$) regularization, solved via an Iterative Reweighted Nuclear Norm (IRNN) algorithm with guaranteed convergence to a stationary point, LORE significantly outperforms all baseline methods in dimensionality recovery across synthetic data, LLM-simulated perception experiments, and three crowdsourced datasets, while maintaining high triplet accuracy and semantic interpretability.

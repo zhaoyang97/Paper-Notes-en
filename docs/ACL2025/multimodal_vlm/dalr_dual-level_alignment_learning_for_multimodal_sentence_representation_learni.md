@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1524b4b801724520
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/dalr_dual-level_alignment_learning_for_multimodal_sentence_representation_learni/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/dalr_dual-level_alignment_learning_for_multimodal_sentence_representation_learni/) for clean math rendering, diagrams, and cross-venue search.
+
 # DALR: Dual-level Alignment Learning for Multimodal Sentence Representation Learning
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 1524b4b801724520
 **Code**: [GitHub](https://github.com/Hekang001/DALR)  
 **Area**: Multimodal VLM  
 **Keywords**: Sentence Representation Learning, Cross-modal Alignment, Intra-modal Alignment, Contrastive Learning, Knowledge Distillation  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/dalr_dual-level_alignment_learning_for_multimodal_sentence_representation_learni/](https://en.papernotes.org/ACL2025/multimodal_vlm/dalr_dual-level_alignment_learning_for_multimodal_sentence_representation_learni/)  
 
 ## TL;DR
 

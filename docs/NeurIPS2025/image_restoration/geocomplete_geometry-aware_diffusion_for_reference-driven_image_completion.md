@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ae730463265bac19
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_restoration/geocomplete_geometry-aware_diffusion_for_reference-driven_image_completion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_restoration/geocomplete_geometry-aware_diffusion_for_reference-driven_image_completion/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeoComplete: Geometry-Aware Diffusion for Reference-Driven Image Completion
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.03110](https://arxiv.org/abs/2510.03110)  
 **Code**: N/A  
 **Area**: Image Restoration  
-**Keywords**: image completion, diffusion models, geometry guidance, point cloud projection, reference image
+**Keywords**: image completion, diffusion models, geometry guidance, point cloud projection, reference image  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_restoration/geocomplete_geometry-aware_diffusion_for_reference-driven_image_completion/](https://en.papernotes.org/NeurIPS2025/image_restoration/geocomplete_geometry-aware_diffusion_for_reference-driven_image_completion/)  
 
 ## TL;DR
 

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 53f83858c0cc179e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/kernelfusion_zero-shot_blind_super-resolution_via_patch_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/kernelfusion_zero-shot_blind_super-resolution_via_patch_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # KernelFusion: Zero-Shot Blind Super-Resolution via Patch Diffusion
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 53f83858c0cc179e
 **Code**: To be confirmed  
 **Area**: Image Restoration / Blind Super-Resolution  
 **Keywords**: Blind Super-Resolution, SR-kernel estimation, Zero-shot diffusion, patch diffusion, internal learning, INR  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/kernelfusion_zero-shot_blind_super-resolution_via_patch_diffusion/](https://en.papernotes.org/ICLR2026/image_restoration/kernelfusion_zero-shot_blind_super-resolution_via_patch_diffusion/)  
 
 ## TL;DR
 KernelFusion trains a patch-based diffusion model on a single LR image. Based on the principle that the correct kernel is one that maximizes cross-scale patch similarity, it recovers arbitrary (including non-Gaussian) downsampling kernels and corresponding HR images during the reverse diffusion process, pushing blind super-resolution into a zero-shot paradigm entirely free of training distribution assumptions.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3b55247873a06044
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/arise_risk_adaptive_search/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/arise_risk_adaptive_search/) for clean math rendering, diagrams, and cross-venue search.
+
 # ARise: Towards Knowledge-Augmented Reasoning via Risk-Adaptive Search
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 3b55247873a06044
 **Code**: [https://opencausalab.github.io/ARise](https://opencausalab.github.io/ARise)  
 **Area**: Other  
 **Keywords**: Knowledge-Augmented Reasoning, MCTS, Risk Assessment, RAG, Multi-Hop Question Answering  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/arise_risk_adaptive_search/](https://en.papernotes.org/ACL2025/information_retrieval/arise_risk_adaptive_search/)  
 
 ## TL;DR
 

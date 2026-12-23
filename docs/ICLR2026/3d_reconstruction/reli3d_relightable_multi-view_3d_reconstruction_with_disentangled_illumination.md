@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b05808c747479bde
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/reli3d_relightable_multi-view_3d_reconstruction_with_disentangled_illumination/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/reli3d_relightable_multi-view_3d_reconstruction_with_disentangled_illumination/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReLi3D: Relightable Multi-View 3D Reconstruction with Disentangled Illumination
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: b05808c747479bde
 **Paper**: [Project Page](https://reli3d.jdihlmann.com/)  
 **Code**: Will release code and weights  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Feed-forward 3D reconstruction, inverse rendering, material-illumination disentanglement, svBRDF, multi-view fusion
+**Keywords**: Feed-forward 3D reconstruction, inverse rendering, material-illumination disentanglement, svBRDF, multi-view fusion  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/reli3d_relightable_multi-view_3d_reconstruction_with_disentangled_illumination/](https://en.papernotes.org/ICLR2026/3d_reconstruction/reli3d_relightable_multi-view_3d_reconstruction_with_disentangled_illumination/)  
 
 ## TL;DR
 ReLi3D is the first end-to-end feed-forward system capable of simultaneously reconstructing complete geometry, spatially-varying PBR materials, and consistent HDR environment lighting from sparse multi-view images in less than 1 second. The core idea is to utilize "multi-view constraints" as the primary driver for material-illumination disentanglement, transforming the inherently ill-posed single-image inverse rendering problem into a well-constrained one.

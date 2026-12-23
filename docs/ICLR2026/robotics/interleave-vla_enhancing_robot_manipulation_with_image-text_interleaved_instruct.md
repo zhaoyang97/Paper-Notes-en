@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2a365b32ec287927
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/interleave-vla_enhancing_robot_manipulation_with_image-text_interleaved_instruct/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/interleave-vla_enhancing_robot_manipulation_with_image-text_interleaved_instruct/) for clean math rendering, diagrams, and cross-venue search.
+
 # Interleave-VLA: Enhancing Robot Manipulation with Image-Text Interleaved Instructions
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 2a365b32ec287927
 **Code**: Project page open-sourced (210k episodes dataset + code)  
 **Area**: Robot Manipulation / Vision-Language-Action Models (VLA)  
 **Keywords**: Interleaved Instruction, VLA, Out-of-Domain Generalization, In-Context Visual Grounding, Open X-Embodiment  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/interleave-vla_enhancing_robot_manipulation_with_image-text_interleaved_instruct/](https://en.papernotes.org/ICLR2026/robotics/interleave-vla_enhancing_robot_manipulation_with_image-text_interleaved_instruct/)  
 
 ## TL;DR
 This paper proposes Interleave-VLA: a model-agnostic paradigm requiring minimal architectural changes that enables existing VLAs to process "image-text interleaved" instructions (replacing text descriptions of target objects with their images). Along with an automated pipeline that transforms Open X-Embodiment into a 210k interleaved instruction dataset, the approach improves out-of-domain generalization for unseen objects by approximately 2× and demonstrates emergent zero-shot understanding of sketches and web images.

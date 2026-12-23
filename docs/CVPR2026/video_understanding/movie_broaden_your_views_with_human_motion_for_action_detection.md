@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 44d8a7f51215ba41
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/movie_broaden_your_views_with_human_motion_for_action_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/movie_broaden_your_views_with_human_motion_for_action_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoVie: Broaden Your Views with Human Motion for Action Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_MoVie_Broaden_Your_Views_with_Human_Motion_for_Action_Detection_CVPR_2026_paper.html)  
 **Area**: Video Understanding  
-**Keywords**: Temporal Action Detection, Skeleton Motion, Motion Primitive Dictionary, Orthogonal Feature Regularization, Multimodal Fusion
+**Keywords**: Temporal Action Detection, Skeleton Motion, Motion Primitive Dictionary, Orthogonal Feature Regularization, Multimodal Fusion  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/movie_broaden_your_views_with_human_motion_for_action_detection/](https://en.papernotes.org/CVPR2026/video_understanding/movie_broaden_your_views_with_human_motion_for_action_detection/)  
 
 ## TL;DR
 MoVie decomposes human skeleton motion into a set of "motion primitives" (a learnable motion dictionary) and utilizes an orthogonal projection to treat these fine-grained motion signals as a "regularizer" to calibrate RGB visual features. This approach moves beyond naive feature concatenation/fusion, achieving a new SOTA in frame-level action detection across four real-world datasets: TSU, Charades, Multi-THUMOS, and PKU-MMD (e.g., an improvement of ~+15.9% mAP over the visual-only baseline on TSU-CS).

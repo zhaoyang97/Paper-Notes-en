@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 522686c02aea8044
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/towards_dynamic_interleaving_optimizers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/towards_dynamic_interleaving_optimizers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Dynamic Interleaving Optimizers
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=AII8ADdDHt](https://openreview.net/forum?id=AII8ADdDHt)  
 **Code**: To be confirmed (Authors promised open source)  
 **Area**: Optimizers / Training Dynamics / AutoML  
-**Keywords**: Dynamic optimizer switching, Proxy models, Gaussian Processes, Acquisition functions, Transferability
+**Keywords**: Dynamic optimizer switching, Proxy models, Gaussian Processes, Acquisition functions, Transferability  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/towards_dynamic_interleaving_optimizers/](https://en.papernotes.org/ICLR2026/optimization/towards_dynamic_interleaving_optimizers/)  
 
 ## TL;DR
 DOIT treats the problem of "which optimizer to use during training" as an online decision-making problem that changes based on the training state. It utilizes Gaussian Process (GP) proxy models to predict the short-term reward of each optimizer at the current parameter state and selects the optimizer using an acquisition function that integrates transferability and training progress. This allows for dynamic interleaving between multiple optimizers, achieving $2\%–10\%$ faster convergence and $1\%–3\%$ higher accuracy compared to single or simple hybrid optimizers.

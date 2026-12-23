@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7cd36b11fe3ef41e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/tug_of_war_fairness_privacy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/tug_of_war_fairness_privacy/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Tug of War Within: Mitigating the Fairness-Privacy Conflicts in Large Language Models
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 7cd36b11fe3ef41e
 **Code**: [https://github.com/ChnQ/SPIN](https://github.com/ChnQ/SPIN)  
 **Area**: AI Safety  
 **Keywords**: Fairness, Privacy, Neuron Decoupling, Information Theory, Training-free Method  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/tug_of_war_fairness_privacy/](https://en.papernotes.org/ACL2025/llm_safety/tug_of_war_fairness_privacy/)  
 
 ## TL;DR
 It is discovered that enhancing the privacy awareness of LLMs through SFT significantly degrades their fairness awareness (representing a trade-off). To address this, a training-free method named SPIN (Suppressing Fairness-Privacy Coupled Neurons) is proposed to decouple the two dimensions based on information theory, simultaneously improving fairness by 12.2% and privacy awareness by 14.0% on Qwen2-7B.

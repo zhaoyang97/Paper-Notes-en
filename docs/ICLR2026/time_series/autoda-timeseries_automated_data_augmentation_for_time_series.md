@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: e2592ee484f9592a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/autoda-timeseries_automated_data_augmentation_for_time_series/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/autoda-timeseries_automated_data_augmentation_for_time_series/) for clean math rendering, diagrams, and cross-venue search.
+
 # AutoDA-Timeseries: Automated Data Augmentation for Time Series
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=vTLmHAkoIW](https://openreview.net/forum?id=vTLmHAkoIW)  
 **Code**: https://github.com/NetManAIOps/AutoDA-Timeseries  
 **Area**: Time Series Analysis / Automated Data Augmentation  
-**Keywords**: Automated Data Augmentation, Time Series, Differentiable Strategy Search, Gumbel-Softmax, End-to-End Joint Optimization
+**Keywords**: Automated Data Augmentation, Time Series, Differentiable Strategy Search, Gumbel-Softmax, End-to-End Joint Optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/autoda-timeseries_automated_data_augmentation_for_time_series/](https://en.papernotes.org/ICLR2026/time_series/autoda-timeseries_automated_data_augmentation_for_time_series/)  
 
 ## TL;DR
 AutoDA-Timeseries is the first general automated data augmentation (AutoDA) framework for time series. It feeds the statistical features of each time series into a learnable policy generator. Stacked augmentation layers differentiably select transformation types and adaptively adjust their probabilities and intensities using Gumbel-Softmax. Optimized jointly with the downstream model in a single stage, it consistently outperforms existing strong baselines across five major tasks: classification, long/short-term forecasting, regression, and anomaly detection.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: a154ffbb54c6e580
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/improving_human-ai_coordination_through_online_adversarial_training_and_generati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/improving_human-ai_coordination_through_online_adversarial_training_and_generati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Human-AI Coordination through Online Adversarial Training and Generative Models
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: a154ffbb54c6e580
 **Code**: [https://sites.google.com/view/goat-2025/home](https://sites.google.com/view/goat-2025/home)  
 **Area**: Reinforcement Learning / Human-AI Coordination / Zero-shot Coordination  
 **Keywords**: Zero-Shot Coordination, Adversarial Training, Generative Models, Regret, Curriculum Learning, Overcooked  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/improving_human-ai_coordination_through_online_adversarial_training_and_generati/](https://en.papernotes.org/ICLR2026/reinforcement_learning/improving_human-ai_coordination_through_online_adversarial_training_and_generati/)  
 
 ## TL;DR
 GOAT integrates a **frozen cooperative policy generative model (VAE)** into an online adversarial training loop, where the adversary searches for "regret-maximizing" partners within the latent space of the generative model. This approach continuously exposes the weaknesses of the cooperative agent without degrading into self-sabotage, achieving SOTA results in human evaluations on Overcooked.

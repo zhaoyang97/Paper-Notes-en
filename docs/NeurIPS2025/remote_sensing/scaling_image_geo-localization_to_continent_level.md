@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6d2b94e90d34da26
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/remote_sensing/scaling_image_geo-localization_to_continent_level/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/remote_sensing/scaling_image_geo-localization_to_continent_level/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Image Geo-Localization to Continent Level
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.26795](https://arxiv.org/abs/2510.26795)  
 **Code**: [https://scaling-geoloc.github.io](https://scaling-geoloc.github.io)  
 **Area**: Remote Sensing / Visual Localization
-**Keywords**: geo-localization, cross-view retrieval, classification prototypes, aerial-ground matching, large-scale
+**Keywords**: geo-localization, cross-view retrieval, classification prototypes, aerial-ground matching, large-scale  
+**Web**: [https://en.papernotes.org/NeurIPS2025/remote_sensing/scaling_image_geo-localization_to_continent_level/](https://en.papernotes.org/NeurIPS2025/remote_sensing/scaling_image_geo-localization_to_continent_level/)  
 
 ## TL;DR
 A hybrid approach combining classification-learned prototypes with aerial image embeddings achieves 68%+ recall@1 within 200 m and 59.2% within 100 m across 433,000 km² of Western Europe — the first system to attain such precision at continental scale.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c986dad611b80556
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/what_really_improves_mathematical_reasoning_structured_reasoning_signals_beyond_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/what_really_improves_mathematical_reasoning_structured_reasoning_signals_beyond_/) for clean math rendering, diagrams, and cross-venue search.
+
 # What Really Improves Mathematical Reasoning: Structured Reasoning Signals Beyond Pure Code
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: c986dad611b80556
 **Code**: Anonymous repository, public URL not provided for caching  
 **Area**: LLM Pre-training / Mathematical Reasoning  
 **Keywords**: Data Mixture, Mathematical Reasoning, Code Pre-training, MoE, Cognitive Scaffolding  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/what_really_improves_mathematical_reasoning_structured_reasoning_signals_beyond_/](https://en.papernotes.org/ICML2026/llm_reasoning/what_really_improves_mathematical_reasoning_structured_reasoning_signals_beyond_/)  
 
 ## TL;DR
 Through controlled experiments involving 10T-token corpus and MoE pre-training from scratch, this paper indicates that what truly improves complex mathematical reasoning is not pure executable code itself, but cross-domain structured reasoning signals, particularly the "cognitive scaffolds" in mathematical corpora that explicitly expose intermediate steps.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3dcdd3b21153854b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/exact-gs_mathematically_rigorous_and_accurate_3d_gaussian_splatting_for_3d_x-ray/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/exact-gs_mathematically_rigorous_and_accurate_3d_gaussian_splatting_for_3d_x-ray/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exact-GS: Mathematically Rigorous and Accurate 3D Gaussian Splatting for 3D X-ray Reconstruction
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Exact-GS_Mathematically_Rigorous_and_Accurate_3D_Gaussian_Splatting_for_3D_CVPR_2026_paper.html)  
 **Code**: https://github.com/brucee1323/Exact-GS  
 **Area**: Medical Imaging  
-**Keywords**: 3D Gaussian Splatting, CBCT Reconstruction, Accurate Splatting, Closed-form Projection, Affine Approximation Error
+**Keywords**: 3D Gaussian Splatting, CBCT Reconstruction, Accurate Splatting, Closed-form Projection, Affine Approximation Error  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/exact-gs_mathematically_rigorous_and_accurate_3d_gaussian_splatting_for_3d_x-ray/](https://en.papernotes.org/CVPR2026/medical_imaging/exact-gs_mathematically_rigorous_and_accurate_3d_gaussian_splatting_for_3d_x-ray/)  
 
 ## TL;DR
 Exact-GS derives a **closed-form Gaussian splatting projection formula free of any approximations**: it projects each 3D Gaussian orthogonally to a per-pixel "pixel plane" and analytically integrates them. This makes splatting rendering mathematically equivalent to ray-tracing integration, thereby eliminating the local affine approximation error inherent in traditional 3DGS (achieving a projection PSNR approximately 94 dB higher than R2-GS) while remaining about 2× faster than ray tracing, applied to X-ray CT projection synthesis and volume reconstruction.

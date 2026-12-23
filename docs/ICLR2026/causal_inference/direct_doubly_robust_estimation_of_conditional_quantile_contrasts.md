@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 6a48ef81a7abe492
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/direct_doubly_robust_estimation_of_conditional_quantile_contrasts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/direct_doubly_robust_estimation_of_conditional_quantile_contrasts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Direct Doubly Robust Estimation of Conditional Quantile Contrasts
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.19666](https://arxiv.org/abs/2601.19666)  
 **Code**: Reproduction code provided in supplementary materials  
 **Area**: Causal Inference  
-**Keywords**: heterogeneous treatment effect, conditional quantile comparator, doubly robust estimation, causal inference, quantile treatment effect
+**Keywords**: heterogeneous treatment effect, conditional quantile comparator, doubly robust estimation, causal inference, quantile treatment effect  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/direct_doubly_robust_estimation_of_conditional_quantile_contrasts/](https://en.papernotes.org/ICLR2026/causal_inference/direct_doubly_robust_estimation_of_conditional_quantile_contrasts/)  
 
 ## TL;DR
 

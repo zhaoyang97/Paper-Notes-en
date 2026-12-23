@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b6e4a814ed2af50d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/4dsegstreamer_streaming_4d_panoptic_segmentation_via_dual_threads/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/4dsegstreamer_streaming_4d_panoptic_segmentation_via_dual_threads/) for clean math rendering, diagrams, and cross-venue search.
+
 # 4DSegStreamer: Streaming 4D Panoptic Segmentation via Dual Threads
 
 **Conference**: ICCV 2025
 **arXiv**: [2510.17664](https://arxiv.org/abs/2510.17664)  
 **Code**: [https://github.com/llada60/4DSegStreamer](https://github.com/llada60/4DSegStreamer)  
 **Area**: Autonomous Driving
-**Keywords**: 4D panoptic segmentation, streaming perception, dual-thread system, motion alignment, point cloud sequences
+**Keywords**: 4D panoptic segmentation, streaming perception, dual-thread system, motion alignment, point cloud sequences  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/4dsegstreamer_streaming_4d_panoptic_segmentation_via_dual_threads/](https://en.papernotes.org/ICCV2025/autonomous_driving/4dsegstreamer_streaming_4d_panoptic_segmentation_via_dual_threads/)  
 
 ## TL;DR
 

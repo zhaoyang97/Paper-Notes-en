@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4fbb849d8fa2a120
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/information_retrieval/graph-r1_towards_agentic_graphrag_framework_via_end-to-end_reinforcement_learnin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/information_retrieval/graph-r1_towards_agentic_graphrag_framework_via_end-to-end_reinforcement_learnin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Graph-R1: Towards Agentic GraphRAG Framework via End-to-end Reinforcement Learning
 
 **Conference**: ICML 2026  
 **arXiv**: [2507.21892](https://arxiv.org/abs/2507.21892)  
 **Code**: https://github.com/LHRLAB/Graph-R1 (Available)  
 **Area**: Information Retrieval / GraphRAG / Agent  
-**Keywords**: GraphRAG, Reinforcement Learning, Knowledge Hypergraph, Agentic Retrieval, Multi-turn Reasoning
+**Keywords**: GraphRAG, Reinforcement Learning, Knowledge Hypergraph, Agentic Retrieval, Multi-turn Reasoning  
+**Web**: [https://en.papernotes.org/ICML2026/information_retrieval/graph-r1_towards_agentic_graphrag_framework_via_end-to-end_reinforcement_learnin/](https://en.papernotes.org/ICML2026/information_retrieval/graph-r1_towards_agentic_graphrag_framework_via_end-to-end_reinforcement_learnin/)  
 
 ## TL;DR
 Graph-R1 reformulates GraphRAG as an end-to-end RL framework featuring a "knowledge hypergraph environment + multi-turn think–query–retrieve–answer agent + outcome-oriented GRPO." By utilizing lightweight n-ary hypergraph construction and dual-path hyperedge retrieval with RRF fusion, it improves the F1 score of 7B models from Search-R1's 46.19 to 57.82 across six standard RAG datasets.

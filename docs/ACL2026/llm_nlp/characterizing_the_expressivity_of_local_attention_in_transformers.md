@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5208e5cc4c63ecbf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/characterizing_the_expressivity_of_local_attention_in_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/characterizing_the_expressivity_of_local_attention_in_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Characterizing the Expressivity of Local Attention in Transformers
 
 **Conference**: ACL 2026  
 **arXiv**: [2605.00768](https://arxiv.org/abs/2605.00768)  
 **Code**: None (Theoretical + replication scripts based on Delétang et al. 2023 / Li & Cotterell 2025)  
 **Area**: LLM Theory / Attention  
-**Keywords**: Local Attention, Expressivity, Linear Temporal Logic (LTL), Regular Languages, Transformer
+**Keywords**: Local Attention, Expressivity, Linear Temporal Logic (LTL), Regular Languages, Transformer  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/characterizing_the_expressivity_of_local_attention_in_transformers/](https://en.papernotes.org/ACL2026/llm_nlp/characterizing_the_expressivity_of_local_attention_in_transformers/)  
 
 ## TL;DR
 The authors utilize Linear Temporal Logic (LTL) as a unified characterization tool to strictly prove the following equivalences: global-only Transformer $\leftrightarrow \mathrm{LTL}[\mathrm{P}]$, $k$-local-only $\leftrightarrow \mathrm{LTL}[\mathrm{Y}^{\leq k}]$, and hybrid global+local $\leftrightarrow \mathrm{LTL}[\mathrm{P}, \mathrm{Y}^{\leq k}]$. Consequently, they demonstrate that **local and global expressivities are incomparable**, hybrid models are strictly more powerful, and **1-local is the most expressive** within the local family. Theoretical predictions are empirically validated on synthetic regular languages and WikiText-2.

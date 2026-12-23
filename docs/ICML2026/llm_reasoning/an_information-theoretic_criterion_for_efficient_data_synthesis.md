@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c2c25836711e6c18
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/an_information-theoretic_criterion_for_efficient_data_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/an_information-theoretic_criterion_for_efficient_data_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # An Information-Theoretic Criterion for Efficient Data Synthesis
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: c2c25836711e6c18
 **Code**: None  
 **Area**: LLM Pre-training  
 **Keywords**: Synthetic data, information theory, data processing inequality, external verifier, reward hacking  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/an_information-theoretic_criterion_for_efficient_data_synthesis/](https://en.papernotes.org/ICML2026/llm_reasoning/an_information-theoretic_criterion_for_efficient_data_synthesis/)  
 
 ## TL;DR
 This paper employs the Data Processing Inequality (DPI) to explain why synthetic data can be effective or cause model collapse: a synthetic data pipeline is only information-open if the training closed-loop continuously introduces stable external signals. Furthermore, high meta-level verification signals are more efficient and generalizable than instance-level imitation.

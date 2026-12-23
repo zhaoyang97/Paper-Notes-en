@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 434595640de67b0d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/learning_to_draft_adaptive_speculative_decoding_with_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/learning_to_draft_adaptive_speculative_decoding_with_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning To Draft: Adaptive Speculative Decoding with Reinforcement Learning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 434595640de67b0d
 **Code**: https://github.com/zhzihao/Learning-to-Draft  
 **Area**: LLM Efficiency / Inference Acceleration / Speculative Decoding  
 **Keywords**: speculative decoding, LLM inference acceleration, draft tree, PPO, throughput optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/learning_to_draft_adaptive_speculative_decoding_with_reinforcement_learning/](https://en.papernotes.org/ICLR2026/llm_efficiency/learning_to_draft_adaptive_speculative_decoding_with_reinforcement_learning/)  
 
 ## TL;DR
 LTD models "how deep to draft" and "how many candidate tokens to verify" in tree-based speculative decoding as two collaborative reinforcement learning policies. By directly using the throughput of each draft-and-verify cycle as the reward, it consistently improves LLM inference speed on Eagle3.

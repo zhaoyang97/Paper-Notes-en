@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c774ca6586a2e9c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/expressive_power_of_implicit_models_rich_equilibria_and_test-time_scaling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/expressive_power_of_implicit_models_rich_equilibria_and_test-time_scaling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Expressive Power of Implicit Models: Rich Equilibria and Test-Time Scaling
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Pwnf1vsucu](https://openreview.net/forum?id=Pwnf1vsucu)  
 **Code**: https://github.com/liujl11git/IMP-Power  
 **Area**: Learning Theory / Implicit Models / Expressivity  
-**Keywords**: Implicit models, fixed-point iteration, test-time scaling, local Lipschitz, expressivity
+**Keywords**: Implicit models, fixed-point iteration, test-time scaling, local Lipschitz, expressivity  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/expressive_power_of_implicit_models_rich_equilibria_and_test-time_scaling/](https://en.papernotes.org/ICLR2026/learning_theory/expressive_power_of_implicit_models_rich_equilibria_and_test-time_scaling/)  
 
 ## TL;DR
 This paper characterizes the expressive power of implicit models (fixed-point/DEQ style) from a non-parametric perspective in function space. It proves that "a simple (globally Lipschitz) update operator $G$ can express any complex locally Lipschitz mapping via fixed-point iteration." This provides a theoretical explanation for the empirical phenomenon where implicit models match or exceed larger explicit networks by increasing test-time iterations. The paper validates that "iterations $\uparrow \to$ mapping complexity (empirical Lipschitz constant) $\uparrow$ and accuracy improves synchronously" across imaging, scientific computing, operations research, and LLM reasoning.

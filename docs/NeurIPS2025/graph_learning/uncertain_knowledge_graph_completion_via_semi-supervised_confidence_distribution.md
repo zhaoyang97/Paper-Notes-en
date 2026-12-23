@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 05ad5c40de83698a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/graph_learning/uncertain_knowledge_graph_completion_via_semi-supervised_confidence_distribution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/graph_learning/uncertain_knowledge_graph_completion_via_semi-supervised_confidence_distribution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Uncertain Knowledge Graph Completion via Semi-Supervised Confidence Distribution Learning
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.16601](https://arxiv.org/abs/2510.16601)  
 **Code**: [https://github.com/seucoin/unKR/tree/main/unKR_ssCDL](https://github.com/seucoin/unKR/tree/main/unKR_ssCDL)  
 **Area**: Graph Learning / Knowledge Graphs
-**Keywords**: Uncertain Knowledge Graph, Confidence Distribution Learning, Semi-Supervised Learning, Meta Self-Training, Knowledge Graph Completion
+**Keywords**: Uncertain Knowledge Graph, Confidence Distribution Learning, Semi-Supervised Learning, Meta Self-Training, Knowledge Graph Completion  
+**Web**: [https://en.papernotes.org/NeurIPS2025/graph_learning/uncertain_knowledge_graph_completion_via_semi-supervised_confidence_distribution/](https://en.papernotes.org/NeurIPS2025/graph_learning/uncertain_knowledge_graph_completion_via_semi-supervised_confidence_distribution/)  
 
 ## TL;DR
 

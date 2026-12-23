@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8eb25bfa61943a63
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/recovering_physically_plausible_human-object_interactions_from_monocular_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/recovering_physically_plausible_human-object_interactions_from_monocular_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # Recovering Physically Plausible Human-Object Interactions from Monocular Videos
 
 **Conference**: CVPR 2026  
 **arXiv**: [2606.05359](https://arxiv.org/abs/2606.05359)  
 **Code**: https://dingbang777.github.io/RePHO/ (Project Page)  
 **Area**: Human Understanding  
-**Keywords**: HOI Reconstruction, Monocular Video, Physical Simulation, Reinforcement Learning, Contact Consistency
+**Keywords**: HOI Reconstruction, Monocular Video, Physical Simulation, Reinforcement Learning, Contact Consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/recovering_physically_plausible_human-object_interactions_from_monocular_videos/](https://en.papernotes.org/CVPR2026/human_understanding/recovering_physically_plausible_human-object_interactions_from_monocular_videos/)  
 
 ## TL;DR
 RePHO takes "visually plausible but physically flawed" Human-Object Interaction (HOI) sequences estimated from monocular videos and reenacts them in a physical simulator using reinforcement learning policies. By leveraging "adaptive sampling + bidirectional propagation + online kinematic target updates," it identifies reliable frames from extremely noisy initial values and progressively diffuses physical validity. This results in physically consistent HOI sequences without interpenetration, floating, or jitter, significantly outperforming existing methods on BEHAVE and InterCap datasets.

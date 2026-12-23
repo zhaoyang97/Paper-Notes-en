@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 53bd10eac8c44671
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/solving_the_granularity_mismatch_hierarchical_preference_learning_for_long-horiz/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/solving_the_granularity_mismatch_hierarchical_preference_learning_for_long-horiz/) for clean math rendering, diagrams, and cross-venue search.
+
 # Solving the Granularity Mismatch: Hierarchical Preference Learning for Long-Horizon LLM Agents
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.03253](https://arxiv.org/abs/2510.03253)  
 **Code**: To be confirmed  
 **Area**: Agent / Alignment  
-**Keywords**: hierarchical DPO, preference learning, long-horizon agent, curriculum learning, action group
+**Keywords**: hierarchical DPO, preference learning, long-horizon agent, curriculum learning, action group  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/solving_the_granularity_mismatch_hierarchical_preference_learning_for_long-horiz/](https://en.papernotes.org/ICLR2026/llm_agent/solving_the_granularity_mismatch_hierarchical_preference_learning_for_long-horiz/)  
 
 ## TL;DR
 The HPL framework is proposed to address the granularity mismatch in preference learning for long-horizon LLM Agents. By utilizing triple-level DPO (trajectory-level + step-level + action group-level) and dual-layer curriculum learning (sub-task complexity × sample difficulty), it significantly outperforms baselines such as ETO and IPR on ALFWorld/WebShop/InterCode-SQL (average 59.44 vs 55.43/55.49).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9c4fbbd2294d563e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/recommender/the_coming_crisis_of_multi-agent_misalignment_ai_alignment_must_be_a_dynamic_and/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/recommender/the_coming_crisis_of_multi-agent_misalignment_ai_alignment_must_be_a_dynamic_and/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Coming Crisis of Multi-Agent Misalignment: AI Alignment Must Be a Dynamic and Social Process
 
 **Conference**: NeurIPS 2025 (Position Paper)
 **arXiv**: [2506.01080](https://arxiv.org/abs/2506.01080)  
 **Code**: None  
 **Area**: AI Safety / Multi-Agent Alignment
-**Keywords**: Multi-agent systems, AI alignment, social dynamics, value alignment, agent interaction
+**Keywords**: Multi-agent systems, AI alignment, social dynamics, value alignment, agent interaction  
+**Web**: [https://en.papernotes.org/NeurIPS2025/recommender/the_coming_crisis_of_multi-agent_misalignment_ai_alignment_must_be_a_dynamic_and/](https://en.papernotes.org/NeurIPS2025/recommender/the_coming_crisis_of_multi-agent_misalignment_ai_alignment_must_be_a_dynamic_and/)  
 
 ## TL;DR
 

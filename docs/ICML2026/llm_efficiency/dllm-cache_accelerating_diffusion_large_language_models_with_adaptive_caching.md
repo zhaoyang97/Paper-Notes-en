@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 27124465a1a68794
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_efficiency/dllm-cache_accelerating_diffusion_large_language_models_with_adaptive_caching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_efficiency/dllm-cache_accelerating_diffusion_large_language_models_with_adaptive_caching/) for clean math rendering, diagrams, and cross-venue search.
+
 # dLLM-Cache: Accelerating Diffusion Large Language Models with Adaptive Caching
 
 **Conference**: ICML 2026  
 **arXiv**: [2506.06295](https://arxiv.org/abs/2506.06295)  
 **Code**: https://github.com/maomaocun/dLLM-cache (Available)  
 **Area**: LLM Efficiency  
-**Keywords**: Diffusion Large Language Models, Inference Acceleration, Adaptive Caching, V-verify, LLaDA / Dream
+**Keywords**: Diffusion Large Language Models, Inference Acceleration, Adaptive Caching, V-verify, LLaDA / Dream  
+**Web**: [https://en.papernotes.org/ICML2026/llm_efficiency/dllm-cache_accelerating_diffusion_large_language_models_with_adaptive_caching/](https://en.papernotes.org/ICML2026/llm_efficiency/dllm-cache_accelerating_diffusion_large_language_models_with_adaptive_caching/)  
 
 ## TL;DR
 To address the bottleneck where diffusion Large Language Models (dLLMs) suffer from extremely slow inference due to bidirectional attention and the inability to reuse KV caches, this paper proposes dLLM-Cache. This training-free method applies long-interval caching for static prompts and short-interval refreshing for dynamic responses. By using Value cosine similarity (V-verify) to select and recompute the top 25% most "active" tokens, it achieves up to 9.1× FLOPs acceleration on LLaDA 8B / Dream 7B with almost no drop in performance.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: aff18cf6a38918a3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/crossvl_complexity-aware_feature_routing_and_paired_curriculum_for_cross-view_vi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/crossvl_complexity-aware_feature_routing_and_paired_curriculum_for_cross-view_vi/) for clean math rendering, diagrams, and cross-venue search.
+
 # CrossVL: Complexity-Aware Feature Routing and Paired Curriculum for Cross-View Vision-Language Detection
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: aff18cf6a38918a3
 **Code**: https://github.com/1nyourlife/Crossvl_cvpr2026 (Available)  
 **Area**: Object Detection / Multimodal VLM / Cross-View Detection  
 **Keywords**: Cross-View Detection, Vision-Language Models, Complexity-Aware Routing, Curriculum Learning, Ground-Aerial Pairing  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/crossvl_complexity-aware_feature_routing_and_paired_curriculum_for_cross-view_vi/](https://en.papernotes.org/CVPR2026/object_detection/crossvl_complexity-aware_feature_routing_and_paired_curriculum_for_cross-view_vi/)  
 
 ## TL;DR
 To address the "cross-view gap" where Vision-Language Models (VLMs) perform strongly in ground views but poorly in aerial views, CrossVL introduces a **Complexity-aware Pathway Aggregation (CPA)** module that routes visual features based on scene density (**active only during training with zero inference overhead**) and a **Paired Curriculum Learning (PCL)** strategy that transitions from paired to random sampling. CrossVL improves Florence-2's mAP on the MAVREC aerial dataset from 58.66% to 61.03%, reduces the ground-aerial gap from 8.63pp to 6.65pp, and decreases variance across random seeds by 3.3×.

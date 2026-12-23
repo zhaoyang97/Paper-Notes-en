@@ -13,6 +13,9 @@ date: 2026-10-27
 content_hash: 1cff7c173ef83cf9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/autonomous_driving/generative_scenario_rollouts_for_end-to-end_autonomous_driving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/autonomous_driving/generative_scenario_rollouts_for_end-to-end_autonomous_driving/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generative Scenario Rollouts for End-to-End Autonomous Driving
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 1cff7c173ef83cf9
 **OpenReview**: [https://openreview.net/forum?id=4CvrLyVNLO](https://openreview.net/forum?id=4CvrLyVNLO)  
 **Code**: [https://github.com/qualcomm-ai-research/gero](https://github.com/qualcomm-ai-research/gero)  
 **Area**: Autonomous Driving
-**Keywords**: End-to-End Autonomous Driving, Vision-Language-Action, Scenario Rollout, Autoregressive Generation, Reinforcement Learning
+**Keywords**: End-to-End Autonomous Driving, Vision-Language-Action, Scenario Rollout, Autoregressive Generation, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/autonomous_driving/generative_scenario_rollouts_for_end-to-end_autonomous_driving/](https://en.papernotes.org/NeurIPS2026/autonomous_driving/generative_scenario_rollouts_for_end-to-end_autonomous_driving/)  
 
 ## TL;DR
 GeRo is a plug-and-play Vision-Language-Action (VLA) framework that jointly unifies motion planning with language-grounded autoregressive scenario generation in a compact latent token space, utilizing temporal consistency regularization and multi-objective GRPO reinforcement learning to dramatically improve long-horizon planning robustness and language-action alignment.

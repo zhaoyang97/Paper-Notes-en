@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ada2fa79c315e98f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/medical_nlp/oisa_radiology_report_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/medical_nlp/oisa_radiology_report_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Online Iterative Self-Alignment for Radiology Report Generation
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: ada2fa79c315e98f
 **Code**: None  
 **Area**: Medical NLP  
 **Keywords**: Radiology Report Generation, Online Iterative Self-Alignment, Multi-Objective Preference Optimization, MODPO, DPO  
+**Web**: [https://en.papernotes.org/ACL2025/medical_nlp/oisa_radiology_report_gen/](https://en.papernotes.org/ACL2025/medical_nlp/oisa_radiology_report_gen/)  
 
 ## TL;DR
 

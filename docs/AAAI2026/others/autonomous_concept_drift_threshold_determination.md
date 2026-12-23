@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 92472b88d9b71918
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/autonomous_concept_drift_threshold_determination/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/autonomous_concept_drift_threshold_determination/) for clean math rendering, diagrams, and cross-venue search.
+
 # Autonomous Concept Drift Threshold Determination
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.09953](https://arxiv.org/abs/2511.09953)  
 **Code**: [Available](https://github.com/AAII-DeSI/concept-drift-RocStone/tree/main/AAAI2026-DTD)  
 **Area**: Other
-**Keywords**: Concept Drift, Dynamic Threshold, Drift Detection, Data Streams, Online Learning
+**Keywords**: Concept Drift, Dynamic Threshold, Drift Detection, Data Streams, Online Learning  
+**Web**: [https://en.papernotes.org/AAAI2026/others/autonomous_concept_drift_threshold_determination/](https://en.papernotes.org/AAAI2026/others/autonomous_concept_drift_threshold_determination/)  
 
 ## TL;DR
 

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 041ab22f378ebb71
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/vinedresser3d_agentic_text-guided_3d_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/vinedresser3d_agentic_text-guided_3d_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vinedresser3D: Agentic Text-guided 3D Editing
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.19542](https://arxiv.org/abs/2602.19542)  
 **Area**: Image Generation  
 **Keywords**: 3D Editing, Text-guided, Agent, Trellis, Flow Model Inversion  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/vinedresser3d_agentic_text-guided_3d_editing/](https://en.papernotes.org/CVPR2026/image_generation/vinedresser3d_agentic_text-guided_3d_editing/)  
 
 ## TL;DR
 

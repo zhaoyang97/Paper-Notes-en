@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7567942d03aa90ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/temperature_as_a_meta-policy_adaptive_temperature_in_llm_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/temperature_as_a_meta-policy_adaptive_temperature_in_llm_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Temperature as a Meta-Policy: Adaptive Temperature in LLM Reinforcement Learning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.11779](https://arxiv.org/abs/2602.11779)  
 **Code**: None  
 **Area**: LLM Reasoning  
-**Keywords**: Temperature adjustment, Meta-policy, GRPO, Adaptive exploration, Mathematical reasoning
+**Keywords**: Temperature adjustment, Meta-policy, GRPO, Adaptive exploration, Mathematical reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/temperature_as_a_meta-policy_adaptive_temperature_in_llm_reinforcement_learning/](https://en.papernotes.org/ICLR2026/llm_reasoning/temperature_as_a_meta-policy_adaptive_temperature_in_llm_reinforcement_learning/)  
 
 ## TL;DR
 

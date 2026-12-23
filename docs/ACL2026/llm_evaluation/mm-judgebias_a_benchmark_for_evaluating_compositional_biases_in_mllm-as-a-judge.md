@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1558af4530a3edad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/mm-judgebias_a_benchmark_for_evaluating_compositional_biases_in_mllm-as-a-judge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/mm-judgebias_a_benchmark_for_evaluating_compositional_biases_in_mllm-as-a-judge/) for clean math rendering, diagrams, and cross-venue search.
+
 # MM-JudgeBias: A Benchmark for Evaluating Compositional Biases in MLLM-as-a-Judge
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.18164](https://arxiv.org/abs/2604.18164)  
 **Code**: Project page + GitHub (as noted in abstract)  
 **Area**: Multimodal Evaluation / MLLM-as-a-Judge / Bias Benchmark  
-**Keywords**: MLLM-as-a-Judge, compositional bias, modality bias, Bias-Deviation, Bias-Conformity
+**Keywords**: MLLM-as-a-Judge, compositional bias, modality bias, Bias-Deviation, Bias-Conformity  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/mm-judgebias_a_benchmark_for_evaluating_compositional_biases_in_mllm-as-a-judge/](https://en.papernotes.org/ACL2026/llm_evaluation/mm-judgebias_a_benchmark_for_evaluating_compositional_biases_in_mllm-as-a-judge/)  
 
 ## TL;DR
 The authors formalize whether "MLLM judges truly integrate images, queries, and responses" as **Compositional Bias** and construct **MM-JudgeBias**—a diagnostic set containing 9 types of bias and 1804 samples from 29 source benchmarks. Using two complementary metrics, **Bias-Deviation** (failure to decrease scores when semantics are destroyed) and **Bias-Conformity** (failure to remain stable when semantics are preserved), they reveal that 26 SOTA MLLM judges (including Gemini-3 Pro, GPT-5.1, and Claude Opus 4.5) exhibit severe modality neglect.

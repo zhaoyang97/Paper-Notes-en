@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 52dffac78142aa28
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/segmentation/def-dts_deductive_reasoning_for_open-domain_dialogue_topic_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/segmentation/def-dts_deductive_reasoning_for_open-domain_dialogue_topic_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # DEF-DTS: Deductive Reasoning for Open-domain Dialogue Topic Segmentation
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.21033](https://arxiv.org/abs/2505.21033)  
 **Code**: [https://github.com/ElPlaguister/Def-DTS](https://github.com/ElPlaguister/Def-DTS)  
 **Area**: Image Segmentation  
-**Keywords**: Dialogue Topic Segmentation, Deductive Reasoning, Intent Classification, LLM Prompting, Unsupervised
+**Keywords**: Dialogue Topic Segmentation, Deductive Reasoning, Intent Classification, LLM Prompting, Unsupervised  
+**Web**: [https://en.papernotes.org/ACL2025/segmentation/def-dts_deductive_reasoning_for_open-domain_dialogue_topic_segmentation/](https://en.papernotes.org/ACL2025/segmentation/def-dts_deductive_reasoning_for_open-domain_dialogue_topic_segmentation/)  
 
 ## TL;DR
 Proposed DEF-DTS, a dialogue topic segmentation method based on LLM multi-step deductive reasoning. Through a three-step pipeline of bidirectional context summarization $\rightarrow$ utterance intent classification (5 classes) $\rightarrow$ deductive topic shift judgment, it achieves unsupervised/prompt-based SOTA on three datasets: TIAGE, SuperDialseg, and Dialseg711, outperforming supervised methods on Dialseg711.

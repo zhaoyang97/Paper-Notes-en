@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3b0b870a5664b419
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/diffpbr_point-based_rendering_via_spatial-aware_residual_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/diffpbr_point-based_rendering_via_spatial-aware_residual_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiffPBR: Point-Based Rendering via Spatial-Aware Residual Diffusion
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=tqOBZbW6j8](https://openreview.net/forum?id=tqOBZbW6j8)  
 **Code**: To be confirmed  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Point Cloud Rendering, Novel View Synthesis, Residual Diffusion, Geometrically Consistent Noise, Adaptive Rasterization
+**Keywords**: Point Cloud Rendering, Novel View Synthesis, Residual Diffusion, Geometrically Consistent Noise, Adaptive Rasterization  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/diffpbr_point-based_rendering_via_spatial-aware_residual_diffusion/](https://en.papernotes.org/ICLR2026/3d_reconstruction/diffpbr_point-based_rendering_via_spatial-aware_residual_diffusion/)  
 
 ## TL;DR
 DiffPBR directly renders colored point clouds into photo-realistic, cross-view consistent images: first using adaptive CoNo-Splatting to rasterize sparse point clouds into "just-right" initial color maps and geometry-aware noise maps, then employing Spatial-Aware Residual Diffusion (RDDM) to supplement only the missing high-frequency details. It outperforms SOTA by 3–5 dB PSNR across three datasets, reduces training from 41 to 8 GPU hours, and increases rendering speeds from 3.6 to 10 FPS.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7ad9d5a30d21be97
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/lessons_learned_a_multi-agent_framework_for_code_llms_to_learn_and_improve/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/lessons_learned_a_multi-agent_framework_for_code_llms_to_learn_and_improve/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lessons Learned: A Multi-Agent Framework for Code LLMs to Learn and Improve
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.23946](https://arxiv.org/abs/2505.23946)  
 **Code**: [https://github.com/MITIBM-FastCoder/LessonL](https://github.com/MITIBM-FastCoder/LessonL)  
 **Area**: LLM Agent  
-**Keywords**: multi-agent collaboration, code optimization, lesson mechanism, mutual learning, performance optimization
+**Keywords**: multi-agent collaboration, code optimization, lesson mechanism, mutual learning, performance optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/lessons_learned_a_multi-agent_framework_for_code_llms_to_learn_and_improve/](https://en.papernotes.org/NeurIPS2025/llm_agent/lessons_learned_a_multi-agent_framework_for_code_llms_to_learn_and_improve/)  
 
 ## TL;DR
 This paper proposes the LessonL framework, enabling multiple small LLM agents to reflect on both successful and failed cases through mutually shared "lessons," collaboratively optimizing code performance. A combination of three 7B–14B models achieves code optimization results on par with GPT-4o and approaching o3.

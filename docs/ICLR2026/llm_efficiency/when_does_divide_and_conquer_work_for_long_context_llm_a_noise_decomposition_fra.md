@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 47d68c8240b8ba9a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/when_does_divide_and_conquer_work_for_long_context_llm_a_noise_decomposition_fra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/when_does_divide_and_conquer_work_for_long_context_llm_a_noise_decomposition_fra/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Does Divide and Conquer Work for Long Context LLM? A Noise Decomposition Framework
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.16411](https://arxiv.org/abs/2506.16411)  
 **Code**: To be confirmed  
 **Area**: LLM Efficiency  
-**Keywords**: long context, divide and conquer, noise decomposition, chunk size, task decomposition
+**Keywords**: long context, divide and conquer, noise decomposition, chunk size, task decomposition  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/when_does_divide_and_conquer_work_for_long_context_llm_a_noise_decomposition_fra/](https://en.papernotes.org/ICLR2026/llm_efficiency/when_does_divide_and_conquer_work_for_long_context_llm_a_noise_decomposition_fra/)  
 
 ## TL;DR
 This paper proposes a theoretical framework that decomposes long-context task failures into three types of noise (task, model, and aggregator noise). It proves that when model noise grows super-linearly, a weak model combined with chunking can outperform a strong model using single-pass processing. Furthermore, it introduces a method to quickly estimate the optimal chunk size using only 3-5 samples.

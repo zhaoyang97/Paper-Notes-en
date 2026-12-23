@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6a08bb1ad53db947
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/tri-modal_fusion_transformers_for_uav-based_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/tri-modal_fusion_transformers_for_uav-based_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tri-Modal Fusion Transformers for UAV-based Object Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Iaboni_Tri-Modal_Fusion_Transformers_for_UAV-based_Object_Detection_CVPR_2026_paper.html)  
 **Code**: https://github.com/radlab-sketch/trimodal-uav-det (Available)  
 **Area**: Object Detection / Multi-modal Fusion  
-**Keywords**: UAV Detection, Tri-modal Fusion, Thermal Infrared, Event Camera, Hierarchical Transformer
+**Keywords**: UAV Detection, Tri-modal Fusion, Thermal Infrared, Event Camera, Hierarchical Transformer  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/tri-modal_fusion_transformers_for_uav-based_object_detection/](https://en.papernotes.org/CVPR2026/object_detection/tri-modal_fusion_transformers_for_uav-based_object_detection/)  
 
 ## TL;DR
 To address the failure of single sensors under low light, motion blur, and rapid scene changes in UAV applications, this paper employs a dual-stream hierarchical MiT Transformer to perform gated and bi-directional token exchange fusion across multiple resolution levels of the backbone for RGB, Thermal, and Event modalities. The authors release the first synchronized and aligned tri-modal UAV dataset (10,489 frames / 24,223 vehicle boxes). Through 61 sets of ablations, they systematically answer "at which layer and with which operator should tri-modal fusion occur," achieving an mAP of 84.24%.

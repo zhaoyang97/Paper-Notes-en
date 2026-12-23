@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 97a0fa0c231fcdbe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/conceptpose_training-free_zero-shot_object_pose_estimation_using_concept_vectors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/conceptpose_training-free_zero-shot_object_pose_estimation_using_concept_vectors/) for clean math rendering, diagrams, and cross-venue search.
+
 # ConceptPose: Training-Free Zero-Shot Object Pose Estimation using Concept Vectors
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 97a0fa0c231fcdbe
 **Code**: [Project Page stevenlk.xyz/conceptpose](https://stevenlk.xyz/conceptpose) (The paper provides a project page; the code link is to be confirmed ⚠️)  
 **Area**: Geometric Matching & Localization  
 **Keywords**: 6D Pose Estimation, Zero-shot, Training-free, Vision Language Models (VLM), Concept Vectors  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/conceptpose_training-free_zero-shot_object_pose_estimation_using_concept_vectors/](https://en.papernotes.org/CVPR2026/localization_slam/conceptpose_training-free_zero-shot_object_pose_estimation_using_concept_vectors/)  
 
 ## TL;DR
 ConceptPose completely transforms 6D object pose estimation into a semantic matching task: an LLM automatically generates a series of textual "concepts" for an object category, then the explainability heatmaps (GradCAM) of a VLM are used to locate each concept across two images and back-project them into 3D. This yields a "concept vector" for each point. Finally, cross-view matching of these concept vectors paired with RANSAC directly calculates the relative pose. This process requires **no training and no CAD models**, yet improves the average ADD(-S) of the strongest baseline by **62.8%** across four real-world RGB-D benchmarks.

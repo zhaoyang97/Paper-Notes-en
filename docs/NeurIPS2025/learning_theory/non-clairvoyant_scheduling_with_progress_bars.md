@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: c047b611ab9d2a20
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/learning_theory/non-clairvoyant_scheduling_with_progress_bars/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/learning_theory/non-clairvoyant_scheduling_with_progress_bars/) for clean math rendering, diagrams, and cross-venue search.
+
 # Non-Clairvoyant Scheduling with Progress Bars
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.19662](https://arxiv.org/abs/2509.19662)  
 **Code**: Unavailable  
 **Area**: Online Scheduling Algorithms / Learning-Augmented Algorithms / Competitive Analysis
-**Keywords**: Non-clairvoyant scheduling, progress bars, competitive ratio, learning-augmented algorithms, exploration-exploitation tradeoff
+**Keywords**: Non-clairvoyant scheduling, progress bars, competitive ratio, learning-augmented algorithms, exploration-exploitation tradeoff  
+**Web**: [https://en.papernotes.org/NeurIPS2025/learning_theory/non-clairvoyant_scheduling_with_progress_bars/](https://en.papernotes.org/NeurIPS2025/learning_theory/non-clairvoyant_scheduling_with_progress_bars/)  
 
 ## TL;DR
 

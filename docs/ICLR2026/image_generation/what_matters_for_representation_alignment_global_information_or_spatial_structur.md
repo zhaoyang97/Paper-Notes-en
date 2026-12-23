@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d852010a39196dc8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/what_matters_for_representation_alignment_global_information_or_spatial_structur/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/what_matters_for_representation_alignment_global_information_or_spatial_structur/) for clean math rendering, diagrams, and cross-venue search.
+
 # What Matters for Representation Alignment: Global Information or Spatial Structure?
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: d852010a39196dc8
 **Paper**: [Project Page](https://end2end-diffusion.github.io/irepa)  
 **Code**: See project page (Available)  
 **Area**: Diffusion Models / Representation Alignment / Generative Model Training Acceleration  
-**Keywords**: Representation Alignment (REPA), Diffusion Transformer, Spatial Structure, Convergence Acceleration, Visual Encoder
+**Keywords**: Representation Alignment (REPA), Diffusion Transformer, Spatial Structure, Convergence Acceleration, Visual Encoder  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/what_matters_for_representation_alignment_global_information_or_spatial_structur/](https://en.papernotes.org/ICLR2026/image_generation/what_matters_for_representation_alignment_global_information_or_spatial_structur/)  
 
 ## TL;DR
 This paper systematically proves that Representation Alignment (REPA) accelerates diffusion model training not by relying on the **global semantic information** of the target representation (ImageNet linear probe accuracy), but rather on the **spatial self-similarity structure between its patch tokens**. Based on this, the authors propose iREPA with only 4 lines of code (convolutional projection + spatial normalization), which consistently accelerates REPA convergence across 27 encoders, various model scales, and training recipes.

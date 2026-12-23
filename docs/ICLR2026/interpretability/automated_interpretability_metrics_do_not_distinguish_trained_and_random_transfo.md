@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 820337b454acf21f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/automated_interpretability_metrics_do_not_distinguish_trained_and_random_transfo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/automated_interpretability_metrics_do_not_distinguish_trained_and_random_transfo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Automated Interpretability Metrics Do Not Distinguish Trained and Random Transformers
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=USyGD0eUod](https://openreview.net/forum?id=USyGD0eUod)  
 **Code**: To be confirmed  
 **Area**: Interpretability / Mechanistic Interpretability / Sparse Autoencoders  
-**Keywords**: Sparse Autoencoders, Automated Interpretability, Random Baselines, Superposition, Evaluation Metrics
+**Keywords**: Sparse Autoencoders, Automated Interpretability, Random Baselines, Superposition, Evaluation Metrics  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/automated_interpretability_metrics_do_not_distinguish_trained_and_random_transfo/](https://en.papernotes.org/ICLR2026/interpretability/automated_interpretability_metrics_do_not_distinguish_trained_and_random_transfo/)  
 
 ## TL;DR
 This paper conducts a "sanity check" on the currently popular Sparse Autoencoders (SAEs). By applying SAEs to both trained Transformers and **randomly initialized** Transformers, the authors find that commonly used automated interpretability scores (auto-interp AUROC) and reconstruction metrics are almost indistinguishable between the two. This suggests that high interpretability scores alone **cannot** prove that an SAE has captured computational features actually learned by the model.

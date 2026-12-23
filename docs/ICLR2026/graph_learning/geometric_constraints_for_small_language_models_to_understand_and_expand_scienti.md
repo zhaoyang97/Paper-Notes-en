@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d8228d2961fa424a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/geometric_constraints_for_small_language_models_to_understand_and_expand_scienti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/geometric_constraints_for_small_language_models_to_understand_and_expand_scienti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Geometric Constraints for Small Language Models to Understand and Expand Scientific Taxonomies
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: d8228d2961fa424a
 **Code**: [https://github.com/LiriFang/SS-Mono](https://github.com/LiriFang/SS-Mono)  
 **Area**: Graph Learning / Scientific Taxonomy Expansion / Hyperbolic Geometry / Small Model Knowledge Distillation  
 **Keywords**: Taxonomy Expansion, Hyperbolic Embedding, Entailment Cones, Small Language Model, Self-Supervised  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/geometric_constraints_for_small_language_models_to_understand_and_expand_scienti/](https://en.papernotes.org/ICLR2026/graph_learning/geometric_constraints_for_small_language_models_to_understand_and_expand_scienti/)  
 
 ## TL;DR
 By encoding the hierarchy transitivity constraint of "parent → query → child" into hyperbolic space and augmenting semantic context via a frozen LLM, a 110M DistilBERT (SS-MONO) outperforms frozen large models like GPT-4o mini and Gemma-2-9B, as well as domain-specific baselines, on scientific taxonomy expansion tasks.

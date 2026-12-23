@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0c8a621cd3e6bada
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/spotit_evaluating_text-to-sql_evaluation_with_formal_verification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/spotit_evaluating_text-to-sql_evaluation_with_formal_verification/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpotIt: Evaluating Text-to-SQL Evaluation with Formal Verification
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=iMkvR2ICSE](https://openreview.net/forum?id=iMkvR2ICSE)  
 **Code**: To be confirmed  
 **Area**: Code Intelligence / Text-to-SQL / Formal Verification  
-**Keywords**: Text-to-SQL evaluation, Bounded equivalence checking, SMT encoding, Counterexample database, BIRD benchmark
+**Keywords**: Text-to-SQL evaluation, Bounded equivalence checking, SMT encoding, Counterexample database, BIRD benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/spotit_evaluating_text-to-sql_evaluation_with_formal_verification/](https://en.papernotes.org/ICLR2026/code_intelligence/spotit_evaluating_text-to-sql_evaluation_with_formal_verification/)  
 
 ## TL;DR
 This paper points out that current Text-to-SQL evaluation, which relies on "comparing execution results on a single test database," is overly optimistic. It proposes SpotIt, which uses SMT-based bounded equivalence checking to actively search for a database that can distinguish the generated SQL from the gold SQL. On the BIRD benchmark, it reduced the accuracy of ten SOTA methods by 9.8%–13.5% and discovered that "mismatches are often due to errors in the gold SQL itself."

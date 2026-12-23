@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1bbf202761293ba4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_nlp/uncertainty_under_the_curve_a_sequence-level_entropy_area_metric_for_reasoning_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_nlp/uncertainty_under_the_curve_a_sequence-level_entropy_area_metric_for_reasoning_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # Uncertainty Under the Curve: A Sequence-Level Entropy Area Metric for Reasoning LLMs
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.20384](https://arxiv.org/abs/2508.20384)  
 **Code**: Available  
 **Area**: LLM/NLP
-**Keywords**: Entropy Area Score, uncertainty estimation, token-level entropy, training data selection, reasoning LLM
+**Keywords**: Entropy Area Score, uncertainty estimation, token-level entropy, training data selection, reasoning LLM  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_nlp/uncertainty_under_the_curve_a_sequence-level_entropy_area_metric_for_reasoning_l/](https://en.papernotes.org/AAAI2026/llm_nlp/uncertainty_under_the_curve_a_sequence-level_entropy_area_metric_for_reasoning_l/)  
 
 ## TL;DR
 This paper proposes the Entropy Area Score (EAS)—a method that quantifies uncertainty in reasoning LLMs by integrating token-level predictive entropy via a single forward pass. EAS requires neither external models nor repeated sampling, achieves strong correlation with answer entropy (Pearson $r=0.82$), and when applied to training data selection outperforms Pass Rate filtering by 1.2–2.3% Pass@1, making it an efficient and interpretable uncertainty estimation tool for LLMs.

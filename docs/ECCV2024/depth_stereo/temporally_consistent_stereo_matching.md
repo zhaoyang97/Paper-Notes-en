@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 75c651a23e3fbcf5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/depth_stereo/temporally_consistent_stereo_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/depth_stereo/temporally_consistent_stereo_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # TC-Stereo: Temporally Consistent Stereo Matching
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.11950](https://arxiv.org/abs/2407.11950)  
 **Code**: [GitHub](https://github.com/jiaxiZeng/Temporally-Consistent-Stereo-Matching)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Stereo Matching, Temporal Consistency, Disparity Completion, Dual-Space Optimization, Video Stereo
+**Keywords**: Stereo Matching, Temporal Consistency, Disparity Completion, Dual-Space Optimization, Video Stereo  
+**Web**: [https://en.papernotes.org/ECCV2024/depth_stereo/temporally_consistent_stereo_matching/](https://en.papernotes.org/ECCV2024/depth_stereo/temporally_consistent_stereo_matching/)  
 
 ## TL;DR
 

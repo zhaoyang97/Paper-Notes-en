@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bd6f273beba0752d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/evoid_reinforced_evolution_for_identity-preserving_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/evoid_reinforced_evolution_for_identity-preserving_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # EvoID: Reinforced Evolution for Identity-Preserving Video Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_EvoID_Reinforced_Evolution_for_Identity-Preserving_Video_Generation_CVPR_2026_paper.html)  
 **Code**: Undisclosed  
 **Area**: Video Generation / Reinforcement Learning / Diffusion Models  
-**Keywords**: Identity-Preserving Video Generation, Reinforcement Learning, Dual-Path Reward, Teacher-Student Framework, MLLM Dynamic Weighting
+**Keywords**: Identity-Preserving Video Generation, Reinforcement Learning, Dual-Path Reward, Teacher-Student Framework, MLLM Dynamic Weighting  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/evoid_reinforced_evolution_for_identity-preserving_video_generation/](https://en.papernotes.org/CVPR2026/video_generation/evoid_reinforced_evolution_for_identity-preserving_video_generation/)  
 
 ## TL;DR
 EvoID reformulates "identity-preserving video generation" from imitation learning into a reinforcement learning-driven self-evolution process. By employing a dual-path reward system (objective metrics + MLLM global preference) as an internal evaluator and anchoring exploration with a frozen T2V teacher, the generative model actively balances identity fidelity, motion naturalness, and temporal consistency. It achieves a Total Score of 0.704 on the OpenS2V-Eval person domain, surpassing both the open-source VACE-14B (0.658) and the commercial Hailuo (0.653).

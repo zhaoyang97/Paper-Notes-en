@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: cdb6c5edd8152511
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_nlp/the_change_you_want_to_detect_semantic_change_detection_in_earth_observation_wit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_nlp/the_change_you_want_to_detect_semantic_change_detection_in_earth_observation_wit/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Change You Want To Detect: Semantic Change Detection In Earth Observation With Hybrid Data Generation
 
 **Conference**: CVPR 2025  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: Semantic change detection, VHR imagery, Hybrid data generation, Inpainting, Land cover
+**Keywords**: Semantic change detection, VHR imagery, Hybrid data generation, Inpainting, Land cover  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_nlp/the_change_you_want_to_detect_semantic_change_detection_in_earth_observation_wit/](https://en.papernotes.org/CVPR2025/llm_nlp/the_change_you_want_to_detect_semantic_change_detection_in_earth_observation_wit/)  
 
 ## TL;DR
 

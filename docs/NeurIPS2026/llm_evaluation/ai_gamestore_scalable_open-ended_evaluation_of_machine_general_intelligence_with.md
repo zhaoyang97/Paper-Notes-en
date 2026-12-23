@@ -13,6 +13,9 @@ date: 2026-10-29
 content_hash: 8c214d75bb535fec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_evaluation/ai_gamestore_scalable_open-ended_evaluation_of_machine_general_intelligence_with/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_evaluation/ai_gamestore_scalable_open-ended_evaluation_of_machine_general_intelligence_with/) for clean math rendering, diagrams, and cross-venue search.
+
 # AI GAMESTORE: Scalable, Open-Ended Evaluation of Machine General Intelligence with Human Games
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 8c214d75bb535fec
 **OpenReview**: [https://openreview.net/forum?id=zFv5xwDcsy](https://openreview.net/forum?id=zFv5xwDcsy)  
 **Code**: [https://aigamestore.org](https://aigamestore.org)  
 **Area**: LLM Evaluation  
-**Keywords**: General Artificial Intelligence Evaluation, Interactive Game Benchmark, Multimodal Foundation Models, Cognitive Profiling, Open-Ended Environment Synthesis
+**Keywords**: General Artificial Intelligence Evaluation, Interactive Game Benchmark, Multimodal Foundation Models, Cognitive Profiling, Open-Ended Environment Synthesis  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_evaluation/ai_gamestore_scalable_open-ended_evaluation_of_machine_general_intelligence_with/](https://en.papernotes.org/NeurIPS2026/llm_evaluation/ai_gamestore_scalable_open-ended_evaluation_of_machine_general_intelligence_with/)  
 
 ## TL;DR
 To overcome the rapid saturation and narrow scope of static AI benchmarks, this paper proposes evaluating machine general intelligence across the open-ended "Multiverse of Human Games" via AI GAMESTORE—a platform that sources, synthesizes, and adapts commercial games using LLMs with humans in the loop, showing that frontier VLMs achieve less than 10% of median human performance on 100 games.

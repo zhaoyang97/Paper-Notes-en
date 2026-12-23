@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 938729d56077f332
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/learning_3d_shape_fidelity_metric_from_real-world_distortions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/learning_3d_shape_fidelity_metric_from_real-world_distortions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning 3D Shape Fidelity Metric from Real-world Distortions
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Feng_Learning_3D_Shape_Fidelity_Metric_from_Real-world_Distortions_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Shape fidelity, perceptual metric, mesh local connection, LoRA fine-tuning, human-annotated dataset
+**Keywords**: Shape fidelity, perceptual metric, mesh local connection, LoRA fine-tuning, human-annotated dataset  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/learning_3d_shape_fidelity_metric_from_real-world_distortions/](https://en.papernotes.org/CVPR2026/3d_understanding/learning_3d_shape_fidelity_metric_from_real-world_distortions/)  
 
 ## TL;DR
 This paper proposes LoCaSE, a learnable 3D shape fidelity metric. It captures details using local attention on mesh topology and mitigates model bias through LoRA-style pre-training and fine-tuning. Accompanied by the RSF dataset featuring real-world distortions and human annotations, the metric aligns significantly closer to human perception than geometric metrics like Chamfer Distance.

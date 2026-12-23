@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7e3480222b857bfa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/viscoder2_building_multi-language_visualization_coding_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/viscoder2_building_multi-language_visualization_coding_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # VisCoder2: Building Multi-Language Visualization Coding Agents
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4zoMnmZzh4](https://openreview.net/forum?id=4zoMnmZzh4)  
 **Code**: https://tiger-ai-lab.github.io/VisCoder2  
 **Area**: Code Intelligence / Visualization Code Generation / Programming Agents  
-**Keywords**: Visualization programming, multi-language code generation, self-debugging, execution feedback, instruction tuning
+**Keywords**: Visualization programming, multi-language code generation, self-debugging, execution feedback, instruction tuning  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/viscoder2_building_multi-language_visualization_coding_agents/](https://en.papernotes.org/ICLR2026/code_intelligence/viscoder2_building_multi-language_visualization_coding_agents/)  
 
 ## TL;DR
 Addressing three major pain points of existing visualization code models—narrow language coverage, non-executability, and inability to iteratively correct errors—this paper introduces a dataset (VisCode-Multi-679K, 12 languages, 679k executable samples), a benchmark (VisPlotBench, 8 languages, 888 tasks), and a model family (VisCoder2, 3B~32B). For the first time, an open-source model matches GPT-4o in execution pass rate (32B reaches 82.4% after self-debugging), significantly leading in symbolic/compiled languages such as LilyPond, LaTeX, and Asymptote.

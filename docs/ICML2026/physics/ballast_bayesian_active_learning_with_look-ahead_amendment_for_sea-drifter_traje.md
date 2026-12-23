@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ce2ef3006299fd14
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/physics/ballast_bayesian_active_learning_with_look-ahead_amendment_for_sea-drifter_traje/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/physics/ballast_bayesian_active_learning_with_look-ahead_amendment_for_sea-drifter_traje/) for clean math rendering, diagrams, and cross-venue search.
+
 # BALLAST: Bayesian Active Learning with Look-ahead Amendment for Sea-drifter Trajectories under Spatio-Temporal Vector Fields
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: ce2ef3006299fd14
 **Code**: https://github.com/ShuSheng3927/BALLAST  
 **Area**: Scientific Computing  
 **Keywords**: Active Learning, Gaussian Processes, Sea drifters, Spatio-temporal vector fields, Bayesian experimental design  
+**Web**: [https://en.papernotes.org/ICML2026/physics/ballast_bayesian_active_learning_with_look-ahead_amendment_for_sea-drifter_traje/](https://en.papernotes.org/ICML2026/physics/ballast_bayesian_active_learning_with_look-ahead_amendment_for_sea-drifter_traje/)  
 
 ## TL;DR
 

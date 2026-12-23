@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5a72b4bd1309877d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/flashbackefficient_retrieval-augmented_language_modeling_for_long_context_infere/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/flashbackefficient_retrieval-augmented_language_modeling_for_long_context_infere/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlashBack: Efficient Retrieval-Augmented Language Modeling for Fast Inference
 
 **Conference**: ACL 2025  
 **arXiv**: [2405.04065](https://arxiv.org/abs/2405.04065)  
 **Code**: [https://github.com/BIT-NLP-GROUP/FlashBack](https://github.com/BIT-NLP-GROUP/FlashBack)  
 **Area**: Information Retrieval  
-**Keywords**: Retrieval-Augmented Generation, KV Cache, Inference Acceleration, LoRA, Context Pattern
+**Keywords**: Retrieval-Augmented Generation, KV Cache, Inference Acceleration, LoRA, Context Pattern  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/flashbackefficient_retrieval-augmented_language_modeling_for_long_context_infere/](https://en.papernotes.org/ACL2025/information_retrieval/flashbackefficient_retrieval-augmented_language_modeling_for_long_context_infere/)  
 
 ## TL;DR
 To address the inference efficiency issues in Retrieval-Augmented Language Models (RALMs) caused by the repeated recomputation of KV cache due to prepending retrieved content, this paper proposes FlashBack. FlashBack appends retrieved content to preserve the input's KV cache, and utilizes Marking Tokens + LoRA fine-tuning to adapt to the new context pattern, achieving up to a 4x inference speedup on Llama 2-7B while maintaining comparable perplexity.

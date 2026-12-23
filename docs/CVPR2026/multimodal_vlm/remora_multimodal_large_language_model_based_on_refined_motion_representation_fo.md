@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6718a0fe028aeae9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/remora_multimodal_large_language_model_based_on_refined_motion_representation_fo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/remora_multimodal_large_language_model_based_on_refined_motion_representation_fo/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReMoRa: Multimodal Large Language Model based on Refined Motion Representation for Long-Video Understanding
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.16412](https://arxiv.org/abs/2602.16412)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Long-video understanding, compressed video representation, motion vectors, state space models, optical flow refinement.
+**Keywords**: Long-video understanding, compressed video representation, motion vectors, state space models, optical flow refinement.  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/remora_multimodal_large_language_model_based_on_refined_motion_representation_fo/](https://en.papernotes.org/CVPR2026/multimodal_vlm/remora_multimodal_large_language_model_based_on_refined_motion_representation_fo/)  
 
 ## TL;DR
 The authors propose ReMoRa, which directly operates on compressed video representations (I-frames + motion vectors). Through the Refined Motion Representation (RMR) module, coarse block-level motion vectors are refined into fine-grained motion representations similar to optical flow. A Hierarchical Motion State Space (HMSS) module is then utilized for linear-time long-range temporal modeling, surpassing baselines on benchmarks such as LongVideoBench, NExT-QA, and MLVU.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ccf125a1a65d1e08
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/a_systematic_study_of_compositional_syntactic_transformer_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/a_systematic_study_of_compositional_syntactic_transformer_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Systematic Study of Compositional Syntactic Transformer Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.22978](https://arxiv.org/abs/2506.22978)  
 **Code**: [GitHub](https://github.com/zhaoyd1/compositional_SLMs)  
 **Area**: Natural Language Processing / Language Modeling  
-**Keywords**: Syntactic Language Models, Compositionality, Constituency Parse Trees, Transformer, Syntactic Generalization
+**Keywords**: Syntactic Language Models, Compositionality, Constituency Parse Trees, Transformer, Syntactic Generalization  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/a_systematic_study_of_compositional_syntactic_transformer_language_models/](https://en.papernotes.org/ACL2025/llm_nlp/a_systematic_study_of_compositional_syntactic_transformer_language_models/)  
 
 ## TL;DR
 

@@ -13,13 +13,17 @@ tags:
   - "zero-shot generalization"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/medical_imaging/u-bench_a_comprehensive_understanding_of_u-net_through_100-variant_benchmarking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/medical_imaging/u-bench_a_comprehensive_understanding_of_u-net_through_100-variant_benchmarking/) for clean math rendering, diagrams, and cross-venue search.
+
 # U-Bench: A Comprehensive Understanding of U-Net through 100-Variant Benchmarking
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2510.07041](https://arxiv.org/abs/2510.07041)  
 **Code**: [https://github.com/FengheTan9/U-Bench](https://github.com/FengheTan9/U-Bench)  
 **Area**: Medical Imaging  
-**Keywords**: U-Net benchmark, medical image segmentation, U-Score, statistical significance, zero-shot generalization
+**Keywords**: U-Net benchmark, medical image segmentation, U-Score, statistical significance, zero-shot generalization  
+**Web**: [https://en.papernotes.org/NeurIPS2026/medical_imaging/u-bench_a_comprehensive_understanding_of_u-net_through_100-variant_benchmarking/](https://en.papernotes.org/NeurIPS2026/medical_imaging/u-bench_a_comprehensive_understanding_of_u-net_through_100-variant_benchmarking/)  
 
 ## TL;DR
 Benchmarking 100 U-Net variants across 28 datasets and 10 medical imaging modalities reveals that over 80% of reported in-domain gains lack statistical significance, while introducing U-Score as a deployment-oriented metric and a feature-driven advisor agent to guide real-world architecture selection.

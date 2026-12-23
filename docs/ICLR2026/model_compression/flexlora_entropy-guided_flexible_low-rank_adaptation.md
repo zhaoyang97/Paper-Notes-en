@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 19a7901df5818bee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/flexlora_entropy-guided_flexible_low-rank_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/flexlora_entropy-guided_flexible_low-rank_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlexLoRA: Entropy-Guided Flexible Low-Rank Adaptation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 19a7901df5818bee
 **Code**: To be confirmed  
 **Area**: Parameter-Efficient Fine-Tuning / Model Compression  
 **Keywords**: LoRA, Dynamic Rank Allocation, Spectral Entropy, PEFT, Rank Pruning and Extension  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/flexlora_entropy-guided_flexible_low-rank_adaptation/](https://en.papernotes.org/ICLR2026/model_compression/flexlora_entropy-guided_flexible_low-rank_adaptation/)  
 
 ## TL;DR
 FlexLoRA utilizes "spectral energy entropy" to measure the importance of each LoRA low-rank update at the **matrix level**. Under a global rank budget, it can both **prune redundant ranks** and **extend new ranks** for critical layers. Furthermore, a "Zero-Impact Initialization" strategy is employed to ensure training stability during capacity expansion, allowing for more efficient utilization of the parameter budget compared to fixed-rank LoRA and unidirectional pruning methods like AdaLoRA.

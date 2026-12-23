@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aeb8be9a36b29f90
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/medical_nlp/mhsafeeval_role-aware_interaction-level_evaluation_of_mental_health_safety_in_la/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/medical_nlp/mhsafeeval_role-aware_interaction-level_evaluation_of_mental_health_safety_in_la/) for clean math rendering, diagrams, and cross-venue search.
+
 # MHSafeEval: Role-Aware Interaction-Level Evaluation of Mental Health Safety in Large Language Models
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.17730](https://arxiv.org/abs/2604.17730)  
 **Code**: [GitHub](https://github.com/suhyun565/MHSafeEval)  
 **Area**: Medical NLP  
-**Keywords**: Mental health safety, role-aware, multi-turn conversation evaluation, adversarial interaction, LLM safety benchmark
+**Keywords**: Mental health safety, role-aware, multi-turn conversation evaluation, adversarial interaction, LLM safety benchmark  
+**Web**: [https://en.papernotes.org/ACL2026/medical_nlp/mhsafeeval_role-aware_interaction-level_evaluation_of_mental_health_safety_in_la/](https://en.papernotes.org/ACL2026/medical_nlp/mhsafeeval_role-aware_interaction-level_evaluation_of_mental_health_safety_in_la/)  
 
 ## TL;DR
 Ours proposes the R-MHSafe role-aware mental health safety taxonomy and the MHSafeEval closed-loop agent evaluation framework. Through adversarial multi-turn counseling interactions, it systematically identifies role-dependent cumulative safety failures in LLMs within mental health counseling scenarios, revealing interaction-level harms that traditional static benchmarks fail to capture.

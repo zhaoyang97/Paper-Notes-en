@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6093c897663d311f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/gelato_graph_edit_distance_via_autoregressive_neural_combinatorial_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/gelato_graph_edit_distance_via_autoregressive_neural_combinatorial_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gelato: Graph Edit Distance via Autoregressive Neural Combinatorial Optimization
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 6093c897663d311f
 **Code**: https://github.com/BorgwardtLab/Gelato  
 **Area**: Graph Learning / Graph Matching / Neural Combinatorial Optimization  
 **Keywords**: Graph Edit Distance, Graph Matching, Neural Combinatorial Optimization, Autoregressive Decision, GNN  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/gelato_graph_edit_distance_via_autoregressive_neural_combinatorial_optimization/](https://en.papernotes.org/ICLR2026/graph_learning/gelato_graph_edit_distance_via_autoregressive_neural_combinatorial_optimization/)  
 
 ## TL;DR
 GELATO reformulates the approximate solution of Graph Edit Distance (GED) as an autoregressive decision-making process that incrementally constructs node matches. By using a GNN equipped with matching history to iteratively select the next source-target node pair, it achieves higher exact hit rates and faster inference speeds across multiple GED benchmarks.

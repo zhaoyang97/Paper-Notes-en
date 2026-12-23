@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 960ab2ab25e1c158
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_restoration/gc4nc_a_benchmark_framework_for_graph_condensation_on_node_classification_with_n/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_restoration/gc4nc_a_benchmark_framework_for_graph_condensation_on_node_classification_with_n/) for clean math rendering, diagrams, and cross-venue search.
+
 # GC4NC: A Benchmark Framework for Graph Condensation on Node Classification with New Insights
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2406.16715](https://arxiv.org/abs/2406.16715)  
 **Code**: [https://github.com/Emory-Melody/GraphSlim](https://github.com/Emory-Melody/GraphSlim)  
 **Area**: Image Restoration
-**Keywords**: Graph Condensation, Dataset Distillation, Node Classification, Benchmark Evaluation, Privacy Protection
+**Keywords**: Graph Condensation, Dataset Distillation, Node Classification, Benchmark Evaluation, Privacy Protection  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_restoration/gc4nc_a_benchmark_framework_for_graph_condensation_on_node_classification_with_n/](https://en.papernotes.org/NeurIPS2025/image_restoration/gc4nc_a_benchmark_framework_for_graph_condensation_on_node_classification_with_n/)  
 
 ## TL;DR
 This paper proposes GC4NC—the first systematic benchmark framework for graph condensation (GC)—which evaluates multiple GC methods across 8 dimensions (performance / efficiency / privacy protection / denoising / NAS effectiveness / transferability, etc.), finding that trajectory matching methods achieve the best performance, structure-free methods are most efficient, and graph condensation significantly outperforms image condensation under 1000× compression.

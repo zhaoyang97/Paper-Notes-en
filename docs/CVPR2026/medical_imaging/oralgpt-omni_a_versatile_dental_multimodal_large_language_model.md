@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1df098ce5c4d6e3b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/oralgpt-omni_a_versatile_dental_multimodal_large_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/oralgpt-omni_a_versatile_dental_multimodal_large_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # OralGPT-Omni: A Versatile Dental Multimodal Large Language Model
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hao_OralGPT-Omni_A_Versatile_Dental_Multimodal_Large_Language_Model_CVPR_2026_paper.html)  
 **Code**: To be open-sourced (the paper states code/benchmark/models will be public)  
 **Area**: Medical Imaging / Multimodal VLM  
-**Keywords**: Dental MLLM, Clinical Chain-of-Thought, Four-stage Training, Unified Benchmark, GRPO
+**Keywords**: Dental MLLM, Clinical Chain-of-Thought, Four-stage Training, Unified Benchmark, GRPO  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/oralgpt-omni_a_versatile_dental_multimodal_large_language_model/](https://en.papernotes.org/CVPR2026/medical_imaging/oralgpt-omni_a_versatile_dental_multimodal_large_language_model/)  
 
 ## TL;DR
 OralGPT-Omni is the first dental-specific multimodal large language model. By constructing TRACE-CoT data that mimics the diagnostic workflow of radiologists and employing a four-stage progressive training regimen, it achieved a score of 51.84 on the MMOral-Uni unified benchmark (covering five modalities and five tasks), significantly outperforming GPT-5's 15.42.

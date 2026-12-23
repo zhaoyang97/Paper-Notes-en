@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3c9bb139800a920e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/fully_decentralized_certified_unlearning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/fully_decentralized_certified_unlearning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fully Decentralized Certified Unlearning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lamri_Fully_Decentralized_Certified_Unlearning_CVPR_2026_paper.html)  
 **Code**: To be confirmed (Paper claims open source)  
 **Area**: Safety  
-**Keywords**: Machine Unlearning, Certified Unlearning, Decentralized, Differential Privacy, Deletion Capacity
+**Keywords**: Machine Unlearning, Certified Unlearning, Decentralized, Differential Privacy, Deletion Capacity  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/fully_decentralized_certified_unlearning/](https://en.papernotes.org/CVPR2026/llm_safety/fully_decentralized_certified_unlearning/)  
 
 ## TL;DR
 Addressing the neglected scenario of "decentralized networks without a central coordinator," this paper proposes RR-DU—a random-walk-based certified unlearning algorithm. It performs noisy projected gradient ascent on the forgetting set only at the client initiating the deletion, while other clients continue with noise-free descent. By incorporating sub-sampled Gaussian noise and trust region projections, the authors prove $(\varepsilon,\delta)$ network unlearning certificates, convergence, and deletion capacity bounds. Notably, the noise does not scale with the size of the forgetting set $m$, successfully reducing backdoor attack success rates to random-guess levels while maintaining clean accuracy on image classification tasks.

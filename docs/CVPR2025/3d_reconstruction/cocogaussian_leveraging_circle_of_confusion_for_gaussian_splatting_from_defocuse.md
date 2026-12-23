@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fdffbc22e4570ed8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/cocogaussian_leveraging_circle_of_confusion_for_gaussian_splatting_from_defocuse/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/cocogaussian_leveraging_circle_of_confusion_for_gaussian_splatting_from_defocuse/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoCoGaussian: Leveraging Circle of Confusion for Gaussian Splatting from Defocused Images
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.16028](https://arxiv.org/abs/2412.16028)  
 **Code**: [https://Jho-Yonsei.github.io/CoCoGaussian](https://Jho-Yonsei.github.io/CoCoGaussian)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, defocus blur, Circle of Confusion, novel view synthesis, depth estimation
+**Keywords**: 3D Gaussian Splatting, defocus blur, Circle of Confusion, novel view synthesis, depth estimation  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/cocogaussian_leveraging_circle_of_confusion_for_gaussian_splatting_from_defocuse/](https://en.papernotes.org/CVPR2025/3d_reconstruction/cocogaussian_leveraging_circle_of_confusion_for_gaussian_splatting_from_defocuse/)  
 
 ## TL;DR
 

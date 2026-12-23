@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 940f91a4a76a8a30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/multilingual_language_models_encode_script_over_linguistic_structure/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/multilingual_language_models_encode_script_over_linguistic_structure/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multilingual Language Models Encode Script Over Linguistic Structure
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.05090](https://arxiv.org/abs/2604.05090)  
 **Code**: [GitHub](https://github.com/loadthecode0/multilingual-interpretability)  
 **Area**: Human Understanding / Multilingual Interpretability  
-**Keywords**: Multilingual Representation, Writing Systems, Orthography, Language-associated Neurons, Sparse Autoencoders
+**Keywords**: Multilingual Representation, Writing Systems, Orthography, Language-associated Neurons, Sparse Autoencoders  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/multilingual_language_models_encode_script_over_linguistic_structure/](https://en.papernotes.org/ACL2026/multilingual_mt/multilingual_language_models_encode_script_over_linguistic_structure/)  
 
 ## TL;DR
 

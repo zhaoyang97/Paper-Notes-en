@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d4b6e1db12f9168f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/swiftedit_lightning_fast_text-guided_image_editing_via_one-step_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/swiftedit_lightning_fast_text-guided_image_editing_via_one-step_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # SwiftEdit: Lightning Fast Text-Guided Image Editing via One-Step Diffusion
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.04301](https://arxiv.org/abs/2412.04301)  
 **Code**: [https://swift-edit.github.io/](https://swift-edit.github.io/)  
 **Area**: Image Generation  
-**Keywords**: Image Editing, One-step Diffusion, Inversion Network, Attention Rescale, Real-time Editing
+**Keywords**: Image Editing, One-step Diffusion, Inversion Network, Attention Rescale, Real-time Editing  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/swiftedit_lightning_fast_text-guided_image_editing_via_one-step_diffusion/](https://en.papernotes.org/CVPR2025/image_generation/swiftedit_lightning_fast_text-guided_image_editing_via_one-step_diffusion/)  
 
 ## TL;DR
 

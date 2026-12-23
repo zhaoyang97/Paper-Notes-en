@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d34d4a7f465a9dc6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/talkinggaussian_structure-persistent_3d_talking_head_synthesis_via_gaussian_spla/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/talkinggaussian_structure-persistent_3d_talking_head_synthesis_via_gaussian_spla/) for clean math rendering, diagrams, and cross-venue search.
+
 # TalkingGaussian: Structure-Persistent 3D Talking Head Synthesis via Gaussian Splatting
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.15264](https://arxiv.org/abs/2404.15264)  
 **Code**: None  
 **Area**: Human Understanding  
-**Keywords**: Talking Head Synthesis, 3D Gaussian Splatting, Deformation Field, Face-Mouth Decomposition, Audio-driven
+**Keywords**: Talking Head Synthesis, 3D Gaussian Splatting, Deformation Field, Face-Mouth Decomposition, Audio-driven  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/talkinggaussian_structure-persistent_3d_talking_head_synthesis_via_gaussian_spla/](https://en.papernotes.org/ECCV2024/human_understanding/talkinggaussian_structure-persistent_3d_talking_head_synthesis_via_gaussian_spla/)  
 
 ## TL;DR
 

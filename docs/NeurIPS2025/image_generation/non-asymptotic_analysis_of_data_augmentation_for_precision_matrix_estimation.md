@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 32e7097edc570508
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/non-asymptotic_analysis_of_data_augmentation_for_precision_matrix_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/non-asymptotic_analysis_of_data_augmentation_for_precision_matrix_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Non-Asymptotic Analysis of Data Augmentation for Precision Matrix Estimation
 
 **Conference**: NeurIPS 2025 (Spotlight)
@@ -22,7 +25,8 @@ content_hash: 32e7097edc570508
 **Authors**: Lucas Morisset, Adrien Hardy, Alain Durmus
 **Code**: None  
 **Area**: Statistical Machine Learning / High-Dimensional Statistics
-**Keywords**: Precision matrix estimation, data augmentation, linear shrinkage estimator, random matrix theory, concentration inequalities
+**Keywords**: Precision matrix estimation, data augmentation, linear shrinkage estimator, random matrix theory, concentration inequalities  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/non-asymptotic_analysis_of_data_augmentation_for_precision_matrix_estimation/](https://en.papernotes.org/NeurIPS2025/image_generation/non-asymptotic_analysis_of_data_augmentation_for_precision_matrix_estimation/)  
 
 ## TL;DR
 

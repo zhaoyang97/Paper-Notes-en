@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: fb8b6d11feeb8488
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/aligned_novel_view_image_and_geometry_synthesis_via_cross-modal_attention_instil/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/aligned_novel_view_image_and_geometry_synthesis_via_cross-modal_attention_instil/) for clean math rendering, diagrams, and cross-venue search.
+
 # Aligned Novel View Image and Geometry Synthesis via Cross-modal Attention Instillation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: fb8b6d11feeb8488
 **Code**: [https://cvlab-kaist.github.io/MoAI/](https://cvlab-kaist.github.io/MoAI/)  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: novel view synthesis, geometry completion, diffusion, cross-modal attention, warping-and-inpainting  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/aligned_novel_view_image_and_geometry_synthesis_via_cross-modal_attention_instil/](https://en.papernotes.org/ICLR2026/3d_reconstruction/aligned_novel_view_image_and_geometry_synthesis_via_cross-modal_attention_instil/)  
 
 ## TL;DR
 The authors reformulate multi-view novel view synthesis as a dual-branch diffusion inpainting task of "image + geometry." By utilizing **MoAI (cross-Modal Attention Instillation)** to inject attention maps from the image branch into the geometry branch, the method generates aligned novel view images and point clouds directly from pose-free reference images, achieving SOTA performance in camera extrapolation settings.

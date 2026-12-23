@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 318fb8e6afa9b12c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/model_compression/variance-based_pruning_for_accelerating_and_compressing_trained_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/model_compression/variance-based_pruning_for_accelerating_and_compressing_trained_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Variance-Based Pruning for Accelerating and Compressing Trained Networks
 
 ## Basic Information
@@ -17,6 +20,7 @@ content_hash: 318fb8e6afa9b12c
 - **Code**: [https://github.com/boschresearch/variance-based-pruning](https://github.com/boschresearch/variance-based-pruning)
 - **Area**: Model Compression / Structured Pruning
 - **Keywords**: Structured Pruning, Variance-Based Pruning, One-Shot Pruning, Mean-Shift Compensation, Vision Transformer
+- **Web**: [https://en.papernotes.org/ICCV2025/model_compression/variance-based_pruning_for_accelerating_and_compressing_trained_networks/](https://en.papernotes.org/ICCV2025/model_compression/variance-based_pruning_for_accelerating_and_compressing_trained_networks/)
 
 ## TL;DR
 

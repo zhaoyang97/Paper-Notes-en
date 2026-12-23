@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: cdc05bb9a8435c94
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/fact_a_first-principles_alternative_to_the_neural_feature_ansatz_for_how_network/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/fact_a_first-principles_alternative_to_the_neural_feature_ansatz_for_how_network/) for clean math rendering, diagrams, and cross-venue search.
+
 # FACT: a first-principles alternative to the Neural Feature Ansatz for how networks learn representations
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: cdc05bb9a8435c94
 **Code**: To be confirmed  
 **Area**: Deep Learning Theory / Feature Learning  
 **Keywords**: Neural Feature Ansatz, Feature Learning, First-order Optimality, AGOP, Recursive Feature Machine, grokking  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/fact_a_first-principles_alternative_to_the_neural_feature_ansatz_for_how_network/](https://en.papernotes.org/ICLR2026/learning_theory/fact_a_first-principles_alternative_to_the_neural_feature_ansatz_for_how_network/)  
 
 ## TL;DR
 This paper derives **FACT (Features at Convergence Theorem)** using first-order optimality conditions at training convergence. For networks with weight decay, it establishes a self-consistent formula $W^\top W = -\frac{1}{n\lambda}\sum_i (\nabla_h \ell_i) h(x_i)^\top$ at convergence points. This replaces the purely empirical Neural Feature Ansatz (NFA), providing a better fit to converged features and explaining why NFA typically holds and in which degenerate scenarios it fails.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: cccf27972fe092d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/post-training_large_language_models_for_diverse_high-quality_responses/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/post-training_large_language_models_for_diverse_high-quality_responses/) for clean math rendering, diagrams, and cross-venue search.
+
 # Post-training Large Language Models for Diverse High-Quality Responses
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: cccf27972fe092d1
 **Code**: [https://github.com/fairytale9/diversity-quality-optimization](https://github.com/fairytale9/diversity-quality-optimization)  
 **Area**: Reinforcement Learning  
 **Keywords**: Diversity, Determinantal Point Processes, GRPO, Post-training, Quality-Diversity Trade-off  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/post-training_large_language_models_for_diverse_high-quality_responses/](https://en.papernotes.org/ICLR2026/reinforcement_learning/post-training_large_language_models_for_diverse_high-quality_responses/)  
 
 ## TL;DR
 The authors propose DQO (Diversity Quality Optimization), which defines a diversity metric in the semantic embedding space based on Determinantal Point Processes (DPP). By jointly optimizing this metric with reward signals, LLM post-training improves both semantic diversity and response quality. DQO can be integrated on top of GRPO/PPO.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 214cbbabb03d413a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/horizon_imagination_efficient_on-policy_rollout_in_diffusion_world_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/horizon_imagination_efficient_on-policy_rollout_in_diffusion_world_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Horizon Imagination: Efficient On-Policy Rollout in Diffusion World Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.08032](https://arxiv.org/abs/2602.08032)  
 **Code**: [https://github.com/leor-c/horizon-imagination](https://github.com/leor-c/horizon-imagination)  
 **Area**: Image Restoration  
-**Keywords**: Diffusion World Models, on-policy rollout, reinforcement learning, sample efficiency, Atari
+**Keywords**: Diffusion World Models, on-policy rollout, reinforcement learning, sample efficiency, Atari  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/horizon_imagination_efficient_on-policy_rollout_in_diffusion_world_models/](https://en.papernotes.org/ICLR2026/image_restoration/horizon_imagination_efficient_on-policy_rollout_in_diffusion_world_models/)  
 
 ## TL;DR
 The authors propose Horizon Imagination (HI): enabling diffusion world models to **parallel denoise** multi-frame future observations in a single forward pass. Combined with **stable action sampling** to suppress unnecessary action flips on noisy frames and a **Horizon schedule** that decouples the denoising tempo from the total budget, HI maintains on-policy imagination performance even with a sub-frame budget (less than one denoising step per frame) and halved computational costs.

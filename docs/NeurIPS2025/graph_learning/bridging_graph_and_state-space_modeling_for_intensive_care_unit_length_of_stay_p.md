@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 656b62951d768f81
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/graph_learning/bridging_graph_and_state-space_modeling_for_intensive_care_unit_length_of_stay_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/graph_learning/bridging_graph_and_state-space_modeling_for_intensive_care_unit_length_of_stay_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging Graph and State-Space Modeling for Intensive Care Unit Length of Stay Prediction
 
 **Conference**: NeurIPS 2025 (GenAI for Health Workshop)
 **arXiv**: [2508.17554](https://arxiv.org/abs/2508.17554)  
 **Code**: [GitHub](https://github.com/ShuqiZi1/S2G-Net)  
 **Area**: Medical Informatics
-**Keywords**: ICU length-of-stay prediction, graph neural networks, state-space models, Mamba, multi-view graphs
+**Keywords**: ICU length-of-stay prediction, graph neural networks, state-space models, Mamba, multi-view graphs  
+**Web**: [https://en.papernotes.org/NeurIPS2025/graph_learning/bridging_graph_and_state-space_modeling_for_intensive_care_unit_length_of_stay_p/](https://en.papernotes.org/NeurIPS2025/graph_learning/bridging_graph_and_state-space_modeling_for_intensive_care_unit_length_of_stay_p/)  
 
 ## TL;DR
 This paper proposes S2G-Net, a dual-branch architecture that integrates Mamba state-space temporal encoding with a multi-view graph neural network (GraphGPS) for ICU length-of-stay (LOS) prediction, achieving comprehensive improvements over sequential, graph-based, and hybrid baselines on MIMIC-IV.

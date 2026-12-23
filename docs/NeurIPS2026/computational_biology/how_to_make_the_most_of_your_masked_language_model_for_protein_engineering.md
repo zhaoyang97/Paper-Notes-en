@@ -13,13 +13,17 @@ date: 2026-10-27
 content_hash: c3fe103b138f2c81
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/computational_biology/how_to_make_the_most_of_your_masked_language_model_for_protein_engineering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/computational_biology/how_to_make_the_most_of_your_masked_language_model_for_protein_engineering/) for clean math rendering, diagrams, and cross-venue search.
+
 # How to make the most of your masked language model for protein engineering
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2603.10302](https://arxiv.org/abs/2603.10302)  
 **OpenReview**: [https://openreview.net/forum?id=b0V2pP79ls](https://openreview.net/forum?id=b0V2pP79ls)  
 **Area**: Computational Biology  
-**Keywords**: Protein Engineering, Masked Language Model, Stochastic Beam Search, Antibody Optimization, Multi-Objective Optimization
+**Keywords**: Protein Engineering, Masked Language Model, Stochastic Beam Search, Antibody Optimization, Multi-Objective Optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2026/computational_biology/how_to_make_the_most_of_your_masked_language_model_for_protein_engineering/](https://en.papernotes.org/NeurIPS2026/computational_biology/how_to_make_the_most_of_your_masked_language_model_for_protein_engineering/)  
 
 ## TL;DR
 This paper introduces a sequence-centric stochastic beam search for masked protein language models that leverages fast masked-marginal approximations to evaluate 1-edit sequence neighborhoods, enabling derivative-free multi-objective guidance and achieving a 100% in vitro therapeutic antibody campaign success rate.

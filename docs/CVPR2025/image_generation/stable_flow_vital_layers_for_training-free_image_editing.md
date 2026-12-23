@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f53cf1972d736252
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/stable_flow_vital_layers_for_training-free_image_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/stable_flow_vital_layers_for_training-free_image_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stable Flow: Vital Layers for Training-Free Image Editing
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.14430](https://arxiv.org/abs/2411.14430)  
 **Code**: [Project Page](https://omriavrahami.com/stable-flow)  
 **Area**: Image Generation / Image Editing  
-**Keywords**: Image Editing, DiT, Flow Matching, Attention Injection, Training-Free Editing
+**Keywords**: Image Editing, DiT, Flow Matching, Attention Injection, Training-Free Editing  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/stable_flow_vital_layers_for_training-free_image_editing/](https://en.papernotes.org/CVPR2025/image_generation/stable_flow_vital_layers_for_training-free_image_editing/)  
 
 ## TL;DR
 Stable Flow proposes to automatically detect "vital layers" in DiT (FLUX) and inject attention features of the reference image only into these layers to achieve various training-free image editing operations, while introducing a latent nudging technique to improve the quality of flow model inversion for real images.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3afe949839058277
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/characterization_and_learning_of_causal_graphs_with_latent_confounders_and_post-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/characterization_and_learning_of_causal_graphs_with_latent_confounders_and_post-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Characterization and Learning of Causal Graphs with Latent Confounders and Post-treatment Selection from Interventional Data
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 3afe949839058277
 **Code**: https://github.com/GongxuLuo/F-FCI  
 **Area**: Causal Discovery / Interventional Causal Learning  
 **Keywords**: Post-treatment selection bias, latent confounding, interventional causal discovery, Markov equivalence class, F-PAG  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/characterization_and_learning_of_causal_graphs_with_latent_confounders_and_post-/](https://en.papernotes.org/ICLR2026/causal_inference/characterization_and_learning_of_causal_graphs_with_latent_confounders_and_post-/)  
 
 ## TL;DR
 This paper identifies a long-ignored challenge in interventional causal discovery: **post-treatment selection** (e.g., in single-cell experiments, only high-activity cells are retained according to quality control standards after intervention). This selection mimics causal responses, causing existing methods to misclassify the presence and absence of direct causal edges into the same equivalence class. The authors explicitly model selection variables using augmented DAGs, propose **FI-Markov equivalence** (finer than traditional classes) and a new graph representation **F-PAG**, and provide the provably sound and complete **F-FCI** algorithm. This approach simultaneously identifies causal relationships, latent confounders, and post-treatment selection from observational and interventional data.

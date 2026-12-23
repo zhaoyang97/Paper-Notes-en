@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7d28b43e456d22ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/manisoft_towards_vision-language_manipulation_for_soft_continuum_robotics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/manisoft_towards_vision-language_manipulation_for_soft_continuum_robotics/) for clean math rendering, diagrams, and cross-venue search.
+
 # ManiSoft: Towards Vision-Language Manipulation for Soft Continuum Robotics
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.18617](https://arxiv.org/abs/2605.18617)  
 **Code**: https://buaa-colalab.github.io/ManiSoft (Project Page)  
 **Area**: Robotics / Soft Continuum Manipulator / VLA Benchmark  
-**Keywords**: Soft robot, vision-language manipulation, benchmark, hybrid simulation, hierarchical expert trajectories
+**Keywords**: Soft robot, vision-language manipulation, benchmark, hybrid simulation, hierarchical expert trajectories  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/manisoft_towards_vision-language_manipulation_for_soft_continuum_robotics/](https://en.papernotes.org/ICML2026/robotics/manisoft_towards_vision-language_manipulation_for_soft_continuum_robotics/)  
 
 ## TL;DR
 This work addresses the gap where vision-language manipulation research primarily covers rigid arms and ignores soft continuum arms. ManiSoft benchmark is constructed using a hybrid simulator coupling "Cosserat rod soft dynamics + MuJoCo rigid body contact + elastic force constraints." It defines 4 categories of tasks reflecting soft arm control difficulties and automatically generates 6,300 scenes and expert trajectories via a "high-level rule planner + low-level RL torque actuator." Results systematically reveal that DP/RDT/OpenVLA-OFT are moderately successful in clean scenes (~30%) but suffer a cliff-like drop in randomized scenes (up to 29.4 points). The root causes of failure lie in the inability to estimate proprioceptive states from vision and the failure to utilize soft body deformability for obstacle avoidance.

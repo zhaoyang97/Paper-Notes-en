@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ac2dc9a092e1fd81
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/evobj_learning_evolving_object-centric_representations_for_3d_instance_segmentat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/evobj_learning_evolving_object-centric_representations_for_3d_instance_segmentat/) for clean math rendering, diagrams, and cross-venue search.
+
 # EvObj: Learning Evolving Object-centric Representations for 3D Instance Segmentation without Scene Supervision
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.13152](https://arxiv.org/abs/2605.13152)  
 **Code**: https://github.com/vLAR-group/EvObj (Available)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Unsupervised 3D Instance Segmentation, Object-centric Prior, Domain Gap, Candidate Evolution, Point Cloud Completion
+**Keywords**: Unsupervised 3D Instance Segmentation, Object-centric Prior, Domain Gap, Candidate Evolution, Point Cloud Completion  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/evobj_learning_evolving_object-centric_representations_for_3d_instance_segmentat/](https://en.papernotes.org/CVPR2026/3d_understanding/evobj_learning_evolving_object-centric_representations_for_3d_instance_segmentat/)  
 
 ## TL;DR
 Addressing the issue where "synthetic object priors cannot generalize to real-world scans" in unsupervised 3D instance segmentation, EvObj integrates two modules into the RL discovery framework of GrabS: an identification network that evolves throughout the discovery process and a point cloud completion network to recover partial candidates. By adapting synthetic priors to real-world point clouds, EvObj outperforms all unsupervised baselines on ScanNet, S3DIS, and multi-category synthetic datasets, closely approaching the supervised method 3D-BoNet on the ScanNet hidden test set.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 318c2e6619bbad89
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/patch-as-decodable-token_towards_unified_multi-modal_vision_tasks_in_mllms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/patch-as-decodable-token_towards_unified_multi-modal_vision_tasks_in_mllms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Patch-as-Decodable-Token: Towards Unified Multi-Modal Vision Tasks in MLLMs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xF0Dcmvsl0](https://openreview.net/forum?id=xF0Dcmvsl0)  
 **Code**: https://github.com/Gorilla-Lab-SCUT/PaDT  
 **Area**: Multi-modal VLM  
-**Keywords**: MLLM, Visual Reference Token, Unified Vision Tasks, Object Detection, Referring Expression Segmentation
+**Keywords**: MLLM, Visual Reference Token, Unified Vision Tasks, Object Detection, Referring Expression Segmentation  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/patch-as-decodable-token_towards_unified_multi-modal_vision_tasks_in_mllms/](https://en.papernotes.org/ICLR2026/multimodal_vlm/patch-as-decodable-token_towards_unified_multi-modal_vision_tasks_in_mllms/)  
 
 ## TL;DR
 PaDT treats the patch features of the query image itself as "decodable tokens" (Visual Reference Tokens, VRTs) and inserts them into the autoregressive output of the MLLM. This allows the MLLM to represent detected objects using the image patches themselves rather than textual coordinates. A lightweight decoder then converts these VRTs into boxes, masks, and scores. This approach achieves SOTA across four task categories: detection, referring expression comprehension (REC), referring expression segmentation (RES), and referring image captioning (RIC). Notably, the 3B model outperforms the 78B InternVL3 on RefCOCO REC.

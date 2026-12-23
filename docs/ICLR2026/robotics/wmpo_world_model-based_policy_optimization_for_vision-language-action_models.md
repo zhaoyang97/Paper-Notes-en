@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e5adbe0be8588e50
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/wmpo_world_model-based_policy_optimization_for_vision-language-action_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/wmpo_world_model-based_policy_optimization_for_vision-language-action_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # WMPO: World Model-based Policy Optimization for Vision-Language-Action Models
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: e5adbe0be8588e50
 **Project Page**: [https://wm-po.github.io/](https://wm-po.github.io/)  
 **Code**: https://github.com/WM-PO/WMPO (Available)  
 **Area**: Robotics / Embodied AI / VLA / Reinforcement Learning / World Models  
-**Keywords**: VLA, World Models, On-policy RL, GRPO, Sample Efficiency
+**Keywords**: VLA, World Models, On-policy RL, GRPO, Sample Efficiency  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/wmpo_world_model-based_policy_optimization_for_vision-language-action_models/](https://en.papernotes.org/ICLR2026/robotics/wmpo_world_model-based_policy_optimization_for_vision-language-action_models/)  
 
 ## TL;DR
 WMPO migrates the entire reinforcement learning process of VLA policies into a **pixel-space action-conditioned video world model** for "dreaming." By using the world model to imagine complete trajectories, judging success with a lightweight reward model, and running on-policy GRPO, it significantly improves sample efficiency without physical interaction and enables the emergence of self-correction behaviors.

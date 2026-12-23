@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: f4fdc02ff1bfef25
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/capturing_visual_environment_structure_correlates_with_control_performance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/capturing_visual_environment_structure_correlates_with_control_performance/) for clean math rendering, diagrams, and cross-venue search.
+
 # Capturing Visual Environment Structure Correlates with Control Performance
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: f4fdc02ff1bfef25
 **Code**: Project Page (Abstract notes "Code and models available")  
 **Area**: Robotics / Embodied AI (Visual Representation Selection)  
 **Keywords**: Visual Representation, Robotic Manipulation, State Prediction, Proxy Metric, Sim-to-Real, World State Modeling  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/capturing_visual_environment_structure_correlates_with_control_performance/](https://en.papernotes.org/ICLR2026/robotics/capturing_visual_environment_structure_correlates_with_control_performance/)  
 
 ## TL;DR
 The authors propose using "regressing the simulator's full state (geometry/object structure/physical properties) from images" as a lightweight proxy task. They demonstrate that this probing accuracy is highly correlated with downstream robot policy success rates, enabling efficient selection of visual backbones without running expensive policy rollouts.

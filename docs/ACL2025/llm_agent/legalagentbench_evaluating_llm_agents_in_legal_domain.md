@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: a1985a5f3bf801f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/legalagentbench_evaluating_llm_agents_in_legal_domain/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/legalagentbench_evaluating_llm_agents_in_legal_domain/) for clean math rendering, diagrams, and cross-venue search.
+
 # LegalAgentBench: Evaluating LLM Agents in Legal Domain
 
 **Conference**: ACL2025  
 **arXiv**: [2412.17259](https://arxiv.org/abs/2412.17259)  
 **Code**: [CSHaitao/LegalAgentBench](https://github.com/CSHaitao/LegalAgentBench)  
 **Area**: LLM Agent  
-**Keywords**: LLM Agent, legal domain, benchmark, tool-use, multi-hop reasoning
+**Keywords**: LLM Agent, legal domain, benchmark, tool-use, multi-hop reasoning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/legalagentbench_evaluating_llm_agents_in_legal_domain/](https://en.papernotes.org/ACL2025/llm_agent/legalagentbench_evaluating_llm_agents_in_legal_domain/)  
 
 ## TL;DR
 Proposes LegalAgentBench, a comprehensive evaluation benchmark for LLM Agents in the Chinese legal domain. It consists of 17 real-world corpora, 37 tools, and 300 tasks covering multi-hop reasoning and writing, achieving fine-grained evaluation through keyword matching and process rate.

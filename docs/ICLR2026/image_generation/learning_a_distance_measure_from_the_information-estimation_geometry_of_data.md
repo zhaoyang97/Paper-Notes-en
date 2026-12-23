@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4ce49adb0bb42976
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/learning_a_distance_measure_from_the_information-estimation_geometry_of_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/learning_a_distance_measure_from_the_information-estimation_geometry_of_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning a Distance Measure from the Information-Estimation Geometry of Data
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.02514](https://arxiv.org/abs/2510.02514)  
 **Code**: [GitHub](https://github.com/ohayonguy/information-estimation-metric)  
 **Area**: Metric Learning / Perceptual Quality Assessment  
-**Keywords**: Information estimation metric, denoising error, probability density geometry, perceptual distance, diffusion models
+**Keywords**: Information estimation metric, denoising error, probability density geometry, perceptual distance, diffusion models  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/learning_a_distance_measure_from_the_information-estimation_geometry_of_data/](https://en.papernotes.org/ICLR2026/image_generation/learning_a_distance_measure_from_the_information-estimation_geometry_of_data/)  
 
 ## TL;DR
 The paper proposes the Information-Estimation Metric (IEM), a novel distance function induced by the geometry of data probability density. By comparing score vector fields across various noise levels to measure signal distance, the unsupervised IEM achieves performance comparable to supervised methods in predicting human perceptual judgments.

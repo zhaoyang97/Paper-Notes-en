@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a76edca96be5421e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/sonic_shifting_focus_to_global_audio_perception_in_portrait_animation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/sonic_shifting_focus_to_global_audio_perception_in_portrait_animation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sonic: Shifting Focus to Global Audio Perception in Portrait Animation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.16331](https://arxiv.org/abs/2411.16331)  
 **Code**: [Project Page](https://jixiaozhong.github.io/Sonic/)  
 **Area**: Human Understanding/Portrait Animation  
-**Keywords**: Audio-driven portrait animation, global audio perception, temporal consistency, motion decoupling, diffusion models
+**Keywords**: Audio-driven portrait animation, global audio perception, temporal consistency, motion decoupling, diffusion models  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/sonic_shifting_focus_to_global_audio_perception_in_portrait_animation/](https://en.papernotes.org/CVPR2025/human_understanding/sonic_shifting_focus_to_global_audio_perception_in_portrait_animation/)  
 
 ## TL;DR
 

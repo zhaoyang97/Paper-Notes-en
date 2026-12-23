@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1218cf5e04f0620a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/vlm_efficiency/tinychemvl_advancing_chemical_vision-language_models_via_efficient_visual_token_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/vlm_efficiency/tinychemvl_advancing_chemical_vision-language_models_via_efficient_visual_token_/) for clean math rendering, diagrams, and cross-venue search.
+
 # TinyChemVL: Advancing Chemical Vision-Language Models via Efficient Visual Token Reduction and Complex Reaction Tasks
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.06283](https://arxiv.org/abs/2511.06283)  
 **Code**: [https://github.com/xxlllz/TinyChemVL](https://github.com/xxlllz/TinyChemVL)  
 **Area**: Multimodal VLM
-**Keywords**: Chemical VLM, visual token compression, molecular recognition, reaction prediction, efficient inference with small models
+**Keywords**: Chemical VLM, visual token compression, molecular recognition, reaction prediction, efficient inference with small models  
+**Web**: [https://en.papernotes.org/AAAI2026/vlm_efficiency/tinychemvl_advancing_chemical_vision-language_models_via_efficient_visual_token_/](https://en.papernotes.org/AAAI2026/vlm_efficiency/tinychemvl_advancing_chemical_vision-language_models_via_efficient_visual_token_/)  
 
 ## TL;DR
 TinyChemVL is a chemistry-domain VLM with only 4B parameters. It compresses visual tokens to 1/16 of the original count via an adaptive token merging and pruning strategy, introduces reaction-level tasks and the ChemRxn-V benchmark, and achieves state-of-the-art performance on both molecular- and reaction-level visual chemistry tasks while significantly improving inference and training speed.

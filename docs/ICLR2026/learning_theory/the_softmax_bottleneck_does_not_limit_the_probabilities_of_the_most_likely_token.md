@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f409519121af007a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/the_softmax_bottleneck_does_not_limit_the_probabilities_of_the_most_likely_token/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/the_softmax_bottleneck_does_not_limit_the_probabilities_of_the_most_likely_token/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Softmax Bottleneck Does Not Limit the Probabilities of the Most Likely Tokens
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DgJqQk6y19](https://openreview.net/forum?id=DgJqQk6y19)  
 **Code**: https://github.com/ronenbasri/The-Softmax-Bottleneck-Does-Not-Limit-the-Probabilities-of-the-Most-Likely-Tokens  
 **Area**: Learning Theory / LLM Expressivity Analysis  
-**Keywords**: softmax bottleneck, output projection matrix, random matrices, sign rank, embedding dimension
+**Keywords**: softmax bottleneck, output projection matrix, random matrices, sign rank, embedding dimension  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/the_softmax_bottleneck_does_not_limit_the_probabilities_of_the_most_likely_token/](https://en.papernotes.org/ICLR2026/learning_theory/the_softmax_bottleneck_does_not_limit_the_probabilities_of_the_most_likely_token/)  
 
 ## TL;DR
 This paper theoretically revisits the "softmax bottleneck": it proves that even randomly initialized output projection matrices can assign arbitrarily accurate probabilities to a significant number of top tokens (approx. 26 for GPT-2 scale, 95 in practice, and over 1000 for Llama2), questioning whether the softmax bottleneck significantly limits LLM capabilities in realistic scenarios.

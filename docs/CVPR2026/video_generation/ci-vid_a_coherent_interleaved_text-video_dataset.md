@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2dd2608bb027cabf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/ci-vid_a_coherent_interleaved_text-video_dataset/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/ci-vid_a_coherent_interleaved_text-video_dataset/) for clean math rendering, diagrams, and cross-venue search.
+
 # CI-VID: A Coherent Interleaved Text-Video Dataset
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ju_CI-VID_A_Coherent_Interleaved_Text-Video_Dataset_CVPR_2026_paper.html)  
 **Code**: https://github.com/ymju-BAAI/CI-VID  
 **Area**: Video Generation  
-**Keywords**: Text-video dataset, multi-shot video generation, interleaved text-video, data construction pipeline, T&V2V
+**Keywords**: Text-video dataset, multi-shot video generation, interleaved text-video, data construction pipeline, T&V2V  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/ci-vid_a_coherent_interleaved_text-video_dataset/](https://en.papernotes.org/CVPR2026/video_generation/ci-vid_a_coherent_interleaved_text-video_dataset/)  
 
 ## TL;DR
 CI-VID constructs an "interleaved text-video" dataset of 340,000 samples—each sample is a semantically coherent multi-shot video sequence paired with interleaved captions that describe both individual shots and the "continuation/change" between adjacent shots. This allows models to transition from "isolated text → video" to "text + preceding video → subsequent video," enabling the generation of multi-shot videos with storytelling, smooth transitions, and consistent characters and styles.

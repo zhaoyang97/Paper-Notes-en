@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6d436b26c4ad8947
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/dear_fine-grained_vlm_adaptation_by_decomposing_attention_head_roles/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/dear_fine-grained_vlm_adaptation_by_decomposing_attention_head_roles/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeAR: Fine-Grained VLM Adaptation by Decomposing Attention Head Roles
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.01111](https://arxiv.org/abs/2603.01111)  
 **Code**: [GitHub](https://github.com/wellsssssss/DeAR)  
 **Area**: Multi-modal VLM  
-**Keywords**: Prompt Learning, VLM Adaptation, Attention Head Role Decomposition, CLIP, Zero-shot Generalization
+**Keywords**: Prompt Learning, VLM Adaptation, Attention Head Role Decomposition, CLIP, Zero-shot Generalization  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/dear_fine-grained_vlm_adaptation_by_decomposing_attention_head_roles/](https://en.papernotes.org/CVPR2026/multimodal_vlm/dear_fine-grained_vlm_adaptation_by_decomposing_attention_head_roles/)  
 
 ## TL;DR
 

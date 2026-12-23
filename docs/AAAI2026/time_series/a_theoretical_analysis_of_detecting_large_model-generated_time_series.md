@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 344f10c375d8e8ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/time_series/a_theoretical_analysis_of_detecting_large_model-generated_time_series/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/time_series/a_theoretical_analysis_of_detecting_large_model-generated_time_series/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Theoretical Analysis of Detecting Large Model-Generated Time Series
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.07104](https://arxiv.org/abs/2511.07104)  
 **Code**: None  
 **Area**: Time Series / AI-Generated Content Detection
-**Keywords**: time series large model, generation detection, uncertainty contraction, recursive forecasting, UCE
+**Keywords**: time series large model, generation detection, uncertainty contraction, recursive forecasting, UCE  
+**Web**: [https://en.papernotes.org/AAAI2026/time_series/a_theoretical_analysis_of_detecting_large_model-generated_time_series/](https://en.papernotes.org/AAAI2026/time_series/a_theoretical_analysis_of_detecting_large_model-generated_time_series/)  
 
 ## TL;DR
 This work presents the first theoretical framework for detecting time series large model (TSLM)-generated content. By establishing the Contraction Hypothesis, it reveals that TSLM-generated sequences exhibit exponentially decaying uncertainty under recursive forecasting. Based on this insight, the proposed UCE detector achieves an in-distribution AUROC of 0.855 across 32 datasets, substantially outperforming 10 text-detection baselines.

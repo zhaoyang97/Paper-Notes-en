@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1c22c694aaea7fbb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/compositional_generalization_through_gradient_search_in_nonparametric_latent_spa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/compositional_generalization_through_gradient_search_in_nonparametric_latent_spa/) for clean math rendering, diagrams, and cross-venue search.
+
 # Compositional Generalization through Gradient Search in Nonparametric Latent Space
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=RNTWTJe4x6](https://openreview.net/forum?id=RNTWTJe4x6)  
 **Code**: https://github.com/idiap/AbductionTransformer  
 **Area**: Optimization / Test-time Adaptation  
-**Keywords**: Compositional generalization, nonparametric latent variables, gradient search, Dirichlet Process, meta-learning
+**Keywords**: Compositional generalization, nonparametric latent variables, gradient search, Dirichlet Process, meta-learning  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/compositional_generalization_through_gradient_search_in_nonparametric_latent_spa/](https://en.papernotes.org/ICLR2026/optimization/compositional_generalization_through_gradient_search_in_nonparametric_latent_spa/)  
 
 ## TL;DR
 This paper proposes the Abduction Transformer, which represents hidden rules in few-shot abstract reasoning tasks as variable-sized nonparametric latent mixture distributions. By performing gradient search on latent hypotheses at test time, it significantly improves OOD compositional generalization on 1-D ARC, SRAVEN, and linguistic systematicity tasks.

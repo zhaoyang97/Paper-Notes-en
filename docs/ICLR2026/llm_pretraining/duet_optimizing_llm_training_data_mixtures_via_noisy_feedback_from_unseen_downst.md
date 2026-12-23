@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 41fc31e761d542ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/duet_optimizing_llm_training_data_mixtures_via_noisy_feedback_from_unseen_downst/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/duet_optimizing_llm_training_data_mixtures_via_noisy_feedback_from_unseen_downst/) for clean math rendering, diagrams, and cross-venue search.
+
 # DUET: Optimizing LLM Training Data Mixtures via Noisy Feedback from Unseen, Downstream Evaluation Tasks
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=9QpBwvTfBh](https://openreview.net/forum?id=9QpBwvTfBh)  
 **Code**: https://github.com/chenzhiliang94/BO-for-LLMs  
 **Area**: LLM Pre-training / Data Mixing / Bayesian Optimization  
-**Keywords**: Data mixing, Data selection, Bayesian Optimization, Influence Function, Unseen evaluation tasks
+**Keywords**: Data mixing, Data selection, Bayesian Optimization, Influence Function, Unseen evaluation tasks  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/duet_optimizing_llm_training_data_mixtures_via_noisy_feedback_from_unseen_downst/](https://en.papernotes.org/ICLR2026/llm_pretraining/duet_optimizing_llm_training_data_mixtures_via_noisy_feedback_from_unseen_downst/)  
 
 ## TL;DR
 DUET addresses realistic scenarios where "evaluation task data is unseen and only multiple rounds of coarse noisy feedback are available" by iteratively optimizing LLM training data mixtures through "global Bayesian Optimization for domain ratios + local influence functions for high-quality sample selection." It provides convergence proofs and significantly outperforms methods requiring fine-grained data information, such as DoReMi and LESS, across multiple language tasks.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e27584e7ad98caeb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/amb3r_accurate_feed-forward_metric-scale_3d_reconstruction_with_backend/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/amb3r_accurate_feed-forward_metric-scale_3d_reconstruction_with_backend/) for clean math rendering, diagrams, and cross-venue search.
+
 # AMB3R: Accurate Feed-forward Metric-scale 3D Reconstruction with Backend
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: e27584e7ad98caeb
 **Code**: https://hengyiwang.github.io/projects/amber (Open-source code/weights/eval tools)  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: Feed-forward 3D Reconstruction, Metric Scale, Sparse Voxel Backend, Visual Odometry, Structure-from-Motion  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/amb3r_accurate_feed-forward_metric-scale_3d_reconstruction_with_backend/](https://en.papernotes.org/CVPR2026/3d_reconstruction/amb3r_accurate_feed-forward_metric-scale_3d_reconstruction_with_backend/)  
 
 ## TL;DR
 AMB3R attaches a "sparse but compact" voxel backend on top of a frozen VGGT frontend for explicit 3D geometric reasoning, alongside a lightweight scale head for metric scale recovery. Trained with only ~80 H100 GPU hours, it achieves SOTA across 7 tasks and 13 datasets. Its two training-free pipelines, AMB3R-VO and AMB3R-SfM, enable feed-forward models to outperform traditional optimization-based systems in VO/SLAM and SfM for the first time.

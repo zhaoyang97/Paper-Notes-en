@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 965168dfebf01686
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_pretraining/deep_compositional_phase_diffusion_for_long_motion_sequence_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_pretraining/deep_compositional_phase_diffusion_for_long_motion_sequence_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deep Compositional Phase Diffusion for Long Motion Sequence Generation
 
 **Conference**: NeurIPS 2025 Oral  
 **arXiv**: [2510.14427](https://arxiv.org/abs/2510.14427)  
 **Code**: [GitHub](https://github.com/asdryau/TransPhase)  
 **Area**: LLM Pretraining
-**Keywords**: motion generation, diffusion model, phase representation, compositional generation, motion inbetweening
+**Keywords**: motion generation, diffusion model, phase representation, compositional generation, motion inbetweening  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_pretraining/deep_compositional_phase_diffusion_for_long_motion_sequence_generation/](https://en.papernotes.org/NeurIPS2025/llm_pretraining/deep_compositional_phase_diffusion_for_long_motion_sequence_generation/)  
 
 ## TL;DR
 This paper proposes the Compositional Phase Diffusion framework, which employs SPDM and TPDM to handle semantic alignment and transition continuity, respectively, within the frequency-domain phase space established by ACT-PAE. The framework enables long-range compositional motion sequence generation and achieves state-of-the-art performance on BABEL-TEACH.

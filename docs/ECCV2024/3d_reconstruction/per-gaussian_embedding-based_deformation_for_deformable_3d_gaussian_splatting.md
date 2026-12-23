@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a80563f2147dd434
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/per-gaussian_embedding-based_deformation_for_deformable_3d_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/per-gaussian_embedding-based_deformation_for_deformable_3d_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Per-Gaussian Embedding-Based Deformation for Deformable 3D Gaussian Splatting
 
 **Conference**: ECCV 2024  
@@ -22,6 +25,7 @@ content_hash: a80563f2147dd434
 **Code**: [Project Page](https://jeongminb.github.io/e-d3dgs/)  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: Deformable 3DGS, Dynamic Scene Reconstruction, Per-Gaussian Embedding, Coarse-to-Fine Deformation Decomposition, Novel View Synthesis  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/per-gaussian_embedding-based_deformation_for_deformable_3d_gaussian_splatting/](https://en.papernotes.org/ECCV2024/3d_reconstruction/per-gaussian_embedding-based_deformation_for_deformable_3d_gaussian_splatting/)  
 
 ## TL;DR
 

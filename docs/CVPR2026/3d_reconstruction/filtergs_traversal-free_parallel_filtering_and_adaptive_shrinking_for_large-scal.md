@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: fb2a2219191a4119
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/filtergs_traversal-free_parallel_filtering_and_adaptive_shrinking_for_large-scal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/filtergs_traversal-free_parallel_filtering_and_adaptive_shrinking_for_large-scal/) for clean math rendering, diagrams, and cross-venue search.
+
 # FilterGS: Traversal-Free Parallel Filtering and Adaptive Shrinking for Large-Scale LoD 3D Gaussian Splatting
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: fb2a2219191a4119
 **Code**: https://github.com/xenon-w/FilterGS  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: 3D Gaussian Splatting, Level-of-Detail, Large-scale rendering acceleration, Parallel filtering, Redundant key-value pair pruning  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/filtergs_traversal-free_parallel_filtering_and_adaptive_shrinking_for_large-scal/](https://en.papernotes.org/CVPR2026/3d_reconstruction/filtergs_traversal-free_parallel_filtering_and_adaptive_shrinking_for_large-scal/)  
 
 ## TL;DR
 FilterGS eliminates the two main bottlenecks in large-scale LoD 3DGS rendering—serial layer-by-layer traversal for Gaussian selection and massive invalid Gaussian-tile key-value pairs—by utilizing "Traversal-Free Parallel Dual Filters" and "Adaptive Gaussian Shrinking based on scene crowding." It achieves nearly 300 FPS (significantly surpassing the second-best method) across six large-scale scenes while maintaining reconstruction quality comparable to SOTA.

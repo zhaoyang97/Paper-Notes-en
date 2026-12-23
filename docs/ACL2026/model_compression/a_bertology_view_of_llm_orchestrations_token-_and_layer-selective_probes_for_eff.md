@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 92ed9c0ac6347538
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/a_bertology_view_of_llm_orchestrations_token-_and_layer-selective_probes_for_eff/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/a_bertology_view_of_llm_orchestrations_token-_and_layer-selective_probes_for_eff/) for clean math rendering, diagrams, and cross-venue search.
+
 # A BERTology View of LLM Orchestrations: Token- and Layer-Selective Probes for Efficient Single-Pass Classification
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.13288](https://arxiv.org/abs/2601.13288)  
 **Code**: No public repository  
 **Area**: Model Compression / LLM Efficiency  
-**Keywords**: probing, hidden state reuse, safety classification, single forward pass, BERTology
+**Keywords**: probing, hidden state reuse, safety classification, single forward pass, BERTology  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/a_bertology_view_of_llm_orchestrations_token-_and_layer-selective_probes_for_eff/](https://en.papernotes.org/ACL2026/model_compression/a_bertology_view_of_llm_orchestrations_token-_and_layer-selective_probes_for_eff/)  
 
 ## TL;DR
 This paper treats the $token \times layer$ hidden state tensor of a production LLM as a minable resource. By utilizing a two-stage aggregation probe that "compresses tokens first, then layers," it performs safety/sentiment classification within the same forward pass. With only 35M trainable parameters, it approaches the performance of standalone guard models while eliminating an extra LLM call.

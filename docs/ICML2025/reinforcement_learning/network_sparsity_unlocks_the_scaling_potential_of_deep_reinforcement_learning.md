@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bce9b05729981e27
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/network_sparsity_unlocks_the_scaling_potential_of_deep_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/network_sparsity_unlocks_the_scaling_potential_of_deep_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Network Sparsity Unlocks the Scaling Potential of Deep Reinforcement Learning
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.17204](https://arxiv.org/abs/2506.17204)  
 **Code**: None  
 **Area**: Medical Imaging  
-**Keywords**: Network Sparsity, Deep RL Scaling, Random Pruning, Loss of Plasticity, Gradient Interference
+**Keywords**: Network Sparsity, Deep RL Scaling, Random Pruning, Loss of Plasticity, Gradient Interference  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/network_sparsity_unlocks_the_scaling_potential_of_deep_reinforcement_learning/](https://en.papernotes.org/ICML2025/reinforcement_learning/network_sparsity_unlocks_the_scaling_potential_of_deep_reinforcement_learning/)  
 
 ## TL;DR
 This work discovers that simple one-shot random pruning can unlock the scaling potential of deep RL—sparse networks achieve higher parameter efficiency, stronger plasticity preservation, and less gradient interference than dense networks equipped with SOTA architectures.

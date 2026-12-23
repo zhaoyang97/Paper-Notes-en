@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: c6be5afb29645664
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/autonomous_driving/s2go_streaming_sparse_gaussian_occupancy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/autonomous_driving/s2go_streaming_sparse_gaussian_occupancy/) for clean math rendering, diagrams, and cross-venue search.
+
 # S2GO: Streaming Sparse Gaussian Occupancy
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=z8ggdMlSco](https://openreview.net/forum?id=z8ggdMlSco)  
 **Area**: 3D Vision / Autonomous Driving / Occupancy Prediction  
-**Keywords**: 3D Occupancy Prediction, Sparse Query, Semantic Gaussian, Streaming Perception, Denoising Pre-training
+**Keywords**: 3D Occupancy Prediction, Sparse Query, Semantic Gaussian, Streaming Perception, Denoising Pre-training  
+**Web**: [https://en.papernotes.org/ICLR2026/autonomous_driving/s2go_streaming_sparse_gaussian_occupancy/](https://en.papernotes.org/ICLR2026/autonomous_driving/s2go_streaming_sparse_gaussian_occupancy/)  
 
 ## TL;DR
 S2GO uses a set of approximately 1k sparse 3D queries to summarize driving scenes in an online streaming fashion. In each frame, queries are decoded into dense semantic Gaussians and then "splatted" into voxel occupancy. Combined with a geometric denoising and rendering pre-training task, sparse queries learn to move toward occupied regions. It achieves a 2.7 IoU improvement over GaussianWorld on nuScenes/KITTI with 4.5× faster inference (real-time 26 FPS on a single 4090).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c2211dd2eb179b18
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/vvs_accelerating_speculative_decoding_for_visual_autoregressive_generation_via_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/vvs_accelerating_speculative_decoding_for_visual_autoregressive_generation_via_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # VVS: Accelerating Speculative Decoding for Visual Autoregressive Generation via Partial Verification Skipping
 
 **Conference**: CVPR2026  
 **arXiv**: [2511.13587](https://arxiv.org/abs/2511.13587)  
 **Code**: https://github.com/HyattDD/VVS (Available)  
 **Area**: Model Compression / Inference Acceleration / Visual Autoregressive Generation  
-**Keywords**: Speculative Decoding, Visual Autoregressions, Verification Skipping, Feature Caching, Inference Acceleration
+**Keywords**: Speculative Decoding, Visual Autoregressions, Verification Skipping, Feature Caching, Inference Acceleration  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/vvs_accelerating_speculative_decoding_for_visual_autoregressive_generation_via_p/](https://en.papernotes.org/CVPR2026/vlm_efficiency/vvs_accelerating_speculative_decoding_for_visual_autoregressive_generation_via_p/)  
 
 ## TL;DR
 VVS introduces "partial verification skipping" to speculative decoding (SD) for visual autoregressive generation for the first time. By utilizing verification-free token selection, stale feature cache reuse, and similarity-driven skip scheduling, it reduces the number of target model forward passes by up to 2.86× and achieves an end-to-end acceleration of 1.76× with minimal loss in image quality. This breaks the ceiling of SD where the "one draft, one verification" paradigm could not explicitly reduce the number of forward passes.

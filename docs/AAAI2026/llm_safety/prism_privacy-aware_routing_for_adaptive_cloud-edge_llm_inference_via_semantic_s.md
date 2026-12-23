@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 440129634c858d06
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/prism_privacy-aware_routing_for_adaptive_cloud-edge_llm_inference_via_semantic_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/prism_privacy-aware_routing_for_adaptive_cloud-edge_llm_inference_via_semantic_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # PRISM: Privacy-Aware Routing for Adaptive Cloud-Edge LLM Inference via Semantic Sketch Collaboration
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.22788](https://arxiv.org/abs/2511.22788)  
 **Code**: [https://github.com/Junfei-Z/PRISM](https://github.com/Junfei-Z/PRISM)  
 **Area**: AI Security
-**Keywords**: Privacy Protection, Cloud-Edge Collaborative Inference, LLM Privacy, Differential Privacy, Semantic Sketch
+**Keywords**: Privacy Protection, Cloud-Edge Collaborative Inference, LLM Privacy, Differential Privacy, Semantic Sketch  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/prism_privacy-aware_routing_for_adaptive_cloud-edge_llm_inference_via_semantic_s/](https://en.papernotes.org/AAAI2026/llm_safety/prism_privacy-aware_routing_for_adaptive_cloud-edge_llm_inference_via_semantic_s/)  
 
 ## TL;DR
 

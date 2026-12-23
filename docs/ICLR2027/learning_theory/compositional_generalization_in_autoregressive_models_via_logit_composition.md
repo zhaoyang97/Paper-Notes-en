@@ -14,13 +14,17 @@ content_hash: a3ec116b8a845fb1
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/learning_theory/compositional_generalization_in_autoregressive_models_via_logit_composition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/learning_theory/compositional_generalization_in_autoregressive_models_via_logit_composition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Compositional Generalization in Autoregressive Models via Logit Composition
 
 **Conference**: ICLR 2027  
 **arXiv**: [2605.28304](https://arxiv.org/abs/2605.28304)  
 **OpenReview**: [https://openreview.net/forum?id=nUFEYWpezx](https://openreview.net/forum?id=nUFEYWpezx)  
 **Area**: Learning Theory  
-**Keywords**: compositional generalization, autoregressive models, logit composition, projective composition, model merging
+**Keywords**: compositional generalization, autoregressive models, logit composition, projective composition, model merging  
+**Web**: [https://en.papernotes.org/ICLR2027/learning_theory/compositional_generalization_in_autoregressive_models_via_logit_composition/](https://en.papernotes.org/ICLR2027/learning_theory/compositional_generalization_in_autoregressive_models_via_logit_composition/)  
 
 ## TL;DR
 This paper extends projective composition from diffusion models to autoregressive Transformers via a static likelihood-ratio logit composition operator, proving exactness under token-level, prefix-dependent, and feature-space factorization assumptions as well as conditional length generalization, with empirical validation on synthetic character replacement and Gemma 2 2B math/coding composition.

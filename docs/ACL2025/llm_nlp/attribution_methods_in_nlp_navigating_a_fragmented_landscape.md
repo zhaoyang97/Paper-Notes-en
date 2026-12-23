@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 63cc68f7d93b465e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/attribution_methods_in_nlp_navigating_a_fragmented_landscape/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/attribution_methods_in_nlp_navigating_a_fragmented_landscape/) for clean math rendering, diagrams, and cross-venue search.
+
 # Attribution Methods in NLP: Navigating a Fragmented Landscape
 
 **Conference**: ACL 2025  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: Attribution methods, explainable NLP, feature importance, model explanation, evaluation benchmark
+**Keywords**: Attribution methods, explainable NLP, feature importance, model explanation, evaluation benchmark  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/attribution_methods_in_nlp_navigating_a_fragmented_landscape/](https://en.papernotes.org/ACL2025/llm_nlp/attribution_methods_in_nlp_navigating_a_fragmented_landscape/)  
 
 ## TL;DR
 This paper presents a comprehensive survey and systematic comparison of attribution methods in NLP. Addressing the issue of fragmented evaluation metrics and lack of fair comparisons in this field, it proposes a unified evaluation framework and reveals the applicability dynamics of different attribution methods across various tasks and model architectures.

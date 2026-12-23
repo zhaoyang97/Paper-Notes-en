@@ -12,13 +12,18 @@ tags:
 date: 2026-12-18
 content_hash: 1abd894dd182f44f
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_pretraining/ultrabert_beyond_the_limit_of_bert_pre-training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_pretraining/ultrabert_beyond_the_limit_of_bert_pre-training/) for clean math rendering, diagrams, and cross-venue search.
+
 # UltraBERT: Beyond the Limit of BERT Pre-Training
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.15028](https://arxiv.org/abs/2610.15028)  
 **OpenReview**: [https://openreview.net/forum?id=5nZYvSLKhV](https://openreview.net/forum?id=5nZYvSLKhV)  
 **Area**: Pretraining  
-**Keywords**: Bidirectional Encoder, Masked Language Modeling, Pretraining, LM Head Decoupling, Knowledge Distillation
+**Keywords**: Bidirectional Encoder, Masked Language Modeling, Pretraining, LM Head Decoupling, Knowledge Distillation  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_pretraining/ultrabert_beyond_the_limit_of_bert_pre-training/](https://en.papernotes.org/ICLR2027/llm_pretraining/ultrabert_beyond_the_limit_of_bert_pre-training/)  
 
 ## TL;DR
 By auditing bidirectional encoder pretraining at trillion-token scale, UltraBERT mixes 5% and 50% masked sequences within each batch through decoupled LM heads and restricts cascade pruning and logit distillation to the 5% branch, becoming the first single encoder to achieve state of the art across both classification (91.0 GLUE) and retrieval (47.7 BEIR).

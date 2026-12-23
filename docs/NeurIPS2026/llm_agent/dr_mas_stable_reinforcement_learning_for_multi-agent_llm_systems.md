@@ -13,13 +13,17 @@ date: 2026-11-30
 content_hash: 260208847drmasne
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/dr_mas_stable_reinforcement_learning_for_multi-agent_llm_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/dr_mas_stable_reinforcement_learning_for_multi-agent_llm_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dr. MAS: Stable Reinforcement Learning for Multi-Agent LLM Systems
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2602.08847](https://arxiv.org/abs/2602.08847)  
 **Project Page**: [https://langfengq.github.io/DrMAS](https://langfengq.github.io/DrMAS)  
 **Area**: LLM Agent  
-**Keywords**: Multi-Agent Systems, Reinforcement Learning Post-Training, Advantage Baseline Normalization, Gradient Stability, Heterogeneous Model Scheduling
+**Keywords**: Multi-Agent Systems, Reinforcement Learning Post-Training, Advantage Baseline Normalization, Gradient Stability, Heterogeneous Model Scheduling  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/dr_mas_stable_reinforcement_learning_for_multi-agent_llm_systems/](https://en.papernotes.org/NeurIPS2026/llm_agent/dr_mas_stable_reinforcement_learning_for_multi-agent_llm_systems/)  
 
 ## TL;DR
 To address gradient-norm explosion and training instability in multi-agent LLM systems optimized via global GRPO baselines, Dr. MAS introduces an agent-wise advantage normalization strategy alongside a unified, lifecycle-aware GPU resource framework, yielding substantial gains in math reasoning and multi-turn search.

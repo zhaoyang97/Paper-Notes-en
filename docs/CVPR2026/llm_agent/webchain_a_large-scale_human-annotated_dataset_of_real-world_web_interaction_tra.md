@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dec70cc61a3b06b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_agent/webchain_a_large-scale_human-annotated_dataset_of_real-world_web_interaction_tra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_agent/webchain_a_large-scale_human-annotated_dataset_of_real-world_web_interaction_tra/) for clean math rendering, diagrams, and cross-venue search.
+
 # WebChain: A Large-Scale Human-Annotated Dataset of Real-World Web Interaction Traces
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fan_WebChain_A_Large-Scale_Human-Annotated_Dataset_of_Real-World_Web_Interaction_Traces_CVPR_2026_paper.html)  
 **Code**: To be confirmed (authors claim full open-sourcing of data, collection tools, and benchmarks)  
 **Area**: Web Agent / GUI Agent / Dataset  
-**Keywords**: web agent, human-annotated traces, triple alignment, visual grounding, long-range planning
+**Keywords**: web agent, human-annotated traces, triple alignment, visual grounding, long-range planning  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_agent/webchain_a_large-scale_human-annotated_dataset_of_real-world_web_interaction_tra/](https://en.papernotes.org/CVPR2026/llm_agent/webchain_a_large-scale_human-annotated_dataset_of_real-world_web_interaction_tra/)  
 
 ## TL;DR
 WebChain is collected from real human operations on live websites, constructing the largest human-annotated web interaction trace dataset to date (31,725 traces, 318k steps, 428 domains). Its core feature is the "triple alignment" of visual screenshots, structural Accessibility Trees (AX Trees), and action coordinates. Based on this, a Dual Mid-Training recipe is proposed to decouple spatial grounding and long-range planning, achieving SOTA results on the self-built WebChainBench and multiple public GUI benchmarks.

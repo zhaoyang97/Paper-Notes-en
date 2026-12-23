@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: d32471d889bb52c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/bidirectional_query-driven_generation_of_parametric_cad_sketch/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/bidirectional_query-driven_generation_of_parametric_cad_sketch/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bidirectional Query-Driven Generation of Parametric CAD Sketch
 
 **Conference**: CVPR 2026  
@@ -21,6 +24,7 @@ content_hash: d32471d889bb52c9
 **Code**: None (Private)  
 **Area**: Parametric CAD Sketch Generation  
 **Keywords**: Parametric CAD, sketch completion, bidirectional query, confidence guidance, hybrid positional encoding  
+**Web**: [https://en.papernotes.org/CVPR2026/others/bidirectional_query-driven_generation_of_parametric_cad_sketch/](https://en.papernotes.org/CVPR2026/others/bidirectional_query-driven_generation_of_parametric_cad_sketch/)  
 
 ## TL;DR
 CADSketcher reformulates parametric CAD sketch completion from a unidirectional "prefix → continuation" task into a "middle fragment → bidirectional outward expansion" query-driven generation. By integrating bidirectional query learning, confidence gating, and a validity compiler, it improves sketch-level accuracy on SketchGraphs from ~33% to 45.6% and reduces the invalid rate to zero.

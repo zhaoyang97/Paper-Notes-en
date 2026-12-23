@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dc36f689ee078849
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/vision_on_request_enhanced_vllm_efficiency_with_sparse_dynamically_selected_visi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/vision_on_request_enhanced_vllm_efficiency_with_sparse_dynamically_selected_visi/) for clean math rendering, diagrams, and cross-venue search.
+
 # VISion On Request: Enhanced VLLM Efficiency with Sparse, Dynamically Selected, Vision-Language Interactions
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.23495](https://arxiv.org/abs/2603.23495)  
 **Code**: None (Based on LLaVA-OV)  
 **Area**: Multimodal VLM  
-**Keywords**: Large Vision-Language Model Efficiency, Visual Token Sparsification, Dynamic Computation Allocation, Cross-Attention, Self-Attention Selection
+**Keywords**: Large Vision-Language Model Efficiency, Visual Token Sparsification, Dynamic Computation Allocation, Cross-Attention, Self-Attention Selection  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/vision_on_request_enhanced_vllm_efficiency_with_sparse_dynamically_selected_visi/](https://en.papernotes.org/CVPR2026/multimodal_vlm/vision_on_request_enhanced_vllm_efficiency_with_sparse_dynamically_selected_visi/)  
 
 ## TL;DR
 VISOR proposes a new efficiency paradigm distinct from vision token compression—by sparsifying vision-language interaction layers within the LLM (utilizing minimal cross-attention and dynamically selected self-attention layers). It achieves 8.6-18$\times$ FLOPs savings while preserving full high-resolution vision tokens, significantly outperforming token compression methods particularly on difficult tasks requiring fine-grained understanding.

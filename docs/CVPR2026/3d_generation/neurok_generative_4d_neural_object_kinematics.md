@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ef1c3994a1fdb21f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/neurok_generative_4d_neural_object_kinematics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/neurok_generative_4d_neural_object_kinematics/) for clean math rendering, diagrams, and cross-venue search.
+
 # NeuROK: Generative 4D Neural Object Kinematics
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.30347](https://arxiv.org/abs/2605.30347)  
 **Code**: https://chen-geng.com/neurok (Project Homepage)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 4D Kinematic Generation, Kinematic State Parameterization, Lagrangian Mechanics, Conditional VAE, Mesh Deformation
+**Keywords**: 4D Kinematic Generation, Kinematic State Parameterization, Lagrangian Mechanics, Conditional VAE, Mesh Deformation  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/neurok_generative_4d_neural_object_kinematics/](https://en.papernotes.org/CVPR2026/3d_generation/neurok_generative_4d_neural_object_kinematics/)  
 
 ## TL;DR
 NeuROK reformulates the task of generating physically plausible 4D deformations for static 3D objects—traditionally dependent on category-specific physical models—into "learning a low-dimensional latent kinematic state space + solving an ODE using Lagrangian mechanics within this space." This allows for unified 4D dynamic generation across various objects (e.g., elastomers, cloth, continua, articulated objects) without physical annotations or category priors, achieving an 81% preference rate in user studies.

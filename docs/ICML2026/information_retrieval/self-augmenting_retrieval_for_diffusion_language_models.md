@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: bc2a435994cccaa0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/information_retrieval/self-augmenting_retrieval_for_diffusion_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/information_retrieval/self-augmenting_retrieval_for_diffusion_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Augmenting Retrieval for Diffusion Language Models
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: bc2a435994cccaa0
 **Code**: https://github.com/pauljngr/SARDI  
 **Area**: Information Retrieval / RAG / Diffusion Language Models  
 **Keywords**: Diffusion Language Models, Dynamic Retrieval, Multi-hop QA, Parallel Decoding, Training-free  
+**Web**: [https://en.papernotes.org/ICML2026/information_retrieval/self-augmenting_retrieval_for_diffusion_language_models/](https://en.papernotes.org/ICML2026/information_retrieval/self-augmenting_retrieval_for_diffusion_language_models/)  
 
 ## TL;DR
 By leveraging "tentative predictions" provided simultaneously for all positions during the denoising process of Diffusion Language Models as look-ahead signals, the authors propose SARDI: a training-free and retriever-agnostic dynamic RAG framework. SARDI re-retrieves evidence using uncommitted tokens at each denoising step, outperforming both diffusion and autoregressive training-free retrieval baselines on 5 multi-hop QA benchmarks while achieving up to 8x higher throughput.

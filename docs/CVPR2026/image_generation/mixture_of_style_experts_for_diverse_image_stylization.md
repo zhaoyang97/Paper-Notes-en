@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bced070220a3aa28
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/mixture_of_style_experts_for_diverse_image_stylization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/mixture_of_style_experts_for_diverse_image_stylization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mixture of Style Experts for Diverse Image Stylization
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_Mixture_of_Style_Experts_for_Diverse_Image_Stylization_CVPR_2026_paper.html)  
 **Code**: https://hh-lg.github.io/StyleExpert-Page/ (Project Page)  
 **Area**: Image Generation / Style Transfer  
-**Keywords**: Style Transfer, Mixture of Experts (MoE), Style Encoder, Diffusion Transformer, LoRA
+**Keywords**: Style Transfer, Mixture of Experts (MoE), Style Encoder, Diffusion Transformer, LoRA  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/mixture_of_style_experts_for_diverse_image_stylization/](https://en.papernotes.org/CVPR2026/image_generation/mixture_of_style_experts_for_diverse_image_stylization/)  
 
 ## TL;DR
 StyleExpert reformulates the Diffusion Transformer using a "contrastive-learning pre-trained style encoder + similarity-aware routed MoE-LoRA adapters." This prevents style transfer from degenerating into simple color copy-pasting, enabling genuine transfer of semantic-level styles such as textures, brushstrokes, and materials. Additionally, the authors construct a dataset of 500k content-style-stylized triplets with a more balanced semantic-to-color ratio, which significantly outperforms existing methods on metrics such as the Qwen semantic score.

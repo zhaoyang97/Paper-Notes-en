@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dc3643cd763982f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/self_supervised/explanation-preserving_augmentation_for_semi-supervised_graph_representation_lea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/self_supervised/explanation-preserving_augmentation_for_semi-supervised_graph_representation_lea/) for clean math rendering, diagrams, and cross-venue search.
+
 # Explanation-Preserving Augmentation for Semi-Supervised Graph Representation Learning
 
 **Conference**: AAAI 2026
 **arXiv**: [2410.12657](https://arxiv.org/abs/2410.12657)  
 **Code**: [https://github.com/realMoana/EPA-GRL](https://github.com/realMoana/EPA-GRL)  
 **Area**: Self-Supervised Learning
-**Keywords**: Graph Contrastive Learning, Semantics-Preserving Augmentation, Explainable AI, Semi-Supervised Learning, GNN Explainer
+**Keywords**: Graph Contrastive Learning, Semantics-Preserving Augmentation, Explainable AI, Semi-Supervised Learning, GNN Explainer  
+**Web**: [https://en.papernotes.org/AAAI2026/self_supervised/explanation-preserving_augmentation_for_semi-supervised_graph_representation_lea/](https://en.papernotes.org/AAAI2026/self_supervised/explanation-preserving_augmentation_for_semi-supervised_graph_representation_lea/)  
 
 ## TL;DR
 This paper proposes EPA-GRL (Explanation-Preserving Augmentation for Graph Representation Learning), which employs a GNN explainer trained with a small number of labels to identify semantic subgraphs (explanation subgraphs). During augmentation, only the non-semantic portions (marginal subgraphs) are perturbed, achieving semantics-preserving graph augmentation. EPA-GRL significantly outperforms semantics-agnostic random augmentation methods across 6 benchmarks.

@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 546357df2400543d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/learning_theory/formalizing_learning_from_language_feedback_with_provable_guarantees/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/learning_theory/formalizing_learning_from_language_feedback_with_provable_guarantees/) for clean math rendering, diagrams, and cross-venue search.
+
 # Formalizing Learning from Language Feedback with Provable Guarantees
 
 **Conference**: ICML 2026  
 **arXiv**: [2506.10341](https://arxiv.org/abs/2506.10341)  
 **Code**: TBD  
 **Area**: Learning Theory / No-regret Learning / LLM Agents  
-**Keywords**: Learning from Language Feedback, No-regret Algorithms, Transfer Eluder Dimension, Hypothesis Verifiers, Test-time Exploration
+**Keywords**: Learning from Language Feedback, No-regret Algorithms, Transfer Eluder Dimension, Hypothesis Verifiers, Test-time Exploration  
+**Web**: [https://en.papernotes.org/ICML2026/learning_theory/formalizing_learning_from_language_feedback_with_provable_guarantees/](https://en.papernotes.org/ICML2026/learning_theory/formalizing_learning_from_language_feedback_with_provable_guarantees/)  
 
 ## TL;DR
 This paper establishes the first formal framework for "Learning from Language Feedback" (LLF), a common but theoretically underspecified decision-making paradigm for LLM agents. Under a setting where rewards are latent, the authors provide sufficient assumptions for learnability, introduce "transfer eluder dimension" to characterize task difficulty, prove that rich language feedback can be exponentially faster than reward learning, and propose HELiX, a no-regret algorithm with provable guarantees (consistently outperforming CoT prompt baselines on Battleship and Minesweeper).

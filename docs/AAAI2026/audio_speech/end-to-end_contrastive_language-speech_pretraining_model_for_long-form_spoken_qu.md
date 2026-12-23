@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 59ad60d8f5debdba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/audio_speech/end-to-end_contrastive_language-speech_pretraining_model_for_long-form_spoken_qu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/audio_speech/end-to-end_contrastive_language-speech_pretraining_model_for_long-form_spoken_qu/) for clean math rendering, diagrams, and cross-venue search.
+
 # End-to-end Contrastive Language-Speech Pretraining Model For Long-form Spoken Question Answering
 
 **Conference**: AAAI2026  
 **arXiv**: [2511.09282](https://arxiv.org/abs/2511.09282)  
 **Code**: [193746/CLSR](https://github.com/193746/CLSR)  
 **Area**: Audio & Speech  
-**Keywords**: Spoken Question Answering, Contrastive Learning, Retrieval-Augmented Generation, Speech-Text Alignment, CIF
+**Keywords**: Spoken Question Answering, Contrastive Learning, Retrieval-Augmented Generation, Speech-Text Alignment, CIF  
+**Web**: [https://en.papernotes.org/AAAI2026/audio_speech/end-to-end_contrastive_language-speech_pretraining_model_for_long-form_spoken_qu/](https://en.papernotes.org/AAAI2026/audio_speech/end-to-end_contrastive_language-speech_pretraining_model_for_long-form_spoken_qu/)  
 
 ## TL;DR
 This paper proposes CLSR, an end-to-end contrastive language-speech retriever. By first converting acoustic representations into text-like representations and then aligning them with text, it efficiently extracts question-relevant segments from long-form audio, providing RAG support for downstream LALM-based long spoken question answering.

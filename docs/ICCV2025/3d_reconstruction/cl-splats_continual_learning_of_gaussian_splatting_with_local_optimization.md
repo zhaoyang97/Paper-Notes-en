@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1b7a19805ee6fffe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/cl-splats_continual_learning_of_gaussian_splatting_with_local_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/cl-splats_continual_learning_of_gaussian_splatting_with_local_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # CL-Splats: Continual Learning of Gaussian Splatting with Local Optimization
 
 **Conference**: ICCV 2025  
 **arXiv**: [2506.21117](https://arxiv.org/abs/2506.21117)  
 **Code**: [https://cl-splats.github.io/](https://cl-splats.github.io/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Gaussian Splatting, continual learning, local optimization, scene update, change detection
+**Keywords**: Gaussian Splatting, continual learning, local optimization, scene update, change detection  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/cl-splats_continual_learning_of_gaussian_splatting_with_local_optimization/](https://en.papernotes.org/ICCV2025/3d_reconstruction/cl-splats_continual_learning_of_gaussian_splatting_with_local_optimization/)  
 
 ## TL;DR
 

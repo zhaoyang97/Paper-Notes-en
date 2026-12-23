@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e86ea25abc0099e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/3d_gaussian_splatting_with_self-constrained_priors_for_high_fidelity_surface_rec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/3d_gaussian_splatting_with_self-constrained_priors_for_high_fidelity_surface_rec/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3D Gaussian Splatting with Self-Constrained Priors for High Fidelity Surface Reconstruction
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.19682](https://arxiv.org/abs/2603.19682)  
 **Code**: [https://github.com/takeshie/GSPrior](https://github.com/takeshie/GSPrior)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Surface Reconstruction, TSDF, Self-Constrained Prior, Geometric Constraints
+**Keywords**: 3D Gaussian Splatting, Surface Reconstruction, TSDF, Self-Constrained Prior, Geometric Constraints  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/3d_gaussian_splatting_with_self-constrained_priors_for_high_fidelity_surface_rec/](https://en.papernotes.org/CVPR2026/3d_reconstruction/3d_gaussian_splatting_with_self-constrained_priors_for_high_fidelity_surface_rec/)  
 
 ## TL;DR
 This paper proposes the Self-Constrained Prior (SCP), which constructs a TSDF distance field by fusing depth maps rendered from the current 3D Gaussians. This field serves as a prior to impose geometry-aware constraints (outlier removal, opacity constraints, and movement toward the surface) on Gaussians, achieving SOTA high-fidelity surface reconstruction on NeRF-Synthetic and DTU datasets.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4a1f1af15e13c366
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/st4r-splat_spatio-temporal_referring_segmentation_in_4d_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/st4r-splat_spatio-temporal_referring_segmentation_in_4d_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # ST4R-Splat: Spatio-Temporal Referring Segmentation in 4D Gaussian Splatting
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Meng_ST4R-Splat_Spatio-Temporal_Referring_Segmentation_in_4D_Gaussian_Splatting_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 4D Gaussian Splatting, Referring Segmentation, Spatio-Temporal Localization, Language Fields, MLLM Supervision
+**Keywords**: 4D Gaussian Splatting, Referring Segmentation, Spatio-Temporal Localization, Language Fields, MLLM Supervision  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/st4r-splat_spatio-temporal_referring_segmentation_in_4d_gaussian_splatting/](https://en.papernotes.org/CVPR2026/3d_understanding/st4r-splat_spatio-temporal_referring_segmentation_in_4d_gaussian_splatting/)  
 
 ## TL;DR
 This paper introduces the new task of "Spatio-Temporal Referring Segmentation in 4D Gaussian Splatting (STRS-4DGS)" and designs the ST4R-Splat framework: it utilizes **time-invariant instance referring embeddings** to solve "where" and **instance-level temporal state mapping in feature space** to solve "when." Combined with an MLLM-based pipeline for automatic spatio-temporal supervision generation, it significantly outperforms adapted SOTA baselines (time-agnostic mIoU 77.67% vs. 43.40%) on a self-constructed benchmark.

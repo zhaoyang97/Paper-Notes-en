@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2160ad2823cbdfdd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/rank_chunk_and_expand_lineage-oriented_reasoning_for_taxonomy_expansion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/rank_chunk_and_expand_lineage-oriented_reasoning_for_taxonomy_expansion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rank, Chunk, and Expand: Lineage-Oriented Reasoning for Taxonomy Expansion
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.13282](https://arxiv.org/abs/2505.13282)  
 **Code**: [Yes](https://github.com/sahilmishra0012/LOREx)  
 **Area**: Others  
-**Keywords**: Taxonomy Expansion, LLM Structural Reasoning, Discriminative Ranking, Generative Reasoning, Taxonomic Paths
+**Keywords**: Taxonomy Expansion, LLM Structural Reasoning, Discriminative Ranking, Generative Reasoning, Taxonomic Paths  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/rank_chunk_and_expand_lineage-oriented_reasoning_for_taxonomy_expansion/](https://en.papernotes.org/ACL2025/llm_nlp/rank_chunk_and_expand_lineage-oriented_reasoning_for_taxonomy_expansion/)  
 
 ## TL;DR
 

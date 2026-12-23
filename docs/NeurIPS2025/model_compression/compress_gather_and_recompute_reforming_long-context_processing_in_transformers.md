@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9376b337b692ed20
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/compress_gather_and_recompute_reforming_long-context_processing_in_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/compress_gather_and_recompute_reforming_long-context_processing_in_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Compress, Gather, and Recompute: REFORMing Long-Context Processing in Transformers
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.01215](https://arxiv.org/abs/2506.01215)  
 **Code**: To be confirmed  
 **Area**: Model Compression
-**Keywords**: KV cache compression, long-context inference, token retrieval, early exit, on-demand recomputation
+**Keywords**: KV cache compression, long-context inference, token retrieval, early exit, on-demand recomputation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/compress_gather_and_recompute_reforming_long-context_processing_in_transformers/](https://en.papernotes.org/NeurIPS2025/model_compression/compress_gather_and_recompute_reforming_long-context_processing_in_transformers/)  
 
 ## TL;DR
 

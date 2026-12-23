@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 915d59235bd8d4be
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_alignment/improving_model_alignment_through_collective_intelligence_of_open-source_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_alignment/improving_model_alignment_through_collective_intelligence_of_open-source_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Model Alignment through Collective Intelligence of Open-Source LLMs
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.03059](https://arxiv.org/abs/2505.03059)  
 **Code**: Coming soon  
 **Area**: LLM Alignment  
-**Keywords**: model alignment, mixture of agents, synthetic data, preference optimization, self-improvement
+**Keywords**: model alignment, mixture of agents, synthetic data, preference optimization, self-improvement  
+**Web**: [https://en.papernotes.org/ICML2025/llm_alignment/improving_model_alignment_through_collective_intelligence_of_open-source_llms/](https://en.papernotes.org/ICML2025/llm_alignment/improving_model_alignment_through_collective_intelligence_of_open-source_llms/)  
 
 ## TL;DR
 This paper proposes Mixture of Agents Alignment (MoAA), which leverages the collective intelligence of multiple open-source LLMs to generate high-quality alignment data (SFT data and preference data). This significantly improves the performance of the target model on Arena-Hard and AlpacaEval2, demonstrating self-improvement capabilities without external strong supervision.

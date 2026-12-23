@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: de9a9e032f364c56
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/3d_gaussian_splatting_from_unposed_spike_stream/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/3d_gaussian_splatting_from_unposed_spike_stream/) for clean math rendering, diagrams, and cross-venue search.
+
 # Nope-SGS: 3D Gaussian Reconstruction from Unposed Spike Streams
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: de9a9e032f364c56
 **Code**: TBD  
 **Area**: Geometric Matching & Localization  
 **Keywords**: 3D Gaussian Splatting, Spike Camera, Pose-free Reconstruction, High-speed Scenes, Neural Rendering  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/3d_gaussian_splatting_from_unposed_spike_stream/](https://en.papernotes.org/CVPR2026/localization_slam/3d_gaussian_splatting_from_unposed_spike_stream/)  
 
 ## TL;DR
 This paper introduces Nope-SGS, the first framework for reconstructing high-speed 3D scenes directly from raw spike camera streams without camera pose priors. By remodeling spike imaging as a binomial distribution, it recovers a stable Normalized Binomial Distribution Spike (NBDS) supervision signal from unstable single-frame spikes. Combined with key-frame selection and progressive optimization, it simultaneously solves for camera trajectories and 3D Gaussians. Compared to SOTA, it achieves up to a 7.4dB improvement in PSNR, a 40% reduction in ATE, and is the fastest among spike-based methods.

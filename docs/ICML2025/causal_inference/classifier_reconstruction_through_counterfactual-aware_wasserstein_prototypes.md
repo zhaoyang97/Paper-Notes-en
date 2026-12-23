@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5f52dd3e93e6b440
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/causal_inference/classifier_reconstruction_through_counterfactual-aware_wasserstein_prototypes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/causal_inference/classifier_reconstruction_through_counterfactual-aware_wasserstein_prototypes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Classifier Reconstruction Through Counterfactual-Aware Wasserstein Prototypes
 
 **Conference**: ICML 2025  
 **arXiv**: [2512.10878](https://arxiv.org/abs/2512.10878)  
 **Code**: None  
 **Area**: Causal Inference  
-**Keywords**: Counterfactual Explanation, Wasserstein Barycenter, Model Reconstruction, Prototypical Classification, Decision Boundary
+**Keywords**: Counterfactual Explanation, Wasserstein Barycenter, Model Reconstruction, Prototypical Classification, Decision Boundary  
+**Web**: [https://en.papernotes.org/ICML2025/causal_inference/classifier_reconstruction_through_counterfactual-aware_wasserstein_prototypes/](https://en.papernotes.org/ICML2025/causal_inference/classifier_reconstruction_through_counterfactual-aware_wasserstein_prototypes/)  
 
 ## TL;DR
 

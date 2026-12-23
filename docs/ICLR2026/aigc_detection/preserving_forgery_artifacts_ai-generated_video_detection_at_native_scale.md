@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eed76299a25fd250
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/aigc_detection/preserving_forgery_artifacts_ai-generated_video_detection_at_native_scale/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/aigc_detection/preserving_forgery_artifacts_ai-generated_video_detection_at_native_scale/) for clean math rendering, diagrams, and cross-venue search.
+
 # Preserving Forgery Artifacts: AI-Generated Video Detection at Native Scale
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=XD43lfRCg6](https://openreview.net/forum?id=XD43lfRCg6)  
 **Code**: https://github.com/mgiant/Qwen2.5ViT-AIGVDetection  
 **Area**: AI-Generated Content Detection / Video Understanding  
-**Keywords**: AI-Generated Video Detection, Native Resolution, Forgery Artifacts, Qwen2.5-ViT, Dataset Construction
+**Keywords**: AI-Generated Video Detection, Native Resolution, Forgery Artifacts, Qwen2.5-ViT, Dataset Construction  
+**Web**: [https://en.papernotes.org/ICLR2026/aigc_detection/preserving_forgery_artifacts_ai-generated_video_detection_at_native_scale/](https://en.papernotes.org/ICLR2026/aigc_detection/preserving_forgery_artifacts_ai-generated_video_detection_at_native_scale/)  
 
 ## TL;DR
 Addressing the issue where existing AI-generated video detectors destroy critical forgery artifacts by scaling or cropping input frames to a fixed low resolution (e.g., 224×224), this paper proposes a "native-scale" detection framework. Based on Qwen2.5-VL, the visual Transformer directly processes videos at arbitrary original resolutions and durations. The work also constructs a 140k training set covering 15 generators and a high-fidelity benchmark, Magic Videos, achieving new SOTA results across multiple benchmarks.

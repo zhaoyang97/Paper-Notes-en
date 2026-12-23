@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d0c0ad29214abce5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/monitoring_decomposition_attacks_with_lightweight_sequential_monitors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/monitoring_decomposition_attacks_with_lightweight_sequential_monitors/) for clean math rendering, diagrams, and cross-venue search.
+
 # Monitoring Decomposition Attacks with Lightweight Sequential Monitors
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: d0c0ad29214abce5
 **Code**: [github.com/YuehHanChen/Monitoring-Decomposition-Attack](https://github.com/YuehHanChen/Monitoring-Decomposition-Attack)  
 **Area**: LLM Safety / Agent Defense  
 **Keywords**: Decomposition Attack, Sequential Monitoring, LLM Agent Safety, Jailbreak Defense, Lightweight Guardrails  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/monitoring_decomposition_attacks_with_lightweight_sequential_monitors/](https://en.papernotes.org/ICLR2026/llm_safety/monitoring_decomposition_attacks_with_lightweight_sequential_monitors/)  
 
 ## TL;DR
 Addressing decomposition attacks that split harmful goals into sequences of seemingly benign sub-tasks, this work constructs the largest dataset DecomposedHarm (4,634 task pairs) and proposes a **cumulative sequential monitoring framework**. Optimized lightweight models (e.g., GPT-4o-mini) achieve a 93% defense success rate, surpassing Llama-Guard-4 and o3-mini while reducing costs by 90% and latency by 50%.

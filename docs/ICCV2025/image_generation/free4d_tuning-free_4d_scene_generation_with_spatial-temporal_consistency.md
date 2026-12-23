@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d5e84e25674bacde
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/free4d_tuning-free_4d_scene_generation_with_spatial-temporal_consistency/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/free4d_tuning-free_4d_scene_generation_with_spatial-temporal_consistency/) for clean math rendering, diagrams, and cross-venue search.
+
 # Free4D: Tuning-free 4D Scene Generation with Spatial-Temporal Consistency
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.20785](https://arxiv.org/abs/2503.20785)  
 **Code**: [GitHub](https://free4d.github.io/)  
 **Area**: 4D Scene Generation / Diffusion Models
-**Keywords**: 4D generation, tuning-free, spatial-temporal consistency, 4D Gaussian splatting, multi-view video generation
+**Keywords**: 4D generation, tuning-free, spatial-temporal consistency, 4D Gaussian splatting, multi-view video generation  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/free4d_tuning-free_4d_scene_generation_with_spatial-temporal_consistency/](https://en.papernotes.org/ICCV2025/image_generation/free4d_tuning-free_4d_scene_generation_with_spatial-temporal_consistency/)  
 
 ## TL;DR
 

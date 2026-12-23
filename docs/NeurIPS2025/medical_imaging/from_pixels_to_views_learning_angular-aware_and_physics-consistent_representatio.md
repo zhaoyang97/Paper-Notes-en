@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: cb6459001496250f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/from_pixels_to_views_learning_angular-aware_and_physics-consistent_representatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/from_pixels_to_views_learning_angular-aware_and_physics-consistent_representatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Pixels to Views: Learning Angular-Aware and Physics-Consistent Representations for Light Field Microscopy
 
 **Conference**: NeurIPS 2025
@@ -23,7 +26,8 @@ content_hash: cb6459001496250f
 **Code**: [https://github.com/hefengcs/XLFM-Former](https://github.com/hefengcs/XLFM-Former)  
 **Authors**: Feng He, Guodong Tan, Qiankun Li, Jun Yu, Quan Wen (University of Science and Technology of China)
 **Area**: Medical Imaging  
-**Keywords**: Light Field Microscopy, XLFM, Masked View Modeling, ORC Loss, PSF, Self-supervised Pretraining
+**Keywords**: Light Field Microscopy, XLFM, Masked View Modeling, ORC Loss, PSF, Self-supervised Pretraining  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/from_pixels_to_views_learning_angular-aware_and_physics-consistent_representatio/](https://en.papernotes.org/NeurIPS2025/medical_imaging/from_pixels_to_views_learning_angular-aware_and_physics-consistent_representatio/)  
 
 ## TL;DR
 

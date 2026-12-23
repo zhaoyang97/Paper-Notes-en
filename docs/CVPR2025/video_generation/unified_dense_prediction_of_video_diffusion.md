@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f337255a1b856ef4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/unified_dense_prediction_of_video_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/unified_dense_prediction_of_video_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unified Dense Prediction of Video Diffusion
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.09344](https://arxiv.org/abs/2503.09344)  
 **Code**: None  
 **Area**: Video Generation  
-**Keywords**: Video Generation, Dense Prediction, Entity Segmentation, Depth Estimation, Unified Representation
+**Keywords**: Video Generation, Dense Prediction, Entity Segmentation, Depth Estimation, Unified Representation  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/unified_dense_prediction_of_video_diffusion/](https://en.papernotes.org/CVPR2025/video_generation/unified_dense_prediction_of_video_diffusion/)  
 
 ## TL;DR
 

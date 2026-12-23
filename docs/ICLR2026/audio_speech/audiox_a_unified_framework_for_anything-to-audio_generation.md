@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a1a5e77895ca8fd3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/audiox_a_unified_framework_for_anything-to-audio_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/audiox_a_unified_framework_for_anything-to-audio_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # AudioX: A Unified Framework for Anything-to-Audio Generation
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=qjJWxK3yWo](https://openreview.net/forum?id=qjJWxK3yWo)  
 **Code**: https://zeyuet.github.io/AudioX/  
 **Area**: Audio Generation / Multimodal Diffusion  
-**Keywords**: Anything-to-Audio Generation, Multimodal Fusion, Diffusion Transformer, Instruction Following, Data Construction
+**Keywords**: Anything-to-Audio Generation, Multimodal Fusion, Diffusion Transformer, Instruction Following, Data Construction  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/audiox_a_unified_framework_for_anything-to-audio_generation/](https://en.papernotes.org/ICLR2026/audio_speech/audiox_a_unified_framework_for_anything-to-audio_generation/)  
 
 ## TL;DR
 AudioX utilizes a unified framework based on a Diffusion Transformer (DiT), integrated with a lightweight "Multimodal Adaptive Fusion (MAF)" module and a self-constructed 7-million-sample multimodal dataset, IF-caps. This allows a single set of model weights to generate high-fidelity sound effects and music from arbitrary combinations of text, video, and audio, significantly outperforming specialized models in fine-grained instruction following.

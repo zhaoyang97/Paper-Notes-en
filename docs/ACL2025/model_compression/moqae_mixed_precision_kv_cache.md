@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: da7801304d2d1b28
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/moqae_mixed_precision_kv_cache/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/moqae_mixed_precision_kv_cache/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoQAE: Mixed-Precision Quantization for Long-Context LLM Inference via Mixture of Quantization-Aware Experts
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.07533](https://arxiv.org/abs/2506.07533)  
 **Code**: None  
 **Area**: Model Compression / LLM Efficiency  
-**Keywords**: KV cache quantization, mixed-precision, MoE, long-context inference, routing
+**Keywords**: KV cache quantization, mixed-precision, MoE, long-context inference, routing  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/moqae_mixed_precision_kv_cache/](https://en.papernotes.org/ACL2025/model_compression/moqae_mixed_precision_kv_cache/)  
 
 ## TL;DR
 MoQAE creatively treats different quantization bit-width configurations as "experts" in MoE, employing a lightweight router to learn the optimal quantization strategy for each chunk. Combined with routing freezing and routing sharing mechanisms, it significantly reduces the KV cache memory of long-context inference with almost zero accuracy loss.

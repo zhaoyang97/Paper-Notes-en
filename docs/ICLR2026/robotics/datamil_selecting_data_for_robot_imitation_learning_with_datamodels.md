@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6c3c9589ec00cb02
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/datamil_selecting_data_for_robot_imitation_learning_with_datamodels/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/datamil_selecting_data_for_robot_imitation_learning_with_datamodels/) for clean math rendering, diagrams, and cross-venue search.
+
 # DataMIL: Selecting Data for Robot Imitation Learning with Datamodels
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=AcTsKglDdh](https://openreview.net/forum?id=AcTsKglDdh)  
 **Code**: To be confirmed  
 **Area**: Robotics / Embodied AI  
-**Keywords**: Imitation Learning, Data Selection, Datamodels, Data Attribution, Co-training
+**Keywords**: Imitation Learning, Data Selection, Datamodels, Data Attribution, Co-training  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/datamil_selecting_data_for_robot_imitation_learning_with_datamodels/](https://en.papernotes.org/ICLR2026/robotics/datamil_selecting_data_for_robot_imitation_learning_with_datamodels/)  
 
 ## TL;DR
 DataMIL transfers the datamodels (data attribution) framework from NLP/CV to robot imitation learning. It uses the policy itself to end-to-end assign an "influence score for task success" to each piece of prior data, then selects high-scoring data for co-training with target data. By replacing expensive real-robot evaluations with a rollout-free proxy loss, it outperforms similarity-retrieval baselines by approximately 10% across 60+ simulated and real manipulation tasks. It successfully selects useful cross-embodiment data from large-scale heterogeneous datasets like OXE.

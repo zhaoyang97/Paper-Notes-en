@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a1f7bad43dceecc9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/meta-router_bridging_gold-standard_and_preference-based_evaluations_in_llm_routi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/meta-router_bridging_gold-standard_and_preference-based_evaluations_in_llm_routi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Meta-Router: Bridging Gold-standard and Preference-based Evaluations in LLM Routing
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: a1f7bad43dceecc9
 **Code**: [https://github.com/yichistat/Meta-router](https://github.com/yichistat/Meta-router)  
 **Area**: Causal Inference / LLM Routing / Semiparametric Estimation  
 **Keywords**: LLM Routing, Causal Inference, CATE, Meta-Learner, Bias Correction, Data Integration  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/meta-router_bridging_gold-standard_and_preference-based_evaluations_in_llm_routi/](https://en.papernotes.org/ICLR2026/causal_inference/meta-router_bridging_gold-standard_and_preference-based_evaluations_in_llm_routi/)  
 
 ## TL;DR
 This paper reinterprets the differences between "gold-standard vs. preference-based" data sources as treatment assignment in causal inference. Consequently, the bias in preference data is proven to be exactly the Conditional Average Treatment Effect (CATE). By estimating and correcting this bias using R-/DR-learner meta-learners, a highly accurate and sample-efficient LLM router is trained.

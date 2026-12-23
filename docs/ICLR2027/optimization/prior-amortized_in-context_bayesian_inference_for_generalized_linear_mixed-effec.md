@@ -13,6 +13,9 @@ date: 2026-12-19
 content_hash: 9c51d279f165ebb0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/prior-amortized_in-context_bayesian_inference_for_generalized_linear_mixed-effec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/prior-amortized_in-context_bayesian_inference_for_generalized_linear_mixed-effec/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prior-Amortized In-Context Bayesian Inference for Generalized Linear Mixed-Effects Models
 
 **Conference**: ICLR 2027  
@@ -20,7 +23,8 @@ content_hash: 9c51d279f165ebb0
 **OpenReview**: [https://openreview.net/forum?id=4pw2hIrq0U](https://openreview.net/forum?id=4pw2hIrq0U)  
 **Code**: [https://github.com/adkipnis/metabeta](https://github.com/adkipnis/metabeta)  
 **Area**: Optimization & Theory  
-**Keywords**: Amortized Bayesian Inference, Generalized Linear Mixed-Effects Models, Prior Conditioning, Neural Spline Flows, Independence Metropolis-Hastings
+**Keywords**: Amortized Bayesian Inference, Generalized Linear Mixed-Effects Models, Prior Conditioning, Neural Spline Flows, Independence Metropolis-Hastings  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/prior-amortized_in-context_bayesian_inference_for_generalized_linear_mixed-effec/](https://en.papernotes.org/ICLR2027/optimization/prior-amortized_in-context_bayesian_inference_for_generalized_linear_mixed-effec/)  
 
 ## TL;DR
 This paper introduces MetaBeta, a pretrained in-context Bayesian inference model for generalized linear mixed-effects models (GLMMs) that takes model structure and full prior specifications at test time and pairs hierarchical Set Transformers and conditional neural spline flows with collapsed Independence Metropolis-Hastings (IMH) refinement, matching NUTS posteriors in 0.09–0.12 s on GPU (up to 5,500x faster).

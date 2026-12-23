@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6c46bb17ba55792e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/an_improved_privacy_and_utility_analysis_of_differentially_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/an_improved_privacy_and_utility_analysis_of_differentially_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # An Improved Privacy and Utility Analysis of Differentially Private SGD with Bounded Domain and Smooth Losses
 
 **Conference**: AAAI 2026  
@@ -22,6 +25,7 @@ content_hash: 6c46bb17ba55792e
 **Code**: [https://github.com/HauLiang/DPSGD-DC](https://github.com/HauLiang/DPSGD-DC)  
 **Area**: Safety  
 **Keywords**: Differential Privacy, DPSGD, Rényi Differential Privacy, Bounded Domain, Privacy-Utility Trade-off  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/an_improved_privacy_and_utility_analysis_of_differentially_p/](https://en.papernotes.org/AAAI2026/llm_safety/an_improved_privacy_and_utility_analysis_of_differentially_p/)  
 
 ## TL;DR
 Under the assumption that the loss function is only $L$-smooth (convexity is not required), this paper derives tighter closed-form RDP privacy bounds for DPSGD and, for the first time, provides a complete convergence/utility analysis in bounded domain scenarios, revealing that a smaller parameter domain diameter can simultaneously improve both privacy and utility.

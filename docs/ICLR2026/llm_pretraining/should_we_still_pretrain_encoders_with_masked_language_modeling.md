@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b48ee168b876cbfd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/should_we_still_pretrain_encoders_with_masked_language_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/should_we_still_pretrain_encoders_with_masked_language_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Should We Still Pretrain Encoders with Masked Language Modeling?
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jpz7e3jhRq](https://openreview.net/forum?id=jpz7e3jhRq)  
 **Code**: https://hf.co/MLMvsCLM ｜ https://github.com/Nicolas-BZRD/EuroBERT/tree/MLM_vs_CLM  
 **Area**: LLM Pre-training / Text Representation  
-**Keywords**: Encoder Pre-training, Masked Language Modeling (MLM), Causal Language Modeling (CLM), Controlled Ablation, Two-stage Pre-training
+**Keywords**: Encoder Pre-training, Masked Language Modeling (MLM), Causal Language Modeling (CLM), Controlled Ablation, Two-stage Pre-training  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/should_we_still_pretrain_encoders_with_masked_language_modeling/](https://en.papernotes.org/ICLR2026/llm_pretraining/should_we_still_pretrain_encoders_with_masked_language_modeling/)  
 
 ## TL;DR
 The authors conducted a strictly controlled comparative experiment with 38 models (210M to 1B parameters) and over 15,000 fine-tuning runs to answer whether MLM is still necessary for pre-training encoders. The study concludes that while MLM remains generally stronger for text representation tasks, CLM is more data-efficient and offers more stable fine-tuning. Consequently, a **two-stage strategy of CLM followed by MLM** (especially performing MLM on off-the-shelf CLM decoders) yields the optimal encoder under a fixed compute budget.

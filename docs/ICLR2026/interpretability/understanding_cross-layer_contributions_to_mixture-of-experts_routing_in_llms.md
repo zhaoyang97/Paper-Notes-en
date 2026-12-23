@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7ae8070ff201bf7e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/understanding_cross-layer_contributions_to_mixture-of-experts_routing_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/understanding_cross-layer_contributions_to_mixture-of-experts_routing_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding Cross-Layer Contributions to Mixture-of-Experts Routing in LLMs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BqyPLOkxFY](https://openreview.net/forum?id=BqyPLOkxFY)  
 **Code**: https://github.com/wengangli/routing-contribution  
 **Area**: Mechanistic Interpretability / LLM / MoE  
-**Keywords**: Mixture-of-Experts, Routing Mechanism, Mechanistic Interpretability, Cross-layer Decomposition, Expert Entanglement
+**Keywords**: Mixture-of-Experts, Routing Mechanism, Mechanistic Interpretability, Cross-layer Decomposition, Expert Entanglement  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/understanding_cross-layer_contributions_to_mixture-of-experts_routing_in_llms/](https://en.papernotes.org/ICLR2026/interpretability/understanding_cross-layer_contributions_to_mixture-of-experts_routing_in_llms/)  
 
 ## TL;DR
 This paper proposes a lightweight **recursive decomposition** method to decompose the assignment scores given by MoE routers into contributions from "token embeddings + attention outputs of each layer + MoE outputs of each layer," and even down to individual attention heads or experts. By using score **variance** to measure influence, it reveals for the first time from a cross-layer perspective that MoE routing is not a local decision but is jointly shaped by entanglement effects among deep components.

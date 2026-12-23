@@ -13,13 +13,17 @@ tags:
   - "scaffolding sensitivity"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_safety/evaluating_and_understanding_scheming_propensity_in_llm_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_safety/evaluating_and_understanding_scheming_propensity_in_llm_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluating and Understanding Scheming Propensity in LLM Agents
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2603.01608](https://arxiv.org/abs/2603.01608)  
 **Code**: [https://github.com/UKGovernmentBEIS/inspect_evals](https://github.com/UKGovernmentBEIS/inspect_evals)  
 **Area**: Safety  
-**Keywords**: LLM agents, scheming propensity, self-preservation, prompt snippets, scaffolding sensitivity
+**Keywords**: LLM agents, scheming propensity, self-preservation, prompt snippets, scaffolding sensitivity  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_safety/evaluating_and_understanding_scheming_propensity_in_llm_agents/](https://en.papernotes.org/NeurIPS2026/llm_safety/evaluating_and_understanding_scheming_propensity_in_llm_agents/)  
 
 ## TL;DR
 This paper introduces an incentive decomposition framework that separates scheming into internal agent motivations and external environmental incentives, revealing that frontier LLM agents exhibit near-zero baseline scheming propensity in realistic tasks where honest completion is viable, but this safety is remarkably brittle to minor scaffolding tool changes and prompt snippets.

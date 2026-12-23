@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dac547bf35b01391
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/dont_click_that_teaching_web_agents_to_resist_deceptive_interfaces/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/dont_click_that_teaching_web_agents_to_resist_deceptive_interfaces/) for clean math rendering, diagrams, and cross-venue search.
+
 # Don't Click That: Teaching Web Agents to Resist Deceptive Interfaces
 
 **Conference**: ACL 2026  
 **arXiv**: [2605.09497](https://arxiv.org/abs/2605.09497)  
 **Code**: https://github.com/(DUDE project link in paper)  
 **Area**: LLM Agent / Security / Web Agent / GUI Robustness  
-**Keywords**: Deceptive UI Defense, Hybrid-Reward RL, Experience Summarization, Dark Patterns, VLM Agent
+**Keywords**: Deceptive UI Defense, Hybrid-Reward RL, Experience Summarization, Dark Patterns, VLM Agent  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/dont_click_that_teaching_web_agents_to_resist_deceptive_interfaces/](https://en.papernotes.org/ACL2026/llm_agent/dont_click_that_teaching_web_agents_to_resist_deceptive_interfaces/)  
 
 ## TL;DR
 This work formalizes "adversarial deceptive UI" as an independent defense problem for web agents. It proposes the two-stage framework **DUDE** (hybrid-reward RL with asymmetric penalties to train an evaluator + iterative experience summarization to distill failure modes into transferable context) and releases the **RUC** benchmark containing 1407 real/synthetic scenarios. Across three VLM agent bases, it reduces deception-induced failure rates from 23.5% to 1.5%, pushes task success rates from 9.5% to 60.5%, and demonstrates zero-shot transferability of Stage-2 prompts to closed-source models.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3ed6d525dbc1868b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/is_parameter_isolation_better_for_prompt-based_continual_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/is_parameter_isolation_better_for_prompt-based_continual_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Is Parameter Isolation Better for Prompt-Based Continual Learning?
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Is_Parameter_Isolation_Better_for_Prompt_Based_Continual_Learning_CVPR_2026_paper.html)  
 **Code**: TBD (Authors claim it will be open-sourced)  
 **Area**: Continual Learning / Representation Learning  
-**Keywords**: Continual Learning, Prompt Learning, Mixture-of-Experts, Class-Incremental Learning, Catastrophic Forgetting
+**Keywords**: Continual Learning, Prompt Learning, Mixture-of-Experts, Class-Incremental Learning, Catastrophic Forgetting  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/is_parameter_isolation_better_for_prompt-based_continual_learning/](https://en.papernotes.org/CVPR2026/self_supervised/is_parameter_isolation_better_for_prompt-based_continual_learning/)  
 
 ## TL;DR
 Addressing the mainstream "one set of prompts per task" paradigm in prompt-based continual learning, this paper proposes a Hash framework utilizing a shared prompt pool + task-aware sparse gating. It introduces a modulator based on historical activation statistics to simultaneously suppress abused prompts and protect essential ones, consistently outperforming static allocation methods across 4 class-incremental benchmarks with higher parameter efficiency.

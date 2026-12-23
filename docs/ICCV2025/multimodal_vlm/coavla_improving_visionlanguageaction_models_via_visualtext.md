@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0257dd27be48be94
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/coavla_improving_visionlanguageaction_models_via_visualtext/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/coavla_improving_visionlanguageaction_models_via_visualtext/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoA-VLA: Improving Vision-Language-Action Models via Visual-Textual Chain-of-Affordance
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.20451](https://arxiv.org/abs/2412.20451)  
 **Code**: [https://chain-of-affordance.github.io](https://chain-of-affordance.github.io)  
 **Area**: Multimodal VLM / Embodied Intelligence / Robotic Manipulation
-**Keywords**: VLA, chain-of-affordance, robotic manipulation, visual prompting, affordance reasoning
+**Keywords**: VLA, chain-of-affordance, robotic manipulation, visual prompting, affordance reasoning  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/coavla_improving_visionlanguageaction_models_via_visualtext/](https://en.papernotes.org/ICCV2025/multimodal_vlm/coavla_improving_visionlanguageaction_models_via_visualtext/)  
 
 ## TL;DR
 This paper proposes the Chain-of-Affordance (CoA-VLA) framework, which injects four categories of robot affordances (object, grasp, spatial, and movement) into the policy network of a VLA model in both textual and visual modalities. The approach achieves an 85.54% success rate on a real-robot multi-task benchmark spanning 7 tasks, outperforming OpenVLA by 30.65%, and demonstrates generalization to unseen object poses and obstacles.

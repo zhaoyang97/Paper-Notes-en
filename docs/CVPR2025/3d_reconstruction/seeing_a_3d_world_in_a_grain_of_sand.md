@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bc62e708a7c9a4b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/seeing_a_3d_world_in_a_grain_of_sand/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/seeing_a_3d_world_in_a_grain_of_sand/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seeing A 3D World in A Grain of Sand
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.00260](https://arxiv.org/abs/2503.00260)  
 **Code**: [Project Homepage](https://miniature-3dgs.github.io/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Miniature Scene Reconstruction, Catadioptric Imaging, 3D Gaussian Splatting, Sparse Views, Visual Hull Depth Constraint
+**Keywords**: Miniature Scene Reconstruction, Catadioptric Imaging, 3D Gaussian Splatting, Sparse Views, Visual Hull Depth Constraint  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/seeing_a_3d_world_in_a_grain_of_sand/](https://en.papernotes.org/CVPR2025/3d_reconstruction/seeing_a_3d_world_in_a_grain_of_sand/)  
 
 ## TL;DR
 

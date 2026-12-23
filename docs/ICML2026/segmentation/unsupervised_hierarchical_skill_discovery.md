@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 86566a15d4daf035
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/segmentation/unsupervised_hierarchical_skill_discovery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/segmentation/unsupervised_hierarchical_skill_discovery/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unsupervised Hierarchical Skill Discovery
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.23156](https://arxiv.org/abs/2601.23156)  
 **Code**: https://github.com/dmhHarvey/hisd  
 **Area**: Reinforcement Learning  
-**Keywords**: Skill Discovery, Hierarchical Structure, Unsupervised Learning, Grammar Induction, Minecraft
+**Keywords**: Skill Discovery, Hierarchical Structure, Unsupervised Learning, Grammar Induction, Minecraft  
+**Web**: [https://en.papernotes.org/ICML2026/segmentation/unsupervised_hierarchical_skill_discovery/](https://en.papernotes.org/ICML2026/segmentation/unsupervised_hierarchical_skill_discovery/)  
 
 ## TL;DR
 HiSD starts from unlabeled observation trajectories—performing skill segmentation via optimal transport and then discovering multi-level skill hierarchies using Sequitur grammar induction, without requiring action labels or reward signals.

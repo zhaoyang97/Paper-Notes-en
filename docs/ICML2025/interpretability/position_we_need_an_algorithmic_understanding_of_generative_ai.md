@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: fba7ccfe9296efa1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/interpretability/position_we_need_an_algorithmic_understanding_of_generative_ai/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/interpretability/position_we_need_an_algorithmic_understanding_of_generative_ai/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position: We Need An Algorithmic Understanding of Generative AI
 
 **Conference**: ICML 2025 Spotlight  
 **arXiv**: [2507.07544](https://arxiv.org/abs/2507.07544)  
 **Code**: None (position paper)  
 **Area**: Interpretability  
-**Keywords**: Algorithmic understanding, interpretability, mechanistic interpretability, algorithmic primitives, LLM, graph search, inference-time computation, AlgEval
+**Keywords**: Algorithmic understanding, interpretability, mechanistic interpretability, algorithmic primitives, LLM, graph search, inference-time computation, AlgEval  
+**Web**: [https://en.papernotes.org/ICML2025/interpretability/position_we_need_an_algorithmic_understanding_of_generative_ai/](https://en.papernotes.org/ICML2025/interpretability/position_we_need_an_algorithmic_understanding_of_generative_ai/)  
 
 ## TL;DR
 

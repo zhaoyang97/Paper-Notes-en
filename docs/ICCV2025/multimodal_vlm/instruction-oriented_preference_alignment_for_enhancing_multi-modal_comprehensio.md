@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1363ccd97adac2b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/instruction-oriented_preference_alignment_for_enhancing_multi-modal_comprehensio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/instruction-oriented_preference_alignment_for_enhancing_multi-modal_comprehensio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Instruction-Oriented Preference Alignment for Enhancing Multi-Modal Comprehension Capability of MLLMs
 
 **Conference**: ICCV 2025
 **Code**: [Dataset](https://huggingface.co/datasets/wangzt-kghl/IPA)  
 **Area**: Multimodal VLM
 **Keywords**: Multimodal large language models, preference alignment, instruction following, DPO, hallucination mitigation
-**Authors**: Zitian Wang, Yue Liao, Kang Rong, Fengyun Rao, Yibo Yang, Si Liu (Beihang University, NUS, KAUST)
+**Authors**: Zitian Wang, Yue Liao, Kang Rong, Fengyun Rao, Yibo Yang, Si Liu (Beihang University, NUS, KAUST)  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/instruction-oriented_preference_alignment_for_enhancing_multi-modal_comprehensio/](https://en.papernotes.org/ICCV2025/multimodal_vlm/instruction-oriented_preference_alignment_for_enhancing_multi-modal_comprehensio/)  
 
 ## TL;DR
 

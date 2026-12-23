@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: a568ce307bba5055
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/cpret_a_dataset_benchmark_and_model_for_retrieval_in_competitive_programming/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/cpret_a_dataset_benchmark_and_model_for_retrieval_in_competitive_programming/) for clean math rendering, diagrams, and cross-venue search.
+
 # CPRet: A Dataset, Benchmark, and Model for Retrieval in Competitive Programming
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.12925](https://arxiv.org/abs/2505.12925)  
 **Code**: [https://github.com/coldchair/CPRet](https://github.com/coldchair/CPRet)  
 **Area**: AI Safety
-**Keywords**: competitive programming retrieval, duplicate problem detection, embedding model, Group-InfoNCE, data contamination, benchmark
+**Keywords**: competitive programming retrieval, duplicate problem detection, embedding model, Group-InfoNCE, data contamination, benchmark  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/cpret_a_dataset_benchmark_and_model_for_retrieval_in_competitive_programming/](https://en.papernotes.org/NeurIPS2025/llm_safety/cpret_a_dataset_benchmark_and_model_for_retrieval_in_competitive_programming/)  
 
 ## TL;DR
 

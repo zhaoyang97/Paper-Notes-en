@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ec00b180a34fbdc0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/sampling_complexity_of_td_and_ppo_in_rkhs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/sampling_complexity_of_td_and_ppo_in_rkhs/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sampling Complexity of TD and PPO in RKHS
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5gUMhTUDi0](https://openreview.net/forum?id=5gUMhTUDi0)  
 **Code**: https://github.com/conniemessi/TD-and-PPO-in-RKHS  
 **Area**: Learning Theory / Reinforcement Learning Theory  
-**Keywords**: RKHS, Temporal Difference, PPO/NPG, Sample Complexity, Non-asymptotic bounds
+**Keywords**: RKHS, Temporal Difference, PPO/NPG, Sample Complexity, Non-asymptotic bounds  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/sampling_complexity_of_td_and_ppo_in_rkhs/](https://en.papernotes.org/ICLR2026/learning_theory/sampling_complexity_of_td_and_ppo_in_rkhs/)  
 
 ## TL;DR
 In the unified function space of Reproducing Kernel Hilbert Spaces (RKHS), this paper decouples and analyzes policy evaluation (kernelized TD critic) and policy improvement (KL-regularized proximal/natural gradient updates). It provides non-asymptotic, instance-adaptive convergence bounds dependent on RKHS entropy and derives per-iteration sampling rules required to guarantee $O(k^{-1/2})$ convergence, validating the theoretically predicted step-size scheduling on CartPole, Acrobot, and HalfCheetah.

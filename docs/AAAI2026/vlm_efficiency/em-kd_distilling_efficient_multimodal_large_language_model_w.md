@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 895b9d682a2768f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/vlm_efficiency/em-kd_distilling_efficient_multimodal_large_language_model_w/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/vlm_efficiency/em-kd_distilling_efficient_multimodal_large_language_model_w/) for clean math rendering, diagrams, and cross-venue search.
+
 # EM-KD: Distilling Efficient Multimodal Large Language Model with Unbalanced Vision Tokens
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.21106](https://arxiv.org/abs/2511.21106)  
 **Code**: N/A  
 **Area**: Multimodal VLM / Model Compression
-**Keywords**: Knowledge Distillation, Efficient MLLM, Vision Token Compression, Hungarian Matching, Cross-Modal Alignment
+**Keywords**: Knowledge Distillation, Efficient MLLM, Vision Token Compression, Hungarian Matching, Cross-Modal Alignment  
+**Web**: [https://en.papernotes.org/AAAI2026/vlm_efficiency/em-kd_distilling_efficient_multimodal_large_language_model_w/](https://en.papernotes.org/AAAI2026/vlm_efficiency/em-kd_distilling_efficient_multimodal_large_language_model_w/)  
 
 ## TL;DR
 This paper proposes EM-KD, a distillation framework that leverages the Hungarian algorithm to address the vision token count imbalance between teacher and student models. By combining Vision Semantic Distillation (VSD) and Vision-Language Affinity Distillation (VLAD), EM-KD transfers knowledge from a vanilla teacher to an efficient student MLLM, achieving an average score of 50.4 across 11 benchmarks at 144 tokens/patch — surpassing LLaVA-NeXT with 576 tokens (49.4) while delivering nearly 2× inference speedup.

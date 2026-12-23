@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 7f1bde614072311c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/the_cot_encyclopedia_analyzing_predicting_and_controlling_how_a_reasoning_model_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/the_cot_encyclopedia_analyzing_predicting_and_controlling_how_a_reasoning_model_/) for clean math rendering, diagrams, and cross-venue search.
+
 # The CoT Encyclopedia: Analyzing, Predicting, and Controlling the Thinking Process of Reasoning Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ugZKZ8vufv](https://openreview.net/forum?id=ugZKZ8vufv)  
 **Area**: LLM Reasoning  
 **Keywords**: Long Chain-of-Thought, Reasoning Strategy Taxonomy, Controllable Reasoning, Bottom-up Clustering, Safety Alignment  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/the_cot_encyclopedia_analyzing_predicting_and_controlling_how_a_reasoning_model_/](https://en.papernotes.org/ICLR2026/llm_reasoning/the_cot_encyclopedia_analyzing_predicting_and_controlling_how_a_reasoning_model_/)  
 
 ## TL;DR
 This paper proposes CoT Encyclopedia, a **bottom-up, data-driven** framework: it automatically mines reasoning strategy dimensions from model-generated long Chains-of-Thought (CoT), clusters them into interpretable contrastive rubrics, and uses them to predict and proactively guide the model toward optimal strategies. This approach improves accuracy and safety rates by 12.2–16.1% across 5 benchmarks and reveals the key insight that "training data format shapes reasoning style more significantly than the domain."

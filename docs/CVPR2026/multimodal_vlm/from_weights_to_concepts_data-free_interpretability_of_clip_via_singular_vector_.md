@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 450cf2f67e110a38
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/from_weights_to_concepts_data-free_interpretability_of_clip_via_singular_vector_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/from_weights_to_concepts_data-free_interpretability_of_clip_via_singular_vector_/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Weights to Concepts: Data-Free Interpretability of CLIP via Singular Vector Decomposition
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.24653](https://arxiv.org/abs/2603.24653)  
 **Code**: [https://frangente.github.io/SITH](https://frangente.github.io/SITH)  
 **Area**: Multimodal VLM / Model Interpretability  
-**Keywords**: CLIP interpretability, SVD, attention head analysis, weight space editing, data-free
+**Keywords**: CLIP interpretability, SVD, attention head analysis, weight space editing, data-free  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/from_weights_to_concepts_data-free_interpretability_of_clip_via_singular_vector_/](https://en.papernotes.org/CVPR2026/multimodal_vlm/from_weights_to_concepts_data-free_interpretability_of_clip_via_singular_vector_/)  
 
 ## TL;DR
 This paper proposes SITH (Semantic Inspection of Transformer Heads), a completely data-free and training-free CLIP interpretability framework. By performing SVD on the Value-Output weight matrices of attention heads and utilizing the self-developed COMP algorithm to map singular vectors to sparse combinations of semantically coherent concepts, SITH achieves significantly finer intra-head interpretability compared to existing methods and supports precise weight editing to enhance downstream performance.

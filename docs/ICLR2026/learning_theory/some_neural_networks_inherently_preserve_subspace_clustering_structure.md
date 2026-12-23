@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 50aa98f42957a824
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/some_neural_networks_inherently_preserve_subspace_clustering_structure/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/some_neural_networks_inherently_preserve_subspace_clustering_structure/) for clean math rendering, diagrams, and cross-venue search.
+
 # Some Neural Networks Inherently Preserve Subspace Clustering Structure
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Pjcz6ik78E](https://openreview.net/forum?id=Pjcz6ik78E)  
 **Area**: Learning Theory  
-**Keywords**: Subspace clustering, ReLU, Perturbation theory, Davis-Kahan, Representation learning
+**Keywords**: Subspace clustering, ReLU, Perturbation theory, Davis-Kahan, Representation learning  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/some_neural_networks_inherently_preserve_subspace_clustering_structure/](https://en.papernotes.org/ICLR2026/learning_theory/some_neural_networks_inherently_preserve_subspace_clustering_structure/)  
 
 ## TL;DR
 This paper uses perturbation theory to prove that when data possesses a "union-of-subspaces (UoS)" structure, single-layer (and even multi-layer) networks with activations such as ReLU **preserve** this clustering structure exactly, provided a spectral gap condition is met. Furthermore, networks spontaneously learn weights $W$ satisfying this condition during standard training **without any explicit regularization**—implying that such networks are effectively "performing clustering via a closed-form solution."

@@ -13,12 +13,16 @@ tags:
   - "Pixel-space Generation"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/stochastic_interpolants_via_conditional_dependent_coupling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/stochastic_interpolants_via_conditional_dependent_coupling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stochastic Interpolants via Conditional Dependent Coupling
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2509.23122](https://arxiv.org/abs/2509.23122)  
 **Area**: Image Generation  
-**Keywords**: Stochastic Interpolants, Conditional Dependent Coupling, Multi-stage Flow Matching, Diffusion Transformer, Pixel-space Generation
+**Keywords**: Stochastic Interpolants, Conditional Dependent Coupling, Multi-stage Flow Matching, Diffusion Transformer, Pixel-space Generation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/stochastic_interpolants_via_conditional_dependent_coupling/](https://en.papernotes.org/NeurIPS2026/image_generation/stochastic_interpolants_via_conditional_dependent_coupling/)  
 
 ## TL;DR
 This paper introduces CDC-FM, a unified multi-stage flow matching framework operating in pixel space via Conditional Dependent Coupling (CDC), parameterizing a coarse-to-fine trajectory with a single shared Diffusion Transformer to achieve end-to-end optimization, significantly lower transport costs, and an FID of 1.81 on ImageNet-256.

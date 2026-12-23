@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2380938cecf23841
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/eventflash_towards_efficient_mllms_for_event-based_vision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/eventflash_towards_efficient_mllms_for_event-based_vision/) for clean math rendering, diagrams, and cross-venue search.
+
 # EventFlash: Towards Efficient MLLMs for Event-Based Vision
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QuvGqzLwf6](https://openreview.net/forum?id=QuvGqzLwf6)  
 **Code**: [https://github.com/XduSyL/EventFlash](https://github.com/XduSyL/EventFlash)  
 **Area**: Multimodal Large Language Models / Event-based Vision  
-**Keywords**: Event Camera, MLLM, Spatiotemporal Token Sparsification, Long-sequence Understanding, Curriculum Learning
+**Keywords**: Event Camera, MLLM, Spatiotemporal Token Sparsification, Long-sequence Understanding, Curriculum Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/eventflash_towards_efficient_mllms_for_event-based_vision/](https://en.papernotes.org/ICLR2026/multimodal_vlm/eventflash_towards_efficient_mllms_for_event-based_vision/)  
 
 ## TL;DR
 EventFlash leverages the inherent spatiotemporal sparsity of event streams by designing two token sparsification modules: Adaptive Time Window Aggregation and Sparsity-Driven Guided Attention. These modules increase inference throughput by 12.4× and extend the processable event bin capacity from 5 (in EventGPT) to 1000.

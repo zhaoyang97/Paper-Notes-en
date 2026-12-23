@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 6b110e7eb8bf3e22
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/generative_view_stitching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/generative_view_stitching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generative View Stitching
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 6b110e7eb8bf3e22
 **Code**: [https://andrewsonga.github.io/gvs/](https://andrewsonga.github.io/gvs/) (Project page, including video results)  
 **Area**: Video Generation / Camera-guided Long Video / Diffusion Sampling  
 **Keywords**: Video Diffusion, Camera-guided, Diffusion Stitching, Diffusion Forcing, Closed-loop Consistency, Training-free Sampling  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/generative_view_stitching/](https://en.papernotes.org/ICLR2026/video_generation/generative_view_stitching/)  
 
 ## TL;DR
 GVS applies "diffusion stitching from robot planning" to video generation: using a training-free parallel sampling algorithm, it enables any Diffusion Forcing video model to generate long videos along pre-defined camera trajectories. By allowing the current frame to "see the future," it avoids collisions, maintains consistency, and enables loop closure.

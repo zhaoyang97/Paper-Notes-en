@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 33eeba6e5701c18e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/into_the_gray_zone_domain_contexts_can_blur_llm_safety_boundaries/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/into_the_gray_zone_domain_contexts_can_blur_llm_safety_boundaries/) for clean math rendering, diagrams, and cross-venue search.
+
 # Into the Gray Zone: Domain Contexts Can Blur LLM Safety Boundaries
 
 **Conference**: ACL 2026  
@@ -22,6 +25,7 @@ content_hash: 33eeba6e5701c18e
 **Code**: [https://github.com/JerryHung1103/JARGON](https://github.com/JerryHung1103/JARGON)  
 **Area**: LLM Safety / Alignment  
 **Keywords**: Jailbreak attacks, safety boundaries, domain contexts, gray zone, multi-round adversarial  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/into_the_gray_zone_domain_contexts_can_blur_llm_safety_boundaries/](https://en.papernotes.org/ACL2026/llm_safety/into_the_gray_zone_domain_contexts_can_blur_llm_safety_boundaries/)  
 
 ## TL;DR
 

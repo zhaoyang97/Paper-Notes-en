@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 825b489fe80243da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/coin_control-inpainting_diffusion_prior_for_human_and_camera_motion_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/coin_control-inpainting_diffusion_prior_for_human_and_camera_motion_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # COIN: Control-Inpainting Diffusion Prior for Human and Camera Motion Estimation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2408.16426](https://arxiv.org/abs/2408.16426)  
 **Code**: [Yes](https://nvlabs.github.io/COIN/)  
 **Area**: Human Motion Estimation / Diffusion Models  
-**Keywords**: Global Human Motion Estimation, Camera Motion Estimation, Score Distillation Sampling, Motion Diffusion Prior, Control-Inpainting
+**Keywords**: Global Human Motion Estimation, Camera Motion Estimation, Score Distillation Sampling, Motion Diffusion Prior, Control-Inpainting  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/coin_control-inpainting_diffusion_prior_for_human_and_camera_motion_estimation/](https://en.papernotes.org/ECCV2024/image_generation/coin_control-inpainting_diffusion_prior_for_human_and_camera_motion_estimation/)  
 
 ## TL;DR
 

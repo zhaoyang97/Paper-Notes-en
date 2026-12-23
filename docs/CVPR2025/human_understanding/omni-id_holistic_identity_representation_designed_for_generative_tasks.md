@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bbd2fb7b155c2ae2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/omni-id_holistic_identity_representation_designed_for_generative_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/omni-id_holistic_identity_representation_designed_for_generative_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Omni-ID: Holistic Identity Representation Designed for Generative Tasks
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.09694](https://arxiv.org/abs/2412.09694)  
 **Code**: [https://snap-research.github.io/Omni-ID/](https://snap-research.github.io/Omni-ID/)  
 **Area**: Human Understanding  
-**Keywords**: Face Representation, Identity-Preserving Generation, Multi-Decoder Training, Few-to-Many Reconstruction, Face Personalization
+**Keywords**: Face Representation, Identity-Preserving Generation, Multi-Decoder Training, Few-to-Many Reconstruction, Face Personalization  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/omni-id_holistic_identity_representation_designed_for_generative_tasks/](https://en.papernotes.org/CVPR2025/human_understanding/omni-id_holistic_identity_representation_designed_for_generative_tasks/)  
 
 ## TL;DR
 

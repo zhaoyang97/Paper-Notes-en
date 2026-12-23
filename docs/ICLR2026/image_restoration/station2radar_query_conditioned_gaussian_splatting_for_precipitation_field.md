@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a42fb33e7cf733bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/station2radar_query_conditioned_gaussian_splatting_for_precipitation_field/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/station2radar_query_conditioned_gaussian_splatting_for_precipitation_field/) for clean math rendering, diagrams, and cross-venue search.
+
 # Station2Radar: Query-Conditioned Gaussian Splatting for Precipitation Field
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.00418](https://arxiv.org/abs/2603.00418)  
 **Code**: None  
 **Area**: Image Restoration  
-**Keywords**: Gaussian Splatting, Precipitation Field Reconstruction, Implicit Neural Representation, Satellite-Station Fusion, Resolution-Agnostic Rendering
+**Keywords**: Gaussian Splatting, Precipitation Field Reconstruction, Implicit Neural Representation, Satellite-Station Fusion, Resolution-Agnostic Rendering  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/station2radar_query_conditioned_gaussian_splatting_for_precipitation_field/](https://en.papernotes.org/ICLR2026/image_restoration/station2radar_query_conditioned_gaussian_splatting_for_precipitation_field/)  
 
 ## TL;DR
 The authors propose Query-Conditioned Gaussian Splatting (QCGS), the first work to introduce 2D Gaussian Splatting into precipitation field generation. By fusing satellite imagery with sparse Automatic Weather Station (AWS) observations, QCGS achieves resolution-flexible precipitation field reconstruction under radar-free conditions, improving RMSE by over 50% compared to traditional gridded products.

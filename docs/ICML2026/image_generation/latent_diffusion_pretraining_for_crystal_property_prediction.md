@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 031c41956e928b0e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/latent_diffusion_pretraining_for_crystal_property_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/latent_diffusion_pretraining_for_crystal_property_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Latent Diffusion Pretraining for Crystal Property Prediction
 
 **Conference**: ICML2026  
 **arXiv**: [2606.00776](https://arxiv.org/abs/2606.00776)  
 **Code**: https://github.com/shrimonmuke0202/CrysLDNet.git  
 **Area**: Scientific Computing / Materials Science / Crystal Property Prediction / Latent Diffusion Pretraining  
-**Keywords**: Crystal property prediction, Latent diffusion, Variational Autoencoder, GNoME pretraining, Materials foundation model
+**Keywords**: Crystal property prediction, Latent diffusion, Variational Autoencoder, GNoME pretraining, Materials foundation model  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/latent_diffusion_pretraining_for_crystal_property_prediction/](https://en.papernotes.org/ICML2026/image_generation/latent_diffusion_pretraining_for_crystal_property_prediction/)  
 
 ## TL;DR
 CrysLDNet migrates "diffusion pretraining" from the raw crystal feature space to a smooth latent space learned by a VAE. This allows the PDDFormer encoder to learn more compact and symmetry-aware structural semantics on 380,000 unlabeled GNoME crystals. Downstream property predictions on JARVIS / MP show an average MAE reduction of 4.26% / 4.90% compared to strong supervised SOTA models, with even more significant advantages in low-data and experimental data correction scenarios.

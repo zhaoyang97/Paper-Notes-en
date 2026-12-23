@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4cd00de80c08398a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/code_intelligence/diffbench_meets_diffagent_end-to-end_llm-driven_diffusion_ac/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/code_intelligence/diffbench_meets_diffagent_end-to-end_llm-driven_diffusion_ac/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiffBench Meets DiffAgent: End-to-End LLM-Driven Diffusion Acceleration Code Generation
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.03178](https://arxiv.org/abs/2601.03178)  
 **Code**: Not released  
 **Area**: Code Intelligence
-**Keywords**: LLM Agent, diffusion model acceleration, code generation, benchmark, genetic algorithm optimization
+**Keywords**: LLM Agent, diffusion model acceleration, code generation, benchmark, genetic algorithm optimization  
+**Web**: [https://en.papernotes.org/AAAI2026/code_intelligence/diffbench_meets_diffagent_end-to-end_llm-driven_diffusion_ac/](https://en.papernotes.org/AAAI2026/code_intelligence/diffbench_meets_diffagent_end-to-end_llm-driven_diffusion_ac/)  
 
 ## TL;DR
 This paper proposes DiffBench (an evaluation benchmark comprising 604 diffusion model acceleration tasks across 5 difficulty levels) and DiffAgent (a closed-loop framework integrating Planning, Coding, and Debugging agents with a genetic algorithm-based selector). On Claude Sonnet 4, the framework improves the pass rate for diffusion acceleration code generation from 54.30% to 81.59%, achieving a 68.27% success rate on complex optimization tasks.

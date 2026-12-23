@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 79e6939d78f660a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/diffusion-based_makeup_transfer_with_facial_region-aware_makeup_features/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/diffusion-based_makeup_transfer_with_facial_region-aware_makeup_features/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion-Based Makeup Transfer with Facial Region-Aware Makeup Features
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 79e6939d78f660a0
 **Code**: Not released  
 **Area**: Diffusion Models / Image Editing  
 **Keywords**: Makeup Transfer, Diffusion Models, Region Controllability, CLIP Fine-tuning, ControlNet  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/diffusion-based_makeup_transfer_with_facial_region-aware_makeup_features/](https://en.papernotes.org/CVPR2026/image_generation/diffusion-based_makeup_transfer_with_facial_region-aware_makeup_features/)  
 
 ## TL;DR
 Addressing the pain points where off-the-shelf CLIP fails to capture fine-grained makeup and holistic injection loses regional controllability, FRAM fine-tunes a specialized "Makeup CLIP Encoder" using synthetic data. It then extracts region-separated makeup features using learnable facial region queries coupled with attention loss. This allows diffusion-based methods to combine makeup from different reference images (e.g., skin/eyes/lips) for the first time, while achieving a superior balance between identity preservation and makeup consistency.

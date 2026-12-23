@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c41ff096fad34757
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/interpreting_gflownets_for_drug_discovery_extracting_actionable_insights_for_med/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/interpreting_gflownets_for_drug_discovery_extracting_actionable_insights_for_med/) for clean math rendering, diagrams, and cross-venue search.
+
 # Interpreting GFlowNets for Drug Discovery: Extracting Actionable Insights for Medicinal Chemistry
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.19264](https://arxiv.org/abs/2511.19264)  
 **Code**: [GitHub](https://github.com/amirtha-montai/synflownet_public/tree/main/src/interpretability)  
 **Area**: Drug Discovery / Explainable AI
-**Keywords**: GFlowNet, Interpretability, Drug Discovery, Sparse Autoencoder, Counterfactual Analysis
+**Keywords**: GFlowNet, Interpretability, Drug Discovery, Sparse Autoencoder, Counterfactual Analysis  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/interpreting_gflownets_for_drug_discovery_extracting_actionable_insights_for_med/](https://en.papernotes.org/NeurIPS2025/computational_biology/interpreting_gflownets_for_drug_discovery_extracting_actionable_insights_for_med/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 44a2ae46d4ea43a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/others/et_the_exceptional_trajectories_text-to-camera-trajectory_generation_with_charac/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/others/et_the_exceptional_trajectories_text-to-camera-trajectory_generation_with_charac/) for clean math rendering, diagrams, and cross-venue search.
+
 # ET: The Exceptional Trajectories - Text-to-Camera-Trajectory Generation with Character Awareness
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.01516](https://arxiv.org/abs/2407.01516)  
 **Code**: [Project Page](https://www.lix.polytechnique.fr/vista/projects/2024_et_courant)  
 **Area**: Others (Cinematography / Camera Trajectory Generation)  
-**Keywords**: Camera Trajectory Generation, Diffusion Models, Cinematography, Character Awareness, Contrastive Learning Embedding
+**Keywords**: Camera Trajectory Generation, Diffusion Models, Cinematography, Character Awareness, Contrastive Learning Embedding  
+**Web**: [https://en.papernotes.org/ECCV2024/others/et_the_exceptional_trajectories_text-to-camera-trajectory_generation_with_charac/](https://en.papernotes.org/ECCV2024/others/et_the_exceptional_trajectories_text-to-camera-trajectory_generation_with_charac/)  
 
 ## TL;DR
 

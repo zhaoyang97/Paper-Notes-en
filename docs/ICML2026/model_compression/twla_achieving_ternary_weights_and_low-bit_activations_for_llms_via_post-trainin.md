@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 970ed72d2adb6fac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/twla_achieving_ternary_weights_and_low-bit_activations_for_llms_via_post-trainin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/twla_achieving_ternary_weights_and_low-bit_activations_for_llms_via_post-trainin/) for clean math rendering, diagrams, and cross-venue search.
+
 # TWLA: Achieving Ternary Weights and Low-Bit Activations for LLMs via Post-Training Quantization
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.13054](https://arxiv.org/abs/2606.13054)  
 **Code**: https://github.com/ (Paper denotes TWLA, ⚠️ verify the specific repository address with the original text)  
 **Area**: Model Compression / Post-Training Quantization / Large Language Models  
-**Keywords**: Ternary Quantization, Post-Training Quantization, Activation Quantization, Orthogonal Rotation, Mixed Precision
+**Keywords**: Ternary Quantization, Post-Training Quantization, Activation Quantization, Orthogonal Rotation, Mixed Precision  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/twla_achieving_ternary_weights_and_low-bit_activations_for_llms_via_post-trainin/](https://en.papernotes.org/ICML2026/model_compression/twla_achieving_ternary_weights_and_low-bit_activations_for_llms_via_post-trainin/)  
 
 ## TL;DR
 TWLA is the first **post-training quantization** (PTQ) framework capable of simultaneously compressing weights to 1.58-bit (ternary) and activations to 4-bit. By employing a "two-stage ternary calibration from Euclidean to manifold + Kronecker orthogonal rotation for tri-modal weight shaping and outlier suppression + inter-layer aware activation mixed-precision allocation" trio, it maintains high accuracy under W1.58A4 and achieves true end-to-end inference acceleration.

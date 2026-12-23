@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5e3c8ae02fa7edbc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/robust_utility-preserving_text_anonymization_based_on_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/robust_utility-preserving_text_anonymization_based_on_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust Utility-Preserving Text Anonymization Based on Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2407.11770](https://arxiv.org/abs/2407.11770)  
 **Code**: [https://github.com/UKPLab/acl2025-rupta](https://github.com/UKPLab/acl2025-rupta)  
 **Area**: LLM/NLP  
-**Keywords**: text anonymization, privacy preservation, LLM re-identification, multi-objective optimization, knowledge distillation
+**Keywords**: text anonymization, privacy preservation, LLM re-identification, multi-objective optimization, knowledge distillation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/robust_utility-preserving_text_anonymization_based_on_large_language_models/](https://en.papernotes.org/ACL2025/llm_nlp/robust_utility-preserving_text_anonymization_based_on_large_language_models/)  
 
 ## TL;DR
 This paper proposes the RUPTA framework, where three LLM components—a privacy evaluator, a utility evaluator, and an optimizer—collaborative work to iteratively edit text, defending against LLM re-identification attacks while preserving downstream task utility, and transferring the anonymization capability to lightweight models via DPO distillation.

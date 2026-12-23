@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1bf0918ced08047c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/robotics/vid2sim_realistic_and_interactive_simulation_from_video_for_urban_navigation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/robotics/vid2sim_realistic_and_interactive_simulation_from_video_for_urban_navigation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vid2Sim: Realistic and Interactive Simulation from Video for Urban Navigation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.06693](https://arxiv.org/abs/2501.06693)  
 **Code**: [https://metadriverse.github.io/vid2sim/](https://metadriverse.github.io/vid2sim/)  
 **Area**: Robotics  
-**Keywords**: Sim2Real, 3D Gaussian Splatting, Scene Reconstruction, Visual Navigation, Hybrid Scene Representation
+**Keywords**: Sim2Real, 3D Gaussian Splatting, Scene Reconstruction, Visual Navigation, Hybrid Scene Representation  
+**Web**: [https://en.papernotes.org/CVPR2025/robotics/vid2sim_realistic_and_interactive_simulation_from_video_for_urban_navigation/](https://en.papernotes.org/CVPR2025/robotics/vid2sim_realistic_and_interactive_simulation_from_video_for_urban_navigation/)  
 
 ## TL;DR
 Vid2Sim proposes a real2sim framework that converts monocular videos into realistic and interactive simulation environments. By employing geometrically consistent Gaussian Splatting reconstruction and a hybrid scene representation (GS+Mesh), it supports the reinforcement learning training of urban navigation agents, improving success rates by 31.2% in digital twins and 68.3% in the real world.

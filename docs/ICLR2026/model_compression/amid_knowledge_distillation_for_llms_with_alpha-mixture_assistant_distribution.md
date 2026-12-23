@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: b0145caba10f816b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/amid_knowledge_distillation_for_llms_with_alpha-mixture_assistant_distribution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/amid_knowledge_distillation_for_llms_with_alpha-mixture_assistant_distribution/) for clean math rendering, diagrams, and cross-venue search.
+
 # AMiD: Knowledge Distillation for LLMs with $\alpha$-mixture Assistant Distribution
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: b0145caba10f816b
 **Code**: [https://github.com/aailab-kaist/AMiD](https://github.com/aailab-kaist/AMiD)  
 **Area**: Model Compression / Knowledge Distillation  
 **Keywords**: Knowledge Distillation, LLM Compression, Assistant Distribution, Information Geometry, α-mixture, mode-covering/mode-seeking  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/amid_knowledge_distillation_for_llms_with_alpha-mixture_assistant_distribution/](https://en.papernotes.org/ICLR2026/model_compression/amid_knowledge_distillation_for_llms_with_alpha-mixture_assistant_distribution/)  
 
 ## TL;DR
 This paper unifies various previously proposed "assistant distributions" (teacher-student intermediate distributions) in knowledge distillation into an **α-mixture assistant distribution family** with a newly designed variable $\alpha$ using the "generalized $f_\alpha$-mean" from information geometry. Based on this, the unified distillation framework AMiD is proposed, which theoretically demonstrates optimality, reveals how $\alpha$ regulates mode-covering/mode-seeking behavior, and consistently surpasses existing assistant distribution methods in experiments.

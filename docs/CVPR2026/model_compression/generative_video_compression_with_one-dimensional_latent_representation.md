@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ed18a9320c301891
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/generative_video_compression_with_one-dimensional_latent_representation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/generative_video_compression_with_one-dimensional_latent_representation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generative Video Compression with One-Dimensional Latent Representation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.15302](https://arxiv.org/abs/2603.15302)  
 **Code**: [https://gvc1d.github.io/](https://gvc1d.github.io/)  
 **Area**: Model Compression  
-**Keywords**: Video compression, 1D latent representation, generative codec, long-term memory, Token compression
+**Keywords**: Video compression, 1D latent representation, generative codec, long-term memory, Token compression  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/generative_video_compression_with_one-dimensional_latent_representation/](https://en.papernotes.org/CVPR2026/model_compression/generative_video_compression_with_one-dimensional_latent_representation/)  
 
 ## TL;DR
 

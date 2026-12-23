@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e54647404d098c22
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/information_retrieval/how_can_embedding_models_bind_concepts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/information_retrieval/how_can_embedding_models_bind_concepts/) for clean math rendering, diagrams, and cross-venue search.
+
 # How can embedding models bind concepts?
 
 **Conference**: ICML2026  
 **arXiv**: [2605.31503](https://arxiv.org/abs/2605.31503)  
 **Code**: Yes (repository link provided in the paper)  
 **Area**: Interpretability  
-**Keywords**: Concept Binding, CLIP, Embedding Geometry, Compositional Generalization, Multimodal Alignment
+**Keywords**: Concept Binding, CLIP, Embedding Geometry, Compositional Generalization, Multimodal Alignment  
+**Web**: [https://en.papernotes.org/ICML2026/information_retrieval/how_can_embedding_models_bind_concepts/](https://en.papernotes.org/ICML2026/information_retrieval/how_can_embedding_models_bind_concepts/)  
 
 ## TL;DR
 This paper formalizes the question of "why embedding models fail to bind concepts" as a "complexity problem of the binding function." Through geometric analysis, it demonstrates that CLIP's scene embeddings decompose additively into objects and concepts (explaining why they are probeable in unimodal settings but fail cross-modally). Furthermore, it proves on controlled Transformers that with sufficient data coverage, models learn low-complexity binding dominated by **multiplicative interactions** between concepts, achieving systematic generalization to unseen object combinations.

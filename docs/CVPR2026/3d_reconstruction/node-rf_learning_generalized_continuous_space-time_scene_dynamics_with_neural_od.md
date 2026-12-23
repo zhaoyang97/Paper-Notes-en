@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 94f3918b43a95dad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/node-rf_learning_generalized_continuous_space-time_scene_dynamics_with_neural_od/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/node-rf_learning_generalized_continuous_space-time_scene_dynamics_with_neural_od/) for clean math rendering, diagrams, and cross-venue search.
+
 # Node-RF: Learning Generalized Continuous Space-Time Scene Dynamics with Neural ODE-based NeRFs
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.12078](https://arxiv.org/abs/2603.12078)  
 **Code**: None (Paper states it will be made publicly available)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Neural ODE, NeRF, Dynamic Scene, Spatio-temporal Extrapolation, Trajectory Generalization
+**Keywords**: Neural ODE, NeRF, Dynamic Scene, Spatio-temporal Extrapolation, Trajectory Generalization  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/node-rf_learning_generalized_continuous_space-time_scene_dynamics_with_neural_od/](https://en.papernotes.org/CVPR2026/3d_reconstruction/node-rf_learning_generalized_continuous_space-time_scene_dynamics_with_neural_od/)  
 
 ## TL;DR
 

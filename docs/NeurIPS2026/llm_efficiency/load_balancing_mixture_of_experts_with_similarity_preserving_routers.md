@@ -13,6 +13,9 @@ date: 2026-10-26
 content_hash: 41baffbdb210aa92
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_efficiency/load_balancing_mixture_of_experts_with_similarity_preserving_routers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_efficiency/load_balancing_mixture_of_experts_with_similarity_preserving_routers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Load Balancing Mixture of Experts with Similarity Preserving Routers
 
 **Conference**: NeurIPS 2026  
@@ -20,6 +23,7 @@ content_hash: 41baffbdb210aa92
 **Code**: [https://github.com/lucidrains/st-moe-pytorch](https://github.com/lucidrains/st-moe-pytorch)  
 **Area**: LLM Efficiency  
 **Keywords**: Mixture of Experts, Load Balancing, Orthogonal Router, Expert Redundancy, Pairwise Expert Similarity  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_efficiency/load_balancing_mixture_of_experts_with_similarity_preserving_routers/](https://en.papernotes.org/NeurIPS2026/llm_efficiency/load_balancing_mixture_of_experts_with_similarity_preserving_routers/)  
 
 ## TL;DR
 Addressing the issue where conventional auxiliary load balancing losses enforce uniform expert usage and induce severe knowledge redundancy across experts, this paper introduces Similarity Preserving Routers (SimBal), applying soft orthogonality regularization to router weights to prevent routing collapse while preserving token semantic geometry, achieving 36% faster training convergence and substantially lower redundancy.

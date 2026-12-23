@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5722cd21a1e52d8e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/hycal_training_free_prototype_calibration_for_cross_discipline_fscil/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/hycal_training_free_prototype_calibration_for_cross_discipline_fscil/) for clean math rendering, diagrams, and cross-venue search.
+
 # HyCal: A Training-Free Prototype Calibration Method for Cross-Discipline Few-Shot Class-Incremental Learning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.15678](https://arxiv.org/abs/2604.15678)  
 **Code**: None  
 **Area**: Self-supervised  
-**Keywords**: Continual Learning, Few-Shot Class-Incremental Learning, Cross-Domain Adaptation, Prototype Calibration, Domain Gravity
+**Keywords**: Continual Learning, Few-Shot Class-Incremental Learning, Cross-Domain Adaptation, Prototype Calibration, Domain Gravity  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/hycal_training_free_prototype_calibration_for_cross_discipline_fscil/](https://en.papernotes.org/CVPR2026/self_supervised/hycal_training_free_prototype_calibration_for_cross_discipline_fscil/)  
 
 ## TL;DR
 This paper identifies the "Domain Gravity" bias in heterogeneous domain continual learning—where data-rich or low-entropy domains exert disproportionate influence in the shared embedding space. It proposes HyCal, a training-free method that calibrates prototypes by fusing cosine similarity and Mahalanobis distance, achieving robust classification in cross-discipline imbalanced few-shot incremental learning.

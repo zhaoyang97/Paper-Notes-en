@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: bf4b82fbcd6c7741
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/coemogen_towards_semantically-coherent_and_scalable_emotional_image_content_gene/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/coemogen_towards_semantically-coherent_and_scalable_emotional_image_content_gene/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoEmoGen: Towards Semantically-Coherent and Scalable Emotional Image Content Generation
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: bf4b82fbcd6c7741
 **Code**: https://github.com/yuankaishen2001/CoEmoGen  
 **Area**: Image Generation / Emotional Image Content Generation  
 **Keywords**: Emotional Image Generation, Diffusion Models, Semantic Coherence, MLLM Labeling, HiLoRA  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/coemogen_towards_semantically-coherent_and_scalable_emotional_image_content_gene/](https://en.papernotes.org/ICLR2026/image_generation/coemogen_towards_semantically-coherent_and_scalable_emotional_image_content_gene/)  
 
 ## TL;DR
 CoEmoGen transforms abstract emotions into sentence-level, contextually coherent visual semantic descriptions. By utilizing hierarchical LoRA within Stable Diffusion, it simultaneously models polarity-shared low-level visual styles and specific emotion-unique high-level semantics, leading to images that align better with target emotions and exhibit more natural semantics and scalability than methods like EmoGen.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 58dfa0d5331f32b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/advancing_compositional_awareness_in_clip_with_efficient_fin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/advancing_compositional_awareness_in_clip_with_efficient_fin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Advancing Compositional Awareness in CLIP with Efficient Fine-Tuning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.24424](https://arxiv.org/abs/2505.24424)  
 **Code**: [https://clic-compositional-clip.github.io/](https://clic-compositional-clip.github.io/)  
 **Area**: Multimodal VLM / CLIP Fine-Tuning
-**Keywords**: CLIP compositional reasoning, SugarCrepe++, image concatenation, hard negatives, contrastive learning
+**Keywords**: CLIP compositional reasoning, SugarCrepe++, image concatenation, hard negatives, contrastive learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/advancing_compositional_awareness_in_clip_with_efficient_fin/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/advancing_compositional_awareness_in_clip_with_efficient_fin/)  
 
 ## TL;DR
 

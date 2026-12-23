@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 4118166eba4d099d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/icecache_memory-efficient_kv-cache_management_for_long-sequence_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/icecache_memory-efficient_kv-cache_management_for_long-sequence_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # IceCache: Memory-Efficient KV-cache Management for Long-Sequence LLMs
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 4118166eba4d099d
 **Code**: [https://yuzhenmao.github.io/IceCache/](https://yuzhenmao.github.io/IceCache/)  
 **Area**: LLM Inference Acceleration / KV-cache Management / Long-sequence Generation  
 **Keywords**: KV-cache offloading, PagedAttention, semantic clustering, approximate nearest neighbor search, multi-level DCI, long-context inference  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/icecache_memory-efficient_kv-cache_management_for_long-sequence_llms/](https://en.papernotes.org/ICLR2026/llm_efficiency/icecache_memory-efficient_kv-cache_management_for_long-sequence_llms/)  
 
 ## TL;DR
 IceCache integrates "clustering tokens by semantic similarity" with the paging mechanism of PagedAttention. By utilizing an incrementally updatable multi-level DCI tree, it packs semantically similar tokens into the same physical memory pages. This ensures that relevant tokens are highly co-located during query-aware retrieval, significantly improving hit rates and maintaining near-full cache accuracy with lower latency while using only 25% of the KV-cache budget.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 9faee65d84d5c1f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/object_detection/automated_model_evaluation_for_object_detection_via_prediction_consistency_and_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/object_detection/automated_model_evaluation_for_object_detection_via_prediction_consistency_and_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # Automated Model Evaluation for Object Detection via Prediction Consistency and Reliability
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.12082](https://arxiv.org/abs/2508.12082)  
 **Code**: [GitHub](https://github.com/YonseiML/autoeval-det)  
 **Area**: Object Detection / Model Evaluation
-**Keywords**: Automated Model Evaluation, object detection, NMS, Prediction Consistency, Reliability
+**Keywords**: Automated Model Evaluation, object detection, NMS, Prediction Consistency, Reliability  
+**Web**: [https://en.papernotes.org/ICCV2025/object_detection/automated_model_evaluation_for_object_detection_via_prediction_consistency_and_r/](https://en.papernotes.org/ICCV2025/object_detection/automated_model_evaluation_for_object_detection_via_prediction_consistency_and_r/)  
 
 ## TL;DR
 This paper proposes PCR (Prediction Consistency and Reliability), an automated evaluation method that estimates object detection model performance without human annotations. PCR analyzes the spatial consistency and confidence reliability of bounding boxes before and after NMS to estimate mAP, and constructs a corruption-based meta-dataset for more realistic and scalable evaluation.

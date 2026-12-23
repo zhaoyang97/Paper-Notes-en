@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: bc725ab5de13b075
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/retimegs_continuous-time_reconstruction_of_4d_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/retimegs_continuous-time_reconstruction_of_4d_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # RetimeGS: Continuous-Time Reconstruction of 4D Gaussian Splatting
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.13783](https://arxiv.org/abs/2603.13783)  
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 4D Gaussian Splatting, Dynamic Scene Reconstruction, Temporal Interpolation, Optical Flow Supervision, Catmull-Rom Spline, Temporal Aliasing
+**Keywords**: 4D Gaussian Splatting, Dynamic Scene Reconstruction, Temporal Interpolation, Optical Flow Supervision, Catmull-Rom Spline, Temporal Aliasing  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/retimegs_continuous-time_reconstruction_of_4d_gaussian_splatting/](https://en.papernotes.org/CVPR2026/3d_reconstruction/retimegs_continuous-time_reconstruction_of_4d_gaussian_splatting/)  
 
 ## TL;DR
 

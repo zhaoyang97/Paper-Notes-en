@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7d1c95e5ecb0de7b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/mat-agent_adaptive_multi-agent_training_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/mat-agent_adaptive_multi-agent_training_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # MAT-Agent: Adaptive Multi-Agent Training Optimization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.17845](https://arxiv.org/abs/2510.17845)  
 **Code**: None  
 **Area**: Agent
-**Keywords**: multi-agent systems, training optimization, multi-label classification, reinforcement learning, dynamic configuration
+**Keywords**: multi-agent systems, training optimization, multi-label classification, reinforcement learning, dynamic configuration  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/mat-agent_adaptive_multi-agent_training_optimization/](https://en.papernotes.org/NeurIPS2025/llm_agent/mat-agent_adaptive_multi-agent_training_optimization/)  
 
 ## TL;DR
 This paper proposes MAT-Agent, a multi-agent framework consisting of four autonomous agents responsible for data augmentation, optimizer selection, learning rate scheduling, and loss function selection, respectively. The framework dynamically adjusts training configurations during the training process, employing DQN to learn policies as a replacement for conventional static hyperparameter configurations, and achieves state-of-the-art performance on multi-label image classification tasks.

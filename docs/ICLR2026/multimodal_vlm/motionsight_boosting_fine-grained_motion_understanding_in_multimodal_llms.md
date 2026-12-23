@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 3304cd65e8984b3c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/motionsight_boosting_fine-grained_motion_understanding_in_multimodal_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/motionsight_boosting_fine-grained_motion_understanding_in_multimodal_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # MotionSight: Boosting Fine-Grained Motion Understanding in Multimodal LLMs
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 3304cd65e8984b3c
 **Code**: [https://nju-pcalab.github.io/projects/MotionSight](https://nju-pcalab.github.io/projects/MotionSight)  
 **Area**: Multimodal Video Understanding / MLLM Visual Prompting  
 **Keywords**: Fine-grained motion understanding, Visual Prompting, Visual Spotlight, Motion Blur, Object/Camera Motion Decoupling, MotionVid-QA  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/motionsight_boosting_fine-grained_motion_understanding_in_multimodal_llms/](https://en.papernotes.org/ICLR2026/multimodal_vlm/motionsight_boosting_fine-grained_motion_understanding_in_multimodal_llms/)  
 
 ## TL;DR
 MotionSight proposes a **training-free video visual prompting method** that uses "Visual Spotlights" to amplify object motion and "Synthetic Motion Blur" to amplify camera motion. By decoupling these two types of signals and feeding them into off-the-shelf MLLMs, it significantly improves fine-grained motion understanding. Furthermore, it distills the first large-scale fine-grained motion dataset, MotionVid-QA (40K videos / 87K QA), to train MotionChat.

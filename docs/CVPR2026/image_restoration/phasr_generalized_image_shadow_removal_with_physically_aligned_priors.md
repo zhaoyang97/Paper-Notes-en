@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cdb19abf388a5949
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/phasr_generalized_image_shadow_removal_with_physically_aligned_priors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/phasr_generalized_image_shadow_removal_with_physically_aligned_priors/) for clean math rendering, diagrams, and cross-venue search.
+
 # PhaSR: Generalized Image Shadow Removal with Physically Aligned Priors
 
 **Conference**: CVPR 2026  
 **arXiv**: [2601.17470](https://arxiv.org/abs/2601.17470)  
 **Code**: [https://github.com/ming053l/PhaSR](https://github.com/ming053l/PhaSR)  
 **Area**: Image Restoration  
-**Keywords**: Shadow Removal, Retinex Decomposition, Differential Attention, Geometric-Semantic Prior Alignment, Ambient Light Normalization
+**Keywords**: Shadow Removal, Retinex Decomposition, Differential Attention, Geometric-Semantic Prior Alignment, Ambient Light Normalization  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/phasr_generalized_image_shadow_removal_with_physically_aligned_priors/](https://en.papernotes.org/CVPR2026/image_restoration/phasr_generalized_image_shadow_removal_with_physically_aligned_priors/)  
 
 ## TL;DR
 The PhaSR framework is proposed to achieve generalized shadow removal—ranging from single-source direct shadows to multi-source ambient light scenes—through dual-level physical prior alignment. This includes global-level PAN, which performs parameter-free Retinex decomposition to suppress color bias, and local-level GSRA, which utilizes differential attention to align DepthAnything geometric priors with DINO-v2 semantic embeddings. PhaSR achieves SOTA performance on WSRD+ and Ambient6K with the lowest FLOPs.

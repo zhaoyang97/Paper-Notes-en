@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c512976cbd09bced
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/nudging_inference_time_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/nudging_inference_time_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Nudging: Inference-time Alignment of LLMs via Guided Decoding
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.09300](https://arxiv.org/abs/2410.09300)  
 **Code**: [https://fywalter.github.io/nudging/](https://fywalter.github.io/nudging/)  
 **Area**: LLM Alignment  
-**Keywords**: Inference-time alignment, guided decoding, training-free, token-level collaboration, model composition
+**Keywords**: Inference-time alignment, guided decoding, training-free, token-level collaboration, model composition  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/nudging_inference_time_alignment/](https://en.papernotes.org/ACL2025/llm_nlp/nudging_inference_time_alignment/)  
 
 ## TL;DR
 

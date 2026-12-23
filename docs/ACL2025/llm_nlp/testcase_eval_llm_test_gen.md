@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 07c027c3d06bf66a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/testcase_eval_llm_test_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/testcase_eval_llm_test_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # TestCase-Eval: A Systematic Evaluation of Fault Coverage and Exposure
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 07c027c3d06bf66a
 **Code**: [FlowRays/TestCase-Eval](https://github.com/FlowRays/TestCase-Eval)  
 **Area**: LLM/NLP  
 **Keywords**: Test case generation, LLM evaluation, fault coverage, fault exposure, competitive programming  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/testcase_eval_llm_test_gen/](https://en.papernotes.org/ACL2025/llm_nlp/testcase_eval_llm_test_gen/)  
 
 ## TL;DR
 

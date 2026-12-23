@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 29efde1a7b395c98
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/speakersleuth_can_large_audio-language_models_judge_speaker_consistency_across_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/speakersleuth_can_large_audio-language_models_judge_speaker_consistency_across_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpeakerSleuth: Can Large Audio-Language Models Judge Speaker Consistency across Multi-turn Dialogues?
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.04029](https://arxiv.org/abs/2601.04029)  
 **Code**: [https://github.com/holi-lab/SpeakerSleuth](https://github.com/holi-lab/SpeakerSleuth)  
 **Area**: Audio & Speech  
-**Keywords**: Large Audio-Language Models, Speaker Consistency, Multi-turn Dialogue, Benchmark, Modality Bias
+**Keywords**: Large Audio-Language Models, Speaker Consistency, Multi-turn Dialogue, Benchmark, Modality Bias  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/speakersleuth_can_large_audio-language_models_judge_speaker_consistency_across_m/](https://en.papernotes.org/ACL2026/audio_speech/speakersleuth_can_large_audio-language_models_judge_speaker_consistency_across_m/)  
 
 ## TL;DR
 

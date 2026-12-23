@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5aee5eb5b2db4506
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/physics/pinnfluence_interpreting_pinns_through_influence_functions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/physics/pinnfluence_interpreting_pinns_through_influence_functions/) for clean math rendering, diagrams, and cross-venue search.
+
 # PINNfluence: Interpreting PINNs Through Influence Functions
 
 **Conference**: ICML 2026  
 **arXiv**: [2409.08958](https://arxiv.org/abs/2409.08958)  
 **Code**: https://github.com/aleks-krasowski/pinnfluence  
 **Area**: Scientific Computing / Physics-Informed Neural Networks / Interpretability  
-**Keywords**: PINN Diagnostics, Influence Functions, Training Data Attribution, Loss Decomposition, Temporal Causality Metrics
+**Keywords**: PINN Diagnostics, Influence Functions, Training Data Attribution, Loss Decomposition, Temporal Causality Metrics  
+**Web**: [https://en.papernotes.org/ICML2026/physics/pinnfluence_interpreting_pinns_through_influence_functions/](https://en.papernotes.org/ICML2026/physics/pinnfluence_interpreting_pinns_through_influence_functions/)  
 
 ## TL;DR
 This paper extends Influence Functions, a training data attribution method, to Physics-Informed Neural Networks (PINNs), proposing PINNfluence. By using linearized leave-one-out perturbation estimation, it attributes the prediction, loss, or physical quantities of a PINN simultaneously to each training point and each loss component. Based on this, it constructs a set of diagnostic metrics (loss component ratios, cancellation scores, temporal causality metrics, etc.) that consistently distinguish between "well-trained" and "poorly-trained" PINNs across five time-dependent PDEs, providing structural diagnostics that residual analysis fails to identify.

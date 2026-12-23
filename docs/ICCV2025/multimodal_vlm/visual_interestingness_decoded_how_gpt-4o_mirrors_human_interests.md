@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ae57452b8615ab84
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/visual_interestingness_decoded_how_gpt-4o_mirrors_human_interests/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/visual_interestingness_decoded_how_gpt-4o_mirrors_human_interests/) for clean math rendering, diagrams, and cross-venue search.
+
 # Visual Interestingness Decoded: How GPT-4o Mirrors Human Interests
 
 **Conference**: ICCV2025  
 **arXiv**: [2510.13316](https://arxiv.org/abs/2510.13316)  
 **Code**: [https://github.com/fiabdu/Visual-Interestingness-Decoded](https://github.com/fiabdu/Visual-Interestingness-Decoded)  
 **Area**: Multimodal VLMs / Visual Understanding  
-**Keywords**: Visual Interestingness, GPT-4o, Large Multimodal Models, Human-AI Alignment, Learning to Rank
+**Keywords**: Visual Interestingness, GPT-4o, Large Multimodal Models, Human-AI Alignment, Learning to Rank  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/visual_interestingness_decoded_how_gpt-4o_mirrors_human_interests/](https://en.papernotes.org/ICCV2025/multimodal_vlm/visual_interestingness_decoded_how_gpt-4o_mirrors_human_interests/)  
 
 ## TL;DR
 This work systematically investigates the extent to which large multimodal models such as GPT-4o understand the subjective visual concept of "visual interestingness." The study reveals a moderate positive correlation between GPT-4o and human judgments (73.8% pairwise image agreement rate). Furthermore, it proposes leveraging GPT-4o to automatically annotate image pairs to train a learning-to-rank model for predicting visual interestingness, outperforming all existing methods.

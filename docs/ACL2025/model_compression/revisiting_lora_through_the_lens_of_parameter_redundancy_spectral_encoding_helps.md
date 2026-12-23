@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ba1b5e3fe6d678e0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/revisiting_lora_through_the_lens_of_parameter_redundancy_spectral_encoding_helps/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/revisiting_lora_through_the_lens_of_parameter_redundancy_spectral_encoding_helps/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting LoRA through the Lens of Parameter Redundancy: Spectral Encoding Helps
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.16787](https://arxiv.org/abs/2506.16787)  
 **Code**: None  
 **Area**: Model Compression  
-**Keywords**: LoRA, parameter-efficient fine-tuning, spectral encoding, sparse learning, low-rank adaptation
+**Keywords**: LoRA, parameter-efficient fine-tuning, spectral encoding, sparse learning, low-rank adaptation  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/revisiting_lora_through_the_lens_of_parameter_redundancy_spectral_encoding_helps/](https://en.papernotes.org/ACL2025/model_compression/revisiting_lora_through_the_lens_of_parameter_redundancy_spectral_encoding_helps/)  
 
 ## TL;DR
 

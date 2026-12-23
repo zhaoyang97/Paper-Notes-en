@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4b8b655bc1b405ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/ultra-360_unconstrained_dataset_for_large-scale_temporal_3d_reconstruction_acros/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/ultra-360_unconstrained_dataset_for_large-scale_temporal_3d_reconstruction_acros/) for clean math rendering, diagrams, and cross-venue search.
+
 # ULTRA-360: Unconstrained Dataset for Large-scale Temporal 3D Reconstruction across Altitudes and Omnidirectional Views
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7W2w6pPvGA](https://openreview.net/forum?id=7W2w6pPvGA)  
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Large-scale 3D reconstruction, Temporal scene reconstruction, Omnidirectional view, Multi-altitude collection, Camera calibration
+**Keywords**: Large-scale 3D reconstruction, Temporal scene reconstruction, Omnidirectional view, Multi-altitude collection, Camera calibration  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/ultra-360_unconstrained_dataset_for_large-scale_temporal_3d_reconstruction_acros/](https://en.papernotes.org/ICLR2026/3d_reconstruction/ultra-360_unconstrained_dataset_for_large-scale_temporal_3d_reconstruction_acros/)  
 
 ## TL;DR
 ULTRA-360 constructs a large-scale real-world image dataset covering campus-level buildings, four-season appearances, ground-level and aerial multi-altitude views, and perspective and 360-degree cameras. Using a semi-automatic calibration pipeline and multi-category reconstruction benchmarks, it reveals key shortcomings in current large-scale temporal 3D/4D reconstruction regarding cross-altitude matching, doppelganger disambiguation, densification, and multi-appearance modeling.

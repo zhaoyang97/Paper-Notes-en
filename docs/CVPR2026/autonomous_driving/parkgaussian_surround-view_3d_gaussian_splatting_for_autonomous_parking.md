@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c0875bd02ec6bfe7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/parkgaussian_surround-view_3d_gaussian_splatting_for_autonomous_parking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/parkgaussian_surround-view_3d_gaussian_splatting_for_autonomous_parking/) for clean math rendering, diagrams, and cross-venue search.
+
 # ParkGaussian: Surround-view 3D Gaussian Splatting for Autonomous Parking
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wei_ParkGaussian_Surround-view_3D_Gaussian_Splatting_for_Autonomous_Parking_CVPR_2026_paper.html)  
 **Code**: https://github.com/wm-research/ParkGaussian  
 **Area**: Autonomous Driving  
-**Keywords**: Automated valet parking, 3D Gaussian Splatting, surround-view fisheye, parking slot detection, differentiable IPM
+**Keywords**: Automated valet parking, 3D Gaussian Splatting, surround-view fisheye, parking slot detection, differentiable IPM  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/parkgaussian_surround-view_3d_gaussian_splatting_for_autonomous_parking/](https://en.papernotes.org/CVPR2026/autonomous_driving/parkgaussian_surround-view_3d_gaussian_splatting_for_autonomous_parking/)  
 
 ## TL;DR
 Targeting "crowded, GPS-denied, and low-light" underground garage scenarios, this work first establishes ParkRecon3D, the first 3D reconstruction benchmark for parking (four-way surround-view fisheye + 60,000 parking slot annotations). It then proposes ParkGaussian, which adapts 3DGS to fisheye cameras via UT projection, converts rendering results to Birds-Eye-View (BEV) using differentiable IPM, and employs a frozen parking slot detector for teacher-student guidance to perform "parking-aware reconstruction." This ensures the reconstruction is not only visually high-fidelity but also maintains perceptual consistency for downstream parking slot detection.

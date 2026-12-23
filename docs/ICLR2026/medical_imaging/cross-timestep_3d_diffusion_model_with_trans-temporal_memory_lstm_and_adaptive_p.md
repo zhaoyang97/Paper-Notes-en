@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1cdb0a7180614a21
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/cross-timestep_3d_diffusion_model_with_trans-temporal_memory_lstm_and_adaptive_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/cross-timestep_3d_diffusion_model_with_trans-temporal_memory_lstm_and_adaptive_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-Timestep: 3D Diffusion Model with Trans-temporal Memory LSTM and Adaptive Priori Decoding Strategy for Medical Segmentation
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=TE3asYO8PQ](https://openreview.net/forum?id=TE3asYO8PQ)  
 **Code**: https://github.com/Wushangqian404/Cross-Timestep  
 **Area**: Medical Imaging / Diffusion Models / 3D Segmentation  
-**Keywords**: 3D Medical Segmentation, Diffusion Models, Initial-stage Collapse, Cross-timestep Memory, Time-weighted Prior
+**Keywords**: 3D Medical Segmentation, Diffusion Models, Initial-stage Collapse, Cross-timestep Memory, Time-weighted Prior  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/cross-timestep_3d_diffusion_model_with_trans-temporal_memory_lstm_and_adaptive_p/](https://en.papernotes.org/ICLR2026/medical_imaging/cross-timestep_3d_diffusion_model_with_trans-temporal_memory_lstm_and_adaptive_p/)  
 
 ## TL;DR
 To address the two major issues of "initial-stage collapse" at high-noise starting points and isolated timesteps when applying diffusion models to 3D medical segmentation, this paper proposes Cross-Timestep. It utilizes an "Adaptive Priori Decoding Strategy (APDS)" to inject time-decaying structural priors from conditional images to stabilize the initial stages of reverse diffusion, and a "Trans-temporal Memory LSTM (tLSTM)" to explicitly pass low-frequency structures and uncertainty saliency across timesteps. It comprehensively outperforms existing SOTA on two multi-center nasopharyngeal carcinoma datasets.

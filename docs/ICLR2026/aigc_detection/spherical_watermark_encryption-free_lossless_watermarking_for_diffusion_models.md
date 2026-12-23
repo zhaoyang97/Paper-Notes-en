@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3d7c78ea4973a956
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/aigc_detection/spherical_watermark_encryption-free_lossless_watermarking_for_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/aigc_detection/spherical_watermark_encryption-free_lossless_watermarking_for_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spherical Watermark: Encryption-Free, Lossless Watermarking for Diffusion Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 3d7c78ea4973a956
 **Code**: None  
 **Area**: AIGC Detection / Diffusion Model Watermarking / Content Provenance  
 **Keywords**: Lossless Watermarking, Diffusion Models, Spherical Mapping, Content Provenance, Encryption-Free  
+**Web**: [https://en.papernotes.org/ICLR2026/aigc_detection/spherical_watermark_encryption-free_lossless_watermarking_for_diffusion_models/](https://en.papernotes.org/ICLR2026/aigc_detection/spherical_watermark_encryption-free_lossless_watermarking_for_diffusion_models/)  
 
 ## TL;DR
 This paper proposes Spherical Watermark: an encryption-free, lossless watermarking framework for diffusion models. It mixes binary watermarks into high-entropy codes, which are then precisely transformed into standard Gaussian noise via "projection to the unit sphere → orthogonal rotation → Chi-squared radius scaling" to serve as the initial noise. This method requires no weight modification or per-image key storage, outperforming both lossy and lossless baselines in fidelity, provenance accuracy, computational efficiency, and robustness against attacks.

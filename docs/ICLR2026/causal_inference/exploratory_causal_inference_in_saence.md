@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 7406316c3bf99549
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/exploratory_causal_inference_in_saence/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/exploratory_causal_inference_in_saence/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploratory Causal Inference in SAEnce
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 7406316c3bf99549
 **Code**: To be confirmed  
 **Area**: Causal Inference / Interpretability  
 **Keywords**: Exploratory Causal Inference, Sparse Autoencoders, Foundation Models, Multiple Hypothesis Testing, Treatment Effect Discovery, Neural Effect Search  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/exploratory_causal_inference_in_saence/](https://en.papernotes.org/ICLR2026/causal_inference/exploratory_causal_inference_in_saence/)  
 
 ## TL;DR
 This paper proposes the "Exploratory Causal Inference" paradigm: rather than requiring scientists to presuppose which effects to measure, it uses foundation models + Sparse Autoencoders (SAEs) to map high-dimensional raw observations (e.g., ant behavior videos) into interpretable neural channels. Then, a recursive hierarchical testing algorithm titled **Neural Effect Search** automatically discovers unknown outcome variables from data that are truly affected by the treatment in Randomized Controlled Trials (RCTs).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f5af2cb9a0a57726
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_efficiency/hn-mvts_hypernetwork-based_multivariate_time_series_forecasting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_efficiency/hn-mvts_hypernetwork-based_multivariate_time_series_forecasting/) for clean math rendering, diagrams, and cross-venue search.
+
 # HN-MVTS: HyperNetwork-based Multivariate Time Series Forecasting
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.08340](https://arxiv.org/abs/2511.08340)  
 **Code**: [github.com/av-savchenko/HN-MVTS](https://github.com/av-savchenko/HN-MVTS)  
 **Area**: Time Series
-**Keywords**: Multivariate time series forecasting, HyperNetwork, channel dependence, channel independence, plug-and-play
+**Keywords**: Multivariate time series forecasting, HyperNetwork, channel dependence, channel independence, plug-and-play  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_efficiency/hn-mvts_hypernetwork-based_multivariate_time_series_forecasting/](https://en.papernotes.org/AAAI2026/llm_efficiency/hn-mvts_hypernetwork-based_multivariate_time_series_forecasting/)  
 
 ## TL;DR
 

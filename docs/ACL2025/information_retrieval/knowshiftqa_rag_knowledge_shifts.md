@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a839d7289947858c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/knowshiftqa_rag_knowledge_shifts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/knowshiftqa_rag_knowledge_shifts/) for clean math rendering, diagrams, and cross-venue search.
+
 # KnowShiftQA: How Robust are RAG Systems when Textbook Knowledge Shifts in K-12 Education?
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.08985](https://arxiv.org/abs/2412.08985)  
 **Code**: [GitHub](https://github.com/HKUST-KnowComp/KnowShiftQA)  
 **Area**: Retrieval-Augmented Generation / Educational Question Answering / Knowledge Conflict  
-**Keywords**: RAG Robustness, Knowledge Shift, K-12 Education, Hypothetical Knowledge Update, Contextual Knowledge Integration
+**Keywords**: RAG Robustness, Knowledge Shift, K-12 Education, Hypothetical Knowledge Update, Contextual Knowledge Integration  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/knowshiftqa_rag_knowledge_shifts/](https://en.papernotes.org/ACL2025/information_retrieval/knowshiftqa_rag_knowledge_shifts/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e349c6eb34a71a75
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/adept_continual_pretraining_via_adaptive_expansion_and_dynamic_decoupled_tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/adept_continual_pretraining_via_adaptive_expansion_and_dynamic_decoupled_tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # ADEPT: Continual Pretraining via Adaptive Expansion and Dynamic Decoupled Tuning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=vcWDDfA4Ev](https://openreview.net/forum?id=vcWDDfA4Ev)  
 **Code**: https://github.com/PuppyKnightUniversity/ADEPT.git  
 **Area**: LLM Pretraining / Continual Pretraining / Domain Adaptation  
-**Keywords**: Continual Pretraining, Catastrophic Forgetting, Layer Expansion, Functional Specialization, Decoupled Tuning
+**Keywords**: Continual Pretraining, Catastrophic Forgetting, Layer Expansion, Functional Specialization, Decoupled Tuning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/adept_continual_pretraining_via_adaptive_expansion_and_dynamic_decoupled_tuning/](https://en.papernotes.org/ICLR2026/llm_pretraining/adept_continual_pretraining_via_adaptive_expansion_and_dynamic_decoupled_tuning/)  
 
 ## TL;DR
 ADEPT discovers that the contributions of different layers and parameter units in LLMs to "general competence" are highly non-uniform. Consequently, it only replicates the layers least important to the general domain to create new capacity and assigns asymmetric learning rates within these expanded layers based on unit importance. In continual pretraining (CPT) for math and medical domains, this method injects new knowledge with almost no damage to general competence—tuning only 15% of parameters in less than 50% of the training time, yet achieving 5.76% higher performance on general benchmarks and 5.58% higher on domain benchmarks compared to full-parameter CPT.

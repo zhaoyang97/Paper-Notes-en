@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fd0f737796cf74d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/diffusion-classifier_synergy_reward-aligned_learning_via_mutual_boosting_loop_fo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/diffusion-classifier_synergy_reward-aligned_learning_via_mutual_boosting_loop_fo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion-Classifier Synergy: Reward-Aligned Learning via Mutual Boosting Loop for FSCIL
 
 **Conference**: NEURIPS2025  
 **arXiv**: [2510.03608](https://arxiv.org/abs/2510.03608)  
 **Code**: None  
 **Area**: few-shot learning / incremental learning  
-**Keywords**: Few-Shot Class-Incremental Learning, diffusion model, Reward-Aligned Generation, Mutual Boosting Loop, data augmentation
+**Keywords**: Few-Shot Class-Incremental Learning, diffusion model, Reward-Aligned Generation, Mutual Boosting Loop, data augmentation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/diffusion-classifier_synergy_reward-aligned_learning_via_mutual_boosting_loop_fo/](https://en.papernotes.org/NeurIPS2025/image_generation/diffusion-classifier_synergy_reward-aligned_learning_via_mutual_boosting_loop_fo/)  
 
 ## TL;DR
 This paper proposes the Diffusion-Classifier Synergy (DCS) framework, which establishes a closed-loop mutual boosting cycle between a diffusion model and a classifier. A multi-level reward function (feature-level + logits-level) guides the diffusion model to generate images most beneficial to the classifier, achieving state-of-the-art performance on FSCIL benchmarks.

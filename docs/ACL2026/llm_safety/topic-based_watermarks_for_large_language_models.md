@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fb4c23ee606361bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/topic-based_watermarks_for_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/topic-based_watermarks_for_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Topic-Based Watermarks for Large Language Models
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2404.02138](https://arxiv.org/abs/2404.02138)  
 **Code**: [GitHub](https://github.com/ANCP2021/Topic-Based-Watermarks)  
 **Area**: AI Safety / Text Watermarking  
-**Keywords**: Text Watermarking, Topic Alignment, Semantic Partitioning, Paraphrastic Robustness, Lightweight Detection
+**Keywords**: Text Watermarking, Topic Alignment, Semantic Partitioning, Paraphrastic Robustness, Lightweight Detection  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/topic-based_watermarks_for_large_language_models/](https://en.papernotes.org/ACL2026/llm_safety/topic-based_watermarks_for_large_language_models/)  
 
 ## TL;DR
 

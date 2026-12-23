@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8d367bcc6fefce2a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/medmo_grounding_and_understanding_multimodal_large_language_model_for_medical_im/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/medmo_grounding_and_understanding_multimodal_large_language_model_for_medical_im/) for clean math rendering, diagrams, and cross-venue search.
+
 # MedMO: Grounding and Understanding Multimodal Large Language Model for Medical Images
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Deria_MedMO_Grounding_and_Understanding_Multimodal_Large_Language_Model_for_Medical_CVPR_2026_paper.html)  
 **Code**: https://github.com/genmilab/MedMO (Available)  
 **Area**: Medical Imaging / Multimodal VLM  
-**Keywords**: Medical Multimodal Large Language Models, Visual Grounding, Multi-stage Post-training, Bounding Box Reward, Verifiable Reward Reinforcement Learning
+**Keywords**: Medical Multimodal Large Language Models, Visual Grounding, Multi-stage Post-training, Bounding Box Reward, Verifiable Reward Reinforcement Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/medmo_grounding_and_understanding_multimodal_large_language_model_for_medical_im/](https://en.papernotes.org/CVPR2026/medical_imaging/medmo_grounding_and_understanding_multimodal_large_language_model_for_medical_im/)  
 
 ## TL;DR
 MedMO utilizes Qwen3-VL as its base model and undergoes a four-stage post-training process using 26M+ cross-modal medical data: "General Medical SFT → High-resolution Grounding SFT → Instruction Tuning → GRPO Reinforcement Learning with Bounding Box Rewards." This approach unifies medical image understanding (VQA / QA / Report Generation) and fine-grained spatial localization (Bbox grounding) into an open-source VLM, outperforming existing open-source medical MLLMs across multiple clinical tasks.

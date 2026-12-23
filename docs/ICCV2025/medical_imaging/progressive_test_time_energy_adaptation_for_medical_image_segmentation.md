@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a6dd43a226e0e90e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/medical_imaging/progressive_test_time_energy_adaptation_for_medical_image_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/medical_imaging/progressive_test_time_energy_adaptation_for_medical_image_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Progressive Test Time Energy Adaptation for Medical Image Segmentation
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.16616](https://arxiv.org/abs/2503.16616)  
 **Code**: None  
 **Area**: Medical Imaging
-**Keywords**: test-time adaptation, energy-based model, medical image segmentation, domain shift, shape prior
+**Keywords**: test-time adaptation, energy-based model, medical image segmentation, domain shift, shape prior  
+**Web**: [https://en.papernotes.org/ICCV2025/medical_imaging/progressive_test_time_energy_adaptation_for_medical_image_segmentation/](https://en.papernotes.org/ICCV2025/medical_imaging/progressive_test_time_energy_adaptation_for_medical_image_segmentation/)  
 
 ## TL;DR
 

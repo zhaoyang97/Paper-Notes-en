@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 18adae379552b8c7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/self_supervised/spend_wisely_maximizing_post-training_gains_in_iterative_synthetic_data_bootstra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/self_supervised/spend_wisely_maximizing_post-training_gains_in_iterative_synthetic_data_bootstra/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spend Wisely: Maximizing Post-Training Gains in Iterative Synthetic Data Bootstrapping
 
 **Conference**: NeurIPS 2025 Spotlight  
@@ -25,6 +28,7 @@ content_hash: 18adae379552b8c7
 **Code**: Not released  
 **Area**: Image Restoration  
 **Keywords**: synthetic data, iterative bootstrapping, budget allocation strategy, exponential growth strategy, diffusion models, large language models, post-training optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/self_supervised/spend_wisely_maximizing_post-training_gains_in_iterative_synthetic_data_bootstra/](https://en.papernotes.org/NeurIPS2025/self_supervised/spend_wisely_maximizing_post-training_gains_in_iterative_synthetic_data_bootstra/)  
 
 ## TL;DR
 

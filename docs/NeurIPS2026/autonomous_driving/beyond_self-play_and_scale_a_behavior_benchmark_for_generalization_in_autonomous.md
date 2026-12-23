@@ -13,6 +13,9 @@ date: 2026-10-27
 content_hash: 2a728fe5577191ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/autonomous_driving/beyond_self-play_and_scale_a_behavior_benchmark_for_generalization_in_autonomous/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/autonomous_driving/beyond_self-play_and_scale_a_behavior_benchmark_for_generalization_in_autonomous/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Self-Play and Scale: A Behavior Benchmark for Generalization in Autonomous Driving
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 2a728fe5577191ac
 **OpenReview**: [https://openreview.net/forum?id=Z1EcOqde6o](https://openreview.net/forum?id=Z1EcOqde6o)  
 **Code**: [https://github.com/boschresearch/behavior-bench/](https://github.com/boschresearch/behavior-bench/)  
 **Area**: Autonomous Driving
-**Keywords**: autonomous driving, planning benchmark, reinforcement learning generalization, behavioral diversity, hybrid planner
+**Keywords**: autonomous driving, planning benchmark, reinforcement learning generalization, behavioral diversity, hybrid planner  
+**Web**: [https://en.papernotes.org/NeurIPS2026/autonomous_driving/beyond_self-play_and_scale_a_behavior_benchmark_for_generalization_in_autonomous/](https://en.papernotes.org/NeurIPS2026/autonomous_driving/beyond_self-play_and_scale_a_behavior_benchmark_for_generalization_in_autonomous/)  
 
 ## TL;DR
 Addressing the disconnection between at-scale RL driving policies and standardized benchmarks, as well as the simplistic traffic behaviors of current evaluations, this paper introduces BehaviorBench—featuring a nuPlan evaluation interface, an interaction-rich WOMD split (Interactive1k), and heterogeneous traffic agents—uncovering self-play RL generalization failures and establishing a robust hybrid PDM+PPO planner.

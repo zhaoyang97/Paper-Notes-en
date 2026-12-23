@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4bde63256c3406ce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/mani-gs_gaussian_splatting_manipulation_with_triangular_mesh/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/mani-gs_gaussian_splatting_manipulation_with_triangular_mesh/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mani-GS: Gaussian Splatting Manipulation with Triangular Mesh
 
 **Conference**: CVPR 2025  
 **arXiv**: [2405.17811](https://arxiv.org/abs/2405.17811)  
 **Code**: Not yet released (see project page)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Mesh Manipulation, Local Triangle Coordinate System, Editable Rendering, Soft-body Simulation
+**Keywords**: 3D Gaussian Splatting, Mesh Manipulation, Local Triangle Coordinate System, Editable Rendering, Soft-body Simulation  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/mani-gs_gaussian_splatting_manipulation_with_triangular_mesh/](https://en.papernotes.org/CVPR2025/3d_reconstruction/mani-gs_gaussian_splatting_manipulation_with_triangular_mesh/)  
 
 ## TL;DR
 Mani-GS proposes a method for manipulating 3D Gaussian Splatting based on triangular meshes. By defining a local coordinate system on each triangle to bind Gaussians, the position, rotation, and scale of Gaussians adaptively adjust when the mesh deforms. This enables various manipulation types such as large deformation, local editing, and soft-body simulation, while maintaining high-quality rendering and showing high tolerance for mesh inaccuracy.

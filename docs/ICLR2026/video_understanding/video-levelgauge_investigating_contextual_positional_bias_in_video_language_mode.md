@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b419ef59aa4ab227
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_understanding/video-levelgauge_investigating_contextual_positional_bias_in_video_language_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_understanding/video-levelgauge_investigating_contextual_positional_bias_in_video_language_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # Video-LevelGauge: Investigating Contextual Positional Bias in Video Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0V0bQi24YC](https://openreview.net/forum?id=0V0bQi24YC)  
 **Code**: https://github.com/Cola-any/Video-LevelGauge (Available)  
 **Area**: Video Understanding / Multimodal VLM / Evaluation Benchmark  
-**Keywords**: Positional Bias, Video Large Language Models, Evaluation Benchmark, Standardized Probes, Context Length
+**Keywords**: Positional Bias, Video Large Language Models, Evaluation Benchmark, Standardized Probes, Context Length  
+**Web**: [https://en.papernotes.org/ICLR2026/video_understanding/video-levelgauge_investigating_contextual_positional_bias_in_video_language_mode/](https://en.papernotes.org/ICLR2026/video_understanding/video-levelgauge_investigating_contextual_positional_bias_in_video_language_mode/)  
 
 ## TL;DR
 This paper proposes Video-LevelGauge, a benchmark specifically designed to evaluate the "contextual positional bias" of Large Video Language Models (LVLMs). By inserting standardized probe clips at different positions within a context, it uses relative scores and bias pattern recognition to quantify whether a model understands the same content consistently across locations. Evaluating 27 SOTA models, it reveals a prevalent preference for the head or near-end positions in open-source models.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dd1acae7726e6b65
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/ucan_unified_convolutional_attention_lightweight_sr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/ucan_unified_convolutional_attention_lightweight_sr/) for clean math rendering, diagrams, and cross-venue search.
+
 # UCAN: Unified Convolutional Attention Network for Expansive Receptive Fields in Lightweight Super-Resolution
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.11680](https://arxiv.org/abs/2603.11680)  
 **Code**: [https://github.com/hokiyoshi/UCAN](https://github.com/hokiyoshi/UCAN)  
 **Area**: Image Restoration / Lightweight Super-Resolution  
-**Keywords**: Lightweight Super-Resolution, Hedgehog Attention, Large Kernel Distillation, Receptive Field Expansion, Parameter Sharing
+**Keywords**: Lightweight Super-Resolution, Hedgehog Attention, Large Kernel Distillation, Receptive Field Expansion, Parameter Sharing  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/ucan_unified_convolutional_attention_lightweight_sr/](https://en.papernotes.org/CVPR2026/image_restoration/ucan_unified_convolutional_attention_lightweight_sr/)  
 
 ## TL;DR
 

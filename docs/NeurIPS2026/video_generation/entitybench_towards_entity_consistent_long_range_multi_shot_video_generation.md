@@ -13,13 +13,17 @@ tags:
   - "multi-agent context management"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/video_generation/entitybench_towards_entity_consistent_long_range_multi_shot_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/video_generation/entitybench_towards_entity_consistent_long_range_multi_shot_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # EntityBench: Towards Entity-Consistent Long-Range Multi-Shot Video Generation
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.15199](https://arxiv.org/abs/2605.15199)  
 **Code**: [https://github.com/catherinehe99/EntityBench](https://github.com/catherinehe99/EntityBench)  
 **Area**: Video Generation  
-**Keywords**: multi-shot video generation, long-range entity consistency, benchmark evaluation, memory-augmented generation, multi-agent context management
+**Keywords**: multi-shot video generation, long-range entity consistency, benchmark evaluation, memory-augmented generation, multi-agent context management  
+**Web**: [https://en.papernotes.org/NeurIPS2026/video_generation/entitybench_towards_entity_consistent_long_range_multi_shot_video_generation/](https://en.papernotes.org/NeurIPS2026/video_generation/entitybench_towards_entity_consistent_long_range_multi_shot_video_generation/)  
 
 ## TL;DR
 To tackle identity drift across characters, objects, and locations in long-range multi-shot video generation, this paper constructs EntityBench—a benchmark of 140 narrative episodes (2,491 shots) with explicit per-shot entity schedules—introduces a three-pillar evaluation framework with 51 metrics and a fidelity gate, and presents EntityMem, a training-free baseline powered by persistent pre-generated entity memory.

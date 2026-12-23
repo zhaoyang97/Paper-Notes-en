@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2f59d22d4d1c3a50
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_generation/draganything_motion_control_for_anything_using_entity_representation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_generation/draganything_motion_control_for_anything_using_entity_representation/) for clean math rendering, diagrams, and cross-venue search.
+
 # DragAnything: Motion Control for Anything using Entity Representation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.07420](https://arxiv.org/abs/2403.07420)  
 **Code**: [https://github.com/showlab/DragAnything](https://github.com/showlab/DragAnything)  
 **Area**: Video Generation  
-**Keywords**: Controllable Video Generation, Motion Control, Entity Representation, Diffusion Models, Trajectory Guidance
+**Keywords**: Controllable Video Generation, Motion Control, Entity Representation, Diffusion Models, Trajectory Guidance  
+**Web**: [https://en.papernotes.org/ECCV2024/video_generation/draganything_motion_control_for_anything_using_entity_representation/](https://en.papernotes.org/ECCV2024/video_generation/draganything_motion_control_for_anything_using_entity_representation/)  
 
 ## TL;DR
 This paper proposes DragAnything, which utilizes the latent space features of diffusion models as Entity Representations to achieve entity-level motion control. It addresses the issue of existing trajectory-driven methods only dragging pixels without being able to precisely control the motion of target objects. DragAnything achieves state-of-the-art (SOTA) FVD/FID metrics on VIPSeg, outperforming DragNUWA by 26% in motion control votes in a user study.

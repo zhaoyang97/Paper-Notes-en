@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 761a4345047fc0b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/breaking_agent_backbones_evaluating_the_security_of_backbone_llms_in_ai_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/breaking_agent_backbones_evaluating_the_security_of_backbone_llms_in_ai_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Breaking Agent Backbones: Evaluating the Security of Backbone LLMs in AI Agents
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=kga18ld70t](https://openreview.net/forum?id=kga18ld70t)  
 **Code**: Open-source benchmark + dataset + evaluation code (The paper promises release, b3 benchmark)  
 **Area**: Agent Security / LLM Security / Security Evaluation  
-**Keywords**: agent security, backbone LLM, threat snapshot, adversarial attack, security benchmark
+**Keywords**: agent security, backbone LLM, threat snapshot, adversarial attack, security benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/breaking_agent_backbones_evaluating_the_security_of_backbone_llms_in_ai_agents/](https://en.papernotes.org/ICLR2026/llm_safety/breaking_agent_backbones_evaluating_the_security_of_backbone_llms_in_ai_agents/)  
 
 ## TL;DR
 The authors propose the **threat snapshots** framework—isolating the exact moment an LLM vulnerability manifests within an AI agent's execution flow. Using 190,000 crowdsourced adversarial attacks to build the **b3 benchmark**, they rank the backbone security of 34 mainstream LLMs. They unearth counter-intuitive findings, such as "reasoning capabilities enhance security, while model size is unrelated to security."

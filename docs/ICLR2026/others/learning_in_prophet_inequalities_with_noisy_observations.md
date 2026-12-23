@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 04aa5b293e1c5707
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/learning_in_prophet_inequalities_with_noisy_observations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/learning_in_prophet_inequalities_with_noisy_observations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning in Prophet Inequalities with Noisy Observations
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 04aa5b293e1c5707
 **Code**: [https://github.com/junghunkim7786/LearningProphetInequalityNoisyObservation](https://github.com/junghunkim7786/LearningProphetInequalityNoisyObservation)  
 **Area**: Learning Theory / Online Decision Making / Optimal Stopping  
 **Keywords**: prophet inequality, optimal stopping, online learning, noisy observations, LCB threshold, competitive ratio  
+**Web**: [https://en.papernotes.org/ICLR2026/others/learning_in_prophet_inequalities_with_noisy_observations/](https://en.papernotes.org/ICLR2026/others/learning_in_prophet_inequalities_with_noisy_observations/)  
 
 ## TL;DR
 In a prophet inequality setting with unknown distributions and "linear contextual rewards" observed with noise, the authors achieve optimal competitive ratios of $1-1/e$ (i.i.d.) and $1/2$ (non-i.i.d.) without offline samples by employing a "learn-as-you-stop" LCB threshold policy.

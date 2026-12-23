@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 016191272ec7b1ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/others/domain_reduction_strategy_for_non-line-of-sight_imaging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/others/domain_reduction_strategy_for_non-line-of-sight_imaging/) for clean math rendering, diagrams, and cross-venue search.
+
 # Domain Reduction Strategy for Non-Line-of-Sight Imaging
 
 **Conference**: ECCV 2024  
 **arXiv**: [2308.10269](https://arxiv.org/abs/2308.10269)  
 **Code**: [GitHub](https://github.com/hyunbo9/domain-reduction-strategy)  
 **Area**: Human Understanding / Computational Imaging  
-**Keywords**: Non-Line-of-Sight Imaging, NLOS, Domain Reduction, Optimization-based Reconstruction, Surface Normals
+**Keywords**: Non-Line-of-Sight Imaging, NLOS, Domain Reduction, Optimization-based Reconstruction, Surface Normals  
+**Web**: [https://en.papernotes.org/ECCV2024/others/domain_reduction_strategy_for_non-line-of-sight_imaging/](https://en.papernotes.org/ECCV2024/others/domain_reduction_strategy_for_non-line-of-sight_imaging/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5e7cb9d6da1ad1e7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/beyond_procedure_substantive_fairness_in_conformal_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/beyond_procedure_substantive_fairness_in_conformal_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Procedure: Substantive Fairness in Conformal Prediction
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 5e7cb9d6da1ad1e7
 **Code**: https://github.com/layer6ai-labs/llm-in-the-loop-conformal-fairness  
 **Area**: Safety  
 **Keywords**: Conformal Prediction, Substantive Fairness, Prediction Set Size Difference, Label Clustering, LLM Evaluator  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/beyond_procedure_substantive_fairness_in_conformal_prediction/](https://en.papernotes.org/ICML2026/llm_safety/beyond_procedure_substantive_fairness_in_conformal_prediction/)  
 
 ## TL;DR
 This paper moves beyond the procedural fairness perspective of Conformal Prediction (CP) to focus on the substantive fairness of downstream decisions. It theoretically proves and experimentally validates that **equalizing prediction set size** (rather than equalizing coverage) is the procedural metric strongly correlated with substantive fairness. It proposes a scalable evaluation framework based on LLM-in-the-loop and a Label-Clustered CP method to effectively balance utility and fairness.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c1d757259e494768
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/video_generation/self-correcting_text-to-video_generation_with_misalignment_detection_and_localiz/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/video_generation/self-correcting_text-to-video_generation_with_misalignment_detection_and_localiz/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Correcting Text-to-Video Generation with Misalignment Detection and Localized Refinement
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2411.15115](https://arxiv.org/abs/2411.15115)  
 **Code**: [video-repair](https://video-repair.github.io/)  
 **Area**: Video Generation  
-**Keywords**: Text-to-Video Generation, Self-Correction, Localized Refinement, Text-Video Alignment, Diffusion Models
+**Keywords**: Text-to-Video Generation, Self-Correction, Localized Refinement, Text-Video Alignment, Diffusion Models  
+**Web**: [https://en.papernotes.org/ACL2026/video_generation/self-correcting_text-to-video_generation_with_misalignment_detection_and_localiz/](https://en.papernotes.org/ACL2026/video_generation/self-correcting_text-to-video_generation_with_misalignment_detection_and_localiz/)  
 
 ## TL;DR
 

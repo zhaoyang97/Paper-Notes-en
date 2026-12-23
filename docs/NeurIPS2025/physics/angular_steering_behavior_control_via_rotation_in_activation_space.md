@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cacf68ef6e6b5589
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/angular_steering_behavior_control_via_rotation_in_activation_space/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/angular_steering_behavior_control_via_rotation_in_activation_space/) for clean math rendering, diagrams, and cross-venue search.
+
 # Angular Steering: Behavior Control via Rotation in Activation Space
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.26243](https://arxiv.org/abs/2510.26243)  
 **Code**: [https://github.com/lone17/angular-steering/](https://github.com/lone17/angular-steering/)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: activation steering, behavior control, rotation transformation, refusal steering, norm preservation
+**Keywords**: activation steering, behavior control, rotation transformation, refusal steering, norm preservation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/angular_steering_behavior_control_via_rotation_in_activation_space/](https://en.papernotes.org/NeurIPS2025/physics/angular_steering_behavior_control_via_rotation_in_activation_space/)  
 
 ## TL;DR
 

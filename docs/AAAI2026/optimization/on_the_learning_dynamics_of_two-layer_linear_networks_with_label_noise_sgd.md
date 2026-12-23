@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 687365243bfca66c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/optimization/on_the_learning_dynamics_of_two-layer_linear_networks_with_label_noise_sgd/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/optimization/on_the_learning_dynamics_of_two-layer_linear_networks_with_label_noise_sgd/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Learning Dynamics of Two-Layer Linear Networks with Label Noise SGD
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2603.10397](https://arxiv.org/abs/2603.10397)  
 **Code**: [https://github.com/a-usually/Label-Noise-SGD](https://github.com/a-usually/Label-Noise-SGD)  
 **Area**: Alignment RLHF / Optimization Theory
-**Keywords**: Label Noise SGD, Learning Dynamics, Lazy-to-Rich Transition, Implicit Bias, Sharpness-Aware Minimization
+**Keywords**: Label Noise SGD, Learning Dynamics, Lazy-to-Rich Transition, Implicit Bias, Sharpness-Aware Minimization  
+**Web**: [https://en.papernotes.org/AAAI2026/optimization/on_the_learning_dynamics_of_two-layer_linear_networks_with_label_noise_sgd/](https://en.papernotes.org/AAAI2026/optimization/on_the_learning_dynamics_of_two-layer_linear_networks_with_label_noise_sgd/)  
 
 ## TL;DR
 

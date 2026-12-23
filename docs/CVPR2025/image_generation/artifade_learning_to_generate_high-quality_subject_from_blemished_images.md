@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fdb8b1b6b6043f4f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/artifade_learning_to_generate_high-quality_subject_from_blemished_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/artifade_learning_to_generate_high-quality_subject_from_blemished_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # ArtiFade: Learning to Generate High-quality Subject from Blemished Images
 
 **Conference**: CVPR 2025  
 **arXiv**: [2409.03745](https://arxiv.org/abs/2409.03745)  
 **Code**: None  
 **Area**: Diffusion Models / Subject-Driven Image Generation  
-**Keywords**: Subject-driven generation, blemished images, watermark removal, Textual Inversion, diffusion model fine-tuning
+**Keywords**: Subject-driven generation, blemished images, watermark removal, Textual Inversion, diffusion model fine-tuning  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/artifade_learning_to_generate_high-quality_subject_from_blemished_images/](https://en.papernotes.org/CVPR2025/image_generation/artifade_learning_to_generate_high-quality_subject_from_blemished_images/)  
 
 ## TL;DR
 

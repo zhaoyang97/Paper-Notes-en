@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: eb0180682f81a2c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/lssf_safety_subspace/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/lssf_safety_subspace/) for clean math rendering, diagrams, and cross-venue search.
+
 # LSSF: Safety Alignment via Low-Rank Safety Subspace Fusion
 
 **Conference**: ACL 2025  
 **arXiv**: [2602.00038](https://arxiv.org/abs/2602.00038)  
 **Code**: None  
 **Area**: LLM Alignment / Safety  
-**Keywords**: safety alignment, low-rank subspace, SVD, fine-tuning robustness, post-hoc safety, singular value entropy
+**Keywords**: safety alignment, low-rank subspace, SVD, fine-tuning robustness, post-hoc safety, singular value entropy  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/lssf_safety_subspace/](https://en.papernotes.org/ACL2025/llm_alignment/lssf_safety_subspace/)  
 
 ## TL;DR
 

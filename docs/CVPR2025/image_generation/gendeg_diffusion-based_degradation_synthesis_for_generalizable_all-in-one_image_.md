@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 78f36d2a3d0d718e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/gendeg_diffusion-based_degradation_synthesis_for_generalizable_all-in-one_image_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/gendeg_diffusion-based_degradation_synthesis_for_generalizable_all-in-one_image_/) for clean math rendering, diagrams, and cross-venue search.
+
 # GenDeg: Diffusion-based Degradation Synthesis for Generalizable All-In-One Image Restoration
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.17687](https://arxiv.org/abs/2411.17687)  
 **Code**: [https://sudraj2002.github.io/gendegpage/](https://sudraj2002.github.io/gendegpage/) (Project Page)  
 **Area**: Image Generation  
-**Keywords**: Image degradation synthesis, diffusion models, All-In-One restoration, out-of-domain generalization, synthetic data
+**Keywords**: Image degradation synthesis, diffusion models, All-In-One restoration, out-of-domain generalization, synthetic data  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/gendeg_diffusion-based_degradation_synthesis_for_generalizable_all-in-one_image_/](https://en.papernotes.org/CVPR2025/image_generation/gendeg_diffusion-based_degradation_synthesis_for_generalizable_all-in-one_image_/)  
 
 ## TL;DR
 This paper proposes GenDeg, a degradation synthesis framework based on Stable Diffusion, which can generate various controllable degradations (haze/rain/snow/motion blur/low-light/raindrops) on arbitrary clean images. By synthesizing over 550k images to construct the GenDS dataset, training All-In-One restoration models on it achieves significant performance improvements on out-of-domain test sets.

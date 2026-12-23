@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 03b2221e918f4240
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/code_intelligence/koco-bench_can_large_language_models_leverage_domain_knowledge_in_software_devel/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/code_intelligence/koco-bench_can_large_language_models_leverage_domain_knowledge_in_software_devel/) for clean math rendering, diagrams, and cross-venue search.
+
 # KoCo-Bench: Can Large Language Models Leverage Domain Knowledge in Software Development?
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.13240](https://arxiv.org/abs/2601.13240)  
 **Code**: [https://github.com/jiangxxxue/KOCO-bench](https://github.com/jiangxxxue/KOCO-bench)  
 **Area**: Information Retrieval  
-**Keywords**: Domain code generation, Benchmark, Domain specialization, Knowledge corpus, Software engineering
+**Keywords**: Domain code generation, Benchmark, Domain specialization, Knowledge corpus, Software engineering  
+**Web**: [https://en.papernotes.org/ACL2026/code_intelligence/koco-bench_can_large_language_models_leverage_domain_knowledge_in_software_devel/](https://en.papernotes.org/ACL2026/code_intelligence/koco-bench_can_large_language_models_leverage_domain_knowledge_in_software_devel/)  
 
 ## TL;DR
 

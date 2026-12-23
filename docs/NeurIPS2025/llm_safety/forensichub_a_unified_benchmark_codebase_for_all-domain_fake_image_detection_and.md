@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3f490aaf2da7530c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/forensichub_a_unified_benchmark_codebase_for_all-domain_fake_image_detection_and/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/forensichub_a_unified_benchmark_codebase_for_all-domain_fake_image_detection_and/) for clean math rendering, diagrams, and cross-venue search.
+
 # ForensicHub: A Unified Benchmark & Codebase for All-Domain Fake Image Detection and Localization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.11003](https://arxiv.org/abs/2505.11003)  
 **Code**: [GitHub](https://github.com/scu-zjz/ForensicHub)  
 **Area**: Safety  
-**Keywords**: Image forgery detection, unified benchmark, Deepfake, AIGC detection, document tampering
+**Keywords**: Image forgery detection, unified benchmark, Deepfake, AIGC detection, document tampering  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/forensichub_a_unified_benchmark_codebase_for_all-domain_fake_image_detection_and/](https://en.papernotes.org/NeurIPS2025/llm_safety/forensichub_a_unified_benchmark_codebase_for_all-domain_fake_image_detection_and/)  
 
 ## TL;DR
 ForensicHub introduces the first unified benchmark platform spanning all domains (Deepfake/IMDL/AIGC/Document Tampering) for fake image detection and localization, encompassing 4 tasks, 23 datasets, 42 models, 6 backbone networks, and 11 GPU-accelerated evaluation metrics. Through a modular architecture and adapter design, it bridges domain silos and conducts 16 cross-domain evaluations to derive 8 key insights.

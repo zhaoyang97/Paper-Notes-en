@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ead71c5a80f48251
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/localization_slam/pointrepar_spatiotemporal_point_relation_parsing_for_robust_category-unified_3d_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/localization_slam/pointrepar_spatiotemporal_point_relation_parsing_for_robust_category-unified_3d_/) for clean math rendering, diagrams, and cross-venue search.
+
 # PointRePar: SpatioTemporal Point Relation Parsing for Robust Category-Unified 3D Tracking
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=DLcnrY5Uqo](https://openreview.net/forum?id=DLcnrY5Uqo)  
 **Code**: To be confirmed  
 **Area**: Geometric Matching & Localization  
-**Keywords**: 3D Single Object Tracking, Point Cloud, Category-Unified, Mamba, Spatiotemporal Relation Parsing
+**Keywords**: 3D Single Object Tracking, Point Cloud, Category-Unified, Mamba, Spatiotemporal Relation Parsing  
+**Web**: [https://en.papernotes.org/ICLR2026/localization_slam/pointrepar_spatiotemporal_point_relation_parsing_for_robust_category-unified_3d_/](https://en.papernotes.org/ICLR2026/localization_slam/pointrepar_spatiotemporal_point_relation_parsing_for_robust_category-unified_3d_/)  
 
 ## TL;DR
 PointRePar is a "category-unified" 3D single-object tracker. It employs a U-shaped spatial relation parsing backbone built with Mamba and Dynamic Feature Aggregation to learn more discriminative shape features, combined with a dual-layer point-level/box-level temporal parsing mechanism to capture motion. Coupled with sparse-adaptive Gaussian perturbation training, a single model trained jointly across all categories outperforms the previous category-unified method CUTrack and competes with category-specific SOTA models.

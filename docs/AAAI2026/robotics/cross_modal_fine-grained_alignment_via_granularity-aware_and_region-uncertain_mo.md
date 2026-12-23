@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ff67e4c5231621e9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/robotics/cross_modal_fine-grained_alignment_via_granularity-aware_and_region-uncertain_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/robotics/cross_modal_fine-grained_alignment_via_granularity-aware_and_region-uncertain_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross Modal Fine-Grained Alignment via Granularity-Aware and Region-Uncertain Modeling
 
 **Conference**: AAAI2026
 **arXiv**: [2511.07710](https://arxiv.org/abs/2511.07710)  
 **Code**: [GitHub](https://github.com/H3IIoWorld/GRM)  
 **Area**: Robotics
-**Keywords**: fine-grained alignment, image-text retrieval, uncertainty modeling, Gaussian mixture, region prompting
+**Keywords**: fine-grained alignment, image-text retrieval, uncertainty modeling, Gaussian mixture, region prompting  
+**Web**: [https://en.papernotes.org/AAAI2026/robotics/cross_modal_fine-grained_alignment_via_granularity-aware_and_region-uncertain_mo/](https://en.papernotes.org/AAAI2026/robotics/cross_modal_fine-grained_alignment_via_granularity-aware_and_region-uncertain_mo/)  
 
 ## TL;DR
 

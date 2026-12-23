@@ -15,6 +15,9 @@ content_hash: 9b5d2218f03a91f9
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/robotics/bejepa_a_goal-conditioned_humanoid_behavior_world_model_via_unsupervised_rl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/robotics/bejepa_a_goal-conditioned_humanoid_behavior_world_model_via_unsupervised_rl/) for clean math rendering, diagrams, and cross-venue search.
+
 # BeJEPA: A Goal-Conditioned Humanoid Behavior World Model via Unsupervised RL
 
 **Conference**: ICLR 2027  
@@ -22,7 +25,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=0Krw9xEhhn](https://openreview.net/forum?id=0Krw9xEhhn)  
 **Paper**: [https://ylyem9x.github.io/BeJEPA-project/](https://ylyem9x.github.io/BeJEPA-project/)  
 **Area**: Robotics  
-**Keywords**: humanoid whole-body control, behavior world model, unsupervised RL, JEPA, successor features
+**Keywords**: humanoid whole-body control, behavior world model, unsupervised RL, JEPA, successor features  
+**Web**: [https://en.papernotes.org/ICLR2027/robotics/bejepa_a_goal-conditioned_humanoid_behavior_world_model_via_unsupervised_rl/](https://en.papernotes.org/ICLR2027/robotics/bejepa_a_goal-conditioned_humanoid_behavior_world_model_via_unsupervised_rl/)  
 
 ## TL;DR
 BeJEPA introduces a goal-conditioned behavior world model for humanoid control that decouples one-step physical dynamics prediction from long-horizon successor feature prediction in a shared JEPA latent space trained with unsupervised RL, reducing 20-second global body-position error on AMASS by 61.7% over world-pose BFM-Zero and 58.7% over SONIC while enabling disturbance recovery and ground stand-up on a physical Unitree G1.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: caf45e238a50355d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_pretraining/sage_sign-adaptive_gradient_for_memory-efficient_llm_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_pretraining/sage_sign-adaptive_gradient_for_memory-efficient_llm_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAGE: Sign-Adaptive Gradient for Memory-Efficient LLM Optimization
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.07663](https://arxiv.org/abs/2604.07663)  
 **Code**: [GitHub](https://github.com/naubull2/SAGE-optimizer)  
 **Area**: LLM Pre-training  
-**Keywords**: Optimizer, Memory-efficiency, Embedding layer, Sign optimization, Adaptive scaling
+**Keywords**: Optimizer, Memory-efficiency, Embedding layer, Sign optimization, Adaptive scaling  
+**Web**: [https://en.papernotes.org/ACL2026/llm_pretraining/sage_sign-adaptive_gradient_for_memory-efficient_llm_optimization/](https://en.papernotes.org/ACL2026/llm_pretraining/sage_sign-adaptive_gradient_for_memory-efficient_llm_optimization/)  
 
 ## TL;DR
 

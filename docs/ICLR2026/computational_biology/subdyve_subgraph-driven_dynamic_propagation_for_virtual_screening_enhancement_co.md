@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 5d4e6ee8dd774de9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/subdyve_subgraph-driven_dynamic_propagation_for_virtual_screening_enhancement_co/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/subdyve_subgraph-driven_dynamic_propagation_for_virtual_screening_enhancement_co/) for clean math rendering, diagrams, and cross-venue search.
+
 # SubDyve: Subgraph-Driven Dynamic Propagation for Virtual Screening Enhancement
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9vo3J4LwoT](https://openreview.net/forum?id=9vo3J4LwoT)  
 **Area**: Computational Biology / Virtual Screening / Graph Network Propagation  
-**Keywords**: Virtual Screening, Network Propagation, Discriminative Subgraph, Local False Discovery Rate, Seed Refinement
+**Keywords**: Virtual Screening, Network Propagation, Discriminative Subgraph, Local False Discovery Rate, Seed Refinement  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/subdyve_subgraph-driven_dynamic_propagation_for_virtual_screening_enhancement_co/](https://en.papernotes.org/ICLR2026/computational_biology/subdyve_subgraph-driven_dynamic_propagation_for_virtual_screening_enhancement_co/)  
 
 ## TL;DR
 SubDyve replaces general molecular fingerprints with "class-discriminative subgraphs" to construct similarity networks. It then utilizes an iterative seed refinement process guided by the local False Discovery Rate (LFDR) to safely expand a small set of known active molecules into a larger seed set. In low-label virtual screening scenarios with only dozens of active labels, SubDyve significantly boosts early enrichment metrics (BEDROC / EF1%) on DUD-E and the 10-million-scale ZINC library.

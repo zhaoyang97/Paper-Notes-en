@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9023202a92d69368
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/social_computing/confident_calibrated_or_complicit_safety_alignment_and_ideological_bias_in_llm_h/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/social_computing/confident_calibrated_or_complicit_safety_alignment_and_ideological_bias_in_llm_h/) for clean math rendering, diagrams, and cross-venue search.
+
 # Confident, Calibrated, or Complicit: Safety Alignment and Ideological Bias in LLM Hate Speech Detection
 
 **Conference**: ACL 2026  
 **arXiv**: [2509.00673](https://arxiv.org/abs/2509.00673)  
 **Code**: None (Data + reproduction bundle available in paper appendix)  
 **Area**: LLM Safety / Alignment RLHF / Content Moderation  
-**Keywords**: Hate speech detection, safety alignment, political persona, calibration, fairness
+**Keywords**: Hate speech detection, safety alignment, political persona, calibration, fairness  
+**Web**: [https://en.papernotes.org/ACL2026/social_computing/confident_calibrated_or_complicit_safety_alignment_and_ideological_bias_in_llm_h/](https://en.papernotes.org/ACL2026/social_computing/confident_calibrated_or_complicit_safety_alignment_and_ideological_bias_in_llm_h/)  
 
 ## TL;DR
 The authors evaluated 5 LLMs (strongly aligned vs. weakly aligned) under 4 political personas on the Latent Hatred benchmark using zero-shot classification. They found that strongly aligned models achieved higher strict accuracy (69.0%) compared to weakly aligned ones (64.1%) and were nearly immune to persona manipulation. However, all models exhibited systematic failures in handling irony, target group fairness, and confidence calibration.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 42caabf2caa82ac2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/unraveling_the_effects_of_synthetic_data_on_end-to-end_autonomous_driving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/unraveling_the_effects_of_synthetic_data_on_end-to-end_autonomous_driving/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unraveling the Effects of Synthetic Data on End-to-End Autonomous Driving
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.18108](https://arxiv.org/abs/2503.18108)  
 **Code**: [GitHub](https://github.com/cancaries/SceneCrafter)  
 **Area**: Autonomous Driving
-**Keywords**: Synthetic Data, End-to-End Autonomous Driving, 3D Gaussian Splatting, Closed-Loop Evaluation, Interactive Simulation
+**Keywords**: Synthetic Data, End-to-End Autonomous Driving, 3D Gaussian Splatting, Closed-Loop Evaluation, Interactive Simulation  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/unraveling_the_effects_of_synthetic_data_on_end-to-end_autonomous_driving/](https://en.papernotes.org/ICCV2025/autonomous_driving/unraveling_the_effects_of_synthetic_data_on_end-to-end_autonomous_driving/)  
 
 ## TL;DR
 This paper proposes SceneCrafter, a unified 3DGS-based simulation framework that simultaneously supports synthetic data generation and closed-loop evaluation via an adaptive kinematic model and bidirectional interactive agent control. Experiments demonstrate that synthetic data significantly improves the generalization of end-to-end autonomous driving models, yielding up to 18% improvement in Route Completion.

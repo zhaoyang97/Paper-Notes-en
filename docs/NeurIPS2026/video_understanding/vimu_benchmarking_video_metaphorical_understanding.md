@@ -13,13 +13,17 @@ tags:
   - "hint-free benchmark"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/video_understanding/vimu_benchmarking_video_metaphorical_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/video_understanding/vimu_benchmarking_video_metaphorical_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # ViMU: Benchmarking Video Metaphorical Understanding
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.14607](https://arxiv.org/abs/2605.14607)  
 **Paper**: [https://arxiv.org/abs/2605.14607](https://arxiv.org/abs/2605.14607)  
 **Area**: Video Understanding  
-**Keywords**: video metaphorical understanding, secondary semiological system, multimodal large language models, social subtext, hint-free benchmark
+**Keywords**: video metaphorical understanding, secondary semiological system, multimodal large language models, social subtext, hint-free benchmark  
+**Web**: [https://en.papernotes.org/NeurIPS2026/video_understanding/vimu_benchmarking_video_metaphorical_understanding/](https://en.papernotes.org/NeurIPS2026/video_understanding/vimu_benchmarking_video_metaphorical_understanding/)  
 
 ## TL;DR
 Addressing the limitation that existing video models remain confined to literal perceptual reasoning without comprehending deeper subtext, this paper introduces ViMU, the first hint-free benchmark evaluating video metaphorical and social subtext understanding, where even frontier models achieve below 50% overall performance.

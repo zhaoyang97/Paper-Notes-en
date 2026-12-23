@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aea2d8aa0574a14c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_understanding/risurconv_rotation_invariant_surface_attention-augmented_convolutions_for_3d_poi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_understanding/risurconv_rotation_invariant_surface_attention-augmented_convolutions_for_3d_poi/) for clean math rendering, diagrams, and cross-venue search.
+
 # RISurConv: Rotation Invariant Surface Attention-Augmented Convolutions for 3D Point Cloud Classification and Segmentation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2408.06110](https://arxiv.org/abs/2408.06110)  
 **Code**: [Yes](https://github.com/cszyzhang/RISurConv)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Point Cloud Classification, Rotation Invariance, Self-Attention, Surface Attributes, 3D Segmentation
+**Keywords**: Point Cloud Classification, Rotation Invariance, Self-Attention, Surface Attributes, 3D Segmentation  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_understanding/risurconv_rotation_invariant_surface_attention-augmented_convolutions_for_3d_poi/](https://en.papernotes.org/ECCV2024/3d_understanding/risurconv_rotation_invariant_surface_attention-augmented_convolutions_for_3d_poi/)  
 
 ## TL;DR
 

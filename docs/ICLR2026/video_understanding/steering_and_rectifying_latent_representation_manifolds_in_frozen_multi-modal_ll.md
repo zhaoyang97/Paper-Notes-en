@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 152f684e29332313
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_understanding/steering_and_rectifying_latent_representation_manifolds_in_frozen_multi-modal_ll/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_understanding/steering_and_rectifying_latent_representation_manifolds_in_frozen_multi-modal_ll/) for clean math rendering, diagrams, and cross-venue search.
+
 # Steering and Rectifying Latent Representation Manifolds in Frozen Multi-Modal LLMs for Video Anomaly Detection
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.24021](https://arxiv.org/abs/2602.24021)  
 **Code**: To be released  
 **Area**: Multimodal / Video Understanding  
-**Keywords**: Video Anomaly Detection, Multi-modal Large Language Models, Representation Manifold Steering, Tuning-free, Attention Head Analysis
+**Keywords**: Video Anomaly Detection, Multi-modal Large Language Models, Representation Manifold Steering, Tuning-free, Attention Head Analysis  
+**Web**: [https://en.papernotes.org/ICLR2026/video_understanding/steering_and_rectifying_latent_representation_manifolds_in_frozen_multi-modal_ll/](https://en.papernotes.org/ICLR2026/video_understanding/steering_and_rectifying_latent_representation_manifolds_in_frozen_multi-modal_ll/)  
 
 ## TL;DR
 

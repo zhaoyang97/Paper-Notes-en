@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0d5b4bde989f5d4a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/proactive_conversational_coaching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/proactive_conversational_coaching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Substance over Style: Evaluating Proactive Conversational Coaching Agents
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 0d5b4bde989f5d4a
 **Code**: None  
 **Area**: Other  
 **Keywords**: Conversational Coaching, Proactive Agent, User Study, Human Evaluation, Mixed-Initiative Dialogue  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/proactive_conversational_coaching/](https://en.papernotes.org/ACL2025/llm_nlp/proactive_conversational_coaching/)  
 
 ## TL;DR
 

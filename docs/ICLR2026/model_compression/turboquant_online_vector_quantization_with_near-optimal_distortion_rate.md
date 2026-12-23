@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 884f783634e351e0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/turboquant_online_vector_quantization_with_near-optimal_distortion_rate/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/turboquant_online_vector_quantization_with_near-optimal_distortion_rate/) for clean math rendering, diagrams, and cross-venue search.
+
 # TurboQuant: Online Vector Quantization with Near-Optimal Distortion Rate
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tO3ASKZlok](https://openreview.net/forum?id=tO3ASKZlok)  
 **Code**: None  
 **Area**: Model Compression  
-**Keywords**: Vector Quantization, KV Cache Compression, Approximate Nearest Neighbor, Unbiased Inner Product Estimation, Distortion-Rate Bound
+**Keywords**: Vector Quantization, KV Cache Compression, Approximate Nearest Neighbor, Unbiased Inner Product Estimation, Distortion-Rate Bound  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/turboquant_online_vector_quantization_with_near-optimal_distortion_rate/](https://en.papernotes.org/ICLR2026/model_compression/turboquant_online_vector_quantization_with_near-optimal_distortion_rate/)  
 
 ## TL;DR
 TurboQuant is a data-oblivious (requires no calibration, ready for online use) vector quantization algorithm: it first applies a random rotation to "transform" the coordinates of any input vector into nearly independent Beta distributions, then applies pre-solved Max-Lloyd optimal scalar quantizers to each coordinate. This keeps MSE distortion within a constant factor ($\approx 2.7$) of the information-theoretic lower bound across all bitrates and dimensions. To address bias in inner product estimation, it adds a 1-bit QJL layer to process residuals for unbiased estimation, outperforming existing product quantization in KV cache compression and ANN retrieval.

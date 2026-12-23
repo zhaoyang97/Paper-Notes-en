@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 408e8b731b2d5c27
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/rethinking_model_calibration_through_spectral_entropy_regularization_in_medical_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/rethinking_model_calibration_through_spectral_entropy_regularization_in_medical_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Model Calibration through Spectral Entropy Regularization in Medical Image Segmentation
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 408e8b731b2d5c27
 **Code**: None  
 **Area**: Medical Imaging  
 **Keywords**: Medical image segmentation, model calibration, spectral entropy regularization, uncertainty estimation, frequency domain analysis  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/rethinking_model_calibration_through_spectral_entropy_regularization_in_medical_/](https://en.papernotes.org/ICLR2026/medical_imaging/rethinking_model_calibration_through_spectral_entropy_regularization_in_medical_/)  
 
 ## TL;DR
 This paper reframes the over-confidence calibration problem in medical image segmentation from a frequency domain perspective. It posits that low-frequency dominated spectral bias and confidence saturation (which suppresses total spectral energy in confidence maps) jointly lead to boundary uncertainty distortion. The authors introduce spectral entropy regularization with cross-batch power spectrum smoothing during training to improve calibration with minimal sacrifice to segmentation accuracy.

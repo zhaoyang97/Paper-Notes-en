@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 271d4810f692d4db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/language_does_matter_for_cross-domain_few-shot_visual_feature_enhancement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/language_does_matter_for_cross-domain_few-shot_visual_feature_enhancement/) for clean math rendering, diagrams, and cross-venue search.
+
 # Language Does Matter for Cross-Domain Few-Shot Visual Feature Enhancement
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_Language_Does_Matter_for_Cross-Domain_Few-Shot_Visual_Feature_Enhancement_CVPR_2026_paper.html)  
 **Code**: https://github.com/SivanXT/LDM-CDFSL  
 **Area**: Cross-Domain Few-Shot / Vision-Language  
-**Keywords**: Cross-Domain Few-Shot, Language Attributes, Residual Cross-Attention, CLIP, Feature Enhancement
+**Keywords**: Cross-Domain Few-Shot, Language Attributes, Residual Cross-Attention, CLIP, Feature Enhancement  
+**Web**: [https://en.papernotes.org/CVPR2026/others/language_does_matter_for_cross-domain_few-shot_visual_feature_enhancement/](https://en.papernotes.org/CVPR2026/others/language_does_matter_for_cross-domain_few-shot_visual_feature_enhancement/)  
 
 ## TL;DR
 To address the issue that "pure visual features easily learn non-transferable shortcut patterns" in cross-domain few-shot tasks, this paper uses image captioning models and Large Language Models (LLMs) to generate "image-level + domain-level" language attributes for each image. A lightweight residual cross-attention mechanism then embeds language semantics into visual features. This plug-and-play module can be integrated into classification, segmentation, and detection baselines, yielding consistent performance gains across multiple CD-FSL benchmarks.

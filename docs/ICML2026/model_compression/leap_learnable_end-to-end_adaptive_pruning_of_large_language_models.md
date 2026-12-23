@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f6ba0693abbac0ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/leap_learnable_end-to-end_adaptive_pruning_of_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/leap_learnable_end-to-end_adaptive_pruning_of_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # LEAP: Learnable End-to-End Adaptive Pruning of Large Language Models
 
 **Conference**: ICML2026  
 **arXiv**: [2605.17289](https://arxiv.org/abs/2605.17289)  
 **Code**: [github.com/Paramathic/patch/tree/leap](https://github.com/Paramathic/patch/tree/leap)  
 **Area**: Model Compression / LLM Pruning  
-**Keywords**: Unstructured Sparsity, Learnable Masks, Gumbel-Sigmoid, End-to-End Pruning, LLM
+**Keywords**: Unstructured Sparsity, Learnable Masks, Gumbel-Sigmoid, End-to-End Pruning, LLM  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/leap_learnable_end-to-end_adaptive_pruning_of_large_language_models/](https://en.papernotes.org/ICML2026/model_compression/leap_learnable_end-to-end_adaptive_pruning_of_large_language_models/)  
 
 ## TL;DR
 LEAP replaces the "categorical logit per valid sparsity pattern in each group" parameterization found in learnable mask pruning (MaskLLM/PATCH) with a "per-weight Bernoulli gate via Gumbel-Sigmoid". This bypasses the combinatorial explosion deadlock in unstructured sparsity, enabling end-to-end mask learning for unstructured LLM pruning for the first time. On five models (0.5B–8B) at 50%/60% sparsity, it achieves an average zero-shot accuracy improvement of +2.59 points over the strongest layer-wise baseline, ADMM.

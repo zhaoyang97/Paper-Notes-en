@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 73ec1eed3baa466c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/representation-based_exploration_for_language_models_from_test-time_to_post-trai/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/representation-based_exploration_for_language_models_from_test-time_to_post-trai/) for clean math rendering, diagrams, and cross-venue search.
+
 # Representation-Based Exploration for Language Models: From Test-Time to Post-Training
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=S4PCF1YxoR](https://openreview.net/forum?id=S4PCF1YxoR)  
 **Code**: https://rep-exp.github.io  
 **Area**: Reinforcement Learning / LLM Reasoning  
-**Keywords**: Exploration, Elliptical Bonus, Diversity, pass@k, GRPO
+**Keywords**: Exploration, Elliptical Bonus, Diversity, pass@k, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/representation-based_exploration_for_language_models_from_test-time_to_post-trai/](https://en.papernotes.org/ICLR2026/reinforcement_learning/representation-based_exploration_for_language_models_from_test-time_to_post-trai/)  
 
 ## TL;DR
 Ours proposes RepExp: an "elliptical diversity bonus" constructed from a pretrained language model's own hidden states to explicitly incentivize exploration. It is first validated on a clean "test-time selection" testbed, then integrated into GRPO post-training. Results demonstrate a 50%+ improvement in verifier efficiency at test-time and the complete elimination of the common RL phenomenon where "pass@k collapses at large k" during post-training.

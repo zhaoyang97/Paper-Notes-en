@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 29c9a0ac97883412
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/label_smoothing_improves_machine_unlearning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/label_smoothing_improves_machine_unlearning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Label Smoothing Improves Machine Unlearning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 29c9a0ac97883412
 **Code**: [https://github.com/UCSC-REAL/Label-Smoothing-Unlearn](https://github.com/UCSC-REAL/Label-Smoothing-Unlearn)  
 **Area**: Safety  
 **Keywords**: Machine Unlearning, Label Smoothing, Gradient Ascent, Negative Label Smoothing, Local Differential Privacy  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/label_smoothing_improves_machine_unlearning/](https://en.papernotes.org/ICLR2026/llm_safety/label_smoothing_improves_machine_unlearning/)  
 
 ## TL;DR
 This paper integrates "Negative Label Smoothing" into Gradient Ascent-based machine unlearning, proposing a plug-and-play method named UGradSL. By performing gradient ascent with negative smoothed labels on the forget set and gradient descent on the retain set, Ours significantly closes the performance gap with the "Retrained Model" with almost zero additional computational overhead, while providing theoretical proof of improved label-level local differential privacy.

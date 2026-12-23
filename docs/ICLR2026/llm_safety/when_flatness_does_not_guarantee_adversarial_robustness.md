@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 39b8991648ec76dc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/when_flatness_does_not_guarantee_adversarial_robustness/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/when_flatness_does_not_guarantee_adversarial_robustness/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Flatness Does (Not) Guarantee Adversarial Robustness
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=sptCQnKS9X](https://openreview.net/forum?id=sptCQnKS9X)  
 **Code**: Not released  
 **Area**: Safety  
-**Keywords**: Adversarial robustness, flatness, relative sharpness, loss landscape, gradient masking
+**Keywords**: Adversarial robustness, flatness, relative sharpness, loss landscape, gradient masking  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/when_flatness_does_not_guarantee_adversarial_robustness/](https://en.papernotes.org/ICLR2026/llm_safety/when_flatness_does_not_guarantee_adversarial_robustness/)  
 
 ## TL;DR
 This paper reformulates the empirical intuition of whether "flat minima lead to adversarial robustness" into a provable problem. It concludes that flatness provides a lower bound for local loss stability around a point but cannot guarantee global robustness, as adversarial examples often fall into high-confidence, low-curvature, but incorrectly classified flat regions.

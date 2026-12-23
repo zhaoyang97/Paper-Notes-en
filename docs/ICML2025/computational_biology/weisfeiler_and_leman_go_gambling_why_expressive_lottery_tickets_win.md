@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: ff3754923f0cda46
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/computational_biology/weisfeiler_and_leman_go_gambling_why_expressive_lottery_tickets_win/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/computational_biology/weisfeiler_and_leman_go_gambling_why_expressive_lottery_tickets_win/) for clean math rendering, diagrams, and cross-venue search.
+
 # Weisfeiler and Leman Go Gambling: Why Expressive Lottery Tickets Win
 
 **Conference**: ICML2025  
@@ -23,7 +26,8 @@ content_hash: ff3754923f0cda46
 **Authors**: Lorenz Kummer, Samir Moustafa, Anatol Ehrlich, Franka Bause, Nikolaus Suess, Wilfried N. Gansterer, Nils M. Kriege (University of Vienna)
 **Code**: [lorenz0890/wl2025lottery](https://github.com/lorenz0890/wl2025lottery)  
 **Area**: Computational Biology  
-**Keywords**: Graph Lottery Ticket Hypothesis, GNN Expressiveness, Weisfeiler-Leman Test, Sparse Initialization, Critical Path, Graph Pruning
+**Keywords**: Graph Lottery Ticket Hypothesis, GNN Expressiveness, Weisfeiler-Leman Test, Sparse Initialization, Critical Path, Graph Pruning  
+**Web**: [https://en.papernotes.org/ICML2025/computational_biology/weisfeiler_and_leman_go_gambling_why_expressive_lottery_tickets_win/](https://en.papernotes.org/ICML2025/computational_biology/weisfeiler_and_leman_go_gambling_why_expressive_lottery_tickets_win/)  
 
 ## TL;DR
 

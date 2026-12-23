@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1b84bc847026c498
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/next-omni_towards_any-to-any_omnimodal_foundation_models_with_discrete_flow_matc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/next-omni_towards_any-to-any_omnimodal_foundation_models_with_discrete_flow_matc/) for clean math rendering, diagrams, and cross-venue search.
+
 # NExT-OMNI: Towards Any-to-Any Omnimodal Foundation Models with Discrete Flow Matching
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 1b84bc847026c498
 **Code**: [https://github.com/ritzz-ai/Next-OMNI](https://github.com/ritzz-ai/Next-OMNI)  
 **Area**: Multimodal / Omnimodal Foundation Models  
 **Keywords**: Discrete Flow Matching, Omnimodal, any-to-any, Unified Representation, Cross-modal Retrieval  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/next-omni_towards_any-to-any_omnimodal_foundation_models_with_discrete_flow_matc/](https://en.papernotes.org/ICLR2026/multimodal_vlm/next-omni_towards_any-to-any_omnimodal_foundation_models_with_discrete_flow_matc/)  
 
 ## TL;DR
 The authors replace Autoregressive (AR) with Discrete Flow Matching (DFM) as a unified modeling paradigm to develop NExT-OMNI, the first fully DFM-based open-source omnimodal foundation model. A single encoder provides unified representations that support understanding, generation, and cross-modal retrieval across text, image, video, and audio.

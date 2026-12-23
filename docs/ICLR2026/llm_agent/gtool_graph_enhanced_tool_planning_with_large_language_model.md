@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 00a9d1efac9029bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/gtool_graph_enhanced_tool_planning_with_large_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/gtool_graph_enhanced_tool_planning_with_large_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # GTool: Graph Enhanced Tool Planning with Large Language Model
 
 **Conference**: ICLR 2026  
@@ -21,6 +24,7 @@ content_hash: 00a9d1efac9029bb
 **Code**: To be confirmed  
 **Area**: LLM Agent / Tool Planning  
 **Keywords**: Tool planning, tool dependency graph, Graph Neural Network, missing dependency prediction, LLM Agent  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/gtool_graph_enhanced_tool_planning_with_large_language_model/](https://en.papernotes.org/ICLR2026/llm_agent/gtool_graph_enhanced_tool_planning_with_large_language_model/)  
 
 ## TL;DR
 GTool constructs a request-specific tool graph representing "dependencies between tools," encodes it into a `<graph token>` using a GNN to feed into a frozen LLM, and designs a Missing Dependency Prediction task to counteract incomplete dependencies, allowing 7B small models to outperform SOTA tool planning performance by 29.6%.

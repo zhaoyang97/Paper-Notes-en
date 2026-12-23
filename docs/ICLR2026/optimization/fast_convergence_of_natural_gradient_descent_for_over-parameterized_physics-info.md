@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: f6e95005e019942f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/fast_convergence_of_natural_gradient_descent_for_over-parameterized_physics-info/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/fast_convergence_of_natural_gradient_descent_for_over-parameterized_physics-info/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fast Convergence of Natural Gradient Descent for Over-parameterized Physics-Informed Neural Networks
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: f6e95005e019942f
 **Code**: To be confirmed  
 **Area**: Optimization Theory / Physics-Informed Neural Networks (PINN)  
 **Keywords**: Natural Gradient Descent, Over-parameterization, PINN, Convergence Analysis, NTK, Gram Matrix, Second-order Optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/fast_convergence_of_natural_gradient_descent_for_over-parameterized_physics-info/](https://en.papernotes.org/ICLR2026/optimization/fast_convergence_of_natural_gradient_descent_for_over-parameterized_physics-info/)  
 
 ## TL;DR
 This paper establishes the first convergence theory for Natural Gradient Descent (NGD) in training two-layer PINNs. It proves that the learning rate can be $O(1)$, the convergence rate is independent of the sample size and the minimum eigenvalue of the Gram matrix, and it achieves quadratic convergence under smooth activations—significantly faster than first-order gradient descent.

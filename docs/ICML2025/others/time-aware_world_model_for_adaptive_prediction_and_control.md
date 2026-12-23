@@ -14,7 +14,12 @@ date: 2026-05-08
 content_hash: 7bdd8ca71744ee0e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/time-aware_world_model_for_adaptive_prediction_and_control/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/time-aware_world_model_for_adaptive_prediction_and_control/) for clean math rendering, diagrams, and cross-venue search.
+
 # Time-Aware World Model for Adaptive Prediction and Control
+
+**Web**: [https://en.papernotes.org/ICML2025/others/time-aware_world_model_for_adaptive_prediction_and_control/](https://en.papernotes.org/ICML2025/others/time-aware_world_model_for_adaptive_prediction_and_control/)  
 
 ---
 

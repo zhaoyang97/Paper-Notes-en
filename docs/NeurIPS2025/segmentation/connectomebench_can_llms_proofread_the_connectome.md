@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8560b809284a26a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/segmentation/connectomebench_can_llms_proofread_the_connectome/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/segmentation/connectomebench_can_llms_proofread_the_connectome/) for clean math rendering, diagrams, and cross-venue search.
+
 # ConnectomeBench: Can LLMs Proofread the Connectome?
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.05542](https://arxiv.org/abs/2511.05542)  
 **Code**: [Project Page](https://connectomebench.github.io/)  
 **Area**: Image Segmentation
-**Keywords**: connectomics proofreading, multimodal LLM, 3D neuron mesh, segmentation error detection, benchmark
+**Keywords**: connectomics proofreading, multimodal LLM, 3D neuron mesh, segmentation error detection, benchmark  
+**Web**: [https://en.papernotes.org/NeurIPS2025/segmentation/connectomebench_can_llms_proofread_the_connectome/](https://en.papernotes.org/NeurIPS2025/segmentation/connectomebench_can_llms_proofread_the_connectome/)  
 
 ## TL;DR
 

@@ -14,12 +14,16 @@ date: 2026-10-26
 content_hash: 31399c5439836ee9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/interpretability/intrinsically_interpretable_attention_via_sparse_post-training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/interpretability/intrinsically_interpretable_attention_via_sparse_post-training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Intrinsically Interpretable Attention via Sparse Post-Training
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2512.05865](https://arxiv.org/abs/2512.05865)  
 **Area**: Interpretability  
 **Keywords**: Sparse Attention, Mechanistic Interpretability, Post-Training, Activation Patching, Cross-Layer Transcoder  
+**Web**: [https://en.papernotes.org/NeurIPS2026/interpretability/intrinsically_interpretable_attention_via_sparse_post-training/](https://en.papernotes.org/NeurIPS2026/interpretability/intrinsically_interpretable_attention_via_sparse_post-training/)  
 
 ## TL;DR
 

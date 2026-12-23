@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: be6e7aafa6c846c2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/vlm_reasoning/mm-condchain_a_programmatically_verified_benchmark_for_visually_grounded_deep_co/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/vlm_reasoning/mm-condchain_a_programmatically_verified_benchmark_for_visually_grounded_deep_co/) for clean math rendering, diagrams, and cross-venue search.
+
 # MM-CondChain: A Programmatically Verified Benchmark for Visually Grounded Deep Compositional Reasoning
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.12266](https://arxiv.org/abs/2603.12266)  
 **Code**: [GitHub](https://github.com/Accio-Lab/MM-CondChain)  
 **Area**: Multimodal VLM  
-**Keywords**: MLLM Benchmark, Compositional Reasoning, conditional chain, hard negative samples, programmatic verification
+**Keywords**: MLLM Benchmark, Compositional Reasoning, conditional chain, hard negative samples, programmatic verification  
+**Web**: [https://en.papernotes.org/CVPR2025/vlm_reasoning/mm-condchain_a_programmatically_verified_benchmark_for_visually_grounded_deep_co/](https://en.papernotes.org/CVPR2025/vlm_reasoning/mm-condchain_a_programmatically_verified_benchmark_for_visually_grounded_deep_co/)  
 
 ## TL;DR
 MM-CondChain is the first MLLM benchmark for visually grounded deep compositional reasoning. By using a Verifiable Programmatic Intermediate Representation (VPIR), it automatically constructs multi-layer conditional chains and chain-style hard negatives. The strongest model achieves only a 53.33 Path F1, revealing that deep compositional reasoning remains a fundamental challenge.

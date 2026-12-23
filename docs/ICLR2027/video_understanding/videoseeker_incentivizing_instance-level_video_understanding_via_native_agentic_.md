@@ -14,6 +14,9 @@ content_hash: e7f2c7de1fb61abf
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/video_understanding/videoseeker_incentivizing_instance-level_video_understanding_via_native_agentic_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/video_understanding/videoseeker_incentivizing_instance-level_video_understanding_via_native_agentic_/) for clean math rendering, diagrams, and cross-venue search.
+
 # VideoSeeker: Incentivizing Instance-level Video Understanding via Native Agentic Tool Invocation
 
 **Conference**: ICLR 2027  
@@ -22,6 +25,7 @@ lang: en
 **Paper**: [Project Page](https://gaotiexinqu.github.io/VideoSeeker/)  
 **Area**: Video Understanding  
 **Keywords**: Instance-level Video Understanding, Visual Prompting, Native Tool Invocation, Agentic RL, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2027/video_understanding/videoseeker_incentivizing_instance-level_video_understanding_via_native_agentic_/](https://en.papernotes.org/ICLR2027/video_understanding/videoseeker_incentivizing_instance-level_video_understanding_via_native_agentic_/)  
 
 ## TL;DR
 VideoSeeker introduces a native agentic tool-calling paradigm for visual-prompt-driven instance-level video understanding, combining a four-stage automated data synthesis pipeline with two-stage SFT and GRPO training to gain +13.7% over Qwen3-VL-8B on V2P-Bench (surpassing GPT-4o and Gemini-2.5-Pro) while transferring effectively to general long-video benchmarks.

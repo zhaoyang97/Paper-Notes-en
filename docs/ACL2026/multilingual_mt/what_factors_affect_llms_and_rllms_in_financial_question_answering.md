@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 45d926630a16a46b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/what_factors_affect_llms_and_rllms_in_financial_question_answering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/what_factors_affect_llms_and_rllms_in_financial_question_answering/) for clean math rendering, diagrams, and cross-venue search.
+
 # What Factors Affect LLMs and RLLMs in Financial Question Answering?
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2507.08339](https://arxiv.org/abs/2507.08339)  
 **Code**: [https://github.com/WPENGxs/LLM_RLLM_financial_analysis](https://github.com/WPENGxs/LLM_RLLM_financial_analysis)  
 **Area**: Multilingual/Financial NLP  
-**Keywords**: Financial QA, Reasoning LLMs, Long CoT, Prompting Methods, Multilingual Alignment
+**Keywords**: Financial QA, Reasoning LLMs, Long CoT, Prompting Methods, Multilingual Alignment  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/what_factors_affect_llms_and_rllms_in_financial_question_answering/](https://en.papernotes.org/ACL2026/multilingual_mt/what_factors_affect_llms_and_rllms_in_financial_question_answering/)  
 
 ## TL;DR
 

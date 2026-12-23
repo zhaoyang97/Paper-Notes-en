@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 410d7283d440a973
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/on_geometry-enhanced_parameter-efficient_fine-tuning_for_3d_scene_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/on_geometry-enhanced_parameter-efficient_fine-tuning_for_3d_scene_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # On Geometry-Enhanced Parameter-Efficient Fine-Tuning for 3D Scene Segmentation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.22444](https://arxiv.org/abs/2505.22444)  
 **Code**: [https://github.com/LiyaoTang/GEM](https://github.com/LiyaoTang/GEM)  
 **Area**: Model Compression  
-**Keywords**: Parameter-Efficient Fine-Tuning, Point Cloud Segmentation, Geometry Encoding, 3D Scene Understanding, Transformer
+**Keywords**: Parameter-Efficient Fine-Tuning, Point Cloud Segmentation, Geometry Encoding, 3D Scene Understanding, Transformer  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/on_geometry-enhanced_parameter-efficient_fine-tuning_for_3d_scene_segmentation/](https://en.papernotes.org/NeurIPS2025/model_compression/on_geometry-enhanced_parameter-efficient_fine-tuning_for_3d_scene_segmentation/)  
 
 ## TL;DR
 

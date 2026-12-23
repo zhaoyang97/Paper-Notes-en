@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cea9569d34d625a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/sti-bench_are_mllms_ready_for_precise_spatial-temporal_world_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/sti-bench_are_mllms_ready_for_precise_spatial-temporal_world_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # STI-Bench: Are MLLMs Ready for Precise Spatial-Temporal World Understanding?
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.23765](https://arxiv.org/abs/2503.23765)  
 **Code**: [Project Page](https://mint-sjtu.github.io/STI-Bench.io/)  
 **Area**: Multimodal VLM
-**Keywords**: MLLM benchmark, spatial-temporal understanding, embodied AI, video QA, autonomous driving
+**Keywords**: MLLM benchmark, spatial-temporal understanding, embodied AI, video QA, autonomous driving  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/sti-bench_are_mllms_ready_for_precise_spatial-temporal_world_understanding/](https://en.papernotes.org/ICCV2025/multimodal_vlm/sti-bench_are_mllms_ready_for_precise_spatial-temporal_world_understanding/)  
 
 ## TL;DR
 

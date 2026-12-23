@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d13b70c5aa16eddf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/fusionagent_a_multimodal_agent_with_dynamic_model_selection_for_human_recognitio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/fusionagent_a_multimodal_agent_with_dynamic_model_selection_for_human_recognitio/) for clean math rendering, diagrams, and cross-venue search.
+
 # FusionAgent: A Multimodal Agent with Dynamic Model Selection for Human Recognition
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.26908](https://arxiv.org/abs/2603.26908)  
 **Code**: [https://github.com/FusionAgent](https://github.com/FusionAgent) (Project Page)  
 **Area**: Human Understanding  
-**Keywords**: Model Fusion, Multimodal Large Language Models, Dynamic Model Selection, Biometric Recognition, Reinforcement Learning Fine-Tuning
+**Keywords**: Model Fusion, Multimodal Large Language Models, Dynamic Model Selection, Biometric Recognition, Reinforcement Learning Fine-Tuning  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/fusionagent_a_multimodal_agent_with_dynamic_model_selection_for_human_recognitio/](https://en.papernotes.org/CVPR2026/human_understanding/fusionagent_a_multimodal_agent_with_dynamic_model_selection_for_human_recognitio/)  
 
 ## TL;DR
 This paper proposes FusionAgent, a Multimodal Large Language Model (MLLM) agent framework for dynamic sample-level model selection in whole-body biometric recognition. By encapsulating expert models (Face Recognition, Gait Recognition, Person Re-ID) as tools, the agent learns to adaptively select the optimal model combination for each test sample through Reinforcement Fine-Tuning (RFT). Combined with a novel ACT score fusion strategy, it significantly outperforms existing SOTA fusion methods.

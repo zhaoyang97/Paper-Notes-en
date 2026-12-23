@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 1ef7c853fefc957a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/when_large_language_models_meet_speech_a_survey_on_integration_approaches/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/when_large_language_models_meet_speech_a_survey_on_integration_approaches/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Large Language Models Meet Speech: A Survey on Integration Approaches
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.19548](https://arxiv.org/abs/2502.19548)  
 **Code**: None (Survey paper)  
 **Area**: LLM/NLP  
-**Keywords**: speech-LLM integration, text-based integration, latent-representation, audio tokens, speech language model, multimodal LLM
+**Keywords**: speech-LLM integration, text-based integration, latent-representation, audio tokens, speech language model, multimodal LLM  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/when_large_language_models_meet_speech_a_survey_on_integration_approaches/](https://en.papernotes.org/ACL2025/llm_nlp/when_large_language_models_meet_speech_a_survey_on_integration_approaches/)  
 
 ## TL;DR
 A systematic survey of integration approaches between speech and Large Language Models (LLMs), categorizing existing works into three major paradigms: text-based, latent-representation-based, and audio-token-based integrations. It covers application scenarios including ASR, S2TT, S2ST, and TTS, and provides comparisons of the strengths/weaknesses of each approach alongside future challenges.

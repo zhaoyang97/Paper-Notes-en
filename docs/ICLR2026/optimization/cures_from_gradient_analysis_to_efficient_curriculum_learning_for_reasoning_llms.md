@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1ae9c4272d697f48
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/cures_from_gradient_analysis_to_efficient_curriculum_learning_for_reasoning_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/cures_from_gradient_analysis_to_efficient_curriculum_learning_for_reasoning_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # CurES: From Gradient Analysis to Efficient Curriculum Learning for Reasoning LLMs
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=QXrZ0Y3yGJ](https://openreview.net/forum?id=QXrZ0Y3yGJ)  
 **Code**: https://github.com/ZexuSun/CurES  
 **Area**: Reinforcement Learning / Reasoning LLM / Curriculum Learning  
-**Keywords**: RLVR, Curriculum Learning, Gradient Variance, Bayesian Posterior, Sample Efficiency
+**Keywords**: RLVR, Curriculum Learning, Gradient Variance, Bayesian Posterior, Sample Efficiency  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/cures_from_gradient_analysis_to_efficient_curriculum_learning_for_reasoning_llms/](https://en.papernotes.org/ICLR2026/optimization/cures_from_gradient_analysis_to_efficient_curriculum_learning_for_reasoning_llms/)  
 
 ## TL;DR
 Starting from gradient analysis in reinforcement learning, CurES proves that "the prompt sampling distribution determines convergence speed, while rollout quotas determine the stability of gradient updates." Based on this, it employs a Bayesian (Beta-Binomial) difficulty estimation to dynamically bias sampling probabilities and rollout budgets toward medium-difficulty tasks. It outperforms GRPO by an average of 3.3 (1.5B) / 4.82 (7B) points across eight mathematical reasoning benchmarks and achieves up to 5.5x faster convergence.

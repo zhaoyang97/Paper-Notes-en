@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4188a1946d0f69f7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/einstein_fields_a_neural_perspective_to_computational_general_relativity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/einstein_fields_a_neural_perspective_to_computational_general_relativity/) for clean math rendering, diagrams, and cross-venue search.
+
 # Einstein Fields: A Neural Perspective To Computational General Relativity
 
 **Conference**: ICLR 2026  
 **arXiv**: [2507.11589](https://arxiv.org/abs/2507.11589)  
 **Code**: [github.com/AndreiB137/EinFields](https://github.com/AndreiB137/EinFields)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Neural Fields, General Relativity, Tensor Field Compression, Numerical Relativity, Automatic Differentiation
+**Keywords**: Neural Fields, General Relativity, Tensor Field Compression, Numerical Relativity, Automatic Differentiation  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/einstein_fields_a_neural_perspective_to_computational_general_relativity/](https://en.papernotes.org/ICLR2026/physics/einstein_fields_a_neural_perspective_to_computational_general_relativity/)  
 
 ## TL;DR
 The authors propose EinFields, the first framework to apply neural implicit representations to the compression of 4D General Relativity simulations. By encoding the metric tensor field into compact neural network weights, it achieves $4000\times$ storage compression and 5-7 bit numerical precision, while tensor derivatives obtained via automatic differentiation are five orders of magnitude more accurate than finite difference methods.

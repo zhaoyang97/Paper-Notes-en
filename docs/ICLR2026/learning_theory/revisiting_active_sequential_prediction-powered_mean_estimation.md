@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 7ff20078c9e05d7a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/revisiting_active_sequential_prediction-powered_mean_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/revisiting_active_sequential_prediction-powered_mean_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting Active Sequential Prediction-Powered Mean Estimation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Iw0tMeLed8](https://openreview.net/forum?id=Iw0tMeLed8)  
 **Code**: Provided with supplementary materials (Jupyter notebook for reproducing Figure 1, etc.)  
 **Area**: Learning Theory / Active Statistical Inference / Prediction-Powered Inference (PPI)  
-**Keywords**: Active Sequential Mean Estimation, Non-asymptotic Analysis, Freedman's Inequality, FTRL, Query Probability
+**Keywords**: Active Sequential Mean Estimation, Non-asymptotic Analysis, Freedman's Inequality, FTRL, Query Probability  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/revisiting_active_sequential_prediction-powered_mean_estimation/](https://en.papernotes.org/ICLR2026/learning_theory/revisiting_active_sequential_prediction-powered_mean_estimation/)  
 
 ## TL;DR
 This paper revisits "active sequential prediction-powered mean estimation": it provides **non-asymptotic, anytime-valid**, data-dependent confidence bounds for an estimator that previously only had asymptotic guarantees. By employing Follow-the-Regularized-Leader (FTRL) online learning to select query probabilities per round, the theory and experiments jointly demonstrate that when query probabilities are blind to **current** covariates, the optimal strategy is simply to have the query probability converge to the budget upper bound $T_b/T$, while sophisticated uncertainty weighting yields negligible additional gain.

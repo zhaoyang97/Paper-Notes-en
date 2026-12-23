@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2b8ab94678f886f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/dynamic_speculative_agent_planning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/dynamic_speculative_agent_planning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic Speculative Agent Planning
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=YZ5k2dVj6O](https://openreview.net/forum?id=YZ5k2dVj6O)  
 **Code**: https://github.com/guanyilin428/Dynamic-Speculative-Planning  
 **Area**: LLM Efficiency / Agent / Speculative Execution  
-**Keywords**: Speculative Planning, LLM Agent Acceleration, Online Reinforcement Learning, Latency-Cost Trade-off, TD Learning
+**Keywords**: Speculative Planning, LLM Agent Acceleration, Online Reinforcement Learning, Latency-Cost Trade-off, TD Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/dynamic_speculative_agent_planning/](https://en.papernotes.org/ICLR2026/llm_efficiency/dynamic_speculative_agent_planning/)  
 
 ## TL;DR
 Addressing the issue where fixed speculative step length $k$ in "plan-while-speculating" LLM agents either fails to save time or wastes excessive redundant tokens, this paper proposes DSP. DSP utilizes a lightweight DistilBERT regressor to predict the optimal speculation distance for each step online (without pre-deployment preparation). The prediction is modeled as a state-value function in reinforcement learning and updated using TD learning. While maintaining "lossless acceleration," DSP reduces total costs by 30% and invalid costs by up to 60%, while providing a knob for users to navigate the latency-cost trade-off.

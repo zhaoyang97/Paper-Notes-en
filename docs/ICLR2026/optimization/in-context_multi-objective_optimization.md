@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a1eebc90eea9793c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/in-context_multi-objective_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/in-context_multi-objective_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # In-Context Multi-Objective Optimization
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: a1eebc90eea9793c
 **Code**: https://github.com/xinyuzc/in-context-moo  
 **Area**: Optimization / Multi-objective Black-box Optimization  
 **Keywords**: Multi-objective Optimization, Bayesian Optimization, Amortized Optimization, Transformer, Pareto Frontier  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/in-context_multi-objective_optimization/](https://en.papernotes.org/ICLR2026/optimization/in-context_multi-objective_optimization/)  
 
 ## TL;DR
 TAMO transforms the Multi-Objective Bayesian Optimization (MOBO) workflow—which traditionally requires re-fitting a surrogate and optimizing an acquisition function for every new task—into an offline-trained, dimension-agnostic Transformer policy. During testing, it generates the next query via a single forward pass based only on historical observations and a candidate pool, maintaining comparable or superior Pareto quality across synthetic and real-world tasks while reducing proposal time by approximately $50\times$ to $1000\times$.

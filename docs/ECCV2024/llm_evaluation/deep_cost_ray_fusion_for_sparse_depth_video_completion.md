@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fd840b3a654506d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_evaluation/deep_cost_ray_fusion_for_sparse_depth_video_completion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_evaluation/deep_cost_ray_fusion_for_sparse_depth_video_completion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deep Cost Ray Fusion for Sparse Depth Video Completion
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.14935](https://arxiv.org/abs/2409.14935)  
 **Code**: None  
 **Area**: LLM Evaluation  
-**Keywords**: depth completion, cost volume fusion, ray-wise attention, RGB-D video, temporal fusion
+**Keywords**: depth completion, cost volume fusion, ray-wise attention, RGB-D video, temporal fusion  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_evaluation/deep_cost_ray_fusion_for_sparse_depth_video_completion/](https://en.papernotes.org/ECCV2024/llm_evaluation/deep_cost_ray_fusion_for_sparse_depth_video_completion/)  
 
 ## TL;DR
 

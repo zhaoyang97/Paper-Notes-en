@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 774bcc6a1d82653f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/beyond_transcripts_a_renewed_perspective_on_audio_chaptering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/beyond_transcripts_a_renewed_perspective_on_audio_chaptering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Transcripts: A Renewed Perspective on Audio Chaptering
 
 **Conference**: ACL2026  
 **arXiv**: [2602.08979](https://arxiv.org/abs/2602.08979)  
 **Code**: Yes, the paper declares the release of the `chunkseg` evaluation package, AudioSeg model, and YTSeg supplementary annotations; specific links were not retained in the cache  
 **Area**: Audio Understanding / Speech Segmentation  
-**Keywords**: audio chaptering, AudioSeg, timeline evaluation, acoustic features, multimodal large language models
+**Keywords**: audio chaptering, AudioSeg, timeline evaluation, acoustic features, multimodal large language models  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/beyond_transcripts_a_renewed_perspective_on_audio_chaptering/](https://en.papernotes.org/ACL2026/audio_speech/beyond_transcripts_a_renewed_perspective_on_audio_chaptering/)  
 
 ## TL;DR
 This paper systematically reconstructs the long-form audio chaptering task: advancing evaluation from transcript-dependent text space to transcript-invariant temporal space, and demonstrating that AudioSeg, utilizing direct audio representations, significantly outperforms text-based segmentation and existing MLLM solutions on YTSeg.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 81e0e07eccf0b7c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/developing_foundation_models_for_universal_segmentation_from_3d_whole-body_posit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/developing_foundation_models_for_universal_segmentation_from_3d_whole-body_posit/) for clean math rendering, diagrams, and cross-venue search.
+
 # Developing Foundation Models for Universal Segmentation from 3D Whole-Body Positron Emission Tomography
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.11627](https://arxiv.org/abs/2603.11627)  
 **Code**: To be confirmed  
 **Area**: Medical Imaging  
-**Keywords**: PET segmentation, foundation models, universal segmentation, prompt-driven, 3D medical imaging
+**Keywords**: PET segmentation, foundation models, universal segmentation, prompt-driven, 3D medical imaging  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/developing_foundation_models_for_universal_segmentation_from_3d_whole-body_posit/](https://en.papernotes.org/CVPR2025/medical_imaging/developing_foundation_models_for_universal_segmentation_from_3d_whole-body_posit/)  
 
 ## TL;DR
 

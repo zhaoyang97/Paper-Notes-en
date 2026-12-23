@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: da946b1e2913018e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/every_language_model_has_a_forgery-resistant_signature/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/every_language_model_has_a_forgery-resistant_signature/) for clean math rendering, diagrams, and cross-venue search.
+
 # Every Language Model Has a Forgery-Resistant Signature
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: da946b1e2913018e
 **Code**: To be confirmed  
 **Area**: LLM Security / Model Forensics / Output Verification  
 **Keywords**: Ellipsoidal Signature, Model Fingerprinting, Output Verification, Forgery Resistance, Message Authentication Code (MAC), Closed-source Model Forensics  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/every_language_model_has_a_forgery-resistant_signature/](https://en.papernotes.org/ICLR2026/llm_safety/every_language_model_has_a_forgery-resistant_signature/)  
 
 ## TL;DR
 This paper points out that due to the geometric constraints of the "normalization + linear projection" in the final layer of language models, the logprob outputs of all modern LMs naturally lie on a high-dimensional ellipsoid. This ellipsoid serves as a "signature"—it **exists naturally, is verifiable in a single step, and is nearly impossible to forge for closed-source models**, allowing for the construction of a model output verification protocol similar to a Message Authentication Code (MAC).

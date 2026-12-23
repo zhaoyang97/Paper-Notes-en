@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fd63511a8c7c12a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/segmentation/you_only_learn_one_query_learning_unified_human_query_for_single-stage_multi-per/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/segmentation/you_only_learn_one_query_learning_unified_human_query_for_single-stage_multi-per/) for clean math rendering, diagrams, and cross-venue search.
+
 # You Only Learn One Query: Learning Unified Human Query for Single-Stage Multi-Person Multi-Task Human-Centric Perception
 
 **Conference**: ECCV 2024  
 **arXiv**: [2312.05525](https://arxiv.org/abs/2312.05525)  
 **Code**: [https://github.com/lishuhuai527/COCO-UniHuman](https://github.com/lishuhuai527/COCO-UniHuman)  
 **Area**: Image Segmentation  
-**Keywords**: Human-Centric Perception, Unified Query, Multi-Task Learning, DETR, Instance Segmentation
+**Keywords**: Human-Centric Perception, Unified Query, Multi-Task Learning, DETR, Instance Segmentation  
+**Web**: [https://en.papernotes.org/ECCV2024/segmentation/you_only_learn_one_query_learning_unified_human_query_for_single-stage_multi-per/](https://en.papernotes.org/ECCV2024/segmentation/you_only_learn_one_query_learning_unified_human_query_for_single-stage_multi-per/)  
 
 ## TL;DR
 

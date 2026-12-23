@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 111522b3e391d3c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/statistical_guarantees_for_offline_domain_randomization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/statistical_guarantees_for_offline_domain_randomization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Statistical Guarantees for Offline Domain Randomization
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.10133](https://arxiv.org/abs/2506.10133)  
 **Code**: None  
 **Area**: Robotics  
-**Keywords**: Domain Randomization, sim-to-real transfer, maximum likelihood estimation, consistency, offline RL
+**Keywords**: Domain Randomization, sim-to-real transfer, maximum likelihood estimation, consistency, offline RL  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/statistical_guarantees_for_offline_domain_randomization/](https://en.papernotes.org/ICLR2026/robotics/statistical_guarantees_for_offline_domain_randomization/)  
 
 ## TL;DR
 

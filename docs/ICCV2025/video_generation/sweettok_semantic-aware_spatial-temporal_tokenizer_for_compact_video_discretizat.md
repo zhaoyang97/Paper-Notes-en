@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ffc2f1e3f012ee80
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_generation/sweettok_semantic-aware_spatial-temporal_tokenizer_for_compact_video_discretizat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_generation/sweettok_semantic-aware_spatial-temporal_tokenizer_for_compact_video_discretizat/) for clean math rendering, diagrams, and cross-venue search.
+
 # SweetTok: Semantic-Aware Spatial-Temporal Tokenizer for Compact Video Discretization
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.10443](https://arxiv.org/abs/2412.10443)  
 **Code**: None  
 **Area**: Video Generation
-**Keywords**: video discretization, spatial-temporal decoupling, vector quantization, language codebook, video generation
+**Keywords**: video discretization, spatial-temporal decoupling, vector quantization, language codebook, video generation  
+**Web**: [https://en.papernotes.org/ICCV2025/video_generation/sweettok_semantic-aware_spatial-temporal_tokenizer_for_compact_video_discretizat/](https://en.papernotes.org/ICCV2025/video_generation/sweettok_semantic-aware_spatial-temporal_tokenizer_for_compact_video_discretizat/)  
 
 ## TL;DR
 

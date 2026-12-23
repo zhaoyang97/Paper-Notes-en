@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 50eebda9497762d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/robust_sampling_for_active_statistical_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/robust_sampling_for_active_statistical_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust Sampling for Active Statistical Inference
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.08991](https://arxiv.org/abs/2511.08991)  
 **Code**: [Available](https://github.com/lphLeo/Robust-Active-Statistical-Inference)  
 **Area**: Statistical Inference / Active Sampling
-**Keywords**: Active Inference, Robust Sampling, Prediction-Powered Inference, Uncertainty Estimation, Inverse Probability Weighting
+**Keywords**: Active Inference, Robust Sampling, Prediction-Powered Inference, Uncertainty Estimation, Inverse Probability Weighting  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/robust_sampling_for_active_statistical_inference/](https://en.papernotes.org/NeurIPS2025/others/robust_sampling_for_active_statistical_inference/)  
 
 ## TL;DR
 This paper proposes a robust sampling strategy based on budget-preserving paths that optimally interpolates between uniform sampling and active sampling, ensuring the resulting estimator's variance is never worse than either baseline. This addresses the performance degradation caused by inaccurate uncertainty estimation in active statistical inference.

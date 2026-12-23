@@ -11,6 +11,12 @@ tags:
 date: 2026-05-08
 content_hash: f26f6ca445deb7f9
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/) for clean math rendering, diagrams, and cross-venue search.
+
+**Web**: [https://en.papernotes.org/ICML2025/](https://en.papernotes.org/ICML2025/)  
+
 ## Related Papers
 
 - [\[ICML 2025\] BEAVER: Building Environments with Assessable Variation for Evaluating Multi-Objective Reinforcement Learning](beaver_building_environments_with_assessable_variation_for_evaluating_multi-obje.md)

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 9919c1d976338312
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/recommender/propersim_developing_proactive_and_personalized_ai_assistants_through_user-assis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/recommender/propersim_developing_proactive_and_personalized_ai_assistants_through_user-assis/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProPerSim: Developing Proactive and Personalized AI Assistants through User-Assistant Simulation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.21730](https://arxiv.org/abs/2509.21730)  
 **Code**: [GitHub](https://github.com/jiho283/ProPerSim)  
 **Area**: Recommender Systems  
-**Keywords**: proactive agent, personalization, user simulation, DPO, Big Five personality, generative agents
+**Keywords**: proactive agent, personalization, user simulation, DPO, Big Five personality, generative agents  
+**Web**: [https://en.papernotes.org/ICLR2026/recommender/propersim_developing_proactive_and_personalized_ai_assistants_through_user-assis/](https://en.papernotes.org/ICLR2026/recommender/propersim_developing_proactive_and_personalized_ai_assistants_through_user-assis/)  
 
 ## TL;DR
 This work proposes ProPerSim, a simulation framework that constructs 32 user personas based on the Big Five personality traits within the Smallville household environment. AI assistants perform proactive recommendation decisions every 2.5 minutes. Through DPO preference learning over a 14-day simulation, user satisfaction improved from 2.2/4 to 3.3/4, validating for the first time the feasibility of unifying proactivity and personalization.

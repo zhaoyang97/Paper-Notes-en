@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a028896b158e7bdc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/hallucination/building_reliable_long-form_generation_via_hallucination_rejection_sampling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/hallucination/building_reliable_long-form_generation_via_hallucination_rejection_sampling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Building Reliable Long-Form Generation via Hallucination Rejection Sampling
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: a028896b158e7bdc
 **Code**: https://github.com/TreeLLi/hallucination-rejection-sampling  
 **Area**: Hallucination Detection  
 **Keywords**: Hallucination mitigation, inference-time computation, semantic entropy, rejection sampling, long-form generation  
+**Web**: [https://en.papernotes.org/ICML2026/hallucination/building_reliable_long-form_generation_via_hallucination_rejection_sampling/](https://en.papernotes.org/ICML2026/hallucination/building_reliable_long-form_generation_via_hallucination_rejection_sampling/)  
 
 ## TL;DR
 

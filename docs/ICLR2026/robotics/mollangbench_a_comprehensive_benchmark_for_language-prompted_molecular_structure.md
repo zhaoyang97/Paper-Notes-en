@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 56fbab119952dcb1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/mollangbench_a_comprehensive_benchmark_for_language-prompted_molecular_structure/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/mollangbench_a_comprehensive_benchmark_for_language-prompted_molecular_structure/) for clean math rendering, diagrams, and cross-venue search.
+
 # MolLangBench: A Comprehensive Benchmark for Language-Prompted Molecular Structure Recognition, Editing, and Generation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.15054](https://arxiv.org/abs/2505.15054)  
 **Code**: [GitHub](https://github.com/TheLuoFengLab/MolLangBench) / [HuggingFace](https://huggingface.co/datasets/ChemFM/MolLangBench)  
 **Area**: AI for Chemistry  
-**Keywords**: molecular recognition, molecule editing, molecule generation, molecule-language alignment, benchmark
+**Keywords**: molecular recognition, molecule editing, molecule generation, molecule-language alignment, benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/mollangbench_a_comprehensive_benchmark_for_language-prompted_molecular_structure/](https://en.papernotes.org/ICLR2026/robotics/mollangbench_a_comprehensive_benchmark_for_language-prompted_molecular_structure/)  
 
 ## TL;DR
 

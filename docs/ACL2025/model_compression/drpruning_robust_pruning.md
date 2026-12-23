@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f8bb15015d1038a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/drpruning_robust_pruning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/drpruning_robust_pruning/) for clean math rendering, diagrams, and cross-venue search.
+
 # DRPruning: Efficient Large Language Model Pruning through Distributionally Robust Optimization
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: f8bb15015d1038a2
 **Code**: [https://github.com/hexuandeng/DRPruning](https://github.com/hexuandeng/DRPruning)  
 **Area**: Model Compression  
 **Keywords**: structured pruning, distributionally robust optimization, data scheduling, scaling law, domain balance  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/drpruning_robust_pruning/](https://en.papernotes.org/ACL2025/model_compression/drpruning_robust_pruning/)  
 
 ## TL;DR
 DRPruning introduces distributionally robust optimization (DRO) to LLM structured pruning. By leveraging scaling laws to predict the final loss of each domain as a reference and dynamically adjusting the training data distribution to balance post-pruning domain performance, it surpasses Sheared LLaMA by -5.59% PPL and +2.95% on downstream tasks in monolingual and multilingual settings, respectively.

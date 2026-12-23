@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 18c5423f276f8750
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/odysseus_dynamic_focus_decoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/odysseus_dynamic_focus_decoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Odysseus Navigates the Sirens' Song: Dynamic Focus Decoding for Factual and Diverse Open-Ended Text Generation
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 18c5423f276f8750
 **Code**: [https://github.com/lllllw-222/Siren-DFD](https://github.com/lllllw-222/Siren-DFD)  
 **Area**: LLM (Other)  
 **Keywords**: Decoding Strategies, Factuality, Diversity, Dynamic Temperature, Knowledge-Awareness  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/odysseus_dynamic_focus_decoding/](https://en.papernotes.org/ACL2025/llm_nlp/odysseus_dynamic_focus_decoding/)  
 
 ## TL;DR
 Proposed Dynamic Focus Decoding (DFD), which identifies knowledge-intensive decoding steps by tracking inter-layer distribution discrepancies (KL divergence) in LLMs and adaptively adjusts temperature—lowering temperature on knowledge-intensive steps to preserve factuality, and raising temperature on non-knowledge-intensive steps to promote diversity—simultaneously improving factuality and diversity across seven datasets.

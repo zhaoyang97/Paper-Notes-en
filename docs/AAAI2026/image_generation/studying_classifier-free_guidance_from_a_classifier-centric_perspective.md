@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e3a4208f545c2385
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/studying_classifier-free_guidance_from_a_classifier-centric_perspective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/studying_classifier-free_guidance_from_a_classifier-centric_perspective/) for clean math rendering, diagrams, and cross-venue search.
+
 # Studying Classifier(-Free) Guidance From A Classifier-Centric Perspective
 
 **Conference**: AAAI 2026
 **arXiv**: [2503.10638](https://arxiv.org/abs/2503.10638)  
 **Code**: None  
 **Area**: Diffusion Models / Conditional Generation / Classifier-Free Guidance
-**Keywords**: classifier guidance, classifier-free guidance, decision boundary, flow matching post-processing, theoretical analysis of diffusion models
+**Keywords**: classifier guidance, classifier-free guidance, decision boundary, flow matching post-processing, theoretical analysis of diffusion models  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/studying_classifier-free_guidance_from_a_classifier-centric_perspective/](https://en.papernotes.org/AAAI2026/image_generation/studying_classifier-free_guidance_from_a_classifier-centric_perspective/)  
 
 ## TL;DR
 

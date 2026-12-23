@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 260515710smmbench
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/smmbench_a_benchmark_for_source-distributed_multimodal_agent_memory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/smmbench_a_benchmark_for_source-distributed_multimodal_agent_memory/) for clean math rendering, diagrams, and cross-venue search.
+
 # SMMBench: A Benchmark for Source-Distributed Multimodal Agent Memory
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 260515710smmbench
 **Paper**: [https://arxiv.org/abs/2605.15710](https://arxiv.org/abs/2605.15710)  
 **Code**: [https://huggingface.co/datasets/HuacanChai/SMMBench](https://huggingface.co/datasets/HuacanChai/SMMBench)  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Agent Memory, Source-Distributed Memory, Cross-Source Reasoning, Conflict Resolution, Agent Benchmark
+**Keywords**: Multimodal Agent Memory, Source-Distributed Memory, Cross-Source Reasoning, Conflict Resolution, Agent Benchmark  
+**Web**: [https://en.papernotes.org/NeurIPS2026/multimodal_vlm/smmbench_a_benchmark_for_source-distributed_multimodal_agent_memory/](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/smmbench_a_benchmark_for_source-distributed_multimodal_agent_memory/)  
 
 ## TL;DR
 Addressing the limitation of existing benchmarks confined to pre-assembled single contexts, SMMBench establishes the first source-distributed multimodal agent memory benchmark across 264 independent sources and 1,877 instances, evaluating cross-source evidence composition, conflict resolution, and action generation while revealing major bottlenecks in current systems.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f1936f75f77fd6b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/ale_attribute_leakage_free_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/ale_attribute_leakage_free_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # ALE: Attribute-Leakage-free Editing for Text-based Image Editing
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.04715](https://arxiv.org/abs/2412.04715)  
 **Code**: [https://mtablo.github.io/ALE_Edit_page/](https://mtablo.github.io/ALE_Edit_page/)  
 **Area**: Image Generation
-**Keywords**: Text-guided image editing, attribute leakage, EOS embedding, cross-attention masking, multi-target editing
+**Keywords**: Text-guided image editing, attribute leakage, EOS embedding, cross-attention masking, multi-target editing  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/ale_attribute_leakage_free_editing/](https://en.papernotes.org/ICCV2025/image_generation/ale_attribute_leakage_free_editing/)  
 
 ## TL;DR
 This paper identifies semantic entanglement in the EOS embeddings of autoregressive text encoders as the root cause of attribute leakage in text-guided image editing, and proposes the ALE framework to eliminate such leakage via three components: Object-Restricted Embedding (ORE), Region-Guided Cross-Attention Masking (RGB-CAM), and Background Blending (BB). A dedicated benchmark, ALE-Bench, is also introduced for evaluation.

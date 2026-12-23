@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0a9b57a1e2510553
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/optimization/fedpm_federated_learning_using_second-order_optimization_with_preconditioned_mix/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/optimization/fedpm_federated_learning_using_second-order_optimization_with_preconditioned_mix/) for clean math rendering, diagrams, and cross-venue search.
+
 # FedPM: Federated Learning Using Second-order Optimization with Preconditioned Mixing of Local Parameters
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.09100](https://arxiv.org/abs/2511.09100)  
 **Code**: [https://github.com/rioyokotalab/fedpm](https://github.com/rioyokotalab/fedpm)  
 **Area**: Optimization  
-**Keywords**: Federated Learning, Second-order Optimization, Preconditioned Mixing, Data Heterogeneity, Convergence Analysis
+**Keywords**: Federated Learning, Second-order Optimization, Preconditioned Mixing, Data Heterogeneity, Convergence Analysis  
+**Web**: [https://en.papernotes.org/AAAI2026/optimization/fedpm_federated_learning_using_second-order_optimization_with_preconditioned_mix/](https://en.papernotes.org/AAAI2026/optimization/fedpm_federated_learning_using_second-order_optimization_with_preconditioned_mix/)  
 
 ## TL;DR
 

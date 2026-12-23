@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2a5be88551b03864
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/ma2p_a_meta-cognitive_autonomous_intelligent_agents_framework_for_complex_persua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/ma2p_a_meta-cognitive_autonomous_intelligent_agents_framework_for_complex_persua/) for clean math rendering, diagrams, and cross-venue search.
+
 # MA$^2$P: A Meta-Cognitive Autonomous Intelligent Agents Framework for Complex Persuasion
 
 **Conference**: ACL2026 Findings  
 **arXiv**: [2605.18572](https://arxiv.org/abs/2605.18572)  
 **Code**: The paper claims that prompts, code, and knowledge bases will be released, but no public repository link is provided in the cache.  
 **Area**: LLM (Other)  
-**Keywords**: Complex persuasion, Metacognition, Multi-agent, Theory of Mind modeling, Strategy knowledge base
+**Keywords**: Complex persuasion, Metacognition, Multi-agent, Theory of Mind modeling, Strategy knowledge base  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/ma2p_a_meta-cognitive_autonomous_intelligent_agents_framework_for_complex_persua/](https://en.papernotes.org/ACL2026/llm_nlp/ma2p_a_meta-cognitive_autonomous_intelligent_agents_framework_for_complex_persua/)  
 
 ## TL;DR
 MA$^2$P decomposes complex persuasive dialogue into a closed loop of "Meta-strategy selection - Task-level multi-agent persuasion - Post-hoc knowledge update". Without training the base LLM, it transforms the persuadee's beliefs, desires, and concerns into specific strategic actions, significantly improving the persuasion success rate of various LLMs on CToMPersu.

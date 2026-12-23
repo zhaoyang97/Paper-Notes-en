@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d03c1f04f8149589
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/lookingglass_generative_anamorphoses_via_laplacian_pyramid_warping/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/lookingglass_generative_anamorphoses_via_laplacian_pyramid_warping/) for clean math rendering, diagrams, and cross-venue search.
+
 # LookingGlass: Generative Anamorphoses via Laplacian Pyramid Warping
 
 **Conference**: CVPR 2025 (Oral)  
 **arXiv**: [2504.08902](https://arxiv.org/abs/2504.08902)  
 **Code**: None  
 **Area**: Image Generation / Visual Illusions  
-**Keywords**: Anamorphosis, Laplacian pyramid, image warping, visual illusions, diffusion models
+**Keywords**: Anamorphosis, Laplacian pyramid, image warping, visual illusions, diffusion models  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/lookingglass_generative_anamorphoses_via_laplacian_pyramid_warping/](https://en.papernotes.org/CVPR2025/image_generation/lookingglass_generative_anamorphoses_via_laplacian_pyramid_warping/)  
 
 ## TL;DR
 This paper proposes LookingGlass, a method that leverages Laplacian Pyramid Warping (LPW) to extend the Visual Anagrams framework to latent-space rectified flow models and a broader range of spatial transformations. This allows the generation of anamorphosis images that are perceptually meaningful from both a normal perspective and specific catoptric/dioptric viewing setups.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 71cbdccfa009df4a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/know_what_you_dont_know_uncertainty_calibration_of_process_reward_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/know_what_you_dont_know_uncertainty_calibration_of_process_reward_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Know What You Don't Know: Uncertainty Calibration of Process Reward Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.09338](https://arxiv.org/abs/2506.09338)  
 **Code**: [http://young-j-park.github.io/know-what-you-dont-know](http://young-j-park.github.io/know-what-you-dont-know)  
 **Area**: LLM Reasoning
-**Keywords**: Process Reward Model, Calibration, Quantile Regression, Inference-Time Scaling, Adaptive Sampling
+**Keywords**: Process Reward Model, Calibration, Quantile Regression, Inference-Time Scaling, Adaptive Sampling  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/know_what_you_dont_know_uncertainty_calibration_of_process_reward_models/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/know_what_you_dont_know_uncertainty_calibration_of_process_reward_models/)  
 
 ## TL;DR
 This paper proposes a quantile regression-based calibration method for PRMs, enabling their output scores to more accurately reflect the actual success probability of LLM reasoning. Building on the calibrated PRM, the paper further introduces an Instance-Adaptive Scaling (IAS) strategy for inference-time computation, achieving significant cost reduction while maintaining accuracy.

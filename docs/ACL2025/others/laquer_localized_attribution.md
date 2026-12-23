@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 6e7456b9a6741d62
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/laquer_localized_attribution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/laquer_localized_attribution/) for clean math rendering, diagrams, and cross-venue search.
+
 # LAQuer: Localized Attribution Queries in Content-grounded Generation
 
 **Conference**: ACL 2025  
@@ -21,6 +24,7 @@ content_hash: 6e7456b9a6741d62
 **Code**: [https://github.com/eranhirs/LAQuer](https://github.com/eranhirs/LAQuer)  
 **Area**: Other  
 **Keywords**: Attribution, Fine-grained Attribution, Generative Explainability, Sub-sentence Localization, Content Provenance  
+**Web**: [https://en.papernotes.org/ACL2025/others/laquer_localized_attribution/](https://en.papernotes.org/ACL2025/others/laquer_localized_attribution/)  
 
 ## TL;DR
 

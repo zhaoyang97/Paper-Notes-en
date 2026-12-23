@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ea5730a04bcdf3f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/pre-training_llm_without_learning_rate_decay_enhances_supervised_fine-tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/pre-training_llm_without_learning_rate_decay_enhances_supervised_fine-tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pre-training LLM without Learning Rate Decay Enhances Supervised Fine-Tuning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.16127](https://arxiv.org/abs/2603.16127)  
 **Code**: Not open-sourced  
 **Area**: LLM Pre-training  
-**Keywords**: Learning Rate Scheduling, Pre-training, Supervised Fine-Tuning, Loss Landscape, Warmup-Stable-Only
+**Keywords**: Learning Rate Scheduling, Pre-training, Supervised Fine-Tuning, Loss Landscape, Warmup-Stable-Only  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/pre-training_llm_without_learning_rate_decay_enhances_supervised_fine-tuning/](https://en.papernotes.org/ICLR2026/llm_pretraining/pre-training_llm_without_learning_rate_decay_enhances_supervised_fine-tuning/)  
 
 ## TL;DR
 

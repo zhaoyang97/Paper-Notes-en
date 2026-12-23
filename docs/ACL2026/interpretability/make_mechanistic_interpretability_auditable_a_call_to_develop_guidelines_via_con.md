@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b1cbb2e270cd53fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/make_mechanistic_interpretability_auditable_a_call_to_develop_guidelines_via_con/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/make_mechanistic_interpretability_auditable_a_call_to_develop_guidelines_via_con/) for clean math rendering, diagrams, and cross-venue search.
+
 # Make Mechanistic Interpretability Auditable: A Call to Develop Guidelines via Continuous Collaborative Reviewing
 
 **Conference**: ACL2026  
 **arXiv**: [2606.00033](https://arxiv.org/abs/2606.00033)  
 **Code**: No public repository; the paper proposes concepts for a platform and auditing framework  
 **Area**: Mechanistic Interpretability / AI Safety Auditing / Metascience  
-**Keywords**: Mechanistic Interpretability, Auditing Standards, Continuous Reviewing, Community Guidelines, Source Evidence Tracking
+**Keywords**: Mechanistic Interpretability, Auditing Standards, Continuous Reviewing, Community Guidelines, Source Evidence Tracking  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/make_mechanistic_interpretability_auditable_a_call_to_develop_guidelines_via_con/](https://en.papernotes.org/ACL2026/interpretability/make_mechanistic_interpretability_auditable_a_call_to_develop_guidelines_via_con/)  
 
 ## TL;DR
 This is a position paper arguing that mechanistic interpretability research must incorporate a layer of "auditability." By establishing a continuous collaborative reviewing platform, community-refined guidelines, and source evidence tracking systems, it aims to transform fragmented replications, negative results, and methodological critiques into auditing protocols suitable for safety-critical scenarios.

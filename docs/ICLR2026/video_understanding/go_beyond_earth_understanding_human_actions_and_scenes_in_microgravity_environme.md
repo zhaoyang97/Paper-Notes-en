@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5e252f1241b1148d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_understanding/go_beyond_earth_understanding_human_actions_and_scenes_in_microgravity_environme/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_understanding/go_beyond_earth_understanding_human_actions_and_scenes_in_microgravity_environme/) for clean math rendering, diagrams, and cross-venue search.
+
 # Go Beyond Earth: Understanding Human Actions and Scenes in Microgravity Environments
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 5e252f1241b1148d
 **Code**: [https://github.com/lei-qi-233/MicroG-4M](https://github.com/lei-qi-233/MicroG-4M)  
 **Area**: Video Understanding / Datasets & Benchmarks  
 **Keywords**: Microgravity, Video Understanding, Action Recognition, Video Captioning, Visual Question Answering, Domain Shift Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/video_understanding/go_beyond_earth_understanding_human_actions_and_scenes_in_microgravity_environme/](https://en.papernotes.org/ICLR2026/video_understanding/go_beyond_earth_understanding_human_actions_and_scenes_in_microgravity_environme/)  
 
 ## TL;DR
 This paper introduces **MicroG-4M**, the first video benchmark for spatial-temporal and semantic understanding of human activities in microgravity (zero-gravity space) environments. It contains 4,759 real/cinematic clips, 13,261 action annotations, 1,238 captions, and 7,000+ Q&A pairs, covering fine-grained action recognition, video captioning, and visual question answering. The proposed MicroG-Bench systematically quantifies the significant performance collapse of Earth-trained models in space scenarios.

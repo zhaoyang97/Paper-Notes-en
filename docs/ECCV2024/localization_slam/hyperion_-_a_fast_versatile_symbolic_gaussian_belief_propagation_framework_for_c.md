@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 68ef860d87dd01bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/localization_slam/hyperion_-_a_fast_versatile_symbolic_gaussian_belief_propagation_framework_for_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/localization_slam/hyperion_-_a_fast_versatile_symbolic_gaussian_belief_propagation_framework_for_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hyperion: A Fast, Versatile Symbolic Gaussian Belief Propagation Framework for Continuous-Time SLAM
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.07074](https://arxiv.org/abs/2407.07074)  
 **Code**: [https://github.com/VIS4ROB-lab/hyperion](https://github.com/VIS4ROB-lab/hyperion)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Continuous-Time SLAM, Gaussian Belief Propagation, B-spline, Distributed Optimization, Symbolic Computation
+**Keywords**: Continuous-Time SLAM, Gaussian Belief Propagation, B-spline, Distributed Optimization, Symbolic Computation  
+**Web**: [https://en.papernotes.org/ECCV2024/localization_slam/hyperion_-_a_fast_versatile_symbolic_gaussian_belief_propagation_framework_for_c/](https://en.papernotes.org/ECCV2024/localization_slam/hyperion_-_a_fast_versatile_symbolic_gaussian_belief_propagation_framework_for_c/)  
 
 ## TL;DR
 

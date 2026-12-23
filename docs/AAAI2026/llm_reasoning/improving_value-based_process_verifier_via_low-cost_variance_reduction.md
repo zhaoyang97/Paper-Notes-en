@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2ba2705c7305e2f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_reasoning/improving_value-based_process_verifier_via_low-cost_variance_reduction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_reasoning/improving_value-based_process_verifier_via_low-cost_variance_reduction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Value-based Process Verifier via Low-Cost Variance Reduction
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.10539](https://arxiv.org/abs/2508.10539)  
 **Code**: None  
 **Area**: LLM Reasoning
-**Keywords**: Process verifier, variance reduction, Monte Carlo sampling, mathematical reasoning, test-time scaling
+**Keywords**: Process verifier, variance reduction, Monte Carlo sampling, mathematical reasoning, test-time scaling  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_reasoning/improving_value-based_process_verifier_via_low-cost_variance_reduction/](https://en.papernotes.org/AAAI2026/llm_reasoning/improving_value-based_process_verifier_via_low-cost_variance_reduction/)  
 
 ## TL;DR
 To address the high-variance issue in value-based process reward model (PRM) training caused by limited Monte Carlo (MC) samples, this paper proposes Compound Monte Carlo Sampling (ComMCS), which constructs an unbiased low-variance estimator by linearly combining MC estimates from the current step and subsequent steps. The method introduces no additional LLM inference overhead and achieves a 2.2-point improvement on MATH-500 under Best-of-32 evaluation.

@@ -14,13 +14,17 @@ date: 2026-10-30
 content_hash: 7a82b0907e53f548
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/time_series/tirex-2_generalizing_tirex_to_multivariate_data_and_streaming/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/time_series/tirex-2_generalizing_tirex_to_multivariate_data_and_streaming/) for clean math rendering, diagrams, and cross-venue search.
+
 # TiRex-2: Generalizing TiRex to Multivariate Data and Streaming
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2607.01204](https://arxiv.org/abs/2607.01204)  
 **OpenReview**: [https://openreview.net/forum?id=YgN3LimhOJ](https://openreview.net/forum?id=YgN3LimhOJ)  
 **Area**: Time Series  
-**Keywords**: multivariate time series forecasting, covariate modeling, streaming inference, xLSTM, causality mask
+**Keywords**: multivariate time series forecasting, covariate modeling, streaming inference, xLSTM, causality mask  
+**Web**: [https://en.papernotes.org/NeurIPS2026/time_series/tirex-2_generalizing_tirex_to_multivariate_data_and_streaming/](https://en.papernotes.org/NeurIPS2026/time_series/tirex-2_generalizing_tirex_to_multivariate_data_and_streaming/)  
 
 ## TL;DR
 TiRex-2 extends the recurrent xLSTM-based time series foundation model with bidirectional time mixing and asymmetric grouped-attention variate mixing, so it can use future-known covariates without reading later target tokens; when streaming only targets and past covariates, the cost of updating the recurrent state per patch is independent of the history length.

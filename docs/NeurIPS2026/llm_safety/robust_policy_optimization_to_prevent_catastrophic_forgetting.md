@@ -13,6 +13,9 @@ tags:
   - "Policy Optimization"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_safety/robust_policy_optimization_to_prevent_catastrophic_forgetting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_safety/robust_policy_optimization_to_prevent_catastrophic_forgetting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust Policy Optimization to Prevent Catastrophic Forgetting
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=fg8I6pwObp](https://openreview.net/forum?id=fg8I6pwObp)  
 **Code**: [https://github.com/Helloworld10011/FRPO](https://github.com/Helloworld10011/FRPO)  
 **Area**: LLM Safety  
-**Keywords**: LLM Alignment, Catastrophic Forgetting, KL-Bounded Neighborhood, Distributionally Robust Optimization, Policy Optimization
+**Keywords**: LLM Alignment, Catastrophic Forgetting, KL-Bounded Neighborhood, Distributionally Robust Optimization, Policy Optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_safety/robust_policy_optimization_to_prevent_catastrophic_forgetting/](https://en.papernotes.org/NeurIPS2026/llm_safety/robust_policy_optimization_to_prevent_catastrophic_forgetting/)  
 
 ## TL;DR
 Addressing catastrophic forgetting where downstream fine-tuning degrades safety guardrails and established skills, this paper proposes Fine-tuning Robust Policy Optimization (FRPO), which formulates a max-min objective over a KL-bounded policy neighborhood, derives a computationally free closed-form entropic-risk policy gradient with Jackknife bias correction, and preserves alignment under fine-tuning without compromising downstream learning.

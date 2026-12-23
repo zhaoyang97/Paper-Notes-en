@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 88374ea10b2376af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/psg-nav_probabilistic_scene_graph_navigation_via_multiverse_decision_making/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/psg-nav_probabilistic_scene_graph_navigation_via_multiverse_decision_making/) for clean math rendering, diagrams, and cross-venue search.
+
 # PSG-Nav: Probabilistic Scene Graph Navigation via Multiverse Decision Making
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.01313](https://arxiv.org/abs/2606.01313)  
 **Code**: https://psg-nav.github.io/  
 **Area**: Robotics / Embodied AI / Open-Vocabulary Navigation / Uncertainty Modeling  
-**Keywords**: ObjectNav, Probabilistic Scene Graph, Multiverse Sampling, Evidential Calibration, Lifelong Adaptation
+**Keywords**: ObjectNav, Probabilistic Scene Graph, Multiverse Sampling, Evidential Calibration, Lifelong Adaptation  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/psg-nav_probabilistic_scene_graph_navigation_via_multiverse_decision_making/](https://en.papernotes.org/ICML2026/robotics/psg-nav_probabilistic_scene_graph_navigation_via_multiverse_decision_making/)  
 
 ## TL;DR
 This paper proposes PSG-Nav, which replaces traditional deterministic scene graph navigation with a "three-piece suite": a 3D probabilistic scene graph that retains full category distributions, a multiverse decision-making process that samples multiple consistent worlds from a joint distribution, and an evidential calibration library based on success/failure memories. It achieves new SOTA results on three major ObjectNav benchmarks—HM3D, MP3D, and HSSD—with SR of 66.1%, 44.8%, and 67.9%, respectively.

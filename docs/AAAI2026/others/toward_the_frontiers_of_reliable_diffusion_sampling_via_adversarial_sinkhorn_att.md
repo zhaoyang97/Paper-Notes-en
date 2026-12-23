@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 492236bc0d57f7f4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/toward_the_frontiers_of_reliable_diffusion_sampling_via_adversarial_sinkhorn_att/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/toward_the_frontiers_of_reliable_diffusion_sampling_via_adversarial_sinkhorn_att/) for clean math rendering, diagrams, and cross-venue search.
+
 # ASAG: Toward the Frontiers of Reliable Diffusion Sampling via Adversarial Sinkhorn Attention Guidance
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.07499](https://arxiv.org/abs/2511.07499)  
 **Code**: None  
 **Area**: Diffusion Models / Image Generation
-**Keywords**: Attention Guidance, Optimal Transport, Sinkhorn Algorithm, Diffusion Sampling, Plug-and-Play
+**Keywords**: Attention Guidance, Optimal Transport, Sinkhorn Algorithm, Diffusion Sampling, Plug-and-Play  
+**Web**: [https://en.papernotes.org/AAAI2026/others/toward_the_frontiers_of_reliable_diffusion_sampling_via_adversarial_sinkhorn_att/](https://en.papernotes.org/AAAI2026/others/toward_the_frontiers_of_reliable_diffusion_sampling_via_adversarial_sinkhorn_att/)  
 
 ## TL;DR
 This paper proposes ASAG (Adversarial Sinkhorn Attention Guidance), which reinterprets self-attention scores in diffusion models from the perspective of optimal transport theory. By injecting adversarial transport costs into attention layers via the Sinkhorn algorithm to deliberately reduce query-key similarity, ASAG systematically disrupts misleading attention alignment and improves both conditional and unconditional sampling quality. The method is lightweight, plug-and-play, and requires no retraining.

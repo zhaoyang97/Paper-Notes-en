@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c9e841b0e04077de
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/vibes_a_conversational_agent_with_behaviorally_intelligent_3d_virtual_body/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/vibes_a_conversational_agent_with_behaviorally_intelligent_3d_virtual_body/) for clean math rendering, diagrams, and cross-venue search.
+
 # ViBES: A Conversational Agent with Behaviorally-Intelligent 3D Virtual Body
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.14234](https://arxiv.org/abs/2512.14234)  
 **Code**: [ai.stanford.edu/~juze/ViBES/](https://ai.stanford.edu/~juze/ViBES/)  
 **Area**: Human Understanding / Multimodal Interaction  
-**Keywords**: Conversational Virtual Human, Modality Mixture of Experts, Co-speech Gesture Generation, Speech-Motion Synchronization, 3D Body Animation
+**Keywords**: Conversational Virtual Human, Modality Mixture of Experts, Co-speech Gesture Generation, Speech-Motion Synchronization, 3D Body Animation  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/vibes_a_conversational_agent_with_behaviorally_intelligent_3d_virtual_body/](https://en.papernotes.org/CVPR2026/human_understanding/vibes_a_conversational_agent_with_behaviorally_intelligent_3d_virtual_body/)  
 
 ## TL;DR
 

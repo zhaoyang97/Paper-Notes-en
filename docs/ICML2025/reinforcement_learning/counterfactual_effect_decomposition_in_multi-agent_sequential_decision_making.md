@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9f401d4d0815c66e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/counterfactual_effect_decomposition_in_multi-agent_sequential_decision_making/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/counterfactual_effect_decomposition_in_multi-agent_sequential_decision_making/) for clean math rendering, diagrams, and cross-venue search.
+
 # Counterfactual Effect Decomposition in Multi-Agent Sequential Decision Making
 
 **Conference**: ICML 2025  
 **arXiv**: [2410.12539](https://arxiv.org/abs/2410.12539)  
 **Code**: [GitHub](https://github.com/stelios30/cf-effect-decomposition)  
 **Area**: Reinforcement Learning  
-**Keywords**: Counterfactual reasoning, causal explanation, multi-agent MDP, Shapley value, explainability
+**Keywords**: Counterfactual reasoning, causal explanation, multi-agent MDP, Shapley value, explainability  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/counterfactual_effect_decomposition_in_multi-agent_sequential_decision_making/](https://en.papernotes.org/ICML2025/reinforcement_learning/counterfactual_effect_decomposition_in_multi-agent_sequential_decision_making/)  
 
 ## TL;DR
 

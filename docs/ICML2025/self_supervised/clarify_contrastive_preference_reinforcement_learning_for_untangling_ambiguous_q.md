@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f8f52cb643f99842
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/self_supervised/clarify_contrastive_preference_reinforcement_learning_for_untangling_ambiguous_q/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/self_supervised/clarify_contrastive_preference_reinforcement_learning_for_untangling_ambiguous_q/) for clean math rendering, diagrams, and cross-venue search.
+
 # CLARIFY: Contrastive Preference Reinforcement Learning for Untangling Ambiguous Queries
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.00388](https://arxiv.org/abs/2506.00388)  
 **Code**: None  
 **Area**: Self-Supervised Learning  
-**Keywords**: Preference-based Reinforcement Learning, Contrastive Learning, Ambiguous Queries, Trajectory Embedding, Offline RL
+**Keywords**: Preference-based Reinforcement Learning, Contrastive Learning, Ambiguous Queries, Trajectory Embedding, Offline RL  
+**Web**: [https://en.papernotes.org/ICML2025/self_supervised/clarify_contrastive_preference_reinforcement_learning_for_untangling_ambiguous_q/](https://en.papernotes.org/ICML2025/self_supervised/clarify_contrastive_preference_reinforcement_learning_for_untangling_ambiguous_q/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8c4b6178cc7fd762
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_alignment/align_to_structure_aligning_large_language_models_with_struc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_alignment/align_to_structure_aligning_large_language_models_with_struc/) for clean math rendering, diagrams, and cross-venue search.
+
 # Align to Structure: Aligning Large Language Models with Structural Information
 
 **Conference**: AAAI 2026
 **arXiv**: [2504.03622v2](https://arxiv.org/abs/2504.03622v2)  
 **Code**: [https://github.com/minnesotanlp/struct_align](https://github.com/minnesotanlp/struct_align)  
 **Area**: LLM Alignment
-**Keywords**: Structural Alignment, Discourse Structure, PPO Reinforcement Learning, Long-form Text Generation, Dense Reward
+**Keywords**: Structural Alignment, Discourse Structure, PPO Reinforcement Learning, Long-form Text Generation, Dense Reward  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_alignment/align_to_structure_aligning_large_language_models_with_struc/](https://en.papernotes.org/AAAI2026/llm_alignment/align_to_structure_aligning_large_language_models_with_struc/)  
 
 ## TL;DR
 This paper proposes Structural Alignment, a method that integrates linguistic discourse structure frameworks—surface-level text structure scoring and an RST-based discourse motif classifier—into PPO reinforcement learning training, and introduces a discourse motif-based dense reward mechanism. This enables LLMs to generate more coherent, human-like long-form text, outperforming standard RLHF models on academic essay writing and long document summarization tasks.

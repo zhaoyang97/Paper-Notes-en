@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a3ba56fe6b3455f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/mesh_memory-as-state-highways_for_recursive_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/mesh_memory-as-state-highways_for_recursive_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # MeSH: Memory-as-State-Highways for Recursive Transformers
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: a3ba56fe6b3455f9
 **Code**: [https://github.com/LivingFutureLab/MeSH](https://github.com/LivingFutureLab/MeSH)  
 **Area**: Efficient LLMs / Recursive Transformer Architectures / Parameter-efficient Pre-training  
 **Keywords**: Recursive Transformer, Weight Sharing, Memory Buffer, Dynamic Routing, Parameter Efficiency  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/mesh_memory-as-state-highways_for_recursive_transformers/](https://en.papernotes.org/ICLR2026/llm_efficiency/mesh_memory-as-state-highways_for_recursive_transformers/)  
 
 ## TL;DR
 This paper identifies two root causes for why recursive Transformers lag behind non-recursive models of equal compute—"undifferentiated computation" and "information overload." It proposes MeSH: a scheme using explicit memory slots and step-wise learnable read/write routers to replace the overloaded single hidden state. This allows a 1.4B recursive model to outperform a same-scale Vanilla Transformer while using 33% fewer parameters.

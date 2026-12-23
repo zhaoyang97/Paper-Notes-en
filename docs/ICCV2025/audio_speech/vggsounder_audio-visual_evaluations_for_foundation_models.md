@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 52dcbc9aa97274de
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/audio_speech/vggsounder_audio-visual_evaluations_for_foundation_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/audio_speech/vggsounder_audio-visual_evaluations_for_foundation_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # VGGSounder: Audio-Visual Evaluations for Foundation Models
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.08237](https://arxiv.org/abs/2508.08237)  
 **Code**: [Project Page](https://vggsounder.github.io/)  
 **Area**: Audio-Visual Learning / Benchmark Evaluation
-**Keywords**: Audio-visual classification, multi-label benchmark, modality annotation, foundation model evaluation, VGGSound
+**Keywords**: Audio-visual classification, multi-label benchmark, modality annotation, foundation model evaluation, VGGSound  
+**Web**: [https://en.papernotes.org/ICCV2025/audio_speech/vggsounder_audio-visual_evaluations_for_foundation_models/](https://en.papernotes.org/ICCV2025/audio_speech/vggsounder_audio-visual_evaluations_for_foundation_models/)  
 
 ## TL;DR
 

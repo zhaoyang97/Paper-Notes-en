@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 624d7829328f20c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/lifting_motion_to_the_3d_world_via_2d_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/lifting_motion_to_the_3d_world_via_2d_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lifting Motion to the 3D World via 2D Diffusion
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.18808](https://arxiv.org/abs/2411.18808)  
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: 3D Motion Estimation, 2D Diffusion Model, Multi-View Consistency, Global Trajectory, No 3D Supervision
+**Keywords**: 3D Motion Estimation, 2D Diffusion Model, Multi-View Consistency, Global Trajectory, No 3D Supervision  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/lifting_motion_to_the_3d_world_via_2d_diffusion/](https://en.papernotes.org/CVPR2025/image_generation/lifting_motion_to_the_3d_world_via_2d_diffusion/)  
 
 ## TL;DR
 

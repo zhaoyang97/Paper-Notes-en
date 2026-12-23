@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: eb6e6dd9d4657476
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/robotics/spatial-temporal_aware_visuomotor_diffusion_policy_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/robotics/spatial-temporal_aware_visuomotor_diffusion_policy_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spatial-Temporal Aware Visuomotor Diffusion Policy Learning
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.06710](https://arxiv.org/abs/2507.06710)  
 **Code**: [Project Page](https://ZhenyangLiu.github.io/DP4)  
 **Area**: Robotics  
-**Keywords**: Visual Imitation Learning, Diffusion Policy, 3D Gaussian Splatting, 4D Spatial-Temporal Awareness, World Model, Dexterous Manipulation
+**Keywords**: Visual Imitation Learning, Diffusion Policy, 3D Gaussian Splatting, 4D Spatial-Temporal Awareness, World Model, Dexterous Manipulation  
+**Web**: [https://en.papernotes.org/ICCV2025/robotics/spatial-temporal_aware_visuomotor_diffusion_policy_learning/](https://en.papernotes.org/ICCV2025/robotics/spatial-temporal_aware_visuomotor_diffusion_policy_learning/)  
 
 ## TL;DR
 

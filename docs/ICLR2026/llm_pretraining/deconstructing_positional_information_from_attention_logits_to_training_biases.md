@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 84eeb6224876556e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/deconstructing_positional_information_from_attention_logits_to_training_biases/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/deconstructing_positional_information_from_attention_logits_to_training_biases/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deconstructing Positional Information: From Attention Logits to Training Biases
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 84eeb6224876556e
 **Code**: To be confirmed  
 **Area**: LLM Pre-training  
 **Keywords**: Positional Encoding, RoPE, Toeplitz Matrix, Attention Mechanism, Single-head Deposit Pattern  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/deconstructing_positional_information_from_attention_logits_to_training_biases/](https://en.papernotes.org/ICLR2026/llm_pretraining/deconstructing_positional_information_from_attention_logits_to_training_biases/)  
 
 ## TL;DR
 Based on a unified Toeplitz matrix framework, the authors categorize positional encoding (PE) into additive (Absolute/T5/ALiBi) and multiplicative (RoPE) types. Through synthetic tasks, they find that RoPE holds significant advantages in position-sensitive tasks but exhibits a "single-head deposit pattern"—where positional reasoning in shallow layers is almost entirely concentrated in a single attention head. This pattern is theoretically proven to be an inherent property of RoPE's multiplicative structure.

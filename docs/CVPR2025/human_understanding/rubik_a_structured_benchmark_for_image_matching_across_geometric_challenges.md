@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 87773389ab81b643
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/rubik_a_structured_benchmark_for_image_matching_across_geometric_challenges/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/rubik_a_structured_benchmark_for_image_matching_across_geometric_challenges/) for clean math rendering, diagrams, and cross-venue search.
+
 # RUBIK: A Structured Benchmark for Image Matching across Geometric Challenges
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.19955](https://arxiv.org/abs/2502.19955)  
 **Code**: None (benchmark to be released soon)  
 **Area**: Human/Scene Understanding  
-**Keywords**: Image matching, Camera pose estimation, Benchmark, Geometric challenges, nuScenes
+**Keywords**: Image matching, Camera pose estimation, Benchmark, Geometric challenges, nuScenes  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/rubik_a_structured_benchmark_for_image_matching_across_geometric_challenges/](https://en.papernotes.org/CVPR2025/human_understanding/rubik_a_structured_benchmark_for_image_matching_across_geometric_challenges/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0f678fd9d0956e49
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/autonomous_driving/drivemamba_task-centric_scalable_state_space_model_for_efficient_end-to-end_auto/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/autonomous_driving/drivemamba_task-centric_scalable_state_space_model_for_efficient_end-to-end_auto/) for clean math rendering, diagrams, and cross-venue search.
+
 # DriveMamba: Task-Centric Scalable State Space Model for Efficient End-to-End Autonomous Driving
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 0f678fd9d0956e49
 **Code**: To be confirmed  
 **Area**: Autonomous Driving / End-to-End Planning  
 **Keywords**: End-to-end autonomous driving, State Space Models, Mamba, Task relationship modeling, Spatio-temporal scanning  
+**Web**: [https://en.papernotes.org/ICLR2026/autonomous_driving/drivemamba_task-centric_scalable_state_space_model_for_efficient_end-to-end_auto/](https://en.papernotes.org/ICLR2026/autonomous_driving/drivemamba_task-centric_scalable_state_space_model_for_efficient_end-to-end_auto/)  
 
 ## TL;DR
 DriveMamba abandons the traditional serial Transformer paradigm of "perception → prediction → planning" and costly dense BEV features. It sparsifies image features and all task queries into tokens, sorts them by 3D spatial position, and feeds them into a unified Mamba decoder. This allows for simultaneous view correspondence, task relationship modeling, and long-term temporal fusion with linear complexity. The smallest Tiny version reduces the average L2 error to 0.44m and collision rate to 0.15% on nuScenes, while achieving 17.9 FPS (approximately 10x faster than UniAD).

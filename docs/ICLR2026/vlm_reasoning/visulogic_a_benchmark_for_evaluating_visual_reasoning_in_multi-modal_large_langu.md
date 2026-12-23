@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a7d1175146ab1ad5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/visulogic_a_benchmark_for_evaluating_visual_reasoning_in_multi-modal_large_langu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/visulogic_a_benchmark_for_evaluating_visual_reasoning_in_multi-modal_large_langu/) for clean math rendering, diagrams, and cross-venue search.
+
 # VisuLogic: A Benchmark for Evaluating Visual Reasoning Capabilities of Multimodal Large Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=mXuzDDVXxi](https://openreview.net/forum?id=mXuzDDVXxi)  
 **Code**: https://visulogic-benchmark.github.io/VisuLogic  
 **Area**: Multimodal VLM / LLM Reasoning  
-**Keywords**: Visual Reasoning, Evaluation Benchmark, Multimodal Large Model, Language Shortcut, Reinforcement Learning
+**Keywords**: Visual Reasoning, Evaluation Benchmark, Multimodal Large Model, Language Shortcut, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/visulogic_a_benchmark_for_evaluating_visual_reasoning_in_multi-modal_large_langu/](https://en.papernotes.org/ICLR2026/vlm_reasoning/visulogic_a_benchmark_for_evaluating_visual_reasoning_in_multi-modal_large_langu/)  
 
 ## TL;DR
 VisuLogic constructs a 1,000-question, human-verified, pure visual logic reasoning benchmark across six categories. It deliberately blocks "language shortcuts" where images are converted to text for reasoning. Results show most top Multimodal Large Models (MLLMs) achieve an accuracy under 30% (barely above the 25% random baseline and far below the human 51.4%). A supplementary training set and a reinforcement learning baseline are also provided.

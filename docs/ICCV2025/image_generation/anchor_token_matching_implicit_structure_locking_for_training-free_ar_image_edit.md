@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b76422cdf81ee387
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/anchor_token_matching_implicit_structure_locking_for_training-free_ar_image_edit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/anchor_token_matching_implicit_structure_locking_for_training-free_ar_image_edit/) for clean math rendering, diagrams, and cross-venue search.
+
 # Anchor Token Matching: Implicit Structure Locking for Training-free AR Image Editing
 
 **Conference**: ICCV 2025
 **arXiv**: [2504.10434](https://arxiv.org/abs/2504.10434)  
 **Code**: [https://github.com/hutaiHang/ATM](https://github.com/hutaiHang/ATM)  
 **Area**: Image Editing / Autoregressive Generation
-**Keywords**: Autoregressive models, image editing, training-free, attention mechanism, structural consistency
+**Keywords**: Autoregressive models, image editing, training-free, attention mechanism, structural consistency  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/anchor_token_matching_implicit_structure_locking_for_training-free_ar_image_edit/](https://en.papernotes.org/ICCV2025/image_generation/anchor_token_matching_implicit_structure_locking_for_training-free_ar_image_edit/)  
 
 ## TL;DR
 

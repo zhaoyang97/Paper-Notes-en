@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b252f415c9de4f48
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/dealthdr_learning_hdr_video_reconstruction_from_degraded_alternating_exposure_se/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/dealthdr_learning_hdr_video_reconstruction_from_degraded_alternating_exposure_se/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeAltHDR: Learning HDR Video Reconstruction from Degraded Alternating Exposure Sequences
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=buzIPnGxA8](https://openreview.net/forum?id=buzIPnGxA8)  
 **Code**: https://zhang-shuohao.github.io/DeAltHDR/ (Available)  
 **Area**: Image/Video Restoration · HDR Video Reconstruction  
-**Keywords**: HDR Video Reconstruction, Alternating Exposure, Flow-Guided Masked Attention, Self-supervised Adaptation, Degradation Modeling
+**Keywords**: HDR Video Reconstruction, Alternating Exposure, Flow-Guided Masked Attention, Self-supervised Adaptation, Degradation Modeling  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/dealthdr_learning_hdr_video_reconstruction_from_degraded_alternating_exposure_se/](https://en.papernotes.org/ICLR2026/image_restoration/dealthdr_learning_hdr_video_reconstruction_from_degraded_alternating_exposure_se/)  
 
 ## TL;DR
 DeAltHDR is the first to directly address the neglected reality that "alternating exposure LDR frames inherently contain noise and motion blur." By employing a Flow-Guided Masked Attention (FGMA) module, it performs cross-frame alignment only in occlusion areas where optical flow is unreliable, while utilizing cheap optical flow warping elsewhere. This achieves a tunable trade-off between efficiency and quality. Coupled with a self-supervised adaptation method improved for large video motions, it surpasses existing SOTA on both synthetic and real-world datasets.

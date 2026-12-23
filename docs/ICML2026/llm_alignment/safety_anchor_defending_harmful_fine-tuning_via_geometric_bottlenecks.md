@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5e3ef29a6c8e291e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_alignment/safety_anchor_defending_harmful_fine-tuning_via_geometric_bottlenecks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_alignment/safety_anchor_defending_harmful_fine-tuning_via_geometric_bottlenecks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Safety Anchor: Defending Harmful Fine-tuning via Geometric Bottlenecks
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.05995](https://arxiv.org/abs/2605.05995)  
 **Code**: [soyoaaa/SBR](https://github.com/soyoaaa/SBR)  
 **Area**: Alignment / LLM Safety  
-**Keywords**: Harmful Fine-tuning, Unembedding Bottleneck, Parameter Redundancy, MSE Anchor, RLHF Robustness
+**Keywords**: Harmful Fine-tuning, Unembedding Bottleneck, Parameter Redundancy, MSE Anchor, RLHF Robustness  
+**Web**: [https://en.papernotes.org/ICML2026/llm_alignment/safety_anchor_defending_harmful_fine-tuning_via_geometric_bottlenecks/](https://en.papernotes.org/ICML2026/llm_alignment/safety_anchor_defending_harmful_fine-tuning_via_geometric_bottlenecks/)  
 
 ## TL;DR
 This paper demonstrates that all existing HFT defenses based on "parameter space constraints" can be bypassed due to parameter redundancy. It proposes Safety Bottleneck Regularization (SBR), which relocates the defense to the unembedding layer—a geometric bottleneck. By anchoring the final-layer hidden state of just a single high-risk prompt, SBR keeps the Harmful Score < 10 under 50-epoch continuous HFT attacks without compromising benign task accuracy.

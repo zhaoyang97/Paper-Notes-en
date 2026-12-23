@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 3cd7a881a87c2dd3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/verifying_meta-awareness_via_predictive_rewards_in_reasoning_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/verifying_meta-awareness_via_predictive_rewards_in_reasoning_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Verifying Meta-Awareness via Predictive Rewards in Reasoning Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2510.03259](https://arxiv.org/abs/2510.03259)  
 **Code**: https://github.com/akatigre/MAPR-RL  
 **Area**: LLM Reasoning  
-**Keywords**: Metacognition, Reasoning Models, Reinforcement Learning, Predictive Rewards
+**Keywords**: Metacognition, Reasoning Models, Reinforcement Learning, Predictive Rewards  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/verifying_meta-awareness_via_predictive_rewards_in_reasoning_models/](https://en.papernotes.org/ICML2026/llm_reasoning/verifying_meta-awareness_via_predictive_rewards_in_reasoning_models/)  
 
 ## TL;DR
 Optimizing model metacognition by requiring reasoning models to self-predict solution length, pass rates, and necessary concepts—aligning predictions with ground-truth statistics—significantly enhances mathematical reasoning performance and accelerates training.

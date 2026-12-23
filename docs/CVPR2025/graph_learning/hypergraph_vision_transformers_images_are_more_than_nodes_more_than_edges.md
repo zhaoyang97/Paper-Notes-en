@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 51f323f681ad3ee3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/graph_learning/hypergraph_vision_transformers_images_are_more_than_nodes_more_than_edges/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/graph_learning/hypergraph_vision_transformers_images_are_more_than_nodes_more_than_edges/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hypergraph Vision Transformers: Images are More than Nodes, More than Edges
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.08710](https://arxiv.org/abs/2504.08710)  
 **Code**: None  
 **Area**: Graph Learning  
-**Keywords**: Hypergraph, Vision Transformer, High-order relations, Virtual vertices, Dynamic adjacency
+**Keywords**: Hypergraph, Vision Transformer, High-order relations, Virtual vertices, Dynamic adjacency  
+**Web**: [https://en.papernotes.org/CVPR2025/graph_learning/hypergraph_vision_transformers_images_are_more_than_nodes_more_than_edges/](https://en.papernotes.org/CVPR2025/graph_learning/hypergraph_vision_transformers_images_are_more_than_nodes_more_than_edges/)  
 
 ## TL;DR
 Proposed HgVT, which embeds a hierarchical bipartite hypergraph structure into ViTs. By processing primary image patch vertices and virtual vertices separately, constructing dynamic cosine adjacency, and utilizing a three-layer attention mechanism based on a hyperedge communication pool, HgVT captures high-order semantic relations among patches without clustering. On ImageNet-1K, HgVT-Ti achieves 76.2% accuracy with 7.7M parameters (outperforming ViHGNN-Ti by 1.9%) and reaches 73.23% mAP@10 in image retrieval.

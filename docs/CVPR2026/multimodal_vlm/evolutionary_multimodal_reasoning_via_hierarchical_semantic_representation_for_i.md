@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 760ec8abbff52e6c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/evolutionary_multimodal_reasoning_via_hierarchical_semantic_representation_for_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/evolutionary_multimodal_reasoning_via_hierarchical_semantic_representation_for_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evolutionary Multimodal Reasoning via Hierarchical Semantic Representation for Intent Recognition
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.03827](https://arxiv.org/abs/2603.03827)  
 **Code**: [GitHub](https://github.com/thuiar/HIER)  
 **Area**: Dialogue Systems  
-**Keywords**: Multimodal Intent Recognition, Hierarchical Semantic Representation, Self-Evolutionary Reasoning, Concept Clustering, CoT
+**Keywords**: Multimodal Intent Recognition, Hierarchical Semantic Representation, Self-Evolutionary Reasoning, Concept Clustering, CoT  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/evolutionary_multimodal_reasoning_via_hierarchical_semantic_representation_for_i/](https://en.papernotes.org/CVPR2026/multimodal_vlm/evolutionary_multimodal_reasoning_via_hierarchical_semantic_representation_for_i/)  
 
 ## TL;DR
 

@@ -9,12 +9,16 @@ date: 2026-05-08
 content_hash: b2a58e645f1462c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_evaluation/the_best_of_both_worlds_bridging_quality_and_diversity_in_data_selection_with_bi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_evaluation/the_best_of_both_worlds_bridging_quality_and_diversity_in_data_selection_with_bi/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Best of Both Worlds: Bridging Quality and Diversity in Data Selection with Bipartite Graph
 
 > **arXiv**: [2410.12458](https://arxiv.org/abs/2410.12458)
 > **Conference**: ICML 2025
 > **Area**: LLM Evaluation
-> **Author**: Minghao Wu, Thuy-Trang Vu, Lizhen Qu, Gholamreza Haffari (Monash University)
+> **Author**: Minghao Wu, Thuy-Trang Vu, Lizhen Qu, Gholamreza Haffari (Monash University)  
+> **Web**: [https://en.papernotes.org/ICML2025/llm_evaluation/the_best_of_both_worlds_bridging_quality_and_diversity_in_data_selection_with_bi/](https://en.papernotes.org/ICML2025/llm_evaluation/the_best_of_both_worlds_bridging_quality_and_diversity_in_data_selection_with_bi/)  
 
 ## TL;DR
 

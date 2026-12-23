@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 32350a648fba47b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/frequency-domain_better_than_time-domain_for_causal_structure_recovery_in_dynami/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/frequency-domain_better_than_time-domain_for_causal_structure_recovery_in_dynami/) for clean math rendering, diagrams, and cross-venue search.
+
 # Frequency-Domain Better than Time-Domain for Causal Structure Recovery in Dynamical Systems on Networks
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 32350a648fba47b5
 **Code**: TBD  
 **Area**: Causal Inference / Dynamical Systems / Time Series  
 **Keywords**: Causal Structure Recovery, Wiener Filtering, Frequency Domain, Markov Equivalence Graph, Phase Information, FFT  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/frequency-domain_better_than_time-domain_for_causal_structure_recovery_in_dynami/](https://en.papernotes.org/ICLR2026/causal_inference/frequency-domain_better_than_time-domain_for_causal_structure_recovery_in_dynami/)  
 
 ## TL;DR
 Addressing causal graph recovery for networked dynamical systems, this paper theoretically proves that frequency-domain Wiener filtering is faster than the time-domain ($O(L^2/\log N)$ speedup via FFT). It discovers that **phase information** unique to complex estimations in the frequency domain can directly reveal skeletons and colliders across a large class of networks, leading to the proposed "Wiener-Phase" algorithm that avoids combinatorial CI tests.

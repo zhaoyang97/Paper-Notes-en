@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 298c764f7b3770d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_nlp/position_the_ml_community_must_build_an_ai-augmented_peer-review_ecosystem/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_nlp/position_the_ml_community_must_build_an_ai-augmented_peer-review_ecosystem/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position: The ML Community Must Build an AI-Augmented Peer-Review Ecosystem
 
 **Conference**: ICML2026  
 **arXiv**: [2506.08134](https://arxiv.org/abs/2506.08134)  
 **Code**: To be confirmed  
 **Area**: NLP Understanding / Research Methodology  
-**Keywords**: Peer review, LLM assistance, review ecosystem, process data, position paper
+**Keywords**: Peer review, LLM assistance, review ecosystem, process data, position paper  
+**Web**: [https://en.papernotes.org/ICML2026/llm_nlp/position_the_ml_community_must_build_an_ai-augmented_peer-review_ecosystem/](https://en.papernotes.org/ICML2026/llm_nlp/position_the_ml_community_must_build_an_ai-augmented_peer-review_ecosystem/)  
 
 ## TL;DR
 This is a position paper arguing that the machine learning community must urgently build an "AI-augmented" peer-review ecosystem—treating LLMs as collaborative assistants for authors, reviewers, and Area Chairs (ACs) rather than replacements. The paper identifies that the primary near-term bottleneck is not the lack of stronger models, but the absence of structured process data that records "why scores changed" or "which specific rebuttal addressed which concern."

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c6463cbab7a7eea6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/stochastic_minimum-cost_reach-avoid_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/stochastic_minimum-cost_reach-avoid_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stochastic Minimum-Cost Reach-Avoid Reinforcement Learning
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.11975](https://arxiv.org/abs/2605.11975)  
 **Code**: None  
 **Area**: Reinforcement Learning / Safe RL / Reach-Avoid Control  
-**Keywords**: reach-avoid, probabilistic certificate, Bellman contraction, compensation factor, gradient correction
+**Keywords**: reach-avoid, probabilistic certificate, Bellman contraction, compensation factor, gradient correction  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/stochastic_minimum-cost_reach-avoid_reinforcement_learning/](https://en.papernotes.org/ICML2026/reinforcement_learning/stochastic_minimum-cost_reach-avoid_reinforcement_learning/)  
 
 ## TL;DR
 Ours proposes the Reach-Avoid Probability Certificate (RAPC), which utilizes a max-min-clamped Bellman contraction operator to lower-bound the reach-avoid probability. Combined with a "compensation factor" to normalize against adversarial $\gamma^T$ decay and symmetric gradient projection to jointly optimize conflicting "cost" and "reach-avoid probability" objectives, the method achieves lower cumulative costs and higher reach success rates than RC-PPO / RESPO / CPPO on MuJoCo tasks.

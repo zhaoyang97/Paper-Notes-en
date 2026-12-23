@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bcf22f57afd03650
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/pessimism_principle_can_be_effective_towards_a_framework_for_zero-shot_transfer_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/pessimism_principle_can_be_effective_towards_a_framework_for_zero-shot_transfer_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pessimism Principle Can Be Effective: Towards a Framework for Zero-Shot Transfer RL
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.18447](https://arxiv.org/abs/2505.18447)  
 **Code**: None  
 **Area**: Reinforcement Learning / Transfer Learning  
-**Keywords**: transfer RL, pessimism, robust MDP, distributed learning, negative transfer
+**Keywords**: transfer RL, pessimism, robust MDP, distributed learning, negative transfer  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/pessimism_principle_can_be_effective_towards_a_framework_for_zero-shot_transfer_/](https://en.papernotes.org/ICML2025/reinforcement_learning/pessimism_principle_can_be_effective_towards_a_framework_for_zero-shot_transfer_/)  
 
 ## TL;DR
 This paper proposes a transfer RL framework based on the pessimism principle. By constructing a conservative lower bound of target domain performance as an optimization surrogate using robust MDPs, the authors design two surrogates, Averaged Operator and Minimal Pessimism, along with distributed algorithms, to ensure safe transfer and avoid negative transfer.

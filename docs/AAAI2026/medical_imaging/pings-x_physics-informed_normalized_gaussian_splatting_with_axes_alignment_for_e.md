@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 43208ca324428007
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/pings-x_physics-informed_normalized_gaussian_splatting_with_axes_alignment_for_e/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/pings-x_physics-informed_normalized_gaussian_splatting_with_axes_alignment_for_e/) for clean math rendering, diagrams, and cross-venue search.
+
 # PINGS-X: Physics-Informed Normalized Gaussian Splatting with Axes Alignment for Efficient Super-Resolution of 4D Flow MRI
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.11048](https://arxiv.org/abs/2511.11048)  
 **Code**: [GitHub](https://github.com/SpatialAILab/PINGS-X)  
 **Area**: Medical Imaging / 4D Flow MRI Super-Resolution
-**Keywords**: 4D Flow MRI, Gaussian Splatting, Physics-Informed Learning, Super-Resolution, Navier-Stokes Equations, Normalized Kernel Regression
+**Keywords**: 4D Flow MRI, Gaussian Splatting, Physics-Informed Learning, Super-Resolution, Navier-Stokes Equations, Normalized Kernel Regression  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/pings-x_physics-informed_normalized_gaussian_splatting_with_axes_alignment_for_e/](https://en.papernotes.org/AAAI2026/medical_imaging/pings-x_physics-informed_normalized_gaussian_splatting_with_axes_alignment_for_e/)  
 
 ## TL;DR
 

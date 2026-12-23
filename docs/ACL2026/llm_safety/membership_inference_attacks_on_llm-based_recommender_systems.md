@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 47c5f1c83bcde7b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/membership_inference_attacks_on_llm-based_recommender_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/membership_inference_attacks_on_llm-based_recommender_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Membership Inference Attacks on In-Context Learning Recommendation
 
 **Conference**: ACL 2026  
 **arXiv**: [2508.18665](https://arxiv.org/abs/2508.18665)  
 **Code**: To be confirmed  
 **Area**: LLM Security / MIA / Recommendation Systems  
-**Keywords**: Membership Inference Attack, ICL-RecSys, LLM Privacy, Prompt Injection, Memorization
+**Keywords**: Membership Inference Attack, ICL-RecSys, LLM Privacy, Prompt Injection, Memorization  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/membership_inference_attacks_on_llm-based_recommender_systems/](https://en.papernotes.org/ACL2026/llm_safety/membership_inference_attacks_on_llm-based_recommender_systems/)  
 
 ## TL;DR
 This paper presents the first systematic study of Membership Inference Attacks (MIA) on LLM-based ICL recommendation systems. It designs four attacks: Similarity, Memorization, Inquiry, and Poisoning. The study finds that the Memorization attack, based on LLM's inherent **memory**, achieves an attack advantage $\geq 82\%$ on MovieLens-1M, and existing prompt-based defenses (including those against poisoning) are largely ineffective.

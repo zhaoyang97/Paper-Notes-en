@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7c119157566ef186
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/aside_architectural_separation_of_instructions_and_data_in_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/aside_architectural_separation_of_instructions_and_data_in_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # ASIDE: Architectural Separation of Instructions and Data in Language Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 7c119157566ef186
 **Code**: None  
 **Area**: LLM Evaluation  
 **Keywords**: instruction-data separation, prompt injection, orthogonal rotation, token embedding, architectural safety  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/aside_architectural_separation_of_instructions_and_data_in_language_models/](https://en.papernotes.org/ICLR2026/llm_evaluation/aside_architectural_separation_of_instructions_and_data_in_language_models/)  
 
 ## TL;DR
 The paper proposes ASIDE, an architectural modification that distinguishes instructions and data via orthogonal rotation at the token embedding layer. By modifying only the forward pass and training on standard instruction-tuning data, it significantly enhances instruction-data separation and prompt injection robustness without requiring specialized safety training.

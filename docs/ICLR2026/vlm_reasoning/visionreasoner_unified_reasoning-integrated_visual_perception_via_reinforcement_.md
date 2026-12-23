@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 024471058ea0f442
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/visionreasoner_unified_reasoning-integrated_visual_perception_via_reinforcement_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/visionreasoner_unified_reasoning-integrated_visual_perception_via_reinforcement_/) for clean math rendering, diagrams, and cross-venue search.
+
 # VisionReasoner: Unified Reasoning-Integrated Visual Perception via Reinforcement Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QoDOwjsbAq](https://openreview.net/forum?id=QoDOwjsbAq)  
 **Code**: Yes (Paper marked Code, link available on OpenReview)  
 **Area**: Multimodal VLM / LLM Reasoning  
-**Keywords**: Visual Perception, Reinforcement Learning, GRPO, Multi-object Cognition, Unified Framework
+**Keywords**: Visual Perception, Reinforcement Learning, GRPO, Multi-object Cognition, Unified Framework  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/visionreasoner_unified_reasoning-integrated_visual_perception_via_reinforcement_/](https://en.papernotes.org/ICLR2026/vlm_reasoning/visionreasoner_unified_reasoning-integrated_visual_perception_via_reinforcement_/)  
 
 ## TL;DR
 VisionReasoner unifies ten categories of visual perception tasks—including detection, segmentation, and counting—into a "multi-object cognition" problem. By employing a unified reward mechanism and GRPO reinforcement learning, a single Qwen2.5-VL model is trained to generate structured reasoning before outputting results. This approach achieves relative improvements of 29.1%, 22.1%, and 13.2% over baselines on COCO detection, ReasonSeg, and CountBench, respectively.

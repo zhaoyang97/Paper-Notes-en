@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b90888036393ab3e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/are_language_models_efficient_reasoners_a_perspective_from_logic_programming/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/are_language_models_efficient_reasoners_a_perspective_from_logic_programming/) for clean math rendering, diagrams, and cross-venue search.
+
 # Are Language Models Efficient Reasoners? A Perspective from Logic Programming
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.25626](https://arxiv.org/abs/2510.25626)  
 **Code**: [GitHub](https://github.com/rycolab/reasoning-efficiency)  
 **Area**: LLM/NLP
-**Keywords**: reasoning efficiency, logic programming, irrelevant information, proof length, deductive reasoning
+**Keywords**: reasoning efficiency, logic programming, irrelevant information, proof length, deductive reasoning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/are_language_models_efficient_reasoners_a_perspective_from_logic_programming/](https://en.papernotes.org/NeurIPS2025/llm_nlp/are_language_models_efficient_reasoners_a_perspective_from_logic_programming/)  
 
 ## TL;DR
 This paper proposes a framework for evaluating LLM reasoning *efficiency* (rather than correctness alone) from a logic programming perspective. By mapping natural language proofs to logic program proofs via verbalized logic programs, the authors find that current LLMs not only suffer accuracy degradation on math problems containing irrelevant axioms, but also exhibit severely inefficient reasoning—more than half of all reasoning steps are unnecessary.

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: b1f937c4a79a823c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/the_unseen_bias_how_norm_discrepancy_in_pre-norm_mllms_leads_to_visual_informati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/the_unseen_bias_how_norm_discrepancy_in_pre-norm_mllms_leads_to_visual_informati/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Unseen Bias: How Norm Discrepancy in Pre-Norm MLLMs Leads to Visual Information Loss
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GVVNG2EMQv](https://openreview.net/forum?id=GVVNG2EMQv)  
 **Area**: Multimodal VLM  
-**Keywords**: Pre-Norm Architecture, Norm Discrepancy, Cross-modal Fusion, LayerNorm Alignment, Gradient Compensation
+**Keywords**: Pre-Norm Architecture, Norm Discrepancy, Cross-modal Fusion, LayerNorm Alignment, Gradient Compensation  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/the_unseen_bias_how_norm_discrepancy_in_pre-norm_mllms_leads_to_visual_informati/](https://en.papernotes.org/ICLR2026/multimodal_vlm/the_unseen_bias_how_norm_discrepancy_in_pre-norm_mllms_leads_to_visual_informati/)  
 
 ## TL;DR
 This paper identifies that the widely adopted Pre-Norm architecture in MLLMs causes a severe norm discrepancy between high-norm visual tokens and low-norm text tokens, leading to slow visual token updates ("representation inertia") and cross-modal attention collapse. The authors insert a **carefully initialized LayerNorm** after the visual projector to force norm alignment, coupled with Global Weight Compensation to resolve subsequent vanishing gradients. On LLaVA-1.5, this improves not only multimodal benchmarks but also text-only MMLU performance.

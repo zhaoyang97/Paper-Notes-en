@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 51089a25efecb5a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/knowing_when_to_quit_probabilistic_early_exits_for_speech_separation_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/knowing_when_to_quit_probabilistic_early_exits_for_speech_separation_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Knowing When to Quit: Probabilistic Early Exits for Speech Separation Networks
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 51089a25efecb5a7
 **Code**: TBD  
 **Area**: Speech Separation / Dynamic Inference / Probabilistic Modeling  
 **Keywords**: Speech Separation, Early-exit, Uncertainty Modeling, Student-t Likelihood, Dynamic Computation, TasNet  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/knowing_when_to_quit_probabilistic_early_exits_for_speech_separation_networks/](https://en.papernotes.org/ICLR2026/audio_speech/knowing_when_to_quit_probabilistic_early_exits_for_speech_separation_networks/)  
 
 ## TL;DR
 This paper proposes PRESS: a probabilistic model using a "signal + error variance" framework to estimate **interpretable predicted SNR distributions** for each early-exit point in speech separation networks. It decides when to stop computation during inference based on the "confidence in reaching the target SNR," achieving dynamic computational scaling without sacrificing reconstruction quality.

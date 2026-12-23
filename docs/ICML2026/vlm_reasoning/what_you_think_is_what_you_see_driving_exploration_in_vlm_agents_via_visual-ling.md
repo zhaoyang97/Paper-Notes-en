@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1a7f5d731efa133a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/vlm_reasoning/what_you_think_is_what_you_see_driving_exploration_in_vlm_agents_via_visual-ling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/vlm_reasoning/what_you_think_is_what_you_see_driving_exploration_in_vlm_agents_via_visual-ling/) for clean math rendering, diagrams, and cross-venue search.
+
 # What You Think is What You See: Driving Exploration in VLM Agents via Visual-Linguistic Curiosity (GLANCE)
 
 **Conference**: ICML 2026 Spotlight  
 **arXiv**: [2605.03782](https://arxiv.org/abs/2605.03782)  
 **Code**: Not yet released (None)  
 **Area**: Multimodal VLM / Reinforcement Learning / Agent Exploration  
-**Keywords**: VLM agent, curiosity-driven exploration, cross-modal alignment, internalized world model, curiosity drain
+**Keywords**: VLM agent, curiosity-driven exploration, cross-modal alignment, internalized world model, curiosity drain  
+**Web**: [https://en.papernotes.org/ICML2026/vlm_reasoning/what_you_think_is_what_you_see_driving_exploration_in_vlm_agents_via_visual-ling/](https://en.papernotes.org/ICML2026/vlm_reasoning/what_you_think_is_what_you_see_driving_exploration_in_vlm_agents_via_visual-ling/)  
 
 ## TL;DR
 GLANCE introduces a self-supervised "think-and-see alignment" head for RL in VLM agents: the "next-state prediction" generated in the LLM's CoT is mapped via a lightweight projector to the representation of the actual next frame encoded by an EMA target visual encoder. The gap between prediction and reality serves simultaneously as an intrinsic curiosity reward, a training signal for the visual encoder, and an alignment loss to ground the internalized world model. Combined with a curriculum exploration mechanism that periodically resets the projector to combat curiosity drain, GLANCE consistently outperforms existing exploitation-only VLM-RL methods across 5 agentic tasks.

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 935e51f35954332e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/gradot_offsite_tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/gradot_offsite_tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # GradOT: Training-free Gradient-preserving Offsite-tuning for Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2507.04455](https://arxiv.org/abs/2507.04455)  
 **Area**: LLM Efficiency  
-**Keywords**: Offsite-tuning, Gradient-preserving compression, Privacy protection, Model compression, Training-free method
+**Keywords**: Offsite-tuning, Gradient-preserving compression, Privacy protection, Model compression, Training-free method  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/gradot_offsite_tuning/](https://en.papernotes.org/ACL2025/llm_nlp/gradot_offsite_tuning/)  
 
 ## TL;DR
 

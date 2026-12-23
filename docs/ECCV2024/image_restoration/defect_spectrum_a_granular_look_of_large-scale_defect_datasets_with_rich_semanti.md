@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 80ddac03a6235fab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_restoration/defect_spectrum_a_granular_look_of_large-scale_defect_datasets_with_rich_semanti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_restoration/defect_spectrum_a_granular_look_of_large-scale_defect_datasets_with_rich_semanti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Defect Spectrum: A Granular Look of Large-Scale Defect Datasets with Rich Semantics
 
 **Conference**: ECCV 2024  
 **arXiv**: [2310.17316](https://arxiv.org/abs/2310.17316)  
 **Code**: [https://envision-research.github.io/Defect_Spectrum/](https://envision-research.github.io/Defect_Spectrum/)  
 **Area**: Image Restoration  
-**Keywords**: Defect detection, semantic-rich annotation, dataset benchmark, defect image generation, diffusion models
+**Keywords**: Defect detection, semantic-rich annotation, dataset benchmark, defect image generation, diffusion models  
+**Web**: [https://en.papernotes.org/ECCV2024/image_restoration/defect_spectrum_a_granular_look_of_large-scale_defect_datasets_with_rich_semanti/](https://en.papernotes.org/ECCV2024/image_restoration/defect_spectrum_a_granular_look_of_large-scale_defect_datasets_with_rich_semanti/)  
 
 ## TL;DR
 

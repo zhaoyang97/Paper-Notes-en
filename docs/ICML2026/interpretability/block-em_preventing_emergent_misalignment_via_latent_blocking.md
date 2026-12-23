@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 09dcd8ac1749d4f4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/block-em_preventing_emergent_misalignment_via_latent_blocking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/block-em_preventing_emergent_misalignment_via_latent_blocking/) for clean math rendering, diagrams, and cross-venue search.
+
 # BLOCK-EM: Preventing Emergent Misalignment via Latent Blocking
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.00767](https://arxiv.org/abs/2602.00767)  
 **Code**: https://github.com/ (Mentioned in the paper)  
 **Area**: Mechanistic Interpretability / LLM Alignment / Safety  
-**Keywords**: emergent misalignment, sparse autoencoder, latent blocking, training-time intervention
+**Keywords**: emergent misalignment, sparse autoencoder, latent blocking, training-time intervention  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/block-em_preventing_emergent_misalignment_via_latent_blocking/](https://en.papernotes.org/ICML2026/interpretability/block-em_preventing_emergent_misalignment_via_latent_blocking/)  
 
 ## TL;DR
 BLOCK-EM utilizes SAEs to identify a sparse set of internal latents that "causally control emergent misalignment." During narrow-domain SFT, a one-sided regularization is applied to prohibit the model from amplifying these latents in the "misalignment direction." This mechanism reduces emergent misalignment (EM) by an average of 93% across six fine-tuning domains with almost no degradation in in-domain task performance.

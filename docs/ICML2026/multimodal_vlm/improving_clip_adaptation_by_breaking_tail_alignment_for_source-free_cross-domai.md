@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 32d665c2c2977849
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/improving_clip_adaptation_by_breaking_tail_alignment_for_source-free_cross-domai/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/improving_clip_adaptation_by_breaking_tail_alignment_for_source-free_cross-domai/) for clean math rendering, diagrams, and cross-venue search.
+
 # ATHA: Improving CLIP Adaptation on Source-Free Cross-Domain Few-Shot Learning by Breaking Tail Alignment
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 32d665c2c2977849
 **Code**: https://github.com/shuaiyi308/ATHA  
 **Area**: Multimodal VLM / Cross-domain few-shot  
 **Keywords**: CLIP fine-tuning, Cross-domain few-shot learning, Vision-language alignment, Tail Token, Source-free adaptation  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/improving_clip_adaptation_by_breaking_tail_alignment_for_source-free_cross-domai/](https://en.papernotes.org/ICML2026/multimodal_vlm/improving_clip_adaptation_by_breaking_tail_alignment_for_source-free_cross-domai/)  
 
 ## TL;DR
 ATHA proposes an asymmetric alignment paradigm of "aligning head tokens and pushing away tail tokens" for CLIP cross-domain few-shot fine-tuning. By actively pushing semantically sparse patches away from text embeddings, it mitigates overfitting and improves 1-shot average accuracy from 55.92% to 58.35%.

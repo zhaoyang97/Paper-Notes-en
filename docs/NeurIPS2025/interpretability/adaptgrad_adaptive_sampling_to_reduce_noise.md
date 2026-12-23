@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 68e4c2d6a8a4bb73
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/adaptgrad_adaptive_sampling_to_reduce_noise/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/adaptgrad_adaptive_sampling_to_reduce_noise/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdaptGrad: Adaptive Sampling to Reduce Noise
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2410.07711](https://arxiv.org/abs/2410.07711)  
 **Code**: [GitHub](https://github.com/AiShare-WHU/AdaptGrad)  
 **Area**: Interpretability  
-**Keywords**: Gradient smoothing, saliency maps, interpretability, adaptive sampling, SmoothGrad
+**Keywords**: Gradient smoothing, saliency maps, interpretability, adaptive sampling, SmoothGrad  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/adaptgrad_adaptive_sampling_to_reduce_noise/](https://en.papernotes.org/NeurIPS2025/interpretability/adaptgrad_adaptive_sampling_to_reduce_noise/)  
 
 ## TL;DR
 AdaptGrad analyzes the theoretical origin of noise in SmoothGrad—out-of-boundary (OOB) sampling behavior—and proposes adaptively adjusting the Gaussian sampling variance for each input dimension to bound the additional noise. The method nearly eliminates gradient noise while revealing richer fine-grained features, requires minimal implementation effort, and is composable with arbitrary gradient-based explanation methods.

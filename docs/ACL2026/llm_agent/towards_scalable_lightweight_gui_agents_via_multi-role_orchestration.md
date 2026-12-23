@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 258676b00603ae6a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/towards_scalable_lightweight_gui_agents_via_multi-role_orchestration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/towards_scalable_lightweight_gui_agents_via_multi-role_orchestration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Scalable Lightweight GUI Agents via Multi-role Orchestration
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.13488](https://arxiv.org/abs/2604.13488)  
 **Code**: [GitHub](https://github.com/BigTaige/LAMO)  
 **Area**: LLM Agent / GUI Automation  
-**Keywords**: GUI Agent, Lightweight Model, Multi-role Orchestration, Policy Executor, Reinforcement Learning
+**Keywords**: GUI Agent, Lightweight Model, Multi-role Orchestration, Policy Executor, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/towards_scalable_lightweight_gui_agents_via_multi-role_orchestration/](https://en.papernotes.org/ACL2026/llm_agent/towards_scalable_lightweight_gui_agents_via_multi-role_orchestration/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: edf10b46f3881d87
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/disentangling_length_bias_in_preference_learning_via_response-conditioned_modeli/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/disentangling_length_bias_in_preference_learning_via_response-conditioned_modeli/) for clean math rendering, diagrams, and cross-venue search.
+
 # Disentangling Length Bias in Preference Learning via Response-Conditioned Modeling
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: edf10b46f3881d87
 **Code**: TBD  
 **Area**: RLHF Alignment  
 **Keywords**: Length bias, preference learning, reward modeling, Bradley-Terry, response conditioning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/disentangling_length_bias_in_preference_learning_via_response-conditioned_modeli/](https://en.papernotes.org/ICLR2026/llm_alignment/disentangling_length_bias_in_preference_learning_via_response-conditioned_modeli/)  
 
 ## TL;DR
 This paper transforms the implicit "length bias" in reward models into explicit "length instruction understanding." It proposes the Response-conditioned Bradley-Terry (Rc-BT) model—fixing the response and comparing different prompts—to simultaneously eliminate length cheating and enable the model to follow length instructions. This approach integrates seamlessly with Reward Modeling (Rc-RM) and DPO (Rc-DPO).

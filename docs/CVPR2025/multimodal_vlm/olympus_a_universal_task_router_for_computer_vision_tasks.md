@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2723e0e6c95b49c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/olympus_a_universal_task_router_for_computer_vision_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/olympus_a_universal_task_router_for_computer_vision_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Olympus: A Universal Task Router for Computer Vision Tasks
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.09612](https://arxiv.org/abs/2412.09612)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Task Routing, Multimodal Large Language Models (MLLMs), Chain-of-Action, Unified Framework, Vision Tasks
+**Keywords**: Task Routing, Multimodal Large Language Models (MLLMs), Chain-of-Action, Unified Framework, Vision Tasks  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/olympus_a_universal_task_router_for_computer_vision_tasks/](https://en.papernotes.org/CVPR2025/multimodal_vlm/olympus_a_universal_task_router_for_computer_vision_tasks/)  
 
 ## TL;DR
 

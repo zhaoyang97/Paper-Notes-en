@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4ed6c103eba0eacb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/segmentation/unipixel_unified_object_referring_and_segmentation_for_pixel-level_visual_reason/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/segmentation/unipixel_unified_object_referring_and_segmentation_for_pixel-level_visual_reason/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniPixel: Unified Object Referring and Segmentation for Pixel-Level Visual Reasoning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.18094](https://arxiv.org/abs/2509.18094)  
 **Code**: [Project Page](https://polyu-chenlab.github.io/unipixel/)  
 **Area**: Image Segmentation
-**Keywords**: Multimodal Large Models, Pixel-Level Reasoning, Unified Object Referring and Segmentation, Object Memory Bank, Video Understanding
+**Keywords**: Multimodal Large Models, Pixel-Level Reasoning, Unified Object Referring and Segmentation, Object Memory Bank, Video Understanding  
+**Web**: [https://en.papernotes.org/NeurIPS2025/segmentation/unipixel_unified_object_referring_and_segmentation_for_pixel-level_visual_reason/](https://en.papernotes.org/NeurIPS2025/segmentation/unipixel_unified_object_referring_and_segmentation_for_pixel-level_visual_reason/)  
 
 ## TL;DR
 

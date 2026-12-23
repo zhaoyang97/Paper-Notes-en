@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: ead1e4045d3346ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/segmentation/part2object_hierarchical_unsupervised_3d_instance_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/segmentation/part2object_hierarchical_unsupervised_3d_instance_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Part2Object: Hierarchical Unsupervised 3D Instance Segmentation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.10084](https://arxiv.org/abs/2407.10084)  
 **Area**: Semantic Segmentation  
 **Keywords**: Unsupervised 3D Instance Segmentation, Hierarchical Clustering, Pseudo-labels, Self-training, 3D Objectness Prior  
+**Web**: [https://en.papernotes.org/ECCV2024/segmentation/part2object_hierarchical_unsupervised_3d_instance_segmentation/](https://en.papernotes.org/ECCV2024/segmentation/part2object_hierarchical_unsupervised_3d_instance_segmentation/)  
 
 ## TL;DR
 

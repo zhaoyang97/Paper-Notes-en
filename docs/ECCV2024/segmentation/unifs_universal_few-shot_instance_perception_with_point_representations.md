@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ce45546d92d7fdb7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/segmentation/unifs_universal_few-shot_instance_perception_with_point_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/segmentation/unifs_universal_few-shot_instance_perception_with_point_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniFS: Universal Few-Shot Instance Perception with Point Representations
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.19401](https://arxiv.org/abs/2404.19401)  
 **Code**: [https://github.com/jin-s13/UniFS](https://github.com/jin-s13/UniFS)  
 **Area**: Segmentation  
-**Keywords**: Few-Shot Learning, Unified Model, Point Representation, Instance Perception, Multi-Task Learning
+**Keywords**: Few-Shot Learning, Unified Model, Point Representation, Instance Perception, Multi-Task Learning  
+**Web**: [https://en.papernotes.org/ECCV2024/segmentation/unifs_universal_few-shot_instance_perception_with_point_representations/](https://en.papernotes.org/ECCV2024/segmentation/unifs_universal_few-shot_instance_perception_with_point_representations/)  
 
 ## TL;DR
 

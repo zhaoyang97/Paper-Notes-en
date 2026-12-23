@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6ea5ae444c8bd7b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/social_computing/mm-stancedet_retrieval-augmented_multi-modal_multi-agent_stance_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/social_computing/mm-stancedet_retrieval-augmented_multi-modal_multi-agent_stance_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # MM-StanceDet: Retrieval-Augmented Multi-modal Multi-agent Stance Detection
 
 **Conference**: ACL 2026  
@@ -22,6 +25,7 @@ content_hash: 6ea5ae444c8bd7b9
 **Code**: https://github.com/luweihai/MM-StanceDet  
 **Area**: Multimodal Stance Detection / Multi-agent / RAG  
 **Keywords**: Multimodal Stance Detection, Retrieval-Augmented Generation, Multi-agent Debate, Self-reflection, Cross-modal Conflict  
+**Web**: [https://en.papernotes.org/ACL2026/social_computing/mm-stancedet_retrieval-augmented_multi-modal_multi-agent_stance_detection/](https://en.papernotes.org/ACL2026/social_computing/mm-stancedet_retrieval-augmented_multi-modal_multi-agent_stance_detection/)  
 
 ## TL;DR
 The authors reconstruct multimodal stance detection into a 4-stage multi-agent pipeline: CLIP retrieval of similar samples providing few-shot CoT, three expert agents (text/image/cross-modal conflict) for analysis, three debater agents (pro/con/neutral) for debating, and a final adjudicator agent for self-reflection and labeling. Across five datasets, it outperforms strong baselines including GPT-4V, TMPT, and MV-Debate in both in-target and zero-shot settings.

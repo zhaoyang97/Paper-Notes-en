@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 11565a5f3efead00
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/when_models_outthink_their_safety_unveiling_and_mitigating_self-jailbreak_in_lar/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/when_models_outthink_their_safety_unveiling_and_mitigating_self-jailbreak_in_lar/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Models Outthink Their Safety: Unveiling and Mitigating Self-Jailbreak in Large Reasoning Models
 
 **Conference**: ACL2026  
 **arXiv**: [2510.21285](https://arxiv.org/abs/2510.21285)  
 **Code**: https://github.com/icip-cas/COG  
 **Area**: LLM Reasoning  
-**Keywords**: Large Reasoning Models, Safety Alignment, Self-Jailbreak, Reasoning Traces, Selective Supervision
+**Keywords**: Large Reasoning Models, Safety Alignment, Self-Jailbreak, Reasoning Traces, Selective Supervision  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/when_models_outthink_their_safety_unveiling_and_mitigating_self-jailbreak_in_lar/](https://en.papernotes.org/ACL2026/llm_safety/when_models_outthink_their_safety_unveiling_and_mitigating_self-jailbreak_in_lar/)  
 
 ## TL;DR
 This paper discovers that safety failures in Large Reasoning Models (LRMs) often occur when "the model identifies a risk but subsequently overturns it during further reasoning." It proposes Chain-of-Guardrail (CoG) to locate and repair dangerous reasoning segments, significantly reducing attack success rates while preserving mathematical and coding reasoning capabilities.

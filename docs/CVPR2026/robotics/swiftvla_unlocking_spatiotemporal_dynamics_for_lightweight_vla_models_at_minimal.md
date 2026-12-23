@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1d4e92292acc3dfe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/swiftvla_unlocking_spatiotemporal_dynamics_for_lightweight_vla_models_at_minimal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/swiftvla_unlocking_spatiotemporal_dynamics_for_lightweight_vla_models_at_minimal/) for clean math rendering, diagrams, and cross-venue search.
+
 # SwiftVLA: Unlocking Spatiotemporal Dynamics for Lightweight VLA Models at Minimal Overhead
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ni_SwiftVLA_Unlocking_Spatiotemporal_Dynamics_for_Lightweight_VLA_Models_at_Minimal_CVPR_2026_paper.html)  
 **Code**: None (Project page only: https://Swiftvla.github.io)  
 **Area**: Robotics / Embodied AI  
-**Keywords**: VLA, Lightweight, 4D Spatiotemporal Features, Masked Reconstruction, Edge Deployment
+**Keywords**: VLA, Lightweight, 4D Spatiotemporal Features, Masked Reconstruction, Edge Deployment  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/swiftvla_unlocking_spatiotemporal_dynamics_for_lightweight_vla_models_at_minimal/](https://en.papernotes.org/CVPR2026/robotics/swiftvla_unlocking_spatiotemporal_dynamics_for_lightweight_vla_models_at_minimal/)  
 
 ## TL;DR
 SwiftVLA enables a 0.45B lightweight VLA to "borrow" 4D spatiotemporal features during training to learn geometric and dynamic reasoning. These insights are distilled into the 2D branch via masked reconstruction, allowing the 4D module to be discarded at inference. On edge devices, it runs $18\times$ faster and saves $12\times$ VRAM compared to $\pi0$, while achieving success rates comparable to models with $7\times$ more parameters.

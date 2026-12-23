@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 323e2e8133a6d1c8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/maven_a_mesh-aware_volumetric_encoding_network_for_simulating_3d_flexible_deform/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/maven_a_mesh-aware_volumetric_encoding_network_for_simulating_3d_flexible_deform/) for clean math rendering, diagrams, and cross-venue search.
+
 # MAVEN: A Mesh-Aware Volumetric Encoding Network for Simulating 3D Flexible Deformation
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 323e2e8133a6d1c8
 **Code**: [https://github.com/zhe-feng27/MAVEN](https://github.com/zhe-feng27/MAVEN)  
 **Area**: Physics & Scientific Computing  
 **Keywords**: Mesh Simulation, Graph Neural Networks, 3D Flexible Deformation, Volumetric Encoding, Contact Modeling, Sparse Mesh  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/maven_a_mesh-aware_volumetric_encoding_network_for_simulating_3d_flexible_deform/](https://en.papernotes.org/ICLR2026/physics/maven_a_mesh-aware_volumetric_encoding_network_for_simulating_3d_flexible_deform/)  
 
 ## TL;DR
 MAVEN treats 2D facets and 3D cells within the mesh as explicit nodes for message passing, utilizing "geometry-aware volumetric encoding" to more accurately simulate flexible deformation and contact of 3D solids on sparse meshes.

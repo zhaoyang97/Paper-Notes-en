@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 89295e70568b8e08
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/full-dof_egomotion_estimation_for_event_cameras_using_geometric_solvers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/full-dof_egomotion_estimation_for_event_cameras_using_geometric_solvers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Full-DoF Egomotion Estimation for Event Cameras Using Geometric Solvers
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.03307](https://arxiv.org/abs/2503.03307)  
 **Code**: [https://github.com/jizhaox/relpose-event](https://github.com/jizhaox/relpose-event)  
 **Area**: Others  
-**Keywords**: Event camera, egomotion estimation, geometric solver, 6-DoF pose, coplanarity constraint
+**Keywords**: Event camera, egomotion estimation, geometric solver, 6-DoF pose, coplanarity constraint  
+**Web**: [https://en.papernotes.org/CVPR2025/others/full-dof_egomotion_estimation_for_event_cameras_using_geometric_solvers/](https://en.papernotes.org/CVPR2025/others/full-dof_egomotion_estimation_for_event_cameras_using_geometric_solvers/)  
 
 ## TL;DR
 Proposes the first geometric solver method to estimate full 6-DoF egomotion (angular and linear velocities) solely using event streams. By establishing line-segment geometric constraints on the eventail manifold—specifically incidence and novel coplanarity relations—a sparse solver requiring as few as 8 events is designed, enabling decoupled rotation and translation estimation without requiring an IMU.

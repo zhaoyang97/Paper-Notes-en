@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 506d0f8cb5a7ea06
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/roadwork_a_dataset_and_benchmark_for_learning_to_recognize_observe_analyze_and_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/roadwork_a_dataset_and_benchmark_for_learning_to_recognize_observe_analyze_and_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # ROADWork: A Dataset and Benchmark for Learning to Recognize, Observe, Analyze and Drive Through Work Zones
 
 **Conference**: ICCV 2025
 **arXiv**: [2406.07661](https://arxiv.org/abs/2406.07661)  
 **Code**: [https://www.cs.cmu.edu/~roadwork/](https://www.cs.cmu.edu/~roadwork/)  
 **Area**: Image Segmentation
-**Keywords**: Work Zone Perception, Autonomous Driving Dataset, Instance Segmentation, Long-Tail Scenarios, Foundation Models
+**Keywords**: Work Zone Perception, Autonomous Driving Dataset, Instance Segmentation, Long-Tail Scenarios, Foundation Models  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/roadwork_a_dataset_and_benchmark_for_learning_to_recognize_observe_analyze_and_d/](https://en.papernotes.org/ICCV2025/segmentation/roadwork_a_dataset_and_benchmark_for_learning_to_recognize_observe_analyze_and_d/)  
 
 ## TL;DR
 This paper introduces ROADWork, the first large-scale work zone dataset comprising 4,375 video clips, 9,650 richly annotated images, and 129K images with drivable path annotations. It reveals that foundation models fail severely in work zone scenarios (AP of only 2.9–4.2), while fine-tuning yields substantial improvements (+32.2 AP), and proposes a four-level cognitive framework of Recognize, Observe, Analyze, and Drive.

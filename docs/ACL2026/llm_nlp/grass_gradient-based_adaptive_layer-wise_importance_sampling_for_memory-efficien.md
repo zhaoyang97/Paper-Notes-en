@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 008bc59fd7fb0308
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/grass_gradient-based_adaptive_layer-wise_importance_sampling_for_memory-efficien/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/grass_gradient-based_adaptive_layer-wise_importance_sampling_for_memory-efficien/) for clean math rendering, diagrams, and cross-venue search.
+
 # GRASS: Gradient-based Adaptive Layer-wise Importance Sampling for Memory-Efficient LLM Fine-tuning
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.07808](https://arxiv.org/abs/2604.07808)  
 **Area**: LLM/NLP  
-**Keywords**: Layer sampling, Gradient importance, Memory-efficient fine-tuning, Optimizer state offloading, Adaptive training
+**Keywords**: Layer sampling, Gradient importance, Memory-efficient fine-tuning, Optimizer state offloading, Adaptive training  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/grass_gradient-based_adaptive_layer-wise_importance_sampling_for_memory-efficien/](https://en.papernotes.org/ACL2026/llm_nlp/grass_gradient-based_adaptive_layer-wise_importance_sampling_for_memory-efficien/)  
 
 ## TL;DR
 

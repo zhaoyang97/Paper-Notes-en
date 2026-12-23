@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fccdeea1d115c069
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/idest_assessing_self-supervised_learning_representations_via_intrinsic_dimension/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/idest_assessing_self-supervised_learning_representations_via_intrinsic_dimension/) for clean math rendering, diagrams, and cross-venue search.
+
 # IdEst: Assessing Self-Supervised Learning Representations via Intrinsic Dimension
 
 **Conference**: ICML2026  
 **arXiv**: [2606.03338](https://arxiv.org/abs/2606.03338)  
 **Code**: TBD  
 **Area**: Self-Supervised Learning / Representation Evaluation  
-**Keywords**: Self-Supervised Learning, Intrinsic Dimension, Minimum Spanning Tree, Representation Quality Assessment, Unsupervised Model Selection
+**Keywords**: Self-Supervised Learning, Intrinsic Dimension, Minimum Spanning Tree, Representation Quality Assessment, Unsupervised Model Selection  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/idest_assessing_self-supervised_learning_representations_via_intrinsic_dimension/](https://en.papernotes.org/ICML2026/interpretability/idest_assessing_self-supervised_learning_representations_via_intrinsic_dimension/)  
 
 ## TL;DR
 This paper introduces IdEst: utilizing the Minimum Spanning Tree dimension estimator $\mathrm{dim}_{\mathrm{MST}}$ to measure the intrinsic dimension (ID) of self-supervised representations. Using this unlabeled geometric quantity as a proxy for downstream linear probe accuracy, it achieves a Spearman $\rho \approx -0.8$ across 33 SSL models and enables unlabeled hyperparameter selection.

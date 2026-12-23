@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 6c467dfb166b6a76
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_restoration/restoring_images_in_adverse_weather_conditions_via_histogram_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_restoration/restoring_images_in_adverse_weather_conditions_via_histogram_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Restoring Images in Adverse Weather Conditions via Histogram Transformer
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.10172](https://arxiv.org/abs/2407.10172)  
 **Code**: [GitHub (Open Source)](https://github.com/sunshangquan/Histoformer)  
 **Area**: Image Restoration / Adverse Weather Removal  
-**Keywords**: image restoration, adverse weather removal, histogram self-attention, dynamic-range convolution, Pearson correlation loss
+**Keywords**: image restoration, adverse weather removal, histogram self-attention, dynamic-range convolution, Pearson correlation loss  
+**Web**: [https://en.papernotes.org/ECCV2024/image_restoration/restoring_images_in_adverse_weather_conditions_via_histogram_transformer/](https://en.papernotes.org/ECCV2024/image_restoration/restoring_images_in_adverse_weather_conditions_via_histogram_transformer/)  
 
 ## TL;DR
 

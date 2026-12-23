@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2cc3cae94d33d34c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/topological_flow_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/topological_flow_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Topological Flow Matching
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5CM3ax45Ma](https://openreview.net/forum?id=5CM3ax45Ma)  
 **Code**: https://github.com/KacperWyrwal/topological-flow-matching  
 **Area**: Graph Learning / Generative Models / Flow Matching  
-**Keywords**: Flow Matching, Schrödinger Bridge, Hodge Laplacian, Topological Signals, Simplicial Complexes
+**Keywords**: Flow Matching, Schrödinger Bridge, Hodge Laplacian, Topological Signals, Simplicial Complexes  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/topological_flow_matching/](https://en.papernotes.org/ICLR2026/graph_learning/topological_flow_matching/)  
 
 ## TL;DR
 By reinterpreting flow matching as a "degenerate Schrödinger bridge in the zero-noise limit" and augmenting its reference process with a heat diffusion drift derived from the Hodge Laplacian, the authors propose Topological Flow Matching (TFM). TFM is a topology-aware generative framework that retains simulation-free training objectives and deterministic sampling paths, serving as a plug-and-play replacement for standard flow matching. It significantly outperforms flow matching and topological Schrödinger bridges on structured signals such as brain fMRI, ocean currents, earthquakes, and traffic.

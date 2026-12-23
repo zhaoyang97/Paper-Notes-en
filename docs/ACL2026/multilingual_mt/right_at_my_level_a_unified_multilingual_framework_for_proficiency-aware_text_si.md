@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 53528144ac7daf3b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/right_at_my_level_a_unified_multilingual_framework_for_proficiency-aware_text_si/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/right_at_my_level_a_unified_multilingual_framework_for_proficiency-aware_text_si/) for clean math rendering, diagrams, and cross-venue search.
+
 # Right at My Level: A Unified Multilingual Framework for Proficiency-Aware Text Simplification
 
 **Conference**: ACL 2026
 **arXiv**: [2604.05302](https://arxiv.org/abs/2604.05302)
 **Code**: None
 **Area**: Multilingual & Machine Translation  
-**Keywords**: Text Simplification, Lexical Level Control, Multilingual Reinforcement Learning, GRPO, Language Learning
+**Keywords**: Text Simplification, Lexical Level Control, Multilingual Reinforcement Learning, GRPO, Language Learning  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/right_at_my_level_a_unified_multilingual_framework_for_proficiency-aware_text_si/](https://en.papernotes.org/ACL2026/multilingual_mt/right_at_my_level_a_unified_multilingual_framework_for_proficiency-aware_text_si/)  
 
 ## TL;DR
 

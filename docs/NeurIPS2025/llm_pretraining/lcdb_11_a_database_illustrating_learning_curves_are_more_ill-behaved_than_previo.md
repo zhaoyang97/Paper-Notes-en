@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 47b5768e61de34ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_pretraining/lcdb_11_a_database_illustrating_learning_curves_are_more_ill-behaved_than_previo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_pretraining/lcdb_11_a_database_illustrating_learning_curves_are_more_ill-behaved_than_previo/) for clean math rendering, diagrams, and cross-venue search.
+
 # LCDB 1.1: A Database Illustrating Learning Curves Are More Ill-Behaved Than Previously Thought
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.15657](https://arxiv.org/abs/2505.15657)  
 **Code**: [GitHub](https://github.com/learning-curve-research/LCDB-1.1)  
 **Area**: LLM Evaluation
-**Keywords**: learning curves, scaling laws, model selection, ill-behavior, tabular data, benchmark
+**Keywords**: learning curves, scaling laws, model selection, ill-behavior, tabular data, benchmark  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_pretraining/lcdb_11_a_database_illustrating_learning_curves_are_more_ill-behaved_than_previo/](https://en.papernotes.org/NeurIPS2025/llm_pretraining/lcdb_11_a_database_illustrating_learning_curves_are_more_ill-behaved_than_previo/)  
 
 ## TL;DR
 

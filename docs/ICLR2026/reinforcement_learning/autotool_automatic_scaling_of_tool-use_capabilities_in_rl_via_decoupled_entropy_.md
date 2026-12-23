@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 30c30806fef5dba6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/autotool_automatic_scaling_of_tool-use_capabilities_in_rl_via_decoupled_entropy_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/autotool_automatic_scaling_of_tool-use_capabilities_in_rl_via_decoupled_entropy_/) for clean math rendering, diagrams, and cross-venue search.
+
 # AutoTool: Automatic Scaling of Tool-Use Capabilities in RL via Decoupled Entropy Constraints
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.13348](https://arxiv.org/abs/2603.13348)  
 **Code**: None  
 **Area**: Reinforcement Learning  
-**Keywords**: Tool Use, Reinforcement Learning, Test-time Scaling, entropy constraint, GRPO, agentic LLM
+**Keywords**: Tool Use, Reinforcement Learning, Test-time Scaling, entropy constraint, GRPO, agentic LLM  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/autotool_automatic_scaling_of_tool-use_capabilities_in_rl_via_decoupled_entropy_/](https://en.papernotes.org/ICLR2026/reinforcement_learning/autotool_automatic_scaling_of_tool-use_capabilities_in_rl_via_decoupled_entropy_/)  
 
 ## TL;DR
 

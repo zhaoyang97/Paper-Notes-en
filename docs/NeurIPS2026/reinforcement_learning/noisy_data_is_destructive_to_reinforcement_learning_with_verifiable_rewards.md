@@ -15,6 +15,9 @@ date: 2026-10-31
 content_hash: 22c9534e3f257b77
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/noisy_data_is_destructive_to_reinforcement_learning_with_verifiable_rewards/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/noisy_data_is_destructive_to_reinforcement_learning_with_verifiable_rewards/) for clean math rendering, diagrams, and cross-venue search.
+
 # Noisy Data is Destructive to Reinforcement Learning with Verifiable Rewards
 
 **Conference**: NeurIPS 2026  
@@ -23,7 +26,8 @@ content_hash: 22c9534e3f257b77
 **Paper**: [https://arxiv.org/abs/2603.16140](https://arxiv.org/abs/2603.16140)  
 **Code**: [https://github.com/uiuc-kang-lab/noisy-rlvr](https://github.com/uiuc-kang-lab/noisy-rlvr)  
 **Area**: Reinforcement Learning  
-**Keywords**: RLVR, Annotation Noise, Data Quality, GRPO, Confirmation Bias Loop
+**Keywords**: RLVR, Annotation Noise, Data Quality, GRPO, Confirmation Bias Loop  
+**Web**: [https://en.papernotes.org/NeurIPS2026/reinforcement_learning/noisy_data_is_destructive_to_reinforcement_learning_with_verifiable_rewards/](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/noisy_data_is_destructive_to_reinforcement_learning_with_verifiable_rewards/)  
 
 ## TL;DR
 Challenging recent claims that reinforcement learning with verifiable rewards (RLVR) is inherently robust to annotation noise, this paper shows that prior "100% noisy" datasets suffered from severe clean-data contamination (at least 16.4%); after rectifying the data via a multi-stage re-verification pipeline, truly noisy data proves destructive to RLVR, existing algorithmic mitigations fail to compensate, and real-world human annotation errors induce 5–12% performance degradation.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 960b71e7e7d14863
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/deviation_dynamics_in_cardinal_hedonic_games/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/deviation_dynamics_in_cardinal_hedonic_games/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deviation Dynamics in Cardinal Hedonic Games
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.11531](https://arxiv.org/abs/2511.11531)  
 **Code**: None  
 **Area**: Other
-**Keywords**: Hedonic games, deviation dynamics, stable partitions, computational complexity, individual rationality
+**Keywords**: Hedonic games, deviation dynamics, stable partitions, computational complexity, individual rationality  
+**Web**: [https://en.papernotes.org/AAAI2026/others/deviation_dynamics_in_cardinal_hedonic_games/](https://en.papernotes.org/AAAI2026/others/deviation_dynamics_in_cardinal_hedonic_games/)  
 
 ## TL;DR
 

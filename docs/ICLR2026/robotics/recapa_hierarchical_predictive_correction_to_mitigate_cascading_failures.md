@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7e6cc93e05e5fd70
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/recapa_hierarchical_predictive_correction_to_mitigate_cascading_failures/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/recapa_hierarchical_predictive_correction_to_mitigate_cascading_failures/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReCAPA: Hierarchical Predictive Correction to Mitigate Cascading Failures
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=WC6MJ5r5Bj](https://openreview.net/forum?id=WC6MJ5r5Bj)  
 **Code**: TBD (Project page: https://sunandreas0437-svg.github.io/recapa-project-page/)  
 **Area**: Robotics / Embodied AI  
-**Keywords**: Embodied Agents, VLA, Cascading Failures, Cross-layer Prediction, Trajectory Alignment
+**Keywords**: Embodied Agents, VLA, Cascading Failures, Cross-layer Prediction, Trajectory Alignment  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/recapa_hierarchical_predictive_correction_to_mitigate_cascading_failures/](https://en.papernotes.org/ICLR2026/robotics/recapa_hierarchical_predictive_correction_to_mitigate_cascading_failures/)  
 
 ## TL;DR
 ReCAPA decomposes long-horizon trajectories of embodied agents into three levels: "Action—Subgoal—Trajectory." It utilizes low-level predictions of high-level semantics to backpropagate correction signals. Combined with Sinkhorn global alignment and Score-field local alignment, it suppresses deviations during the training phase before they accumulate into cascading failures. ReCAPA achieves higher success rates than strong LLM/LMM baselines on AI2-THOR, MineDojo, and VisualAgentBench.

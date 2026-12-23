@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4d3065afa05d33a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_understanding/articulate3d_holistic_understanding_of_3d_scenes_as_universal_scene_description/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_understanding/articulate3d_holistic_understanding_of_3d_scenes_as_universal_scene_description/) for clean math rendering, diagrams, and cross-venue search.
+
 # Articulate3D: Holistic Understanding of 3D Scenes as Universal Scene Description
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.01398](https://arxiv.org/abs/2412.01398)  
 **Code**: N/A  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D scene understanding, articulated objects, point cloud segmentation, motion parameter prediction, USD format
+**Keywords**: 3D scene understanding, articulated objects, point cloud segmentation, motion parameter prediction, USD format  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_understanding/articulate3d_holistic_understanding_of_3d_scenes_as_universal_scene_description/](https://en.papernotes.org/ICCV2025/3d_understanding/articulate3d_holistic_understanding_of_3d_scenes_as_universal_scene_description/)  
 
 ## TL;DR
 

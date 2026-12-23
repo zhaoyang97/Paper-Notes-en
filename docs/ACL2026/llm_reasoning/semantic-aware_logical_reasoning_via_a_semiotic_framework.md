@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1d11a411edd04639
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/semantic-aware_logical_reasoning_via_a_semiotic_framework/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/semantic-aware_logical_reasoning_via_a_semiotic_framework/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semantic-Aware Logical Reasoning via a Semiotic Framework
 
 **Conference**: ACL 2026  
 **arXiv**: [2509.24765](https://arxiv.org/abs/2509.24765)  
 **Code**: [GitHub](https://github.com/AI4SS/Logic-Agent)  
 **Area**: LLM Reasoning / Logical Reasoning  
-**Keywords**: Symbolic Reasoning, Greimas Semiotic Square, Logical Reasoning, Semantic Complexity, Multi-perspective Reasoning
+**Keywords**: Symbolic Reasoning, Greimas Semiotic Square, Logical Reasoning, Semantic Complexity, Multi-perspective Reasoning  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/semantic-aware_logical_reasoning_via_a_semiotic_framework/](https://en.papernotes.org/ACL2026/llm_reasoning/semantic-aware_logical_reasoning_via_a_semiotic_framework/)  
 
 ## TL;DR
 

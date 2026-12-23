@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 15baf2e44eaf55b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/dso_direct_steering_optimization_for_bias_mitigation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/dso_direct_steering_optimization_for_bias_mitigation/) for clean math rendering, diagrams, and cross-venue search.
+
 # DSO: Direct Steering Optimization for Bias Mitigation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Paes_DSO_Direct_Steering_Optimization_for_Bias_Mitigation_CVPR_2026_paper.html)  
 **Code**: None (No public repository found)  
 **Area**: Safety  
-**Keywords**: Activation Steering, Bias Mitigation, Reinforcement Learning, Fairness-Capability Trade-off, Inference-time Controllability
+**Keywords**: Activation Steering, Bias Mitigation, Reinforcement Learning, Fairness-Capability Trade-off, Inference-time Controllability  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/dso_direct_steering_optimization_for_bias_mitigation/](https://en.papernotes.org/CVPR2026/llm_safety/dso_direct_steering_optimization_for_bias_mitigation/)  
 
 ## TL;DR
 DSO uses reinforcement learning to learn a set of linear transformations (steering) applied to activations. By formulating the objective of "decoupling occupational judgments from gender stereotypes" as an optimizable fairness reward, it enables a continuous trade-off between bias reduction and capability preservation at inference time via a tunable intensity parameter $\omega$. It achieves SOTA on the fairness-capability trade-off while modifying less than 0.005% of the parameters.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0f18734155f207ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/lusd_localized_update_score_distillation_for_text-guided_image_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/lusd_localized_update_score_distillation_for_text-guided_image_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # LUSD: Localized Update Score Distillation for Text-Guided Image Editing
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.11054](https://arxiv.org/abs/2503.11054)  
 **Code**: None  
 **Area**: Diffusion Models
-**Keywords**: Score Distillation, Text-Guided Image Editing, Attention Regularization, Gradient Normalization, Diffusion Prior
+**Keywords**: Score Distillation, Text-Guided Image Editing, Attention Regularization, Gradient Normalization, Diffusion Prior  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/lusd_localized_update_score_distillation_for_text-guided_image_editing/](https://en.papernotes.org/ICCV2025/image_generation/lusd_localized_update_score_distillation_for_text-guided_image_editing/)  
 
 ## TL;DR
 

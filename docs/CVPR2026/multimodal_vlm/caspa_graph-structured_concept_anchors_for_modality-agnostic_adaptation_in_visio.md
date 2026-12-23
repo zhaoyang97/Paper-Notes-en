@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a1e4ace9f2f596bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/caspa_graph-structured_concept_anchors_for_modality-agnostic_adaptation_in_visio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/caspa_graph-structured_concept_anchors_for_modality-agnostic_adaptation_in_visio/) for clean math rendering, diagrams, and cross-venue search.
+
 # CASPA: Graph-Structured Concept Anchors for Modality-Agnostic Adaptation in Vision-Language Models
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: a1e4ace9f2f596bf
 **Code**: https://abhiroopchatterjee123.github.io/CASPA-CVPR-2026/ (Project Page)  
 **Area**: Multimodal VLM  
 **Keywords**: CLIP adaptation, concept anchors, compositional generalization, cross-modal consistency, parameter-efficient fine-tuning  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/caspa_graph-structured_concept_anchors_for_modality-agnostic_adaptation_in_visio/](https://en.papernotes.org/CVPR2026/multimodal_vlm/caspa_graph-structured_concept_anchors_for_modality-agnostic_adaptation_in_visio/)  
 
 ## TL;DR
 CASPA reformulates CLIP downstream adaptation from "learning one prompt set per class" to "sharing a set of semantic anchors across all classes, with each class learning a soft distribution over these anchors." By using cross-modal consistency regularization to align text and visual anchors while freezing the backbone, CASPA adds only 1.1M parameters (0.73% of CLIP). It achieves or exceeds SOTA across 11 datasets in four settings: Base-to-Novel, cross-dataset transfer, and few-shot learning.

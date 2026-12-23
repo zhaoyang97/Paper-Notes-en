@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: fc73be72a30a62ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/spectral_attention_steering_for_prompt_highlighting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/spectral_attention_steering_for_prompt_highlighting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spectral Attention Steering for Prompt Highlighting
 
 **Conference**: ICLR2026  
@@ -22,7 +25,8 @@ content_hash: fc73be72a30a62ef
 **Code**: [waylonli/SEKA](https://github.com/waylonli/SEKA)  
 **Area**: LLM Evaluation  
 **Keywords**: attention steering, prompt highlighting, spectral decomposition, FlashAttention, key embedding editing  
-**Authors**: Weixian Waylon Li, Yuchen Niu, Yongxin Yang, Keshuang Li, Tiejun Ma, Shay B. Cohen (University of Edinburgh, RayNeo, Huawei Research, QMUL)
+**Authors**: Weixian Waylon Li, Yuchen Niu, Yongxin Yang, Keshuang Li, Tiejun Ma, Shay B. Cohen (University of Edinburgh, RayNeo, Huawei Research, QMUL)  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/spectral_attention_steering_for_prompt_highlighting/](https://en.papernotes.org/ICLR2026/llm_nlp/spectral_attention_steering_for_prompt_highlighting/)  
 
 ## TL;DR
 

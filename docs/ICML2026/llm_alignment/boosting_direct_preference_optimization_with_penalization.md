@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 80693c58c0396400
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_alignment/boosting_direct_preference_optimization_with_penalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_alignment/boosting_direct_preference_optimization_with_penalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Boosting Direct Preference Optimization with Penalization
 
 **Conference**: ICML2026  
 **arXiv**: [2606.12505](https://arxiv.org/abs/2606.12505)  
 **Code**: To be confirmed  
 **Area**: Alignment RLHF / Preference Optimization  
-**Keywords**: DPO, Preference Optimization, Reference-Greedy Response, Gated Penalization, SimNPO
+**Keywords**: DPO, Preference Optimization, Reference-Greedy Response, Gated Penalization, SimNPO  
+**Web**: [https://en.papernotes.org/ICML2026/llm_alignment/boosting_direct_preference_optimization_with_penalization/](https://en.papernotes.org/ICML2026/llm_alignment/boosting_direct_preference_optimization_with_penalization/)  
 
 ## TL;DR
 This paper proposes DPOP (Direct Preference Optimization with Penalization), which adds an extra **penalty to the "reference model's own greedy-decoded response" $y_g$** for the same prompt alongside the standard DPO preference loss. A detached gate activates this penalty only when the policy "still ranks the rejected response higher than the chosen response," effectively transforming the unused reference-greedy signal into a valid offline alignment signal. On AlpacaEval 2.0, it exceeds DPO/SimPO/AlphaDPO in length-controlled win rate.

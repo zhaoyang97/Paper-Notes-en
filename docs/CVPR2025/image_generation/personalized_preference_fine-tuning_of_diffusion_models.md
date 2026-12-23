@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f2d3143cb55ed614
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/personalized_preference_fine-tuning_of_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/personalized_preference_fine-tuning_of_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Personalized Preference Fine-tuning of Diffusion Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.06655](https://arxiv.org/abs/2501.06655)  
 **Code**: None  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Personalized Preference Alignment, DPO, Multi-Reward Optimization, VLM User Embedding, Diffusion Model Fine-Tuning
+**Keywords**: Personalized Preference Alignment, DPO, Multi-Reward Optimization, VLM User Embedding, Diffusion Model Fine-Tuning  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/personalized_preference_fine-tuning_of_diffusion_models/](https://en.papernotes.org/CVPR2025/image_generation/personalized_preference_fine-tuning_of_diffusion_models/)  
 
 ## TL;DR
 PPD proposes a personalized preference diffusion model fine-tuning framework: it leverages a VLM to extract user embeddings from a small number of (4 pairs) preference examples, injects them into the diffusion model via decoupled cross-attention layers, and optimizes multi-user personalized preferences simultaneously using a DPO objective. It requires only 4 preference pairs to generate preference-aligned images for a new user (76% win rate).

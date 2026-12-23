@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 27b88619036eb8c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/lemon_a_large_endoscopic_monocular_dataset_and_foundation_model_for_perception_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/lemon_a_large_endoscopic_monocular_dataset_and_foundation_model_for_perception_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # LEMON: A Large Endoscopic MONocular Dataset and Foundation Model for Perception in Surgical Settings
 
 **Conference**: CVPR 2026  
 **arXiv**: [2503.19740](https://arxiv.org/abs/2503.19740)  
 **Code**: [https://github.com/visurg-ai/LEMON](https://github.com/visurg-ai/LEMON)  
 **Area**: Medical Imaging / Surgical Vision  
-**Keywords**: Surgical Foundation Model, Endoscopic Dataset, Self-Supervised Learning, Knowledge Distillation, Surgical Scene Understanding
+**Keywords**: Surgical Foundation Model, Endoscopic Dataset, Self-Supervised Learning, Knowledge Distillation, Surgical Scene Understanding  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/lemon_a_large_endoscopic_monocular_dataset_and_foundation_model_for_perception_in/](https://en.papernotes.org/CVPR2026/medical_imaging/lemon_a_large_endoscopic_monocular_dataset_and_foundation_model_for_perception_in/)  
 
 ## TL;DR
 

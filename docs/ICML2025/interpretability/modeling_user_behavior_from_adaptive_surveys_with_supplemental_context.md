@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 017200ea96af50ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/interpretability/modeling_user_behavior_from_adaptive_surveys_with_supplemental_context/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/interpretability/modeling_user_behavior_from_adaptive_surveys_with_supplemental_context/) for clean math rendering, diagrams, and cross-venue search.
+
 # LANTERN: Modeling User Behavior from Adaptive Surveys with Supplemental Context
 
 **Conference**: ICML 2025 Best Paper  
 **arXiv**: [2507.20919](https://arxiv.org/abs/2507.20919)  
 **Code**: None  
 **Area**: User Behavior Modeling / Recommender Systems  
-**Keywords**: Survey data fusion, late fusion, cross-attention, selective gating, multi-label prediction, tabular data
+**Keywords**: Survey data fusion, late fusion, cross-attention, selective gating, multi-label prediction, tabular data  
+**Web**: [https://en.papernotes.org/ICML2025/interpretability/modeling_user_behavior_from_adaptive_surveys_with_supplemental_context/](https://en.papernotes.org/ICML2025/interpretability/modeling_user_behavior_from_adaptive_surveys_with_supplemental_context/)  
 
 ## TL;DR
 

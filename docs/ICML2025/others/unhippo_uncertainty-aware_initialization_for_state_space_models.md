@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e5d18dbc3d2c96b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/unhippo_uncertainty-aware_initialization_for_state_space_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/unhippo_uncertainty-aware_initialization_for_state_space_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # UnHiPPO: Uncertainty-Aware Initialization for State Space Models
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.05065](https://arxiv.org/abs/2506.05065)  
 **Code**: [https://cs.cit.tum.de/daml/unhippo](https://cs.cit.tum.de/daml/unhippo)  
 **Area**: Sequence Models / State Space Models  
-**Keywords**: state space models, HiPPO, initialization, uncertainty, Kalman filter, noise robustness
+**Keywords**: state space models, HiPPO, initialization, uncertainty, Kalman filter, noise robustness  
+**Web**: [https://en.papernotes.org/ICML2025/others/unhippo_uncertainty-aware_initialization_for_state_space_models/](https://en.papernotes.org/ICML2025/others/unhippo_uncertainty-aware_initialization_for_state_space_models/)  
 
 ## TL;DR
 This work extends the HiPPO framework to handle noisy measurements. By reformulating the initialization of State Space Models (SSMs) as a linear stochastic control/estimation problem, the authors derive an uncertainty-aware initialization scheme for SSM dynamics, which significantly enhances noise robustness without increasing runtime overhead.

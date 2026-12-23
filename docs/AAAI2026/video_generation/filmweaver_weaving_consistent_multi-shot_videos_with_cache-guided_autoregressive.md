@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0ffe5688c0525467
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/video_generation/filmweaver_weaving_consistent_multi-shot_videos_with_cache-guided_autoregressive/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/video_generation/filmweaver_weaving_consistent_multi-shot_videos_with_cache-guided_autoregressive/) for clean math rendering, diagrams, and cross-venue search.
+
 # FilmWeaver: Weaving Consistent Multi-Shot Videos with Cache-Guided Autoregressive Diffusion
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.11274](https://arxiv.org/abs/2512.11274)  
 **Code**: [Project Page](https://filmweaver.github.io)  
 **Area**: Video Generation
-**Keywords**: Multi-shot video generation, autoregressive diffusion, cache mechanism, consistency, long video generation
+**Keywords**: Multi-shot video generation, autoregressive diffusion, cache mechanism, consistency, long video generation  
+**Web**: [https://en.papernotes.org/AAAI2026/video_generation/filmweaver_weaving_consistent_multi-shot_videos_with_cache-guided_autoregressive/](https://en.papernotes.org/AAAI2026/video_generation/filmweaver_weaving_consistent_multi-shot_videos_with_cache-guided_autoregressive/)  
 
 ## TL;DR
 

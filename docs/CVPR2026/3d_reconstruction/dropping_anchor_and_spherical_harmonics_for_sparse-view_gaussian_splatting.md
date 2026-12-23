@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fb2edfe83a936902
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/dropping_anchor_and_spherical_harmonics_for_sparse-view_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/dropping_anchor_and_spherical_harmonics_for_sparse-view_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # DropAnSH-GS: Dropping Anchor and Spherical Harmonics for Sparse-view Gaussian Splatting
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.20933](https://arxiv.org/abs/2602.20933)  
 **Code**: [Project Page](https://sk-fun.fun/DropAnSH-GS)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Sparse-view, Dropout Regularization, Spherical Harmonics, Novel View Synthesis
+**Keywords**: 3D Gaussian Splatting, Sparse-view, Dropout Regularization, Spherical Harmonics, Novel View Synthesis  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/dropping_anchor_and_spherical_harmonics_for_sparse-view_gaussian_splatting/](https://en.papernotes.org/CVPR2026/3d_reconstruction/dropping_anchor_and_spherical_harmonics_for_sparse-view_gaussian_splatting/)  
 
 ## TL;DR
 

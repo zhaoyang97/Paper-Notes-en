@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1bfb87d4640b55d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/speculative_coupled_decoding_for_training-free_lossless_acceleration_of_autoregr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/speculative_coupled_decoding_for_training-free_lossless_acceleration_of_autoregr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Speculative Coupled Decoding for Training-Free Lossless Acceleration of Autoregressive Visual Generation
 
 **Conference**: ICML 2026  
 **arXiv**: [2510.24211](https://arxiv.org/abs/2510.24211)  
 **Code**: https://github.com/junhyukso/SCD (Available)  
 **Area**: Image Generation / Autoregressive Visual Models / Inference Acceleration  
-**Keywords**: Speculative Decoding, Jacobi Iteration, Coupling, Autoregressive Image Generation, Lossless Acceleration
+**Keywords**: Speculative Decoding, Jacobi Iteration, Coupling, Autoregressive Image Generation, Lossless Acceleration  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/speculative_coupled_decoding_for_training-free_lossless_acceleration_of_autoregr/](https://en.papernotes.org/ICML2026/image_generation/speculative_coupled_decoding_for_training-free_lossless_acceleration_of_autoregr/)  
 
 ## TL;DR
 This paper identifies the root cause of limited acceleration in Speculative Jacobi Decoding (SJD) for autoregressive visual generation: independent sampling of draft tokens between successive iterations leads to a collision probability near zero. By replacing independent sampling with Maximal or Gumbel Coupling (a one-line modification with zero additional training), image generation is accelerated by up to $4.2\times$ and video generation by up to $13.6\times$, while strictly maintaining the output distribution consistency with original AR decoding.

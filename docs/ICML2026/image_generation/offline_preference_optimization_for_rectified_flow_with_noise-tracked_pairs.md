@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5c9473a6fb5792ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/offline_preference_optimization_for_rectified_flow_with_noise-tracked_pairs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/offline_preference_optimization_for_rectified_flow_with_noise-tracked_pairs/) for clean math rendering, diagrams, and cross-venue search.
+
 # Offline Preference Optimization for Rectified Flow with Noise-Tracked Pairs
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.09433](https://arxiv.org/abs/2605.09433)  
 **Code**: None (Repository link not disclosed in the paper)  
 **Area**: Alignment RLHF / Diffusion Models / Text-to-Image  
-**Keywords**: Rectified Flow, Diffusion-DPO, Preference Optimization, Prior Noise, Dynamic Regularization
+**Keywords**: Rectified Flow, Diffusion-DPO, Preference Optimization, Prior Noise, Dynamic Regularization  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/offline_preference_optimization_for_rectified_flow_with_noise-tracked_pairs/](https://en.papernotes.org/ICML2026/image_generation/offline_preference_optimization_for_rectified_flow_with_noise-tracked_pairs/)  
 
 ## TL;DR
 This paper proposes PNAPO for Rectified Flow (RF) text-to-image models—an offline preference optimization framework that saves the "prior noise used during generation" alongside "winner/loser images" as sextuplets. By leveraging the RF linear trajectory hypothesis for trajectory estimation and dynamic regularization coefficient scheduling, it achieves higher performance on SD3-M/FLUX while reducing training compute to $1/12$ compared to Diffusion-DPO.

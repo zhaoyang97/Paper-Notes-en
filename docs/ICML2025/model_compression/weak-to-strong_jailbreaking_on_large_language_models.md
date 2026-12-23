@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 72b6400f180554b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/weak-to-strong_jailbreaking_on_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/weak-to-strong_jailbreaking_on_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Weak-to-Strong Jailbreaking on Large Language Models
 
 **Conference**: ICML 2025  
 **arXiv**: [2401.17256](https://arxiv.org/abs/2401.17256)  
 **Code**: [https://github.com/XuandongZhao/weak-to-strong](https://github.com/XuandongZhao/weak-to-strong)  
 **Area**: Model Compression  
-**Keywords**: Jailbreak Attack, Alignment Safety, Decoding Distribution, Adversarial Attack, Large Language Models
+**Keywords**: Jailbreak Attack, Alignment Safety, Decoding Distribution, Adversarial Attack, Large Language Models  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/weak-to-strong_jailbreaking_on_large_language_models/](https://en.papernotes.org/ICML2025/model_compression/weak-to-strong_jailbreaking_on_large_language_models/)  
 
 ## TL;DR
 This paper proposes the weak-to-strong jailbreak attack: using two small models (one safe, one unsafe) during inference to modify the decoding distribution of a large model via log-probability algebra. It requires only a single forward pass to increase the malicious response rate of aligned LLMs to over 99%, revealing a previously unnoticed, highly efficient attack surface in LLM alignment.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3d45cf05c14be56d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/audio_speech/controlllm_augment_language_models_with_tools_by_searching_on_graphs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/audio_speech/controlllm_augment_language_models_with_tools_by_searching_on_graphs/) for clean math rendering, diagrams, and cross-venue search.
+
 # ControlLLM: Augment Language Models with Tools by Searching on Graphs
 
 **Conference**: ECCV2024  
 **arXiv**: [2310.17796](https://arxiv.org/abs/2310.17796)  
 **Code**: [OpenGVLab/ControlLLM](https://github.com/OpenGVLab/ControlLLM)  
 **Area**: LLM/NLP  
-**Keywords**: tool-augmented LLM, multi-modal interaction, graph search, task planning, Thoughts-on-Graph
+**Keywords**: tool-augmented LLM, multi-modal interaction, graph search, task planning, Thoughts-on-Graph  
+**Web**: [https://en.papernotes.org/ECCV2024/audio_speech/controlllm_augment_language_models_with_tools_by_searching_on_graphs/](https://en.papernotes.org/ECCV2024/audio_speech/controlllm_augment_language_models_with_tools_by_searching_on_graphs/)  
 
 ## TL;DR
 

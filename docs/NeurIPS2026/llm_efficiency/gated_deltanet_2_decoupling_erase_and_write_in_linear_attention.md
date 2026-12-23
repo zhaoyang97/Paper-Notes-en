@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: e501e7ce8cafd332
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_efficiency/gated_deltanet_2_decoupling_erase_and_write_in_linear_attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_efficiency/gated_deltanet_2_decoupling_erase_and_write_in_linear_attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gated DeltaNet-2: Decoupling Erase and Write in Linear Attention
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.22791](https://arxiv.org/abs/2605.22791)  
 **Code**: [https://github.com/NVlabs/GatedDeltaNet-2](https://github.com/NVlabs/GatedDeltaNet-2)  
 **Area**: LLM Efficiency  
-**Keywords**: Linear Attention, Delta Rule, Fast-Weight Memory, Decoupled Channel Gating, Chunkwise Parallel Algorithm
+**Keywords**: Linear Attention, Delta Rule, Fast-Weight Memory, Decoupled Channel Gating, Chunkwise Parallel Algorithm  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_efficiency/gated_deltanet_2_decoupling_erase_and_write_in_linear_attention/](https://en.papernotes.org/NeurIPS2026/llm_efficiency/gated_deltanet_2_decoupling_erase_and_write_in_linear_attention/)  
 
 ## TL;DR
 Addressing the architectural constraint of tied scalar gates for key-side erasing and value-side writing in delta-rule recurrent attention, Gated DeltaNet-2 introduces channel-wise erase gates $\bm{b}_t$ and write gates $\mathbf{w}_t$ along with a decay-absorbing chunkwise WY parallel training formulation, outperforming Mamba-2, KDA, and Mamba-3 across language modeling and long-context multi-key retrieval.

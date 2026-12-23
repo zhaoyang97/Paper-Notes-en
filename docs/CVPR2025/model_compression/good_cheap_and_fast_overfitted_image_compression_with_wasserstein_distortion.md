@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cc3ca81773621967
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/good_cheap_and_fast_overfitted_image_compression_with_wasserstein_distortion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/good_cheap_and_fast_overfitted_image_compression_with_wasserstein_distortion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Good, Cheap, and Fast: Overfitted Image Compression with Wasserstein Distortion
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.00505](https://arxiv.org/abs/2412.00505)  
 **Code**: None (reconstructed results data download provided)  
 **Area**: Model Compression  
-**Keywords**: Image Compression, Wasserstein Distortion, Perceptual Quality, Overfitted Codec, Texture Reconstruction
+**Keywords**: Image Compression, Wasserstein Distortion, Perceptual Quality, Overfitted Codec, Texture Reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/good_cheap_and_fast_overfitted_image_compression_with_wasserstein_distortion/](https://en.papernotes.org/CVPR2025/model_compression/good_cheap_and_fast_overfitted_image_compression_with_wasserstein_distortion/)  
 
 ## TL;DR
 This paper applies Wasserstein Distortion (WD) as an optimization objective to the overfitted image codec C3. Combined with common randomness to achieve texture resampling, it achieves a visual quality-rate trade-off comparable to generative compression methods while maintaining extremely low decoding complexity (<1% MACs of HiFiC).

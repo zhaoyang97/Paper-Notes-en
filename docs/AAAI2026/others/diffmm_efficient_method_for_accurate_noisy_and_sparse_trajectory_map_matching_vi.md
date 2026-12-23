@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 1e7b4e4bda9406e9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/diffmm_efficient_method_for_accurate_noisy_and_sparse_trajectory_map_matching_vi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/diffmm_efficient_method_for_accurate_noisy_and_sparse_trajectory_map_matching_vi/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiffMM: Efficient Method for Accurate Noisy and Sparse Trajectory Map Matching via One Step Diffusion
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.08482](https://arxiv.org/abs/2601.08482)  
 **Code**: [github.com/decisionintelligence/DiffMM](https://github.com/decisionintelligence/DiffMM)  
 **Area**: Other (Trajectory Analysis / Map Matching)
-**Keywords**: Map Matching, Diffusion Model, Sparse Trajectory, Shortcut Model, Segment-Aware Encoder
+**Keywords**: Map Matching, Diffusion Model, Sparse Trajectory, Shortcut Model, Segment-Aware Encoder  
+**Web**: [https://en.papernotes.org/AAAI2026/others/diffmm_efficient_method_for_accurate_noisy_and_sparse_trajectory_map_matching_vi/](https://en.papernotes.org/AAAI2026/others/diffmm_efficient_method_for_accurate_noisy_and_sparse_trajectory_map_matching_vi/)  
 
 ## TL;DR
 

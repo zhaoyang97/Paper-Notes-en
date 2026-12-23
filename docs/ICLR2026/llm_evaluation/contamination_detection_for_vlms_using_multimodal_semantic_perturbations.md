@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 83671240cc70d530
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/contamination_detection_for_vlms_using_multimodal_semantic_perturbations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/contamination_detection_for_vlms_using_multimodal_semantic_perturbations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Contamination Detection for VLMs Using Multi-Modal Semantic Perturbations
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gk6OC3XIZW](https://openreview.net/forum?id=gk6OC3XIZW)  
 **Code**: https://github.com/jadenpark0/mm-perturb (Available)  
 **Area**: Multi-modal VLM / Evaluation & Benchmarking / Data Contamination Detection  
-**Keywords**: Data Contamination, Test-set Leakage, Vision-Language Models, Semantic Perturbations, Generalization Detection
+**Keywords**: Data Contamination, Test-set Leakage, Vision-Language Models, Semantic Perturbations, Generalization Detection  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/contamination_detection_for_vlms_using_multimodal_semantic_perturbations/](https://en.papernotes.org/ICLR2026/llm_evaluation/contamination_detection_for_vlms_using_multimodal_semantic_perturbations/)  
 
 ## TL;DR
 To address the risk that high scores of VLMs on public benchmarks may derive from training set leakage rather than genuine reasoning, this paper proposes **multi-modal semantic perturbations** for detection. By using LLMs and diffusion models to slightly modify image semantics while simultaneously changing the correct answer, the method compares model accuracy on original vs. perturbed benchmarks. Clean models correctly answer both, while contaminated models (relying on memorization) fail on the perturbed versions, reliably flagging contamination without requiring access to "clean reference models."

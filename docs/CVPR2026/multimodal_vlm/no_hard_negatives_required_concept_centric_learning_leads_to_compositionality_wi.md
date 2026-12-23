@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0257a08413a53d70
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/no_hard_negatives_required_concept_centric_learning_leads_to_compositionality_wi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/no_hard_negatives_required_concept_centric_learning_leads_to_compositionality_wi/) for clean math rendering, diagrams, and cross-venue search.
+
 # No Hard Negatives Required: Concept Centric Learning Leads to Compositionality without Degrading Zero-shot Capabilities of Contrastive Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.25722](https://arxiv.org/abs/2603.25722)  
 **Code**: [https://github.com/SamsungLabs/concept_centric_clip](https://github.com/SamsungLabs/concept_centric_clip)  
 **Area**: Multi-modal VLM / Contrastive Learning  
-**Keywords**: Compositional Understanding, Contrastive Learning, CLIP Fine-tuning, Noun Phrases, Zero-shot Generalization
+**Keywords**: Compositional Understanding, Contrastive Learning, CLIP Fine-tuning, Noun Phrases, Zero-shot Generalization  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/no_hard_negatives_required_concept_centric_learning_leads_to_compositionality_wi/](https://en.papernotes.org/CVPR2026/multimodal_vlm/no_hard_negatives_required_concept_centric_learning_leads_to_compositionality_wi/)  
 
 ## TL;DR
 

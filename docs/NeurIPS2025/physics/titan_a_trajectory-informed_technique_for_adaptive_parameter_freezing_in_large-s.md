@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bd3941a7886d4e5b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/titan_a_trajectory-informed_technique_for_adaptive_parameter_freezing_in_large-s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/titan_a_trajectory-informed_technique_for_adaptive_parameter_freezing_in_large-s/) for clean math rendering, diagrams, and cross-venue search.
+
 # TITAN: A Trajectory-Informed Technique for Adaptive Parameter Freezing in Large-Scale VQE
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.15193](https://arxiv.org/abs/2509.15193)  
 **Code**: GitHub (open-source)  
 **Area**: Physics
-**Keywords**: VQE, parameter freezing, barren plateau, quantum chemistry, deep learning-assisted quantum computing
+**Keywords**: VQE, parameter freezing, barren plateau, quantum chemistry, deep learning-assisted quantum computing  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/titan_a_trajectory-informed_technique_for_adaptive_parameter_freezing_in_large-s/](https://en.papernotes.org/NeurIPS2025/physics/titan_a_trajectory-informed_technique_for_adaptive_parameter_freezing_in_large-s/)  
 
 ## TL;DR
 This paper proposes TITAN, a framework that employs deep learning models to predict "frozen parameters" in VQE—parameters that remain inactive throughout training—enabling 40–60% of parameters to be frozen at initialization, achieving up to 3× convergence speedup and 40–60% reduction in circuit evaluations, while matching or surpassing baseline accuracy on molecular systems of up to 30 qubits.

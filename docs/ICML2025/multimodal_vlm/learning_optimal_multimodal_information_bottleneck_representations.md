@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 21fcb1c8ab67dab7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/multimodal_vlm/learning_optimal_multimodal_information_bottleneck_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/multimodal_vlm/learning_optimal_multimodal_information_bottleneck_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Optimal Multimodal Information Bottleneck Representations
 
 **Conference**: ICML2025  
 **arXiv**: [2505.19996](https://arxiv.org/abs/2505.19996)  
 **Code**: Unreleased  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Learning, Information Bottleneck, Variational Inference, regularization bound, cross-attention fusion
+**Keywords**: Multimodal Learning, Information Bottleneck, Variational Inference, regularization bound, cross-attention fusion  
+**Web**: [https://en.papernotes.org/ICML2025/multimodal_vlm/learning_optimal_multimodal_information_bottleneck_representations/](https://en.papernotes.org/ICML2025/multimodal_vlm/learning_optimal_multimodal_information_bottleneck_representations/)  
 
 ## TL;DR
 This paper proposes the OMIB framework, which guarantees the optimality of multimodal information bottleneck representations (retaining all task-relevant information and eliminating redundant information) by theoretically deriving the upper bound of the regularization parameter $\beta$ and dynamically adjusting the weight $r$ of each modality.

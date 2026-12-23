@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8db41a3f12c5e45e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/phased_dmd_few-step_distribution_matching_distillation_via_score_matching_within/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/phased_dmd_few-step_distribution_matching_distillation_via_score_matching_within/) for clean math rendering, diagrams, and cross-venue search.
+
 # Phased DMD: Few-step Distribution Matching Distillation via Score Matching within Subintervals
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Fan_Phased_DMD_Few-step_Distribution_Matching_Distillation_via_Score_Matching_within_CVPR_2026_paper.html)  
 **Code**: https://x-niper.github.io/projects/Phased-DMD/  
 **Area**: Diffusion Model Distillation / Model Acceleration  
-**Keywords**: Diffusion Model Distillation, Few-step Generation, Distribution Matching Distillation, SNR Subintervals, Mixture-of-Experts (MoE)
+**Keywords**: Diffusion Model Distillation, Few-step Generation, Distribution Matching Distillation, SNR Subintervals, Mixture-of-Experts (MoE)  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/phased_dmd_few-step_distribution_matching_distillation_via_score_matching_within/](https://en.papernotes.org/CVPR2026/model_compression/phased_dmd_few-step_distribution_matching_distillation_via_score_matching_within/)  
 
 ## TL;DR
 Addressing the dilemma where 1-step DMD distillation suffers from insufficient capacity and poor diversity, while direct multi-step expansion leads to VRAM explosion or performance degradation back to 1-step levels when using Stochastic Gradient Truncation (SGTS), this paper proposes Phased DMD. By partitioning the SNR range into subintervals and distilling one expert per phase moving progressively towards higher SNR (with intermediate phases stopping at intermediate timesteps rather than clean samples), the authors derive an unbiased subinterval score matching objective for scenarios lacking clean samples. This naturally produces few-step MoE generators that improve motion dynamics, visual fidelity, and generation diversity on large models such as Qwen-Image-20B and Wan2.2-28B.

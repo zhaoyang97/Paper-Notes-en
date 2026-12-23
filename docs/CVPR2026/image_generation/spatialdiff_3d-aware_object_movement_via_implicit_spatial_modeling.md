@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 34229b6aaab822cd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/spatialdiff_3d-aware_object_movement_via_implicit_spatial_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/spatialdiff_3d-aware_object_movement_via_implicit_spatial_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpatialDiff: 3D-Aware Object Movement via Implicit Spatial Modeling
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_SpatialDiff_3D-Aware_Object_Movement_via_Implicit_Spatial_Modeling_CVPR_2026_paper.html)  
 **Code**: Not disclosed  
 **Area**: Image Generation / Diffusion Models / Instruct-based Image Editing  
-**Keywords**: Instruct-based Image Editing, Object Movement, Implicit 3D Prior, Diffusion Transformer, Latent Space Depth Supervision
+**Keywords**: Instruct-based Image Editing, Object Movement, Implicit 3D Prior, Diffusion Transformer, Latent Space Depth Supervision  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/spatialdiff_3d-aware_object_movement_via_implicit_spatial_modeling/](https://en.papernotes.org/CVPR2026/image_generation/spatialdiff_3d-aware_object_movement_via_implicit_spatial_modeling/)  
 
 ## TL;DR
 SpatialDiff injects implicit spatial priors from a single image into a Diffusion Transformer via a 3D geometric encoder, supplemented by latent space depth supervision, without performing explicit 3D reconstruction. This allows instruction-driven image editing to "properly relocate" objects in complex scenes involving occlusions and multiple depth layers.

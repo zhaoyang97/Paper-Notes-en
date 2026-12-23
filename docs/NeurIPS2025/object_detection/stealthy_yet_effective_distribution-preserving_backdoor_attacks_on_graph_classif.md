@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a859a03bde0e0a02
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/object_detection/stealthy_yet_effective_distribution-preserving_backdoor_attacks_on_graph_classif/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/object_detection/stealthy_yet_effective_distribution-preserving_backdoor_attacks_on_graph_classif/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stealthy Yet Effective: Distribution-Preserving Backdoor Attacks on Graph Classification
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.26032](https://arxiv.org/abs/2509.26032)  
 **Code**: [Available](https://github.com/TheCoderOfs/DPSBA)  
 **Area**: AI Safety / Graph Learning Security
-**Keywords**: backdoor attack, graph classification, distribution preservation, adversarial training, GNN security
+**Keywords**: backdoor attack, graph classification, distribution preservation, adversarial training, GNN security  
+**Web**: [https://en.papernotes.org/NeurIPS2025/object_detection/stealthy_yet_effective_distribution-preserving_backdoor_attacks_on_graph_classif/](https://en.papernotes.org/NeurIPS2025/object_detection/stealthy_yet_effective_distribution-preserving_backdoor_attacks_on_graph_classif/)  
 
 ## TL;DR
 

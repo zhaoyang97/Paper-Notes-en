@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cbfec7260f999c9a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/causal_inference/causal_structure_learning_for_dynamical_systems_with_theoretical_score_analysis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/causal_inference/causal_structure_learning_for_dynamical_systems_with_theoretical_score_analysis/) for clean math rendering, diagrams, and cross-venue search.
+
 # CaDyT: Causal Structure Learning for Dynamical Systems with Theoretical Score Analysis
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2512.14361](https://arxiv.org/abs/2512.14361)  
 **Code**: Provided in appendix  
 **Area**: Causal Inference / Dynamical Systems
-**Keywords**: Causal Discovery, Gaussian Processes, MDL Principle, Dynamical Systems, Irregular Sampling
+**Keywords**: Causal Discovery, Gaussian Processes, MDL Principle, Dynamical Systems, Irregular Sampling  
+**Web**: [https://en.papernotes.org/AAAI2026/causal_inference/causal_structure_learning_for_dynamical_systems_with_theoretical_score_analysis/](https://en.papernotes.org/AAAI2026/causal_inference/causal_structure_learning_for_dynamical_systems_with_theoretical_score_analysis/)  
 
 ## TL;DR
 This paper proposes CaDyT, which combines Gaussian process-based continuous-time dynamics modeling (via Adams-Bashforth integrators for exact inference) with the Minimum Description Length (MDL) principle for structure search. The method simultaneously addresses irregular sampling and causal structure identification, substantially outperforming all baselines on double-mass spring, diamond graph, and Rössler oscillator benchmarks (AUPRC 0.79 vs. runner-up 0.39).

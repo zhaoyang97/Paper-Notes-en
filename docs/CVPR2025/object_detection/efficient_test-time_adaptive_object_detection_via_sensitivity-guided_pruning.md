@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d167d3d94b566ad6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/object_detection/efficient_test-time_adaptive_object_detection_via_sensitivity-guided_pruning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/object_detection/efficient_test-time_adaptive_object_detection_via_sensitivity-guided_pruning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Test-Time Adaptive Object Detection via Sensitivity-Guided Pruning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2506.02462](https://arxiv.org/abs/2506.02462)  
 **Code**: None  
 **Area**: Object Detection / Domain Adaptation  
-**Keywords**: Continual Test-Time Adaptation, Channel Pruning, Sensitivity Metric, Domain Shift, Efficient Inference
+**Keywords**: Continual Test-Time Adaptation, Channel Pruning, Sensitivity Metric, Domain Shift, Efficient Inference  
+**Web**: [https://en.papernotes.org/CVPR2025/object_detection/efficient_test-time_adaptive_object_detection_via_sensitivity-guided_pruning/](https://en.papernotes.org/CVPR2025/object_detection/efficient_test-time_adaptive_object_detection_via_sensitivity-guided_pruning/)  
 
 ## TL;DR
 

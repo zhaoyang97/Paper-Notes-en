@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f65db8a45887a88b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/avoid_catastrophic_forgetting_with_rank-1_fisher_from_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/avoid_catastrophic_forgetting_with_rank-1_fisher_from_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Avoid Catastrophic Forgetting with Rank-1 Fisher from Diffusion Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zCZcbRsc4g](https://openreview.net/forum?id=zCZcbRsc4g)  
 **Code**: https://github.com/Teachable-AI-Lab/iclr2026-rank1-fisher  
 **Area**: Diffusion Models / Continual Learning  
-**Keywords**: Catastrophic Forgetting, Elastic Weight Consolidation, Fisher Information Matrix, Diffusion Models, Class-Incremental Generation
+**Keywords**: Catastrophic Forgetting, Elastic Weight Consolidation, Fisher Information Matrix, Diffusion Models, Class-Incremental Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/avoid_catastrophic_forgetting_with_rank-1_fisher_from_diffusion_models/](https://en.papernotes.org/ICLR2026/image_generation/avoid_catastrophic_forgetting_with_rank-1_fisher_from_diffusion_models/)  
 
 ## TL;DR
 This paper discovers that per-sample gradients of diffusion models at low SNR timesteps are approximately collinear, causing the empirical Fisher Information Matrix (FIM) to be essentially rank-1. Consequently, a rank-1 EWC penalty is proposed—which is as computationally cheap as diagonal approximation yet captures the principal curvature direction—combined with generative distillation to nearly eliminate forgetting in class-incremental image generation.

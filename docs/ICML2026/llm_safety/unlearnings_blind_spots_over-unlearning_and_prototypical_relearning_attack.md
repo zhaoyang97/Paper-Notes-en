@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b9f91074a82c1835
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/unlearnings_blind_spots_over-unlearning_and_prototypical_relearning_attack/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/unlearnings_blind_spots_over-unlearning_and_prototypical_relearning_attack/) for clean math rendering, diagrams, and cross-venue search.
+
 # Two Blind Spots in Machine Unlearning: Over-Unlearning and Prototype Re-learning Attacks
 
 **Conference**: ICML 2026  
 **arXiv**: [2506.01318](https://arxiv.org/abs/2506.01318)  
 **Code**: To be confirmed  
 **Area**: Safety  
-**Keywords**: Machine Unlearning, Over-unlearning, Re-learning Attacks, Privacy, Classifiers
+**Keywords**: Machine Unlearning, Over-unlearning, Re-learning Attacks, Privacy, Classifiers  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/unlearnings_blind_spots_over-unlearning_and_prototypical_relearning_attack/](https://en.papernotes.org/ICML2026/llm_safety/unlearnings_blind_spots_over-unlearning_and_prototypical_relearning_attack/)  
 
 ## TL;DR
 This paper reveals two critical blind spots in machine unlearning—over-unlearning (collateral damage to samples near the decision boundary) and prototype re-learning attacks (recovery of forgotten knowledge using few samples)—and proposes the Spotter framework to simultaneously mitigate both issues through boundary mask distillation and intra-class dispersion loss.

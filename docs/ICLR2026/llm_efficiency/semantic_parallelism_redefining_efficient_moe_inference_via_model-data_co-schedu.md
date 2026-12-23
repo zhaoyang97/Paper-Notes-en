@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 833b611a2846dd81
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/semantic_parallelism_redefining_efficient_moe_inference_via_model-data_co-schedu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/semantic_parallelism_redefining_efficient_moe_inference_via_model-data_co-schedu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semantic Parallelism: Redefining Efficient MoE Inference via Model-Data Co-Scheduling
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 833b611a2846dd81
 **Code**: Implemented based on SGLang (approx. 5000 lines of Python + Triton kernels)  
 **Area**: LLM Efficiency  
 **Keywords**: Mixture-of-Experts, Expert Parallelism, all-to-all communication, model-data co-scheduling, Token-Expert affinity  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/semantic_parallelism_redefining_efficient_moe_inference_via_model-data_co-schedu/](https://en.papernotes.org/ICLR2026/llm_efficiency/semantic_parallelism_redefining_efficient_moe_inference_via_model-data_co-schedu/)  
 
 ## TL;DR
 The authors propose the Semantic Parallelism paradigm, which significantly reduces all-to-all communication overhead in MoE inference by predicting token-expert routing paths and co-scheduling model placement and data distribution. This achieves up to 2.78× throughput improvement in Attention-DP scenarios and up to 24.9% latency reduction in Attention-TP scenarios.

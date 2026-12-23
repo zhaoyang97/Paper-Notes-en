@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ac818c1f8c20e47f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_generation/adversarial_distribution_matching_for_diffusion_distillation_towards_efficient_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_generation/adversarial_distribution_matching_for_diffusion_distillation_towards_efficient_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adversarial Distribution Matching for Diffusion Distillation Towards Efficient Image and Video Synthesis
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.18569](https://arxiv.org/abs/2507.18569)  
 **Code**: N/A  
 **Area**: Video Generation
-**Keywords**: diffusion model distillation, adversarial distribution matching, few-step generation, score distillation, video synthesis acceleration
+**Keywords**: diffusion model distillation, adversarial distribution matching, few-step generation, score distillation, video synthesis acceleration  
+**Web**: [https://en.papernotes.org/ICCV2025/video_generation/adversarial_distribution_matching_for_diffusion_distillation_towards_efficient_i/](https://en.papernotes.org/ICCV2025/video_generation/adversarial_distribution_matching_for_diffusion_distillation_towards_efficient_i/)  
 
 ## TL;DR
 This paper proposes the Adversarial Distribution Matching (ADM) framework, which aligns the latent predictions of real and fake score estimators adversarially via a diffusion-based discriminator, replacing the predefined KL divergence in DMD. Combined with Adversarial Distillation Pretraining (ADP), the proposed DMDX pipeline achieves one-step generation on SDXL surpassing DMD2, and sets new multi-step distillation benchmarks on SD3 and CogVideoX.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 91185415470c9514
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/learning_coordinate-based_convolutional_kernels_for_continuous_se3_equivariant_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/learning_coordinate-based_convolutional_kernels_for_continuous_se3_equivariant_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # ECKConv: Learning Coordinate-based Convolutional Kernels for Continuous SE(3) Equivariant Point Cloud Analysis
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.17538](https://arxiv.org/abs/2603.17538)  
 **Code**: None  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Point Cloud Analysis, SE(3) Equivariance, Group Convolution, Double Coset Space, Coordinate Network, intertwiner framework
+**Keywords**: Point Cloud Analysis, SE(3) Equivariance, Group Convolution, Double Coset Space, Coordinate Network, intertwiner framework  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/learning_coordinate-based_convolutional_kernels_for_continuous_se3_equivariant_a/](https://en.papernotes.org/CVPR2026/3d_understanding/learning_coordinate-based_convolutional_kernels_for_continuous_se3_equivariant_a/)  
 
 ## TL;DR
 

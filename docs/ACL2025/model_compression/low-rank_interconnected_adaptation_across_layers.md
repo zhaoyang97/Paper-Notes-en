@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c179a3ccfd13042b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/low-rank_interconnected_adaptation_across_layers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/low-rank_interconnected_adaptation_across_layers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Low-Rank Interconnected Adaptation across Layers
 
 **Conference**: ACL 2025  
 **arXiv**: [2407.09946](https://arxiv.org/abs/2407.09946)  
 **Code**: [Yes](https://github.com/) (The GitHub link is annotated in the paper)  
 **Area**: Others  
-**Keywords**: LoRA, parameter-efficient fine-tuning, cross-layer adaptation, Mixture-of-Experts, high-rank update
+**Keywords**: LoRA, parameter-efficient fine-tuning, cross-layer adaptation, Mixture-of-Experts, high-rank update  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/low-rank_interconnected_adaptation_across_layers/](https://en.papernotes.org/ACL2025/model_compression/low-rank_interconnected_adaptation_across_layers/)  
 
 ## TL;DR
 

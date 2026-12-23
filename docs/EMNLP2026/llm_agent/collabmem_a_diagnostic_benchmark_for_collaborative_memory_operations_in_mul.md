@@ -15,13 +15,17 @@ tags:
 - Conflict Resolution
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_agent/collabmem_a_diagnostic_benchmark_for_collaborative_memory_operations_in_mul/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_agent/collabmem_a_diagnostic_benchmark_for_collaborative_memory_operations_in_mul/) for clean math rendering, diagrams, and cross-venue search.
+
 # COLLABMEM: A Diagnostic Benchmark for Collaborative Memory Operations in Multi-Agent LLM Systems
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1194/)  
 **Code**: [https://github.com/NLPerWS/COLLABMEM](https://github.com/NLPerWS/COLLABMEM)  
 **Area**: LLM Agent  
-**Keywords**: Collaborative Memory, Multi-Agent Systems, Transactive Memory, Access Control, Conflict Resolution
+**Keywords**: Collaborative Memory, Multi-Agent Systems, Transactive Memory, Access Control, Conflict Resolution  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_agent/collabmem_a_diagnostic_benchmark_for_collaborative_memory_operations_in_mul/](https://en.papernotes.org/EMNLP2026/llm_agent/collabmem_a_diagnostic_benchmark_for_collaborative_memory_operations_in_mul/)  
 
 ## TL;DR
 Addressing the conflation of memory failures with planning and tool-use errors in multi-agent LLM systems, COLLABMEM establishes an auditable, memory-only diagnostic benchmark across six transactive memory competencies and proposes TMS-GRAPH++, a scope-aware graph memory architecture enforcing role-filtered views and temporal current-value resolution.

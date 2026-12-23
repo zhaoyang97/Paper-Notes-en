@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 38f95642b1c4904e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/event_graph_bias_mitigation_summarization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/event_graph_bias_mitigation_summarization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-document Summarization through Multi-document Event Relation Graph Reasoning in LLMs
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.12978](https://arxiv.org/abs/2506.12978)  
 **Code**: [https://github.com/yuanyuanlei-nlp/multi_doc_summarization_acl_2025](https://github.com/yuanyuanlei-nlp/multi_doc_summarization_acl_2025)  
 **Area**: Reasoning  
-**Keywords**: media bias mitigation, neutralized summarization, event relation graph, multi-document summarization, graph prompt tuning
+**Keywords**: media bias mitigation, neutralized summarization, event relation graph, multi-document summarization, graph prompt tuning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/event_graph_bias_mitigation_summarization/](https://en.papernotes.org/ACL2025/llm_reasoning/event_graph_bias_mitigation_summarization/)  
 
 ## TL;DR
 

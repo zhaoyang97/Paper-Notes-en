@@ -14,6 +14,9 @@ content_hash: 977a449877a2784a
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_safety/can_agents_forget_when_asked_a_benchmark_for_memory_unlearning_in_llm_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_safety/can_agents_forget_when_asked_a_benchmark_for_memory_unlearning_in_llm_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can Agents Forget When Asked? A Benchmark For Memory Unlearning in LLM Agents
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=ByTiyPcxn0](https://openreview.net/forum?id=ByTiyPcxn0)  
 **Code**: [https://github.com/Nboxff/bemula-benchmark](https://github.com/Nboxff/bemula-benchmark)  
 **Area**: LLM Safety  
-**Keywords**: Memory Unlearning, LLM Agent, Benchmark, Privacy Protection, Extraction Attacks
+**Keywords**: Memory Unlearning, LLM Agent, Benchmark, Privacy Protection, Extraction Attacks  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_safety/can_agents_forget_when_asked_a_benchmark_for_memory_unlearning_in_llm_agents/](https://en.papernotes.org/ICLR2027/llm_safety/can_agents_forget_when_asked_a_benchmark_for_memory_unlearning_in_llm_agents/)  
 
 ## TL;DR
 This paper introduces Bemula, the first benchmark dedicated to explicit memory unlearning in LLM agents (50 paired multi-session dialogues, 135 forget requests across six types, and 1,742 test questions), revealing that no evaluated memory system exceeds a 1.5% end-to-end request pass rate across three backbone LLMs.

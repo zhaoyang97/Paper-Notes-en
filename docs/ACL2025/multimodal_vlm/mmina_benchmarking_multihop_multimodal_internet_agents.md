@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 604c94af25194036
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/mmina_benchmarking_multihop_multimodal_internet_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/mmina_benchmarking_multihop_multimodal_internet_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # MMINA: Benchmarking Multihop Multimodal Internet Agents
 
 **Conference**: ACL 2025  
@@ -23,6 +26,7 @@ content_hash: 604c94af25194036
 **Code**: [github.com/shulin16/MMInA](https://github.com/shulin16/MMInA)  
 **Area**: Multimodal VLM  
 **Keywords**: Web Agent, Multihop Reasoning, Multimodal Benchmark, Web Browsing, Memory Augmentation  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/mmina_benchmarking_multihop_multimodal_internet_agents/](https://en.papernotes.org/ACL2025/multimodal_vlm/mmina_benchmarking_multihop_multimodal_internet_agents/)  
 
 ## TL;DR
 

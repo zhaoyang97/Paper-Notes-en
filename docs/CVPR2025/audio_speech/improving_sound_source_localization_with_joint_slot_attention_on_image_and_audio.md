@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: acf8bda7fea76e76
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/audio_speech/improving_sound_source_localization_with_joint_slot_attention_on_image_and_audio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/audio_speech/improving_sound_source_localization_with_joint_slot_attention_on_image_and_audio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Sound Source Localization with Joint Slot Attention on Image and Audio
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.15118](https://arxiv.org/abs/2504.15118)  
 **Code**: Yes  
 **Area**: Audio & Speech / Sound Source Localization  
-**Keywords**: Sound Source Localization, Slot Attention, Cross-modal Contrastive Learning, Attention Matching, Audio-visual Alignment
+**Keywords**: Sound Source Localization, Slot Attention, Cross-modal Contrastive Learning, Attention Matching, Audio-visual Alignment  
+**Web**: [https://en.papernotes.org/CVPR2025/audio_speech/improving_sound_source_localization_with_joint_slot_attention_on_image_and_audio/](https://en.papernotes.org/CVPR2025/audio_speech/improving_sound_source_localization_with_joint_slot_attention_on_image_and_audio/)  
 
 ## TL;DR
 

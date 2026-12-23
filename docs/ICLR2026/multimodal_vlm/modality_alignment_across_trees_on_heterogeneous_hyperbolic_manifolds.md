@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 929dc5f24755679c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/modality_alignment_across_trees_on_heterogeneous_hyperbolic_manifolds/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/modality_alignment_across_trees_on_heterogeneous_hyperbolic_manifolds/) for clean math rendering, diagrams, and cross-venue search.
+
 # Modality Alignment across Trees on Heterogeneous Hyperbolic Manifolds
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 929dc5f24755679c
 **Code**: [https://mcislab-manifold-learning.github.io/HypModalAlign/](https://mcislab-manifold-learning.github.io/HypModalAlign/)  
 **Area**: Multimodal / Vision-Language Alignment  
 **Keywords**: Modality Alignment, Hierarchical Feature Trees, Hyperbolic Manifolds, Heterogeneous Curvatures, Intermediate Manifold, Taxonomic Open-set Recognition  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/modality_alignment_across_trees_on_heterogeneous_hyperbolic_manifolds/](https://en.papernotes.org/ICLR2026/multimodal_vlm/modality_alignment_across_trees_on_heterogeneous_hyperbolic_manifolds/)  
 
 ## TL;DR
 Addressing the asymmetric alignment problem where "text possesses hierarchical features while images have only one," this paper constructs **hierarchical feature trees** for both modalities. These trees are embedded into **hyperbolic manifolds with different curvatures**, and alignment is achieved via an **intermediate manifold** derived from KL divergence. This approach significantly outperforms strong baselines in taxonomic open-set recognition.

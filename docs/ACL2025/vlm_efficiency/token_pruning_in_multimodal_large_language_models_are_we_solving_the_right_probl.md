@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f01305b0b8e349e9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/vlm_efficiency/token_pruning_in_multimodal_large_language_models_are_we_solving_the_right_probl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/vlm_efficiency/token_pruning_in_multimodal_large_language_models_are_we_solving_the_right_probl/) for clean math rendering, diagrams, and cross-venue search.
+
 # Token Pruning in Multimodal Large Language Models: Are We Solving the Right Problem?
 
 **Conference**: ACL 2025  
@@ -23,6 +26,7 @@ content_hash: f01305b0b8e349e9
 **Code**: Not released  
 **Area**: Multimodal VLM  
 **Keywords**: token pruning, Multimodal Large Language Models, visual token compression, attention bias, inference acceleration  
+**Web**: [https://en.papernotes.org/ACL2025/vlm_efficiency/token_pruning_in_multimodal_large_language_models_are_we_solving_the_right_probl/](https://en.papernotes.org/ACL2025/vlm_efficiency/token_pruning_in_multimodal_large_language_models_are_we_solving_the_right_probl/)  
 
 ## TL;DR
 

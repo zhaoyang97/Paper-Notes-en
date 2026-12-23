@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: ac7b19b69f353244
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/no_calibration_no_depth_no_problem_cross-sensor_view_synthesis_with_3d_consisten/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/no_calibration_no_depth_no_problem_cross-sensor_view_synthesis_with_3d_consisten/) for clean math rendering, diagrams, and cross-venue search.
+
 # No Calibration, No Depth, No Problem: Cross-Sensor View Synthesis with 3D Consistency
 
 ## Basic Information
@@ -19,6 +22,7 @@ content_hash: ac7b19b69f353244
 - **Code**: To be confirmed (Project page exists)
 - **Area**: 3D Vision / Cross-Sensor View Synthesis
 - **Keywords**: Cross-Sensor View Synthesis, RGB-X Alignment, 3D Gaussian Splatting, Image Matching, Confidence-Aware Densification
+- **Web**: [https://en.papernotes.org/CVPR2026/image_generation/no_calibration_no_depth_no_problem_cross-sensor_view_synthesis_with_3d_consisten/](https://en.papernotes.org/CVPR2026/image_generation/no_calibration_no_depth_no_problem_cross-sensor_view_synthesis_with_3d_consisten/)
 
 ## TL;DR
 

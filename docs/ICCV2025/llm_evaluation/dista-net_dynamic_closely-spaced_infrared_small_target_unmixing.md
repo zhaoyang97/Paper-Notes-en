@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8987d9eb5e1360cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_evaluation/dista-net_dynamic_closely-spaced_infrared_small_target_unmixing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_evaluation/dista-net_dynamic_closely-spaced_infrared_small_target_unmixing/) for clean math rendering, diagrams, and cross-venue search.
+
 # DISTA-Net: Dynamic Closely-Spaced Infrared Small Target Unmixing
 
 **Conference**: ICCV 2025
 **arXiv**: [2505.19148](https://arxiv.org/abs/2505.19148)  
 **Code**: [https://github.com/GrokCV/GrokCSO](https://github.com/GrokCV/GrokCSO)  
 **Area**: LLM Evaluation
-**Keywords**: Infrared small target, closely-spaced target unmixing, deep unfolding network, sparse reconstruction, sub-pixel localization
+**Keywords**: Infrared small target, closely-spaced target unmixing, deep unfolding network, sparse reconstruction, sub-pixel localization  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_evaluation/dista-net_dynamic_closely-spaced_infrared_small_target_unmixing/](https://en.papernotes.org/ICCV2025/llm_evaluation/dista-net_dynamic_closely-spaced_infrared_small_target_unmixing/)  
 
 ## TL;DR
 DISTA-Net proposes a dynamic deep unfolding network that replaces the static nonlinear transform and threshold parameters in ISTA-based sparse reconstruction with input-adaptive counterparts, constituting the first deep learning method for closely-spaced infrared small target (CSIST) unmixing. The work also establishes the first open-source ecosystem encompassing a dataset, evaluation metrics, and a toolkit.

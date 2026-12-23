@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cc7edf303a59a4d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/depth_stereo/hyden_a_hybrid_dual-path_encoder_for_monocular_geometry_of_high-resolution_image/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/depth_stereo/hyden_a_hybrid_dual-path_encoder_for_monocular_geometry_of_high-resolution_image/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hyden: A Hybrid Dual-Path Encoder for Monocular Geometry of High-resolution Images
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=2eL6yXLCh8](https://openreview.net/forum?id=2eL6yXLCh8)  
 **Code**: None  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Monocular Geometry Estimation, High-resolution Depth, Point Map, Surface Normal, Self-distillation
+**Keywords**: Monocular Geometry Estimation, High-resolution Depth, Point Map, Surface Normal, Self-distillation  
+**Web**: [https://en.papernotes.org/ICLR2026/depth_stereo/hyden_a_hybrid_dual-path_encoder_for_monocular_geometry_of_high-resolution_image/](https://en.papernotes.org/ICLR2026/depth_stereo/hyden_a_hybrid_dual-path_encoder_for_monocular_geometry_of_high-resolution_image/)  
 
 ## TL;DR
 Hyden utilizes a low-resolution ViT to capture global geometry and a full-resolution CNN to recover local details. Through self-distillation using both global and local crop pseudo-labels, it upgrades monocular geometry models like DepthAnything-v2 and MoGe2 into versions that are faster, sharper, and more accurate under high-resolution inputs.

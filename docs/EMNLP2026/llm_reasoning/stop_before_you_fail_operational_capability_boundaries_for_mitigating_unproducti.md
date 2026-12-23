@@ -16,13 +16,17 @@ tags:
 - Early Stopping
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/stop_before_you_fail_operational_capability_boundaries_for_mitigating_unproducti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/stop_before_you_fail_operational_capability_boundaries_for_mitigating_unproducti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stop Before You Fail: Operational Capability Boundaries for Mitigating Unproductive Reasoning in Large Reasoning Models
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1252/)  
 **Code**: [https://github.com/qj-zhang/capability_boundary](https://github.com/qj-zhang/capability_boundary)  
 **Area**: LLM Reasoning  
-**Keywords**: Large Reasoning Models, Operational Capability Boundary, Expression Density Trajectory, Hidden State Linear Separability, Early Termination & Guidance
+**Keywords**: Large Reasoning Models, Operational Capability Boundary, Expression Density Trajectory, Hidden State Linear Separability, Early Termination & Guidance  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/stop_before_you_fail_operational_capability_boundaries_for_mitigating_unproducti/](https://en.papernotes.org/EMNLP2026/llm_reasoning/stop_before_you_fail_operational_capability_boundaries_for_mitigating_unproducti/)  
 
 ## TL;DR
 Revealing that Large Reasoning Models expose early failure signals when facing unsolvable questions, this paper introduces black-box reasoning expression monitoring and white-box prefill hidden-state probing to curtail unproductive reasoning, cutting token expenditure by 62.7%–93.6% with negligible accuracy loss.

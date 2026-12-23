@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 22f270759e18d3b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_alignment/picaco_pluralistic_in-context_value_alignment_of_llms_via_total_correlation_opti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_alignment/picaco_pluralistic_in-context_value_alignment_of_llms_via_total_correlation_opti/) for clean math rendering, diagrams, and cross-venue search.
+
 # PICACO: Pluralistic In-Context Value Alignment of LLMs via Total Correlation Optimization
 
 **Conference**: ICML 2026  
 **arXiv**: [2507.16679](https://arxiv.org/abs/2507.16679)  
 **Code**: https://github.com/Salomeeeee/PICACO  
 **Area**: Alignment RLHF / Value Alignment / In-Context Alignment  
-**Keywords**: Pluralistic Value Alignment, In-Context Alignment (ICA), Total Correlation (TC), Meta-instruction Optimization, Black-box Optimization
+**Keywords**: Pluralistic Value Alignment, In-Context Alignment (ICA), Total Correlation (TC), Meta-instruction Optimization, Black-box Optimization  
+**Web**: [https://en.papernotes.org/ICML2026/llm_alignment/picaco_pluralistic_in-context_value_alignment_of_llms_via_total_correlation_opti/](https://en.papernotes.org/ICML2026/llm_alignment/picaco_pluralistic_in-context_value_alignment_of_llms_via_total_correlation_opti/)  
 
 ## TL;DR
 PICACO formalizes the challenge of "making an LLM adhere to multiple or even conflicting human values within a single prompt" as maximizing the "conditional Total Correlation (TC) between value sets and responses." Without updating model parameters, it automatically searches for a meta-instruction through an EM-like two-step iteration of "response enhancement + instruction refinement." PICACO outperforms strong baselines like OPRO and Modular Pluralism on five value evaluation sets containing up to 8 combined values across GPT-3.5, LLaMA-3.1-8B, and Gemini-1.5-Flash.

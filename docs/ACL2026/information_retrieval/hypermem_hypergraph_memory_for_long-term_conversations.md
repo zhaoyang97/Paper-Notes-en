@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3c37334b1415863b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/hypermem_hypergraph_memory_for_long-term_conversations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/hypermem_hypergraph_memory_for_long-term_conversations/) for clean math rendering, diagrams, and cross-venue search.
+
 # HyperMem: Hypergraph Memory for Long-Term Conversations
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.08256](https://arxiv.org/abs/2604.08256)  
 **Code**: Will be open-sourced (footnote states "source code is about to be released")  
 **Area**: Long-Term Conversation Memory / Agentic Memory / Retrieval-Augmented Generation (RAG)  
-**Keywords**: Hypergraph Memory, Three-Layer Architecture, High-Order Correlation, Coarse-to-Fine Retrieval, LoCoMo
+**Keywords**: Hypergraph Memory, Three-Layer Architecture, High-Order Correlation, Coarse-to-Fine Retrieval, LoCoMo  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/hypermem_hypergraph_memory_for_long-term_conversations/](https://en.papernotes.org/ACL2026/information_retrieval/hypermem_hypergraph_memory_for_long-term_conversations/)  
 
 ## TL;DR
 HyperMem replaces pairwise edges in traditional RAG with "hyperedges" (edges connecting $\ge 3$ nodes), organizing long-term conversation memory into a "Topic → Episode → Fact" structure. By combining coarse-to-fine retrieval with hypergraph embedding propagation, it solves retrieval fragmentation caused by multi-episode cross-temporal dependencies, achieving a 92.73% LLM-as-judge accuracy on the LoCoMo benchmark (compared to the Prev. SOTA of 86.49%).

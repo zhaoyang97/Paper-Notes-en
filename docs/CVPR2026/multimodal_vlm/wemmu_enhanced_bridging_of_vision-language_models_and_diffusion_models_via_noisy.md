@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1111d5c7c105cf6d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/wemmu_enhanced_bridging_of_vision-language_models_and_diffusion_models_via_noisy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/wemmu_enhanced_bridging_of_vision-language_models_and_diffusion_models_via_noisy/) for clean math rendering, diagrams, and cross-venue search.
+
 # WeMMU: Enhanced Bridging of Vision-Language Models and Diffusion Models via Noisy Query Tokens
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 1111d5c7c105cf6d
 **Code**: To be confirmed  
 **Area**: Multimodal VLM / Unified Understanding and Generation  
 **Keywords**: Noisy query tokens, VLM-diffusion bridging, continual learning, image editing, task generalization collapse  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/wemmu_enhanced_bridging_of_vision-language_models_and_diffusion_models_via_noisy/](https://en.papernotes.org/CVPR2026/multimodal_vlm/wemmu_enhanced_bridging_of_vision-language_models_and_diffusion_models_via_noisy/)  
 
 ## TL;DR
 WeMMU bridges a frozen VLM (Qwen2.5-VL) and a trainable diffusion model (Sana) using a set of "noisy query tokens" resampled from $\mathcal{N}(0,I)$ at each step, alongside an external VAE linear branch to recover fine-grained details. This design resolves the "task generalization collapse" observed when fixed learnable queries migrate to new tasks, enabling efficient and sustainable learning for unified multimodal generation and editing.

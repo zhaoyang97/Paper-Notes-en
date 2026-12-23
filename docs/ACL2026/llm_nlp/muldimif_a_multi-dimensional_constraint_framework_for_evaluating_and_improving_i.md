@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9ae0f42b595123c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/muldimif_a_multi-dimensional_constraint_framework_for_evaluating_and_improving_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/muldimif_a_multi-dimensional_constraint_framework_for_evaluating_and_improving_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # MulDimIF: A Multi-Dimensional Constraint Framework for Evaluating and Improving Instruction Following in Large Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2505.07591](https://arxiv.org/abs/2505.07591)  
 **Code**: [GitHub](https://github.com/Junjie-Ye/MulDimIF)  
 **Area**: LLM Evaluation and Improvement  
-**Keywords**: Instruction following, multi-dimensional constraints, evaluation benchmark, GRPO training, attention mechanism analysis
+**Keywords**: Instruction following, multi-dimensional constraints, evaluation benchmark, GRPO training, attention mechanism analysis  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/muldimif_a_multi-dimensional_constraint_framework_for_evaluating_and_improving_i/](https://en.papernotes.org/ACL2026/llm_nlp/muldimif_a_multi-dimensional_constraint_framework_for_evaluating_and_improving_i/)  
 
 ## TL;DR
 The authors propose MulDimIF, a multi-dimensional constraint framework that systematically evaluates the instruction-following capabilities of LLMs across three dimensions: constraint patterns (3 types), constraint categories (4 categories, 13 subcategories), and constraint difficulty (4 levels). Model performance is significantly improved via GRPO training, with findings indicating that improvements primarily stem from parameter updates in the attention modules.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a2d837f01914131e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/msearth_a_multimodal_benchmark_for_earth_science_phenomenon_discovery_with_mllms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/msearth_a_multimodal_benchmark_for_earth_science_phenomenon_discovery_with_mllms/) for clean math rendering, diagrams, and cross-venue search.
+
 # MSEarth: A Multimodal Benchmark for Earth Science Phenomenon Discovery with MLLMs
 
 **Conference**: ACL 2026  
 **arXiv**: [2505.20740](https://arxiv.org/abs/2505.20740)  
 **Code**: https://github.com/xiangyu-mm/MSEarth  
 **Area**: Multimodal VLM / Scientific Benchmark / Earth Science  
-**Keywords**: Earth Science Benchmark, MLLM Evaluation, Refined Caption, Graduate-level VQA, Multi-agent Voting
+**Keywords**: Earth Science Benchmark, MLLM Evaluation, Refined Caption, Graduate-level VQA, Multi-agent Voting  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/msearth_a_multimodal_benchmark_for_earth_science_phenomenon_discovery_with_mllms/](https://en.papernotes.org/ACL2026/multimodal_vlm/msearth_a_multimodal_benchmark_for_earth_science_phenomenon_discovery_with_mllms/)  
 
 ## TL;DR
 This work extracts 289K images from 64,560 CC-BY open-source Earth science papers and synthesizes "refined captions" using "raw captions + body context." Through 5-model multi-agent voting and three-stage PhD expert validation, it generates a 7,195-item graduate-level test set (including captioning / MCQ / open-ended). The study systematically reveals a 20+ point "perception >> reasoning" gap in SOTA MLLMs regarding multi-image Earth science reasoning and provides a 441K training set that enables open-source 7B models to rival GPT-4o after GRPO.

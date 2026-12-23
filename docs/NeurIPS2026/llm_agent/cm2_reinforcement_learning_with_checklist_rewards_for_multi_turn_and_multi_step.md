@@ -13,13 +13,17 @@ date: 2026-10-29
 content_hash: 9714c8f1e629bc93
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/cm2_reinforcement_learning_with_checklist_rewards_for_multi_turn_and_multi_step/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/cm2_reinforcement_learning_with_checklist_rewards_for_multi_turn_and_multi_step/) for clean math rendering, diagrams, and cross-venue search.
+
 # CM2: Reinforcement Learning with Checklist Rewards for Multi-Turn and Multi-Step Agentic Tool Use
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2602.12268](https://arxiv.org/abs/2602.12268)  
 **Code**: [https://github.com/namezhenzhang/CM2-RLCR-Tool-Agent](https://github.com/namezhenzhang/CM2-RLCR-Tool-Agent)  
 **Area**: LLM Agent  
-**Keywords**: reinforcement learning, tool use, checklist rewards, multi-turn dialogue, simulated environment
+**Keywords**: reinforcement learning, tool use, checklist rewards, multi-turn dialogue, simulated environment  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/cm2_reinforcement_learning_with_checklist_rewards_for_multi_turn_and_multi_step/](https://en.papernotes.org/NeurIPS2026/llm_agent/cm2_reinforcement_learning_with_checklist_rewards_for_multi_turn_and_multi_step/)  
 
 ## TL;DR
 To overcome the lack of verifiable rewards and the high engineering cost of executable sandboxes in multi-turn, multi-step agentic tool use, CM2 introduces an RL framework combining fine-grained binary checklist rewards with a "sparse in assignment, dense in criteria" optimization strategy in a 5,000-tool simulated environment, significantly outperforming supervised fine-tuning baselines.

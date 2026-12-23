@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c117b7e98e64c49b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/concept_regions_matter_benchmarking_clip_with_a_new_cluster-importance_approach/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/concept_regions_matter_benchmarking_clip_with_a_new_cluster-importance_approach/) for clean math rendering, diagrams, and cross-venue search.
+
 # Concept Regions Matter: Benchmarking CLIP with a New Cluster-Importance Approach
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Agarwal_Concept_Regions_Matter_Benchmarking_CLIP_with_a_New_Cluster-Importance_Approach_CVPR_2026_paper.html)  
 **Code**: None (Not provided in the paper)  
 **Area**: Multimodal VLM / Interpretability  
-**Keywords**: CLIP Interpretability, Spurious Correlation, Background Dependency, Concept Clustering, Robustness Benchmark
+**Keywords**: CLIP Interpretability, Spurious Correlation, Background Dependency, Concept Clustering, Robustness Benchmark  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/concept_regions_matter_benchmarking_clip_with_a_new_cluster-importance_approach/](https://en.papernotes.org/CVPR2026/multimodal_vlm/concept_regions_matter_benchmarking_clip_with_a_new_cluster-importance_approach/)  
 
 ## TL;DR
 The paper proposes a training-free CLIP explanation method called CCI (clustering image patches into semantic clusters, masking attention by cluster, and quantifying contributions via similarity drops). This method reveals that "most CLIP errors are fine-grained confusion rather than background dependency." Additionally, the authors build the COVAR benchmark to systematically evaluate the spurious correlation tendencies of 18 CLIP variants across controlled transformations.

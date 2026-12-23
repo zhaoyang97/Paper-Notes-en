@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8bf738a05d670bb4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/nudging_the_boundaries_of_llm_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/nudging_the_boundaries_of_llm_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Nudging the Boundaries of LLM Reasoning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.25666](https://arxiv.org/abs/2509.25666)  
 **Code**: [GitHub](https://github.com/SalesforceAIResearch/NuRL)  
 **Area**: LLM Reasoning  
-**Keywords**: RL Reasoning, GRPO improvement, Self-generated hint, Breaking capability upper bounds, Zone of Proximal Development
+**Keywords**: RL Reasoning, GRPO improvement, Self-generated hint, Breaking capability upper bounds, Zone of Proximal Development  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/nudging_the_boundaries_of_llm_reasoning/](https://en.papernotes.org/ICLR2026/llm_reasoning/nudging_the_boundaries_of_llm_reasoning/)  
 
 ## TL;DR
 This paper identifies a fundamental limitation where GRPO fails to learn from hard problems that the model cannot solve at all (pass rate = 0%). It proposes NuRL, which injects self-generated abstract hints (without leaking answers) into hard problems during training to make them learnable, consistently outperforming GRPO across three models and six benchmarks and effectively raising the $pass@k$ capability ceiling.

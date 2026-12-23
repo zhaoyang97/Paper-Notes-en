@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 6d743ed72dd581c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/block-wise_adaptive_caching_for_accelerating_diffusion_policy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/block-wise_adaptive_caching_for_accelerating_diffusion_policy/) for clean math rendering, diagrams, and cross-venue search.
+
 # Block-wise Adaptive Caching for Accelerating Diffusion Policy
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 6d743ed72dd581c6
 **Code**: [https://block-wise-adaptive-caching.github.io](https://block-wise-adaptive-caching.github.io)  
 **Area**: Robotics / Embodied AI · Inference Acceleration  
 **Keywords**: Diffusion Policy, Feature Caching, Training-free Acceleration, VLA, Dynamic Programming, Error Propagation  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/block-wise_adaptive_caching_for_accelerating_diffusion_policy/](https://en.papernotes.org/ICLR2026/robotics/block-wise_adaptive_caching_for_accelerating_diffusion_policy/)  
 
 ## TL;DR
 BAC adapts the "feature caching" concept from image diffusion to Diffusion Policy. It utilizes dynamic programming to schedule cache update intervals for each Transformer sub-block individually and introduces the Bubbling Union Algorithm to intercept inter-block error propagation in FFN blocks. This training-free, plug-and-play method accelerates diffusion policy inference by 3× with almost no loss in success rate.

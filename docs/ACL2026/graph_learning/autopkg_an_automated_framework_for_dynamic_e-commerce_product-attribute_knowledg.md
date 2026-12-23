@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 42a916e70d1699ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/graph_learning/autopkg_an_automated_framework_for_dynamic_e-commerce_product-attribute_knowledg/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/graph_learning/autopkg_an_automated_framework_for_dynamic_e-commerce_product-attribute_knowledg/) for clean math rendering, diagrams, and cross-venue search.
+
 # AutoPKG: An Automated Framework for Dynamic E-commerce Product-Attribute Knowledge Graph Construction
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.16950](https://arxiv.org/abs/2604.16950)  
 **Code**: [GitHub](https://github.com/Product-Understanding-Lazada-Alibaba/AutoPKG)  
 **Area**: Knowledge Graph  
-**Keywords**: Knowledge Graph Construction, E-commerce Attribute Extraction, Multi-agent LLM, Dynamic Ontology, Multimodal
+**Keywords**: Knowledge Graph Construction, E-commerce Attribute Extraction, Multi-agent LLM, Dynamic Ontology, Multimodal  
+**Web**: [https://en.papernotes.org/ACL2026/graph_learning/autopkg_an_automated_framework_for_dynamic_e-commerce_product-attribute_knowledg/](https://en.papernotes.org/ACL2026/graph_learning/autopkg_an_automated_framework_for_dynamic_e-commerce_product-attribute_knowledg/)  
 
 ## TL;DR
 AutoPKG is proposed as a multi-agent LLM framework for automatically constructing a Product-Attribute Knowledge Graph (PKG) from multimodal e-commerce content. Using a Type Induction Agent, Attribute Key Discovery Agent, Attribute Value Extraction Agent, and a centralized KGD decision agent, it enables continuous evolution and normalization of a dynamic ontology. It achieves 0.953 WKE (Type) and 0.724 WKE (Key) on the Lazada dataset, with a 7.89% recommendation GMV gain in online A/B testing.

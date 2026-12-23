@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 43689f02ea3d7b7f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/we-math_20_a_versatile_mathbook_system_for_incentivizing_visual_mathematical_rea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/we-math_20_a_versatile_mathbook_system_for_incentivizing_visual_mathematical_rea/) for clean math rendering, diagrams, and cross-venue search.
+
 # We-Math 2.0: A Versatile MathBook System for Incentivizing Visual Mathematical Reasoning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=I7fTPLT8A9](https://openreview.net/forum?id=I7fTPLT8A9)  
 **Code**: https://we-math2.github.io/ (Project Homepage)  
 **Area**: Multimodal VLM / LLM Reasoning  
-**Keywords**: Visual Mathematical Reasoning, Knowledge System, Difficulty Modeling, Curriculum Reinforcement Learning, GRPO
+**Keywords**: Visual Mathematical Reasoning, Knowledge System, Difficulty Modeling, Curriculum Reinforcement Learning, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/we-math_20_a_versatile_mathbook_system_for_incentivizing_visual_mathematical_rea/](https://en.papernotes.org/ICLR2026/vlm_reasoning/we-math_20_a_versatile_mathbook_system_for_incentivizing_visual_mathematical_rea/)  
 
 ## TL;DR
 We-Math 2.0 integrates a five-level "Mathematical Knowledge System" (491 knowledge points, 1,819 principles) with a model-centric three-dimensional difficulty data space (MathBook-Standard/Pro) and a two-stage reinforcement learning framework (cold-start SFT + progressive alignment RL). Using only ~9.8K training samples, it improves Qwen2.5-VL-7B by an average of 6.1 points across four major visual math benchmarks.

@@ -11,11 +11,16 @@ tags:
 date: 2026-05-08
 content_hash: a340a22ceab8696d
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/an_image-like_diffusion_method_for_human-object_interaction_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/an_image-like_diffusion_method_for_human-object_interaction_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # HOI-IDiff: An Image-like Diffusion Method for Human-Object Interaction Detection
 
 **Conference**: CVPR 2025  
 **Institution**: Lancaster University  
 **Keywords**: Human-Object Interaction Detection, Diffusion Models, Multinomial Diffusion, HOI Image  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/an_image-like_diffusion_method_for_human-object_interaction_detection/](https://en.papernotes.org/CVPR2025/image_generation/an_image-like_diffusion_method_for_human-object_interaction_detection/)  
 
 ## Background & Motivation
 

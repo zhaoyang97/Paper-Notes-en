@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 549c675a3be506ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/mindmix_a_multimodal_foundation_model_for_auditory_perception_decoding_via_deep_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/mindmix_a_multimodal_foundation_model_for_auditory_perception_decoding_via_deep_/) for clean math rendering, diagrams, and cross-venue search.
+
 # MindMix: A Multimodal Foundation Model for Auditory Perception Decoding via Deep Neural-Acoustic Alignment
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=1ifQzlETeG](https://openreview.net/forum?id=1ifQzlETeG)  
 **Code**: https://github.com/CookieMikeLiu/MindMix  
 **Area**: Medical Imaging / Brain-Computer Interface / Multimodal Alignment  
-**Keywords**: EEG Decoding, Auditory Perception, Neural-Acoustic Alignment, Foundation Model, Contrastive Learning
+**Keywords**: EEG Decoding, Auditory Perception, Neural-Acoustic Alignment, Foundation Model, Contrastive Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/mindmix_a_multimodal_foundation_model_for_auditory_perception_decoding_via_deep_/](https://en.papernotes.org/ICLR2026/medical_imaging/mindmix_a_multimodal_foundation_model_for_auditory_perception_decoding_via_deep_/)  
 
 ## TL;DR
 MindMix utilizes a two-stage strategy: first, a high-capacity EEG encoder is pre-trained on 3500+ hours of unlabeled EEG; second, a multimodal foundation model for auditory perception decoding is constructed by performing contrastive learning on 100+ hours of EEG-audio paired data via the CALRA cross-modal alignment module. It significantly outperforms existing single-modal EEG foundation models and task-specific SOTAs across three categories of tasks: auditory attention decoding, emotion recognition, and music retrieval (achievable 99.82% accuracy on KUL).

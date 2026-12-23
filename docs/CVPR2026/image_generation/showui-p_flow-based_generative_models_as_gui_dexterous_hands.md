@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fd7a9860f3c6d504
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/showui-p_flow-based_generative_models_as_gui_dexterous_hands/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/showui-p_flow-based_generative_models_as_gui_dexterous_hands/) for clean math rendering, diagrams, and cross-venue search.
+
 # ShowUI-π: Flow-based Generative Models as GUI Dexterous Hands
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hu_ShowUI-p_Flow-based_Generative_Models_as_GUI_Dexterous_Hands_CVPR_2026_paper.html)  
 **Code**: https://showlab.github.io/showui-pi (Project Page)  
 **Area**: GUI Agent / VLA / Flow Matching  
-**Keywords**: GUI Automation, Flow Matching, Continuous Trajectory, Drag-and-drop, Digital Dexterous Hand
+**Keywords**: GUI Automation, Flow Matching, Continuous Trajectory, Drag-and-drop, Digital Dexterous Hand  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/showui-p_flow-based_generative_models_as_gui_dexterous_hands/](https://en.papernotes.org/CVPR2026/image_generation/showui-p_flow-based_generative_models_as_gui_dexterous_hands/)  
 
 ## TL;DR
 ShowUI-π transfers "Flow-matching VLA," typically used for dexterous manipulation in robotics, to the GUI domain. By employing a 450M lightweight action expert, it unifies clicking and dragging into continuous coordinate trajectories. This enables agents to perform high-degree-of-freedom dragging tasks requiring real-time adjustment, such as rotation, drawing, and solving slider captchas. The authors also release the ScreenDrag dataset and online/offline evaluation benchmarks.

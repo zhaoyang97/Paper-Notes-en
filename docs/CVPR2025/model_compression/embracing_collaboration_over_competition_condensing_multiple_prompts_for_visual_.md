@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c675b27ed4c9c5db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/embracing_collaboration_over_competition_condensing_multiple_prompts_for_visual_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/embracing_collaboration_over_competition_condensing_multiple_prompts_for_visual_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Embracing Collaboration Over Competition: Condensing Multiple Prompts for Visual In-Context Learning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.21263](https://arxiv.org/abs/2504.21263)  
 **Code**: [https://github.com/gimpong/CVPR25-Condenser](https://github.com/gimpong/CVPR25-Condenser)  
 **Area**: Model Compression  
-**Keywords**: Visual ICL, Prompt Condensation, Cross-Attention Fusion, MAE-VQGAN, Multi-Prompt Collaboration
+**Keywords**: Visual ICL, Prompt Condensation, Cross-Attention Fusion, MAE-VQGAN, Multi-Prompt Collaboration  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/embracing_collaboration_over_competition_condensing_multiple_prompts_for_visual_/](https://en.papernotes.org/CVPR2025/model_compression/embracing_collaboration_over_competition_condensing_multiple_prompts_for_visual_/)  
 
 ## TL;DR
 Proposes Condenser to condense multiple Visual ICL prompt candidates into a single prompt via Patch-wise Cross-Attention, enabling multi-prompt collaboration instead of competitive selection. It achieves $46.63$ mIoU with $16$ input prompts (vs. $44.14$ for a single prompt) on segmentation, detection, and colorization, while being $15\times$ faster in inference than evaluating prompts one-by-one.

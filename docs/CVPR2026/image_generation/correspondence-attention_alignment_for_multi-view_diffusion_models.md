@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7b6369cad7f367d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/correspondence-attention_alignment_for_multi-view_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/correspondence-attention_alignment_for_multi-view_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Correspondence-Attention Alignment for Multi-View Diffusion Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kwon_Correspondence-Attention_Alignment_for_Multi-View_Diffusion_Models_CVPR_2026_paper.html)  
 **Code**: https://cvlab-kaist.github.io/CAMEO/ (Project Page)  
 **Area**: Diffusion Models / Novel View Synthesis  
-**Keywords**: Multi-view Diffusion, Novel View Synthesis, 3D Self-attention, Geometric Correspondence, Attention Supervision
+**Keywords**: Multi-view Diffusion, Novel View Synthesis, 3D Self-attention, Geometric Correspondence, Attention Supervision  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/correspondence-attention_alignment_for_multi-view_diffusion_models/](https://en.papernotes.org/CVPR2026/image_generation/correspondence-attention_alignment_for_multi-view_diffusion_models/)  
 
 ## TL;DR
 The authors reveal that 3D self-attention in multi-view diffusion models spontaneously learns "cross-view geometric correspondence" in deep layers, but this signal degrades under large viewpoint changes. Based on this, they propose CAMEO—a method that directly supervises a **single deep attention layer** with geometric correspondence maps. This approach doubles convergence speed, improves novel view synthesis quality, and is universal across different multi-view diffusion models.

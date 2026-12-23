@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e492cf28bf71c0bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/structured_in-context_environment_scaling_for_large_language_model_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/structured_in-context_environment_scaling_for_large_language_model_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Structured In-context Environment Scaling for Large Language Model Reasoning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CicK2lJMUy](https://openreview.net/forum?id=CicK2lJMUy)  
 **Code**: https://github.com/PursuitYP/SIE_ICLR  
 **Area**: Reinforcement Learning / LLM Reasoning  
-**Keywords**: RL Fine-tuning Environment, Structured Data, Knowledge Graph, Compositional Reasoning, Generalization
+**Keywords**: RL Fine-tuning Environment, Structured Data, Knowledge Graph, Compositional Reasoning, Generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/structured_in-context_environment_scaling_for_large_language_model_reasoning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/structured_in-context_environment_scaling_for_large_language_model_reasoning/)  
 
 ## TL;DR
 This paper proposes the **Structured In-context Environment (SIE)** framework, which automatically constructs scalable, generalizable, and verifiable LLM reasoning environments from large-scale Knowledge Graphs (KGs). By treating supporting subgraphs as soft constraints within prompts and employing GRPO for RL fine-tuning, the method significantly enhances performance on structured reasoning tasks and transfers compositional reasoning capabilities to out-of-distribution tasks such as mathematics and logic.

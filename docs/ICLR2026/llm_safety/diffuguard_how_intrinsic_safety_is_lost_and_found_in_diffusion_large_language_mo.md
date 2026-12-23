@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 055f09205984693b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/diffuguard_how_intrinsic_safety_is_lost_and_found_in_diffusion_large_language_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/diffuguard_how_intrinsic_safety_is_lost_and_found_in_diffusion_large_language_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiffuGuard: How Intrinsic Safety is Lost and Found in Diffusion Large Language Models
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=zBPzxhso8M](https://openreview.net/forum?id=zBPzxhso8M)  
 **Code**: https://github.com/niez233/DiffuGuard  
 **Area**: Diffusion LLM Safety / Jailbreak Defense  
-**Keywords**: Diffusion Language Models, Jailbreak Attacks, Inference-time Defense, Remasking Strategy, Denoising-path Dependence
+**Keywords**: Diffusion Language Models, Jailbreak Attacks, Inference-time Defense, Remasking Strategy, Denoising-path Dependence  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/diffuguard_how_intrinsic_safety_is_lost_and_found_in_diffusion_large_language_mo/](https://en.papernotes.org/ICLR2026/llm_safety/diffuguard_how_intrinsic_safety_is_lost_and_found_in_diffusion_large_language_mo/)  
 
 ## TL;DR
 Starting from the iterative inference structure of Diffusion Large Language Models (dLLMs), this paper reveals that jailbreak vulnerabilities stem from two mechanisms: "intra-step greedy remask bias" and "inter-step denoising path dependence." Based on these insights, the authors propose DiffuGuard: a training-free, plug-and-play framework (Stochastic Annealing Remasking + Block-level Audit and Repair). It reduces the average attack success rate of six jailbreak attacks from 47.9% to 14.7% with minimal loss in general capabilities or inference speed.

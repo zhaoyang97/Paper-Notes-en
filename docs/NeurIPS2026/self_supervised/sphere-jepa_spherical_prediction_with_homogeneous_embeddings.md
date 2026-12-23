@@ -12,13 +12,17 @@ tags:
   - "Cramér-Wold theorem"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/self_supervised/sphere-jepa_spherical_prediction_with_homogeneous_embeddings/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/self_supervised/sphere-jepa_spherical_prediction_with_homogeneous_embeddings/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPHERE-JEPA: Spherical Prediction with Homogeneous Embeddings
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.26900](https://arxiv.org/abs/2605.26900)  
 **OpenReview**: [https://openreview.net/forum?id=yZ1VgiAJie](https://openreview.net/forum?id=yZ1VgiAJie)  
 **Area**: Others  
-**Keywords**: self-supervised learning, hyperspherical uniformity, Joint Embedding Predictive Architecture, minimax optimality, Cramér-Wold theorem
+**Keywords**: self-supervised learning, hyperspherical uniformity, Joint Embedding Predictive Architecture, minimax optimality, Cramér-Wold theorem  
+**Web**: [https://en.papernotes.org/NeurIPS2026/self_supervised/sphere-jepa_spherical_prediction_with_homogeneous_embeddings/](https://en.papernotes.org/NeurIPS2026/self_supervised/sphere-jepa_spherical_prediction_with_homogeneous_embeddings/)  
 
 ## TL;DR
 Addressing the issue where Euclidean isotropic Gaussian priors in self-supervised learning introduce local density-skewed biases into nearest-neighbor estimation, this paper proves from a minimax prediction risk perspective that a uniform distribution on the hypersphere is the uniquely optimal representation geometry across linear regression, k-nearest neighbors, and exponential-kernel ridge regression, and introduces SPHERE-JEPA with Sketched Uniform Spherical Regularization (SUSReg) to achieve substantial gains on ImageNet-1K linear probing and nonparametric retrieval.

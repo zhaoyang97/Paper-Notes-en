@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f7a6112615ae05ce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/persuasive_privacy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/persuasive_privacy/) for clean math rendering, diagrams, and cross-venue search.
+
 # Persuasive Privacy
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.22945](https://arxiv.org/abs/2601.22945)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Differential Privacy, Bayesian Persuasion, Scoring Rules, Stackelberg Game, Deterministic Mechanisms
+**Keywords**: Differential Privacy, Bayesian Persuasion, Scoring Rules, Stackelberg Game, Deterministic Mechanisms  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/persuasive_privacy/](https://en.papernotes.org/ICML2026/llm_safety/persuasive_privacy/)  
 
 ## TL;DR
 This paper reformulates "privacy" as the relative scoring rule loss of a Receiver under the worst-case data-prior using a Sender–Receiver two-party Stackelberg game and Bayesian Persuasion. It provides a unified definition $(\mathcal{S},\mathcal{Q}_x,\kappa,\delta)$-PP, which subsumes pure DP and probabilistic DP as special cases, while providing non-trivial formal privacy guarantees for **deterministic algorithms** (e.g., noiseless empirical mean) for the first time.

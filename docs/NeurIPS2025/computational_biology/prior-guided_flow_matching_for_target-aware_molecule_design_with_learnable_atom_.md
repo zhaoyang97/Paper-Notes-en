@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3ddfd225b9004089
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/prior-guided_flow_matching_for_target-aware_molecule_design_with_learnable_atom_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/prior-guided_flow_matching_for_target-aware_molecule_design_with_learnable_atom_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prior-Guided Flow Matching for Target-Aware Molecule Design with Learnable Atom Number
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.01486](https://arxiv.org/abs/2509.01486)  
 **Code**: [GitHub](https://github.com/CMACH508/PAFlow)  
 **Area**: Medical Imaging / Drug Discovery
-**Keywords**: Structure-based drug design, flow matching, protein–ligand interaction guidance, atom number prediction, 3D molecule generation
+**Keywords**: Structure-based drug design, flow matching, protein–ligand interaction guidance, atom number prediction, 3D molecule generation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/prior-guided_flow_matching_for_target-aware_molecule_design_with_learnable_atom_/](https://en.papernotes.org/NeurIPS2025/computational_biology/prior-guided_flow_matching_for_target-aware_molecule_design_with_learnable_atom_/)  
 
 ## TL;DR
 

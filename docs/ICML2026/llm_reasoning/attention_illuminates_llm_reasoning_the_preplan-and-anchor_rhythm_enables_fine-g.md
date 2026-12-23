@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d1f55ef236980635
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/attention_illuminates_llm_reasoning_the_preplan-and-anchor_rhythm_enables_fine-g/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/attention_illuminates_llm_reasoning_the_preplan-and-anchor_rhythm_enables_fine-g/) for clean math rendering, diagrams, and cross-venue search.
+
 # Attention Illuminates LLM Reasoning: The Preplan-and-Anchor Rhythm Enables Fine-Grained Policy Optimization
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: d1f55ef236980635
 **Code**: To be confirmed  
 **Area**: LLM Reasoning / Reinforcement Learning  
 **Keywords**: RLVR, Credit Assignment, Attention Analysis, GRPO, token-level advantage  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/attention_illuminates_llm_reasoning_the_preplan-and-anchor_rhythm_enables_fine-g/](https://en.papernotes.org/ICML2026/llm_reasoning/attention_illuminates_llm_reasoning_the_preplan-and-anchor_rhythm_enables_fine-g/)  
 
 ## TL;DR
 The authors use attention dynamics to "develop" the reasoning process—discovering a "preplan-and-anchor" two-beat rhythm during generation. They convert two internal metrics (WAAD/FAI) characterizing this rhythm into token-level advantage amplification coefficients for RL. This allows GRPO to concentrate credit on critical tokens that dictate the direction of downstream reasoning, achieving consistent performance gains across Countdown, QA, and multiple mathematical reasoning benchmarks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5d94bdf9675b302b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/lk_losses_direct_acceptance_rate_optimization_for_speculative_decoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/lk_losses_direct_acceptance_rate_optimization_for_speculative_decoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # LK Losses: Direct Acceptance Rate Optimization for Speculative Decoding
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.23881](https://arxiv.org/abs/2602.23881)  
 **Code**: https://huggingface.co/nebius/lk-speculators  
 **Area**: Model Compression / Speculative Decoding / LLM Inference Acceleration  
-**Keywords**: Speculative Decoding, Acceptance Rate Optimization, KL vs TV Divergence, Draft Model Training, EAGLE/MEDUSA
+**Keywords**: Speculative Decoding, Acceptance Rate Optimization, KL vs TV Divergence, Draft Model Training, EAGLE/MEDUSA  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/lk_losses_direct_acceptance_rate_optimization_for_speculative_decoding/](https://en.papernotes.org/ICML2026/model_compression/lk_losses_direct_acceptance_rate_optimization_for_speculative_decoding/)  
 
 ## TL;DR
 This paper argues that using KL divergence as a proxy for acceptance rate in speculative decoding training is sub-optimal—minimizing KL for small-capacity draft models does not imply maximizing the acceptance rate. The authors propose LK losses (direct maximization of the negative log acceptance rate + a trust-region hybrid with KL) as a plug-in replacement. Across 4 draft architectures and 6 target models (8B-685B), it consistently improves the average acceptance length by 8-10%.

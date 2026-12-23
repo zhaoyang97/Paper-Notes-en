@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7a6f0b000c622724
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/mirnet_integrating_constrained_graph-based_reasoning_with_pre-training_for_diagn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/mirnet_integrating_constrained_graph-based_reasoning_with_pre-training_for_diagn/) for clean math rendering, diagrams, and cross-venue search.
+
 # MIRNet: Integrating Constrained Graph-Based Reasoning with Pre-training for Diagnostic Medical Imaging
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.10013](https://arxiv.org/abs/2511.10013)  
 **Code**: [GitHub](https://github.com/zijie8247/MIRNet)  
 **Area**: Medical Image Analysis / Tongue Diagnosis
-**Keywords**: tongue diagnosis, graph attention network, self-supervised pre-training, clinically constrained optimization, multi-label classification
+**Keywords**: tongue diagnosis, graph attention network, self-supervised pre-training, clinically constrained optimization, multi-label classification  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/mirnet_integrating_constrained_graph-based_reasoning_with_pre-training_for_diagn/](https://en.papernotes.org/AAAI2026/medical_imaging/mirnet_integrating_constrained_graph-based_reasoning_with_pre-training_for_diagn/)  
 
 ## TL;DR
 

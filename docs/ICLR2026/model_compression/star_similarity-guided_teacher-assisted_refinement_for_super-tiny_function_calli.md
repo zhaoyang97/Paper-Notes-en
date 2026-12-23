@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b8284fce7cb83ed9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/star_similarity-guided_teacher-assisted_refinement_for_super-tiny_function_calli/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/star_similarity-guided_teacher-assisted_refinement_for_super-tiny_function_calli/) for clean math rendering, diagrams, and cross-venue search.
+
 # STAR: Similarity-guided Teacher-Assisted Refinement for Super-Tiny Function Calling Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.03022](https://arxiv.org/abs/2602.03022)  
 **Code**: [github.com/Qwen-Applications/STAR](https://github.com/Qwen-Applications/STAR)  
 **Area**: Model Compression / Knowledge Distillation  
-**Keywords**: Knowledge Distillation, Reinforcement Learning, Function Calling, Super-tiny Models, Similarity Reward
+**Keywords**: Knowledge Distillation, Reinforcement Learning, Function Calling, Super-tiny Models, Similarity Reward  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/star_similarity-guided_teacher-assisted_refinement_for_super-tiny_function_calli/](https://en.papernotes.org/ICLR2026/model_compression/star_similarity-guided_teacher-assisted_refinement_for_super-tiny_function_calli/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3cd0ece32617e0b3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/mind-the-glitch_visual_correspondence_for_detecting_inconsistencies_in_subject-d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/mind-the-glitch_visual_correspondence_for_detecting_inconsistencies_in_subject-d/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mind-the-Glitch: Visual Correspondence for Detecting Inconsistencies in Subject-Driven Generation
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2509.21989](https://arxiv.org/abs/2509.21989)  
 **Code**: [GitHub](https://github.com/abdo-eldesokey/mind-the-glitch)  
 **Area**: Image Generation / Visual Correspondence
-**Keywords**: subject-driven generation, visual correspondence, diffusion features, metric, inconsistency detection
+**Keywords**: subject-driven generation, visual correspondence, diffusion features, metric, inconsistency detection  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/mind-the-glitch_visual_correspondence_for_detecting_inconsistencies_in_subject-d/](https://en.papernotes.org/NeurIPS2025/image_generation/mind-the-glitch_visual_correspondence_for_detecting_inconsistencies_in_subject-d/)  
 
 ## TL;DR
 

@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 605d31b85f59873a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/order_matters_3d_shape_generation_from_sequential_vr_sketches/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/order_matters_3d_shape_generation_from_sequential_vr_sketches/) for clean math rendering, diagrams, and cross-venue search.
+
 # Order Matters: 3D Shape Generation from Sequential VR Sketches
 
 **Conference**: CVPR 2026  
@@ -21,7 +24,8 @@ content_hash: 605d31b85f59873a
 **Authors**: Yizi Chen, Sidi Wu, Tianyi Xiao, Nina Wiedemann, Loic Landrieu (ETH Zurich, LIGM/ENPC/IP Paris)
 **Code**: [VRSketch2Shape](https://chenyizi086.github.io/VRSketch2Shape_website/)  
 **Area**: Others  
-**Keywords**: VR sketching, 3D shape generation, stroke order, diffusion model, sketch-to-shape
+**Keywords**: VR sketching, 3D shape generation, stroke order, diffusion model, sketch-to-shape  
+**Web**: [https://en.papernotes.org/CVPR2026/others/order_matters_3d_shape_generation_from_sequential_vr_sketches/](https://en.papernotes.org/CVPR2026/others/order_matters_3d_shape_generation_from_sequential_vr_sketches/)  
 
 ## TL;DR
 The authors propose VRSketch2Shape, a framework that models temporal stroke information of VR sketches for the first time. Utilizing a sequence-aware BERT encoder and a diffusion-based 3D generator (SDFusion), it generates high-fidelity 3D shapes from ordered VR sketches. The work also contributes a multi-category dataset containing 20k synthetic and 900 real sketches.

@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: cd12e7be48dd147a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/knowing_isnt_understanding_re-grounding_generative_proactivity_with_epistemic_an/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/knowing_isnt_understanding_re-grounding_generative_proactivity_with_epistemic_an/) for clean math rendering, diagrams, and cross-venue search.
+
 # Knowing Isn't Understanding: Re-Grounding Generative Proactivity with Epistemic and Behavioral Insight
 
 **Conference**: ICML2026 (Position Paper)  
@@ -21,6 +24,7 @@ content_hash: cd12e7be48dd147a
 **Code**: None (Position Paper)  
 **Area**: LLM Alignment / Proactive Agents / Epistemic Modeling  
 **Keywords**: Generative Proactivity, Epistemic-Behavioral Coupling, Unknown Unknowns, Commitment Calibration, Epistemic Partnership  
+**Web**: [https://en.papernotes.org/ICML2026/others/knowing_isnt_understanding_re-grounding_generative_proactivity_with_epistemic_an/](https://en.papernotes.org/ICML2026/others/knowing_isnt_understanding_re-grounding_generative_proactivity_with_epistemic_an/)  
 
 ## TL;DR
 This ICML 2026 position paper argues that the "proactivity" of generative agents should not merely be judged by whether they act earlier, more autonomously, or more persistently. Instead, it must be regulated by two joint constraints: epistemic legitimacy (whether the agent truly "understands" the context) and behavioral commitment (whether the intervention is reversible or forced to escalate). The authors re-interpret hallucinations, alignment failures, and unsafe autonomy as structural "mis-coupling" between knowing and acting.

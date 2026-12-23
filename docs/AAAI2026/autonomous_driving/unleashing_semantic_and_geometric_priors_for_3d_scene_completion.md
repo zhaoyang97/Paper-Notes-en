@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 4884e1b7c0fb3eac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/unleashing_semantic_and_geometric_priors_for_3d_scene_completion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/unleashing_semantic_and_geometric_priors_for_3d_scene_completion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unleashing Semantic and Geometric Priors for 3D Scene Completion
 
 **Conference**: AAAI2026
 **arXiv**: [2508.13601](https://arxiv.org/abs/2508.13601)  
 **Code**: [D-Robotics-AI-Lab/FoundationSSC](https://github.com/D-Robotics-AI-Lab/FoundationSSC)  
 **Area**: Autonomous Driving
-**Keywords**: 3D scene completion, vision foundation model, semantic-geometric decoupling, stereo cost volume, autonomous driving
+**Keywords**: 3D scene completion, vision foundation model, semantic-geometric decoupling, stereo cost volume, autonomous driving  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/unleashing_semantic_and_geometric_priors_for_3d_scene_completion/](https://en.papernotes.org/AAAI2026/autonomous_driving/unleashing_semantic_and_geometric_priors_for_3d_scene_completion/)  
 
 ## TL;DR
 This paper proposes FoundationSSC, a framework that unleashes the semantic and geometric priors of Vision Foundation Models through a dual-level decoupling design at both the source level and pathway level. Combined with an Axis-Aware Fusion module for integrating complementary 3D features, the method achieves state-of-the-art performance of 19.32 mIoU / 48.12 IoU on SemanticKITTI.

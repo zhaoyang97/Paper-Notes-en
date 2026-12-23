@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c4456bd37de7a2d5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/ego-grounding_for_personalized_question-answering_in_egocentric_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/ego-grounding_for_personalized_question-answering_in_egocentric_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ego-Grounding for Personalized Question-Answering in Egocentric Videos
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xiao_Ego-Grounding_for_Personalized_Question-Answering_in_Egocentric_Videos_CVPR_2026_paper.html)  
 **Code**: None (Not provided in the paper)  
 **Area**: Video Understanding / Multimodal VLM  
-**Keywords**: Egocentric Video, Personalized QA, Ego-grounding, VideoQA Benchmark, Long-term Memory
+**Keywords**: Egocentric Video, Personalized QA, Ego-grounding, VideoQA Benchmark, Long-term Memory  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/ego-grounding_for_personalized_question-answering_in_egocentric_videos/](https://en.papernotes.org/CVPR2026/video_understanding/ego-grounding_for_personalized_question-answering_in_egocentric_videos/)  
 
 ## TL;DR
 This paper proposes **MyEgo**—the first diagnostic benchmark for "personalized egocentric video question answering" (541 long videos, 5K questions regarding "my things/my activities/my past"). It systematically examines whether mainstream MLLMs can perform **ego-grounding** (understanding, remembering, and tracking the "camera wearer/me"). The results reveal that GPT-5 achieves only 46% accuracy, trailing humans by nearly 40 points. Furthermore, increasing model scale or adding Chain-of-Thought (CoT) fails to solve the issue, as the bottleneck lies in long-term memory and identity tracking.

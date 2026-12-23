@@ -13,6 +13,9 @@ date: 2026-12-19
 content_hash: a099946c7d59cb1a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_pretraining/convergent_emergence_of_in-context_learning_across_modalities/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_pretraining/convergent_emergence_of_in-context_learning_across_modalities/) for clean math rendering, diagrams, and cross-venue search.
+
 # Convergent Emergence of In-Context Learning Across Modalities
 
 **Conference**: ICLR 2027  
@@ -20,7 +23,8 @@ content_hash: a099946c7d59cb1a
 **OpenReview**: [https://openreview.net/forum?id=o0eustAJW1](https://openreview.net/forum?id=o0eustAJW1)  
 **Code**: [https://github.com/N8python/shared-emergence-icl-modalities](https://github.com/N8python/shared-emergence-icl-modalities)  
 **Area**: Pretraining  
-**Keywords**: In-Context Learning, Cross-Modality Emergence, Autoregressive Pretraining, Convergent Emergence Hypothesis, Deranged Control
+**Keywords**: In-Context Learning, Cross-Modality Emergence, Autoregressive Pretraining, Convergent Emergence Hypothesis, Deranged Control  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_pretraining/convergent_emergence_of_in-context_learning_across_modalities/](https://en.papernotes.org/ICLR2027/llm_pretraining/convergent_emergence_of_in-context_learning_across_modalities/)  
 
 ## TL;DR
 This paper introduces a controlled cross-modality evaluation framework that instantiates the same 100 abstract 8-bit transformation tasks across diverse domains, demonstrating that paired-mapping few-shot in-context learning (ICL) emerges organically from next-token prediction across six modalities and exhibits a significantly correlated per-task difficulty profile across five non-image modalities.

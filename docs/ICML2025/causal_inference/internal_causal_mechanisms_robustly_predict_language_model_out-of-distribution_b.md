@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d9479be1c7d22c42
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/causal_inference/internal_causal_mechanisms_robustly_predict_language_model_out-of-distribution_b/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/causal_inference/internal_causal_mechanisms_robustly_predict_language_model_out-of-distribution_b/) for clean math rendering, diagrams, and cross-venue search.
+
 # Internal Causal Mechanisms Robustly Predict Language Model Out-of-Distribution Behaviors
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.11770](https://arxiv.org/abs/2505.11770)  
 **Code**: [Yes](https://github.com/explanare/ood-prediction)  
 **Area**: Robotics  
-**Keywords**: Causal Interpretability, Out-of-Distribution Generalization, Correctness Prediction, Counterfactual Simulation, Value Probing
+**Keywords**: Causal Interpretability, Out-of-Distribution Generalization, Correctness Prediction, Counterfactual Simulation, Value Probing  
+**Web**: [https://en.papernotes.org/ICML2025/causal_inference/internal_causal_mechanisms_robustly_predict_language_model_out-of-distribution_b/](https://en.papernotes.org/ICML2025/causal_inference/internal_causal_mechanisms_robustly_predict_language_model_out-of-distribution_b/)  
 
 ## TL;DR
 

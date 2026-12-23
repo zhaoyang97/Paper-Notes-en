@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 850cd8f0bf5279e3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/3d-vcd_hallucination_mitigation_in_3d-llm_embodied_agents_through_visual_contras/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/3d-vcd_hallucination_mitigation_in_3d-llm_embodied_agents_through_visual_contras/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3D-VCD: Hallucination Mitigation in 3D-LLM Embodied Agents through Visual Contrastive Decoding
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ogunleye_3D-VCD_Hallucination_Mitigation_in_3D-LLM_Embodied_Agents_through_Visual_Contrastive_CVPR_2026_paper.html)  
 **Code**: https://plan-lab.github.io/3d-vcd (Project Page)  
 **Area**: Safety  
-**Keywords**: 3D-LLM, Visual Contrastive Decoding, Scene Graph Perturbation, Object Hallucination, Inference-time Intervention
+**Keywords**: 3D-LLM, Visual Contrastive Decoding, Scene Graph Perturbation, Object Hallucination, Inference-time Intervention  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/3d-vcd_hallucination_mitigation_in_3d-llm_embodied_agents_through_visual_contras/](https://en.papernotes.org/CVPR2026/llm_safety/3d-vcd_hallucination_mitigation_in_3d-llm_embodied_agents_through_visual_contras/)  
 
 ## TL;DR
 3D-VCD is the first **inference-time** hallucination mitigation framework for 3D embodied agents. It applies semantic/geometric perturbations to object-centric 3D scene graphs to generate a "corrupted" negative sample context. By running the MLLM on both the original and perturbed graphs and using a contrastive decoding formula, it suppresses tokens that maintain "high probability even when the scene changes." This method requires no retraining, incurs nearly zero additional overhead, and significantly reduces over-affirmation and object hallucinations in 3D-POPE and HEAL.

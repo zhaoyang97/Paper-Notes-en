@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8a5c08d9a6c490eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/hybrid_physical-neural_simulator_for_fast_cosmological_hydrodynamics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/hybrid_physical-neural_simulator_for_fast_cosmological_hydrodynamics/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hybrid Physical-Neural Simulator for Fast Cosmological Hydrodynamics
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.26593](https://arxiv.org/abs/2510.26593)  
 **Code**: Based on JaxPM (open-source); neural pressure model code TBD  
 **Area**: Physics & Scientific Computing  
-**Keywords**: cosmological simulation, hybrid physical-neural method, particle-mesh, differentiable simulation, gas dynamics
+**Keywords**: cosmological simulation, hybrid physical-neural method, particle-mesh, differentiable simulation, gas dynamics  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/hybrid_physical-neural_simulator_for_fast_cosmological_hydrodynamics/](https://en.papernotes.org/NeurIPS2025/physics/hybrid_physical-neural_simulator_for_fast_cosmological_hydrodynamics/)  
 
 ## TL;DR
 This paper proposes a hybrid physical-neural cosmological simulator that handles gravitational dynamics via a differentiable particle-mesh (PM) method and parameterizes the effective gas pressure field using a physics-constrained neural network. The model requires only a single reference simulation for training and outperforms the EGD baseline at both the field level and the statistics level.

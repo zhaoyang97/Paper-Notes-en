@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5a7b5cd351a26a35
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/shrinking_the_teacher_an_adaptive_teaching_paradigm_for_asymmetric_eeg-vision_al/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/shrinking_the_teacher_an_adaptive_teaching_paradigm_for_asymmetric_eeg-vision_al/) for clean math rendering, diagrams, and cross-venue search.
+
 # Shrinking the Teacher: An Adaptive Teaching Paradigm for Asymmetric EEG-Vision Alignment
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.11422](https://arxiv.org/abs/2511.11422)  
 **Code**: [https://github.com/LukunWuXDU/ATS](https://github.com/LukunWuXDU/ATS)  
 **Area**: Others
-**Keywords**: knowledge distillation, EEG decoding, cross-modal alignment, information bottleneck, brain-computer interface
+**Keywords**: knowledge distillation, EEG decoding, cross-modal alignment, information bottleneck, brain-computer interface  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/shrinking_the_teacher_an_adaptive_teaching_paradigm_for_asymmetric_eeg-vision_al/](https://en.papernotes.org/AAAI2026/medical_imaging/shrinking_the_teacher_an_adaptive_teaching_paradigm_for_asymmetric_eeg-vision_al/)  
 
 ## TL;DR
 

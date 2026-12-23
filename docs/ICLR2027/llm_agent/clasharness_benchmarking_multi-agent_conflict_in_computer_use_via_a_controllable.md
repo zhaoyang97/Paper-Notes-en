@@ -14,6 +14,9 @@ date: 2026-12-19
 content_hash: ab253a46be7d4843
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_agent/clasharness_benchmarking_multi-agent_conflict_in_computer_use_via_a_controllable/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_agent/clasharness_benchmarking_multi-agent_conflict_in_computer_use_via_a_controllable/) for clean math rendering, diagrams, and cross-venue search.
+
 # CLASHarness: Benchmarking Multi-Agent Conflict in Computer Use via a Controllable and Verifiable Generation Pipeline
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ content_hash: ab253a46be7d4843
 **OpenReview**: [https://openreview.net/forum?id=zlF4nBSJba](https://openreview.net/forum?id=zlF4nBSJba)  
 **Code**: [https://github.com/google-research/CLASHarness](https://github.com/google-research/CLASHarness)  
 **Area**: LLM Agent  
-**Keywords**: multi-agent conflict, computer use, controllable benchmark generation, multimodal grounding, coordination protocols
+**Keywords**: multi-agent conflict, computer use, controllable benchmark generation, multimodal grounding, coordination protocols  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_agent/clasharness_benchmarking_multi-agent_conflict_in_computer_use_via_a_controllable/](https://en.papernotes.org/ICLR2027/llm_agent/clasharness_benchmarking_multi-agent_conflict_in_computer_use_via_a_controllable/)  
 
 ## TL;DR
 CLASHarness presents a controllable, verifiable generation framework and a 600-round multimodal computer-use benchmark for multi-agent conflict resolution, pre-committing visual ground truths before rendering and compiling hybrid checkers directly from executed reference trajectories to guarantee solvability by construction while exposing systemic failures in visual verification, active state repair, and closing protocols across 15 frontier models.

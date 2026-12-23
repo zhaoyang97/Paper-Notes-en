@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 98e06940c9c931eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_pretraining/spare_stacked_parallelism_with_adaptive_reordering_for_fault-tolerant_llm_pretra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_pretraining/spare_stacked_parallelism_with_adaptive_reordering_for_fault-tolerant_llm_pretra/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPARe: Stacked Parallelism with Adaptive Reordering for Fault-Tolerant LLM Pretraining Systems with 100k+ GPUs
 
 **Conference**: ICML2026  
 **arXiv**: [2603.00357](https://arxiv.org/abs/2603.00357)  
 **Code**: https://github.com/padsysl/SPARe  
 **Area**: LLM Pretraining / Fault-Tolerant Systems / Distributed Parallelism  
-**Keywords**: Failure Masking, Data Parallelism, Redundant Computation, Adaptive Reordering, Checkpointing
+**Keywords**: Failure Masking, Data Parallelism, Redundant Computation, Adaptive Reordering, Checkpointing  
+**Web**: [https://en.papernotes.org/ICML2026/llm_pretraining/spare_stacked_parallelism_with_adaptive_reordering_for_fault-tolerant_llm_pretra/](https://en.papernotes.org/ICML2026/llm_pretraining/spare_stacked_parallelism_with_adaptive_reordering_for_fault-tolerant_llm_pretra/)  
 
 ## TL;DR
 SPARe cyclically stacks $r$ layers of data shards across groups in the data parallelism dimension. Upon node failure, it employs Hopcroft-Karp and min-cost max-flow algorithms for adaptive reordering of the "all-reduce stack number." In restart-dominant scenarios with 600k GPUs, it achieves availability comparable to $r\times$ traditional replication with only $2\sim 3\times$ computational overhead, reducing time-to-train by $40\sim 50\%$ compared to Rep+CKPT.

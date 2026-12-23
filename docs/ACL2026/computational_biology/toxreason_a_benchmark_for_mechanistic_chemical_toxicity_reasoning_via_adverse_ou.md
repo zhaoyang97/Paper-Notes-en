@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5199042d49b6170f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/computational_biology/toxreason_a_benchmark_for_mechanistic_chemical_toxicity_reasoning_via_adverse_ou/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/computational_biology/toxreason_a_benchmark_for_mechanistic_chemical_toxicity_reasoning_via_adverse_ou/) for clean math rendering, diagrams, and cross-venue search.
+
 # ToxReason: A Benchmark for Mechanistic Chemical Toxicity Reasoning via Adverse Outcome Pathway
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.06264](https://arxiv.org/abs/2604.06264)  
 **Code**: None  
 **Area**: Computational Biology  
-**Keywords**: Toxicity Reasoning, Adverse Outcome Pathway, Benchmarking, Reinforcement Learning, LLM Evaluation
+**Keywords**: Toxicity Reasoning, Adverse Outcome Pathway, Benchmarking, Reinforcement Learning, LLM Evaluation  
+**Web**: [https://en.papernotes.org/ACL2026/computational_biology/toxreason_a_benchmark_for_mechanistic_chemical_toxicity_reasoning_via_adverse_ou/](https://en.papernotes.org/ACL2026/computational_biology/toxreason_a_benchmark_for_mechanistic_chemical_toxicity_reasoning_via_adverse_ou/)  
 
 ## TL;DR
 

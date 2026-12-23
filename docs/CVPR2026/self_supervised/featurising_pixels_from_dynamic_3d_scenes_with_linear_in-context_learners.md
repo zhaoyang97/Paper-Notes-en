@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7e8e97528cbc59db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/featurising_pixels_from_dynamic_3d_scenes_with_linear_in-context_learners/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/featurising_pixels_from_dynamic_3d_scenes_with_linear_in-context_learners/) for clean math rendering, diagrams, and cross-venue search.
+
 # Featurising Pixels from Dynamic 3D Scenes with Linear In-Context Learners
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.26488](https://arxiv.org/abs/2604.26488)  
 **Code**: https://lila-pixels.github.io (Project Page)  
 **Area**: Self-Supervised Learning  
-**Keywords**: Pixel-level features, Video self-supervision, Linear in-context learning, Depth and optical flow cues, Temporal consistency
+**Keywords**: Pixel-level features, Video self-supervision, Linear in-context learning, Depth and optical flow cues, Temporal consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/featurising_pixels_from_dynamic_3d_scenes_with_linear_in-context_learners/](https://en.papernotes.org/CVPR2026/self_supervised/featurising_pixels_from_dynamic_3d_scenes_with_linear_in-context_learners/)  
 
 ## TL;DR
 LILA utilizes a frozen DINOv2 encoder and a DPT decoder to learn pixel-wise features from unlabeled videos. The core training signal is "linear in-context learning": an optimal linear projection is fitted on context frames to map features to depth, optical flow, and self-distillation cues. **By forcing the same projection to reconstruct corresponding cues on adjacent query frames**, the model compresses geometric, semantic, and temporal consistency into pixel-level features. Downstream performance on VOS, surface normal estimation, and semantic segmentation significantly outperforms FlowFeat, LoftUp, and others.

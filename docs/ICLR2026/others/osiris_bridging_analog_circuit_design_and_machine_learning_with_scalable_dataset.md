@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 77aa8da1d10bfbd3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/osiris_bridging_analog_circuit_design_and_machine_learning_with_scalable_dataset/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/osiris_bridging_analog_circuit_design_and_machine_learning_with_scalable_dataset/) for clean math rendering, diagrams, and cross-venue search.
+
 # OSIRIS: Bridging Analog Circuit Design and Machine Learning with Scalable Dataset Generation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=TIDaHgj0Yj](https://openreview.net/forum?id=TIDaHgj0Yj)  
 **Code**: https://huggingface.co/datasets/hardware-fab/osiris  
 **Area**: Datasets and Benchmarks / ML for EDA  
-**Keywords**: Analog circuits, Layout automation, Parasitic effects, Dataset generation, Reinforcement learning
+**Keywords**: Analog circuits, Layout automation, Parasitic effects, Dataset generation, Reinforcement learning  
+**Web**: [https://en.papernotes.org/ICLR2026/others/osiris_bridging_analog_circuit_design_and_machine_learning_with_scalable_dataset/](https://en.papernotes.org/ICLR2026/others/osiris_bridging_analog_circuit_design_and_machine_learning_with_scalable_dataset/)  
 
 ## TL;DR
 OSIRIS is a scalable dataset generation pipeline for analog integrated circuit **back-end layouts**. By systematically enumerating transistor finger arrangements and component position perturbations, it automatically produces a large-scale dataset of DRC-clean, LVS-verified layouts with parasitic-aware performance annotations. It releases a dataset of 87,100 layout variants alongside a reinforcement learning-based layout optimization baseline.

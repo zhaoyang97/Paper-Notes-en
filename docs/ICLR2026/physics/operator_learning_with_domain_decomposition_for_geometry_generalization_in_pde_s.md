@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 746978c333ea9232
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/operator_learning_with_domain_decomposition_for_geometry_generalization_in_pde_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/operator_learning_with_domain_decomposition_for_geometry_generalization_in_pde_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # Operator Learning with Domain Decomposition for Geometry Generalization in PDE Solving
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=IxAnL4PRsg](https://openreview.net/forum?id=IxAnL4PRsg)  
 **Code**: https://github.com/questionstorer/sni  
 **Area**: AI4Science / PDE Solving  
-**Keywords**: Neural Operator, Domain Decomposition, Geometry Generalization, Schwarz Method, Data Efficiency
+**Keywords**: Neural Operator, Domain Decomposition, Geometry Generalization, Schwarz Method, Data Efficiency  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/operator_learning_with_domain_decomposition_for_geometry_generalization_in_pde_s/](https://en.papernotes.org/ICLR2026/physics/operator_learning_with_domain_decomposition_for_geometry_generalization_in_pde_s/)  
 
 ## TL;DR
 This paper combines the classical Domain Decomposition Method (DDM) with neural operators to propose a "local-to-global" framework. A local neural operator is trained only on randomly generated basic shapes (simple polygons). During inference, an arbitrary geometric domain is partitioned into small subdomains, solved domain-by-domain, and stitched using additive Schwarz iterations (termed Schwarz Neural Inference, SNI). This reduces the relative error on completely unseen geometries from 20%~167% (direct inference) to single digits.

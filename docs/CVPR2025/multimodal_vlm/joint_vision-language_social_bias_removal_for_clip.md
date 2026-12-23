@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2ea76927c62fca98
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/joint_vision-language_social_bias_removal_for_clip/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/joint_vision-language_social_bias_removal_for_clip/) for clean math rendering, diagrams, and cross-venue search.
+
 # Joint Vision-Language Social Bias Removal for CLIP
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.12785](https://arxiv.org/abs/2411.12785)  
 **Code**: [https://github.com/](https://github.com/) (Yes, mentioned in the paper)  
 **Area**: Multimodal VLM  
-**Keywords**: CLIP debiasing, social bias removal, vision-language alignment, counterfactual debiasing, fairness
+**Keywords**: CLIP debiasing, social bias removal, vision-language alignment, counterfactual debiasing, fairness  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/joint_vision-language_social_bias_removal_for_clip/](https://en.papernotes.org/CVPR2025/multimodal_vlm/joint_vision-language_social_bias_removal_for_clip/)  
 
 ## TL;DR
 This paper reveals the "over-debiasing" problem caused by inconsistent bias distributions in image and text modalities within CLIP. It proposes a joint framework of dual-modal bias alignment and counterfactual debiasing. While effectively reducing gender, age, and racial biases, it preserves vision-language alignment capabilities and designs the ABLE metric to comprehensively evaluate both debiasing performance and downstream capabilities.

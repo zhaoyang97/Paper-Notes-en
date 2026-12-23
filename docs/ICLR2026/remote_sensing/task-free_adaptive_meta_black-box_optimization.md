@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0d795ce6eda280cd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/remote_sensing/task-free_adaptive_meta_black-box_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/remote_sensing/task-free_adaptive_meta_black-box_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Task-free Adaptive Meta Black-box Optimization
 
 **Conference**: ICLR 2026 Oral  
@@ -22,6 +25,7 @@ content_hash: 0d795ce6eda280cd
 **Code**: None  
 **Area**: Remote Sensing  
 **Keywords**: Black-box Optimization, Meta-learning, Evolutionary Algorithms, Adaptive Parameter Learning, Zero-shot Optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/remote_sensing/task-free_adaptive_meta_black-box_optimization/](https://en.papernotes.org/ICLR2026/remote_sensing/task-free_adaptive_meta_black-box_optimization/)  
 
 ## TL;DR
 This paper proposes ABOM, a task-free adaptive meta black-box optimizer that parameterizes evolutionary operators (selection, crossover, and mutation) as differentiable attention modules. By utilizing self-generated data to update parameters online during the optimization process, it achieves competitive zero-shot performance on synthetic benchmarks and UAV path planning.

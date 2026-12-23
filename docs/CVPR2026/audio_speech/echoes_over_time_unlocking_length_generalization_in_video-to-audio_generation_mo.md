@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f7440e89d53884df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/audio_speech/echoes_over_time_unlocking_length_generalization_in_video-to-audio_generation_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/audio_speech/echoes_over_time_unlocking_length_generalization_in_video-to-audio_generation_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Echoes Over Time: Unlocking Length Generalization in Video-to-Audio Generation Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.20981](https://arxiv.org/abs/2602.20981)  
 **Code**: None (Project Page: [https://echoesovertime.github.io](https://echoesovertime.github.io))  
 **Area**: Speech/Audio  
-**Keywords**: Video-to-Audio, Long-sequence generation, Hierarchical networks, Mamba, Multi-modal alignment
+**Keywords**: Video-to-Audio, Long-sequence generation, Hierarchical networks, Mamba, Multi-modal alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/audio_speech/echoes_over_time_unlocking_length_generalization_in_video-to-audio_generation_mo/](https://en.papernotes.org/CVPR2026/audio_speech/echoes_over_time_unlocking_length_generalization_in_video-to-audio_generation_mo/)  
 
 ## TL;DR
 Ours proposes MMHNet, a multi-modal hierarchical network based on a hierarchical architecture and non-causal Mamba-2. It achieves length generalization capabilities—training on short segments (8s) while generating high-quality aligned audio for long videos (5+ minutes)—significantly outperforming existing methods on UnAV100 and LongVale benchmarks.

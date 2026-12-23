@@ -14,13 +14,17 @@ content_hash: ff6d6aa83db23ac7
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/reinforcement_learning/hierarchical_cooperative_gflownets/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/reinforcement_learning/hierarchical_cooperative_gflownets/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchical Cooperative GFlowNets
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.33968](https://arxiv.org/abs/2610.33968)  
 **OpenReview**: [https://openreview.net/forum?id=fLySmX5HRI](https://openreview.net/forum?id=fLySmX5HRI)  
 **Area**: Reinforcement Learning  
-**Keywords**: GFlowNets, hierarchical cooperative exploration, ownership classifier, trajectory balance, combinatorial optimization
+**Keywords**: GFlowNets, hierarchical cooperative exploration, ownership classifier, trajectory balance, combinatorial optimization  
+**Web**: [https://en.papernotes.org/ICLR2027/reinforcement_learning/hierarchical_cooperative_gflownets/](https://en.papernotes.org/ICLR2027/reinforcement_learning/hierarchical_cooperative_gflownets/)  
 
 ## TL;DR
 This paper introduces Hierarchical Cooperative GFlowNets (HCG), which coordinates multiple parallel GFlowNets through a priority hierarchy, a shared mass-weighted ownership classifier, and a repelling trajectory balance objective without hand-crafted space partitions or sequential training, substantially improving mode coverage and target approximation across multimodal sampling, combinatorial optimization, and antimicrobial peptide discovery.

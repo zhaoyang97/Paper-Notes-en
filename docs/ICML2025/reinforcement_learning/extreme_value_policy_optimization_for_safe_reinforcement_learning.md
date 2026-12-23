@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 393424d174962a3f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/extreme_value_policy_optimization_for_safe_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/extreme_value_policy_optimization_for_safe_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Extreme Value Policy Optimization for Safe Reinforcement Learning
 
 **Conference**: ICML2025  
 **arXiv**: [2601.12008](https://arxiv.org/abs/2601.12008)  
 **Code**: [ShiqingGao/EVO](https://github.com/ShiqingGao/EVO)  
 **Area**: Safe Reinforcement Learning / Constrained Reinforcement Learning  
-**Keywords**: Safe RL, Extreme Value Theory, Constraint Satisfaction, Generalized Pareto Distribution, Prioritized Experience Replay
+**Keywords**: Safe RL, Extreme Value Theory, Constraint Satisfaction, Generalized Pareto Distribution, Prioritized Experience Replay  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/extreme_value_policy_optimization_for_safe_reinforcement_learning/](https://en.papernotes.org/ICML2025/reinforcement_learning/extreme_value_policy_optimization_for_safe_reinforcement_learning/)  
 
 ## TL;DR
 

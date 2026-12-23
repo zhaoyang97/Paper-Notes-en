@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ecba6d57f36b4729
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/self_supervised/seal_semantic-aware_hierarchical_learning_for_generalized_category_discovery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/self_supervised/seal_semantic-aware_hierarchical_learning_for_generalized_category_discovery/) for clean math rendering, diagrams, and cross-venue search.
+
 # SEAL: Semantic-Aware Hierarchical Learning for Generalized Category Discovery
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.18740](https://arxiv.org/abs/2510.18740)  
 **Code**: [Available](https://visual-ai.github.io/seal/)  
 **Area**: Self-Supervised Learning / Open-World Recognition
-**Keywords**: Generalized Category Discovery, Hierarchical Learning, Contrastive Learning, Semantic Hierarchy, Cross-Granularity Consistency
+**Keywords**: Generalized Category Discovery, Hierarchical Learning, Contrastive Learning, Semantic Hierarchy, Cross-Granularity Consistency  
+**Web**: [https://en.papernotes.org/NeurIPS2025/self_supervised/seal_semantic-aware_hierarchical_learning_for_generalized_category_discovery/](https://en.papernotes.org/NeurIPS2025/self_supervised/seal_semantic-aware_hierarchical_learning_for_generalized_category_discovery/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 22d2fdfb838baf5f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/spatialtree_how_spatial_intelligence_branches_out_in_mllms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/spatialtree_how_spatial_intelligence_branches_out_in_mllms/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpatialTree: How Spatial Intelligence Branches Out in MLLMs
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xiao_SpatialTree_How_Spatial_Intelligence_Branches_Out_in_MLLMs_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Multi-modal VLM  
-**Keywords**: Spatial intelligence, capability hierarchy, evaluation benchmark, cross-layer transfer, auto-think RL
+**Keywords**: Spatial intelligence, capability hierarchy, evaluation benchmark, cross-layer transfer, auto-think RL  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/spatialtree_how_spatial_intelligence_branches_out_in_mllms/](https://en.papernotes.org/CVPR2026/multimodal_vlm/spatialtree_how_spatial_intelligence_branches_out_in_mllms/)  
 
 ## TL;DR
 Inspired by cognitive science, this work deconstructs the spatial intelligence of Multi-modal Large Language Models (MLLMs) into 27 atomic capabilities across four layers ("Perception → Mapping → Simulation → Execution"). It introduces SpatialTree-Bench, the first "capability-centric" hierarchical benchmark. Through SFT/RL intervention experiments, the study reveals that low-layer capabilities are mutually independent but exhibit strong transfer toward high-layer ones, and excessive "thinking" can impair intuitive perception. Consequently, an "auto-think" strategy is proposed to achieve stable RL improvements across all hierarchical levels.

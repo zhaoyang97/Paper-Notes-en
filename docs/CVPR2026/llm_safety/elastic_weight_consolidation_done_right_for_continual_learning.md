@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6d5ec271338e54f3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/elastic_weight_consolidation_done_right_for_continual_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/elastic_weight_consolidation_done_right_for_continual_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Elastic Weight Consolidation Done Right for Continual Learning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.18596](https://arxiv.org/abs/2603.18596)  
 **Code**: [https://github.com/scarlet0703/EWC-DR](https://github.com/scarlet0703/EWC-DR)  
 **Area**: LLM Safety  
-**Keywords**: Continual Learning, Catastrophic Forgetting, Elastic Weight Consolidation, Fisher Information Matrix, Weight Regularization
+**Keywords**: Continual Learning, Catastrophic Forgetting, Elastic Weight Consolidation, Fisher Information Matrix, Weight Regularization  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/elastic_weight_consolidation_done_right_for_continual_learning/](https://en.papernotes.org/CVPR2026/llm_safety/elastic_weight_consolidation_done_right_for_continual_learning/)  
 
 ## TL;DR
 This paper systematically analyzes the fundamental flaws of EWC and its variants in weight importance estimation from a gradient perspective (gradient vanishing in EWC and redundant protection in MAS). It proposes an extremely simple Logits Reversal operation to correct the Fisher Information Matrix (FIM) calculation, significantly outperforming the original EWC and its variants in exemplar-free class-incremental learning and multimodal continual instruction tuning tasks.

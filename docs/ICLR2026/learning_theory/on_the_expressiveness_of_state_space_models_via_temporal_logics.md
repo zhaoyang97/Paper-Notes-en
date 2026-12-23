@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: c10afa39c1beeb5a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/on_the_expressiveness_of_state_space_models_via_temporal_logics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/on_the_expressiveness_of_state_space_models_via_temporal_logics/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Expressiveness of State Space Models via Temporal Logics
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Vg511oJScS](https://openreview.net/forum?id=Vg511oJScS)  
 **Code**: None  
 **Area**: Learning Theory / Expressivity / State Space Models  
-**Keywords**: State Space Models, Linear Temporal Logic, Expressivity Lower Bounds, Arithmetic Precision, Inexpressibility
+**Keywords**: State Space Models, Linear Temporal Logic, Expressivity Lower Bounds, Arithmetic Precision, Inexpressibility  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/on_the_expressiveness_of_state_space_models_via_temporal_logics/](https://en.papernotes.org/ICLR2026/learning_theory/on_the_expressiveness_of_state_space_models_via_temporal_logics/)  
 
 ## TL;DR
 This paper characterizes a hierarchy of expressivity lower bounds for State Space Models (SSMs) with different gating mechanisms (diagonal S6, time-invariant S4, mixed gating) and arithmetic precisions (fixed-width vs. logarithmic) using Pure Past Linear Temporal Logic over finite traces (PLTLf) and its counting/modular extensions. It proves several hard inexpressibility results (e.g., fixed-width diagonal SSMs cannot recognize $(aa)^*$) and aligns these results with the known logic characterizations of Transformers.

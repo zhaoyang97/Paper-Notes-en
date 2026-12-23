@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3797c649671b1568
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/towards_understanding_continual_factual_knowledge_acquisition_of_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/towards_understanding_continual_factual_knowledge_acquisition_of_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Understanding Continual Factual Knowledge Acquisition of Language Models: From Theory to Algorithm
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.10640](https://arxiv.org/abs/2605.10640)  
 **Code**: https://github.com/WhyDwelledOnAi/continual_Factual_Knowledge_Acquision (Available)  
 **Area**: Continual Pre-training / Language Model Theory / Catastrophic Forgetting  
-**Keywords**: Continual Pre-training, Catastrophic Forgetting, Transformer Training Dynamics, Data Replay, Attention Attribution
+**Keywords**: Continual Pre-training, Catastrophic Forgetting, Transformer Training Dynamics, Data Replay, Attention Attribution  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/towards_understanding_continual_factual_knowledge_acquisition_of_language_models/](https://en.papernotes.org/ICML2026/optimization/towards_understanding_continual_factual_knowledge_acquisition_of_language_models/)  
 
 ## TL;DR
 The authors derive closed-form training dynamics for simplified single-layer linear attention Transformers, proving that regularization methods only alter convergence speed without shifting the convergence point (leading to inevitable failure in cFKA scenarios). In contrast, data replay directly modifies the convergence point and amplifies oscillations to stabilize old knowledge. Based on these findings, the authors propose STOC, which selects snippets via token-level attention contributions to guide pre-trained models in generating replay corpora. STOC consistently suppresses forgetting more effectively than LAMOL on synthetic, KnowEdit, and IndustryCorpus (legal) datasets.

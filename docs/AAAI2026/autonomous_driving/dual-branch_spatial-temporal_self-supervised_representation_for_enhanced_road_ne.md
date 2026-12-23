@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1aa1446ddc3d3162
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/dual-branch_spatial-temporal_self-supervised_representation_for_enhanced_road_ne/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/dual-branch_spatial-temporal_self-supervised_representation_for_enhanced_road_ne/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dual-branch Spatial-Temporal Self-supervised Representation for Enhanced Road Network Learning
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.06633](https://arxiv.org/abs/2511.06633)  
 **Code**: [Available](https://github.com/chaser-gua/DST)  
 **Area**: Autonomous Driving  
-**Keywords**: Road Network Representation Learning, Self-Supervised Learning, Graph Neural Networks, Hypergraph, Spatial-Temporal Modeling
+**Keywords**: Road Network Representation Learning, Self-Supervised Learning, Graph Neural Networks, Hypergraph, Spatial-Temporal Modeling  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/dual-branch_spatial-temporal_self-supervised_representation_for_enhanced_road_ne/](https://en.papernotes.org/AAAI2026/autonomous_driving/dual-branch_spatial-temporal_self-supervised_representation_for_enhanced_road_ne/)  
 
 ## TL;DR
 

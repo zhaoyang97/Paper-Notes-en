@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2571ad5c787fdb27
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/model-agnostic_meta_learning_for_class_imbalance_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/model-agnostic_meta_learning_for_class_imbalance_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Model-Agnostic Meta Learning for Class Imbalance Adaptation
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.18759](https://arxiv.org/abs/2604.18759)  
 **Code**: [GitHub](https://github.com/trust-nlp/ImbalanceLearning)  
 **Area**: Medical Imaging  
-**Keywords**: Class Imbalance, Meta Learning, Adaptive Weights, Difficulty-Aware Resampling, Bi-level Optimization
+**Keywords**: Class Imbalance, Meta Learning, Adaptive Weights, Difficulty-Aware Resampling, Bi-level Optimization  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/model-agnostic_meta_learning_for_class_imbalance_adaptation/](https://en.papernotes.org/ACL2026/llm_nlp/model-agnostic_meta_learning_for_class_imbalance_adaptation/)  
 
 ## TL;DR
 

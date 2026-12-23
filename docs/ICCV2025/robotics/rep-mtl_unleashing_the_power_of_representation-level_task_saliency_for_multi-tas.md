@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: af89cf66a46b7791
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/robotics/rep-mtl_unleashing_the_power_of_representation-level_task_saliency_for_multi-tas/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/robotics/rep-mtl_unleashing_the_power_of_representation-level_task_saliency_for_multi-tas/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rep-MTL: Unleashing the Power of Representation-Level Task Saliency for Multi-Task Learning
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.21049](https://arxiv.org/abs/2507.21049)  
 **Code**: None (project page available)  
 **Area**: Robotics
-**Keywords**: Multi-task learning, task saliency, representation space, contrastive learning, negative transfer mitigation
+**Keywords**: Multi-task learning, task saliency, representation space, contrastive learning, negative transfer mitigation  
+**Web**: [https://en.papernotes.org/ICCV2025/robotics/rep-mtl_unleashing_the_power_of_representation-level_task_saliency_for_multi-tas/](https://en.papernotes.org/ICCV2025/robotics/rep-mtl_unleashing_the_power_of_representation-level_task_saliency_for_multi-tas/)  
 
 ## TL;DR
 

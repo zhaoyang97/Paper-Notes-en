@@ -13,12 +13,16 @@ date: 2026-10-26
 content_hash: a535bc23188a54d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/when_language_overrules_revealing_text_dominance_in_multimodal_large_language_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/when_language_overrules_revealing_text_dominance_in_multimodal_large_language_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Language Overrules: Revealing Text Dominance in Multimodal Large Language Models
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2508.10552](https://arxiv.org/abs/2508.10552)  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Large Language Models, Text Dominance, Cross-Modal Attention, Modality Dominance Index, Token Compression
+**Keywords**: Multimodal Large Language Models, Text Dominance, Cross-Modal Attention, Modality Dominance Index, Token Compression  
+**Web**: [https://en.papernotes.org/NeurIPS2026/multimodal_vlm/when_language_overrules_revealing_text_dominance_in_multimodal_large_language_mo/](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/when_language_overrules_revealing_text_dominance_in_multimodal_large_language_mo/)  
 
 ## TL;DR
 This paper provides the first systematic cross-modal investigation revealing pervasive "text dominance" across images, videos, audio, time-series, and graphs in MLLMs, introduces the Modality Dominance Index (MDI) and Attention Efficiency Index (AEI), proves that attention dilution stems from non-text token redundancy, and demonstrates that training-free token compression rebalances cross-modal attention.

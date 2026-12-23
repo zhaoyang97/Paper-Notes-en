@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a52e5e7a870c85c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_understanding/online_segment_any_3d_thing_as_instance_tracking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_understanding/online_segment_any_3d_thing_as_instance_tracking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Online Segment Any 3D Thing as Instance Tracking
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.07599](https://arxiv.org/abs/2512.07599)  
 **Code**: [https://github.com/AutoLab-SAI-SJTU/AutoSeg3D](https://github.com/AutoLab-SAI-SJTU/AutoSeg3D)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Online 3D instance segmentation, instance tracking, visual foundation models, temporal modeling, spatial consistency
+**Keywords**: Online 3D instance segmentation, instance tracking, visual foundation models, temporal modeling, spatial consistency  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_understanding/online_segment_any_3d_thing_as_instance_tracking/](https://en.papernotes.org/NeurIPS2025/3d_understanding/online_segment_any_3d_thing_as_instance_tracking/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 721aae717c282962
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/a_reality_check_on_context_utilisation_for_retrieval-augmented_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/a_reality_check_on_context_utilisation_for_retrieval-augmented_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Reality Check on Context Utilisation for Retrieval-Augmented Generation
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.17031](https://arxiv.org/abs/2412.17031)  
 **Code**: None (DRUID dataset and evaluation framework are provided)  
 **Area**: RAG / Fact Verification / Context Utilisation  
-**Keywords**: RAG, Context Utilisation, Fact Verification, Synthetic vs. Real Data, Knowledge Conflict
+**Keywords**: RAG, Context Utilisation, Fact Verification, Synthetic vs. Real Data, Knowledge Conflict  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/a_reality_check_on_context_utilisation_for_retrieval-augmented_generation/](https://en.papernotes.org/ACL2025/information_retrieval/a_reality_check_on_context_utilisation_for_retrieval-augmented_generation/)  
 
 ## TL;DR
 

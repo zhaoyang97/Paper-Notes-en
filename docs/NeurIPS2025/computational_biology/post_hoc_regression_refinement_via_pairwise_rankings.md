@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 11a8a264b8fa16ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/post_hoc_regression_refinement_via_pairwise_rankings/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/post_hoc_regression_refinement_via_pairwise_rankings/) for clean math rendering, diagrams, and cross-venue search.
+
 # Post Hoc Regression Refinement via Pairwise Rankings
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2508.16495](https://arxiv.org/abs/2508.16495)  
 **Code**: [ktirta/regref](https://github.com/ktirta/regref)  
 **Area**: LLM/NLP
-**Keywords**: regression refinement, pairwise ranking, inverse-variance weighting, LLM ranker, few-shot learning
+**Keywords**: regression refinement, pairwise ranking, inverse-variance weighting, LLM ranker, few-shot learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/post_hoc_regression_refinement_via_pairwise_rankings/](https://en.papernotes.org/NeurIPS2025/computational_biology/post_hoc_regression_refinement_via_pairwise_rankings/)  
 
 ## TL;DR
 

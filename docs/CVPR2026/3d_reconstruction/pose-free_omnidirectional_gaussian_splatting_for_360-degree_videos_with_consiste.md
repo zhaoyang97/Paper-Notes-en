@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3d8b8c351e98cc43
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/pose-free_omnidirectional_gaussian_splatting_for_360-degree_videos_with_consiste/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/pose-free_omnidirectional_gaussian_splatting_for_360-degree_videos_with_consiste/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pose-Free Omnidirectional Gaussian Splatting for 360-Degree Videos with Consistent Depth Priors
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 3d8b8c351e98cc43
 **Code**: https://github.com/zcq15/PFGS360  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: Omnidirectional 3DGS, Pose-Free Reconstruction, Spherical Consistency, Monocular Depth Prior, Novel View Synthesis  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/pose-free_omnidirectional_gaussian_splatting_for_360-degree_videos_with_consiste/](https://en.papernotes.org/CVPR2026/3d_reconstruction/pose-free_omnidirectional_gaussian_splatting_for_360-degree_videos_with_consiste/)  
 
 ## TL;DR
 PFGS360 proposes a pose-free omnidirectional 3D Gaussian Splatting framework **without SfM pose priors**: it directly establishes 2D–3D correspondences between the reconstructed Gaussians and unposed panoramic frames using a "spherical consistency-aware pose estimator," robustly recovers camera poses via PnP, and then fuses multi-frame consistent monocular depth inliers and prunes outlier Gaussians via "depth-inlier-aware densification." This achieves novel view synthesis and pose estimation performance on OB3D / Ricoh360 that significantly outperforms existing pose-free and even pose-aware methods (+4.42 dB PSNR gain in NVS, with pose error reduced by an order of magnitude).

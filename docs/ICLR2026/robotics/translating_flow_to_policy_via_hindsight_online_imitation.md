@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 30f15793db801484
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/translating_flow_to_policy_via_hindsight_online_imitation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/translating_flow_to_policy_via_hindsight_online_imitation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Translating Flow to Policy via Hindsight Online Imitation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dQ6d5bgXtM](https://openreview.net/forum?id=dQ6d5bgXtM)  
 **Project Page**: [https://dwjshift.github.io/HinFlow](https://dwjshift.github.io/HinFlow)  
 **Area**: Robotics / Embodied AI  
-**Keywords**: Hierarchical Robotics, Point Flow Planning, Imitation Learning, Hindsight Relabeling, Online Self-Improvement
+**Keywords**: Hierarchical Robotics, Point Flow Planning, Imitation Learning, Hindsight Relabeling, Online Self-Improvement  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/translating_flow_to_policy_via_hindsight_online_imitation/](https://en.papernotes.org/ICLR2026/robotics/translating_flow_to_policy_via_hindsight_online_imitation/)  
 
 ## TL;DR
 HinFlow enables robots to interact with their environment guided by high-level point flow planners. By relabeling the **actual flows achieved** in each rollout as the intended goals, it provides supervision for training goal-conditioned imitation policies online. This approach achieves an 84% success rate with only 1–5 expert demonstrations, outperforming the strongest baseline by $1.45\times$.

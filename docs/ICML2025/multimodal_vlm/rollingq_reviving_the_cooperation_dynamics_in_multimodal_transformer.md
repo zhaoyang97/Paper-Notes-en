@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9bbfb999dffc2e94
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/multimodal_vlm/rollingq_reviving_the_cooperation_dynamics_in_multimodal_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/multimodal_vlm/rollingq_reviving_the_cooperation_dynamics_in_multimodal_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # RollingQ: Reviving the Cooperation Dynamics in Multimodal Transformer
 
 **Conference**: ICML2025  
 **arXiv**: [2506.11465](https://arxiv.org/abs/2506.11465)  
 **Code**: [GeWu-Lab/RollingQ_ICML2025](https://github.com/GeWu-Lab/RollingQ_ICML2025)  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal fusion, Attention mechanism, Modality bias, Dynamic fusion, Transformer
+**Keywords**: Multimodal fusion, Attention mechanism, Modality bias, Dynamic fusion, Transformer  
+**Web**: [https://en.papernotes.org/ICML2025/multimodal_vlm/rollingq_reviving_the_cooperation_dynamics_in_multimodal_transformer/](https://en.papernotes.org/ICML2025/multimodal_vlm/rollingq_reviving_the_cooperation_dynamics_in_multimodal_transformer/)  
 
 ## TL;DR
 

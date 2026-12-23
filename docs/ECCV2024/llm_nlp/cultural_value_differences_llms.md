@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 79f67f180fda4309
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_nlp/cultural_value_differences_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_nlp/cultural_value_differences_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cultural Value Differences of LLMs: Prompt, Language, and Model Size
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.16891](https://arxiv.org/abs/2407.16891)  
 **Code**: None  
 **Area**: LLM / NLP / AI Safety  
-**Keywords**: Cultural Values, Large Language Models, Hofstede, Multilingual Bias, Model Behavioral Analysis
+**Keywords**: Cultural Values, Large Language Models, Hofstede, Multilingual Bias, Model Behavioral Analysis  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_nlp/cultural_value_differences_llms/](https://en.papernotes.org/ECCV2024/llm_nlp/cultural_value_differences_llms/)  
 
 ## TL;DR
 

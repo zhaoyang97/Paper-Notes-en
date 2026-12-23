@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fe67c908c86d30c9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/evolving_contextual_safety_in_multi-modal_large_language_models_via_inference-ti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/evolving_contextual_safety_in_multi-modal_large_language_models_via_inference-ti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evolving Contextual Safety in Multi-Modal Large Language Models via Inference-Time Self-Reflective Memory
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.15800](https://arxiv.org/abs/2603.15800)  
 **Code**: [https://EchoSafe-mllm.github.io](https://EchoSafe-mllm.github.io)  
 **Area**: Multi-modal VLM  
-**Keywords**: MLLM Safety, Contextual Safety, Self-Reflective Memory, Inference-Time Defense, Safety Benchmark
+**Keywords**: MLLM Safety, Contextual Safety, Self-Reflective Memory, Inference-Time Defense, Safety Benchmark  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/evolving_contextual_safety_in_multi-modal_large_language_models_via_inference-ti/](https://en.papernotes.org/CVPR2026/vlm_reasoning/evolving_contextual_safety_in_multi-modal_large_language_models_via_inference-ti/)  
 
 ## TL;DR
 This paper introduces the MM-SafetyBench++ benchmark and the EchoSafe framework, which accumulates safety insights through a self-reflective memory bank maintained at inference time. This allows MLLMs to distinguish between scenarios with similar appearances but different safety intents based on context, improving contextual safety without requiring additional training.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dcb676f541e5774f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/gradient_descent_as_loss_landscape_navigation_a_normative_framework_for_deriving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/gradient_descent_as_loss_landscape_navigation_a_normative_framework_for_deriving/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gradient Descent as Loss Landscape Navigation: a Normative Framework for Deriving Learning Rules
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.26997](https://arxiv.org/abs/2510.26997)  
 **Code**: None  
 **Area**: Optimization Theory / Learning Rules
-**Keywords**: learning rules, optimal control, loss landscape navigation, momentum, adaptive optimizers
+**Keywords**: learning rules, optimal control, loss landscape navigation, momentum, adaptive optimizers  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/gradient_descent_as_loss_landscape_navigation_a_normative_framework_for_deriving/](https://en.papernotes.org/NeurIPS2025/optimization/gradient_descent_as_loss_landscape_navigation_a_normative_framework_for_deriving/)  
 
 ## TL;DR
 

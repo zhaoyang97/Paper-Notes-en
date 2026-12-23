@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 159efdb1b89197b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/octonav_towards_generalist_embodied_navigation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/octonav_towards_generalist_embodied_navigation/) for clean math rendering, diagrams, and cross-venue search.
+
 # OctoNav: Towards Generalist Embodied Navigation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_OctoNav_Towards_Generalist_Embodied_Navigation_CVPR_2026_paper.html)  
 **Code**: https://buaa-colalab.github.io/OctoNav (Project Page)  
 **Area**: Embodied Navigation / VLA / Reinforcement Learning  
-**Keywords**: Generalist Navigation, Free-form Instructions, Think-Before-Action, VLA, GRPO
+**Keywords**: Generalist Navigation, Free-form Instructions, Think-Before-Action, VLA, GRPO  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/octonav_towards_generalist_embodied_navigation/](https://en.papernotes.org/CVPR2026/robotics/octonav_towards_generalist_embodied_navigation/)  
 
 ## TL;DR
 OctoNav unifies five fragmented navigation tasks—ObjNav, PointNav, ImgNav, Ins-ImgNav, and VLN—into a single "free-form, multi-modal, multi-capability" instruction format. The work releases OctoNav-Bench, containing 45k+ instruction-trajectory pairs, and the TBA-CoT dataset with reasoning chains. It introduces OctoNav-R1 (based on LLaMA-VID), a VLA model that "thinks before acting" trained via a three-stage Hybrid Training Paradigm (SFT, GRPO, and online RL), improving the overall success rate from the previous best of 9.2% to 19.4% in a unified setting.

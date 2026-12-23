@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4c68b0056e0b2af9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_understanding/measure_twice_cut_once_a_semantic-oriented_approach_to_video_temporal_localizati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_understanding/measure_twice_cut_once_a_semantic-oriented_approach_to_video_temporal_localizati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Measure Twice, Cut Once: A Semantic-Oriented Approach to Video Temporal Localization with Video LLMs
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 4c68b0056e0b2af9
 **Code**: [https://github.com/pangzss/MeCo](https://github.com/pangzss/MeCo)  
 **Area**: Video Understanding / Video Temporal Localization / Video LLM  
 **Keywords**: Temporal Localization, Video LLM, Structured Tokens, Contrastive Learning, Query-focused Captioning  
+**Web**: [https://en.papernotes.org/ICLR2026/video_understanding/measure_twice_cut_once_a_semantic-oriented_approach_to_video_temporal_localizati/](https://en.papernotes.org/ICLR2026/video_understanding/measure_twice_cut_once_a_semantic-oriented_approach_to_video_temporal_localizati/)  
 
 ## TL;DR
 MeCo abandons the mainstream paradigm of "letting Video LLMs directly output boundary timestamps" in favor of a semantic-driven approach using structured tokens + query-focused captioning + contrastive grounding. By reframing video temporal localization as "understanding semantic structure before cutting segments," it consistently outperforms timestamp-generation methods across 9 tasks.

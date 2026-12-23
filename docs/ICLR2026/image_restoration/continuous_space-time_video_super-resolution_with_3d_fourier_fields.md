@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7405314f0966cf52
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/continuous_space-time_video_super-resolution_with_3d_fourier_fields/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/continuous_space-time_video_super-resolution_with_3d_fourier_fields/) for clean math rendering, diagrams, and cross-venue search.
+
 # Continuous Space-Time Video Super-Resolution with 3D Fourier Fields
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=bLmImy7g1w](https://openreview.net/forum?id=bLmImy7g1w)  
 **Code**: Project Page https://v3vsr.github.io  
 **Area**: Video Restoration / Continuous Space-Time Super-Resolution  
-**Keywords**: Video Super-Resolution, Continuous Representation, Fourier Fields, Anti-aliasing, Space-time Modeling
+**Keywords**: Video Super-Resolution, Continuous Representation, Fourier Fields, Anti-aliasing, Space-time Modeling  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/continuous_space-time_video_super-resolution_with_3d_fourier_fields/](https://en.papernotes.org/ICLR2026/image_restoration/continuous_space-time_video_super-resolution_with_3d_fourier_fields/)  
 
 ## TL;DR
 This paper proposes V3, which utilizes a unified 3D Video Fourier Field (VFF) to represent video directly as a sum of sinusoids in $(x,y,t)$ space. By discarding the fragmented and fragile "Spatial INR + Optical Flow Warp" paradigm, it transforms super-resolution at arbitrary spatial and temporal scales into a single continuous sampling process. Furthermore, it enables the closed-form incorporation of a Gaussian Point Spread Function (PSF) for anti-aliasing, achieving a PSNR improvement of approximately 1.5–2 dB across multiple benchmarks while being faster and more memory-efficient.

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 41084da71e42d886
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/a_faster_path_to_continual_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/a_faster_path_to_continual_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Faster Path to Continual Learning
 
 **Conference**: CVPR 2026  
 **Code**: Not yet public (implemented based on PILOT / C-Flat repositories)  
 **Area**: Continual Learning / Optimizer / Flat Minima  
-**Keywords**: Continual Learning, C-Flat, Sharpness-Aware Minimization, Direction-Invariant Gradient, Adaptive Triggering
+**Keywords**: Continual Learning, C-Flat, Sharpness-Aware Minimization, Direction-Invariant Gradient, Adaptive Triggering  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/a_faster_path_to_continual_learning/](https://en.papernotes.org/CVPR2026/self_supervised/a_faster_path_to_continual_learning/)  
 
 ## TL;DR
 To address the issue of the C-Flat optimizer being too slow due to calculating three additional gradients per step, this paper identifies "direction-invariant" components within the first-order flatness gradients. These components are cached and reused in subsequent steps to skip redundant perturbation gradient calculations. Combined with a linear scheduler that gradually increases the skip interval as tasks progress and an adaptive trigger based on gradient statistics, C-Flat Turbo achieves 1.0×~1.25× speedup over C-Flat (recovering throughput from ~27% to ~60%) while maintaining or even slightly improving accuracy.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 531b743513481536
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/certified_human_trajectory_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/certified_human_trajectory_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Certified Human Trajectory Prediction
 
 **Conference**: CVPR 2025  
 **arXiv**: [2403.13778](https://arxiv.org/abs/2403.13778)  
 **Code**: [https://s-attack.github.io/](https://s-attack.github.io/)  
 **Area**: Autonomous Driving / Trajectory Prediction  
-**Keywords**: Certified Robustness, Trajectory Prediction, Randomized Smoothing, Diffusion Denoiser, Adversarial Attack Defense
+**Keywords**: Certified Robustness, Trajectory Prediction, Randomized Smoothing, Diffusion Denoiser, Adversarial Attack Defense  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/certified_human_trajectory_prediction/](https://en.papernotes.org/CVPR2025/autonomous_driving/certified_human_trajectory_prediction/)  
 
 ## TL;DR
 

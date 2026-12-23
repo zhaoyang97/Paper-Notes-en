@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 5fe88690549cd4ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/multi-agent_guided_policy_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/multi-agent_guided_policy_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Agent Guided Policy Optimization
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 5fe88690549cd4ac
 **Code**: Implemented based on the JAX MARL library Mava (independent repository not public in the paper)  
 **Area**: reinforcement_learning (Cooperative Multi-Agent Reinforcement Learning / MARL)  
 **Keywords**: CTDE, Multi-Agent Reinforcement Learning, Autoregressive Joint Policy, Teacher-Student Distillation, Monotonic Policy Improvement, Policy Mirror Descent  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/multi-agent_guided_policy_optimization/](https://en.papernotes.org/ICLR2026/reinforcement_learning/multi-agent_guided_policy_optimization/)  
 
 ## TL;DR
 MAGPO utilizes an **autoregressive joint "guider" policy** for centralized coordinated exploration and constrains it via KL alignment to within the reach of decentralized "learner" policies. This preserves CTDE deployability while providing theoretical guarantees for monotonic policy improvement.

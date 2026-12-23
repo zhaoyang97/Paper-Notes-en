@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 201f7dd117a1c1f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/shop-r1_rewarding_llms_to_simulate_human_behavior_in_online_shopping_via_reinfor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/shop-r1_rewarding_llms_to_simulate_human_behavior_in_online_shopping_via_reinfor/) for clean math rendering, diagrams, and cross-venue search.
+
 # Shop-R1: Rewarding LLMs to Simulate Human Behavior in Online Shopping via Reinforcement Learning
 
 ## Meta Information
@@ -17,6 +20,7 @@ content_hash: 201f7dd117a1c1f1
 - **Code**: [https://damon-demon.github.io/shop-r1.html](https://damon-demon.github.io/shop-r1.html)
 - **Area**: Reinforcement Learning
 - **Keywords**: LLM, reinforcement learning, human behavior simulation, online shopping, hierarchical reward, GRPO
+- **Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/shop-r1_rewarding_llms_to_simulate_human_behavior_in_online_shopping_via_reinfor/](https://en.papernotes.org/ICLR2026/reinforcement_learning/shop-r1_rewarding_llms_to_simulate_human_behavior_in_online_shopping_via_reinfor/)
 
 ## TL;DR
 The authors propose Shop-R1, a framework that utilizes a hierarchical reward mechanism and difficulty-aware scaling in reinforcement learning to significantly enhance the ability of LLMs to simulate real human online shopping behavior. Compared to SFT baselines, it achieves an improvement of over 65% in exact action matching.

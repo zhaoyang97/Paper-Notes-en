@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c177363d1c9898b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/sample_smart_not_hard_correctness-first_decoding_for_better_reasoning_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/sample_smart_not_hard_correctness-first_decoding_for_better_reasoning_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sample Smart, Not Hard: Correctness-First Decoding for Better Reasoning in LLMs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=pNwCWIBHBC](https://openreview.net/forum?id=pNwCWIBHBC)  
 **Code**: https://github.com/xueyan-lii/Sample-Smart-Not-Hard  
 **Area**: LLM Reasoning  
-**Keywords**: Decoding strategy, truncation sampling, uncertainty, calibration, reasoning tasks
+**Keywords**: Decoding strategy, truncation sampling, uncertainty, calibration, reasoning tasks  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/sample_smart_not_hard_correctness-first_decoding_for_better_reasoning_in_llms/](https://en.papernotes.org/ICLR2026/llm_reasoning/sample_smart_not_hard_correctness-first_decoding_for_better_reasoning_in_llms/)  
 
 ## TL;DR
 This paper argues that the intuition "low confidence steps = worth more exploration" is incorrect for reasoning tasks. It proposes that decoding truncation should be calibrated based on token "correctness" rather than "probability": specifically, by reverting to greedy (Greedy-Threshold) when confidence is extremely low and using a training-free calibration grid to map probabilities to correctness for dynamic truncation (Calibrated-TopK / Calibrated-$\varepsilon$). This approach yields stable gains across several reasoning benchmarks, with AIME improving by up to approximately 6%.

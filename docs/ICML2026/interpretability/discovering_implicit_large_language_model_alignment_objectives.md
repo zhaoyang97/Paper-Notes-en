@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a44963201f715893
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/discovering_implicit_large_language_model_alignment_objectives/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/discovering_implicit_large_language_model_alignment_objectives/) for clean math rendering, diagrams, and cross-venue search.
+
 # Discovering Implicit Large Language Model Alignment Objectives
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.15338](https://arxiv.org/abs/2602.15338)  
 **Code**: Not yet public  
 **Area**: Interpretability / RLHF Alignment / Reward Model Interpretation  
-**Keywords**: Alignment Objective Discovery, Reward Model Interpretability, Matching Pursuit, LLM-as-a-Judge, Implicit Misalignment
+**Keywords**: Alignment Objective Discovery, Reward Model Interpretability, Matching Pursuit, LLM-as-a-Judge, Implicit Misalignment  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/discovering_implicit_large_language_model_alignment_objectives/](https://en.papernotes.org/ICML2026/interpretability/discovering_implicit_large_language_model_alignment_objectives/)  
 
 ## TL;DR
 Obj-Disco reverse-engineers opaque reward signals from RLHF/GRPO into a sparse linear combination of natural language objectives (DIR) along the "model checkpoint trajectory." By utilizing a Matching Pursuit-style greedy approach combined with dual LLM-as-Judge verification, it stably recovers >90% of reward behavior across multiple tasks and models, uncovering hidden misalignment drivers such as "relaxed restrictions on discussing illegal activities."

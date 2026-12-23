@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e9778c77333f9a35
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/circuit_compositions_modular_structures/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/circuit_compositions_modular_structures/) for clean math rendering, diagrams, and cross-venue search.
+
 # Circuit Compositions: Exploring Modular Structures in Transformer-Based Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.01434](https://arxiv.org/abs/2410.01434)  
 **Code**: [https://github.com/mainlp/circuit-compositions](https://github.com/mainlp/circuit-compositions)  
 **Area**: LLM/NLP  
-**Keywords**: Mechanistic Interpretability, Circuit Discovery, Modular Structures, Continuous Sparsification, Subnetwork Composition
+**Keywords**: Mechanistic Interpretability, Circuit Discovery, Modular Structures, Continuous Sparsification, Subnetwork Composition  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/circuit_compositions_modular_structures/](https://en.papernotes.org/ACL2025/llm_nlp/circuit_compositions_modular_structures/)  
 
 ## TL;DR
 By identifying circuits for 10 compositional string editing operations on the PCFG SET dataset, the modular relationships between functionally related circuits in Transformers are investigated. It is found that functionally similar circuits exhibit significant node overlap and cross-task fidelity, and that circuits can be combined via set operations (union) to represent more complex functions beyond the capability of individual circuits.

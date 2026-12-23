@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 698197675b76f566
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/clustermark_towards_robust_watermarking_for_autoregressive_image_generators_with/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/clustermark_towards_robust_watermarking_for_autoregressive_image_generators_with/) for clean math rendering, diagrams, and cross-venue search.
+
 # ClusterMark: Towards Robust Watermarking for Autoregressive Image Generators with Visual Token Clustering
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 698197675b76f566
 **Code**: [https://github.com/lukovnikov/ClusterMark](https://github.com/lukovnikov/ClusterMark)  
 **Area**: Safety  
 **Keywords**: Autoregressive Image Generation, Watermark Detection, Visual Token Clustering, Robust Watermarking, VQ-VAE  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/clustermark_towards_robust_watermarking_for_autoregressive_image_generators_with/](https://en.papernotes.org/CVPR2026/llm_safety/clustermark_towards_robust_watermarking_for_autoregressive_image_generators_with/)  
 
 ## TL;DR
 

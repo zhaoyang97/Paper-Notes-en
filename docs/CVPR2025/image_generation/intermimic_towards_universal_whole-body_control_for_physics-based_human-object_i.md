@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0e651c5deb055e09
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/intermimic_towards_universal_whole-body_control_for_physics-based_human-object_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/intermimic_towards_universal_whole-body_control_for_physics-based_human-object_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # InterMimic: Towards Universal Whole-Body Control for Physics-Based Human-Object Interactions
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.20390](https://arxiv.org/abs/2502.20390)  
 **Code**: [https://sirui-xu.github.io/InterMimic](https://sirui-xu.github.io/InterMimic)  
 **Area**: Image Generation  
-**Keywords**: Physics Simulation, Human-Object Interaction, Motion Mimicking, Teacher-Student Distillation, Whole-Body Control
+**Keywords**: Physics Simulation, Human-Object Interaction, Motion Mimicking, Teacher-Student Distillation, Whole-Body Control  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/intermimic_towards_universal_whole-body_control_for_physics-based_human-object_i/](https://en.papernotes.org/CVPR2025/image_generation/intermimic_towards_universal_whole-body_control_for_physics-based_human-object_i/)  
 
 ## TL;DR
 InterMimic proposes a curriculum-driven teacher-student distillation framework, achieving for the first time learning diverse whole-body physical human-object interaction skills from large-scale imperfect MoCap data using a single policy. It first "perfects" each motion subset through teacher policies, then distills them into a student policy, and leverages RL fine-tuning to transcend simple imitation, ultimately supporting zero-shot generalization and seamless integration with motion generators.

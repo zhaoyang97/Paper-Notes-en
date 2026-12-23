@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: babfdf19e4568bac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/internalizing_agency_from_reflective_experience/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/internalizing_agency_from_reflective_experience/) for clean math rendering, diagrams, and cross-venue search.
+
 # Internalizing Agency from Reflective Experience
 
 **Conference**: ICML 2026  
 **arXiv**: [2603.16843](https://arxiv.org/abs/2603.16843)  
 **Code**: Not publicly available  
 **Area**: LLM Agent / Long-horizon Interaction Training  
-**Keywords**: agentic LLM, reflective experience, rollback exploration, experience distillation, Pass@k
+**Keywords**: agentic LLM, reflective experience, rollback exploration, experience distillation, Pass@k  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/internalizing_agency_from_reflective_experience/](https://en.papernotes.org/ICML2026/llm_agent/internalizing_agency_from_reflective_experience/)  
 
 ## TL;DR
 This paper proposes the LEAFE framework, which enables LLM agents to generate "failure $\to$ rollback $\to$ correction $\to$ success" experience data through reflection on failed trajectories. It then distills feedback-grounded recovery capabilities via SFT. This approach improves Pass@128 by up to 14% on long-horizon tasks such as CodeContests, WebShop, and ALFWorld, significantly outperforming outcome-driven RL methods like GRPO.

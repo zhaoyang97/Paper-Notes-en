@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 94e57d15b1c2e87f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/representing_local_protein_environments_with_machine_learning_force_fields/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/representing_local_protein_environments_with_machine_learning_force_fields/) for clean math rendering, diagrams, and cross-venue search.
+
 # Representing Local Protein Environments with Machine Learning Force Fields
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=9ZogcRkhoG](https://openreview.net/forum?id=9ZogcRkhoG)  
 **Code**: https://github.com/mb012/MLFF_representation  
 **Area**: Computational Biology / Representation Learning / Protein Modeling  
-**Keywords**: Machine Learning Force Fields, Local Protein Environments, Representation Learning, NMR Chemical Shifts, Uncertainty Estimation
+**Keywords**: Machine Learning Force Fields, Local Protein Environments, Representation Learning, NMR Chemical Shifts, Uncertainty Estimation  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/representing_local_protein_environments_with_machine_learning_force_fields/](https://en.papernotes.org/ICLR2026/computational_biology/representing_local_protein_environments_with_machine_learning_force_fields/)  
 
 ## TL;DR
 This paper repurposes intermediate layer embeddings from Machine Learning Force Fields (MLFFs), originally intended for predicting energy and forces, as general-purpose representations of local protein environments. By extracting features of atoms within a 5Å neighborhood centered on a residue from a frozen pre-trained MLFF, the authors demonstrate that biochemical information such as secondary structure, amino acid identity, and protonation states is organized zero-shot. This approach achieves SOTA results on downstream tasks like pKa and NMR chemical shift prediction and enables uncertainty estimation via likelihood calculations.

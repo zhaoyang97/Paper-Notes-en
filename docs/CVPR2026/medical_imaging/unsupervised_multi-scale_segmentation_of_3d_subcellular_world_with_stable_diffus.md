@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: c98e45cedde09470
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/unsupervised_multi-scale_segmentation_of_3d_subcellular_world_with_stable_diffus/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/unsupervised_multi-scale_segmentation_of_3d_subcellular_world_with_stable_diffus/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unsupervised Multi-Scale Segmentation of 3D Subcellular World with Stable Diffusion Foundation Model
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Uddin_Unsupervised_Multi-Scale_Segmentation_of_3D_Subcellular_World_with_Stable_Diffusion_CVPR_2026_paper.html)  
 **Area**: Medical Imaging  
-**Keywords**: Cryo-electron tomography, unsupervised segmentation, Stable Diffusion features, spectral clustering, subcellular structures
+**Keywords**: Cryo-electron tomography, unsupervised segmentation, Stable Diffusion features, spectral clustering, subcellular structures  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/unsupervised_multi-scale_segmentation_of_3d_subcellular_world_with_stable_diffus/](https://en.papernotes.org/CVPR2026/medical_imaging/unsupervised_multi-scale_segmentation_of_3d_subcellular_world_with_stable_diffus/)  
 
 ## TL;DR
 Without training or manual annotation, this work directly utilizes attention features from a pre-trained Stable Diffusion model for spectral clustering, combined with heuristic feature aggregation and adaptive thresholding. This framework segments multi-scale subcellular structures—ranging from large membranes to small ribosomes—in cryo-electron tomograms (cryo-ET). Downstream models trained on the resulting pseudo-labels approach the performance of expert manual annotations.

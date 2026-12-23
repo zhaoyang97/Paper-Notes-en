@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eb29615f0f29c953
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/vlm_reasoning/reasoning_limitations_of_multimodal_large_language_models_a_case_study_of_bongar/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/vlm_reasoning/reasoning_limitations_of_multimodal_large_language_models_a_case_study_of_bongar/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reasoning Limitations of Multimodal Large Language Models. A Case Study of Bongard Problems
 
 **Conference**: ICML 2025  
 **arXiv**: [2411.01173](https://arxiv.org/abs/2411.01173)  
 **Code**: [GitHub](https://github.com/pavonism/bongard-rwr)  
 **Area**: Multimodal Reasoning Evaluation / Abstract Visual Reasoning  
-**Keywords**: Bongard Problems, abstract visual reasoning, MLLM evaluation, Bongard-RWR, few-shot concept learning
+**Keywords**: Bongard Problems, abstract visual reasoning, MLLM evaluation, Bongard-RWR, few-shot concept learning  
+**Web**: [https://en.papernotes.org/ICML2025/vlm_reasoning/reasoning_limitations_of_multimodal_large_language_models_a_case_study_of_bongar/](https://en.papernotes.org/ICML2025/vlm_reasoning/reasoning_limitations_of_multimodal_large_language_models_a_case_study_of_bongar/)  
 
 ## TL;DR
 

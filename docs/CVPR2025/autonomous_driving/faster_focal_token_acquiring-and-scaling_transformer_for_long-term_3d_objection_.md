@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 488cb2efc8194720
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/faster_focal_token_acquiring-and-scaling_transformer_for_long-term_3d_objection_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/faster_focal_token_acquiring-and-scaling_transformer_for_long-term_3d_objection_/) for clean math rendering, diagrams, and cross-venue search.
+
 # FASTer: Focal Token Acquiring-and-Scaling Transformer for Long-term 3D Object Detection
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.01899](https://arxiv.org/abs/2503.01899)  
 **Code**: [MSunDYY/FASTer](https://github.com/MSunDYY/FASTer)  
 **Area**: Autonomous Driving  
-**Keywords**: 3D object detection, temporal fusion, focal tokens, adaptive scaling, grouped hierarchical fusion, point cloud sequences
+**Keywords**: 3D object detection, temporal fusion, focal tokens, adaptive scaling, grouped hierarchical fusion, point cloud sequences  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/faster_focal_token_acquiring-and-scaling_transformer_for_long-term_3d_objection_/](https://en.papernotes.org/CVPR2025/autonomous_driving/faster_focal_token_acquiring-and-scaling_transformer_for_long-term_3d_objection_/)  
 
 ## TL;DR
 

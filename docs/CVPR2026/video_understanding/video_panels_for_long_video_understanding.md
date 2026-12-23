@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 95b7fb0166c7480c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/video_panels_for_long_video_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/video_panels_for_long_video_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Video Panels for Long Video Understanding
 
 **Conference**: CVPR 2026  
 **arXiv**: [2509.23724](https://arxiv.org/abs/2509.23724)  
 **Code**: https://fedespu.github.io/Video-Panels  
 **Area**: Video Understanding / Multimodal VLM  
-**Keywords**: Long Video Understanding, Visual Prompting, Temporal Resolution, Training-free, Video QA
+**Keywords**: Long Video Understanding, Visual Prompting, Temporal Resolution, Training-free, Video QA  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/video_panels_for_long_video_understanding/](https://en.papernotes.org/CVPR2026/video_understanding/video_panels_for_long_video_understanding/)  
 
 ## TL;DR
 The authors propose tiling multiple adjacent video frames together into a single "comic-style" panel image to trade spatial resolution for temporal resolution. This approach improves the long video understanding capabilities of existing VLMs—increasing VideoLLaMA 3's QA accuracy by 19.4% on the TimeScope (Long) benchmark—without modifying architectures, additional training, or adding parameters.

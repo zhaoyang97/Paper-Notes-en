@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 60b1384eb02776d8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/thinking_in_dynamics_how_multimodal_large_language_models_perceive_track_and_rea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/thinking_in_dynamics_how_multimodal_large_language_models_perceive_track_and_rea/) for clean math rendering, diagrams, and cross-venue search.
+
 # Thinking in Dynamics: How Multimodal Large Language Models Perceive, Track, and Reason Dynamics in Physical 4D World
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.12746](https://arxiv.org/abs/2603.12746)  
 **Code**: [https://dyn-bench.github.io/](https://dyn-bench.github.io/)  
 **Area**: Multimodal VLM / Video Spatio-temporal Reasoning  
-**Keywords**: 4D dynamics, Dyn-Bench benchmark, spatio-temporal reasoning, dynamic grounding, MLLM evaluation
+**Keywords**: 4D dynamics, Dyn-Bench benchmark, spatio-temporal reasoning, dynamic grounding, MLLM evaluation  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/thinking_in_dynamics_how_multimodal_large_language_models_perceive_track_and_rea/](https://en.papernotes.org/CVPR2026/vlm_reasoning/thinking_in_dynamics_how_multimodal_large_language_models_perceive_track_and_rea/)  
 
 ## TL;DR
 This paper introduces Dyn-Bench—a large-scale benchmark for dynamic understanding of the physical 4D world (comprising 1k videos, 7k VQA pairs, and 3k dynamic grounding pairs). It systematically evaluates the spatio-temporal reasoning capabilities of general-purpose, spatial-aware, and region-level MLLMs, revealing that existing models fail to maintain consistency between reasoning and grounding. The authors propose two structured integration methods, Mask-Guided Fusion and ST-TCM, to significantly enhance dynamic perception.

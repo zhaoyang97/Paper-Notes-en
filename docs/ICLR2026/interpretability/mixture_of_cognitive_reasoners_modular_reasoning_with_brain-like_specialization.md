@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 824b3b22b5d8f0e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/mixture_of_cognitive_reasoners_modular_reasoning_with_brain-like_specialization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/mixture_of_cognitive_reasoners_modular_reasoning_with_brain-like_specialization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mixture of Cognitive Reasoners: Modular Reasoning with Brain-Like Specialization
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 824b3b22b5d8f0e2
 **Code**: [cognitive-reasoners.epfl.ch](https://cognitive-reasoners.epfl.ch)  
 **Area**: Interpretability / Modular Language Models / Cognitive Neuroscience-inspired  
 **Keywords**: Functional Specialization, Brain-inspired Architecture, Mixture-of-Experts, Controllable Generation, Causal Ablation  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/mixture_of_cognitive_reasoners_modular_reasoning_with_brain-like_specialization/](https://en.papernotes.org/ICLR2026/interpretability/mixture_of_cognitive_reasoners_modular_reasoning_with_brain-like_specialization/)  
 
 ## TL;DR
 Each layer of a pre-trained LLM is decomposed into four expert modules corresponding to the human brain's cognitive networks: "Language, Logic, Social, and World Knowledge." Using a three-stage curriculum training process, this brain-like functional specialization is "forced" out, resulting in MICRO—a modular language model that is interpretable, allows for behavioral regulation via expert routing during inference, and maintains reasoning performance.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fc80ede7f5e0e97f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/dison_decentralized_isolation_networks_for_out-of-distribution_detection_in_medi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/dison_decentralized_isolation_networks_for_out-of-distribution_detection_in_medi/) for clean math rendering, diagrams, and cross-venue search.
+
 # DIsoN: Decentralized Isolation Networks for Out-of-Distribution Detection in Medical Imaging
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.09024](https://arxiv.org/abs/2506.09024)  
 **Code**: [GitHub](https://github.com/FelixWag/DIsoN)  
 **Area**: Medical Imaging
-**Keywords**: OOD detection, decentralized learning, isolation networks, medical imaging safety, privacy preservation
+**Keywords**: OOD detection, decentralized learning, isolation networks, medical imaging safety, privacy preservation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/dison_decentralized_isolation_networks_for_out-of-distribution_detection_in_medi/](https://en.papernotes.org/NeurIPS2025/medical_imaging/dison_decentralized_isolation_networks_for_out-of-distribution_detection_in_medi/)  
 
 ## TL;DR
 This paper proposes Decentralized Isolation Networks (DIsoN), which detects OOD samples by training a binary classifier to "isolate" a test sample from training data, and leverages training data information without sharing it through decentralized parameter exchange. The method achieves state-of-the-art performance across 12 OOD detection tasks on 4 medical imaging datasets.

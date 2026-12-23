@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 75bb989ba1077a9a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/volumetric_surfaces_representing_fuzzy_geometries_with_layered_meshes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/volumetric_surfaces_representing_fuzzy_geometries_with_layered_meshes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Volumetric Surfaces: Representing Fuzzy Geometries with Layered Meshes
 
 **Conference**: CVPR 2025  
 **arXiv**: [2409.02482](https://arxiv.org/abs/2409.02482)  
 **Code**: [autonomousvision.github.io/volsurfs](https://autonomousvision.github.io/volsurfs)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Multi-layered meshes, volumetric surfaces, fuzzy geometry, real-time rendering, mobile rendering
+**Keywords**: Multi-layered meshes, volumetric surfaces, fuzzy geometry, real-time rendering, mobile rendering  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/volumetric_surfaces_representing_fuzzy_geometries_with_layered_meshes/](https://en.papernotes.org/CVPR2025/3d_reconstruction/volumetric_surfaces_representing_fuzzy_geometries_with_layered_meshes/)  
 
 ## TL;DR
 

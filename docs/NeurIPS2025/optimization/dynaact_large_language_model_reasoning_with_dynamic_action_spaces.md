@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c149933376e3bb88
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/dynaact_large_language_model_reasoning_with_dynamic_action_spaces/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/dynaact_large_language_model_reasoning_with_dynamic_action_spaces/) for clean math rendering, diagrams, and cross-venue search.
+
 # DynaAct: Large Language Model Reasoning with Dynamic Action Spaces
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.08043](https://arxiv.org/abs/2511.08043)  
 **Code**: [https://github.com/zhaoxlpku/DynaAct](https://github.com/zhaoxlpku/DynaAct)  
 **Area**: LLM Reasoning / Decision Optimization
-**Keywords**: Dynamic Action Space, Submodular Function, MCTS, LLM Reasoning, Subset Selection
+**Keywords**: Dynamic Action Space, Submodular Function, MCTS, LLM Reasoning, Subset Selection  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/dynaact_large_language_model_reasoning_with_dynamic_action_spaces/](https://en.papernotes.org/NeurIPS2025/optimization/dynaact_large_language_model_reasoning_with_dynamic_action_spaces/)  
 
 ## TL;DR
 DynaAct frames action space construction in LLM reasoning as a subset selection problem, dynamically assembling a compact action space at each step via a submodular function that balances utility and diversity. It outperforms rStar, RAP, and other baselines on 6 benchmarks, surpassing rStar by 6.8% on MATH-500.

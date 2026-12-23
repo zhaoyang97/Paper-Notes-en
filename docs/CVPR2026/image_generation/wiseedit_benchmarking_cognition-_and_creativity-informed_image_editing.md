@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aafda6ca051f7549
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/wiseedit_benchmarking_cognition-_and_creativity-informed_image_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/wiseedit_benchmarking_cognition-_and_creativity-informed_image_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # WiseEdit: Benchmarking Cognition- and Creativity-Informed Image Editing
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Pan_WiseEdit_Benchmarking_Cognition-_and_Creativity-Informed_Image_Editing_CVPR_2026_paper.html)  
 **Code**: https://github.com/beepkh/WiseEdit (Dataset available on HuggingFace `123123chen/WiseEdit-Benchmark`)  
 **Area**: Image Editing / Benchmarking / Multimodal Generation  
-**Keywords**: Image Editing, Cognition and Creativity, Knowledge-Intensive Evaluation, Multi-image Input, GPT-4o Evaluation
+**Keywords**: Image Editing, Cognition and Creativity, Knowledge-Intensive Evaluation, Multi-image Input, GPT-4o Evaluation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/wiseedit_benchmarking_cognition-_and_creativity-informed_image_editing/](https://en.papernotes.org/CVPR2026/image_generation/wiseedit_benchmarking_cognition-_and_creativity-informed_image_editing/)  
 
 ## TL;DR
 WiseEdit decomposes instructive image editing into a three-level cognitive process of "Awareness—Interpretation—Imagination" paired with three categories of knowledge ("Declarative/Procedural/Metacognitive"). It constructs a challenging benchmark of 1,220 Chinese-English bilingual cases, including 26% multi-image inputs. Using GPT-4o for scoring across five dimensions—including self-developed Knowledge Fidelity (KF) and Creative Fusion (CF)—the study systematically exposes the shortcomings of current SOTA editing models in knowledge reasoning and compositional creation.

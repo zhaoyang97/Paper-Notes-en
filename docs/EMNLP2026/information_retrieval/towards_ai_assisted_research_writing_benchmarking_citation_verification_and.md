@@ -14,6 +14,9 @@ date: 2026-11-10
 content_hash: fe6a09c2b893aa1f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/information_retrieval/towards_ai_assisted_research_writing_benchmarking_citation_verification_and/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/information_retrieval/towards_ai_assisted_research_writing_benchmarking_citation_verification_and/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards AI-Assisted Research Writing: Benchmarking Citation Verification and Claim Grounding
 
 **Conference**: EMNLP 2026  
@@ -21,6 +24,7 @@ content_hash: fe6a09c2b893aa1f
 **Code**: [https://kgarg8.github.io/emnlp26-sciig/](https://kgarg8.github.io/emnlp26-sciig/)  
 **Area**: Information Retrieval & RAG  
 **Keywords**: scientific introduction generation, citation verification, claim grounding, retrieval-augmented generation, multi-dimensional evaluation  
+**Web**: [https://en.papernotes.org/EMNLP2026/information_retrieval/towards_ai_assisted_research_writing_benchmarking_citation_verification_and/](https://en.papernotes.org/EMNLP2026/information_retrieval/towards_ai_assisted_research_writing_benchmarking_citation_verification_and/)  
 
 ## TL;DR
 This paper introduces the first large-scale benchmark and evaluation framework for Scientific Introduction Generation (SciIG), comprising 3,900 top-tier papers and a 30-metric multi-channel suite that systematically diagnoses modern LLMs across citation correctness, factuality, and rhetorical argumentation.

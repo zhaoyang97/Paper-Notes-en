@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ec66216885993088
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/backdoor_attacks_on_open_vocabulary_object_detectors_via_multi-modal_prompt_tuni/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/backdoor_attacks_on_open_vocabulary_object_detectors_via_multi-modal_prompt_tuni/) for clean math rendering, diagrams, and cross-venue search.
+
 # Backdoor Attacks on Open Vocabulary Object Detectors via Multi-Modal Prompt Tuning
 
 **Conference**: AAAI2026  
 **arXiv**: [2511.12735](https://arxiv.org/abs/2511.12735)  
 **Code**: [rajankita/TrAP](https://github.com/rajankita/TrAP)  
 **Area**: Autonomous Driving  
-**Keywords**: backdoor attack, open-vocabulary object detection, prompt tuning, Grounding DINO, GLIP, adversarial security
+**Keywords**: backdoor attack, open-vocabulary object detection, prompt tuning, Grounding DINO, GLIP, adversarial security  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/backdoor_attacks_on_open_vocabulary_object_detectors_via_multi-modal_prompt_tuni/](https://en.papernotes.org/AAAI2026/autonomous_driving/backdoor_attacks_on_open_vocabulary_object_detectors_via_multi-modal_prompt_tuni/)  
 
 ## TL;DR
 

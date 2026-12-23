@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 4c8082ff65bafeeb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_reasoning/proofcompass_enhancing_specialized_provers_with_llm_guidance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_reasoning/proofcompass_enhancing_specialized_provers_with_llm_guidance/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProofCompass: Enhancing Specialized Provers with LLM Guidance
 
 **Conference**: ICML 2025 (AI for MATH Workshop)  
@@ -23,6 +26,7 @@ content_hash: 4c8082ff65bafeeb
 **Code**: —  
 **Area**: LLM Reasoning / Formal Theorem Proving / Mathematical Reasoning  
 **Keywords**: Formal Theorem Proving, Hybrid Methodology, DeepSeek-Prover, LLM Guidance, Lemma Decomposition, miniF2F  
+**Web**: [https://en.papernotes.org/ICML2025/llm_reasoning/proofcompass_enhancing_specialized_provers_with_llm_guidance/](https://en.papernotes.org/ICML2025/llm_reasoning/proofcompass_enhancing_specialized_provers_with_llm_guidance/)  
 
 ## TL;DR
 

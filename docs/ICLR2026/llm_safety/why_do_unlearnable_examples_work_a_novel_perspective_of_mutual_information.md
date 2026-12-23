@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 885c39d44fe3f5ee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/why_do_unlearnable_examples_work_a_novel_perspective_of_mutual_information/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/why_do_unlearnable_examples_work_a_novel_perspective_of_mutual_information/) for clean math rendering, diagrams, and cross-venue search.
+
 # Why Do Unlearnable Examples Work: A Novel Perspective of Mutual Information
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.03725](https://arxiv.org/abs/2603.03725)  
 **Code**: [github.com/hala64/mi-ue](https://github.com/hala64/mi-ue)  
 **Area**: Safety  
-**Keywords**: Unlearnable Examples, Mutual Information, Data Poisoning, Covariance Reduction, Privacy Protection
+**Keywords**: Unlearnable Examples, Mutual Information, Data Poisoning, Covariance Reduction, Privacy Protection  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/why_do_unlearnable_examples_work_a_novel_perspective_of_mutual_information/](https://en.papernotes.org/ICLR2026/llm_safety/why_do_unlearnable_examples_work_a_novel_perspective_of_mutual_information/)  
 
 ## TL;DR
 

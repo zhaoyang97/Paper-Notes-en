@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cd834c2da97d8a6b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/localization_slam/mincd-pnp_learning_2d-3d_correspondences_with_approximate_blind_pnp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/localization_slam/mincd-pnp_learning_2d-3d_correspondences_with_approximate_blind_pnp/) for clean math rendering, diagrams, and cross-venue search.
+
 # MinCD-PnP: Learning 2D-3D Correspondences with Approximate Blind PnP
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.15257](https://arxiv.org/abs/2507.15257)  
 **Code**: [https://github.com/anpei96/mincd-pnp-demo](https://github.com/anpei96/mincd-pnp-demo)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Image-to-point cloud registration, 2D-3D correspondences, PnP, Chamfer distance, multi-task learning
+**Keywords**: Image-to-point cloud registration, 2D-3D correspondences, PnP, Chamfer distance, multi-task learning  
+**Web**: [https://en.papernotes.org/ICCV2025/localization_slam/mincd-pnp_learning_2d-3d_correspondences_with_approximate_blind_pnp/](https://en.papernotes.org/ICCV2025/localization_slam/mincd-pnp_learning_2d-3d_correspondences_with_approximate_blind_pnp/)  
 
 ## TL;DR
 

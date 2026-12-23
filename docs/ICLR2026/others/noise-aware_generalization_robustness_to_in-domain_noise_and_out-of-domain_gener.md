@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ce9c14a0a0f01474
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/noise-aware_generalization_robustness_to_in-domain_noise_and_out-of-domain_gener/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/noise-aware_generalization_robustness_to_in-domain_noise_and_out-of-domain_gener/) for clean math rendering, diagrams, and cross-venue search.
+
 # Noise-Aware Generalization: Robustness to In-Domain Noise and Out-of-Domain Generalization
 
 **Conference**: ICLR 2026  
 **arXiv**: [2504.02996](https://arxiv.org/abs/2504.02996)  
 **Code**: [GitHub](https://github.com/SunnySiqi/Noise-Aware-Generalization)  
 **Area**: Robust Learning / Domain Generalization  
-**Keywords**: Noise-Aware Generalization, Domain Generalization, Learning with Noisy Labels, Cross-Domain Noise Detection, DL4ND
+**Keywords**: Noise-Aware Generalization, Domain Generalization, Learning with Noisy Labels, Cross-Domain Noise Detection, DL4ND  
+**Web**: [https://en.papernotes.org/ICLR2026/others/noise-aware_generalization_robustness_to_in-domain_noise_and_out-of-domain_gener/](https://en.papernotes.org/ICLR2026/others/noise-aware_generalization_robustness_to_in-domain_noise_and_out-of-domain_gener/)  
 
 ## TL;DR
 

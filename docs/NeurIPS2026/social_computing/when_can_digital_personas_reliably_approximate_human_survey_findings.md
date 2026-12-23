@@ -12,6 +12,9 @@ tags:
   - "multidimensional reliability"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/social_computing/when_can_digital_personas_reliably_approximate_human_survey_findings/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/social_computing/when_can_digital_personas_reliably_approximate_human_survey_findings/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Can Digital Personas Reliably Approximate Human Survey Findings?
 
 **Conference**: NeurIPS 2026  
@@ -19,7 +22,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=CiNOusijuK](https://openreview.net/forum?id=CiNOusijuK)  
 **Code**: [https://github.com/muminjia/digital-persona-suppl](https://github.com/muminjia/digital-persona-suppl)  
 **Area**: Social Computing  
-**Keywords**: digital personas, survey simulation, LLM evaluation, distributional alignment, multidimensional reliability
+**Keywords**: digital personas, survey simulation, LLM evaluation, distributional alignment, multidimensional reliability  
+**Web**: [https://en.papernotes.org/NeurIPS2026/social_computing/when_can_digital_personas_reliably_approximate_human_survey_findings/](https://en.papernotes.org/NeurIPS2026/social_computing/when_can_digital_personas_reliably_approximate_human_survey_findings/)  
 
 ## TL;DR
 Evaluating digital personas across 4 prompt architectures, 3 modern LLMs, and 6 reliability dimensions on the Dutch LISS longitudinal panel reveals that synthetic respondents reliably approximate aggregate population distributions but fail to substitute for individual-level prediction or recover multivariate respondent clustering.

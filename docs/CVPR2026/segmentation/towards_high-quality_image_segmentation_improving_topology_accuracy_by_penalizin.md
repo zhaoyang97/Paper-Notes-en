@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cfc5ada707d043fb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/towards_high-quality_image_segmentation_improving_topology_accuracy_by_penalizin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/towards_high-quality_image_segmentation_improving_topology_accuracy_by_penalizin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards High-Quality Image Segmentation: Improving Topology Accuracy by Penalizing Neighbor Pixels
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.18671](https://arxiv.org/abs/2603.18671)  
 **Code**: [SCNP](https://jmlipman.github.io/SCNP-SameClassNeighborPenalization)  
 **Area**: Semantic Segmentation / Topology Accuracy  
-**Keywords**: Topology-preserving segmentation, Neighborhood Penalization, SCNP, Loss Function, Connected Components
+**Keywords**: Topology-preserving segmentation, Neighborhood Penalization, SCNP, Loss Function, Connected Components  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/towards_high-quality_image_segmentation_improving_topology_accuracy_by_penalizin/](https://en.papernotes.org/CVPR2026/segmentation/towards_high-quality_image_segmentation_improving_topology_accuracy_by_penalizin/)  
 
 ## TL;DR
 

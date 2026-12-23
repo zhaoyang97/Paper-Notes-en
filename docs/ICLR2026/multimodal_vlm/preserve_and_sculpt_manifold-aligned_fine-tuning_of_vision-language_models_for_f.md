@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f03e3cc4c206aac8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/preserve_and_sculpt_manifold-aligned_fine-tuning_of_vision-language_models_for_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/preserve_and_sculpt_manifold-aligned_fine-tuning_of_vision-language_models_for_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # Preserve and Sculpt: Manifold-Aligned Fine-tuning of Vision-Language Models for Few-Shot Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZGJJF1e2u0](https://openreview.net/forum?id=ZGJJF1e2u0)  
 **Code**: https://github.com/kaderxon/MPS-Tuning  
 **Area**: Multimodal VLM  
-**Keywords**: CLIP, Few-shot Fine-tuning, Semantic Manifold, Gromov-Wasserstein, Contrastive Learning
+**Keywords**: CLIP, Few-shot Fine-tuning, Semantic Manifold, Gromov-Wasserstein, Contrastive Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/preserve_and_sculpt_manifold-aligned_fine-tuning_of_vision-language_models_for_f/](https://en.papernotes.org/ICLR2026/multimodal_vlm/preserve_and_sculpt_manifold-aligned_fine-tuning_of_vision-language_models_for_f/)  
 
 ## TL;DR
 This paper treats the CLIP feature space as a "semantic manifold." During few-shot fine-tuning, it constrains the intrinsic geometry of the manifold using Gram matrix alignment to prevent destruction (Preserve) while simultaneously enhancing separability by pulling intra-class samples closer and pushing inter-class samples apart via multimodal query-support matching (Sculpt). This approach improves the few-shot classification SOTA by approximately 1-2.5 percentage points across 11 datasets.

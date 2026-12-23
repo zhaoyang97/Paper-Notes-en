@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f7e9eeee7606ac74
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/duivrs-2_an_llm-based_interactive_voice_response_system_for_large-scale_poi_attr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/duivrs-2_an_llm-based_interactive_voice_response_system_for_large-scale_poi_attr/) for clean math rendering, diagrams, and cross-venue search.
+
 # DuIVRS-2: An LLM-based Interactive Voice Response System for Large-scale POI Attribute Acquisition
 
 **Conference**: ACL 2026  
 **arXiv**: [2605.17900](https://arxiv.org/abs/2605.17900)  
 **Code**: No public code (project link not provided in cache)  
 **Area**: Spoken Dialogue Systems / Industrial LLM Agents  
-**Keywords**: IVR, POI Attribute Acquisition, Task-oriented Dialogue, Selective Generation, Co-iterative Learning
+**Keywords**: IVR, POI Attribute Acquisition, Task-oriented Dialogue, Selective Generation, Co-iterative Learning  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/duivrs-2_an_llm-based_interactive_voice_response_system_for_large-scale_poi_attr/](https://en.papernotes.org/ACL2026/audio_speech/duivrs-2_an_llm-based_interactive_voice_response_system_for_large-scale_poi_attr/)  
 
 ## TL;DR
 DuIVRS-2 transforms the modular telephone IVR system used for Baidu Maps' large-scale POI attribute acquisition into an LLM-driven end-to-end dialogue system. Through FSM-guided data augmentation, selective generation, and co-evaluator iterative learning, it achieves 83.9% TSR, 130ms average response latency, and a capacity of 0.4M calls per day in production.

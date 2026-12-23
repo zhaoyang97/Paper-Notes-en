@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7327c283afbfa1ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_evaluation/bounded_rationality_for_llms_satisficing_alignment_at_inference-time/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_evaluation/bounded_rationality_for_llms_satisficing_alignment_at_inference-time/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bounded Rationality for LLMs: Satisficing Alignment at Inference-Time
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.23729](https://arxiv.org/abs/2505.23729)  
 **Code**: None  
 **Area**: LLM Evaluation  
-**Keywords**: Inference-time alignment, Bounded rationality, Satisficing decision-making, Multi-objective alignment, Controlled decoding
+**Keywords**: Inference-time alignment, Bounded rationality, Satisficing decision-making, Multi-objective alignment, Controlled decoding  
+**Web**: [https://en.papernotes.org/ICML2025/llm_evaluation/bounded_rationality_for_llms_satisficing_alignment_at_inference-time/](https://en.papernotes.org/ICML2025/llm_evaluation/bounded_rationality_for_llms_satisficing_alignment_at_inference-time/)  
 
 ## TL;DR
 This paper proposes SITAlign, a satisficing alignment framework based on bounded rationality, which maximizes the primary objective (e.g., helpfulness) at inference time while ensuring secondary objectives (e.g., harmlessness) satisfy threshold constraints. Solved through duality theory, it achieves a 22.3% win rate improvement over state-of-the-art multi-objective decoding on GPT-4 evaluation.

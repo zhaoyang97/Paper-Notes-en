@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: da7a6b639450eda7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/position_lets_develop_data_probes_to_fundamentally_understand_how_data_affects_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/position_lets_develop_data_probes_to_fundamentally_understand_how_data_affects_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position: Let's Develop Data Probes to Fundamentally Understand How Data Affects LLM Performance
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.18801](https://arxiv.org/abs/2605.18801)  
 **Code**: None (position paper, only provides illustrative experiments with GPT-2 + Markov chains)  
 **Area**: Interpretability / LLM Data Science / Information-Theoretic Analysis  
-**Keywords**: Data Probes, Typical Sets, Markov Chains, Falsifiable Transfer, Position Paper
+**Keywords**: Data Probes, Typical Sets, Markov Chains, Falsifiable Transfer, Position Paper  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/position_lets_develop_data_probes_to_fundamentally_understand_how_data_affects_l/](https://en.papernotes.org/ICML2026/interpretability/position_lets_develop_data_probes_to_fundamentally_understand_how_data_affects_l/)  
 
 ## TL;DR
 The authors argue that rather than continuing trial-and-error with massive real-world corpora, researchers should design "data probes"—synthetic sequences sampled from **completely known** stochastic processes. By training/fine-tuning LLMs on these and feeding generated results **back into the known distribution** for likelihood analysis, the question of "what data teaches the model what" can be elevated from empirical heuristics to falsifiable scientific propositions.

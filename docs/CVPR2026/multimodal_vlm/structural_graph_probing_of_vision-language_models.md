@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 95f3fe4b6fb56977
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/structural_graph_probing_of_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/structural_graph_probing_of_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Structural Graph Probing of Vision-Language Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_Structural_Graph_Probing_of_Vision-Language_Models_CVPR_2026_paper.html)  
 **Code**: https://github.com/he-h/vlm-graphprobing  
 **Area**: Multimodal VLM / Interpretability  
-**Keywords**: Neural Topology, Correlation Graphs, Graph Probing, Cross-modal Structure, Causal Intervention
+**Keywords**: Neural Topology, Correlation Graphs, Graph Probing, Cross-modal Structure, Causal Intervention  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/structural_graph_probing_of_vision-language_models/](https://en.papernotes.org/CVPR2026/multimodal_vlm/structural_graph_probing_of_vision-language_models/)  
 
 ## TL;DR
 This paper constructs a "correlation graph" based on the pairwise neuron correlations within each layer of a Vision-Language Model (VLM). Using GCN graph probes, the authors demonstrate that this **population-level topological structure** can predict model behavior, characterize the evolution of cross-modal fusion with depth, and locate "hub neurons" that significantly alter the output upon perturbation. This introduces a novel intermediate scale for interpretability, positioned between "local attribution" and "full circuit recovery."

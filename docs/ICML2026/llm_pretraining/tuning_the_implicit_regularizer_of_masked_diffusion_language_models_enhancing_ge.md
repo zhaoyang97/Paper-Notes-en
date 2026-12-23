@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c11290c87f151296
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_pretraining/tuning_the_implicit_regularizer_of_masked_diffusion_language_models_enhancing_ge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_pretraining/tuning_the_implicit_regularizer_of_masked_diffusion_language_models_enhancing_ge/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tuning the Implicit Regularizer of Masked Diffusion Language Models: Enhancing Generalization via Insights from k-Parity
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.22450](https://arxiv.org/abs/2601.22450)  
 **Code**: Not explicitly stated in the paper  
 **Area**: LLM Pre-training / Diffusion Language Models / Learning Theory  
-**Keywords**: Masked Diffusion Language Models, Implicit Regularization, k-parity, grokking, Signal-Rich Sampling
+**Keywords**: Masked Diffusion Language Models, Implicit Regularization, k-parity, grokking, Signal-Rich Sampling  
+**Web**: [https://en.papernotes.org/ICML2026/llm_pretraining/tuning_the_implicit_regularizer_of_masked_diffusion_language_models_enhancing_ge/](https://en.papernotes.org/ICML2026/llm_pretraining/tuning_the_implicit_regularizer_of_masked_diffusion_language_models_enhancing_ge/)  
 
 ## TL;DR
 This paper decomposes the training objective of Masked Diffusion Language Models (MDLM) into a "signal term + noise term" using the analytically solvable $k$-parity task. It theoretically proves that the noise term acts as an **implicit regularizer** that suppresses grokking and avoids memory traps. Based on this, the authors propose **Signal-Rich Mask Sampling**, narrowing the training mask rate $t$ from a uniform $\mathcal{U}[0,1]$ to a middle-range window. This approach significantly reduces perplexity on 50M models and yields an 8.8% improvement in pre-training and 5.8% in SFT for 8B models.

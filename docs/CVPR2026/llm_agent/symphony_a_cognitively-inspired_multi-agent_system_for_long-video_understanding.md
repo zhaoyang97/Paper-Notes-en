@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: df8e34ab3bdfd0a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_agent/symphony_a_cognitively-inspired_multi-agent_system_for_long-video_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_agent/symphony_a_cognitively-inspired_multi-agent_system_for_long-video_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Symphony: A Cognitively-Inspired Multi-Agent System for Long-Video Understanding
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yan_Symphony_A_Cognitively-Inspired_Multi-Agent_System_for_Long-Video_Understanding_CVPR_2026_paper.html)  
 **Code**: https://github.com/Haiyang0226/Symphony  
 **Area**: Agent / Video Understanding / Multimodal VLM  
-**Keywords**: Long-video understanding, Multi-agent system, Cognitive capability decoupling, Reflection-enhanced collaboration, Video grounding
+**Keywords**: Long-video understanding, Multi-agent system, Cognitive capability decoupling, Reflection-enhanced collaboration, Video grounding  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_agent/symphony_a_cognitively-inspired_multi-agent_system_for_long-video_understanding/](https://en.papernotes.org/CVPR2026/llm_agent/symphony_a_cognitively-inspired_multi-agent_system_for_long-video_understanding/)  
 
 ## TL;DR
 Symphony mimics human cognition by decomposing long-video understanding into multiple specialized agents based on "capability dimensions" (Planning, Reflection, Grounding, Caption, and Visual Perception). It employs an Actor-Critic-style reflection-enhanced dynamic collaboration mechanism to iteratively correct reasoning and introduces a grounding agent that "expands queries first, then scores with VLM" for complex problems. It achieves SOTA on LVBench, LongVideoBench, Video-MME, and MLVU, outperforming the previous best on LVBench by 5.0%.

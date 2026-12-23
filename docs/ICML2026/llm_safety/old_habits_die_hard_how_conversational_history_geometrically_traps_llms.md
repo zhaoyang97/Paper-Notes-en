@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5c533cbb6b397a3a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/old_habits_die_hard_how_conversational_history_geometrically_traps_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/old_habits_die_hard_how_conversational_history_geometrically_traps_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Old Habits Die Hard: How Conversational History Geometrically Traps LLMs
 
 **Conference**: ICML 2026  
 **arXiv**: [2603.03308](https://arxiv.org/abs/2603.03308)  
 **Code**: https://github.com/technion-cs-nlp/OldHabitsDieHard  
 **Area**: Safety  
-**Keywords**: Conversational History, Behavioral Persistence, Markov Chains, Geometric Traps, Refusal / Sycophancy / Hallucination
+**Keywords**: Conversational History, Behavioral Persistence, Markov Chains, Geometric Traps, Refusal / Sycophancy / Hallucination  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/old_habits_die_hard_how_conversational_history_geometrically_traps_llms/](https://en.papernotes.org/ICML2026/llm_safety/old_habits_die_hard_how_conversational_history_geometrically_traps_llms/)  
 
 ## TL;DR
 The History-Echoes framework analyzes the carryover effect of LLM conversational history through "Markov chain state consistency" and "latent space geometric angles." It identifies a Spearman correlation of 0.78—once a behavior (hallucination, sycophancy, or refusal) occurs, the model becomes trapped in a latent space region corresponding to that state, making escape difficult. The "refusal" trap is the strongest, while "hallucination" is the weakest; these traps dissolve when topic consistency is broken.

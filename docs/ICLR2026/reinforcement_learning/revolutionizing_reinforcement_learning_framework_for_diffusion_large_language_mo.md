@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4fad94e88bc79a94
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/revolutionizing_reinforcement_learning_framework_for_diffusion_large_language_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/revolutionizing_reinforcement_learning_framework_for_diffusion_large_language_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revolutionizing Reinforcement Learning Framework for Diffusion Large Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KNAyc9DMe3](https://openreview.net/forum?id=KNAyc9DMe3)  
 **Code**: https://github.com/Gen-Verse/dLLM-RL  
 **Area**: Reinforcement Learning / Diffusion Language Models / LLM Reasoning  
-**Keywords**: Diffusion Language Models, Trace-aware RL, Value Model, Block Diffusion, Math/Code Reasoning
+**Keywords**: Diffusion Language Models, Trace-aware RL, Value Model, Block Diffusion, Math/Code Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/revolutionizing_reinforcement_learning_framework_for_diffusion_large_language_mo/](https://en.papernotes.org/ICLR2026/reinforcement_learning/revolutionizing_reinforcement_learning_framework_for_diffusion_large_language_mo/)  
 
 ## TL;DR
 This paper proposes TraceRL—a trace-aware reinforcement learning framework that incorporates the **decoding trace** of Diffusion Large Language Models (DLMs) during inference into the post-training objective. It features a variance-reducing diffusion value model that uniformly adapts to both full-attention and block-attention DLMs. Based on this, the TraDo series of SOTA diffusion language models are trained, outperforming autoregressive models of the same or even larger sizes in math and code reasoning.

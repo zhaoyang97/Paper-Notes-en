@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0d42de8a9e08d776
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/ecoagent_an_efficient_device-cloud_collaborative_multi-agent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/ecoagent_an_efficient_device-cloud_collaborative_multi-agent/) for clean math rendering, diagrams, and cross-venue search.
+
 # EcoAgent: An Efficient Device-Cloud Collaborative Multi-Agent Framework for Mobile Automation
 
 **Conference**: AAAI 2026
 **arXiv**: [2505.05440](https://arxiv.org/abs/2505.05440)  
 **Code**: [https://github.com/Yi-Biao/EcoAgent](https://github.com/Yi-Biao/EcoAgent)  
 **Area**: LLM Agent  
-**Keywords**: Device-Cloud Collaboration, Multi-Agent System, Mobile Automation, Privacy Protection, Dual-ReACT
+**Keywords**: Device-Cloud Collaboration, Multi-Agent System, Mobile Automation, Privacy Protection, Dual-ReACT  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/ecoagent_an_efficient_device-cloud_collaborative_multi-agent/](https://en.papernotes.org/AAAI2026/llm_agent/ecoagent_an_efficient_device-cloud_collaborative_multi-agent/)  
 
 ## TL;DR
 This paper proposes EcoAgent, a closed-loop device-cloud collaborative multi-agent framework for mobile automation. By combining Dual-ReACT two-level reasoning and planning, lightweight on-device verification feedback, and a Pre-Understanding text compression module, EcoAgent achieves success rates comparable to fully cloud-based agents on AndroidWorld while substantially reducing latency (3.9s vs. 15.3s), cloud invocations (−89%), and upstream data volume (−48.6×).

@@ -10,11 +10,15 @@ date: 2026-05-08
 content_hash: e0d2b02c24d81fe2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/generalization_of_diffusion_models_arises_with_a_balanced_representation_space/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/generalization_of_diffusion_models_arises_with_a_balanced_representation_space/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generalization of Diffusion Models Arises with a Balanced Representation Space
 
 **Conference**: ICLR 2026  
 **arXiv**: [2512.20963](https://arxiv.org/abs/2512.20963)  
 **Area**: Image Generation / Diffusion Model Theory  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/generalization_of_diffusion_models_arises_with_a_balanced_representation_space/](https://en.papernotes.org/ICLR2026/image_generation/generalization_of_diffusion_models_arises_with_a_balanced_representation_space/)  
 
 ## TL;DR
 This paper represents a significant breakthrough in the generalization theory of diffusion models. By analyzing the optimal solutions of a two-layer nonlinear ReLU DAE, the authors provide a unified characterization of both memorization and generalization behaviors. They creatively propose a representation-centric understanding from the perspective of representation space. The theoretical conclusions are consistently validated across EDM, DiT, and Stable Diffusion v1.4, leading to two practical applications: memorization detection and controllable editing. The work balances theoretical depth with practical utility.

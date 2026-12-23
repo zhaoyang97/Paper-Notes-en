@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 5d95dfa395be3c3e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/privacy-protected_causal_survival_analysis_under_distribution_shift/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/privacy-protected_causal_survival_analysis_under_distribution_shift/) for clean math rendering, diagrams, and cross-venue search.
+
 # Privacy-Protected Causal Survival Analysis Under Distribution Shift
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=aTxnsFFO7t](https://openreview.net/forum?id=aTxnsFFO7t)  
 **Code**: https://github.com/yiliu1998/FuseSurv  
 **Area**: Causal Inference / Survival Analysis / Federated Learning  
-**Keywords**: Causal Survival Analysis, Data Fusion, Federated Learning, Distribution Shift, Semiparametric Efficiency, Doubly Robust
+**Keywords**: Causal Survival Analysis, Data Fusion, Federated Learning, Distribution Shift, Semiparametric Efficiency, Doubly Robust  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/privacy-protected_causal_survival_analysis_under_distribution_shift/](https://en.papernotes.org/ICLR2026/causal_inference/privacy-protected_causal_survival_analysis_under_distribution_shift/)  
 
 ## TL;DR
 To address the challenge where "multi-center survival data cannot be pooled due to privacy constraints and distributions across sites are inconsistent," this paper utilizes influence function theory to construct a local estimator for each external source site anchored to the target site. It then adaptively weights source sites using convex optimization with an $\ell_1$ penalty (weighting aligned sources and zeroing out biased ones). Transferring only summary statistics throughout, the method achieves a doubly robust and strictly more efficient target population survival function estimation as long as at least one source is consistent.

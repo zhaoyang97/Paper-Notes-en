@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: c446ad6b569e5c3a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/learning_theory/catastrophic_forgetting_is_low-rank_a_function-space_theory_for_continual_adapta/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/learning_theory/catastrophic_forgetting_is_low-rank_a_function-space_theory_for_continual_adapta/) for clean math rendering, diagrams, and cross-venue search.
+
 # Catastrophic Forgetting is Low-Rank: A Function-Space Theory for Continual Adaptation
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.18024](https://arxiv.org/abs/2606.18024)  
 **Code**: To be confirmed  
 **Area**: Learning Theory / Continual Learning / Catastrophic Forgetting / NTK  
-**Keywords**: Catastrophic Forgetting, Neural Tangent Kernel, Function Space, Continual Learning, Spectral Regularization
+**Keywords**: Catastrophic Forgetting, Neural Tangent Kernel, Function Space, Continual Learning, Spectral Regularization  
+**Web**: [https://en.papernotes.org/ICML2026/learning_theory/catastrophic_forgetting_is_low-rank_a_function-space_theory_for_continual_adapta/](https://en.papernotes.org/ICML2026/learning_theory/catastrophic_forgetting_is_low-rank_a_function-space_theory_for_continual_adapta/)  
 
 ## TL;DR
 Instead of treating catastrophic forgetting as "parameter drift," this work provides a closed-form characterization in function space under the NTK framework: new task training drags old task predictions away via the cross-task kernel $K_{AB}$, and this "forgetting vector" is precisely predictable before training. This vector concentrates on an extremely small number of eigenmodes of the old task kernel $K_{AA}$ (1–6 modes carry 50–90% of the forgetting energy), explaining why parameter-space regularizers fail on shared-head benchmarks and leading to a spectral regularization method that protects only the vulnerable subspace.

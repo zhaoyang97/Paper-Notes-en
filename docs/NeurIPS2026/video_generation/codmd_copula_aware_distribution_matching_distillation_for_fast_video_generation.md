@@ -12,13 +12,17 @@ tags:
   - "few-step generation"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/video_generation/codmd_copula_aware_distribution_matching_distillation_for_fast_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/video_generation/codmd_copula_aware_distribution_matching_distillation_for_fast_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoDMD: Copula-aware Distribution Matching Distillation for Fast Video Generation
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2606.21982](https://arxiv.org/abs/2606.21982)  
 **Code**: [https://andrew-zhang98.github.io/CoDMD_page](https://andrew-zhang98.github.io/CoDMD_page)  
 **Area**: Video Generation  
-**Keywords**: diffusion distillation, video generation, distribution matching distillation, copula theory, few-step generation
+**Keywords**: diffusion distillation, video generation, distribution matching distillation, copula theory, few-step generation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/video_generation/codmd_copula_aware_distribution_matching_distillation_for_fast_video_generation/](https://en.papernotes.org/NeurIPS2026/video_generation/codmd_copula_aware_distribution_matching_distillation_for_fast_video_generation/)  
 
 ## TL;DR
 Addressing the severe motion degradation and mode collapse of standard Distribution Matching Distillation (DMD) under few-step video generation budgets, this paper introduces a copula-aware perspective via Sklar's theorem and proposes CoDMD—a lightweight relational regularizer that reuses score predictions across batch elements and temporal frames to achieve 25× acceleration and state-of-the-art 4-step synthesis.

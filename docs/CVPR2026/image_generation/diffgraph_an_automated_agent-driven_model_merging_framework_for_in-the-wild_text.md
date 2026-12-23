@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6182b5369cd0f433
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/diffgraph_an_automated_agent-driven_model_merging_framework_for_in-the-wild_text/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/diffgraph_an_automated_agent-driven_model_merging_framework_for_in-the-wild_text/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiffGraph: An Automated Agent-driven Model Merging Framework for In-the-Wild Text-to-Image Generation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 6182b5369cd0f433
 **Code**: [Project Page](https://zhuoling.site/DiffGraph)  
 **Area**: Text-to-Image Generation / Model Merging / Agent  
 **Keywords**: Model Merging, Diffusion Experts, LLM Agent, Variational Graph Autoencoder (VGAE), in-the-wild T2I  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/diffgraph_an_automated_agent-driven_model_merging_framework_for_in-the-wild_text/](https://en.papernotes.org/CVPR2026/image_generation/diffgraph_an_automated_agent-driven_model_merging_framework_for_in-the-wild_text/)  
 
 ## TL;DR
 DiffGraph organizes vast amounts of online diffusion expert models (checkpoints / LoRAs) into a "universal graph." It employs two LLM agents to parse user prompts and dynamically activate subgraphs, utilizing a Variational Graph Autoencoder (VGAE) to predict merging coefficients for each expert. This allows for training-free and test-time-optimization-free on-demand merging of arbitrary experts, leading in human preference metrics on DABench and DiffusionDB.

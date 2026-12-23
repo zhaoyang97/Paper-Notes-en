@@ -14,13 +14,18 @@ date: 2026-12-19
 content_hash: fedffb08f53c18cc
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/interpretability/principled_nonlinear_concept_erasure_and_steering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/interpretability/principled_nonlinear_concept_erasure_and_steering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Principled Nonlinear Concept Erasure and Steering
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.32516](https://arxiv.org/abs/2610.32516)  
 **OpenReview**: [https://openreview.net/forum?id=rtwwv7iOPS](https://openreview.net/forum?id=rtwwv7iOPS)  
 **Area**: Interpretability  
-**Keywords**: Concept Erasure, Representation Steering, Conditional Autoencoder, Nonlinear Guardedness, HSIC
+**Keywords**: Concept Erasure, Representation Steering, Conditional Autoencoder, Nonlinear Guardedness, HSIC  
+**Web**: [https://en.papernotes.org/ICLR2027/interpretability/principled_nonlinear_concept_erasure_and_steering/](https://en.papernotes.org/ICLR2027/interpretability/principled_nonlinear_concept_erasure_and_steering/)  
 
 ## TL;DR
 This paper introduces a conditional autoencoder combining MSE reconstruction with an RFF-HSIC independence penalty to provide formal guarantees for nonlinear concept erasure and information preservation without downstream labels, while yielding nonlinear representation steering and autoregressive detoxification at no extra training cost.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 1a62fe6fccb19b91
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/causal_inference/do-pfn_in-context_learning_for_causal_effect_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/causal_inference/do-pfn_in-context_learning_for_causal_effect_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do-PFN: In-Context Learning for Causal Effect Estimation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.06039](https://arxiv.org/abs/2506.06039)  
 **Code**: [https://github.com/jr2021/Do-PFN](https://github.com/jr2021/Do-PFN)  
 **Area**: Causal Inference / Foundation Models
-**Keywords**: Causal Effect Estimation, PFN, in-context learning, SCM, CATE, Amortized Inference
+**Keywords**: Causal Effect Estimation, PFN, in-context learning, SCM, CATE, Amortized Inference  
+**Web**: [https://en.papernotes.org/NeurIPS2025/causal_inference/do-pfn_in-context_learning_for_causal_effect_estimation/](https://en.papernotes.org/NeurIPS2025/causal_inference/do-pfn_in-context_learning_for_causal_effect_estimation/)  
 
 ## TL;DR
 This paper proposes Do-PFN, which extends Prior-data Fitted Networks (PFN) to causal effect estimation. A Transformer is pre-trained on large-scale synthetic SCM data to perform in-context causal reasoning, enabling prediction of causal intervention distributions (CID) and CATE from observational data alone—without requiring causal graph knowledge or the unconfoundedness assumption—achieving strong performance on both synthetic and semi-synthetic benchmarks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9fd3a476060ea4ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_safety/cooperative_pseudo_labeling_for_unsupervised_federated_classification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_safety/cooperative_pseudo_labeling_for_unsupervised_federated_classification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cooperative Pseudo Labeling for Unsupervised Federated Classification
 
 **Conference**: ICCV 2025
 **arXiv**: [2510.10100](https://arxiv.org/abs/2510.10100)  
 **Code**: [https://github.com/krumpguo/FedCoPL](https://github.com/krumpguo/FedCoPL)  
 **Area**: Optimization / Federated Learning
-**Keywords**: Unsupervised Federated Learning, Pseudo Labeling, CLIP, Prompt Tuning, Label Shift
+**Keywords**: Unsupervised Federated Learning, Pseudo Labeling, CLIP, Prompt Tuning, Label Shift  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_safety/cooperative_pseudo_labeling_for_unsupervised_federated_classification/](https://en.papernotes.org/ICCV2025/llm_safety/cooperative_pseudo_labeling_for_unsupervised_federated_classification/)  
 
 ## TL;DR
 

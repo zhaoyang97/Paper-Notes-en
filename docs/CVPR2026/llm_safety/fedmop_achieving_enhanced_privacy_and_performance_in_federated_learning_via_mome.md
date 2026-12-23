@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 703a49dd02df5dc6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/fedmop_achieving_enhanced_privacy_and_performance_in_federated_learning_via_mome/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/fedmop_achieving_enhanced_privacy_and_performance_in_federated_learning_via_mome/) for clean math rendering, diagrams, and cross-venue search.
+
 # FedMOP: Achieving Enhanced Privacy and Performance in Federated Learning via Momentum Orthogonal Projection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_FedMOP_Achieving_Enhanced_Privacy_and_Performance_in_Federated_Learning_via_CVPR_2026_paper.html)  
 **Code**: https://github.com/zyl123456aB/FedMOP  
 **Area**: Safety  
-**Keywords**: Gradient Leakage Attack, Federated Learning, Orthogonal Projection, Momentum Hiding, Privacy-Performance Trade-off
+**Keywords**: Gradient Leakage Attack, Federated Learning, Orthogonal Projection, Momentum Hiding, Privacy-Performance Trade-off  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/fedmop_achieving_enhanced_privacy_and_performance_in_federated_learning_via_mome/](https://en.papernotes.org/CVPR2026/llm_safety/fedmop_achieving_enhanced_privacy_and_performance_in_federated_learning_via_mome/)  
 
 ## TL;DR
 FedMOP applies a "momentum-evolved orthogonal shift" to the initial model **before** the start of each client's local training. The orthogonal component offsets non-IID drift to enhance performance, while momentum evolution transforms the shift vector into a $(d+t)$-dimensional intractable inverse problem for attackers to protect privacy. This marks the first time "stronger privacy" and "higher accuracy" are achieved simultaneously rather than through mutual sacrifice.

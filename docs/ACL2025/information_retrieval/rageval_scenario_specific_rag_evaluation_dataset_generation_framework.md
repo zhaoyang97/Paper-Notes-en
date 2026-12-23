@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d73849577839f44e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/rageval_scenario_specific_rag_evaluation_dataset_generation_framework/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/rageval_scenario_specific_rag_evaluation_dataset_generation_framework/) for clean math rendering, diagrams, and cross-venue search.
+
 # RAGEval: Scenario Specific RAG Evaluation Dataset Generation Framework
 
 **Conference**: ACL 2025  
 **arXiv**: [2408.01262](https://arxiv.org/abs/2408.01262)  
 **Code**: [https://github.com/OpenBMB/RAGEval](https://github.com/OpenBMB/RAGEval)  
 **Area**: Information Retrieval / RAG Evaluation  
-**Keywords**: Retrieval-Augmented Generation, Evaluation Framework, Scenario-specific, Dataset Generation, Factual Accuracy
+**Keywords**: Retrieval-Augmented Generation, Evaluation Framework, Scenario-specific, Dataset Generation, Factual Accuracy  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/rageval_scenario_specific_rag_evaluation_dataset_generation_framework/](https://en.papernotes.org/ACL2025/information_retrieval/rageval_scenario_specific_rag_evaluation_dataset_generation_framework/)  
 
 ## TL;DR
 

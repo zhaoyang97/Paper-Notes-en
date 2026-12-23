@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a478b3217b7ce0ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/graph_learning/aitchison_embeddings_for_learning_compositional_graph_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/graph_learning/aitchison_embeddings_for_learning_compositional_graph_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Aitchison Embeddings for Learning Compositional Graph Representations
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: a478b3217b7ce0ad
 **Code**: https://github.com/Nicknakis/AICoG  
 **Area**: Graph Learning / Interpretable Representation Learning  
 **Keywords**: Aitchison geometry, Graph representation learning, Compositional data, ILR coordinates, Interpretable embeddings  
+**Web**: [https://en.papernotes.org/ICML2026/graph_learning/aitchison_embeddings_for_learning_compositional_graph_representations/](https://en.papernotes.org/ICML2026/graph_learning/aitchison_embeddings_for_learning_compositional_graph_representations/)  
 
 ## TL;DR
 This paper proposes AICoG, which represents nodes as mixtures of latent archetypes on a simplex and learns graph embeddings using Aitchison geometry and Isometric Log-Ratio (ILR) coordinates. While maintaining the same expressiveness as Euclidean latent distance models, it ensures that node role similarity has an endogenous interpretation based on relative trade-offs of proportions.

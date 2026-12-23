@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: d2cfa06ceb83cea7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/agd_adversarial_game_defense_against_jailbreak_attacks_in_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/agd_adversarial_game_defense_against_jailbreak_attacks_in_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # AGD: Adversarial Game Defense Against Jailbreak Attacks in Large Language Models
 
 **Conference**: ACL 2025  
 **Code**: None  
 **Area**: Alignment RLHF / LLM Safety  
-**Keywords**: Jailbreak Attack Defense, Adversarial Game, Attention Weight Correction, Nash Equilibrium, Internal Representation Steering
+**Keywords**: Jailbreak Attack Defense, Adversarial Game, Attention Weight Correction, Nash Equilibrium, Internal Representation Steering  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/agd_adversarial_game_defense_against_jailbreak_attacks_in_large_language_models/](https://en.papernotes.org/ACL2025/llm_alignment/agd_adversarial_game_defense_against_jailbreak_attacks_in_large_language_models/)  
 
 ## TL;DR
 This paper proposes AGD (Adversarial Game Defense), an LLM jailbreak defense method based on adversarial games. By dynamically adjusting the internal representations of the model to balance helpfulness and harmlessness, AGD significantly improves LLM safety through three stages: IQR anomaly detection, bi-level optimization game, and expert model sampling.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7b80e5bf0d30a0c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/ipr-1_interactive_physical_reasoner/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/ipr-1_interactive_physical_reasoner/) for clean math rendering, diagrams, and cross-venue search.
+
 # IPR-1: Interactive Physical Reasoner
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.15407](https://arxiv.org/abs/2511.15407)  
 **Code**: Project Page https://mybearyzhang.github.io/ipr-1 (Public repository not yet available)  
 **Area**: Multimodal VLM / Physical Reasoning / World Models  
-**Keywords**: Interactive Physical Reasoning, World Models, VLM agent, Latent Action Space, PhysCode
+**Keywords**: Interactive Physical Reasoning, World Models, VLM agent, Latent Action Space, PhysCode  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/ipr-1_interactive_physical_reasoner/](https://en.papernotes.org/CVPR2026/vlm_reasoning/ipr-1_interactive_physical_reasoner/)  
 
 ## TL;DR
 IPR enables an 8B VLM to learn physics and causality across 1000+ heterogeneous games through a closed-loop "world model imagination rollout scoring $\rightarrow$ reinforced VLM strategy" paradigm. It utilizes a physics-centric latent action code, PhysCode, to align "semantic intent" with "visual dynamics" into a shared action space for both prediction and reasoning, achieving an overall competitiveness (average rank) that surpasses GPT-5.

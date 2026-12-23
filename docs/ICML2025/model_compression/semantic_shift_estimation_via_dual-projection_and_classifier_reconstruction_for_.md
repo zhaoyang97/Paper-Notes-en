@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7ae5f5263d022250
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/semantic_shift_estimation_via_dual-projection_and_classifier_reconstruction_for_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/semantic_shift_estimation_via_dual-projection_and_classifier_reconstruction_for_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semantic Shift Estimation via Dual-Projection and Classifier Reconstruction for Exemplar-Free Class-Incremental Learning
 
 **Conference**: ICML2025  
@@ -22,6 +25,7 @@ content_hash: 7ae5f5263d022250
 **Code**: [RHe502/ICML25-DPCR](https://github.com/RHe502/ICML25-DPCR)  
 **Area**: Domain Adaptation / Continual Learning  
 **Keywords**: Class-Incremental Learning, Exemplar-Free, Semantic Shift Estimation, Dual-Projection, Ridge Regression Classifier Reconstruction  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/semantic_shift_estimation_via_dual-projection_and_classifier_reconstruction_for_/](https://en.papernotes.org/ICML2025/model_compression/semantic_shift_estimation_via_dual-projection_and_classifier_reconstruction_for_/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 3ec60b634f10ea77
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/theoretical_modeling_of_large_language_model_self-improvement_training_dynamics_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/theoretical_modeling_of_large_language_model_self-improvement_training_dynamics_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Theoretical Modeling of Large Language Model Self-Improvement Training Dynamics Through Solver-Verifier Gap
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Hh7x3c0cZl](https://openreview.net/forum?id=Hh7x3c0cZl)  
 **Code**: To be confirmed  
 **Area**: Learning Theory / LLM Self-Improvement / Training Dynamics  
-**Keywords**: Self-improvement, Solver-verifier gap, Training dynamics, Uncertainty, Cross-improvement
+**Keywords**: Self-improvement, Solver-verifier gap, Training dynamics, Uncertainty, Cross-improvement  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/theoretical_modeling_of_large_language_model_self-improvement_training_dynamics_/](https://en.papernotes.org/ICLR2026/learning_theory/theoretical_modeling_of_large_language_model_self-improvement_training_dynamics_/)  
 
 ## TL;DR
 This paper models the training process of LLM "self-improvement" as a set of coupled differential equations inspired by physical potential energy. The gap between "solver capability" and "verifier capability" drives the exponential convergence of both throughout training iterations. This model can fit real training curves, quantify the upper bound of self-improvement, and further analyze the optimal allocation of external data in "cross-improvement" scenarios.

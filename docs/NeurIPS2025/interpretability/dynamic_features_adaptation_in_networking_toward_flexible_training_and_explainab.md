@@ -18,13 +18,17 @@ date: 2026-05-08
 content_hash: 81c24f61ff6fb62e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/dynamic_features_adaptation_in_networking_toward_flexible_training_and_explainab/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/dynamic_features_adaptation_in_networking_toward_flexible_training_and_explainab/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic Features Adaptation in Networking: Toward Flexible Training and Explainable Inference
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.08303](https://arxiv.org/abs/2510.08303)  
 **Code**: Not released  
 **Area**: Explainability
-**Keywords**: Adaptive Random Forest, Feature Importance, Explainable AI, Data Stream, 6G Networks, Drift Detection, SHAP, MDI
+**Keywords**: Adaptive Random Forest, Feature Importance, Explainable AI, Data Stream, 6G Networks, Drift Detection, SHAP, MDI  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/dynamic_features_adaptation_in_networking_toward_flexible_training_and_explainab/](https://en.papernotes.org/NeurIPS2025/interpretability/dynamic_features_adaptation_in_networking_toward_flexible_training_and_explainab/)  
 
 ## TL;DR
 

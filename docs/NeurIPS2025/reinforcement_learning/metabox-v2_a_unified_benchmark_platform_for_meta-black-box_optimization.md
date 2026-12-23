@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 232837436b1a2e75
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/metabox-v2_a_unified_benchmark_platform_for_meta-black-box_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/metabox-v2_a_unified_benchmark_platform_for_meta-black-box_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # MetaBox-v2: A Unified Benchmark Platform for Meta-Black-Box Optimization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.17745](https://arxiv.org/abs/2505.17745)  
 **Code**: [GitHub](https://github.com/MetaEvo/MetaBox)  
 **Area**: Reinforcement Learning
-**Keywords**: Meta-Black-Box Optimization, benchmark platform, parallelization, RL-based optimization, generalization
+**Keywords**: Meta-Black-Box Optimization, benchmark platform, parallelization, RL-based optimization, generalization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/metabox-v2_a_unified_benchmark_platform_for_meta-black-box_optimization/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/metabox-v2_a_unified_benchmark_platform_for_meta-black-box_optimization/)  
 
 ## TL;DR
 

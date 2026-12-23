@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 628d9ce7da9affb4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_efficiency/seal_scaling_to_emphasize_attention_for_long-context_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_efficiency/seal_scaling_to_emphasize_attention_for_long-context_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # SEAL: Scaling to Emphasize Attention for Long-Context Retrieval
 
 **Conference**: ACL 2025  
 **arXiv**: [2501.15225](https://arxiv.org/abs/2501.15225)  
 **Code**: None  
 **Area**: LLM Efficiency / Long-Context Retrieval  
-**Keywords**: Attention Head Scaling, Long-Context Retrieval, Channel-level Tuning, Synthetic Data Fine-tuning, Zero Inference Overhead
+**Keywords**: Attention Head Scaling, Long-Context Retrieval, Channel-level Tuning, Synthetic Data Fine-tuning, Zero Inference Overhead  
+**Web**: [https://en.papernotes.org/ACL2025/llm_efficiency/seal_scaling_to_emphasize_attention_for_long-context_retrieval/](https://en.papernotes.org/ACL2025/llm_efficiency/seal_scaling_to_emphasize_attention_for_long-context_retrieval/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 320927a3f0e94bbe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/computational_biology/rethinking_genomic_modeling_through_optical_character_recognition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/computational_biology/rethinking_genomic_modeling_through_optical_character_recognition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Genomic Modeling Through Optical Character Recognition
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.02014](https://arxiv.org/abs/2602.02014)  
 **Code**: See OpenReview / Project Page (Code links annotated in the paper)  
 **Area**: Computational Biology / Genomic Foundation Models / Vision-Language Models  
-**Keywords**: Genomic Modeling, OCR, Visual Token Compression, Long Sequences, eQTL Prediction
+**Keywords**: Genomic Modeling, OCR, Visual Token Compression, Long Sequences, eQTL Prediction  
+**Web**: [https://en.papernotes.org/ICML2026/computational_biology/rethinking_genomic_modeling_through_optical_character_recognition/](https://en.papernotes.org/ICML2026/computational_biology/rethinking_genomic_modeling_through_optical_character_recognition/)  
 
 ## TL;DR
 OpticalDNA **renders 1D DNA sequences into multi-page "document images"**, which are then "read" by an OCR-style vision-language model. By compressing nucleotide content into a few reconstructible visual tokens, it outperforms genomic foundation models that are $985\times$ larger on long-sequence tasks of up to 450k bases, using approximately $20\times$ fewer effective tokens and only 256K trainable parameters.

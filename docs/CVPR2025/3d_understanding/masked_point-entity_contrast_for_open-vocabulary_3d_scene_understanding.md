@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e3a7b624f66176fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_understanding/masked_point-entity_contrast_for_open-vocabulary_3d_scene_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_understanding/masked_point-entity_contrast_for_open-vocabulary_3d_scene_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Masked Point-Entity Contrast for Open-Vocabulary 3D Scene Understanding
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.19500](https://arxiv.org/abs/2504.19500)  
 **Code**: [https://mpec-3d.github.io](https://mpec-3d.github.io)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Open-vocabulary 3D segmentation, Contrastive learning, Point cloud, Entity-aware, Scene understanding
+**Keywords**: Open-vocabulary 3D segmentation, Contrastive learning, Point cloud, Entity-aware, Scene understanding  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_understanding/masked_point-entity_contrast_for_open-vocabulary_3d_scene_understanding/](https://en.papernotes.org/CVPR2025/3d_understanding/masked_point-entity_contrast_for_open-vocabulary_3d_scene_understanding/)  
 
 ## TL;DR
 

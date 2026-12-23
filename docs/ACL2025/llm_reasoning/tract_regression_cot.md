@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 96962e551619206b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/tract_regression_cot/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/tract_regression_cot/) for clean math rendering, diagrams, and cross-venue search.
+
 # TRACT: Regression-Aware Fine-tuning Meets Chain-of-Thought Reasoning
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 96962e551619206b
 **Code**: [https://github.com/d223302/TRACT](https://github.com/d223302/TRACT)  
 **Area**: LLM Reasoning  
 **Keywords**: LLM-as-a-Judge, Regression-Aware Fine-tuning, Chain-of-Thought, Numerical Prediction, Self-generated CoT  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/tract_regression_cot/](https://en.papernotes.org/ACL2025/llm_reasoning/tract_regression_cot/)  
 
 ## TL;DR
 

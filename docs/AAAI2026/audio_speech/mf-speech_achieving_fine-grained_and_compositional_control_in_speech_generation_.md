@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f271d5c12f03c546
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/audio_speech/mf-speech_achieving_fine-grained_and_compositional_control_in_speech_generation_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/audio_speech/mf-speech_achieving_fine-grained_and_compositional_control_in_speech_generation_/) for clean math rendering, diagrams, and cross-venue search.
+
 # MF-Speech: Achieving Fine-Grained and Compositional Control in Speech Generation via Factor Disentanglement
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.12074](https://arxiv.org/abs/2511.12074)  
 **Code**: [GitHub (Demo)](https://guoyang25.github.io/mf-speech/)  
 **Area**: Others  
-**Keywords**: Speech Generation, Factor Disentanglement, Controllable Speech Synthesis, Contrastive Learning, Adaptive Style Injection
+**Keywords**: Speech Generation, Factor Disentanglement, Controllable Speech Synthesis, Contrastive Learning, Adaptive Style Injection  
+**Web**: [https://en.papernotes.org/AAAI2026/audio_speech/mf-speech_achieving_fine-grained_and_compositional_control_in_speech_generation_/](https://en.papernotes.org/AAAI2026/audio_speech/mf-speech_achieving_fine-grained_and_compositional_control_in_speech_generation_/)  
 
 ## TL;DR
 

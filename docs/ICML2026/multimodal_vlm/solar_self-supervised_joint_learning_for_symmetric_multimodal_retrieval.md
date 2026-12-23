@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: dce29cbe01040e89
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/solar_self-supervised_joint_learning_for_symmetric_multimodal_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/solar_self-supervised_joint_learning_for_symmetric_multimodal_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # SOLAR: Self-supervised Joint Learning for Symmetric Multimodal Retrieval
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: dce29cbe01040e89
 **Code**: The paper states "Code and benchmark will be available soon"; not officially open-sourced yet.  
 **Area**: Multimodal VLM  
 **Keywords**: Symmetric Multimodal Retrieval, Self-supervised Joint Learning, Intersection-Difference Decoupling, Masked Contrastive Learning, Multimodal Embedding  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/solar_self-supervised_joint_learning_for_symmetric_multimodal_retrieval/](https://en.papernotes.org/ICML2026/multimodal_vlm/solar_self-supervised_joint_learning_for_symmetric_multimodal_retrieval/)  
 
 ## TL;DR
 SOLAR proposes the first two-stage self-supervised learning framework for "symmetric MM2MM retrieval" (where both query and document are image+text pairs and roles are interchangeable). The first stage learns an "intersection mask" via global-local alignment and QDA adaptive thresholds to decouple shared and unique information between images and text. The second stage utilizes this mask to construct positive and hard negative samples by masking different regions for contrastive learning. The authors also release a manually verified sym-MM2MM benchmark with 214 samples; the final model, with 0.2B parameters and 768-dimensional embeddings, outperforms the strongest 7.75B VLM baseline by 7.08 percentage points.

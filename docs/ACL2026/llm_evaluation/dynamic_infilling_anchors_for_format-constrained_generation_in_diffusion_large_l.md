@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c8aa69f49b3edee2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/dynamic_infilling_anchors_for_format-constrained_generation_in_diffusion_large_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/dynamic_infilling_anchors_for_format-constrained_generation_in_diffusion_large_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic Infilling Anchors for Format-Constrained Generation in Diffusion Large Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2606.04535](https://arxiv.org/abs/2606.04535)  
 **Code**: https://github.com/Westlake-AGI-Lab/DIA  
 **Area**: Diffusion Language Models / Format-Constrained Generation  
-**Keywords**: diffusion LLM, format constraints, dynamic anchors, structured generation, JSON generation
+**Keywords**: diffusion LLM, format constraints, dynamic anchors, structured generation, JSON generation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/dynamic_infilling_anchors_for_format-constrained_generation_in_diffusion_large_l/](https://en.papernotes.org/ACL2026/llm_evaluation/dynamic_infilling_anchors_for_format-constrained_generation_in_diffusion_large_l/)  
 
 ## TL;DR
 DIA is a training-free method for format-constrained generation in diffusion large language models. By predicting the position of end anchors before iteratively infilling between them, it significantly improves the format accuracy of reasoning templates and JSON outputs while mitigating truncation or redundancy caused by fixed anchors.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ceb8476768b904ee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/aigc_detection/sgc-net_stratified_granular_comparison_network_for_open-vocabulary_hoi_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/aigc_detection/sgc-net_stratified_granular_comparison_network_for_open-vocabulary_hoi_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # SGC-Net: Stratified Granular Comparison Network for Open-Vocabulary HOI Detection
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.00414](https://arxiv.org/abs/2503.00414)  
 **Code**: None (The paper states it will be released on GitHub)  
 **Area**: AIGC Detection  
-**Keywords**: Open-Vocabulary HOI Detection, Multi-granular Feature Alignment, Hierarchical Group Comparison, CLIP Adaptation, LLM-Assisted Classification
+**Keywords**: Open-Vocabulary HOI Detection, Multi-granular Feature Alignment, Hierarchical Group Comparison, CLIP Adaptation, LLM-Assisted Classification  
+**Web**: [https://en.papernotes.org/CVPR2025/aigc_detection/sgc-net_stratified_granular_comparison_network_for_open-vocabulary_hoi_detection/](https://en.papernotes.org/CVPR2025/aigc_detection/sgc-net_stratified_granular_comparison_network_for_open-vocabulary_hoi_detection/)  
 
 ## TL;DR
 

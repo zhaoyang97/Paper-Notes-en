@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: bfa8573cf1877e9f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/osmo_open-vocabulary_self-emotion_tracking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/osmo_open-vocabulary_self-emotion_tracking/) for clean math rendering, diagrams, and cross-venue search.
+
 # OSMO: Open-vocabulary Self-eMOtion Tracking
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: bfa8573cf1877e9f
 **Code**: Project Page https://osmo-emos.github.io  
 **Area**: Human Understanding / Affective Computing / First-person Multimodal  
 **Keywords**: Self-emotion Tracking, Smart Glasses, First-person, Open-vocabulary Emotion, Multimodal Large Multimodal Model (LMM)  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/osmo_open-vocabulary_self-emotion_tracking/](https://en.papernotes.org/CVPR2026/human_understanding/osmo_open-vocabulary_self-emotion_tracking/)  
 
 ## TL;DR
 This paper proposes a new task, "First-person Self-emotion Tracking"—inferring the wearer's evolving emotions over time from the multimodal streams of smart glasses (speech, visual environment, dialogue text, and eye movements). It introduces the OSMO dataset (110 hours, the first and largest first-person emotion dataset with per-subject timelines), the OSMO benchmark (5 tasks), and the OSIRIS model (the first LMM to join video/audio/dialogue/eye IR and use emotional history for temporal reasoning), significantly setting new SOTA results across all metrics.

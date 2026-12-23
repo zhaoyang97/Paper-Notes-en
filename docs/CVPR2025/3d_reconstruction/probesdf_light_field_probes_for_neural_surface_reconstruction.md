@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0e52473ca5564a3b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/probesdf_light_field_probes_for_neural_surface_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/probesdf_light_field_probes_for_neural_surface_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProbeSDF: Light Field Probes for Neural Surface Reconstruction
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.10084](https://arxiv.org/abs/2412.10084)  
 **Code**: [https://gitlab.inria.fr/projects-morpheo/ProbeSDF](https://gitlab.inria.fr/projects-morpheo/ProbeSDF)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Neural Surface Reconstruction, Light Field Probes, SDF, Appearance Modeling, Spherical Harmonics
+**Keywords**: Neural Surface Reconstruction, Light Field Probes, SDF, Appearance Modeling, Spherical Harmonics  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/probesdf_light_field_probes_for_neural_surface_reconstruction/](https://en.papernotes.org/CVPR2025/3d_reconstruction/probesdf_light_field_probes_for_neural_surface_reconstruction/)  
 
 ## TL;DR
 

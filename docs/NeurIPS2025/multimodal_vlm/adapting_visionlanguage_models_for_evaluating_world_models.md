@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a5f12f494ba7a93c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/adapting_visionlanguage_models_for_evaluating_world_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/adapting_visionlanguage_models_for_evaluating_world_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adapting Vision-Language Models for Evaluating World Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.17967](https://arxiv.org/abs/2506.17967)  
 **Code**: None  
 **Area**: Multimodal VLM / World Model Evaluation
-**Keywords**: world model evaluation, VLM adaptation, action recognition, character recognition, lightweight fine-tuning
+**Keywords**: world model evaluation, VLM adaptation, action recognition, character recognition, lightweight fine-tuning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/adapting_visionlanguage_models_for_evaluating_world_models/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/adapting_visionlanguage_models_for_evaluating_world_models/)  
 
 ## TL;DR
 

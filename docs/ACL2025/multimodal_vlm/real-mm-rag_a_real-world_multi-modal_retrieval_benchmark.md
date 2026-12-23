@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bb172c03d30cc8da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/real-mm-rag_a_real-world_multi-modal_retrieval_benchmark/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/real-mm-rag_a_real-world_multi-modal_retrieval_benchmark/) for clean math rendering, diagrams, and cross-venue search.
+
 # REAL-MM-RAG: A Real-World Multi-Modal Retrieval Benchmark
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.12342](https://arxiv.org/abs/2502.12342)  
 **Code**: None  
 **Area**: Information Retrieval  
-**Keywords**: Multi-Modal Retrieval, RAG, Retrieval-Augmented Generation, Query Robustness to Rephrasing, Document Retrieval
+**Keywords**: Multi-Modal Retrieval, RAG, Retrieval-Augmented Generation, Query Robustness to Rephrasing, Document Retrieval  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/real-mm-rag_a_real-world_multi-modal_retrieval_benchmark/](https://en.papernotes.org/ACL2025/multimodal_vlm/real-mm-rag_a_real-world_multi-modal_retrieval_benchmark/)  
 
 ## TL;DR
 

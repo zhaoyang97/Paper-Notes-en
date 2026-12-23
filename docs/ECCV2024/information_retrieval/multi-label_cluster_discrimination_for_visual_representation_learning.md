@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 907498886b6665da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/information_retrieval/multi-label_cluster_discrimination_for_visual_representation_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/information_retrieval/multi-label_cluster_discrimination_for_visual_representation_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Label Cluster Discrimination for Visual Representation Learning
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.17331](https://arxiv.org/abs/2407.17331)  
 **Code**: Yes ([https://github.com/deepglint/unicom](https://github.com/deepglint/unicom) + Hugging Face)  
 **Area**: Social Computing  
-**Keywords**: Visual Representation Learning, Cluster Discrimination, Multi-Label Classification, CLIP, Large-Scale Pre-training
+**Keywords**: Visual Representation Learning, Cluster Discrimination, Multi-Label Classification, CLIP, Large-Scale Pre-training  
+**Web**: [https://en.papernotes.org/ECCV2024/information_retrieval/multi-label_cluster_discrimination_for_visual_representation_learning/](https://en.papernotes.org/ECCV2024/information_retrieval/multi-label_cluster_discrimination_for_visual_representation_learning/)  
 
 ## TL;DR
 

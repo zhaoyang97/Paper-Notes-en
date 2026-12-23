@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5de7d0550d346f5e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/exmesh_explicit_mesh_reconstruction_with_topology_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/exmesh_explicit_mesh_reconstruction_with_topology_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ExMesh: EXplicit Mesh Reconstruction with Topology Adaptation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2606.07288](https://arxiv.org/abs/2606.07288)  
 **Code**: None (Paper not public)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Explicit Mesh Reconstruction, Topology Adaptation, Vertex Splitting/Merging, Differentiable Rendering, UV Decoupling
+**Keywords**: Explicit Mesh Reconstruction, Topology Adaptation, Vertex Splitting/Merging, Differentiable Rendering, UV Decoupling  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/exmesh_explicit_mesh_reconstruction_with_topology_adaptation/](https://en.papernotes.org/CVPR2026/3d_reconstruction/exmesh_explicit_mesh_reconstruction_with_topology_adaptation/)  
 
 ## TL;DR
 ExMesh embeds "discrete topology operations (vertex splitting/merging)" directly into a "continuous differentiable optimization" pipeline to optimize an explicit triangle mesh end-to-end from multi-view images. Without intermediate representations like Marching Cubes/TSDF or post-processing, and featuring real-time UV maintenance, it achieves a superior balance between precision, efficiency, and mesh conciseness (reaching SOTA-equivalent Chamfer distance on DTU in 13 minutes with approximately 196K faces).

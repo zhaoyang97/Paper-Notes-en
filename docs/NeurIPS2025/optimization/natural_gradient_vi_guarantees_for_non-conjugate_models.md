@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 4bad521012ceb30f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/natural_gradient_vi_guarantees_for_non-conjugate_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/natural_gradient_vi_guarantees_for_non-conjugate_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Natural Gradient VI: Guarantees for Non-Conjugate Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.19163](https://arxiv.org/abs/2510.19163)  
 **Code**: None  
 **Area**: Optimization / Variational Inference
-**Keywords**: natural gradient, variational inference, non-conjugate models, mirror descent, relative smoothness, convergence guarantees
+**Keywords**: natural gradient, variational inference, non-conjugate models, mirror descent, relative smoothness, convergence guarantees  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/natural_gradient_vi_guarantees_for_non-conjugate_models/](https://en.papernotes.org/NeurIPS2025/optimization/natural_gradient_vi_guarantees_for_non-conjugate_models/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: cdf1e996c7b78929
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/the_hidden_attention_of_mamba_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/the_hidden_attention_of_mamba_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Hidden Attention of Mamba Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2403.01590](https://arxiv.org/abs/2403.01590)  
 **Code**: [https://github.com/AmeenAli/HiddenMambaAttn](https://github.com/AmeenAli/HiddenMambaAttn)  
 **Area**: Other  
-**Keywords**: Mamba model, state space model, implicit attention, interpretability, selective SSM
+**Keywords**: Mamba model, state space model, implicit attention, interpretability, selective SSM  
+**Web**: [https://en.papernotes.org/ACL2025/others/the_hidden_attention_of_mamba_models/](https://en.papernotes.org/ACL2025/others/the_hidden_attention_of_mamba_models/)  
 
 ## TL;DR
 

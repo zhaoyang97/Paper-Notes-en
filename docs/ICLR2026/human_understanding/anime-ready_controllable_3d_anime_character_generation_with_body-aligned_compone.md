@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 83f6baec18e991c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/anime-ready_controllable_3d_anime_character_generation_with_body-aligned_compone/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/anime-ready_controllable_3d_anime_character_generation_with_body-aligned_compone/) for clean math rendering, diagrams, and cross-venue search.
+
 # Anime-Ready: Controllable 3D Anime Character Generation with Body-Aligned Component-Wise Garment Modeling
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 83f6baec18e991c0
 **Code**: TBD  
 **Area**: Human Understanding  
 **Keywords**: 3D Character Generation, Anime Character, Animatable Human Model, Component-wise Garment Modeling, Texture Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/anime-ready_controllable_3d_anime_character_generation_with_body-aligned_compone/](https://en.papernotes.org/ICLR2026/human_understanding/anime-ready_controllable_3d_anime_character_generation_with_body-aligned_compone/)  
 
 ## TL;DR
 Anime-Ready normalizes text or single images into A-pose anime character images, then utilizes Anime-SMPL, a body-aligned component-wise garment DiT, and fragmented texture generation to advance 3D anime characters from "looking similar" to animation-ready assets with skeletons, swappable outfits, and expression control.

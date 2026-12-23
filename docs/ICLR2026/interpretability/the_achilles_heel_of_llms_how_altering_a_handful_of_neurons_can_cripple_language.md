@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6277359e8c0026b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/the_achilles_heel_of_llms_how_altering_a_handful_of_neurons_can_cripple_language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/the_achilles_heel_of_llms_how_altering_a_handful_of_neurons_can_cripple_language/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Achilles' Heel of LLMs: How Altering a Handful of Neurons Can Cripple Language Abilities
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=pJoSE7Cvj0](https://openreview.net/forum?id=pJoSE7Cvj0)  
 **Code**: https://github.com/qqqqqqqzx/The-Achilles-Heel-of-LLMs  
 **Area**: Interpretability  
-**Keywords**: Critical neurons, Causal identification, Perturbation analysis, Phase transition, Robustness
+**Keywords**: Critical neurons, Causal identification, Perturbation analysis, Phase transition, Robustness  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/the_achilles_heel_of_llms_how_altering_a_handful_of_neurons_can_cripple_language/](https://en.papernotes.org/ICLR2026/interpretability/the_achilles_heel_of_llms_how_altering_a_handful_of_neurons_can_cripple_language/)  
 
 ## TL;DR
 This paper proposes a "perturbation-based causal identification of critical neurons" method. Across 21 LLMs ranging from 0.5B to 72B, it is discovered that zeroing out only approximately 3 neurons can cause a 72B model with 110 billion neurons to collapse entirely (perplexity soaring by up to 20 orders of magnitude). These critical neurons are highly concentrated in the `down_proj` of outer MLP layers, and the collapse occurs as a "phase transition" rather than a gradual decline.

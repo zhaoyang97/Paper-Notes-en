@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 73aee13846d286cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/unlocking_the_potential_of_diffusion_priors_in_blind_face_restoration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/unlocking_the_potential_of_diffusion_priors_in_blind_face_restoration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unlocking the Potential of Diffusion Priors in Blind Face Restoration
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.08556](https://arxiv.org/abs/2508.08556)  
 **Code**: Not available  
 **Area**: Image Generation
-**Keywords**: Blind face restoration, diffusion priors, dual-mode network, degradation modeling, LoRA
+**Keywords**: Blind face restoration, diffusion priors, dual-mode network, degradation modeling, LoRA  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/unlocking_the_potential_of_diffusion_priors_in_blind_face_restoration/](https://en.papernotes.org/ICCV2025/image_generation/unlocking_the_potential_of_diffusion_priors_in_blind_face_restoration/)  
 
 ## TL;DR
 

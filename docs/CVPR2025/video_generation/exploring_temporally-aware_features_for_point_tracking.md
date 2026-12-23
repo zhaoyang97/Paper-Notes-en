@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 386ca6f81a342b91
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/exploring_temporally-aware_features_for_point_tracking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/exploring_temporally-aware_features_for_point_tracking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring Temporally-Aware Features for Point Tracking
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.12218](https://arxiv.org/abs/2501.12218)  
 **Code**: [https://cvlab-kaist.github.io/Chrono/](https://cvlab-kaist.github.io/Chrono/)  
 **Area**: Video Generation  
-**Keywords**: Point tracking, temporally-aware features, DINOv2, feature backbone, temporal adapter
+**Keywords**: Point tracking, temporally-aware features, DINOv2, feature backbone, temporal adapter  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/exploring_temporally-aware_features_for_point_tracking/](https://en.papernotes.org/CVPR2025/video_generation/exploring_temporally-aware_features_for_point_tracking/)  
 
 ## TL;DR
 

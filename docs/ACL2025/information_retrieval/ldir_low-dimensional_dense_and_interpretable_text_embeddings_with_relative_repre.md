@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4208cd707e454b4a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/ldir_low-dimensional_dense_and_interpretable_text_embeddings_with_relative_repre/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/ldir_low-dimensional_dense_and_interpretable_text_embeddings_with_relative_repre/) for clean math rendering, diagrams, and cross-venue search.
+
 # LDIR: Low-Dimensional Dense and Interpretable Text Embeddings with Relative Representations
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.10354](https://arxiv.org/abs/2505.10354)  
 **Code**: [szu-tera/LDIR](https://github.com/szu-tera/LDIR)  
 **Area**: Information Retrieval  
-**Keywords**: text embedding, interpretable representation, relative representation, farthest point sampling, low-dimensional
+**Keywords**: text embedding, interpretable representation, relative representation, farthest point sampling, low-dimensional  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/ldir_low-dimensional_dense_and_interpretable_text_embeddings_with_relative_repre/](https://en.papernotes.org/ACL2025/information_retrieval/ldir_low-dimensional_dense_and_interpretable_text_embeddings_with_relative_repre/)  
 
 ## TL;DR
 

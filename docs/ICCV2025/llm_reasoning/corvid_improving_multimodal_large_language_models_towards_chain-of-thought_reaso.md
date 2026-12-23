@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a5019d9aa9e68c91
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_reasoning/corvid_improving_multimodal_large_language_models_towards_chain-of-thought_reaso/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_reasoning/corvid_improving_multimodal_large_language_models_towards_chain-of-thought_reaso/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoRVid: Improving Multimodal Large Language Models Towards Chain-of-Thought Reasoning
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.07424](https://arxiv.org/abs/2507.07424)  
 **Code**: [Project Page](https://mm-vl.github.io/corvid)  
 **Area**: LLM Reasoning
-**Keywords**: Multimodal Large Language Models, Chain-of-Thought Reasoning, Visual Encoder, Test-Time Scaling, CoT
+**Keywords**: Multimodal Large Language Models, Chain-of-Thought Reasoning, Visual Encoder, Test-Time Scaling, CoT  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_reasoning/corvid_improving_multimodal_large_language_models_towards_chain-of-thought_reaso/](https://en.papernotes.org/ICCV2025/llm_reasoning/corvid_improving_multimodal_large_language_models_towards_chain-of-thought_reaso/)  
 
 ## TL;DR
 

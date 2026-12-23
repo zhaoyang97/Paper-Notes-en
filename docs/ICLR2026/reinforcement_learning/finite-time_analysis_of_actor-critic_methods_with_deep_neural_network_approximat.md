@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 3a5ff4a1f6f8463f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/finite-time_analysis_of_actor-critic_methods_with_deep_neural_network_approximat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/finite-time_analysis_of_actor-critic_methods_with_deep_neural_network_approximat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Finite-Time Analysis of Actor-Critic Methods with Deep Neural Network Approximation
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 3a5ff4a1f6f8463f
 **Code**: To be confirmed  
 **Area**: reinforcement_learning / Reinforcement Learning Theory  
 **Keywords**: Actor-Critic, Finite-time analysis, Deep neural network approximation, Single-timescale, Time-average reward, Markovian sampling  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/finite-time_analysis_of_actor-critic_methods_with_deep_neural_network_approximat/](https://en.papernotes.org/ICLR2026/reinforcement_learning/finite-time_analysis_of_actor-critic_methods_with_deep_neural_network_approximat/)  
 
 ## TL;DR
 This paper provides the **first** finite-time convergence analysis of the **single-timescale neural Actor-Critic** algorithm in continuous state-action spaces under the time-average reward setting. It proves that the reward, critic, and actor errors converge to a stationary point at a rate of $\tilde{O}(T^{-1/2})$, and the convergence rate **does not diverge with the network width $m$**.

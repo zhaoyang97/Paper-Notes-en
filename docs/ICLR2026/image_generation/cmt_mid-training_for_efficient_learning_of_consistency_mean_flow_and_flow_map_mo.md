@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3cdb4ca38f91bb08
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/cmt_mid-training_for_efficient_learning_of_consistency_mean_flow_and_flow_map_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/cmt_mid-training_for_efficient_learning_of_consistency_mean_flow_and_flow_map_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # CMT: Mid-Training for Efficient Learning of Consistency, Mean Flow, and Flow Map Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.24526](https://arxiv.org/abs/2509.24526)  
 **Code**: [https://github.com/sony/cmt](https://github.com/sony/cmt)  
 **Area**: Diffusion Models / Few-step Generation  
-**Keywords**: flow map, consistency model, mid-training, few-step generation, diffusion distillation
+**Keywords**: flow map, consistency model, mid-training, few-step generation, diffusion distillation  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/cmt_mid-training_for_efficient_learning_of_consistency_mean_flow_and_flow_map_mo/](https://en.papernotes.org/ICLR2026/image_generation/cmt_mid-training_for_efficient_learning_of_consistency_mean_flow_and_flow_map_mo/)  
 
 ## TL;DR
 Consistency Mid-Training (CMT) is proposed, which inserts a lightweight intermediate training stage between pre-trained diffusion models and flow map post-training. By having the model learn to map arbitrary points on ODE trajectories back to clean samples, it achieves a trajectory-aligned initialization. This significantly reduces training costs (by up to 98%) while reaching SOTA two-step generation quality.

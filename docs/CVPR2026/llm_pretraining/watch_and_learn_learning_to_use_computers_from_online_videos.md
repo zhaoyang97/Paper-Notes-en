@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 6ed13c38874a5a52
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_pretraining/watch_and_learn_learning_to_use_computers_from_online_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_pretraining/watch_and_learn_learning_to_use_computers_from_online_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # Watch and Learn: Learning to Use Computers from Online Videos
 
 **Conference**: CVPR2026  
 **arXiv**: [2510.04673](https://arxiv.org/abs/2510.04673)  
 **Code**: [Project Page](https://chanh.ee/wandl/)  
 **Area**: LLM Pre-training  
-**Keywords**: computer-using agent, inverse dynamics model, video-to-trajectory, in-context learning, supervised fine-tuning, UI grounding
+**Keywords**: computer-using agent, inverse dynamics model, video-to-trajectory, in-context learning, supervised fine-tuning, UI grounding  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_pretraining/watch_and_learn_learning_to_use_computers_from_online_videos/](https://en.papernotes.org/CVPR2026/llm_pretraining/watch_and_learn_learning_to_use_computers_from_online_videos/)  
 
 ## TL;DR
 

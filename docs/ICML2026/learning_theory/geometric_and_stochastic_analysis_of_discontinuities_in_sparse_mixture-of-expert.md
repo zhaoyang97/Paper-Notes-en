@@ -18,13 +18,17 @@ date: 2026-05-08
 content_hash: 0777fdcfa6b7f072
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/learning_theory/geometric_and_stochastic_analysis_of_discontinuities_in_sparse_mixture-of-expert/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/learning_theory/geometric_and_stochastic_analysis_of_discontinuities_in_sparse_mixture-of-expert/) for clean math rendering, diagrams, and cross-venue search.
+
 # Geometric and Stochastic Analysis of Discontinuities in Sparse Mixture-of-Experts
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.19036](https://arxiv.org/abs/2606.19036)  
 **Code**: https://github.com/thotranhuu99/Smooth_SMoE  
 **Area**: Learning Theory / Sparse Mixture-of-Experts / Routing Continuity  
-**Keywords**: Sparse MoE, Top-k Routing, Discontinuity Analysis, Measure Theory, Diffusion Processes, Local Smoothing
+**Keywords**: Sparse MoE, Top-k Routing, Discontinuity Analysis, Measure Theory, Diffusion Processes, Local Smoothing  
+**Web**: [https://en.papernotes.org/ICML2026/learning_theory/geometric_and_stochastic_analysis_of_discontinuities_in_sparse_mixture-of-expert/](https://en.papernotes.org/ICML2026/learning_theory/geometric_and_stochastic_analysis_of_discontinuities_in_sparse_mixture-of-expert/)  
 
 ## TL;DR
 This paper presents the first rigorous geometric and stochastic analysis of the "input-output mapping discontinuity" caused by Top-$k$ routing in Sparse Mixture-of-Experts (SMoE). By classifying discontinuity surfaces based on the "number of tied experts," the authors prove that order-1 surfaces occupy almost all "near-discontinuity" volume, while higher-order volumes are negligible. Using diffusion processes, they demonstrate that random perturbations almost surely hit order-1 surfaces first. Based on these insights, a plug-and-play $\ell_\infty$ local smoothing mechanism, SmoothSMoE, is proposed. It restores continuity to the SMoE mapping and improves performance in language and vision tasks with near-zero additional computational overhead.

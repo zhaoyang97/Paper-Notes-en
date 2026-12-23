@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a6766c84e4e4cfdb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/textit4dsurf_high-fidelity_dynamic_scene_surface_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/textit4dsurf_high-fidelity_dynamic_scene_surface_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # 4DSurf: High-Fidelity Dynamic Scene Surface Reconstruction
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.28064](https://arxiv.org/abs/2603.28064)  
 **Code**: None  
 **Area**: Human Understanding  
-**Keywords**: Dynamic Surface Reconstruction, Gaussian Splatting, SDF Flow Regularization, Temporal Consistency, Large Deformation Handling
+**Keywords**: Dynamic Surface Reconstruction, Gaussian Splatting, SDF Flow Regularization, Temporal Consistency, Large Deformation Handling  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/textit4dsurf_high-fidelity_dynamic_scene_surface_reconstruction/](https://en.papernotes.org/CVPR2026/human_understanding/textit4dsurf_high-fidelity_dynamic_scene_surface_reconstruction/)  
 
 ## TL;DR
 

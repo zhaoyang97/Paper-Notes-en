@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 656aa9dfdef668c2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/stamo_unsupervised_learning_of_generalizable_robot_motion_from_compact_state_rep/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/stamo_unsupervised_learning_of_generalizable_robot_motion_from_compact_state_rep/) for clean math rendering, diagrams, and cross-venue search.
+
 # StaMo: Unsupervised Learning of Generalizable Robot Motion from Compact State Representation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_StaMo_Unsupervised_Learning_of_Generalizable_Robot_Motion_from_Compact_State_CVPR_2026_paper.html)  
 **Code**: https://aim-uofa.github.io/StaMo/ (Project Page)  
 **Area**: Robotics / Embodied AI  
-**Keywords**: Compact State Representation, Latent Action, Diffusion Autoencoder, World Model, VLA
+**Keywords**: Compact State Representation, Latent Action, Diffusion Autoencoder, World Model, VLA  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/stamo_unsupervised_learning_of_generalizable_robot_motion_from_compact_state_rep/](https://en.papernotes.org/CVPR2026/robotics/stamo_unsupervised_learning_of_generalizable_robot_motion_from_compact_state_rep/)  
 
 ## TL;DR
 StaMo utilizes a lightweight encoder and a pre-trained DiT decoder to unsupervisedly compress a static image into a compact state representation of only two 1024-dimensional tokens. It proves that the "difference between two state tokens" naturally serves as an executable robot action (latent action). Without any video or temporal modeling, it improves VLA performance on LIBERO by 11.6% and increases the success rate on real robots by 31%.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1768993f0a90062f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/a_multi-agent_perception-action_alliance_for_efficient_long_video_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/a_multi-agent_perception-action_alliance_for_efficient_long_video_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Multi-Agent Perception-Action Alliance for Efficient Long Video Reasoning
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.14052](https://arxiv.org/abs/2603.14052)  
 **Code**: [git-disl/A4VL](https://github.com/git-disl/A4VL)  
 **Area**: Video Understanding  
-**Keywords**: Long Video Reasoning, Multi-Agent Collaboration, Video Question Answering, Perception-Action Exploration, Training-Free Framework
+**Keywords**: Long Video Reasoning, Multi-Agent Collaboration, Video Question Answering, Perception-Action Exploration, Training-Free Framework  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/a_multi-agent_perception-action_alliance_for_efficient_long_video_reasoning/](https://en.papernotes.org/CVPR2026/vlm_reasoning/a_multi-agent_perception-action_alliance_for_efficient_long_video_reasoning/)  
 
 ## TL;DR
 

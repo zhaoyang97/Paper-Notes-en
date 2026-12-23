@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0f5f3827886559e7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/sensor2sensor_cross-embodiment_sensor_conversion_for_autonomous_driving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/sensor2sensor_cross-embodiment_sensor_conversion_for_autonomous_driving/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sensor2Sensor: Cross-Embodiment Sensor Conversion for Autonomous Driving
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.22809](https://arxiv.org/abs/2605.22809)  
 **Code**: None (Waymo, not open-sourced)  
 **Area**: Autonomous Driving / Generative World Models / Diffusion Models  
-**Keywords**: Cross-embodiment sensor conversion, 4D Gaussian Splatting, Multi-modal diffusion, LiDAR generation, Dashcam
+**Keywords**: Cross-embodiment sensor conversion, 4D Gaussian Splatting, Multi-modal diffusion, LiDAR generation, Dashcam  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/sensor2sensor_cross-embodiment_sensor_conversion_for_autonomous_driving/](https://en.papernotes.org/CVPR2026/autonomous_driving/sensor2sensor_cross-embodiment_sensor_conversion_for_autonomous_driving/)  
 
 ## TL;DR
 Addressing the lack of long-tail data in autonomous driving, this paper utilizes 4DGS to inverse-render real AV logs into "dashcam-style" videos to **self-generate paired data**. A conditional diffusion model is then trained to convert monocular dashcam videos into the complete multi-view camera + LiDAR sensor suite of a target vehicle. It achieves an FID of 6.47 and reduces the Chamfer distance by 13.4% compared to X-Drive, enabling the "translation" of long-tail accident/night videos from the internet into usable multi-modal AV logs.

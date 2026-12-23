@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 17feaeafccdf18eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_efficiency/efficient_many-shot_in-context_learning_with_dynamic_block-sparse_attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_efficiency/efficient_many-shot_in-context_learning_with_dynamic_block-sparse_attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Many-Shot In-Context Learning with Dynamic Block-Sparse Attention
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 17feaeafccdf18eb
 **Code**: [millix19/dbsa](https://github.com/millix19/dbsa)  
 **Area**: LLM Efficiency / In-Context Learning  
 **Keywords**: Many-Shot ICL, Block-Sparse Attention, KV Cache, Retrieval ICL, Inference Efficiency  
+**Web**: [https://en.papernotes.org/ACL2025/llm_efficiency/efficient_many-shot_in-context_learning_with_dynamic_block-sparse_attention/](https://en.papernotes.org/ACL2025/llm_efficiency/efficient_many-shot_in-context_learning_with_dynamic_block-sparse_attention/)  
 
 ## TL;DR
 

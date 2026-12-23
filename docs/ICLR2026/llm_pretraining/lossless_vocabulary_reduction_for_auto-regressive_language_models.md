@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 34c1acadb69bd481
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/lossless_vocabulary_reduction_for_auto-regressive_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/lossless_vocabulary_reduction_for_auto-regressive_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lossless Vocabulary Reduction for Auto-Regressive Language Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.08102](https://arxiv.org/abs/2510.08102)  
 **Code**: None  
 **Area**: LLM Pre-training  
-**Keywords**: Vocabulary Reduction, Auto-Regressive LM, Tokenization, Model Ensemble, Maximal Common Vocabulary
+**Keywords**: Vocabulary Reduction, Auto-Regressive LM, Tokenization, Model Ensemble, Maximal Common Vocabulary  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/lossless_vocabulary_reduction_for_auto-regressive_language_models/](https://en.papernotes.org/ICLR2026/llm_pretraining/lossless_vocabulary_reduction_for_auto-regressive_language_models/)  
 
 ## TL;DR
 

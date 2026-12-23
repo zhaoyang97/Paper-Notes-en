@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4dc72ecb0d75bc1d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/mem1_learning_to_synergize_memory_and_reasoning_for_efficient_long-horizon_agent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/mem1_learning_to_synergize_memory_and_reasoning_for_efficient_long-horizon_agent/) for clean math rendering, diagrams, and cross-venue search.
+
 # MEM1: Learning to Synergize Memory and Reasoning for Efficient Long-Horizon Agents
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 4dc72ecb0d75bc1d
 **Code**: [https://github.com/MIT-MI/MEM1](https://github.com/MIT-MI/MEM1)  
 **Area**: LLM Agent / Long-Horizon Reasoning / Reinforcement Learning  
 **Keywords**: Long-horizon agents, memory integration, reinforcement learning, context compression, multi-objective tasks  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/mem1_learning_to_synergize_memory_and_reasoning_for_efficient_long-horizon_agent/](https://en.papernotes.org/ICLR2026/llm_agent/mem1_learning_to_synergize_memory_and_reasoning_for_efficient_long-horizon_agent/)  
 
 ## TL;DR
 MEM1 uses end-to-end reinforcement learning to train LLM agents to embed "memory consolidation" into "reasoning" itself. By maintaining a single, continuously rewritten compact internal state per round and discarding old observations, it maintains near-constant context across arbitrarily long multi-turn tasks, achieving higher performance, lower memory usage, and faster inference.

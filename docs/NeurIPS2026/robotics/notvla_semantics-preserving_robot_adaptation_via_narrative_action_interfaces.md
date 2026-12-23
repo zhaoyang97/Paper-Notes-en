@@ -13,13 +13,17 @@ date: 2026-10-26
 content_hash: 98b366defdcf837b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/notvla_semantics-preserving_robot_adaptation_via_narrative_action_interfaces/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/notvla_semantics-preserving_robot_adaptation_via_narrative_action_interfaces/) for clean math rendering, diagrams, and cross-venue search.
+
 # NoTVLA: Semantics-Preserving Robot Adaptation via Narrative Action Interfaces
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2510.03895](https://arxiv.org/abs/2510.03895)  
 **Code**: [https://github.com/ZJU-Semantic-Robot/NoTVLA](https://github.com/ZJU-Semantic-Robot/NoTVLA)  
 **Area**: Robotics  
-**Keywords**: Embodied AI / Robot Adaptation / Narrative Action Interface / Semantic Preservation / Vision-Language-Action Models
+**Keywords**: Embodied AI / Robot Adaptation / Narrative Action Interface / Semantic Preservation / Vision-Language-Action Models  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/notvla_semantics-preserving_robot_adaptation_via_narrative_action_interfaces/](https://en.papernotes.org/NeurIPS2026/robotics/notvla_semantics-preserving_robot_adaptation_via_narrative_action_interfaces/)  
 
 ## TL;DR
 NoTVLA introduces a semantics-preserving robot adaptation interface that replaces dense low-level action imitation with sparse narrative waypoints, anchor-conditioned depth grounding, and deterministic B-spline detokenization, effectively halting catastrophic forgetting while dramatically improving semantic out-of-distribution generalization and camera robustness.

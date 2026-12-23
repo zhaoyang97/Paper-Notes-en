@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eaec2684d378a940
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/enhancing_facial_privacy_protection_via_weakening_diffusion_purification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/enhancing_facial_privacy_protection_via_weakening_diffusion_purification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Facial Privacy Protection via Weakening Diffusion Purification
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.10350](https://arxiv.org/abs/2503.10350)  
 **Code**: [https://github.com/parham1998/Facial-Privacy-Protection](https://github.com/parham1998/Facial-Privacy-Protection)  
 **Area**: Diffusion Models / Facial Privacy Protection  
-**Keywords**: Facial Privacy Protection, Diffusion Models, Adversarial Examples, Diffusion Purification, Self-Attention Guidance
+**Keywords**: Facial Privacy Protection, Diffusion Models, Adversarial Examples, Diffusion Purification, Self-Attention Guidance  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/enhancing_facial_privacy_protection_via_weakening_diffusion_purification/](https://en.papernotes.org/CVPR2025/image_generation/enhancing_facial_privacy_protection_via_weakening_diffusion_purification/)  
 
 ## TL;DR
 This paper weakens the purification effect in the reverse diffusion process of LDMs by learning timestep-wise unconditional embeddings, and leverages self-attention map guidance to maintain structural consistency, achieving an average PSR of 79.17% on CelebA-HQ and LADN, while outperforming all competing methods in FID.

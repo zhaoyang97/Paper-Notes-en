@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 107b6d18f12efa3e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/node-rf_learning_generalized_continuous_space-time_scene_dynamics_with_neural_od/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/node-rf_learning_generalized_continuous_space-time_scene_dynamics_with_neural_od/) for clean math rendering, diagrams, and cross-venue search.
+
 # Node-RF: Learning Generalized Continuous Space-Time Scene Dynamics with Neural ODE-based NeRFs
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12078](https://arxiv.org/abs/2603.12078)  
 **Code**: Will be open-sourced  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Neural ODE, Dynamic NeRF, Continuous Time Modeling, Temporal Extrapolation, Trajectory Generalization 
+**Keywords**: Neural ODE, Dynamic NeRF, Continuous Time Modeling, Temporal Extrapolation, Trajectory Generalization  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/node-rf_learning_generalized_continuous_space-time_scene_dynamics_with_neural_od/](https://en.papernotes.org/CVPR2025/3d_reconstruction/node-rf_learning_generalized_continuous_space-time_scene_dynamics_with_neural_od/)  
 
 ## TL;DR
 This paper proposes Node-RF, which tightly couples Neural ODEs with dynamic NeRFs by modeling continuous-time scene dynamics through the ODE evolution of latent vectors. This enables long-term temporal extrapolation beyond the training sequence and generalization across trajectories without requiring optical flow or depth supervision.

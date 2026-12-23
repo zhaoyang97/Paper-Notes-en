@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f1c0f37368adc9ce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/boow-vton_boosting_in-the-wild_virtual_try-on_via_mask-free_pseudo_data_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/boow-vton_boosting_in-the-wild_virtual_try-on_via_mask-free_pseudo_data_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # BooW-VTON: Boosting In-the-Wild Virtual Try-On via Mask-Free Pseudo Data Training
 
 **Conference**: CVPR 2025  
 **arXiv**: [2408.06047](https://arxiv.org/abs/2408.06047)  
 **Code**: None (Not mentioned)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Virtual Try-On, Mask-Free Inference, Pseudo Data Training, Attention Regularization, In-the-Wild Scenes
+**Keywords**: Virtual Try-On, Mask-Free Inference, Pseudo Data Training, Attention Regularization, In-the-Wild Scenes  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/boow-vton_boosting_in-the-wild_virtual_try-on_via_mask-free_pseudo_data_training/](https://en.papernotes.org/CVPR2025/image_generation/boow-vton_boosting_in-the-wild_virtual_try-on_via_mask-free_pseudo_data_training/)  
 
 ## TL;DR
 Proposes BooW-VTON, which trains a virtual try-on diffusion model requiring no human parsing masks through high-quality pseudo-data construction, in-the-wild data augmentation, and try-on localization loss. It comprehensively outperforms existing methods across multiple benchmarks including VITON-HD, StreetVTON, and WildVTON.

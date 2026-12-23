@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4e724b64913ec0fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_efficiency/moh_multi-head_attention_as_mixture-of-head_attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_efficiency/moh_multi-head_attention_as_mixture-of-head_attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoH: Multi-Head Attention as Mixture-of-Head Attention
 
 **Conference**: ICML 2025  
 **arXiv**: [2410.11842](https://arxiv.org/abs/2410.11842)  
 **Code**: [https://github.com/SkyworkAI/MoH](https://github.com/SkyworkAI/MoH)  
 **Area**: LLM Efficiency / Attention Mechanisms  
-**Keywords**: Mixture-of-Experts, Attention Head Routing, Sparse Activation, Multi-Head Attention, Inference Acceleration
+**Keywords**: Mixture-of-Experts, Attention Head Routing, Sparse Activation, Multi-Head Attention, Inference Acceleration  
+**Web**: [https://en.papernotes.org/ICML2025/llm_efficiency/moh_multi-head_attention_as_mixture-of-head_attention/](https://en.papernotes.org/ICML2025/llm_efficiency/moh_multi-head_attention_as_mixture-of-head_attention/)  
 
 ## TL;DR
 

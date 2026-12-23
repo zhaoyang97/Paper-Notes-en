@@ -14,12 +14,16 @@ date: 2026-05-08
 content_hash: 5478ee4bc09dc316
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/others/exploring_guided_sampling_of_conditional_gans/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/others/exploring_guided_sampling_of_conditional_gans/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring Guided Sampling of Conditional GANs
 
 **Conference**: ECCV 2024  
 **Code**: [GitHub](https://github.com/zyf0619sjtu/GANdance)  
 **Area**: Others  
-**Keywords**: Conditional GAN, Guided Sampling, Latent Space Manipulation, Image Generation Quality, Diffusion Model Comparison
+**Keywords**: Conditional GAN, Guided Sampling, Latent Space Manipulation, Image Generation Quality, Diffusion Model Comparison  
+**Web**: [https://en.papernotes.org/ECCV2024/others/exploring_guided_sampling_of_conditional_gans/](https://en.papernotes.org/ECCV2024/others/exploring_guided_sampling_of_conditional_gans/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5c0d228f7780dbbc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/synthetic_series-symbol_data_generation_for_time_series_foundation_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/synthetic_series-symbol_data_generation_for_time_series_foundation_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Synthetic Series-Symbol Data Generation for Time Series Foundation Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.08445](https://arxiv.org/abs/2510.08445)  
 **Code**: [GitHub](https://github.com/wwhenxuan/SymTime)  
 **Area**: Time Series
-**Keywords**: time series foundation model, synthetic data generation, symbolic expressions, contrastive learning, pre-training
+**Keywords**: time series foundation model, synthetic data generation, symbolic expressions, contrastive learning, pre-training  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/synthetic_series-symbol_data_generation_for_time_series_foundation_models/](https://en.papernotes.org/NeurIPS2025/time_series/synthetic_series-symbol_data_generation_for_time_series_foundation_models/)  
 
 ## TL;DR
 This paper proposes the Series-Symbol (S²) data generation mechanism and SymTime, a dual-modality foundation model. Grounded in Takens' theorem and symbolic dynamics theory, the framework generates unlimited synthetic time series–symbol paired data (40M pairs / 50B tokens). Through cross-modal contrastive pre-training, SymTime achieves performance competitive with models pre-trained on real data across five time series tasks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4abfd6bd60597ae1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/meshmosaic_scaling_artist_mesh_generation_via_local-to-global_assembly/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/meshmosaic_scaling_artist_mesh_generation_via_local-to-global_assembly/) for clean math rendering, diagrams, and cross-venue search.
+
 # MeshMosaic: Scaling Artist Mesh Generation via Local-to-Global Assembly
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_MeshMosaic_Scaling_Artist_Mesh_Generation_via_Local-to-Global_Assembly_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://xrvitd.github.io/MeshMosaic/index.html)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Artist mesh generation, autoregressive, local-to-global, boundary conditions, local quantization
+**Keywords**: Artist mesh generation, autoregressive, local-to-global, boundary conditions, local quantization  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/meshmosaic_scaling_artist_mesh_generation_via_local-to-global_assembly/](https://en.papernotes.org/CVPR2026/3d_generation/meshmosaic_scaling_artist_mesh_generation_via_local-to-global_assembly/)  
 
 ## TL;DR
 MeshMosaic replaces the "one-shot autoregressive generation of the entire mesh" with a local-to-global strategy of "patch decomposition, patch-wise generation, and seamless assembly". By leveraging shared boundary conditions and patch-independent quantization, this method breaks the dual bottlenecks of sequence length and quantization resolution. Using a small 0.5B model, it scales the size of artist meshes from around 8K faces to over 100,000 faces, consistently outperforming existing SOTA in geometric fidelity and user preference.

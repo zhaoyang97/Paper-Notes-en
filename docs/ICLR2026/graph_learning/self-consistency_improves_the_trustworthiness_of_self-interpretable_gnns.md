@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c65c0958aeebd55b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/self-consistency_improves_the_trustworthiness_of_self-interpretable_gnns/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/self-consistency_improves_the_trustworthiness_of_self-interpretable_gnns/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Consistency Improves the Trustworthiness of Self-Interpretable GNNs
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: c65c0958aeebd55b
 **Code**: https://github.com/ICDM-UESTC/SelfConsistencyXGNN  
 **Area**: Graph Learning / Interpretability  
 **Keywords**: Self-interpretable GNNs, Explanation Faithfulness, Self-Consistency, Explanation Redundancy, Fine-tuning  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/self-consistency_improves_the_trustworthiness_of_self-interpretable_gnns/](https://en.papernotes.org/ICLR2026/graph_learning/self-consistency_improves_the_trustworthiness_of_self-interpretable_gnns/)  
 
 ## TL;DR
 Self-interpretable GNNs (SI-GNNs) optimize cross-entropy and sparsity during training but are evaluated on faithfulness, creating a training-evaluation misalignment. This paper posits that faithfulness is essentially equivalent to "explanation self-consistency." By introducing a self-consistency (SC) loss that aligns the original explanation with a secondary explanation generated after feeding the first back into the model, a model-agnostic fine-tuning approach is proposed to simultaneously improve explanation quality across consistency, accuracy, faithfulness, and informativeness.

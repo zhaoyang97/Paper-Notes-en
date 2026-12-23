@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 11857d76abf7eb16
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/interactionmap_improving_online_vectorized_hdmap_construction_with_interaction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/interactionmap_improving_online_vectorized_hdmap_construction_with_interaction/) for clean math rendering, diagrams, and cross-venue search.
+
 # InteractionMap: Improving Online Vectorized HDMap Construction with Interaction
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.21659](https://arxiv.org/abs/2503.21659)  
 **Code**: None  
 **Area**: Autonomous Driving  
-**Keywords**: HD Map Construction, Online Vectorization, Temporal Fusion, Relation Embedding, Geometry-aware Alignment, DETR
+**Keywords**: HD Map Construction, Online Vectorization, Temporal Fusion, Relation Embedding, Geometry-aware Alignment, DETR  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/interactionmap_improving_online_vectorized_hdmap_construction_with_interaction/](https://en.papernotes.org/CVPR2025/autonomous_driving/interactionmap_improving_online_vectorized_hdmap_construction_with_interaction/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f3995a24ead0147d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/computation_and_communication_efficient_federated_unlearning_via_on-server_gradi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/computation_and_communication_efficient_federated_unlearning_via_on-server_gradi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Computation and Communication Efficient Federated Unlearning via On-server Gradient Conflict Mitigation and Expression
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.13795](https://arxiv.org/abs/2603.13795)  
 **Code**: The paper claims reproducibility but has not provided a public repository link.  
 **Area**: Safety  
-**Keywords**: Federated Unlearning, Gradient Conflict, Causal Disentanglement, On-server Aggregation, Privacy
+**Keywords**: Federated Unlearning, Gradient Conflict, Causal Disentanglement, On-server Aggregation, Privacy  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/computation_and_communication_efficient_federated_unlearning_via_on-server_gradi/](https://en.papernotes.org/CVPR2026/llm_safety/computation_and_communication_efficient_federated_unlearning_via_on-server_gradi/)  
 
 ## TL;DR
 

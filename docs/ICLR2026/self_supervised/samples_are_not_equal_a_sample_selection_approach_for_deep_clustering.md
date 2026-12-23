@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1125a30255fca131
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/samples_are_not_equal_a_sample_selection_approach_for_deep_clustering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/samples_are_not_equal_a_sample_selection_approach_for_deep_clustering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Samples Are Not Equal: A Sample Selection Approach for Deep Clustering
 
 **Conference**: ICLR2026  
@@ -22,7 +25,8 @@ content_hash: 1125a30255fca131
 **Paper**: [OpenReview](https://openreview.net/forum?id=SpsmpVo349)  
 **Code**: https://github.com/notoaudrey/Samples-Are-Not-Equal  
 **Area**: Self-Supervised Learning / Deep Clustering  
-**Keywords**: Deep Clustering, Sample Selection, Density-aware Initialization, Pseudo-label Stability, Training Efficiency
+**Keywords**: Deep Clustering, Sample Selection, Density-aware Initialization, Pseudo-label Stability, Training Efficiency  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/samples_are_not_equal_a_sample_selection_approach_for_deep_clustering/](https://en.papernotes.org/ICLR2026/self_supervised/samples_are_not_equal_a_sample_selection_approach_for_deep_clustering/)  
 
 ## TL;DR
 

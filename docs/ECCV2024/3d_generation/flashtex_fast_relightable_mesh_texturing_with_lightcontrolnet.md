@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a134ea8e0108b042
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_generation/flashtex_fast_relightable_mesh_texturing_with_lightcontrolnet/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_generation/flashtex_fast_relightable_mesh_texturing_with_lightcontrolnet/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlashTex: Fast Relightable Mesh Texturing with LightControlNet
 
 **Conference**: ECCV 2024  
 **arXiv**: [2402.13251](https://arxiv.org/abs/2402.13251)  
 **Code**: No public code  
 **Area**: 3D Generation & Editing  
-**Keywords**: Texture Generation, Relightability, ControlNet, Score Distillation Sampling, Material Decoupling
+**Keywords**: Texture Generation, Relightability, ControlNet, Score Distillation Sampling, Material Decoupling  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_generation/flashtex_fast_relightable_mesh_texturing_with_lightcontrolnet/](https://en.papernotes.org/ECCV2024/3d_generation/flashtex_fast_relightable_mesh_texturing_with_lightcontrolnet/)  
 
 ## TL;DR
 

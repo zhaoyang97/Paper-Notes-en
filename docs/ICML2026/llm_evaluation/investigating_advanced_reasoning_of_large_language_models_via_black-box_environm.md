@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5b753237233f7306
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_evaluation/investigating_advanced_reasoning_of_large_language_models_via_black-box_environm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_evaluation/investigating_advanced_reasoning_of_large_language_models_via_black-box_environm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Investigating Advanced Reasoning of Large Language Models via Black-Box Environment Interaction
 
 **Conference**: ICML 2026  
 **arXiv**: [2508.19035](https://arxiv.org/abs/2508.19035)  
 **Code**: https://github.com/lemonsis/Oracle_Benchmark (Available)  
 **Area**: LLM Evaluation / Reasoning Benchmarks  
-**Keywords**: Reasoning Evaluation, Black-Box Interaction, Exploration Strategies, Deduction-Induction-Abduction, ORACLE Benchmark
+**Keywords**: Reasoning Evaluation, Black-Box Interaction, Exploration Strategies, Deduction-Induction-Abduction, ORACLE Benchmark  
+**Web**: [https://en.papernotes.org/ICML2026/llm_evaluation/investigating_advanced_reasoning_of_large_language_models_via_black-box_environm/](https://en.papernotes.org/ICML2026/llm_evaluation/investigating_advanced_reasoning_of_large_language_models_via_black-box_environm/)  
 
 ## TL;DR
 This paper proposes "Black-Box Environment Interaction" as a new paradigm for evaluating integrated reasoning (deduction + induction + abduction). By constructing the ORACLE benchmark with 96 environments across 6 task categories and evaluating 19 LLMs, it is discovered that even the strongest model, o3, only achieves ~70% accuracy in simple environments and drops to ~40% in difficult ones. Furthermore, all LLMs lack high-level planning capabilities for "adaptive optimization of exploration strategies based on feedback."

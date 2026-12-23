@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a406bdfaa3e0c35b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/graph_learning/logoskg_hardware-optimized_scalable_and_interpretable_knowledge_graph_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/graph_learning/logoskg_hardware-optimized_scalable_and_interpretable_knowledge_graph_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # LogosKG: Hardware-Optimized Scalable and Interpretable Knowledge Graph Retrieval
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.18913](https://arxiv.org/abs/2604.18913)  
 **Code**: [GitHub](https://github.com/LARK-NLP-Lab/LogosKG)  
 **Area**: Graph Learning/Knowledge Graphs  
-**Keywords**: Knowledge Graph Retrieval, Hardware-Aligned Optimization, Multi-hop Traversal, Sparse Matrix Operations, KG-LLM Interaction
+**Keywords**: Knowledge Graph Retrieval, Hardware-Aligned Optimization, Multi-hop Traversal, Sparse Matrix Operations, KG-LLM Interaction  
+**Web**: [https://en.papernotes.org/ACL2026/graph_learning/logoskg_hardware-optimized_scalable_and_interpretable_knowledge_graph_retrieval/](https://en.papernotes.org/ACL2026/graph_learning/logoskg_hardware-optimized_scalable_and_interpretable_knowledge_graph_retrieval/)  
 
 ## TL;DR
 

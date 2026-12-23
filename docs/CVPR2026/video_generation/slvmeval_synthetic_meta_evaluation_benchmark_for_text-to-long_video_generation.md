@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9b93b91339ad1b1b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/slvmeval_synthetic_meta_evaluation_benchmark_for_text-to-long_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/slvmeval_synthetic_meta_evaluation_benchmark_for_text-to-long_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SLVMEval: Synthetic Meta Evaluation Benchmark for Text-to-Long Video Generation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.29186](https://arxiv.org/abs/2603.29186)  
 **Code**: [https://slvmeval.github.io/](https://slvmeval.github.io/)  
 **Area**: Video Generation  
-**Keywords**: Long video generation evaluation, meta-evaluation benchmark, text-to-video, synthetic degradation, VLM-as-a-judge
+**Keywords**: Long video generation evaluation, meta-evaluation benchmark, text-to-video, synthetic degradation, VLM-as-a-judge  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/slvmeval_synthetic_meta_evaluation_benchmark_for_text-to-long_video_generation/](https://en.papernotes.org/CVPR2026/video_generation/slvmeval_synthetic_meta_evaluation_benchmark_for_text-to-long_video_generation/)  
 
 ## TL;DR
 

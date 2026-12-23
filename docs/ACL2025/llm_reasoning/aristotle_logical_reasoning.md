@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 442e25fbeb49dd98
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/aristotle_logical_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/aristotle_logical_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Aristotle: Mastering Logical Reasoning with A Logic-Complete Decompose-Search-Resolve Framework
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 442e25fbeb49dd98
 **Code**: [http://llm-symbol.github.io/Aristotle](http://llm-symbol.github.io/Aristotle)  
 **Area**: LLM Reasoning  
 **Keywords**: Logical Reasoning, Symbolic Reasoning, Proof by Contradiction, Decompose-Search-Resolve, Symbolic Expressions  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/aristotle_logical_reasoning/](https://en.papernotes.org/ACL2025/llm_reasoning/aristotle_logical_reasoning/)  
 
 ## TL;DR
 

@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 9996a3f83a263b09
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/complexity_analysis_of_normalizing_constant_estimation_from_jarzynski_equality_t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/complexity_analysis_of_normalizing_constant_estimation_from_jarzynski_equality_t/) for clean math rendering, diagrams, and cross-venue search.
+
 # Complexity Analysis of Normalizing Constant Estimation: from Jarzynski Equality to Annealed Importance Sampling and Beyond
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=96fJALwotm](https://openreview.net/forum?id=96fJALwotm)  
 **Code**: [https://github.com/AlexandreGUO2001/NormConstEst](https://github.com/AlexandreGUO2001/NormConstEst)  
 **Area**: Learning Theory / Sampling Complexity (probabilistic methods, sampling)  
-**Keywords**: Normalizing constant estimation, Jarzynski Equality, Annealed Importance Sampling, non-asymptotic complexity, optimal transport, reverse diffusion sampling
+**Keywords**: Normalizing constant estimation, Jarzynski Equality, Annealed Importance Sampling, non-asymptotic complexity, optimal transport, reverse diffusion sampling  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/complexity_analysis_of_normalizing_constant_estimation_from_jarzynski_equality_t/](https://en.papernotes.org/ICLR2026/learning_theory/complexity_analysis_of_normalizing_constant_estimation_from_jarzynski_equality_t/)  
 
 ## TL;DR
 This paper provides the first **non-asymptotic oracle complexity** bounds for estimating the normalizing constant $Z$ via Jarzynski Equality (JE) and Annealed Importance Sampling (AIS). It replaces isoperimetric inequalities with the "action of the curve" to characterize difficulty, demonstrates that geometric interpolation suffers from exponential action on multimodal distributions, and proposes a new algorithm based on reverse diffusion sampling.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b943d77f645f29b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/audio_speech/improving_language_and_modality_transfer_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/audio_speech/improving_language_and_modality_transfer_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Language and Modality Transfer in Translation by Character-level Modeling
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.24561](https://arxiv.org/abs/2505.24561)  
 **Code**: None  
 **Area**: Other  
-**Keywords**: character-level, multilingual translation, speech translation, SONAR, cross-modal transfer
+**Keywords**: character-level, multilingual translation, speech translation, SONAR, cross-modal transfer  
+**Web**: [https://en.papernotes.org/ACL2025/audio_speech/improving_language_and_modality_transfer_in/](https://en.papernotes.org/ACL2025/audio_speech/improving_language_and_modality_transfer_in/)  
 
 ## TL;DR
 A cross-lingual and cross-modal translation method is proposed based on a character-level encoder, charSONAR. A character-level text encoder is obtained via teacher-student training and is then connected to a 1000+-language CTC ASR model (MMS) using lightweight adapters. It achieves SOTA on text translation in 75 languages and speech translation in 33 languages, with particularly prominent performance in zero-resource and low-resource scenarios.

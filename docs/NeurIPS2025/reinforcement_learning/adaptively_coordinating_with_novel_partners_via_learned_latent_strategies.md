@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 122b92f9af342780
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/adaptively_coordinating_with_novel_partners_via_learned_latent_strategies/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/adaptively_coordinating_with_novel_partners_via_learned_latent_strategies/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptively Coordinating with Novel Partners via Learned Latent Strategies
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.12754](https://arxiv.org/abs/2511.12754)  
 **Code**: To be confirmed  
 **Area**: Reinforcement Learning
-**Keywords**: zero-shot coordination, ad hoc teamwork, latent strategy, VAE, regret minimization, human-agent collaboration
+**Keywords**: zero-shot coordination, ad hoc teamwork, latent strategy, VAE, regret minimization, human-agent collaboration  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/adaptively_coordinating_with_novel_partners_via_learned_latent_strategies/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/adaptively_coordinating_with_novel_partners_via_learned_latent_strategies/)  
 
 ## TL;DR
 

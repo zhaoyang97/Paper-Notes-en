@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ad80ef7a4b7f2440
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/beyond_masked_and_unmasked_discrete_diffusion_models_via_par/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/beyond_masked_and_unmasked_discrete_diffusion_models_via_par/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Masked and Unmasked: Discrete Diffusion Models via Partial Masking
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.18495](https://arxiv.org/abs/2505.18495)  
 **Code**: None  
 **Area**: Image Generation / Discrete Diffusion
-**Keywords**: discrete diffusion models, masked diffusion, partial masking, sub-tokens, text generation
+**Keywords**: discrete diffusion models, masked diffusion, partial masking, sub-tokens, text generation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/beyond_masked_and_unmasked_discrete_diffusion_models_via_par/](https://en.papernotes.org/NeurIPS2025/image_generation/beyond_masked_and_unmasked_discrete_diffusion_models_via_par/)  
 
 ## TL;DR
 Prime (Partial masking scheme) represents each token as a base-$b$ sub-token sequence and independently masks at the sub-token level, introducing intermediate states into masked diffusion models to enable fine-grained denoising. On OpenWebText, it achieves a perplexity of 15.36, becoming the first MDM to surpass ARM (17.54) without relying on an autoregressive formulation.

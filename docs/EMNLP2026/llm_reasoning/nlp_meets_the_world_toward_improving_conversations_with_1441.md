@@ -15,12 +15,16 @@ date: 2026-11-10
 content_hash: 4710b16da9cf181f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/nlp_meets_the_world_toward_improving_conversations_with_1441/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/nlp_meets_the_world_toward_improving_conversations_with_1441/) for clean math rendering, diagrams, and cross-venue search.
+
 # NLP Meets the World: Toward Improving Conversations With News Media About Natural Language Processing Research
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1441/)  
 **Area**: LLM Reasoning  
-**Keywords**: Science Communication, Large Language Models, Cognitive Terminology, Expectation Management, Research Ethics
+**Keywords**: Science Communication, Large Language Models, Cognitive Terminology, Expectation Management, Research Ethics  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/nlp_meets_the_world_toward_improving_conversations_with_1441/](https://en.papernotes.org/EMNLP2026/llm_reasoning/nlp_meets_the_world_toward_improving_conversations_with_1441/)  
 
 ## TL;DR
 

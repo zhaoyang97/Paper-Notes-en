@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: e93fa81f4a3aeb74
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/openmibood_open_medical_imaging_benchmarks_for_out-of-distribution_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/openmibood_open_medical_imaging_benchmarks_for_out-of-distribution_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # OpenMIBOOD: Open Medical Imaging Benchmarks for Out-Of-Distribution Detection
 
 **Conference**: CVPR 2025  
@@ -21,6 +24,7 @@ content_hash: e93fa81f4a3aeb74
 **Code**: [https://github.com/remic-othr/OpenMIBOOD](https://github.com/remic-othr/OpenMIBOOD)  
 **Area**: Medical Imaging  
 **Keywords**: Out-of-Distribution Detection, Medical Imaging, OOD Benchmark, Post-hoc Methods, Trustworthy AI  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/openmibood_open_medical_imaging_benchmarks_for_out-of-distribution_detection/](https://en.papernotes.org/CVPR2025/medical_imaging/openmibood_open_medical_imaging_benchmarks_for_out-of-distribution_detection/)  
 
 ## TL;DR
 This paper proposes OpenMIBOOD, a comprehensive benchmark framework for OOD detection specifically designed for medical imaging. It contains 14 datasets from three medical domains (histopathology, endoscopy, and brain MRI), evaluates 24 post-hoc methods, and reveals that findings from natural image OOD benchmarks cannot be directly transferred to medical scenarios.

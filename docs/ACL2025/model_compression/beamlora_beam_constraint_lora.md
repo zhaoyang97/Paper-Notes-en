@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4363d4b89b8571cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/beamlora_beam_constraint_lora/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/beamlora_beam_constraint_lora/) for clean math rendering, diagrams, and cross-venue search.
+
 # BeamLoRA: Beam-Constraint Low-Rank Adaptation
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.13604](https://arxiv.org/abs/2502.13604)  
 **Code**: [https://github.com/gccnlp/BeamLoRA](https://github.com/gccnlp/BeamLoRA)  
 **Area**: Model Compression  
-**Keywords**: LoRA, parameter-efficient fine-tuning, rank importance, beam search, dynamic allocation
+**Keywords**: LoRA, parameter-efficient fine-tuning, rank importance, beam search, dynamic allocation  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/beamlora_beam_constraint_lora/](https://en.papernotes.org/ACL2025/model_compression/beamlora_beam_constraint_lora/)  
 
 ## TL;DR
 BeamLoRA observes that the importance of different ranks in LoRA modules varies significantly and evolves dynamically during training. Inspired by beam search, it proposes to dynamically evaluate rank importance inside the training process, prune unimportant ranks, and expand the parameter space for important ranks. This improves performance under a fixed total rank, consistently outperforming LoRA and its variants across 12 datasets on three base models.

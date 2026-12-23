@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c7c8d3b5224a0b8c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/confident_and_adaptive_generative_speech_recognition_via_risk_control/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/confident_and_adaptive_generative_speech_recognition_via_risk_control/) for clean math rendering, diagrams, and cross-venue search.
+
 # Confident and Adaptive Generative Speech Recognition via Risk Control
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ck5T7QeiDh](https://openreview.net/forum?id=ck5T7QeiDh)  
 **Code**: https://github.com/amitdamritau/adaptive-ger  
 **Area**: Speech Recognition / Uncertainty Quantization  
-**Keywords**: Generative Error Correction, Risk Control, Learn then Test, Adaptive Hypothesis Set, ASR
+**Keywords**: Generative Error Correction, Risk Control, Learn then Test, Adaptive Hypothesis Set, ASR  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/confident_and_adaptive_generative_speech_recognition_via_risk_control/](https://en.papernotes.org/ICLR2026/audio_speech/confident_and_adaptive_generative_speech_recognition_via_risk_control/)  
 
 ## TL;DR
 Addressing the issue where fixed $N$ in "LLM-based Generative Error Correction (GER) for ASR N-best hypotheses" either wastes computation or introduces noise, this paper adaptively determines the number of hypotheses per utterance based on ASR confidence scores. By employing the Learn then Test (LTT) risk control framework, it establishes a high-probability upper bound for "relative optimal performance degradation," reducing the average number of hypotheses by up to 52% across three datasets while maintaining or even improving correction performance.

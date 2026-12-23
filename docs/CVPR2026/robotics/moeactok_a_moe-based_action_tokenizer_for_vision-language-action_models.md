@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c33145e5e53f4d72
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/moeactok_a_moe-based_action_tokenizer_for_vision-language-action_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/moeactok_a_moe-based_action_tokenizer_for_vision-language-action_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoEActok: A MoE-based Action Tokenizer for Vision-Language-Action Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_MoEActok_A_MoE-based_Action_Tokenizer_for_Vision-Language-Action_Models_CVPR_2026_paper.html)  
 **Code**: https://github.com/cpaaax/MoEActok (Available)  
 **Area**: Robotics / Embodied AI (VLA action tokenizer)  
-**Keywords**: VLA, Action Discretization, Mixture-of-Experts, VQ-VAE, Skill Decoupling
+**Keywords**: VLA, Action Discretization, Mixture-of-Experts, VQ-VAE, Skill Decoupling  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/moeactok_a_moe-based_action_tokenizer_for_vision-language-action_models/](https://en.papernotes.org/CVPR2026/robotics/moeactok_a_moe-based_action_tokenizer_for_vision-language-action_models/)  
 
 ## TL;DR
 MoEActok decomposes a single action tokenizer into "skill-clustered multi-expert VQ-VAEs," where each expert is responsible only for one category of action skill (e.g., translation / grasping). Combined with a coarse-to-fine training paradigm that "first predicts the skill category, then generates action tokens," it significantly outperforms existing discretization methods such as Binning, FAST, VQ-BET, and VQ-VLA in RoboTwin, Simpler-Env simulations, and real-world zero-shot transfer.

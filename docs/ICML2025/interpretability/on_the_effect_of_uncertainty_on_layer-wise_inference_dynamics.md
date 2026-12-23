@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: d022ffdf3576bbc0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/interpretability/on_the_effect_of_uncertainty_on_layer-wise_inference_dynamics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/interpretability/on_the_effect_of_uncertainty_on_layer-wise_inference_dynamics/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Effect of Uncertainty on Layer-wise Inference Dynamics
 
 **Conference**: ICML 2025 (Actionable Interpretability Workshop)  
 **arXiv**: [2507.06722](https://arxiv.org/abs/2507.06722)  
 **Code**: None  
 **Area**: Interpretability / LLM  
-**Keywords**: uncertainty, layer-wise dynamics, Tuned Lens, interpretability, hallucination detection
+**Keywords**: uncertainty, layer-wise dynamics, Tuned Lens, interpretability, hallucination detection  
+**Web**: [https://en.papernotes.org/ICML2025/interpretability/on_the_effect_of_uncertainty_on_layer-wise_inference_dynamics/](https://en.papernotes.org/ICML2025/interpretability/on_the_effect_of_uncertainty_on_layer-wise_inference_dynamics/)  
 
 ## TL;DR
 

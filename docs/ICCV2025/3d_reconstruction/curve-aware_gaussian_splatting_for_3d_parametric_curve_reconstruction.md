@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 04fb08f16699287a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_reconstruction/curve-aware_gaussian_splatting_for_3d_parametric_curve_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_reconstruction/curve-aware_gaussian_splatting_for_3d_parametric_curve_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Curve-Aware Gaussian Splatting for 3D Parametric Curve Reconstruction
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.21401](https://arxiv.org/abs/2506.21401)  
 **Code**: [Project Page](https://zhirui-gao.github.io/CurveGaussian)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Parametric curve reconstruction, 3DGS, Bézier curves, end-to-end optimization, edge reconstruction
+**Keywords**: Parametric curve reconstruction, 3DGS, Bézier curves, end-to-end optimization, edge reconstruction  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_reconstruction/curve-aware_gaussian_splatting_for_3d_parametric_curve_reconstruction/](https://en.papernotes.org/ICCV2025/3d_reconstruction/curve-aware_gaussian_splatting_for_3d_parametric_curve_reconstruction/)  
 
 ## TL;DR
 

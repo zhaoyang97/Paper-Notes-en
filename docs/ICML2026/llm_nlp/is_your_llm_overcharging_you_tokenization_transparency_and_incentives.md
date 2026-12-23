@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bfdc7241834b7f23
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_nlp/is_your_llm_overcharging_you_tokenization_transparency_and_incentives/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_nlp/is_your_llm_overcharging_you_tokenization_transparency_and_incentives/) for clean math rendering, diagrams, and cross-venue search.
+
 # Is Your LLM Overcharging You? Tokenization, Transparency, and Incentives
 
 **Conference**: ICML 2026 Oral  
 **arXiv**: [2505.21627](https://arxiv.org/abs/2505.21627)  
 **Code**: https://github.com/Human-Centric-Machine-Learning/token-pricing (Available)  
 **Area**: LLM (Other)  
-**Keywords**: Pay-per-token, Incentive Compatibility, Tokenization Multiplicity, Pay-per-character, Principal-Agent
+**Keywords**: Pay-per-token, Incentive Compatibility, Tokenization Multiplicity, Pay-per-character, Principal-Agent  
+**Web**: [https://en.papernotes.org/ICML2026/llm_nlp/is_your_llm_overcharging_you_tokenization_transparency_and_incentives/](https://en.papernotes.org/ICML2026/llm_nlp/is_your_llm_overcharging_you_tokenization_transparency_and_incentives/)  
 
 ## TL;DR
 This paper models LLM-as-a-Service as a "principal-agent" problem, proving that current mainstream "pay-per-token" mechanisms naturally incentivize service providers to re-segment the same string into longer token sequences for overcharging. Furthermore, even if providers are forced to disclose next-token distributions, overcharging without detection remains NP-Hard rather than impossible—the authors provide a simple heuristic algorithm that increases reported tokens by up to 11.2% while maintaining plausibility. Finally, it is proven that the only additive pricing mechanism that eliminates this incentive is "linear pay-per-character."

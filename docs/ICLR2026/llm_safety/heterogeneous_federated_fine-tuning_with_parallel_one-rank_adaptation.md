@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8d89e7b8185be5ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/heterogeneous_federated_fine-tuning_with_parallel_one-rank_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/heterogeneous_federated_fine-tuning_with_parallel_one-rank_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Heterogeneous Federated Fine-Tuning with Parallel One-Rank Adaptation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.16936](https://arxiv.org/abs/2602.16936)  
 **Code**: [GitHub](https://github.com/TNI-playground/Fed-PLoRA)  
 **Area**: AI Security  
-**Keywords**: Federated Fine-Tuning, LoRA, Heterogeneous Rank, Initialization Noise, Aggregation Noise
+**Keywords**: Federated Fine-Tuning, LoRA, Heterogeneous Rank, Initialization Noise, Aggregation Noise  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/heterogeneous_federated_fine-tuning_with_parallel_one-rank_adaptation/](https://en.papernotes.org/ICLR2026/llm_safety/heterogeneous_federated_fine-tuning_with_parallel_one-rank_adaptation/)  
 
 ## TL;DR
 The Fed-PLoRA framework is proposed, replacing multi-rank LoRA with multiple Parallel One-Rank Adaptation (PLoRA) modules. Through a Select-N-Fold strategy (selecting N modules for training and folding the rest into frozen weights), it achieves zero initialization noise and minimal aggregation noise in heterogeneous federated fine-tuning, consistently outperforming existing methods across 6 LLMs and multiple tasks.

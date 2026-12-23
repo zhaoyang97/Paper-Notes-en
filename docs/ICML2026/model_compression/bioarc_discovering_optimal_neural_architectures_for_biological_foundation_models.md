@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ceed6ed53e6d22b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/bioarc_discovering_optimal_neural_architectures_for_biological_foundation_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/bioarc_discovering_optimal_neural_architectures_for_biological_foundation_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # BioArc: Discovering Optimal Neural Architectures for Biological Foundation Models
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: ceed6ed53e6d22b8
 **Code**: None  
 **Area**: Scientific Computing / Neural Architecture Search  
 **Keywords**: Biological Foundation Models, Neural Architecture Search, Heterogeneous Search Space, DNA/Protein Modeling, Hybrid Architectures  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/bioarc_discovering_optimal_neural_architectures_for_biological_foundation_models/](https://en.papernotes.org/ICML2026/model_compression/bioarc_discovering_optimal_neural_architectures_for_biological_foundation_models/)  
 
 ## TL;DR
 

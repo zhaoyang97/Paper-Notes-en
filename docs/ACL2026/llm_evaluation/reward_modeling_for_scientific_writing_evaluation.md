@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 45b7d7171ac28abc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/reward_modeling_for_scientific_writing_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/reward_modeling_for_scientific_writing_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reward Modeling for Scientific Writing Evaluation
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.11374](https://arxiv.org/abs/2601.11374)  
 **Code**: [https://github.com/UKPLab/acl2026-expert-rm](https://github.com/UKPLab/acl2026-expert-rm)  
 **Area**: LLM Alignment / Scientific Writing Evaluation  
-**Keywords**: Reward Model, Scientific Writing Evaluation, GRPO, Multi-aspect Evaluation, Reasoning Enhancement
+**Keywords**: Reward Model, Scientific Writing Evaluation, GRPO, Multi-aspect Evaluation, Reasoning Enhancement  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/reward_modeling_for_scientific_writing_evaluation/](https://en.papernotes.org/ACL2026/llm_evaluation/reward_modeling_for_scientific_writing_evaluation/)  
 
 ## TL;DR
 

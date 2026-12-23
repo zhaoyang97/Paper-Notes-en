@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: 325e94cf5318dfd4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_generation/deepmesh_auto-regressive_artist-mesh_creation_with_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_generation/deepmesh_auto-regressive_artist-mesh_creation_with_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeepMesh: Auto-Regressive Artist-Mesh Creation with Reinforcement Learning
 
 **Conference**: ICCV 2025
 **Code**: [https://zhaorw02.github.io/DeepMesh/](https://zhaorw02.github.io/DeepMesh/)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D mesh generation, auto-regressive model, reinforcement learning, DPO, mesh tokenization, point cloud conditioned generation
+**Keywords**: 3D mesh generation, auto-regressive model, reinforcement learning, DPO, mesh tokenization, point cloud conditioned generation  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_generation/deepmesh_auto-regressive_artist-mesh_creation_with_reinforcement_learning/](https://en.papernotes.org/ICCV2025/3d_generation/deepmesh_auto-regressive_artist-mesh_creation_with_reinforcement_learning/)  
 
 ## TL;DR
 

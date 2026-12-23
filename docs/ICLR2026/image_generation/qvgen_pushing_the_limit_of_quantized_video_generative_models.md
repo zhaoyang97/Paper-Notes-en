@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0de539e60e48bdce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/qvgen_pushing_the_limit_of_quantized_video_generative_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/qvgen_pushing_the_limit_of_quantized_video_generative_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # QVGen: Pushing the Limit of Quantized Video Generative Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.11497](https://arxiv.org/abs/2505.11497)  
 **Code**: [https://github.com/ModelTC/QVGen](https://github.com/ModelTC/QVGen)  
 **Area**: Image Generation  
-**Keywords**: Video Diffusion Models, Quantization-Aware Training, Low-bit Quantization, Rank Decay Strategy, Auxiliary Module
+**Keywords**: Video Diffusion Models, Quantization-Aware Training, Low-bit Quantization, Rank Decay Strategy, Auxiliary Module  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/qvgen_pushing_the_limit_of_quantized_video_generative_models/](https://en.papernotes.org/ICLR2026/image_generation/qvgen_pushing_the_limit_of_quantized_video_generative_models/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: fe3a945078888724
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/improved_sample_complexity_for_private_nonsmooth_nonconvex_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/improved_sample_complexity_for_private_nonsmooth_nonconvex_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improved Sample Complexity for Private Nonsmooth Nonconvex Optimization
 
 **Conference**: ICML2025  
 **arXiv**: [2410.05880](https://arxiv.org/abs/2410.05880)  
 **Code**: None (theoretical work)  
 **Area**: Optimization  
-**Keywords**: Differential Privacy, Nonsmooth Nonconvex Optimization, Goldstein Stationarity, Sample Complexity, Zeroth-Order Optimization, Variance Reduction
+**Keywords**: Differential Privacy, Nonsmooth Nonconvex Optimization, Goldstein Stationarity, Sample Complexity, Zeroth-Order Optimization, Variance Reduction  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/improved_sample_complexity_for_private_nonsmooth_nonconvex_optimization/](https://en.papernotes.org/ICML2025/optimization/improved_sample_complexity_for_private_nonsmooth_nonconvex_optimization/)  
 
 ## TL;DR
 

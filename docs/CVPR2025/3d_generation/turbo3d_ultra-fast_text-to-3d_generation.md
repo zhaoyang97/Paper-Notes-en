@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3dee377a3142ec49
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_generation/turbo3d_ultra-fast_text-to-3d_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_generation/turbo3d_ultra-fast_text-to-3d_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Turbo3D: Ultra-Fast Text-to-3D Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.04470](https://arxiv.org/abs/2412.04470)  
 **Code**: [https://turbo-3d.github.io/](https://turbo-3d.github.io/)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Text-to-3D Generation, Diffusion Distillation, Multi-view Generation, Gaussian Splatting, Efficient Inference
+**Keywords**: Text-to-3D Generation, Diffusion Distillation, Multi-view Generation, Gaussian Splatting, Efficient Inference  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_generation/turbo3d_ultra-fast_text-to-3d_generation/](https://en.papernotes.org/CVPR2025/3d_generation/turbo3d_ultra-fast_text-to-3d_generation/)  
 
 ## TL;DR
 

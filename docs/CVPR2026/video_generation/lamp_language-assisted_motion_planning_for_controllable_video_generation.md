@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: a3f31144c5e32dfc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/lamp_language-assisted_motion_planning_for_controllable_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/lamp_language-assisted_motion_planning_for_controllable_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # LAMP: Language-Assisted Motion Planning for Controllable Video Generation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.03619](https://arxiv.org/abs/2512.03619)  
 **Code**: [Project Page](https://cyberiada.github.io/LAMP/)  
 **Area**: Video Generation  
-**Keywords**: Video Generation, Motion Control, LLM Planning, Domain-Specific Language, Cinematography
+**Keywords**: Video Generation, Motion Control, LLM Planning, Domain-Specific Language, Cinematography  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/lamp_language-assisted_motion_planning_for_controllable_video_generation/](https://en.papernotes.org/CVPR2026/video_generation/lamp_language-assisted_motion_planning_for_controllable_video_generation/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 86f5085d29db1d55
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/efficient_reasoning_for_large_reasoning_language_models_via_certainty-guided_ref/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/efficient_reasoning_for_large_reasoning_language_models_via_certainty-guided_ref/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Reasoning for Large Reasoning Language Models via Certainty-Guided Reflection Suppression
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.05337](https://arxiv.org/abs/2508.05337)  
 **Code**: None  
 **Area**: Model Compression
-**Keywords**: reasoning efficiency, overthinking, reflection suppression, certainty estimation, large reasoning models
+**Keywords**: reasoning efficiency, overthinking, reflection suppression, certainty estimation, large reasoning models  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/efficient_reasoning_for_large_reasoning_language_models_via_certainty-guided_ref/](https://en.papernotes.org/AAAI2026/model_compression/efficient_reasoning_for_large_reasoning_language_models_via_certainty-guided_ref/)  
 
 ## TL;DR
 This paper proposes CGRS (Certainty-Guided Reflection Suppression), a training-free efficient reasoning method that dynamically suppresses reflection trigger tokens (e.g., "Wait", "But") when the model exhibits high confidence, reducing token consumption of large reasoning language models by 18.5%–41.9% while maintaining reasoning accuracy.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: fef5e56f81c6a694
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/towards_pareto-optimal_tool-integrated_agents_with_pareto_ranking_policy_optimiz/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/towards_pareto-optimal_tool-integrated_agents_with_pareto_ranking_policy_optimiz/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Pareto-Optimal Tool-Integrated Agents with Pareto Ranking Policy Optimization
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: fef5e56f81c6a694
 **Code**: https://github.com/Applied-Machine-Learning-Lab/ICML2026_ParetoPO  
 **Area**: Agent / Multi-Objective Reinforcement Learning  
 **Keywords**: Tool-integrated Agent, Multi-objective RL, Pareto dominance, Hypervolume, GRPO  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/towards_pareto-optimal_tool-integrated_agents_with_pareto_ranking_policy_optimiz/](https://en.papernotes.org/ICML2026/llm_agent/towards_pareto-optimal_tool-integrated_agents_with_pareto_ranking_policy_optimiz/)  
 
 ## TL;DR
 ParetoPO explicitly formulates the alignment of tool-integrated agents as a multi-objective RL problem (accuracy vs. tool-use efficiency). It employs a two-stage training process—global exploration via hypervolume-guided dynamic scalarization followed by local refinement via Pareto dominance ranking for advantage calculation—achieving higher accuracy with fewer tool calls in mathematical reasoning and multi-hop QA.

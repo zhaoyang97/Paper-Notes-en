@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 58287a12d2085958
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_generation/stroke3d_lifting_2d_strokes_into_rigged_3d_model_via_latent_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_generation/stroke3d_lifting_2d_strokes_into_rigged_3d_model_via_latent_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stroke3D: Lifting 2D Strokes into Rigged 3D Model via Latent Diffusion Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.09713](https://arxiv.org/abs/2602.09713)  
 **Code**: [https://whalesong-zrs.github.io/Stroke3D_project_page/](https://whalesong-zrs.github.io/Stroke3D_project_page/)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D Generation, Skeleton Generation, Graph Diffusion, Rigging, DPO
+**Keywords**: 3D Generation, Skeleton Generation, Graph Diffusion, Rigging, DPO  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_generation/stroke3d_lifting_2d_strokes_into_rigged_3d_model_via_latent_diffusion_models/](https://en.papernotes.org/ICLR2026/3d_generation/stroke3d_lifting_2d_strokes_into_rigged_3d_model_via_latent_diffusion_models/)  
 
 ## TL;DR
 

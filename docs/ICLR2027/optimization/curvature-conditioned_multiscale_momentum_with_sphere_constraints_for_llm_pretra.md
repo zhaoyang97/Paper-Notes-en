@@ -14,13 +14,17 @@ content_hash: 5a1997d11e40d951
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/curvature-conditioned_multiscale_momentum_with_sphere_constraints_for_llm_pretra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/curvature-conditioned_multiscale_momentum_with_sphere_constraints_for_llm_pretra/) for clean math rendering, diagrams, and cross-venue search.
+
 # Curvature-Conditioned Multiscale Momentum with Sphere Constraints for LLM Pretraining
 
 **Conference**: ICLR 2027  
 **arXiv**: [2608.28442](https://arxiv.org/abs/2608.28442)  
 **OpenReview**: [https://openreview.net/forum?id=C6FKzgeUB4](https://openreview.net/forum?id=C6FKzgeUB4)  
 **Area**: Optimization  
-**Keywords**: LLM pretraining, multiscale momentum, sphere constraints, parallel transport, Muon optimizer
+**Keywords**: LLM pretraining, multiscale momentum, sphere constraints, parallel transport, Muon optimizer  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/curvature-conditioned_multiscale_momentum_with_sphere_constraints_for_llm_pretra/](https://en.papernotes.org/ICLR2027/optimization/curvature-conditioned_multiscale_momentum_with_sphere_constraints_for_llm_pretra/)  
 
 ## TL;DR
 This paper introduces a curvature-conditioned multiscale momentum method with sphere constraints (instantiated as `MuonM`) that injects slow-decay momentum solely along flat loss directions for variance reduction while using learnable-radius Frobenius sphere constraints and parallel transport to eliminate weight-norm inflation, consistently lowering terminal validation loss by ~0.03 over Muon and ~0.02 over sphere-constrained MuonS across 0.12B–2.3B dense and MoE LLMs.

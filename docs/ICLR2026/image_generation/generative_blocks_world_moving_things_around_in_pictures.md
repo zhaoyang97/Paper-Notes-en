@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 77a32604293f80d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/generative_blocks_world_moving_things_around_in_pictures/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/generative_blocks_world_moving_things_around_in_pictures/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generative Blocks World: Moving Things Around in Pictures
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 77a32604293f80d1
 **Code**: TBD  
 **Area**: Image Generation / 3D-aware Image Editing  
 **Keywords**: Convex Primitive Decomposition, 3D Editable Representation, Rectified Flow, Depth-conditioned Generation, Texture Hint, Camera Movement  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/generative_blocks_world_moving_things_around_in_pictures/](https://en.papernotes.org/ICLR2026/image_generation/generative_blocks_world_moving_things_around_in_pictures/)  
 
 ## TL;DR
 The proposed method decomposes an image scene into a set of draggable 3D convex polytopes (blocks world). Users can directly move, scale, or rotate these primitives in 3D or move the camera. Real-time rendering is performed via a FLUX flow model conditioned on depth and texture hints, achieving geometrically consistent and identity-preserving 3D-aware image editing.

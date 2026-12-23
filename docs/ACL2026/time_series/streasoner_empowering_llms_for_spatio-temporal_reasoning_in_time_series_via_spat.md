@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3f25ff711cc00805
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/time_series/streasoner_empowering_llms_for_spatio-temporal_reasoning_in_time_series_via_spat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/time_series/streasoner_empowering_llms_for_spatio-temporal_reasoning_in_time_series_via_spat/) for clean math rendering, diagrams, and cross-venue search.
+
 # STReasoner: Empowering LLMs for Spatio-Temporal Reasoning in Time Series via Spatial-Aware Reinforcement Learning
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: 3f25ff711cc00805
 **Code**: https://github.com/LingFengGold/STReasoner  
 **Area**: Spatio-Temporal Reasoning / Autonomous Driving  
 **Keywords**: Spatio-temporal time series, Spatial-aware reinforcement learning, S-GRPO, Synthetic data, Multi-modal LLM  
+**Web**: [https://en.papernotes.org/ACL2026/time_series/streasoner_empowering_llms_for_spatio-temporal_reasoning_in_time_series_via_spat/](https://en.papernotes.org/ACL2026/time_series/streasoner_empowering_llms_for_spatio-temporal_reasoning_in_time_series_via_spat/)  
 
 ## TL;DR
 STReasoner utilizes Network SDEs to synthesize spatio-temporal time series data with graph structures and textual semantics. By integrating a time-series encoder, a three-stage training pipeline, and a spatial-aware S-GRPO, the model learns to perform explicit reasoning based on temporal dynamics and spatial dependencies.

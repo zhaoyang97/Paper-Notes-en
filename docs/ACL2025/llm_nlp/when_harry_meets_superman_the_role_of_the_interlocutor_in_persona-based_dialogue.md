@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ca2e91fbc0739ea2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/when_harry_meets_superman_the_role_of_the_interlocutor_in_persona-based_dialogue/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/when_harry_meets_superman_the_role_of_the_interlocutor_in_persona-based_dialogue/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Harry Meets Superman: The Role of The Interlocutor in Persona-Based Dialogue Generation
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.24613](https://arxiv.org/abs/2505.24613)  
 **Code**: None  
 **Area**: LLM (Other)  
-**Keywords**: Persona-based Dialogue, Interlocutor Influence, Role-Play LLM, Speaker Identification, Dialogue Evaluation
+**Keywords**: Persona-based Dialogue, Interlocutor Influence, Role-Play LLM, Speaker Identification, Dialogue Evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/when_harry_meets_superman_the_role_of_the_interlocutor_in_persona-based_dialogue/](https://en.papernotes.org/ACL2025/llm_nlp/when_harry_meets_superman_the_role_of_the_interlocutor_in_persona-based_dialogue/)  
 
 ## TL;DR
 

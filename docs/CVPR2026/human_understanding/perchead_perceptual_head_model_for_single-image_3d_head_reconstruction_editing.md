@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 392ad753376cd947
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/perchead_perceptual_head_model_for_single-image_3d_head_reconstruction_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/perchead_perceptual_head_model_for_single-image_3d_head_reconstruction_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # PercHead: Perceptual Head Model for Single-Image 3D Head Reconstruction & Editing
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 392ad753376cd947
 **Code**: https://antoniooroz.github.io/PercHead/ (Project page, containing training/inference code and interactive GUI)  
 **Area**: Human Understanding  
 **Keywords**: Single-image 3D Head Reconstruction, Perceptual Loss, DINOv2, Gaussian Splatting, Disentangled 3D Editing  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/perchead_perceptual_head_model_for_single-image_3d_head_reconstruction_editing/](https://en.papernotes.org/CVPR2026/human_understanding/perchead_perceptual_head_model_for_single-image_3d_head_reconstruction_editing/)  
 
 ## TL;DR
 PercHead reconstructs 3D-consistent heads from a single image that are robust to extreme viewpoints. The core mechanism is to discard pixel-level supervision such as L1/LPIPS, instead leveraging intermediate features of foundation models (DINOv2 + SAM 2.1) to construct a "pure perceptual loss." Combined with a ViT architecture (a 2D encoder and a 3D decoder initialized with a FLAME template, followed by Gaussian Splatting), it outperforms existing methods in LPIPS, DreamSim, and ArcFace on Ava-256 under extreme viewpoints. Furthermore, it easily extends to disentangled 3D editing ("geometry controlled by segmentation maps + style controlled by text/reference images") simply by replacing the encoder.

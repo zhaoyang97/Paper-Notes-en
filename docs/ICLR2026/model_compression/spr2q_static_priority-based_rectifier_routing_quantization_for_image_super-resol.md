@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: afe6dcbb5c97ae9a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/spr2q_static_priority-based_rectifier_routing_quantization_for_image_super-resol/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/spr2q_static_priority-based_rectifier_routing_quantization_for_image_super-resol/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPR$^2$Q: Static Priority-based Rectifier Routing Quantization for Image Super-Resolution  
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: afe6dcbb5c97ae9a
 **Code**: None  
 **Area**: Model Compression  
 **Keywords**: Post-Training Quantization, Super-Resolution, Mamba Quantization, Low-Rank Rectifier, Static Routing  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/spr2q_static_priority-based_rectifier_routing_quantization_for_image_super-resol/](https://en.papernotes.org/ICLR2026/model_compression/spr2q_static_priority-based_rectifier_routing_quantization_for_image_super-resol/)  
 
 ## TL;DR  
 SPR$^2$Q targets ultra-low bit Post-Training Quantization (PTQ) for image super-resolution models. By learning a set of low-rank rectifiers to compensate for weight increments before quantization and merging the optimal increments into layer weights via offline static priority routing, it significantly mitigates detail recovery loss in MambaIRv2-light under 4-bit, 2-bit, and even 1-bit settings without increasing inference overhead.  

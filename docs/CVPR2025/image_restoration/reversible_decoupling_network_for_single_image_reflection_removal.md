@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ccb12b33c4cc96bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_restoration/reversible_decoupling_network_for_single_image_reflection_removal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_restoration/reversible_decoupling_network_for_single_image_reflection_removal/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reversible Decoupling Network for Single Image Reflection Removal
 
 **Conference**: CVPR 2025  
 **arXiv**: [2410.08063](https://arxiv.org/abs/2410.08063)  
 **Code**: [https://github.com/lime-j/RDNet](https://github.com/lime-j/RDNet)  
 **Area**: Image Restoration  
-**Keywords**: Image Reflection Removal, Reversible Network, Information Preservation, Multi-column Encoder, Transmission-Aware
+**Keywords**: Image Reflection Removal, Reversible Network, Information Preservation, Multi-column Encoder, Transmission-Aware  
+**Web**: [https://en.papernotes.org/CVPR2025/image_restoration/reversible_decoupling_network_for_single_image_reflection_removal/](https://en.papernotes.org/CVPR2025/image_restoration/reversible_decoupling_network_for_single_image_reflection_removal/)  
 
 ## TL;DR
 

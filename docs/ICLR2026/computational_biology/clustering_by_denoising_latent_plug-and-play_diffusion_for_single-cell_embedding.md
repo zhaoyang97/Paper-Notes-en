@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: ced4e3b516127e1a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/clustering_by_denoising_latent_plug-and-play_diffusion_for_single-cell_embedding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/clustering_by_denoising_latent_plug-and-play_diffusion_for_single-cell_embedding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Clustering by Denoising: Latent Plug-and-Play Diffusion for Single-Cell Embeddings
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zxlbh55PhC](https://openreview.net/forum?id=zxlbh55PhC)  
 **Code**: [https://github.com/dommeier/dice](https://github.com/dommeier/dice)  
 **Area**: Computational Biology / Single-cell RNA Sequencing / Probabilistic Methods  
-**Keywords**: Single-cell sequencing, denoising, plug-and-play diffusion, posterior sampling, Gibbs sampling, uncertainty quantification, cell clustering
+**Keywords**: Single-cell sequencing, denoising, plug-and-play diffusion, posterior sampling, Gibbs sampling, uncertainty quantification, cell clustering  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/clustering_by_denoising_latent_plug-and-play_diffusion_for_single-cell_embedding/](https://en.papernotes.org/ICLR2026/computational_biology/clustering_by_denoising_latent_plug-and-play_diffusion_for_single-cell_embedding/)  
 
 ## TL;DR
 Adapting "Plug-and-Play (PnP) diffusion denoising" to the single-cell context, DICE is proposed: it performs diffusion priors in a low-dimensional latent space for denoising while re-injecting noise into the original high-dimensional observation space to "steer" the sampling trajectory. This avoids the collapse issue where different cell types are crowded together in PCA latent space, allowing high-quality reference data to denoise noisier target data, significantly improving clustering and cell-type separability.

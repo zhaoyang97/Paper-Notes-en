@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9a10a4e160798876
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/gs-livm_real-time_photo-realistic_lidar-inertial-visual_mapping_with_gaussian_sp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/gs-livm_real-time_photo-realistic_lidar-inertial-visual_mapping_with_gaussian_sp/) for clean math rendering, diagrams, and cross-venue search.
+
 # GS-LIVM: Real-Time Photo-Realistic LiDAR-Inertial-Visual Mapping with Gaussian Splatting
 
 **Conference**: ICCV 2025
 **arXiv**: [2410.17084](https://arxiv.org/abs/2410.17084)  
 **Code**: [GitHub](https://github.com/xieyuser/GS-LIVM)  
 **Area**: Autonomous Driving
-**Keywords**: 3D Gaussian Splatting, LiDAR-IMU-Visual Fusion, Real-Time Mapping, Gaussian Process Regression, Novel View Synthesis
+**Keywords**: 3D Gaussian Splatting, LiDAR-IMU-Visual Fusion, Real-Time Mapping, Gaussian Process Regression, Novel View Synthesis  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/gs-livm_real-time_photo-realistic_lidar-inertial-visual_mapping_with_gaussian_sp/](https://en.papernotes.org/ICCV2025/autonomous_driving/gs-livm_real-time_photo-realistic_lidar-inertial-visual_mapping_with_gaussian_sp/)  
 
 ## TL;DR
 This paper proposes GS-LIVM, the first real-time photo-realistic LiDAR-inertial-visual mapping framework designed for large-scale unbounded outdoor scenes. It addresses the problem of sparse and non-uniform LiDAR point clouds via voxel-level Gaussian Process Regression (Voxel-GPR), and leverages a covariance-centric design to rapidly initialize 3D Gaussian parameters. The method achieves state-of-the-art mapping efficiency and rendering quality across multiple outdoor datasets.

@@ -13,13 +13,17 @@ date: 2026-11-30
 content_hash: 588cbf3b2f5b6cae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/learning_to_continually_learn_via_meta-learning_agentic_memory_designs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/learning_to_continually_learn_via_meta-learning_agentic_memory_designs/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Continually Learn via Meta-learning Agentic Memory Designs
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2602.07755](https://arxiv.org/abs/2602.07755)  
 **Code**: [https://github.com/zksha/alma](https://github.com/zksha/alma)  
 **Area**: LLM Agent  
-**Keywords**: Agentic Memory, Continual Learning, Meta-Learning, Open-ended Exploration, Automated Architecture Design
+**Keywords**: Agentic Memory, Continual Learning, Meta-Learning, Open-ended Exploration, Automated Architecture Design  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/learning_to_continually_learn_via_meta-learning_agentic_memory_designs/](https://en.papernotes.org/NeurIPS2026/llm_agent/learning_to_continually_learn_via_meta-learning_agentic_memory_designs/)  
 
 ## TL;DR
 ALMA introduces an open-ended meta-learning framework over an executable Python code search space, allowing a Meta Agent to automatically discover domain-specialized agentic memory architectures that consistently outperform handcrafted baselines on sequential decision-making benchmarks.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e24d3453e5c71a0b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/robust_data_watermarking_in_language_models_by_injecting_fictitious_knowledge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/robust_data_watermarking_in_language_models_by_injecting_fictitious_knowledge/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust Data Watermarking in Language Models by Injecting Fictitious Knowledge
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: e24d3453e5c71a0b
 **Code**: [GitHub](https://github.com/X-F-Cui/Fictitious_Fact_Watermarks)  
 **Area**: AI Safety  
 **Keywords**: Data Watermarking, Fictitious Knowledge, Training Data Provenance, Copyright Protection, Pre-training Safety  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/robust_data_watermarking_in_language_models_by_injecting_fictitious_knowledge/](https://en.papernotes.org/ACL2025/llm_safety/robust_data_watermarking_in_language_models_by_injecting_fictitious_knowledge/)  
 
 ## TL;DR
 

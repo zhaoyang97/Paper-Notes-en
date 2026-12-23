@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f03b1b41cc31513c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/a_unification_of_discrete_gaussian_and_simplicial_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/a_unification_of_discrete_gaussian_and_simplicial_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Unification of Discrete, Gaussian, and Simplicial Diffusion
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=1taAXRcm21](https://openreview.net/forum?id=1taAXRcm21)  
 **Code**: https://github.com/yucenli/unify-diffusion (Available)  
 **Area**: Diffusion Models / Generative Model Theory  
-**Keywords**: Discrete Diffusion, Gaussian Diffusion, Simplicial Diffusion, Wright-Fisher Model, Sequence Generation
+**Keywords**: Discrete Diffusion, Gaussian Diffusion, Simplicial Diffusion, Wright-Fisher Model, Sequence Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/a_unification_of_discrete_gaussian_and_simplicial_diffusion/](https://en.papernotes.org/ICLR2026/learning_theory/a_unification_of_discrete_gaussian_and_simplicial_diffusion/)  
 
 ## TL;DR
 This paper proves that three seemingly unrelated discrete sequence generation methods—discrete, Gaussian, and simplicial diffusion—are actually different parameterized limits of the **Wright-Fisher model** from population genetics. Using this unified theory, it stabilizes simplicial diffusion (which previously suffered from numerical divergence, achieving SOTA in conditional DNA generation) and allows a single network to switch between the three diffusion domains arbitrarily at test time.

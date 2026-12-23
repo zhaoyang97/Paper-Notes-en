@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 46b9d1e23a685070
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/how_do_llms_and_vlms_understand_viewpoint_rotation_without_vision_an_interpretab/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/how_do_llms_and_vlms_understand_viewpoint_rotation_without_vision_an_interpretab/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Do LLMs and VLMs Understand Viewpoint Rotation Without Vision? An Interpretability Study
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.15294](https://arxiv.org/abs/2604.15294)  
 **Code**: https://github.com/Young-Zhen/VRU_Interpret (Available)  
 **Area**: Multimodal VLM / Interpretability / Spatial Intelligence  
-**Keywords**: Viewpoint Rotation Understanding, Path Patching, Probing, Attention Heads, Selective Fine-tuning
+**Keywords**: Viewpoint Rotation Understanding, Path Patching, Probing, Attention Heads, Selective Fine-tuning  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/how_do_llms_and_vlms_understand_viewpoint_rotation_without_vision_an_interpretab/](https://en.papernotes.org/ACL2026/multimodal_vlm/how_do_llms_and_vlms_understand_viewpoint_rotation_without_vision_an_interpretab/)  
 
 ## TL;DR
 This paper introduces VRUBench, a textual viewpoint rotation understanding (VRU) benchmark. Using layer-wise probing and head-wise path patching, it reveals that the near-random performance of LLMs/VLMs on this task stems from the failure of critical heads in mid-to-late layers to bind "perceived orientation" with "corresponding observations." By fine-tuning only 32 key heads, the authors achieve performance comparable to full fine-tuning in 50% of the GPU time without degrading general capabilities.

@@ -13,12 +13,16 @@ tags:
   - "knowledge preservation"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/stabilizing_knowledge_promoting_reasoning_dual-token_constraints_for_rlvr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/stabilizing_knowledge_promoting_reasoning_dual-token_constraints_for_rlvr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stabilizing Knowledge, Promoting Reasoning: Dual-Token Constraints for RLVR
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2507.15778](https://arxiv.org/abs/2507.15778)  
 **Area**: reinforcement_learning  
-**Keywords**: RLVR, GRPO, entropy-aware optimization, dual-anchor trust region, knowledge preservation
+**Keywords**: RLVR, GRPO, entropy-aware optimization, dual-anchor trust region, knowledge preservation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/reinforcement_learning/stabilizing_knowledge_promoting_reasoning_dual-token_constraints_for_rlvr/](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/stabilizing_knowledge_promoting_reasoning_dual-token_constraints_for_rlvr/)  
 
 ## TL;DR
 To tackle the uniform constraint dilemma in conventional RLVR and the sequential credit assignment disruption caused by token isolation, Archer introduces an entropy-aware dual-anchor framework that preserves joint autoregressive optimization while dynamically modulating local proximal clipping boundaries and global reference-policy KL penalties based on intra-response entropy quantiles.

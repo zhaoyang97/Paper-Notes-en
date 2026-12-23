@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d5b2227d53aaf32e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/matspray_fusing_2d_material_world_knowledge_on_3d_geometry/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/matspray_fusing_2d_material_world_knowledge_on_3d_geometry/) for clean math rendering, diagrams, and cross-venue search.
+
 # MatSpray: Fusing 2D Material World Knowledge on 3D Geometry
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Langsteiner_MatSpray_Fusing_2D_Material_World_Knowledge_on_3D_Geometry_CVPR_2026_paper.html)  
 **Code**: Project Page https://matspray.jdihlmann.com/  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: PBR Materials, Gaussian Ray Tracing, Multi-view Consistency, Neural Merger, Relighting
+**Keywords**: PBR Materials, Gaussian Ray Tracing, Multi-view Consistency, Neural Merger, Relighting  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/matspray_fusing_2d_material_world_knowledge_on_3d_geometry/](https://en.papernotes.org/CVPR2026/3d_reconstruction/matspray_fusing_2d_material_world_knowledge_on_3d_geometry/)  
 
 ## TL;DR
 MatSpray "sprays" PBR maps (basecolor/roughness/metallic) estimated per view by arbitrary 2D diffusion material predictors onto 3D Gaussian geometry via Gaussian ray tracing. It then uses a softmax neural merger for cross-view fusion combined with PBR rendering loss supervision, yielding de-lighted, multi-view consistent, and relightable 3D material assets with a reconstruction speed approximately 3.5× faster than IRGS.

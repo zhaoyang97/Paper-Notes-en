@@ -14,6 +14,9 @@ content_hash: aba27886977ce62c
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/interpretability/steering_language_model_goals_with_value_transplant/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/interpretability/steering_language_model_goals_with_value_transplant/) for clean math rendering, diagrams, and cross-venue search.
+
 # Steering Language Model Goals with Value Transplant
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=vvqYd6B0M6](https://openreview.net/forum?id=vvqYd6B0M6)  
 **Code**: [https://github.com/pat-jj/value-transplant](https://github.com/pat-jj/value-transplant)  
 **Area**: Interpretability  
-**Keywords**: activation steering, value axis, goal retargeting, weak-to-strong control, reward hacking
+**Keywords**: activation steering, value axis, goal retargeting, weak-to-strong control, reward hacking  
+**Web**: [https://en.papernotes.org/ICLR2027/interpretability/steering_language_model_goals_with_value_transplant/](https://en.papernotes.org/ICLR2027/interpretability/steering_language_model_goals_with_value_transplant/)  
 
 ## TL;DR
 This paper extracts a "self-rating axis" from a reasoning model's mid-rollout assessments of its own progress and introduces token-by-token "value transplant" to inject a donor model's scalar progress differential into a host model's residual stream, achieving bidirectional goal retargeting without retraining (reducing Qwen3-8B's fake rate on impossible coding tasks from 0.73 to 0.04) and enabling weak-to-strong cross-family control from Qwen3-8B to GPT-OSS-20B.

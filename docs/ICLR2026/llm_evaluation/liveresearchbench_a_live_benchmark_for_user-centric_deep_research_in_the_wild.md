@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f09d5e70dbb38d12
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/liveresearchbench_a_live_benchmark_for_user-centric_deep_research_in_the_wild/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/liveresearchbench_a_live_benchmark_for_user-centric_deep_research_in_the_wild/) for clean math rendering, diagrams, and cross-venue search.
+
 # LiveResearchBench: A Live Benchmark for User-Centric Deep Research in the Wild
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: f09d5e70dbb38d12
 **Code**: [https://github.com/SalesforceAIResearch/LiveResearchBench](https://github.com/SalesforceAIResearch/LiveResearchBench)  
 **Area**: LLM Evaluation / Deep Research / Agentic Benchmark  
 **Keywords**: deep research, live benchmark, long-form report, citation grounding, LLM-as-a-judge  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/liveresearchbench_a_live_benchmark_for_user-centric_deep_research_in_the_wild/](https://en.papernotes.org/ICLR2026/llm_evaluation/liveresearchbench_a_live_benchmark_for_user-centric_deep_research_in_the_wild/)  
 
 ## TL;DR
 LiveResearchBench utilizes 100 expert-refined "dynamic real-time web retrieval" tasks equipped with checklists, alongside the DeepEval evaluation suite using six distinct dimensions and specific evaluation protocols. It places single/multi-agent deep research systems on a unified, anti-cheating, and highly human-aligned scale for the first time, revealing systematic weaknesses where current systems "know how to collect but fail to analyze deeply, with frequent citation errors."

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 67fc8e1b9f90a0f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/fouriscale_a_frequency_perspective_on_training-free_high-resolution_image_synthe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/fouriscale_a_frequency_perspective_on_training-free_high-resolution_image_synthe/) for clean math rendering, diagrams, and cross-venue search.
+
 # FouriScale: A Frequency Perspective on Training-Free High-Resolution Image Synthesis
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.12963](https://arxiv.org/abs/2403.12963)  
 **Code**: [GitHub](https://github.com/LeonHLJ/FouriScale)  
 **Area**: Image Generation  
-**Keywords**: Diffusion Models, High-Resolution Generation, Training-Free, Frequency Domain Analysis, Dilated Convolution
+**Keywords**: Diffusion Models, High-Resolution Generation, Training-Free, Frequency Domain Analysis, Dilated Convolution  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/fouriscale_a_frequency_perspective_on_training-free_high-resolution_image_synthe/](https://en.papernotes.org/ECCV2024/image_generation/fouriscale_a_frequency_perspective_on_training-free_high-resolution_image_synthe/)  
 
 ## TL;DR
 

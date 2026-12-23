@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9ff6e381ac3750ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/object_detection/earl_towards_a_unified_analysis-guided_reinforcement_learning_framework_for_egoc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/object_detection/earl_towards_a_unified_analysis-guided_reinforcement_learning_framework_for_egoc/) for clean math rendering, diagrams, and cross-venue search.
+
 # EARL: Towards a Unified Analysis-Guided Reinforcement Learning Framework for Egocentric Interaction Reasoning and Pixel Grounding
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.14742](https://arxiv.org/abs/2605.14742)  
 **Code**: https://github.com/yuggiehk/EARL  
 **Area**: Egocentric Vision / MLLM / Pixel-level Grounding / Reinforcement Learning (GRPO)  
-**Keywords**: Ego-IRG, coarse-to-fine, Analysis-guided Feature Synthesizer, multi-faceted rewards, SAM2
+**Keywords**: Ego-IRG, coarse-to-fine, Analysis-guided Feature Synthesizer, multi-faceted rewards, SAM2  
+**Web**: [https://en.papernotes.org/ICML2026/object_detection/earl_towards_a_unified_analysis-guided_reinforcement_learning_framework_for_egoc/](https://en.papernotes.org/ICML2026/object_detection/earl_towards_a_unified_analysis-guided_reinforcement_learning_framework_for_egoc/)  
 
 ## TL;DR
 EARL utilizes a two-stage MLLM framework of "coarse interpretation and fine response" to consolidate egocentric interaction reasoning tasks (description + Q&A + pixel mask) into a unified pipeline. The first stage outputs a global interaction description of the full image and treats the last hidden state as a semantic prior. This is injected into the second stage through a novel Analysis-guided Feature Synthesizer (AFS). The system is jointly trained via GRPO with a triple-reward mechanism (format/answer/grounding accuracy), outperforming Seg-Zero by 8.37% cIoU on Ego-IRGBench.

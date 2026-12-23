@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 2b6708cb6e3095c7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_efficiency/resource_efficient_sleep_staging_via_multi-level_masking_and_prompt_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_efficiency/resource_efficient_sleep_staging_via_multi-level_masking_and_prompt_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Resource Efficient Sleep Staging via Multi-Level Masking and Prompt Learning
 
 **Conference**: AAAI2026
 **arXiv**: [2511.06785](https://arxiv.org/abs/2511.06785)  
 **Code**: [AnsonAiTRAY/MASS](https://github.com/AnsonAiTRAY/MASS)  
 **Area**: LLM Efficiency
-**Keywords**: sleep staging, EEG, masking, prompt learning, wearable monitoring, resource efficiency
+**Keywords**: sleep staging, EEG, masking, prompt learning, wearable monitoring, resource efficiency  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_efficiency/resource_efficient_sleep_staging_via_multi-level_masking_and_prompt_learning/](https://en.papernotes.org/AAAI2026/llm_efficiency/resource_efficient_sleep_staging_via_multi-level_masking_and_prompt_learning/)  
 
 ## TL;DR
 This paper proposes MASS (Mask-Aware Sleep Staging), a framework that achieves reliable sleep staging using only **10% of the original EEG signal** through a multi-level masking strategy and hierarchical prompt learning mechanism, providing a practical solution for resource-constrained wearable sleep monitoring systems.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 193674102d6a0a44
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_reasoning/graph_of_verification_structured_verification_of_llm_reasoning_with_directed_acy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_reasoning/graph_of_verification_structured_verification_of_llm_reasoning_with_directed_acy/) for clean math rendering, diagrams, and cross-venue search.
+
 # Graph of Verification: Structured Verification of LLM Reasoning with Directed Acyclic Graphs
 
 **Conference**: AAAI 2026
 **arXiv**: [2506.12509](https://arxiv.org/abs/2506.12509)  
 **Code**: [Frevor/Graph-of-Verification](https://github.com/Frevor/Graph-of-Verification)  
 **Area**: LLM Reasoning
-**Keywords**: reasoning verification, directed acyclic graph, multi-granularity verification, decomposed verification, training-free method
+**Keywords**: reasoning verification, directed acyclic graph, multi-granularity verification, decomposed verification, training-free method  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_reasoning/graph_of_verification_structured_verification_of_llm_reasoning_with_directed_acy/](https://en.papernotes.org/AAAI2026/llm_reasoning/graph_of_verification_structured_verification_of_llm_reasoning_with_directed_acy/)  
 
 ## TL;DR
 

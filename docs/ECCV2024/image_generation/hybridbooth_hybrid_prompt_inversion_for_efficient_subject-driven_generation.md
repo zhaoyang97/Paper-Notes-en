@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 34246e48554a40fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/hybridbooth_hybrid_prompt_inversion_for_efficient_subject-driven_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/hybridbooth_hybrid_prompt_inversion_for_efficient_subject-driven_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # HybridBooth: Hybrid Prompt Inversion for Efficient Subject-Driven Generation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2410.08192](https://arxiv.org/abs/2410.08192)  
 **Code**: [Project Page](https://sites.google.com/view/hybridbooth)  
 **Area**: Image Generation  
-**Keywords**: Subject-Driven Generation, Prompt Inversion, Text Embedding, Diffusion Models, Personalized Generation
+**Keywords**: Subject-Driven Generation, Prompt Inversion, Text Embedding, Diffusion Models, Personalized Generation  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/hybridbooth_hybrid_prompt_inversion_for_efficient_subject-driven_generation/](https://en.papernotes.org/ECCV2024/image_generation/hybridbooth_hybrid_prompt_inversion_for_efficient_subject-driven_generation/)  
 
 ## TL;DR
 

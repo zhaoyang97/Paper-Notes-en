@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bf0a58f0ada91af2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_safety/nopain_no-box_point_cloud_attack_via_optimal_transport_singular_boundary/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_safety/nopain_no-box_point_cloud_attack_via_optimal_transport_singular_boundary/) for clean math rendering, diagrams, and cross-venue search.
+
 # NoPain: No-box Point Cloud Attack via Optimal Transport Singular Boundary
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.00063](https://arxiv.org/abs/2503.00063)  
 **Code**: [https://github.com/cognaclee/nopain](https://github.com/cognaclee/nopain)  
 **Area**: Safety  
-**Keywords**: Point cloud adversarial attack, no-box attack, optimal transport, singular boundary, transferability
+**Keywords**: Point cloud adversarial attack, no-box attack, optimal transport, singular boundary, transferability  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_safety/nopain_no-box_point_cloud_attack_via_optimal_transport_singular_boundary/](https://en.papernotes.org/CVPR2025/llm_safety/nopain_no-box_point_cloud_attack_via_optimal_transport_singular_boundary/)  
 
 ## TL;DR
 

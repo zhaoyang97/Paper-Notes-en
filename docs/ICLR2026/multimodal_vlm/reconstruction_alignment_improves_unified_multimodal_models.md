@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2c595de82e0358ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/reconstruction_alignment_improves_unified_multimodal_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/reconstruction_alignment_improves_unified_multimodal_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reconstruction Alignment Improves Unified Multimodal Models
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 2c595de82e0358ea
 **Paper**: [Project Page](https://reconstruction-alignment.github.io/)  
 **Code**: To be released  
 **Area**: Multimodal VLM  
-**Keywords**: Unified Multimodal Models, Reconstruction Alignment, Visual Understanding Encoder, Image Generation, Image Editing
+**Keywords**: Unified Multimodal Models, Reconstruction Alignment, Visual Understanding Encoder, Image Generation, Image Editing  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/reconstruction_alignment_improves_unified_multimodal_models/](https://en.papernotes.org/ICLR2026/multimodal_vlm/reconstruction_alignment_improves_unified_multimodal_models/)  
 
 ## TL;DR
 RECA treats the visual understanding embeddings of a Unified Multimodal Model (UMM) as dense "visual prompts." By re-aligning the understanding and generation branches through post-training with unlabeled image reconstruction, it significantly improves 1.5B UMMs on GenEval, DPGBench, and image editing benchmarks without requiring extra captions, GPT-4o distillation, or reinforcement learning.

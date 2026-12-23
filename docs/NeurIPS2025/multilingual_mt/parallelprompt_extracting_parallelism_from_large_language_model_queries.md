@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a5daade9c7ce5728
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multilingual_mt/parallelprompt_extracting_parallelism_from_large_language_model_queries/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multilingual_mt/parallelprompt_extracting_parallelism_from_large_language_model_queries/) for clean math rendering, diagrams, and cross-venue search.
+
 # ParallelPrompt: Extracting Parallelism from Large Language Model Queries
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.18728](https://arxiv.org/abs/2506.18728)  
 **Code**: Available (open-source benchmark + C++ execution framework)  
 **Area**: Multilingual Translation
-**Keywords**: Intra-query parallelism, prompt decomposition, LLM inference acceleration, benchmark, semantic fidelity
+**Keywords**: Intra-query parallelism, prompt decomposition, LLM inference acceleration, benchmark, semantic fidelity  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multilingual_mt/parallelprompt_extracting_parallelism_from_large_language_model_queries/](https://en.papernotes.org/NeurIPS2025/multilingual_mt/parallelprompt_extracting_parallelism_from_large_language_model_queries/)  
 
 ## TL;DR
 This work presents ParallelPrompt, the first benchmark for intra-query parallelism, comprising structured decomposition annotations for 37,000+ real user prompts. It demonstrates that approximately 10% of user queries contain exploitable parallel structure, and that parallel execution can achieve up to 5.7× latency speedup with limited quality degradation.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 06c90f496f1a4889
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_pretraining/inconsistent_tokenizations_cause_language_models_to_be_perplexed_by_japanese_gra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_pretraining/inconsistent_tokenizations_cause_language_models_to_be_perplexed_by_japanese_gra/) for clean math rendering, diagrams, and cross-venue search.
+
 # Inconsistent Tokenizations Cause Language Models to be Perplexed by Japanese Grammar
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.19599](https://arxiv.org/abs/2505.19599)  
 **Code**: None  
 **Area**: LLM Pre-training  
-**Keywords**: Tokenization consistency, Japanese grammar, Psych-predicate constraint, Perplexity, Byte fallback
+**Keywords**: Tokenization consistency, Japanese grammar, Psych-predicate constraint, Perplexity, Byte fallback  
+**Web**: [https://en.papernotes.org/ACL2025/llm_pretraining/inconsistent_tokenizations_cause_language_models_to_be_perplexed_by_japanese_gra/](https://en.papernotes.org/ACL2025/llm_pretraining/inconsistent_tokenizations_cause_language_models_to_be_perplexed_by_japanese_gra/)  
 
 ## TL;DR
 

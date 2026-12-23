@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 553741fbb47f2139
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/effective_model_pruning_measure_the_redundancy_of_model_components/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/effective_model_pruning_measure_the_redundancy_of_model_components/) for clean math rendering, diagrams, and cross-venue search.
+
 # Effective Model Pruning: Measure the Redundancy of Model Components
 
 **Conference**: ICML 2026 Spotlight  
@@ -22,6 +25,7 @@ content_hash: 553741fbb47f2139
 **Code**: https://github.com/noMushroomw/Effective-model-pruning  
 **Area**: Model Compression  
 **Keywords**: Model Pruning, Effective Sample Size, Inverse Simpson Index, Adaptive Sparsity, General Threshold  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/effective_model_pruning_measure_the_redundancy_of_model_components/](https://en.papernotes.org/ICML2026/model_compression/effective_model_pruning_measure_the_redundancy_of_model_components/)  
 
 ## TL;DR
 Ours borrows the concept of "effective sample size" from particle filtering to map any scoring vector directly to an adaptive retention count $N_{\text{eff}} = \lfloor 1/\sum_i \omega_i^2 \rfloor$ as a pruning threshold. This approach avoids manual sparsity setting and provides a theoretical upper bound on the loss change before and after pruning.

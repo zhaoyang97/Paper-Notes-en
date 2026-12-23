@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 319fa160630f636a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/ram_recover_any_3d_human_motion_in-the-wild/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/ram_recover_any_3d_human_motion_in-the-wild/) for clean math rendering, diagrams, and cross-venue search.
+
 # RAM: Recover Any 3D Human Motion in-the-Wild
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.19929](https://arxiv.org/abs/2603.19929)  
 **Code**: None  
 **Area**: Human Understanding / 3D Human Motion Recovery  
-**Keywords**: Multi-person 3D motion recovery, zero-shot tracking, SAM2, Temporal Human Mesh Recovery, motion prediction
+**Keywords**: Multi-person 3D motion recovery, zero-shot tracking, SAM2, Temporal Human Mesh Recovery, motion prediction  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/ram_recover_any_3d_human_motion_in-the-wild/](https://en.papernotes.org/CVPR2026/human_understanding/ram_recover_any_3d_human_motion_in-the-wild/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 80fd8be72e8e4252
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/radar-aplanc_unsupervised_radar-based_heartbeat_sensing_via_augmented_pseudo-lab/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/radar-aplanc_unsupervised_radar-based_heartbeat_sensing_via_augmented_pseudo-lab/) for clean math rendering, diagrams, and cross-venue search.
+
 # Radar-APLANC: Unsupervised Radar-based Heartbeat Sensing via Augmented Pseudo-Label and Noise Contrast
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.08071](https://arxiv.org/abs/2511.08071)  
 **Code**: [https://github.com/RadarHRSensing/Radar-APLANC](https://github.com/RadarHRSensing/Radar-APLANC)  
 **Area**: Other
-**Keywords**: radar heartbeat sensing, unsupervised learning, pseudo-label, noise contrastive learning, FMCW radar
+**Keywords**: radar heartbeat sensing, unsupervised learning, pseudo-label, noise contrastive learning, FMCW radar  
+**Web**: [https://en.papernotes.org/AAAI2026/others/radar-aplanc_unsupervised_radar-based_heartbeat_sensing_via_augmented_pseudo-lab/](https://en.papernotes.org/AAAI2026/others/radar-aplanc_unsupervised_radar-based_heartbeat_sensing_via_augmented_pseudo-lab/)  
 
 ## TL;DR
 

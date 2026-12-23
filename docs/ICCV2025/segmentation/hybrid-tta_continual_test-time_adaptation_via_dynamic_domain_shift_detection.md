@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: a21204634c4d396a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/hybrid-tta_continual_test-time_adaptation_via_dynamic_domain_shift_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/hybrid-tta_continual_test-time_adaptation_via_dynamic_domain_shift_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hybrid-TTA: Continual Test-time Adaptation via Dynamic Domain Shift Detection
 
 **Conference**: ICCV 2025
 **arXiv**: [2409.08566](https://arxiv.org/abs/2409.08566)  
 **Code**: Not released  
 **Area**: Continual Test-Time Adaptation / Semantic Segmentation
-**Keywords**: Test-time adaptation, domain shift detection, full fine-tuning, efficient fine-tuning, masked image modeling, semantic segmentation, Teacher-Student
+**Keywords**: Test-time adaptation, domain shift detection, full fine-tuning, efficient fine-tuning, masked image modeling, semantic segmentation, Teacher-Student  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/hybrid-tta_continual_test-time_adaptation_via_dynamic_domain_shift_detection/](https://en.papernotes.org/ICCV2025/segmentation/hybrid-tta_continual_test-time_adaptation_via_dynamic_domain_shift_detection/)  
 
 ## TL;DR
 

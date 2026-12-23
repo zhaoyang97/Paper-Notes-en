@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 709fcea4d6f30a8d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/statement-tuning_enables_efficient_cross-lingual_generalization_in_encoder-only_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/statement-tuning_enables_efficient_cross-lingual_generalization_in_encoder-only_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Statement-Tuning Enables Efficient Cross-lingual Generalization in Encoder-only Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.01592](https://arxiv.org/abs/2506.01592)  
 **Code**: [Yes](https://github.com/mbzuai-nlp/Multilingual-ST)  
 **Area**: NLP / Multilingual / Zero-shot Generalization  
-**Keywords**: Statement-Tuning, Encoder Models, Cross-lingual Generalization, Zero-shot Learning, Parameter-efficient
+**Keywords**: Statement-Tuning, Encoder Models, Cross-lingual Generalization, Zero-shot Learning, Parameter-efficient  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/statement-tuning_enables_efficient_cross-lingual_generalization_in_encoder-only_/](https://en.papernotes.org/ACL2025/multilingual_mt/statement-tuning_enables_efficient_cross-lingual_generalization_in_encoder-only_/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eb4c1f06bc5bdd90
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/polysae_modeling_feature_interactions_in_sparse_autoencoders_via_polynomial_deco/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/polysae_modeling_feature_interactions_in_sparse_autoencoders_via_polynomial_deco/) for clean math rendering, diagrams, and cross-venue search.
+
 # PolySAE: Modeling Feature Interactions in Sparse Autoencoders via Polynomial Decoding
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.01322](https://arxiv.org/abs/2602.01322)  
 **Code**: https://github.com/pakoromilas/PolySAE (Available)  
 **Area**: Interpretability / Mechanistic Interpretability / Sparse Dictionary Learning  
-**Keywords**: Sparse Autoencoders, Feature Interactions, Polynomial Decoding, Low-rank Tensor Decomposition, Compositionality
+**Keywords**: Sparse Autoencoders, Feature Interactions, Polynomial Decoding, Low-rank Tensor Decomposition, Compositionality  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/polysae_modeling_feature_interactions_in_sparse_autoencoders_via_polynomial_deco/](https://en.papernotes.org/ICML2026/interpretability/polysae_modeling_feature_interactions_in_sparse_autoencoders_via_polynomial_deco/)  
 
 ## TL;DR
 PolySAE introduces secondndnd and third-order polynomial terms based on shared low-rank projections alongside the standard linear decoder of Sparse Autoencoders (SAEs). With a minimal parameter overhead (~3% on GPT-2 small), it explicitly models multiplicative interactions between sparse features. Across 4 LLMs and 3 SAE variants, it improves probe F1 by approximately 8%, increases the 1-Wasserstein distance of class-conditional distributions by 2–10x, and enables causal steering of compositional semantics using learned interaction directions.

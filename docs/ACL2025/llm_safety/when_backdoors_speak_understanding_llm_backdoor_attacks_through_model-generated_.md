@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2cf7ace7739a9238
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/when_backdoors_speak_understanding_llm_backdoor_attacks_through_model-generated_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/when_backdoors_speak_understanding_llm_backdoor_attacks_through_model-generated_/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Backdoors Speak: Understanding LLM Backdoor Attacks Through Model-Generated Explanations
 
 **Conference**: ACL 2025  
 **arXiv**: [2411.12701](https://arxiv.org/abs/2411.12701)  
 **Code**: None  
 **Area**: AI Safety / LLM Backdoor Attacks  
-**Keywords**: Backdoor Attacks, Natural Language Explanation, Interpretability, Tuned Lens, Attention Analysis
+**Keywords**: Backdoor Attacks, Natural Language Explanation, Interpretability, Tuned Lens, Attention Analysis  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/when_backdoors_speak_understanding_llm_backdoor_attacks_through_model-generated_/](https://en.papernotes.org/ACL2025/llm_safety/when_backdoors_speak_understanding_llm_backdoor_attacks_through_model-generated_/)  
 
 ## TL;DR
 

@@ -17,12 +17,16 @@ tags:
 - Misconception Remediation
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/multimodal_vlm/from_content_generation_to_learning_support_pedagogy-guided_generative_video_tut/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/multimodal_vlm/from_content_generation_to_learning_support_pedagogy-guided_generative_video_tut/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Content Generation to Learning Support: Pedagogy-Guided Generative Video Tutors for STEM Learning
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1096/)  
 **Area**: Multimodal VLM  
-**Keywords**: educational video generation, multimodal LLMs, pedagogy-guided systems, intelligent tutoring systems, misconception remediation
+**Keywords**: educational video generation, multimodal LLMs, pedagogy-guided systems, intelligent tutoring systems, misconception remediation  
+**Web**: [https://en.papernotes.org/EMNLP2026/multimodal_vlm/from_content_generation_to_learning_support_pedagogy-guided_generative_video_tut/](https://en.papernotes.org/EMNLP2026/multimodal_vlm/from_content_generation_to_learning_support_pedagogy-guided_generative_video_tut/)  
 
 ## TL;DR
 East China Normal University and the National University of Singapore present PIVOT, an end-to-end framework transforming STEM educational video synthesis from passive visual generation into an interactive, learner-centered tutoring workflow through pedagogy-guided storyboarding, multimodal execution verification, and contrastive misconception-aware remediation.

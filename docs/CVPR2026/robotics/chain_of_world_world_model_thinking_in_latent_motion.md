@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 6d72ec1b57627e21
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/chain_of_world_world_model_thinking_in_latent_motion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/chain_of_world_world_model_thinking_in_latent_motion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Chain of World: World Model Thinking in Latent Motion (CoWVLA)
 
 **Conference**: CVPR 2026  
@@ -23,6 +26,7 @@ content_hash: 6d72ec1b57627e21
 **Code**: [https://fx-hit.github.io/cowvla-io](https://fx-hit.github.io/cowvla-io)  
 **Area**: Robot Manipulation / Vision-Language-Action Models / World Models  
 **Keywords**: [VLA, World Model, Latent Motion Modeling, Video VAE, Keyframe Prediction, Action Quantization]  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/chain_of_world_world_model_thinking_in_latent_motion/](https://en.papernotes.org/CVPR2026/robotics/chain_of_world_world_model_thinking_in_latent_motion/)  
 
 ## TL;DR
 CoWVLA is proposed to unify the advantages of world-model VLAs and latent-action VLAs. By utilizing a Latent Motion Extractor to decompose video into structural and motion latents, the VLA performs world-model prediction within the latent motion space instead of reconstructing redundant pixels. Combined with Co-Fine-tuning to alternately generate keyframes and action tokens, it achieves 95.2% on LIBERO-LONG, surpassing $\pi_0$ (85.2%), and an average score of 0.560 on SimplerEnv-WidowX, exceeding $\pi_0$ (0.425).

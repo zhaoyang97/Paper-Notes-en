@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e628c56d5c9fa6f3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/deepcompress_a_dual_reward_strategy_for_dynamically_exploring_and_compressing_re/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/deepcompress_a_dual_reward_strategy_for_dynamically_exploring_and_compressing_re/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeepCompress: A Dual Reward Strategy for Dynamically Exploring and Compressing Reasoning Chains
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: e628c56d5c9fa6f3
 **Code**: https://github.com/Skytliang/DeepCompress  
 **Area**: LLM Reasoning  
 **Keywords**: Reasoning Chain Compression, Large Reasoning Models, Reinforcement Learning, Length Reward, Mathematical Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/deepcompress_a_dual_reward_strategy_for_dynamically_exploring_and_compressing_re/](https://en.papernotes.org/ICLR2026/llm_reasoning/deepcompress_a_dual_reward_strategy_for_dynamically_exploring_and_compressing_re/)  
 
 ## TL;DR
 DeepCompress modifies the RL training of large reasoning models with a dual-length reward strategy of "compressing simple problems and exploring difficult problems," improving accuracy in mathematical and scientific reasoning while significantly reducing the average number of reasoning tokens.

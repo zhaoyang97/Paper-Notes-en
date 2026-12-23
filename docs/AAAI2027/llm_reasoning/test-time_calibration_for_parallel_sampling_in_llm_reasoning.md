@@ -11,12 +11,17 @@ tags:
   - Mathematical Reasoning
 content_hash: 466975926e0aa7d0
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/llm_reasoning/test-time_calibration_for_parallel_sampling_in_llm_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/llm_reasoning/test-time_calibration_for_parallel_sampling_in_llm_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Test-Time Calibration for Parallel Sampling in LLM Reasoning
 
 **Conference**: AAAI 2027 (acceptance reported by the authors; not independently verified)  
 **arXiv**: [2510.15674](https://arxiv.org/abs/2510.15674)  
 **Area**: Reasoning  
 **Keywords**: mathematical reasoning, test-time calibration, parallel sampling, process reward model, Best-of-N  
+**Web**: [https://en.papernotes.org/AAAI2027/llm_reasoning/test-time_calibration_for_parallel_sampling_in_llm_reasoning/](https://en.papernotes.org/AAAI2027/llm_reasoning/test-time_calibration_for_parallel_sampling_in_llm_reasoning/)  
 
 ## TL;DR
 

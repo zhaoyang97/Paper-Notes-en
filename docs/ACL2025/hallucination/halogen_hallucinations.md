@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 35f67e1d7ebf8e37
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/hallucination/halogen_hallucinations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/hallucination/halogen_hallucinations/) for clean math rendering, diagrams, and cross-venue search.
+
 # HALoGEN: Fantastic LLM Hallucinations and Where to Find Them
 
 **Conference**: ACL 2025 (Outstanding Paper)  
 **Code**: [Yes](https://github.com/google/halogen)  
 **Area**: Hallucination Detection  
-**Keywords**: Hallucination Benchmark, Atomic Fact Verification, Error Taxonomy, Automated Verifier, Multi-Domain Evaluation
+**Keywords**: Hallucination Benchmark, Atomic Fact Verification, Error Taxonomy, Automated Verifier, Multi-Domain Evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/hallucination/halogen_hallucinations/](https://en.papernotes.org/ACL2025/hallucination/halogen_hallucinations/)  
 
 ## TL;DR
 

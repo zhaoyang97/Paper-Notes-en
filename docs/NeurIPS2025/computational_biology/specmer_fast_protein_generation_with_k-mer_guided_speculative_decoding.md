@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 29fb6d500018a5b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/specmer_fast_protein_generation_with_k-mer_guided_speculative_decoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/specmer_fast_protein_generation_with_k-mer_guided_speculative_decoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpecMER: Fast Protein Generation with K-mer Guided Speculative Decoding
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2509.21689](https://arxiv.org/abs/2509.21689)  
 **Code**: [https://github.com/amirgroup-codes/SpecMER.git](https://github.com/amirgroup-codes/SpecMER.git)  
 **Area**: Protein Generation / Efficient Inference
-**Keywords**: Speculative Decoding, K-mer Guidance, Protein Language Models, MSA, Batch Selection
+**Keywords**: Speculative Decoding, K-mer Guidance, Protein Language Models, MSA, Batch Selection  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/specmer_fast_protein_generation_with_k-mer_guided_speculative_decoding/](https://en.papernotes.org/NeurIPS2025/computational_biology/specmer_fast_protein_generation_with_k-mer_guided_speculative_decoding/)  
 
 ## TL;DR
 SpecMER introduces speculative decoding into protein sequence generation, employing a K-mer-guided batch selection strategy to choose the candidate most consistent with evolutionary conservation from multiple draft model outputs for target model verification. It achieves 24–32% speedup while preserving distributional consistency, and the generated sequences demonstrate significantly improved NLL and pLDDT structural confidence scores compared to unguided baselines.

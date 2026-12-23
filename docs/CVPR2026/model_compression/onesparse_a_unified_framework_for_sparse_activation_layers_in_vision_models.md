@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 37391c9ac2bafdc1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/onesparse_a_unified_framework_for_sparse_activation_layers_in_vision_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/onesparse_a_unified_framework_for_sparse_activation_layers_in_vision_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # OneSparse: A Unified Framework for Sparse Activation Layers in Vision Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhu_OneSparse_A_Unified_Framework_for_Sparse_Activation_Layers_in_Vision_CVPR_2026_paper.html)  
 **Code**: https://github.com/Adlith/OneSparse  
 **Area**: Model Compression / Sparse Activation  
-**Keywords**: Sparse Activation, Mixture-of-Experts, Memory Modules, Unified Routing, Vision Backbone
+**Keywords**: Sparse Activation, Mixture-of-Experts, Memory Modules, Unified Routing, Vision Backbone  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/onesparse_a_unified_framework_for_sparse_activation_layers_in_vision_models/](https://en.papernotes.org/CVPR2026/model_compression/onesparse_a_unified_framework_for_sparse_activation_layers_in_vision_models/)  
 
 ## TL;DR
 OneSparse unifies Mixture-of-Experts (MoE) and memory modules—two previously distinct sparse activation approaches—into a single "dispatch–process–combine" abstraction. Based on this, it introduces the Nexus Layer, a hybrid sparse layer that utilizes memory units to provide a low-cost baseline for all tokens while employing expert units to refine semantically critical regions. On ImageNet, COCO, and ADE20K, it achieves a superior accuracy-efficiency frontier compared to pure MoE and pure memory-based models at lower computational costs.

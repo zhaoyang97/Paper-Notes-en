@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5cc88b4fdfa5c66b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/segmentation/sam-r1_leveraging_sam_for_reward_feedback_in_multimodal_segmentation_via_reinfor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/segmentation/sam-r1_leveraging_sam_for_reward_feedback_in_multimodal_segmentation_via_reinfor/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAM-R1: Leveraging SAM for Reward Feedback in Multimodal Segmentation via Reinforcement Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.22596](https://arxiv.org/abs/2505.22596)  
 **Code**: None  
 **Area**: Segmentation
-**Keywords**: Reasoning Segmentation, Reinforcement Learning, SAM, Multimodal Large Language Models, GRPO
+**Keywords**: Reasoning Segmentation, Reinforcement Learning, SAM, Multimodal Large Language Models, GRPO  
+**Web**: [https://en.papernotes.org/NeurIPS2025/segmentation/sam-r1_leveraging_sam_for_reward_feedback_in_multimodal_segmentation_via_reinfor/](https://en.papernotes.org/NeurIPS2025/segmentation/sam-r1_leveraging_sam_for_reward_feedback_in_multimodal_segmentation_via_reinfor/)  
 
 ## TL;DR
 

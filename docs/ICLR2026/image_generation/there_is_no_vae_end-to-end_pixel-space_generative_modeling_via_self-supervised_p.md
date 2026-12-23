@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 09c360fdb1f600c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/there_is_no_vae_end-to-end_pixel-space_generative_modeling_via_self-supervised_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/there_is_no_vae_end-to-end_pixel-space_generative_modeling_via_self-supervised_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # There is No VAE: End-to-End Pixel-Space Generative Modeling via Self-Supervised Pre-Training
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HbUoKPIZmp](https://openreview.net/forum?id=HbUoKPIZmp)  
 **Code**: https://github.com/AMAP-ML/EPG  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Pixel-space Generation, Diffusion Models, Consistency Models, Self-supervised Pre-training, Representation Consistency
+**Keywords**: Pixel-space Generation, Diffusion Models, Consistency Models, Self-supervised Pre-training, Representation Consistency  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/there_is_no_vae_end-to-end_pixel-space_generative_modeling_via_self-supervised_p/](https://en.papernotes.org/ICLR2026/image_generation/there_is_no_vae_end-to-end_pixel-space_generative_modeling_via_self-supervised_p/)  
 
 ## TL;DR
 This paper proposes EPG (End-to-end Pixel-space Generative model), a two-stage framework consisting of a "self-supervised pre-trained encoder + end-to-end fine-tuned decoder." By **completely discarding the VAE** and training diffusion and consistency models directly in pixel space, it achieves 1.58 FID (75 NFE) on ImageNet-256. Using approximately 30% of the training compute of DiT, it outperforms DiT/SiT and, for the first time, trains a consistency model directly to 8.82 FID (1-step) without relying on a VAE or pre-trained diffusion models.

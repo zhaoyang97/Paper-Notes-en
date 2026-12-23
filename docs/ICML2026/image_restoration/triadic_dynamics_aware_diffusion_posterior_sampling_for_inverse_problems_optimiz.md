@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f3cd5df4c9b9ee91
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_restoration/triadic_dynamics_aware_diffusion_posterior_sampling_for_inverse_problems_optimiz/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_restoration/triadic_dynamics_aware_diffusion_posterior_sampling_for_inverse_problems_optimiz/) for clean math rendering, diagrams, and cross-venue search.
+
 # Triadic Dynamics Aware Diffusion Posterior Sampling for Inverse Problems: Optimizing Guidance and Stochasticity Schedules
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.26470](https://arxiv.org/abs/2605.26470)  
 **Code**: TBD  
 **Area**: Image Restoration / Diffusion Posterior Sampling / Inverse Problems  
-**Keywords**: Diffusion Posterior Sampling, CFG Scheduling, Stochasticity Regularization, GRPO, Inverse Problems
+**Keywords**: Diffusion Posterior Sampling, CFG Scheduling, Stochasticity Regularization, GRPO, Inverse Problems  
+**Web**: [https://en.papernotes.org/ICML2026/image_restoration/triadic_dynamics_aware_diffusion_posterior_sampling_for_inverse_problems_optimiz/](https://en.papernotes.org/ICML2026/image_restoration/triadic_dynamics_aware_diffusion_posterior_sampling_for_inverse_problems_optimiz/)  
 
 ## TL;DR
 This paper systematically treats the three forces long considered constants in diffusion posterior sampling—Data Consistency (DC) guidance, Classifier-Free Guidance (CFG), and stochasticity—as a **coupled time-varying triadic system** for the first time. It provides theoretical and empirical proof that early-stage CFG conflicts with DC directions, while stochasticity pulls trajectories back toward high-probability manifolds. Based on this, it proposes a monotonic triadic scheduling trend of "DC↓, CFG↑, η↓" and utilizes "Template Search + GRPO Reinforcement Learning" to find optimal curves, simultaneously refreshing distortion and perceptual metrics in super-resolution and deblurring on FFHQ and DIV2K.

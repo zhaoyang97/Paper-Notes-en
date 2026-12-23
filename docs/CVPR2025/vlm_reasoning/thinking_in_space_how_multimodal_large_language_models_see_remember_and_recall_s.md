@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e2d1c6b695ad7a72
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/vlm_reasoning/thinking_in_space_how_multimodal_large_language_models_see_remember_and_recall_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/vlm_reasoning/thinking_in_space_how_multimodal_large_language_models_see_remember_and_recall_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # Thinking in Space: How Multimodal Large Language Models See, Remember, and Recall Spaces
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.14171](https://arxiv.org/abs/2412.14171)  
 **Code**: [https://github.com/vision-x-nyu/thinking-in-space](https://github.com/vision-x-nyu/thinking-in-space)  
 **Area**: Multimodal VLM  
-**Keywords**: Visual Spatial Intelligence, Cognitive Map, Video Understanding, Spatial Reasoning, Benchmark
+**Keywords**: Visual Spatial Intelligence, Cognitive Map, Video Understanding, Spatial Reasoning, Benchmark  
+**Web**: [https://en.papernotes.org/CVPR2025/vlm_reasoning/thinking_in_space_how_multimodal_large_language_models_see_remember_and_recall_s/](https://en.papernotes.org/CVPR2025/vlm_reasoning/thinking_in_space_how_multimodal_large_language_models_see_remember_and_recall_s/)  
 
 ## TL;DR
 This paper proposes VSI-Bench, a video-based visual spatial intelligence benchmark (5000+ QA pairs), to systematically evaluate the spatial reasoning capabilities of MLLMs. The study finds that spatial reasoning is the primary bottleneck, and traditional language reasoning techniques (such as CoT) fail to improve performance, whereas explicitly generating cognitive maps can enhance spatial distance reasoning.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9af7efdd3f81c4bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/audio_speech/wham_towards_a_translative_model_of_sperm_whale_vocalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/audio_speech/wham_towards_a_translative_model_of_sperm_whale_vocalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # WhAM: Towards A Translative Model of Sperm Whale Vocalization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.02206](https://arxiv.org/abs/2512.02206)  
 **Code**: [GitHub](https://github.com/Project-CETI/wham)  
 **Area**: Audio/Speech (Bioacoustics)
-**Keywords**: Sperm whale acoustics, generative audio model, acoustic translation, Masked Acoustic Token Model, cross-domain style transfer
+**Keywords**: Sperm whale acoustics, generative audio model, acoustic translation, Masked Acoustic Token Model, cross-domain style transfer  
+**Web**: [https://en.papernotes.org/NeurIPS2025/audio_speech/wham_towards_a_translative_model_of_sperm_whale_vocalization/](https://en.papernotes.org/NeurIPS2025/audio_speech/wham_towards_a_translative_model_of_sperm_whale_vocalization/)  
 
 ## TL;DR
 

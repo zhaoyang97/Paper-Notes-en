@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 84a721dab290d91d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/eeg-dlite_dataset_distillation_for_efficient_large_eeg_model_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/eeg-dlite_dataset_distillation_for_efficient_large_eeg_model_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # EEG-DLite: Dataset Distillation for Efficient Large EEG Model Training
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.12210](https://arxiv.org/abs/2512.12210)  
 **Code**: [github](https://github.com/t170815518/EEG-DLite)  
 **Area**: Model Compression
-**Keywords**: Dataset Distillation, EEG Foundation Model, Self-Supervised Learning, Coreset Selection, Pretraining Efficiency
+**Keywords**: Dataset Distillation, EEG Foundation Model, Self-Supervised Learning, Coreset Selection, Pretraining Efficiency  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/eeg-dlite_dataset_distillation_for_efficient_large_eeg_model_training/](https://en.papernotes.org/AAAI2026/model_compression/eeg-dlite_dataset_distillation_for_efficient_large_eeg_model_training/)  
 
 ## TL;DR
 This paper proposes EEG-DLite, a dataset distillation framework that combines self-supervised encoding, outlier filtering, and diversity sampling to compress a 2,500-hour EEG dataset to just 5% of its original size, achieving performance comparable to or exceeding full-data pretraining while reducing GPU pretraining time from 30 hours to 2 hours.

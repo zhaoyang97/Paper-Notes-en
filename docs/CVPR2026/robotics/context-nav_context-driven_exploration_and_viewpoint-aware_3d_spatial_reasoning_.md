@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 78c37df03ecd444c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/context-nav_context-driven_exploration_and_viewpoint-aware_3d_spatial_reasoning_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/context-nav_context-driven_exploration_and_viewpoint-aware_3d_spatial_reasoning_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Context-Nav: Context-Driven Exploration and Viewpoint-Aware 3D Spatial Reasoning for Instance Navigation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.09506](https://arxiv.org/abs/2603.09506)  
 **Area**: Robotics  
 **Code**: None  
-**Keywords**: Instance Navigation, Spatial Reasoning, value map, Viewpoint-Aware, Zero-shot
+**Keywords**: Instance Navigation, Spatial Reasoning, value map, Viewpoint-Aware, Zero-shot  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/context-nav_context-driven_exploration_and_viewpoint-aware_3d_spatial_reasoning_/](https://en.papernotes.org/CVPR2026/robotics/context-nav_context-driven_exploration_and_viewpoint-aware_3d_spatial_reasoning_/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 205461b3bcaff75d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/computational_hardness_of_reinforcement_learning_with_partial_qπ-realizability/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/computational_hardness_of_reinforcement_learning_with_partial_qπ-realizability/) for clean math rendering, diagrams, and cross-venue search.
+
 # Computational Hardness of Reinforcement Learning with Partial $q^\pi$-Realizability
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.21888](https://arxiv.org/abs/2510.21888)  
 **Code**: To be confirmed  
 **Area**: Reinforcement Learning
-**Keywords**: reinforcement learning, computational complexity, linear function approximation, realizability, NP-hard
+**Keywords**: reinforcement learning, computational complexity, linear function approximation, realizability, NP-hard  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/computational_hardness_of_reinforcement_learning_with_partial_qπ-realizability/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/computational_hardness_of_reinforcement_learning_with_partial_qπ-realizability/)  
 
 ## TL;DR
 

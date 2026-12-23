@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a606b264368c6306
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/expocm_exposure-aware_one-step_generative_single-image_hdr_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/expocm_exposure-aware_one-step_generative_single-image_hdr_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # ExpoCM: Exposure-Aware One-Step Generative Single-Image HDR Reconstruction
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_ExpoCM_Exposure-Aware_One-Step_Generative_Single-Image_HDR_Reconstruction_CVPR_2026_paper.html)  
 **Code**: https://github.com/AoyuLiu01/ExpoCM  
 **Area**: Image Restoration / HDR Reconstruction / Consistency Models  
-**Keywords**: Single-image HDR Reconstruction, Consistency Models, Exposure-Aware, PF-ODE, One-step Generation
+**Keywords**: Single-image HDR Reconstruction, Consistency Models, Exposure-Aware, PF-ODE, One-step Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/expocm_exposure-aware_one-step_generative_single-image_hdr_reconstruction/](https://en.papernotes.org/CVPR2026/image_restoration/expocm_exposure-aware_one-step_generative_single-image_hdr_reconstruction/)  
 
 ## TL;DR
 ExpoCM models single-image HDR reconstruction as an exposure-aware consistency model trajectory. By using soft exposure masks to categorize LDR regions into overexposed, underexposed, and normal, distinct PF-ODE consistency trajectories are designed for each (hallucinating details from pure noise for overexposed regions, injecting low-frequency priors for underexposed regions, and using the input directly for normal regions). Combined with an exposure-weighted luminance-chrominance loss in the CIE L\*a\*b\* space, it achieves SOTA fidelity via **distillation-free, single-step inference**, operating over 400x faster than DDPM.

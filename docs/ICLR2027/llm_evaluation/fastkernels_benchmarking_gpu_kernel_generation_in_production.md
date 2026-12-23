@@ -14,6 +14,9 @@ content_hash: 6546f23810861f14
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_evaluation/fastkernels_benchmarking_gpu_kernel_generation_in_production/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_evaluation/fastkernels_benchmarking_gpu_kernel_generation_in_production/) for clean math rendering, diagrams, and cross-venue search.
+
 # FastKernels: Benchmarking GPU Kernel Generation in Production
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=ny2OH3jQ7q](https://openreview.net/forum?id=ny2OH3jQ7q)  
 **Code**: [https://github.com/Snowflake-AI-Research/fastkernels](https://github.com/Snowflake-AI-Research/fastkernels)  
 **Area**: LLM Evaluation  
-**Keywords**: GPU Kernel Generation, LLM Agent Evaluation, Production Inference Benchmark, Compositional Task Hierarchy, MacroEval
+**Keywords**: GPU Kernel Generation, LLM Agent Evaluation, Production Inference Benchmark, Compositional Task Hierarchy, MacroEval  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_evaluation/fastkernels_benchmarking_gpu_kernel_generation_in_production/](https://en.papernotes.org/ICLR2027/llm_evaluation/fastkernels_benchmarking_gpu_kernel_generation_in_production/)  
 
 ## TL;DR
 This paper introduces FastKernels, a production-aligned GPU kernel generation benchmark spanning 384 compositional L1–L4 tasks from 47 real model architectures and an end-to-end cross-architecture metric (MacroEval); a 6,900-agent-hour study of five agents reveals that 1.6–6.6× isolated kernel speedups shrink to at most 1.25× end to end, only 20% of winning kernel sets run correctly as-is, and kernel-level leaderboards mis-rank agents.

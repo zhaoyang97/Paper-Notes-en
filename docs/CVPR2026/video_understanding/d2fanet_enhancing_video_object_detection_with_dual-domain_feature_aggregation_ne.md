@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f09d2fa65804f45a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/d2fanet_enhancing_video_object_detection_with_dual-domain_feature_aggregation_ne/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/d2fanet_enhancing_video_object_detection_with_dual-domain_feature_aggregation_ne/) for clean math rendering, diagrams, and cross-venue search.
+
 # D2FANet: Enhancing Video Object Detection with Dual-Domain Feature Aggregation Network
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: f09d2fa65804f45a
 **Code**: None (Not publicly available)  
 **Area**: Video Understanding / Object Detection  
 **Keywords**: Video Object Detection, Frequency-Domain Feature Aggregation, Importance Guidance, Deformable DETR, Spatio-temporal Modeling  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/d2fanet_enhancing_video_object_detection_with_dual-domain_feature_aggregation_ne/](https://en.papernotes.org/CVPR2026/video_understanding/d2fanet_enhancing_video_object_detection_with_dual-domain_feature_aggregation_ne/)  
 
 ## TL;DR
 D2FANet introduces **frequency-domain feature aggregation** to video object detection for the first time. It employs a frequency-domain branch (Octave convolution for high/low frequency decomposition + cross-scale neighborhood fusion + frequency temporal attention) and a spatio-temporal branch (adaptive token aggregation guided by importance maps) to enhance object queries independently. The concatenated queries are fed into the detection head, achieving 91.8% mAP with Swin-Base on ImageNet VID with the fastest inference speed.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f3a51e214f70ba42
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/coherent_3d_portrait_video_reconstruction_via_triplane_fusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/coherent_3d_portrait_video_reconstruction_via_triplane_fusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Coherent 3D Portrait Video Reconstruction via Triplane Fusion
 
 **Conference**: CVPR 2025  
 **arXiv**: [2405.00794](https://arxiv.org/abs/2405.00794)  
 **Code**: [https://research.nvidia.com/labs/amri/projects/stable3d](https://research.nvidia.com/labs/amri/projects/stable3d)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D portrait reconstruction, triplane fusion, temporal coherence, telepresence, monocular video
+**Keywords**: 3D portrait reconstruction, triplane fusion, temporal coherence, telepresence, monocular video  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/coherent_3d_portrait_video_reconstruction_via_triplane_fusion/](https://en.papernotes.org/CVPR2025/3d_reconstruction/coherent_3d_portrait_video_reconstruction_via_triplane_fusion/)  
 
 ## TL;DR
 

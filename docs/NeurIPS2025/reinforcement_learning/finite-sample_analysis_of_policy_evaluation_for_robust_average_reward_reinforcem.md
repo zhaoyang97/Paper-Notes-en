@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 200c3ca0d054edc2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/finite-sample_analysis_of_policy_evaluation_for_robust_average_reward_reinforcem/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/finite-sample_analysis_of_policy_evaluation_for_robust_average_reward_reinforcem/) for clean math rendering, diagrams, and cross-venue search.
+
 # Finite-Sample Analysis of Policy Evaluation for Robust Average Reward Reinforcement Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.16816](https://arxiv.org/abs/2502.16816)  
 **Code**: None  
 **Area**: Reinforcement Learning
-**Keywords**: Robust Reinforcement Learning, Average Reward MDP, Policy Evaluation, Finite-Sample Analysis, Semi-norm Contraction
+**Keywords**: Robust Reinforcement Learning, Average Reward MDP, Policy Evaluation, Finite-Sample Analysis, Semi-norm Contraction  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/finite-sample_analysis_of_policy_evaluation_for_robust_average_reward_reinforcem/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/finite-sample_analysis_of_policy_evaluation_for_robust_average_reward_reinforcem/)  
 
 ## TL;DR
 This work provides the first finite-sample complexity analysis for policy evaluation in robust average reward MDPs. By constructing a carefully designed semi-norm, it proves that the robust Bellman operator is a contraction, and combines this with a truncated Multi-Level Monte Carlo (MLMC) estimator to achieve finite expected sample complexity, ultimately attaining an order-optimal sample complexity of $\tilde{\mathcal{O}}(\epsilon^{-2})$.

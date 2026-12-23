@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0803e49fc7219e59
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/unem_unrolled_generalized_em_for_transductive_few-shot_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/unem_unrolled_generalized_em_for_transductive_few-shot_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # UNEM: UNrolled Generalized EM for Transductive Few-Shot Learning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.16739](https://arxiv.org/abs/2412.16739)  
 **Code**: [https://github.com/ZhouLong0/UNEM-Transductive](https://github.com/ZhouLong0/UNEM-Transductive)  
 **Area**: Multimodal VLM  
-**Keywords**: Transductive few-shot learning, EM algorithm unrolling, Hyperparameter learning, CLIP, Dirichlet distribution
+**Keywords**: Transductive few-shot learning, EM algorithm unrolling, Hyperparameter learning, CLIP, Dirichlet distribution  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/unem_unrolled_generalized_em_for_transductive_few-shot_learning/](https://en.papernotes.org/CVPR2025/multimodal_vlm/unem_unrolled_generalized_em_for_transductive_few-shot_learning/)  
 
 ## TL;DR
 UNEM is proposed to unroll each iteration of the Generalized EM (GEM) algorithm as a neural network layer. It automatically optimizes the **class-balance hyperparameter** $\lambda$ and **temperature scaling** $T$ through end-to-end learning. It achieves an average accuracy of 77.8% under the vision-language setting across 11 fine-grained datasets (vs. 73.6% of EM-Dirichlet) and up to a 10% gain under the vision-only setting.

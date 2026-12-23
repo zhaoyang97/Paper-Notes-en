@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 827b15677183afea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/physically_inspired_gaussian_splatting_for_hdr_novel_view_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/physically_inspired_gaussian_splatting_for_hdr_novel_view_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Physically Inspired Gaussian Splatting for HDR Novel View Synthesis
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.28020](https://arxiv.org/abs/2603.28020)  
 **Code**: [https://huimin-zeng.github.io/PhysHDR-GS/](https://huimin-zeng.github.io/PhysHDR-GS/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: HDR Novel View Synthesis, 3DGS, Physically Inspired Rendering, Dual-branch Architecture, Illumination-guided Gradient Scaling
+**Keywords**: HDR Novel View Synthesis, 3DGS, Physically Inspired Rendering, Dual-branch Architecture, Illumination-guided Gradient Scaling  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/physically_inspired_gaussian_splatting_for_hdr_novel_view_synthesis/](https://en.papernotes.org/CVPR2026/3d_reconstruction/physically_inspired_gaussian_splatting_for_hdr_novel_view_synthesis/)  
 
 ## TL;DR
 PhysHDR-GS is proposed as a physically inspired HDR novel view synthesis framework: it decomposes Gaussian color into intrinsic reflectance and adjustable ambient illumination. It utilizes complementary Image-Exposure (IE) and Gaussian-Illumination (GI) branches to capture HDR details, while a cross-branch HDR consistency loss provides explicit HDR supervision without Ground Truth (GT). Furthermore, illumination-guided gradient scaling addresses the gradient starvation issue caused by exposure bias. It outperforms HDR-GS by 2.04dB on several benchmarks while maintaining real-time rendering at 76FPS.

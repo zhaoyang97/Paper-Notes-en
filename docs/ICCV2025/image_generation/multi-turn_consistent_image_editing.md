@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: a794ab7dcd1506c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/multi-turn_consistent_image_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/multi-turn_consistent_image_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-turn Consistent Image Editing
 
 **Conference**: ICCV2025
 **arXiv**: [2505.04320](https://arxiv.org/abs/2505.04320)  
 **Code**: To be confirmed  
 **Area**: Image Generation
-**Keywords**: multi-turn editing, flow matching, LQR control, attention guidance, FLUX, image inversion
+**Keywords**: multi-turn editing, flow matching, LQR control, attention guidance, FLUX, image inversion  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/multi-turn_consistent_image_editing/](https://en.papernotes.org/ICCV2025/image_generation/multi-turn_consistent_image_editing/)  
 
 ## TL;DR
 

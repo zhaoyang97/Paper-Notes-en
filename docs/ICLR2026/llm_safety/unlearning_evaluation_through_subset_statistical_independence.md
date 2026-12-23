@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: fc54e2747a51a3cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/unlearning_evaluation_through_subset_statistical_independence/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/unlearning_evaluation_through_subset_statistical_independence/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unlearning Evaluation through Subset Statistical Independence
 
 ## Paper Information
@@ -17,6 +20,7 @@ content_hash: fc54e2747a51a3cb
 - **Code**: [https://github.com/ChildEden/SDE](https://github.com/ChildEden/SDE)
 - **Area**: Machine Unlearning / Privacy Protection / Statistical Testing
 - **Keywords**: Machine Unlearning Evaluation, HSIC, Statistical Independence, Subset-level Evaluation, Membership Inference
+- **Web**: [https://en.papernotes.org/ICLR2026/llm_safety/unlearning_evaluation_through_subset_statistical_independence/](https://en.papernotes.org/ICLR2026/llm_safety/unlearning_evaluation_through_subset_statistical_independence/)
 
 ## TL;DR
 Proposes Split-half Dependence Evaluation (SDE), which utilizes HSIC statistical independence tests to evaluate machine unlearning effectiveness at the subset level without requiring model retraining or auxiliary classifiers.

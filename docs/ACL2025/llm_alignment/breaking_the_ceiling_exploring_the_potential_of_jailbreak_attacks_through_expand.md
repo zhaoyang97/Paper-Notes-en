@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: a8a5640b74e089d6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/breaking_the_ceiling_exploring_the_potential_of_jailbreak_attacks_through_expand/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/breaking_the_ceiling_exploring_the_potential_of_jailbreak_attacks_through_expand/) for clean math rendering, diagrams, and cross-venue search.
+
 # Breaking the Ceiling: Exploring the Potential of Jailbreak Attacks through Expanding Strategy Space
 
 **Conference**: ACL 2025  
@@ -23,6 +26,7 @@ content_hash: a8a5640b74e089d6
 **Code**: [Aries-iai/CL-GSO](https://github.com/Aries-iai/CL-GSO)  
 **Area**: LLM Alignment / AI Safety  
 **Keywords**: Jailbreak Attacks, Strategy Space Expansion, Genetic Algorithm, Elaboration Likelihood Model (ELM), Component-level Optimization, CL-GSO  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/breaking_the_ceiling_exploring_the_potential_of_jailbreak_attacks_through_expand/](https://en.papernotes.org/ACL2025/llm_alignment/breaking_the_ceiling_exploring_the_potential_of_jailbreak_attacks_through_expand/)  
 
 ## TL;DR
 

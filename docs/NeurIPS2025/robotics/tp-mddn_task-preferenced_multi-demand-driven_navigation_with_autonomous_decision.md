@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 357f05291a0e8c55
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/tp-mddn_task-preferenced_multi-demand-driven_navigation_with_autonomous_decision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/tp-mddn_task-preferenced_multi-demand-driven_navigation_with_autonomous_decision/) for clean math rendering, diagrams, and cross-venue search.
+
 # TP-MDDN: Task-Preferenced Multi-Demand-Driven Navigation with Autonomous Decision-Making
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.17225](https://arxiv.org/abs/2511.17225)  
 **Code**: Unavailable  
 **Area**: Robotics  
-**Keywords**: Embodied Navigation, Long-Horizon Task Planning, Multi-Demand-Driven, Semantic Map, Large Language Models
+**Keywords**: Embodied Navigation, Long-Horizon Task Planning, Multi-Demand-Driven, Semantic Map, Large Language Models  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/tp-mddn_task-preferenced_multi-demand-driven_navigation_with_autonomous_decision/](https://en.papernotes.org/NeurIPS2025/robotics/tp-mddn_task-preferenced_multi-demand-driven_navigation_with_autonomous_decision/)  
 
 ## TL;DR
 

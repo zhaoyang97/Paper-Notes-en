@@ -12,6 +12,9 @@ tags:
 date: 2026-10-30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/autonomous_driving/pointforward_feedforward_driving_reconstruction_through_point-aligned_representa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/autonomous_driving/pointforward_feedforward_driving_reconstruction_through_point-aligned_representa/) for clean math rendering, diagrams, and cross-venue search.
+
 # PointForward: Feedforward Driving Reconstruction through Point-Aligned Representations
 
 **Conference**: NeurIPS 2026  
@@ -19,7 +22,8 @@ date: 2026-10-30
 **OpenReview**: [https://openreview.net/forum?id=yXM799qzPo](https://openreview.net/forum?id=yXM799qzPo)  
 **Paper**: [Project Page](https://wm-research.github.io/PointForward)  
 **Area**: Autonomous Driving  
-**Keywords**: Autonomous Driving, Feedforward Reconstruction, 3D Gaussian Splatting, Point-Aligned Representations, Scene Graphs
+**Keywords**: Autonomous Driving, Feedforward Reconstruction, 3D Gaussian Splatting, Point-Aligned Representations, Scene Graphs  
+**Web**: [https://en.papernotes.org/NeurIPS2026/autonomous_driving/pointforward_feedforward_driving_reconstruction_through_point-aligned_representa/](https://en.papernotes.org/NeurIPS2026/autonomous_driving/pointforward_feedforward_driving_reconstruction_through_point-aligned_representa/)  
 
 ## TL;DR
 To tackle multi-view geometric conflicts, layering artifacts, and fragmented dynamic motions in per-pixel feedforward 3D Gaussian Splatting for driving scenes, PointForward introduces sparse 3D point-aligned queries initialized in world space, incorporates 3D bounding box scene graphs for canonical dynamic modeling, and fuses multi-view spatial-temporal cues to achieve state-of-the-art single-pass reconstruction.

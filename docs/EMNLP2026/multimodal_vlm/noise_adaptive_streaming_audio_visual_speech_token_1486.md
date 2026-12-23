@@ -15,13 +15,17 @@ date: '2026-11-10'
 content_hash: e3c9c7b6f0c95f86
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/multimodal_vlm/noise_adaptive_streaming_audio_visual_speech_token_1486/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/multimodal_vlm/noise_adaptive_streaming_audio_visual_speech_token_1486/) for clean math rendering, diagrams, and cross-venue search.
+
 # Noise Adaptive Streaming Audio-Visual Speech Token Enhancement for Robust Full-Duplex Spoken Dialogue Models
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1486/)  
 **Code**: [https://github.com/bellagodiva/av-ste.git](https://github.com/bellagodiva/av-ste.git)  
 **Area**: Multimodal VLM  
-**Keywords**: Full-Duplex Spoken Dialogue Models, Audio-Visual Speech Enhancement, Streaming Speech Tokens, Noise-Adaptive Modulation, Moshi
+**Keywords**: Full-Duplex Spoken Dialogue Models, Audio-Visual Speech Enhancement, Streaming Speech Tokens, Noise-Adaptive Modulation, Moshi  
+**Web**: [https://en.papernotes.org/EMNLP2026/multimodal_vlm/noise_adaptive_streaming_audio_visual_speech_token_1486/](https://en.papernotes.org/EMNLP2026/multimodal_vlm/noise_adaptive_streaming_audio_visual_speech_token_1486/)  
 
 ## TL;DR
 Addressing the vulnerability of full-duplex spoken dialogue models to acoustic noise and multi-speaker interference, AV-STE introduces a causal streaming audio-visual token enhancement front-end that restores corrupted semantic speech tokens without retraining or modifying the frozen downstream speech LLM.

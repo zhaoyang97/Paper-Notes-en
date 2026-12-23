@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0e4928aae047d65f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/reasoning_with_sampling_your_base_model_is_smarter_than_you_think/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/reasoning_with_sampling_your_base_model_is_smarter_than_you_think/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reasoning with Sampling: Your Base Model is Smarter Than You Think
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Vsgq2ldr4K](https://openreview.net/forum?id=Vsgq2ldr4K)  
 **Code**: To be confirmed  
 **Area**: LLM Reasoning  
-**Keywords**: Test-time sampling, power distribution, MCMC, Metropolis-Hastings, training-free reasoning
+**Keywords**: Test-time sampling, power distribution, MCMC, Metropolis-Hastings, training-free reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/reasoning_with_sampling_your_base_model_is_smarter_than_you_think/](https://en.papernotes.org/ICLR2026/llm_reasoning/reasoning_with_sampling_your_base_model_is_smarter_than_you_think/)  
 
 ## TL;DR
 This paper proposes a **training-free, dataset-free, and verifier-free** test-time sampling algorithm: using MCMC (Metropolis-Hastings) to approximately sample from the "power distribution" $p^\alpha$ of the base model's own likelihood. On single-sample reasoning tasks such as MATH500, HumanEval, GPQA, and AlpacaEval, the performance of the base model is brought to a level comparable to or even better than GRPO (RL post-training), without losing multi-sample (pass@k) diversity.

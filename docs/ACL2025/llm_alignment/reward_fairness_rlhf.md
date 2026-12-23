@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0e07ff88d10328c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/reward_fairness_rlhf/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/reward_fairness_rlhf/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Reward Fairness in RLHF: From a Resource Allocation Perspective
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.23349](https://arxiv.org/abs/2505.23349)  
 **Code**: [https://github.com/shoyua/Towards-Reward-Fairness](https://github.com/shoyua/Towards-Reward-Fairness)  
 **Area**: LLM Alignment  
-**Keywords**: RLHF, Reward Fairness, Resource Allocation, Bias Mitigation, Preference Learning
+**Keywords**: RLHF, Reward Fairness, Resource Allocation, Bias Mitigation, Preference Learning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/reward_fairness_rlhf/](https://en.papernotes.org/ACL2025/llm_alignment/reward_fairness_rlhf/)  
 
 ## TL;DR
 

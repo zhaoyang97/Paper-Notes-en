@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 93087a8ceb89ec8d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/decor_deep_embedding_clustering_with_orientation_robustness/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/decor_deep_embedding_clustering_with_orientation_robustness/) for clean math rendering, diagrams, and cross-venue search.
+
 # DECOR: Deep Embedding Clustering with Orientation Robustness
 
 **Conference**: AAAI 2026 (KGML Bridge, non-archival)
 **arXiv**: [2510.03328](https://arxiv.org/abs/2510.03328)  
 **Code**: None  
 **Area**: Other
-**Keywords**: deep clustering, rotation invariance, wafer defect detection, non-parametric clustering, anomaly detection
+**Keywords**: deep clustering, rotation invariance, wafer defect detection, non-parametric clustering, anomaly detection  
+**Web**: [https://en.papernotes.org/AAAI2026/others/decor_deep_embedding_clustering_with_orientation_robustness/](https://en.papernotes.org/AAAI2026/others/decor_deep_embedding_clustering_with_orientation_robustness/)  
 
 ## TL;DR
 

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 390b6576dab66bc9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/neural_collapse_in_multi-task_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/neural_collapse_in_multi-task_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Collapse in Multi-Task Learning
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 390b6576dab66bc9
 **Code**: TBD  
 **Area**: learning_theory  
 **Keywords**: Neural Collapse, Multi-Task Learning, Simplex ETF, Unconstrained Feature Model, Inductive Bias, Feature Sharing  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/neural_collapse_in_multi-task_learning/](https://en.papernotes.org/ICLR2026/learning_theory/neural_collapse_in_multi-task_learning/)  
 
 ## TL;DR
 This paper generalizes "Neural Collapse" (NC) theory from single-task to multi-task learning (MTL) for the first time. It characterizes the geometric structures of task-specific classifiers and features at the terminal phase of training (TPT) under both single-source and multi-source MTL settings (e.g., task-specific Simplex ETF, cross-task orthogonality, and shared features being the sum of task-specific features). Through rigorous proofs using the Unconstrained Feature Model (UFM), the authors reveal an inductive bias where task correlation reshapes classifier geometry and promotes feature alignment.

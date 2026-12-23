@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 4c593dfb179792e6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/metamuse_algorithm_generation_via_creative_ideation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/metamuse_algorithm_generation_via_creative_ideation/) for clean math rendering, diagrams, and cross-venue search.
+
 # MetaMuse: Algorithm Generation via Creative Ideation
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 4c593dfb179792e6
 **Code**: To be confirmed  
 **Area**: LLM Reasoning / Algorithm Generation / System Algorithm Design  
 **Keywords**: Creative Ideation, Availability Bias, Self-reflection, Waypoint Reasoning, Cache Replacement, Online Bin Packing  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/metamuse_algorithm_generation_via_creative_ideation/](https://en.papernotes.org/ICLR2026/llm_reasoning/metamuse_algorithm_generation_via_creative_ideation/)  
 
 ## TL;DR
 To address the issue of LLMs being trapped by "availability bias" in classical heuristics (e.g., LRU/LFU) when generating system algorithms, MetaMuse proposes three self-reflection principles: measuring diversity in the performance feedback space, guiding via external stimuli rather than internal randomness, and implementation through waypoint reasoning instead of free-form CoT. This enables LLMs to perform "creative leaps" in discontinuous solution spaces, reducing cache misses by up to 35.76% and bin usage by up to 30.93% on real cloud provider workloads.

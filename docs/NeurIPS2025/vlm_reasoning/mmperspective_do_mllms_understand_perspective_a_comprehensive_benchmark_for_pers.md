@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8749c361bc75647b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/mmperspective_do_mllms_understand_perspective_a_comprehensive_benchmark_for_pers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/mmperspective_do_mllms_understand_perspective_a_comprehensive_benchmark_for_pers/) for clean math rendering, diagrams, and cross-venue search.
+
 # MMPerspective: Do MLLMs Understand Perspective? A Comprehensive Benchmark for Perspective Perception, Reasoning, and Robustness
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.20426](https://arxiv.org/abs/2505.20426)  
 **Code**: [GitHub](https://yunlong10.github.io/MMPerspective/)  
 **Area**: Multimodal VLM
-**Keywords**: perspective understanding, multimodal large language models, benchmark, spatial reasoning, geometric perception
+**Keywords**: perspective understanding, multimodal large language models, benchmark, spatial reasoning, geometric perception  
+**Web**: [https://en.papernotes.org/NeurIPS2025/vlm_reasoning/mmperspective_do_mllms_understand_perspective_a_comprehensive_benchmark_for_pers/](https://en.papernotes.org/NeurIPS2025/vlm_reasoning/mmperspective_do_mllms_understand_perspective_a_comprehensive_benchmark_for_pers/)  
 
 ## TL;DR
 

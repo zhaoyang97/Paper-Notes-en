@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 97245946f59d75b4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/emergent_outlier_view_rejection_in_visual_geometry_grounded_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/emergent_outlier_view_rejection_in_visual_geometry_grounded_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Emergent Outlier View Rejection in Visual Geometry Grounded Transformers
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 97245946f59d75b4
 **Code**: https://cvlab-kaist.github.io/RobustVGGT (Project Page)  
 **Area**: Geometric Matching & Localization  
 **Keywords**: Feed-forward 3D reconstruction, outlier view rejection, emergent properties, VGGT, training-free  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/emergent_outlier_view_rejection_in_visual_geometry_grounded_transformers/](https://en.papernotes.org/CVPR2026/localization_slam/emergent_outlier_view_rejection_in_visual_geometry_grounded_transformers/)  
 
 ## TL;DR
 The authors discover that feed-forward 3D reconstruction models like VGGT, without any outlier supervision, naturally **suppress irrelevant distractor views in their last-layer attention and feature representations**. Leveraging these internal signals to score each view, they filter out distractor images using a single global threshold before reconstruction. This yields RobustVGGT, a zero-parameter, training-free framework that consistently outperforms various retrieval-based pre-filtering baselines on noisy real-world image collections.

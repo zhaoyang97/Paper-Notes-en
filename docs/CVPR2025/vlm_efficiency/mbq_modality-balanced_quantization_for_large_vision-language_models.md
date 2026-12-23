@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 68ec73687ab18d1f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/vlm_efficiency/mbq_modality-balanced_quantization_for_large_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/vlm_efficiency/mbq_modality-balanced_quantization_for_large_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # MBQ: Modality-Balanced Quantization for Large Vision-Language Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.19509](https://arxiv.org/abs/2412.19509)  
 **Code**: [GitHub](https://github.com/thu-nics/MBQ)  
 **Area**: Multimodal VLM  
-**Keywords**: Post-training quantization, Modality sensitivity disparity, VLM acceleration, Weight quantization, Weight-activation quantization
+**Keywords**: Post-training quantization, Modality sensitivity disparity, VLM acceleration, Weight quantization, Weight-activation quantization  
+**Web**: [https://en.papernotes.org/CVPR2025/vlm_efficiency/mbq_modality-balanced_quantization_for_large_vision-language_models/](https://en.papernotes.org/CVPR2025/vlm_efficiency/mbq_modality-balanced_quantization_for_large_vision-language_models/)  
 
 ## TL;DR
 

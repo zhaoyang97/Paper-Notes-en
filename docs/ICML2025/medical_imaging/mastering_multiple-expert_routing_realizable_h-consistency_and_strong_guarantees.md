@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5d5efe7dca0a8b2c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/medical_imaging/mastering_multiple-expert_routing_realizable_h-consistency_and_strong_guarantees/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/medical_imaging/mastering_multiple-expert_routing_realizable_h-consistency_and_strong_guarantees/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mastering Multiple-Expert Routing: Realizable H-Consistency and Strong Guarantees
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.20650](https://arxiv.org/abs/2506.20650)  
 **Code**: None  
 **Area**: Medical Imaging (Learning to Defer/Expert Routing)  
-**Keywords**: Learning to Defer, Multiple-Expert Routing, H-Consistency, Surrogate Loss, Bayes Consistency
+**Keywords**: Learning to Defer, Multiple-Expert Routing, H-Consistency, Surrogate Loss, Bayes Consistency  
+**Web**: [https://en.papernotes.org/ICML2025/medical_imaging/mastering_multiple-expert_routing_realizable_h-consistency_and_strong_guarantees/](https://en.papernotes.org/ICML2025/medical_imaging/mastering_multiple-expert_routing_realizable_h-consistency_and_strong_guarantees/)  
 
 ## TL;DR
 This paper proposes new surrogate loss functions and efficient algorithms for the multiple-expert routing (learning to defer) problem, establishing theoretical guarantees for realizable H-consistency, H-consistency bounds, and Bayes consistency across both single-stage and two-stage learning scenarios.

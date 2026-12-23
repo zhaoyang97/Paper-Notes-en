@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e0f3e8f676393295
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/evaluating_multimodal_large_language_models_on_core_music_perception_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/evaluating_multimodal_large_language_models_on_core_music_perception_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluating Multimodal Large Language Models on Core Music Perception Tasks
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.22455](https://arxiv.org/abs/2510.22455)  
 **Code**: None (stimuli sourced from The MUSE Benchmark)  
 **Area**: Multimodal VLM
-**Keywords**: Multimodal LLM, Music Perception, Audio Understanding, Symbolic Reasoning, LogicLM
+**Keywords**: Multimodal LLM, Music Perception, Audio Understanding, Symbolic Reasoning, LogicLM  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/evaluating_multimodal_large_language_models_on_core_music_perception_tasks/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/evaluating_multimodal_large_language_models_on_core_music_perception_tasks/)  
 
 ## TL;DR
 This paper systematically evaluates multimodal LLMs on three core music perception tasks—syncopation scoring, transposition detection, and chord quality identification—under both audio and MIDI input modalities, revealing that models approach ceiling performance on symbolic reasoning while exhibiting significant deficits in audio perception.

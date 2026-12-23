@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ec5e80086214314a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/improving_the_variance_of_differentially_private_randomized_experiments_through_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/improving_the_variance_of_differentially_private_randomized_experiments_through_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving the Variance of Differentially Private Randomized Experiments through Clustering
 
 **Conference**: ICML 2025  
 **arXiv**: [2308.00957](https://arxiv.org/abs/2308.00957)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Differential Privacy, Causal Inference, Randomized Experiments, Clustering, Variance Reduction, Label Differential Privacy
+**Keywords**: Differential Privacy, Causal Inference, Randomized Experiments, Clustering, Variance Reduction, Label Differential Privacy  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/improving_the_variance_of_differentially_private_randomized_experiments_through_/](https://en.papernotes.org/ICML2025/llm_safety/improving_the_variance_of_differentially_private_randomized_experiments_through_/)  
 
 ## TL;DR
 

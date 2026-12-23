@@ -11,12 +11,17 @@ tags:
   - Preference Optimization
 content_hash: af5b4c399b05de25
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/llm_evaluation/on_evaluating_and_improving_llm-generated_scientific_concept_explanations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/llm_evaluation/on_evaluating_and_improving_llm-generated_scientific_concept_explanations/) for clean math rendering, diagrams, and cross-venue search.
+
 # On Evaluating and Improving LLM-generated Scientific Concept Explanations
 
 **Conference**: AAAI 2027 (acceptance reported by the authors, not independently verified)  
 **arXiv**: [2508.03990](https://arxiv.org/abs/2508.03990)  
 **Area**: LLM Evaluation  
 **Keywords**: scientific concept explanation, principle-guided evaluation, preference optimization  
+**Web**: [https://en.papernotes.org/AAAI2027/llm_evaluation/on_evaluating_and_improving_llm-generated_scientific_concept_explanations/](https://en.papernotes.org/AAAI2027/llm_evaluation/on_evaluating_and_improving_llm-generated_scientific_concept_explanations/)  
 
 ## TL;DR
 

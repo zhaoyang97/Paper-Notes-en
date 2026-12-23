@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5c7d7f6d228d084b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/depth_stereo/spikestereonet_a_brain-inspired_framework_for_stereo_depth_estimation_from_spike/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/depth_stereo/spikestereonet_a_brain-inspired_framework_for_stereo_depth_estimation_from_spike/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpikeStereoNet: A Brain-Inspired Stereo Depth Estimation Framework for Spike Streams
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lPMPFeioCZ](https://openreview.net/forum?id=lPMPFeioCZ)  
 **Code**: https://github.com/Criticality-Cognitive-Computation-Lab/SpikeStereoNet  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Spike Camera, Stereo Depth Estimation, Spiking Neural Network, Iterative Refinement, Neuromorphic Computing
+**Keywords**: Spike Camera, Stereo Depth Estimation, Spiking Neural Network, Iterative Refinement, Neuromorphic Computing  
+**Web**: [https://en.papernotes.org/ICLR2026/depth_stereo/spikestereonet_a_brain-inspired_framework_for_stereo_depth_estimation_from_spike/](https://en.papernotes.org/ICLR2026/depth_stereo/spikestereonet_a_brain-inspired_framework_for_stereo_depth_estimation_from_spike/)  
 
 ## TL;DR
 This paper proposes SpikeStereoNet, which estimates stereo depth directly from a pair of raw spike streams (binary high-frequency streams from spike cameras). It employs a three-layer Recurrent Spiking Neural Network (RSNN) as an iterative refinement operator to repeatedly update disparity. Accompanied by large-scale synthetic and real spike stereo datasets, the method outperforms existing frame-based and event-based stereo matching methods on both datasets while maintaining high accuracy with only 10% of the training data.

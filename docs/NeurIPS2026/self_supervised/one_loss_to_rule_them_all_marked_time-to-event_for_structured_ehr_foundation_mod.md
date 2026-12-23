@@ -13,6 +13,9 @@ date: 2026-10-31
 content_hash: 588a4e320d3fbb76
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/self_supervised/one_loss_to_rule_them_all_marked_time-to-event_for_structured_ehr_foundation_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/self_supervised/one_loss_to_rule_them_all_marked_time-to-event_for_structured_ehr_foundation_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # One Loss to Rule Them All: Marked Time-to-Event for Structured EHR Foundation Models
 
 **Conference**: NeurIPS 2026  
@@ -20,6 +23,7 @@ content_hash: 588a4e320d3fbb76
 **OpenReview**: [https://openreview.net/forum?id=lNy0GEHZYE](https://openreview.net/forum?id=lNy0GEHZYE)  
 **Area**: Self-Supervised Learning  
 **Keywords**: electronic health records, foundation models, marked time-to-event, self-supervised pretraining, discretized joint likelihood  
+**Web**: [https://en.papernotes.org/NeurIPS2026/self_supervised/one_loss_to_rule_them_all_marked_time-to-event_for_structured_ehr_foundation_mod/](https://en.papernotes.org/NeurIPS2026/self_supervised/one_loss_to_rule_them_all_marked_time-to-event_for_structured_ehr_foundation_mod/)  
 
 ## TL;DR
 Addressing the irregular sampling and tightly coupled continuous measurements in structured electronic health records, ORA proposes a marked time-to-event pretraining objective that jointly models event timing and numerical values via a discretized composite code-specific likelihood, markedly outperforming next-token prediction across classification, survival, and regression tasks.

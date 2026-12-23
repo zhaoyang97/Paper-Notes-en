@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8d8be105047e71c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/detecting_unknown_objects_via_energy-based_separation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/detecting_unknown_objects_via_energy-based_separation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Detecting Unknown Objects via Energy-Based Separation for Open World Object Detection
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.29954](https://arxiv.org/abs/2603.29954)  
 **Code**: None  
 **Area**: Object Detection  
-**Keywords**: Open World Object Detection, Energy Function, Unknown Object Detection, Incremental Learning, Catastrophic Forgetting
+**Keywords**: Open World Object Detection, Energy Function, Unknown Object Detection, Incremental Learning, Catastrophic Forgetting  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/detecting_unknown_objects_via_energy-based_separation/](https://en.papernotes.org/CVPR2026/object_detection/detecting_unknown_objects_via_energy-based_separation/)  
 
 ## TL;DR
 

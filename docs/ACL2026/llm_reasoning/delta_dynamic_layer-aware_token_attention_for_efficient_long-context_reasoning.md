@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 1ebf667cbfbf313f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/delta_dynamic_layer-aware_token_attention_for_efficient_long-context_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/delta_dynamic_layer-aware_token_attention_for_efficient_long-context_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # DELTA: Dynamic Layer-Aware Token Attention for Efficient Long-Context Reasoning
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2510.09883](https://arxiv.org/abs/2510.09883)  
 **Code**: https://github.com/hoenza/DELTA (Available)  
 **Area**: LLM Inference / Long Context / Efficient Inference  
-**Keywords**: Sparse attention, KV cache, reasoning, Δ-layer, page-based selection
+**Keywords**: Sparse attention, KV cache, reasoning, Δ-layer, page-based selection  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/delta_dynamic_layer-aware_token_attention_for_efficient_long-context_reasoning/](https://en.papernotes.org/ACL2026/llm_reasoning/delta_dynamic_layer-aware_token_attention_for_efficient_long-context_reasoning/)  
 
 ## TL;DR
 DELTA is a **training-free hierarchical sparse attention** mechanism. It categorizes Transformer layers into three groups: "initial full attention layers + a few Δ-layers for re-selecting salient pages + subsequent sparse attention layers." It achieves comparable or superior accuracy to full attention on AIME / GPQA-Diamond, while reducing the number of attended tokens by $4.25\times$ and achieving a $1.54\times$ end-to-end inference speedup.

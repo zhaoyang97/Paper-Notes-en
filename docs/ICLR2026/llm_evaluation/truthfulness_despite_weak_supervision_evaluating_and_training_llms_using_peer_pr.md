@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 542c85b89d88f941
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/truthfulness_despite_weak_supervision_evaluating_and_training_llms_using_peer_pr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/truthfulness_despite_weak_supervision_evaluating_and_training_llms_using_peer_pr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Truthfulness Despite Weak Supervision: Evaluating and Training LLMs Using Peer Prediction
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.20299](https://arxiv.org/abs/2601.20299)  
 **Code**: GitHub Repository (mentioned in the paper)  
 **Area**: LLM Evaluation  
-**Keywords**: Peer Prediction, LLM Evaluation, Honesty Training, Deception Resistance, Weak Supervision
+**Keywords**: Peer Prediction, LLM Evaluation, Honesty Training, Deception Resistance, Weak Supervision  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/truthfulness_despite_weak_supervision_evaluating_and_training_llms_using_peer_pr/](https://en.papernotes.org/ICLR2026/llm_evaluation/truthfulness_despite_weak_supervision_evaluating_and_training_llms_using_peer_pr/)  
 
 ## TL;DR
 This paper proposes applying the Peer Prediction mechanism from game theory to LLM evaluation and training. By measuring the mutual predictability of participants' answers to distinguish honest from deceptive responses, honesty incentives are achieved without ground-truth labels. It demonstrates a surprising "inverse scaling" property—weaker experts are more resistant to deception from stronger models.

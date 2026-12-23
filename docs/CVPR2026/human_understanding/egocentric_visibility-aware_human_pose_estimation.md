@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 82da9a63476dc7d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/egocentric_visibility-aware_human_pose_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/egocentric_visibility-aware_human_pose_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Egocentric Visibility-Aware Human Pose Estimation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 82da9a63476dc7d9
 **Code**: Not open-sourced (None)  
 **Area**: Human Understanding  
 **Keywords**: Egocentric Pose Estimation, Keypoint Visibility, VQ-VAE Pose Prior, Dataset, VR/AR  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/egocentric_visibility-aware_human_pose_estimation/](https://en.papernotes.org/CVPR2026/human_understanding/egocentric_visibility-aware_human_pose_estimation/)  
 
 ## TL;DR
 Addressing the "frequently invisible keypoints" issue in egocentric human pose estimation for head-mounted devices (HMDs), this paper constructs Eva-3M, the first large-scale real-world dataset with visibility annotations (3 million frames, 435,000 visibility labels). It proposes EvaPose, which explicitly predicts the visibility of each keypoint and weights the loss accordingly, reducing the MPJPE of visible keypoints from 49.8mm in FRAME to 34.2mm.

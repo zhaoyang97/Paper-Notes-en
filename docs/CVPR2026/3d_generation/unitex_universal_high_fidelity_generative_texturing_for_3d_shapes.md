@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 019c4f7cceb378f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/unitex_universal_high_fidelity_generative_texturing_for_3d_shapes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/unitex_universal_high_fidelity_generative_texturing_for_3d_shapes/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniTEX: Universal High Fidelity Generative Texturing for 3D Shapes
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liang_UniTEX_Universal_High_Fidelity_Generative_Texturing_for_3D_Shapes_CVPR_2026_paper.html)  
 **Code**: https://github.com/HKUST-SAIL/UniTEX  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D texture generation, texture function, UV-independent, Diffusion Transformer, LoRA fine-tuning
+**Keywords**: 3D texture generation, texture function, UV-independent, Diffusion Transformer, LoRA fine-tuning  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/unitex_universal_high_fidelity_generative_texturing_for_3d_shapes/](https://en.papernotes.org/CVPR2026/3d_generation/unitex_universal_high_fidelity_generative_texturing_for_3d_shapes/)  
 
 ## TL;DR
 UniTEX textures arbitrary 3D meshes using a two-stage framework: the first stage efficiently fine-tunes a large-scale 2D Diffusion Transformer (Flux) using LoRA to generate six-view delighted maps, while the second stage discards traditional UV mapping in favor of a Large Texturing Model (LTM) that directly regresses texture in 3D space. This model is supervised by a "Texture Function" that extends surface colors into a volumetric field, thereby obtaining more complete and higher-fidelity textures on both artist-crafted and AI-generated meshes.

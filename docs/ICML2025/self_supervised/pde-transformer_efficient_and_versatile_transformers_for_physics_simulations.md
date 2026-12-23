@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 882f231bc9c28974
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/self_supervised/pde-transformer_efficient_and_versatile_transformers_for_physics_simulations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/self_supervised/pde-transformer_efficient_and_versatile_transformers_for_physics_simulations/) for clean math rendering, diagrams, and cross-venue search.
+
 # PDE-Transformer: Efficient and Versatile Transformers for Physics Simulations
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.24717](https://arxiv.org/abs/2505.24717)  
 **Code**: [tum-pbs/pde-transformer](https://github.com/tum-pbs/pde-transformer)  
 **Area**: Self-Supervised Learning  
-**Keywords**: PDE solving, Transformer architecture, physics simulation surrogate model, foundation model pre-training, multi-scale attention
+**Keywords**: PDE solving, Transformer architecture, physics simulation surrogate model, foundation model pre-training, multi-scale attention  
+**Web**: [https://en.papernotes.org/ICML2025/self_supervised/pde-transformer_efficient_and_versatile_transformers_for_physics_simulations/](https://en.papernotes.org/ICML2025/self_supervised/pde-transformer_efficient_and_versatile_transformers_for_physics_simulations/)  
 
 ## TL;DR
 

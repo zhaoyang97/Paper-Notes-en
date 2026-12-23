@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 54cd13a5d87a0e67
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/physics/rex_a_family_of_reversible_exponential_stochastic_runge-kutta_solvers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/physics/rex_a_family_of_reversible_exponential_stochastic_runge-kutta_solvers/) for clean math rendering, diagrams, and cross-venue search.
+
 # REX: A Family of Reversible Exponential Stochastic Runge-Kutta Solvers
 
 **Conference**: ICML 2026 Oral  
 **arXiv**: [2502.08834](https://arxiv.org/abs/2502.08834)  
 **Code**: https://github.com/zblasingame/Rex-solver  
 **Area**: Scientific Computing / Numerical Methods / Diffusion Model Sampling  
-**Keywords**: Reversible solvers, exponential integrators, stochastic Runge-Kutta, diffusion model inversion, Boltzmann sampling
+**Keywords**: Reversible solvers, exponential integrators, stochastic Runge-Kutta, diffusion model inversion, Boltzmann sampling  
+**Web**: [https://en.papernotes.org/ICML2026/physics/rex_a_family_of_reversible_exponential_stochastic_runge-kutta_solvers/](https://en.papernotes.org/ICML2026/physics/rex_a_family_of_reversible_exponential_stochastic_runge-kutta_solvers/)  
 
 ## TL;DR
 This paper proposes Rex—a family of algebraically reversible (stochastic) Runge-Kutta solvers constructed based on Lawson exponential integrators. It automatically transforms any explicit (S)RK scheme into a precisely invertible ODE/SDE solver, ensuring arbitrary high-order convergence and non-zero stability regions while achieving near machine-precision inversion for diffusion model image reconstruction/editing and Boltzmann sampling in flow models.

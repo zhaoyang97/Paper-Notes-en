@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 189863b9e2ccc2ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/denoise_and_align_towards_source-free_uda_for_robust_panoramic_semantic_segmenta/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/denoise_and_align_towards_source-free_uda_for_robust_panoramic_semantic_segmenta/) for clean math rendering, diagrams, and cross-venue search.
+
 # Denoise and Align: Towards Source-Free UDA for Robust Panoramic Semantic Segmentation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 189863b9e2ccc2ff
 **Code**: https://github.com/ZZZPhaethon/DAPASS (Available)  
 **Area**: Panoramic Semantic Segmentation / Source-Free Domain Adaptation  
 **Keywords**: SFUDA, Panoramic Segmentation, Pseudo-label Denoising, Class Imbalance, Cross-Resolution Attention  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/denoise_and_align_towards_source-free_uda_for_robust_panoramic_semantic_segmenta/](https://en.papernotes.org/CVPR2026/segmentation/denoise_and_align_towards_source-free_uda_for_robust_panoramic_semantic_segmenta/)  
 
 ## TL;DR
 DAPASS transfers a pinhole-pre-trained segmentation model to the panoramic domain without source data. It partitions target samples into reliable and unreliable sets based on confidence consistency, cleans pseudo-labels via bilevel optimization and class-balanced copy-paste, and aligns local details with global semantics using a cross-resolution attention module to mitigate ERP distortion. It achieves 55.04% and 70.38% mIoU on outdoor C-to-D and indoor Spin-to-Span benchmarks, respectively.

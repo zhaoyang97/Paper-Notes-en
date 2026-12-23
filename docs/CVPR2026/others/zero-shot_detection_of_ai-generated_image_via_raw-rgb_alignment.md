@@ -14,11 +14,15 @@ date: 2026-05-08
 content_hash: 77386ae9a04f6754
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/zero-shot_detection_of_ai-generated_image_via_raw-rgb_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/zero-shot_detection_of_ai-generated_image_via_raw-rgb_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Zero-shot Detection of AI-Generated Image via RAW-RGB Alignment
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wu_Zero-shot_Detection_of_AI-Generated_Image_via_RAW-RGB_Alignment_CVPR_2026_paper.html)  
-**Keywords**: AI-Generated Image Detection, Image Forensics, Zero-shot, RAW Signals, ISP Pipeline
+**Keywords**: AI-Generated Image Detection, Image Forensics, Zero-shot, RAW Signals, ISP Pipeline  
+**Web**: [https://en.papernotes.org/CVPR2026/others/zero-shot_detection_of_ai-generated_image_via_raw-rgb_alignment/](https://en.papernotes.org/CVPR2026/others/zero-shot_detection_of_ai-generated_image_via_raw-rgb_alignment/)  
 
 ## TL;DR
 The authors redefine a "synthetic image" as an image generated directly in digital space without a physical world source. They propose a self-supervised method using only real RAW–RGB data pairs to learn a forensic feature called an "alignment trace"—which characterizes "whether this RGB can be traced back to a legitimate RAW source"—achieving zero-shot SOTA performance (Clustering NMI 0.964, Similarity AUC 0.925) without exposure to any generative model priors.

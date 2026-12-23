@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: effb69c559dbe564
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/researchrubrics_a_benchmark_of_prompts_and_rubrics_for_evaluating_deep_research_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/researchrubrics_a_benchmark_of_prompts_and_rubrics_for_evaluating_deep_research_/) for clean math rendering, diagrams, and cross-venue search.
+
 # ResearchRubrics: A Benchmark of Prompts and Rubrics For Evaluating Deep Research Agents
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ErnvfmSX0P](https://openreview.net/forum?id=ErnvfmSX0P)  
 **Data**: https://huggingface.co/datasets/ScaleAI/researchrubrics  
 **Area**: LLM Evaluation / Deep Research Agent / Benchmark  
-**Keywords**: Deep Research Agents, Human Rubrics, LLM-as-Judge, Task Complexity, Open-ended Evaluation
+**Keywords**: Deep Research Agents, Human Rubrics, LLM-as-Judge, Task Complexity, Open-ended Evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/researchrubrics_a_benchmark_of_prompts_and_rubrics_for_evaluating_deep_research_/](https://en.papernotes.org/ICLR2026/llm_evaluation/researchrubrics_a_benchmark_of_prompts_and_rubrics_for_evaluating_deep_research_/)  
 
 ## TL;DR
 ResearchRubrics utilizes 2800+ hours of human effort to pair 101 real-world open-ended research prompts with 2593 expert-written, weighted, fine-grained rubrics. Using LLM-as-Judge to score agents based on these rubrics, the study evaluates mainstream Deep Research (DR) systems and finds that even the strongest agents, such as Gemini DR and OpenAI DR, fail to reach an average rubric adherence rate of 68%. Theoretical bottlenecks are concentrated in implicit requirement inference and multi-source information synthesis.

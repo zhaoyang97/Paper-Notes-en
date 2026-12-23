@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a2a24ddfac0058d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/mitigating_plasticity_loss_in_continual_reinforcement_learning_by_reducing_churn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/mitigating_plasticity_loss_in_continual_reinforcement_learning_by_reducing_churn/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mitigating Plasticity Loss in Continual Reinforcement Learning by Reducing Churn
 
 **Conference**: ICML2025  
 **arXiv**: [2506.00592](https://arxiv.org/abs/2506.00592)  
 **Code**: [bluecontra/C-CHAIN](https://github.com/bluecontra/C-CHAIN)  
 **Area**: Continual Reinforcement Learning (Continual RL)  
-**Keywords**: plasticity loss, churn, Neural Tangent Kernel, continual learning, gradient decorrelation
+**Keywords**: plasticity loss, churn, Neural Tangent Kernel, continual learning, gradient decorrelation  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/mitigating_plasticity_loss_in_continual_reinforcement_learning_by_reducing_churn/](https://en.papernotes.org/ICML2025/reinforcement_learning/mitigating_plasticity_loss_in_continual_reinforcement_learning_by_reducing_churn/)  
 
 ## TL;DR
 

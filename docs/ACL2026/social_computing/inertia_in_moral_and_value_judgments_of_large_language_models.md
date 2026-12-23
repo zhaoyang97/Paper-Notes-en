@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 62851206d4a1821f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/social_computing/inertia_in_moral_and_value_judgments_of_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/social_computing/inertia_in_moral_and_value_judgments_of_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Inertia in Moral and Value Judgments of Large Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2408.09049](https://arxiv.org/abs/2408.09049)  
 **Code**: TBD (Authors state it will be released at camera-ready)  
 **Area**: LLM Alignment / Values / Safety / Evaluation  
-**Keywords**: Role-Playing, Value Inertia, Steerability, Persona Injection, Moral Foundations
+**Keywords**: Role-Playing, Value Inertia, Steerability, Persona Injection, Moral Foundations  
+**Web**: [https://en.papernotes.org/ACL2026/social_computing/inertia_in_moral_and_value_judgments_of_large_language_models/](https://en.papernotes.org/ACL2026/social_computing/inertia_in_moral_and_value_judgments_of_large_language_models/)  
 
 ## TL;DR
 This paper systematically measures "Value Inertia" across 7 mainstream LLMs using a "Large-scale random persona × Moral/Value questionnaire" paradigm. It finds highly stable inertia in the Harm/Fairness dimensions—where personas struggle to shift the model's response direction—and introduces two quantifiable metrics, Inertia Index and Steerability, to reveal that these preferences are unevenly distributed and aligned with safety training objectives.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 03fd41d0a5be2ca5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_understanding/holopart_generative_3d_part_amodal_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_understanding/holopart_generative_3d_part_amodal_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # HoloPart: Generative 3D Part Amodal Segmentation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 03fd41d0a5be2ca5
 **Code**: To be confirmed  
 **Area**: 3D Representation & Scene Understanding  
 **Keywords**: 3D part amodal segmentation, shape completion, diffusion model, 3D generative prior, context-aware attention  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_understanding/holopart_generative_3d_part_amodal_segmentation/](https://en.papernotes.org/ICLR2026/3d_understanding/holopart_generative_3d_part_amodal_segmentation/)  
 
 ## TL;DR
 HoloPart introduces the concept of "amodal segmentation" from 2D to 3D, proposing the new task of "3D Part Amodal Segmentation"—decomposing a global mesh into **geometrically complete** semantic parts (rather than fragmented surface patches) using a diffusion model that incorporates local attention and global shape context for part completion.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 39a60c642fe68974
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/audio_speech/distilling_an_end-to-end_voice_assistant_without_instruction_training_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/audio_speech/distilling_an_end-to-end_voice_assistant_without_instruction_training_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distilling an End-to-End Voice Assistant Without Instruction Training Data
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.02678](https://arxiv.org/abs/2410.02678)  
 **Code**: [github](https://github.com/google-research/google-research/tree/master/DiVA)  
 **Area**: Speech/Audio  
-**Keywords**: Speech Large Language Models, Cross-modal Distillation, End-to-end Voice Assistant, Knowledge Transfer, Whisper
+**Keywords**: Speech Large Language Models, Cross-modal Distillation, End-to-end Voice Assistant, Knowledge Transfer, Whisper  
+**Web**: [https://en.papernotes.org/ACL2025/audio_speech/distilling_an_end-to-end_voice_assistant_without_instruction_training_data/](https://en.papernotes.org/ACL2025/audio_speech/distilling_an_end-to-end_voice_assistant_without_instruction_training_data/)  
 
 ## TL;DR
 

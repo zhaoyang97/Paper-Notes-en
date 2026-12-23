@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: edcff37b9019ae09
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/bep_a_binary_error_propagation_algorithm_for_binary_neural_networks_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/bep_a_binary_error_propagation_algorithm_for_binary_neural_networks_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # BEP: A Binary Error Propagation Algorithm for Binary Neural Networks Training
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=jxtCMoZIu8](https://openreview.net/forum?id=jxtCMoZIu8)  
 **Code**: https://github.com/AI-Tech-Research-Lab/BEP  
 **Area**: Model Compression / Binary Neural Networks  
-**Keywords**: Binary Neural Networks, Backpropagation, Gradient-free Learning, Bitwise Operations, Edge Devices
+**Keywords**: Binary Neural Networks, Backpropagation, Gradient-free Learning, Bitwise Operations, Edge Devices  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/bep_a_binary_error_propagation_algorithm_for_binary_neural_networks_training/](https://en.papernotes.org/ICLR2026/model_compression/bep_a_binary_error_propagation_algorithm_for_binary_neural_networks_training/)  
 
 ## TL;DR
 BEP proposes a **purely binary discrete version** of the chain rule in backpropagation: error signals are propagated layer-wise as binary $\pm 1$ vectors. The entire forward and backward process is executed using only bitwise operations such as XNOR, Popcount, and integer increments/decrements. This achieves the first end-to-end full binary training of binary MLPs and RNNs, providing gains of up to +6.89% on MLPs and an average of +10.57% on RNNs compared to previous local learning rules.

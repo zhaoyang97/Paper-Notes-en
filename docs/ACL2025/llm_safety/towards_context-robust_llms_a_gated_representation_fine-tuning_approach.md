@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2bbb4af8df2f6e1f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/towards_context-robust_llms_a_gated_representation_fine-tuning_approach/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/towards_context-robust_llms_a_gated_representation_fine-tuning_approach/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Context-Robust LLMs: A Gated Representation Fine-tuning Approach
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.14100](https://arxiv.org/abs/2502.14100)  
 **Code**: None  
 **Area**: LLM Safety  
-**Keywords**: Context Robustness, Representation Engineering, Gating Mechanism, RAG, Knowledge Conflict
+**Keywords**: Context Robustness, Representation Engineering, Gating Mechanism, RAG, Knowledge Conflict  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/towards_context-robust_llms_a_gated_representation_fine-tuning_approach/](https://en.papernotes.org/ACL2025/llm_safety/towards_context-robust_llms_a_gated_representation_fine-tuning_approach/)  
 
 ## TL;DR
 

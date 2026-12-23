@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: b9aaae33a40105b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/adadrive_self-adaptive_slow-fast_system_for_language-grounded_autonomous_driving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/adadrive_self-adaptive_slow-fast_system_for_language-grounded_autonomous_driving/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdaDrive: Self-Adaptive Slow-Fast System for Language-Grounded Autonomous Driving
 
 **Conference**: ICCV 2025
 **arXiv**: [2511.06253](https://arxiv.org/abs/2511.06253)  
 **Code**: [https://github.com/ReaFly/AdaDrive](https://github.com/ReaFly/AdaDrive)  
 **Area**: Autonomous Driving
-**Keywords**: Large Language Models, Autonomous Driving, Adaptive Slow-Fast System, Language-Grounded Driving, Efficient Inference
+**Keywords**: Large Language Models, Autonomous Driving, Adaptive Slow-Fast System, Language-Grounded Driving, Efficient Inference  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/adadrive_self-adaptive_slow-fast_system_for_language-grounded_autonomous_driving/](https://en.papernotes.org/ICCV2025/autonomous_driving/adadrive_self-adaptive_slow-fast_system_for_language-grounded_autonomous_driving/)  
 
 ## TL;DR
 AdaDrive presents the first LLM-augmented autonomous driving framework with an adaptive slow-fast architecture. Two adaptive connectors dynamically determine *when to activate the LLM* (Connector-W) and *how much the LLM contributes* (Connector-H), achieving SOTA performance on language-grounded driving benchmarks (driving score 80.9%) while reducing inference latency to 189ms and GPU memory to 6.79GB.

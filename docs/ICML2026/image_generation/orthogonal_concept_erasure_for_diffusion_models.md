@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 80654d3eca595ee3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/orthogonal_concept_erasure_for_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/orthogonal_concept_erasure_for_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Orthogonal Concept Erasure for Diffusion Models
 
 **Conference**: ICML 2026 Oral  
 **arXiv**: [2605.28902](https://arxiv.org/abs/2605.28902)  
 **Code**: https://github.com/HansSunY/OCE  
 **Area**: AI Safety / Concept Erasure / Diffusion Models  
-**Keywords**: Concept Erasure, Orthogonal Transformation, Closed-form Solution, Subspace Projection, Multi-concept Erasure
+**Keywords**: Concept Erasure, Orthogonal Transformation, Closed-form Solution, Subspace Projection, Multi-concept Erasure  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/orthogonal_concept_erasure_for_diffusion_models/](https://en.papernotes.org/ICML2026/image_generation/orthogonal_concept_erasure_for_diffusion_models/)  
 
 ## TL;DR
 This paper reformulates "additive parameter editing" concept erasure (e.g., UCE/SPEED) in T2I diffusion models as a multiplicative "layered orthogonal rotation $W^* = QW$". By combining a subspace-level erasure target with a Procrustes closed-form solution, it calculates $Q$ in a single step—erasing 100 celebrity concepts in 4.3 seconds with near-zero damage to non-target concepts.

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 43de78fd91e72d06
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/teach_to_reason_safely_policy-guided_safety_tuning_for_mlrms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/teach_to_reason_safely_policy-guided_safety_tuning_for_mlrms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Teach to Reason Safely: Policy-Guided Safety Tuning for MLRMs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cgy4i74Dq7](https://openreview.net/forum?id=cgy4i74Dq7)  
 **Area**: Multimodal Safety Alignment / LLM Safety  
-**Keywords**: Multimodal Large Reasoning Models, Safety Alignment, Policy Guidance, Preference Optimization, Visual Attention Drift
+**Keywords**: Multimodal Large Reasoning Models, Safety Alignment, Policy Guidance, Preference Optimization, Visual Attention Drift  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/teach_to_reason_safely_policy-guided_safety_tuning_for_mlrms/](https://en.papernotes.org/ICLR2026/llm_safety/teach_to_reason_safely_policy-guided_safety_tuning_for_mlrms/)  
 
 ## TL;DR
 This paper identifies a counter-intuitive trade-off where "stronger reasoning capability leads to poorer safety," attributed to two mechanisms: visual attention drift and unsafe reasoning patterns. It proposes a two-stage alignment framework, PST (Policy-guided SFT + Safety Reasoning Preference Optimization), which embeds explicit safety policies into the reasoning chain. PST reduces the harmful rate to single digits across multiple multimodal safety benchmarks while maintaining general reasoning performance.

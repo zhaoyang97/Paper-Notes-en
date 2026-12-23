@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 4c89f53e2079148b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/self-improving_world_modelling_with_latent_actions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/self-improving_world_modelling_with_latent_actions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Improving World Modelling with Latent Actions
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 4c89f53e2079148b
 **OpenReview**: [https://openreview.net/forum?id=4ow6O2MFtV](https://openreview.net/forum?id=4ow6O2MFtV)  
 **Code**: [https://github.com/yfqiu-nlp/swirl](https://github.com/yfqiu-nlp/swirl)  
 **Area**: Reinforcement Learning  
-**Keywords**: world models, reinforcement learning, latent actions, self-improvement, variational mutual information
+**Keywords**: world models, reinforcement learning, latent actions, self-improvement, variational mutual information  
+**Web**: [https://en.papernotes.org/NeurIPS2026/reinforcement_learning/self-improving_world_modelling_with_latent_actions/](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/self-improving_world_modelling_with_latent_actions/)  
 
 ## TL;DR
 SWIRL introduces a self-improving world modelling framework that treats actions as latent variables and alternates between Forward World Modelling (FWM) and Inverse Dynamics Modelling (IDM) under GRPO, enabling LLMs and VLMs to master environment dynamics purely from action-unlabelled state sequences.

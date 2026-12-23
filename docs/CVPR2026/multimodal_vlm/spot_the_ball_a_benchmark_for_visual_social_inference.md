@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 76887f3ebfe334ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/spot_the_ball_a_benchmark_for_visual_social_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/spot_the_ball_a_benchmark_for_visual_social_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spot The Ball: A Benchmark for Visual Social Inference
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Balamurugan_Spot_The_Ball_A_Benchmark_for_Visual_Social_Inference_CVPR_2026_paper.html)  
 **Code**: None (The original text mentions inference and evaluation code on GitHub, and 3,000 extended images on HuggingFace, but no specific URLs were provided; ⚠️ refer to the original paper)  
 **Area**: Multimodal VLM  
-**Keywords**: Visual Social Inference, VLM benchmark, Theory of Mind, Gaze/Pose Cues, Human-AI Gap
+**Keywords**: Visual Social Inference, VLM benchmark, Theory of Mind, Gaze/Pose Cues, Human-AI Gap  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/spot_the_ball_a_benchmark_for_visual_social_inference/](https://en.papernotes.org/CVPR2026/multimodal_vlm/spot_the_ball_a_benchmark_for_visual_social_inference/)  
 
 ## TL;DR
 This paper introduces the SPOT THE BALL benchmark: humans and VLMs are tasked with inferring the location of a ball from sports images where it has been erased. The study finds that while humans rely on social cues like player gaze and pose—achieving 2–3x the accuracy of models—four leading VLMs only utilize superficial spatial heuristics like "guessing the center" or "near players," exposing systematic deficiencies in current VLMs regarding visual social inference.

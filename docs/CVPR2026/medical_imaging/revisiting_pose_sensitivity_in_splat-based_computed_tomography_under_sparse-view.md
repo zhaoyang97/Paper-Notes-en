@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5c1918d879e76079
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/revisiting_pose_sensitivity_in_splat-based_computed_tomography_under_sparse-view/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/revisiting_pose_sensitivity_in_splat-based_computed_tomography_under_sparse-view/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting Pose Sensitivity in Splat-based Computed Tomography under Sparse-view Reconstruction
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Choi_Revisiting_Pose_Sensitivity_in_Splat-based_Computed_Tomography_under_Sparse-view_Reconstruction_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: Medical Imaging  
-**Keywords**: CT Reconstruction, Gaussian Splatting, Sparse-view, Geometric Self-calibration, Pose Optimization
+**Keywords**: CT Reconstruction, Gaussian Splatting, Sparse-view, Geometric Self-calibration, Pose Optimization  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/revisiting_pose_sensitivity_in_splat-based_computed_tomography_under_sparse-view/](https://en.papernotes.org/CVPR2026/medical_imaging/revisiting_pose_sensitivity_in_splat-based_computed_tomography_under_sparse-view/)  
 
 ## TL;DR
 Aiming at the streak/strip artifacts in 3D Gaussian Splatting-based sparse-view CT on real data, this paper proves through controlled experiments that the primary cause is pose error in the acquisition geometry rather than view sparsity. Based on this, it derives a stable and differentiable joint self-calibration framework that incrementally optimizes camera poses while reconstructing the volume. By removing TV regularization, the system becomes more stable and faster, effectively suppressing streak artifacts while preserving details in real data, achieving a PSNR approximately 10 dB higher than the SOTA on synthetic data.

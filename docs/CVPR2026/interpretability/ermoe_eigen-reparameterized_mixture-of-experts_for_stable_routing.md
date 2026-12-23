@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b8f2302671bc1a26
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/interpretability/ermoe_eigen-reparameterized_mixture-of-experts_for_stable_routing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/interpretability/ermoe_eigen-reparameterized_mixture-of-experts_for_stable_routing/) for clean math rendering, diagrams, and cross-venue search.
+
 # ERMoE: Eigen-Reparameterized Mixture-of-Experts for Stable Routing and Interpretable Specialization
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.10971](https://arxiv.org/abs/2511.10971)  
 **Code**: None  
 **Area**: Interpretability  
-**Keywords**: Mixture-of-Experts, Eigen-reparameterization, Routing Stability, Expert Specialization, Vision Transformer
+**Keywords**: Mixture-of-Experts, Eigen-reparameterization, Routing Stability, Expert Specialization, Vision Transformer  
+**Web**: [https://en.papernotes.org/CVPR2026/interpretability/ermoe_eigen-reparameterized_mixture-of-experts_for_stable_routing/](https://en.papernotes.org/CVPR2026/interpretability/ermoe_eigen-reparameterized_mixture-of-experts_for_stable_routing/)  
 
 ## TL;DR
 ERMoE proposes reparameterizing MoE expert weights within an orthogonal eigenbasis and substituting traditional routing logits with eigenbasis alignment scores (cosine similarity), enabling stable routing and interpretable expert specialization without the need for auxiliary load balancing losses.

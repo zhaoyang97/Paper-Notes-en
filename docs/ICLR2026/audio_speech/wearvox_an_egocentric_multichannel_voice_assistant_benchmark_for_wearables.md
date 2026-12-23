@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7c631e898b3893bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/wearvox_an_egocentric_multichannel_voice_assistant_benchmark_for_wearables/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/wearvox_an_egocentric_multichannel_voice_assistant_benchmark_for_wearables/) for clean math rendering, diagrams, and cross-venue search.
+
 # WearVox: An Egocentric Multichannel Voice Assistant Benchmark for Wearables
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QpaNErg7ug](https://openreview.net/forum?id=QpaNErg7ug)  
 **Code**: https://github.com/facebookresearch/wearvox  
 **Area**: Speech / Speech LLM / Benchmarking  
-**Keywords**: Wearable voice assistant, egocentric audio, multichannel audio, Speech LLM, benchmark
+**Keywords**: Wearable voice assistant, egocentric audio, multichannel audio, Speech LLM, benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/wearvox_an_egocentric_multichannel_voice_assistant_benchmark_for_wearables/](https://en.papernotes.org/ICLR2026/audio_speech/wearvox_an_egocentric_multichannel_voice_assistant_benchmark_for_wearables/)  
 
 ## TL;DR
 WearVox utilizes AI glasses to collect 3,842 segments of egocentric, multichannel audio from real-world wearable scenarios, covering five task categories: Search QA, Closed-book QA, Side-speech Rejection, Tool Use, and Speech Translation. Systematic evaluation of mainstream Speech Large Language Models (SLLMs) reveals that real-time model accuracy ranges only from 29% to 59% and degrades severely under outdoor noise. A multichannel SLLM case study demonstrates that spatial audio cues significantly enhance noise robustness and device-directed speech discrimination.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9f09e2a41e522947
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/flow_matching_policy_gradients/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/flow_matching_policy_gradients/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flow Matching Policy Gradients
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=eoEmoKoQpJ](https://openreview.net/forum?id=eoEmoKoQpJ)  
 **Code**: Open source promised by authors (TBC)  
 **Area**: Reinforcement Learning / Diffusion Policy / Flow Matching  
-**Keywords**: Flow Matching, Policy Gradient, PPO, Diffusion Policy, Multimodal Action Distribution
+**Keywords**: Flow Matching, Policy Gradient, PPO, Diffusion Policy, Multimodal Action Distribution  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/flow_matching_policy_gradients/](https://en.papernotes.org/ICLR2026/reinforcement_learning/flow_matching_policy_gradients/)  
 
 ## TL;DR
 This paper introduces **Flow Policy Optimization (FPO)**, which integrates the conditional flow matching loss directly into the PPO-clip framework. By using the "exponential of the difference between the old and new policy CFM losses" as a proxy for the likelihood ratio, FPO enables training diffusion/flow policies from scratch using pure on-policy gradients. This approach avoids calculating exact likelihoods of flow models and is decoupled from specific samplers, achieving performance that meets or exceeds Gaussian policies in continuous control and under-conditioned humanoid control tasks.

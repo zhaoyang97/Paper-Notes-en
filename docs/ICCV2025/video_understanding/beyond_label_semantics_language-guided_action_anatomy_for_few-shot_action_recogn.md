@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 76471665855e65df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_understanding/beyond_label_semantics_language-guided_action_anatomy_for_few-shot_action_recogn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_understanding/beyond_label_semantics_language-guided_action_anatomy_for_few-shot_action_recogn/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Label Semantics: Language-Guided Action Anatomy for Few-shot Action Recognition
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.16287](https://arxiv.org/abs/2507.16287)  
 **Code**: N/A  
 **Area**: Video Understanding / Few-Shot Action Recognition
-**Keywords**: few-shot action recognition, LLM, atomic action, multimodal fusion, metric learning
+**Keywords**: few-shot action recognition, LLM, atomic action, multimodal fusion, metric learning  
+**Web**: [https://en.papernotes.org/ICCV2025/video_understanding/beyond_label_semantics_language-guided_action_anatomy_for_few-shot_action_recogn/](https://en.papernotes.org/ICCV2025/video_understanding/beyond_label_semantics_language-guided_action_anatomy_for_few-shot_action_recogn/)  
 
 ## TL;DR
 

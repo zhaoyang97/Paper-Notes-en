@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 8c1ef9b9e7bd96a3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/mars-sep_multimodal-aligned_reinforced_sound_separation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/mars-sep_multimodal-aligned_reinforced_sound_separation/) for clean math rendering, diagrams, and cross-venue search.
+
 # MARS-Sep: Multimodal-Aligned Reinforced Sound Separation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.10509](https://arxiv.org/abs/2510.10509)  
 **Code**: [https://github.com/mars-sep/MARS-Sep](https://github.com/mars-sep/MARS-Sep)  
 **Area**: Audio Processing / Reinforcement Learning  
-**Keywords**: Sound Separation, Reinforcement Learning, Multimodal Alignment, Beta Policy, Preference Reward
+**Keywords**: Sound Separation, Reinforcement Learning, Multimodal Alignment, Beta Policy, Preference Reward  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/mars-sep_multimodal-aligned_reinforced_sound_separation/](https://en.papernotes.org/ICLR2026/reinforcement_learning/mars-sep_multimodal-aligned_reinforced_sound_separation/)  
 
 ## TL;DR
 

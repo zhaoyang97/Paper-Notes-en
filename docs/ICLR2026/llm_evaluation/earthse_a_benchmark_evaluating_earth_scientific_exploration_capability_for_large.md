@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: df0bed62836e60cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/earthse_a_benchmark_evaluating_earth_scientific_exploration_capability_for_large/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/earthse_a_benchmark_evaluating_earth_scientific_exploration_capability_for_large/) for clean math rendering, diagrams, and cross-venue search.
+
 # EARTHSE: A Benchmark for Earth Science Knowledge Exploration
 
 **Conference**: ICLR 2026  
 **Paper**: [OpenReview](https://openreview.net/forum?id=jyYE06FL8G)  
 **Code**: https://huggingface.co/ai-earth  
 **Area**: LLM Evaluation  
-**Keywords**: Earth Science Benchmark, LLM Evaluation, Scientific Exploration, Multi-task, Open-ended Dialogue
+**Keywords**: Earth Science Benchmark, LLM Evaluation, Scientific Exploration, Multi-task, Open-ended Dialogue  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/earthse_a_benchmark_evaluating_earth_scientific_exploration_capability_for_large/](https://en.papernotes.org/ICLR2026/llm_evaluation/earthse_a_benchmark_evaluating_earth_scientific_exploration_capability_for_large/)  
 
 ## TL;DR
 

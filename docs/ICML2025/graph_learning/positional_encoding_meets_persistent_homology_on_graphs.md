@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 54e31d058f9470e3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/graph_learning/positional_encoding_meets_persistent_homology_on_graphs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/graph_learning/positional_encoding_meets_persistent_homology_on_graphs/) for clean math rendering, diagrams, and cross-venue search.
+
 # Positional Encoding meets Persistent Homology on Graphs
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.05814](https://arxiv.org/abs/2506.05814)  
 **Code**: [https://github.com/Aalto-QuML/PIPE](https://github.com/Aalto-QuML/PIPE)  
 **Area**: Graph Learning / Graph Expressiveness  
-**Keywords**: Positional Encoding, Persistent Homology, Graph Expressiveness, GNN, PiPE
+**Keywords**: Positional Encoding, Persistent Homology, Graph Expressiveness, GNN, PiPE  
+**Web**: [https://en.papernotes.org/ICML2025/graph_learning/positional_encoding_meets_persistent_homology_on_graphs/](https://en.papernotes.org/ICML2025/graph_learning/positional_encoding_meets_persistent_homology_on_graphs/)  
 
 ## TL;DR
 

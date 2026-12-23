@@ -14,6 +14,9 @@ content_hash: deeb066926fc2053
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/interpretability/multitask_interactions_in_recurrent_dynamics_across_100_cognitive_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/interpretability/multitask_interactions_in_recurrent_dynamics_across_100_cognitive_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multitask Interactions in Recurrent Dynamics across 100 Cognitive Tasks
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=mHOeqQAdql](https://openreview.net/forum?id=mHOeqQAdql)  
 **Code**: [https://github.com/psynamic-lab/multitask_interactions.git](https://github.com/psynamic-lab/multitask_interactions.git)  
 **Area**: Interpretability  
-**Keywords**: Recurrent Neural Networks, Multitask Interactions, Dynamical Mechanisms, Almost-Linear RNN, Task Similarity Spaces
+**Keywords**: Recurrent Neural Networks, Multitask Interactions, Dynamical Mechanisms, Almost-Linear RNN, Task Similarity Spaces  
+**Web**: [https://en.papernotes.org/ICLR2027/interpretability/multitask_interactions_in_recurrent_dynamics_across_100_cognitive_tasks/](https://en.papernotes.org/ICLR2027/interpretability/multitask_interactions_in_recurrent_dynamics_across_100_cognitive_tasks/)  
 
 ## TL;DR
 This paper jointly trains hierarchical Almost-Linear RNNs (AL-RNNs) on a heterogeneous battery of 100 cognitive tasks, decoupling nonlinear capacity from low-dimensional task features to characterize task separation, motif reuse, negative transfer, and forgetting-free adaptation in shared recurrent dynamics.

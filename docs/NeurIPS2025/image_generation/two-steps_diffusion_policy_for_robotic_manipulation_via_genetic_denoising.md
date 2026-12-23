@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: df9fa5b198283d38
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/two-steps_diffusion_policy_for_robotic_manipulation_via_genetic_denoising/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/two-steps_diffusion_policy_for_robotic_manipulation_via_genetic_denoising/) for clean math rendering, diagrams, and cross-venue search.
+
 # Two-Steps Diffusion Policy for Robotic Manipulation via Genetic Denoising
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.21991](https://arxiv.org/abs/2510.21991)  
 **Code**: None  
 **Area**: Image Generation
-**Keywords**: Genetic Denoising Policy, Clipping Artifacts, Few-Step Denoising, Population Sampling, OoD Risk
+**Keywords**: Genetic Denoising Policy, Clipping Artifacts, Few-Step Denoising, Population Sampling, OoD Risk  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/two-steps_diffusion_policy_for_robotic_manipulation_via_genetic_denoising/](https://en.papernotes.org/NeurIPS2025/image_generation/two-steps_diffusion_policy_for_robotic_manipulation_via_genetic_denoising/)  
 
 ## TL;DR
 

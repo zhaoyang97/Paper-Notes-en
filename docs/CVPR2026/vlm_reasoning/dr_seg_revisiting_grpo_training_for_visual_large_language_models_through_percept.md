@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 459d78f8657e204e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/dr_seg_revisiting_grpo_training_for_visual_large_language_models_through_percept/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/dr_seg_revisiting_grpo_training_for_visual_large_language_models_through_percept/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dr. Seg: Revisiting GRPO Training for Visual Large Language Models through Perception-Oriented Design
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 459d78f8657e204e
 **Code**: https://github.com/eVI-groupSCU/Dr-Seg  
 **Area**: Multimodal VLM  
 **Keywords**: GRPO, visual perception, reinforcement learning, reasoning segmentation, reward design  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/dr_seg_revisiting_grpo_training_for_visual_large_language_models_through_percept/](https://en.papernotes.org/CVPR2026/vlm_reasoning/dr_seg_revisiting_grpo_training_for_visual_large_language_models_through_percept/)  
 
 ## TL;DR
 The paper argues that the common assumption that "the GRPO training paradigm for linguistic reasoning can be directly transferred to visual perception tasks" is invalid. Addressing two neglected characteristics of perception tasks—the need for a wider output space and finer, more stable rewards—the authors propose the plug-and-play **Dr. Seg**. It uses `<look>` tags to encourage breadth of exploration and Distribution-Ranked Reward to map multiple continuous metrics to empirical quantiles. Without altering the model architecture, it achieves SOTA on 5/6 benchmarks across segmentation, detection, and counting.

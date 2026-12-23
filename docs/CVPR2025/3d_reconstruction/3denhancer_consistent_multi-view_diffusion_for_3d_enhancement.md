@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6137928abd292c9c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/3denhancer_consistent_multi-view_diffusion_for_3d_enhancement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/3denhancer_consistent_multi-view_diffusion_for_3d_enhancement/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3DEnhancer: Consistent Multi-View Diffusion for 3D Enhancement
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.18565](https://arxiv.org/abs/2412.18565)  
 **Code**: [https://github.com/yihangluo/3DEnhancer](https://github.com/yihangluo/3DEnhancer)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Multi-view Diffusion, 3D Enhancement, View Consistency, Epipolar Aggregation, Texture Refinement
+**Keywords**: Multi-view Diffusion, 3D Enhancement, View Consistency, Epipolar Aggregation, Texture Refinement  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/3denhancer_consistent_multi-view_diffusion_for_3d_enhancement/](https://en.papernotes.org/CVPR2025/3d_reconstruction/3denhancer_consistent_multi-view_diffusion_for_3d_enhancement/)  
 
 ## TL;DR
 

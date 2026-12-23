@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ba364e8faf9507e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/adversarial_combinatorial_semi-bandits_with_graph_feedback/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/adversarial_combinatorial_semi-bandits_with_graph_feedback/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adversarial Combinatorial Semi-bandits with Graph Feedback
 
 **Conference**: ICML 2025  
 **arXiv**: [2502.18826](https://arxiv.org/abs/2502.18826)  
 **Code**: None  
 **Area**: Others (Online Learning / Bandit Theory)  
-**Keywords**: Combinatorial Semi-bandits, Graph Feedback, Adversarial Online Learning, Regret Bound, Negatively Correlated Sampling
+**Keywords**: Combinatorial Semi-bandits, Graph Feedback, Adversarial Online Learning, Regret Bound, Negatively Correlated Sampling  
+**Web**: [https://en.papernotes.org/ICML2025/others/adversarial_combinatorial_semi-bandits_with_graph_feedback/](https://en.papernotes.org/ICML2025/others/adversarial_combinatorial_semi-bandits_with_graph_feedback/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 70416e49f233d595
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/clause_agentic_neuro-symbolic_knowledge_graph_reasoning_via_dynamic_learnable_co/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/clause_agentic_neuro-symbolic_knowledge_graph_reasoning_via_dynamic_learnable_co/) for clean math rendering, diagrams, and cross-venue search.
+
 # CLAUSE: Agentic Neuro-Symbolic Knowledge Graph Reasoning via Dynamic Learnable Context Engineering
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=97Qk741ih6](https://openreview.net/forum?id=97Qk741ih6)  
 **Code**: To be confirmed  
 **Area**: Knowledge Graph Reasoning / Neuro-Symbolic / Multi-Agent Reinforcement Learning  
-**Keywords**: KGQA, Multi-hop Reasoning, Constrained RL, Context Engineering, Multi-agent
+**Keywords**: KGQA, Multi-hop Reasoning, Constrained RL, Context Engineering, Multi-agent  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/clause_agentic_neuro-symbolic_knowledge_graph_reasoning_via_dynamic_learnable_co/](https://en.papernotes.org/ICLR2026/graph_learning/clause_agentic_neuro-symbolic_knowledge_graph_reasoning_via_dynamic_learnable_co/)  
 
 ## TL;DR
 CLAUSE treats the problem of "what context to retrieve" in multi-hop KGQA as a budgeted sequential decision-making process. Three collaborative neuro-symbolic agents (Architect, Navigator, and Curator) are jointly optimized under three types of resource constraints (edges, steps, and tokens) using the proposed LC-MAPPO (Lagrangian-Constrained Multi-Agent PPO). A single checkpoint can adjust the "accuracy-latency-cost" trade-off based on per-query budgets or prices without retraining.

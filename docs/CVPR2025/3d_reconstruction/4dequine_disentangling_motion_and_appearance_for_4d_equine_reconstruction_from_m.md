@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c20cd8e5759f41cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/4dequine_disentangling_motion_and_appearance_for_4d_equine_reconstruction_from_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/4dequine_disentangling_motion_and_appearance_for_4d_equine_reconstruction_from_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # 4DEquine: Disentangling Motion and Appearance for 4D Equine Reconstruction from Monocular Video
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.10125](https://arxiv.org/abs/2603.10125)  
 **Code**: [Project Page](https://luoxue-star.github.io/4DEquine_Project_Page/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 4D Reconstruction, Equine Reconstruction, 3D Gaussian Splatting, VAREN Model, Motion-Appearance Disentanglement
+**Keywords**: 4D Reconstruction, Equine Reconstruction, 3D Gaussian Splatting, VAREN Model, Motion-Appearance Disentanglement  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/4dequine_disentangling_motion_and_appearance_for_4d_equine_reconstruction_from_m/](https://en.papernotes.org/CVPR2025/3d_reconstruction/4dequine_disentangling_motion_and_appearance_for_4d_equine_reconstruction_from_m/)  
 
 ## TL;DR
 Disentangles 4D equine reconstruction from monocular video into motion estimation (AniMoFormer spatio-temporal Transformer) and appearance reconstruction (EquineGS single-image feed-forward 3DGS). Leveraging the VAREN parametric model and two large-scale synthetic datasets, it achieves SOTA geometry + appearance reconstruction results on real-world data and generalizes zero-shot to donkeys and zebras.

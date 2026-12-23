@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b192961f78ad5309
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/quantized_residuals_to_continuous_prompts_for_few-shot_class_incremental_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/quantized_residuals_to_continuous_prompts_for_few-shot_class_incremental_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quantized Residuals to Continuous Prompts for Few-Shot Class Incremental Learning in Vision-Language Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF OpenAccess](https://openaccess.thecvf.com/content/CVPR2026/html/Sinha_Quantized_Residuals_to_Continuous_Prompts_for_Few-Shot_Class_Incremental_Learning_CVPR_2026_paper.html)  
 **Code**: None (Not provided in the paper)  
 **Area**: Self-Supervised/Continual Learning · Few-Shot Class Incremental Learning (FSCIL) · Vision-Language Models  
-**Keywords**: FSCIL, CLIP Residuals, Product Quantization, Continuous Prompts, Catastrophic Forgetting
+**Keywords**: FSCIL, CLIP Residuals, Product Quantization, Continuous Prompts, Catastrophic Forgetting  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/quantized_residuals_to_continuous_prompts_for_few-shot_class_incremental_learning/](https://en.papernotes.org/CVPR2026/self_supervised/quantized_residuals_to_continuous_prompts_for_few-shot_class_incremental_learning/)  
 
 ## TL;DR
 QR-Prompt discretely quantizes the "residuals" between CLIP visual and text features—which are typically smoothed out by contrastive learning—into a set of frozen Discriminative Subspace Codebooks (DSQ). These discrete codes are then translated into class-adaptive continuous prompts via a Hierarchical Prompt Encoder (HPE) and a Prompt Combiner (PC). This mechanism balances stability and plasticity in FSCIL, outperforming existing SOTA methods on CUB200, CIFAR100, and miniImageNet.

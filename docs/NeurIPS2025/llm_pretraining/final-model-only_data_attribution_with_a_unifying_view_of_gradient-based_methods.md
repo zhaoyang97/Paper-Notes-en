@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f7b02fc8f0d0c877
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_pretraining/final-model-only_data_attribution_with_a_unifying_view_of_gradient-based_methods/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_pretraining/final-model-only_data_attribution_with_a_unifying_view_of_gradient-based_methods/) for clean math rendering, diagrams, and cross-venue search.
+
 # Final-Model-Only Data Attribution with a Unifying View of Gradient-Based Methods
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2412.03906](https://arxiv.org/abs/2412.03906)  
 **Code**: [IBM/fimoda](https://github.com/IBM/fimoda)  
 **Area**: LLM Pre-training
-**Keywords**: Training Data Attribution, Influence Functions, Gradient Methods, Further Training, Final-Model-Only
+**Keywords**: Training Data Attribution, Influence Functions, Gradient Methods, Further Training, Final-Model-Only  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_pretraining/final-model-only_data_attribution_with_a_unifying_view_of_gradient-based_methods/](https://en.papernotes.org/NeurIPS2025/llm_pretraining/final-model-only_data_attribution_with_a_unifying_view_of_gradient-based_methods/)  
 
 ## TL;DR
 This paper explicitly formulates the "Final-Model-Only" (FiMO) setting for training data attribution (TDA), reframes the problem from measuring *contribution* to measuring *sensitivity*, proposes further training as the gold standard, and provides a unified derivation showing that various gradient-based methods (Grad-Dot, influence functions, TRAK, DataInf, etc.) are all approximations of further training at different orders.

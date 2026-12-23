@@ -13,13 +13,17 @@ date: 2026-11-08
 content_hash: 38a8ed5eea4defa0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/multimodal_vlm/vicur_visual_cues_as_recoverable_privilege_for_multimodal_on_policy_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/multimodal_vlm/vicur_visual_cues_as_recoverable_privilege_for_multimodal_on_policy_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ViCuR: Visual Cues as Recoverable Privilege for Multimodal On-Policy Distillation
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.324.pdf)  
 **Code**: [https://github.com/tiankanghui/ViCuR](https://github.com/tiankanghui/ViCuR)  
 **Area**: Multimodal VLM  
-**Keywords**: On-Policy Distillation, Privileged Self-Distillation, Visual Cue Recovery, Attention Sinks, Multimodal Reasoning
+**Keywords**: On-Policy Distillation, Privileged Self-Distillation, Visual Cue Recovery, Attention Sinks, Multimodal Reasoning  
+**Web**: [https://en.papernotes.org/EMNLP2026/multimodal_vlm/vicur_visual_cues_as_recoverable_privilege_for_multimodal_on_policy_distillation/](https://en.papernotes.org/EMNLP2026/multimodal_vlm/vicur_visual_cues_as_recoverable_privilege_for_multimodal_on_policy_distillation/)  
 
 ## TL;DR
 To tackle the train-test mismatch and shortcut imitation caused by answer-side privilege in multimodal on-policy self-distillation, ViCuR reformulates teacher privilege as inference-recoverable visual cues and introduces a lightweight sink-token cross-attention module that internally aggregates visual evidence during prefill without autoregressive decoding overhead or auxiliary text-generation losses.

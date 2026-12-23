@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7bf38aaa15b00dae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/hierarchical_attention_generates_better_proofs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/hierarchical_attention_generates_better_proofs/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchical Attention Generates Better Proofs
 
 **Conference**: ACL 2025  
 **arXiv**: [2504.19188](https://arxiv.org/abs/2504.19188)  
 **Code**: [https://github.com/Car-pe/HAGBP](https://github.com/Car-pe/HAGBP)  
 **Area**: Others  
-**Keywords**: Formal Theorem Proving, Hierarchical Attention, Lean, Mathematical Reasoning, Regularization
+**Keywords**: Formal Theorem Proving, Hierarchical Attention, Lean, Mathematical Reasoning, Regularization  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/hierarchical_attention_generates_better_proofs/](https://en.papernotes.org/ACL2025/llm_nlp/hierarchical_attention_generates_better_proofs/)  
 
 ## TL;DR
 

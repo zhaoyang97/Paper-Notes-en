@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b20b8bc5d0aedb9e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/robotics/roboground_robotic_manipulation_with_grounded_vision-language_priors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/robotics/roboground_robotic_manipulation_with_grounded_vision-language_priors/) for clean math rendering, diagrams, and cross-venue search.
+
 # RoboGround: Robotic Manipulation with Grounded Vision-Language Priors
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.21530](https://arxiv.org/abs/2504.21530)  
 **Code**: [https://robo-ground.github.io](https://robo-ground.github.io)  
 **Area**: Robotic Manipulation  
-**Keywords**: Vision-Language Grounding, Segmentation Mask, Robotic Manipulation, Grounded Perceiver, Zero-shot Generalization
+**Keywords**: Vision-Language Grounding, Segmentation Mask, Robotic Manipulation, Grounded Perceiver, Zero-shot Generalization  
+**Web**: [https://en.papernotes.org/CVPR2025/robotics/roboground_robotic_manipulation_with_grounded_vision-language_priors/](https://en.papernotes.org/CVPR2025/robotics/roboground_robotic_manipulation_with_grounded_vision-language_priors/)  
 
 ## TL;DR
 

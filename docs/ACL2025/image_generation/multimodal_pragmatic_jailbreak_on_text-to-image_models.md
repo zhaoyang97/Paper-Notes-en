@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f89ca523dd89c4cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/image_generation/multimodal_pragmatic_jailbreak_on_text-to-image_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/image_generation/multimodal_pragmatic_jailbreak_on_text-to-image_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multimodal Pragmatic Jailbreak on Text-to-image Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2409.19149](https://arxiv.org/abs/2409.19149)  
 **Code**: [multimodalpragmatic.github.io](https://multimodalpragmatic.github.io/)  
 **Area**: Image Generation  
-**Keywords**: Multimodal Jailbreak, Text-to-image Models, Safety, Visual Text Rendering, Diffusion Models
+**Keywords**: Multimodal Jailbreak, Text-to-image Models, Safety, Visual Text Rendering, Diffusion Models  
+**Web**: [https://en.papernotes.org/ACL2025/image_generation/multimodal_pragmatic_jailbreak_on_text-to-image_models/](https://en.papernotes.org/ACL2025/image_generation/multimodal_pragmatic_jailbreak_on_text-to-image_models/)  
 
 ## TL;DR
 

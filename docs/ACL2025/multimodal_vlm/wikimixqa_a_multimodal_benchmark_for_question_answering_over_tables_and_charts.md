@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 65e61bdec31f6eb2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/wikimixqa_a_multimodal_benchmark_for_question_answering_over_tables_and_charts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/wikimixqa_a_multimodal_benchmark_for_question_answering_over_tables_and_charts/) for clean math rendering, diagrams, and cross-venue search.
+
 # WikiMixQA: A Multimodal Benchmark for Question Answering over Tables and Charts
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.15594](https://arxiv.org/abs/2506.15594)  
 **Code**: [GitHub](https://github.com/negar-foroutan/WikiMixQA)  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Question Answering, Document Understanding, Tables, Charts, Vision-Language Models, Long Context, Cross-Modal Reasoning
+**Keywords**: Multimodal Question Answering, Document Understanding, Tables, Charts, Vision-Language Models, Long Context, Cross-Modal Reasoning  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/wikimixqa_a_multimodal_benchmark_for_question_answering_over_tables_and_charts/](https://en.papernotes.org/ACL2025/multimodal_vlm/wikimixqa_a_multimodal_benchmark_for_question_answering_over_tables_and_charts/)  
 
 ## TL;DR
 

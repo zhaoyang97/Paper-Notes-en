@@ -12,12 +12,16 @@ tags:
 content_hash: c8b51e6cf4ab459e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/multimodal_vlm/response-aware_trigger_injection_for_mllm_copyright_tracking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/multimodal_vlm/response-aware_trigger_injection_for_mllm_copyright_tracking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Response-Aware Trigger Injection for MLLM Copyright Tracking
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors; not independently verified)  
 **arXiv**: [2612.01889](https://arxiv.org/abs/2612.01889)  
 **Area**: Multimodal VLM  
 **Keywords**: model lineage, ownership verification, black-box evaluation, misattribution  
+**Web**: [https://en.papernotes.org/AAAI2027/multimodal_vlm/response-aware_trigger_injection_for_mllm_copyright_tracking/](https://en.papernotes.org/AAAI2027/multimodal_vlm/response-aware_trigger_injection_for_mllm_copyright_tracking/)  
 
 ## TL;DR
 

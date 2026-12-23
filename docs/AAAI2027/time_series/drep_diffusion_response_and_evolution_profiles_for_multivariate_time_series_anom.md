@@ -13,12 +13,16 @@ date: 2026-12-09
 content_hash: f0ffca11a888f79d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/time_series/drep_diffusion_response_and_evolution_profiles_for_multivariate_time_series_anom/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/time_series/drep_diffusion_response_and_evolution_profiles_for_multivariate_time_series_anom/) for clean math rendering, diagrams, and cross-venue search.
+
 # DREP: Diffusion Response and Evolution Profiles for Multivariate Time Series Anomaly Detection
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors; not independently verified)  
 **arXiv**: [2612.05681](https://arxiv.org/abs/2612.05681)  
 **Area**: Time Series  
 **Keywords**: multivariate time series, diffusion inversion, trajectory responses, point-wise anomaly scoring  
+**Web**: [https://en.papernotes.org/AAAI2027/time_series/drep_diffusion_response_and_evolution_profiles_for_multivariate_time_series_anom/](https://en.papernotes.org/AAAI2027/time_series/drep_diffusion_response_and_evolution_profiles_for_multivariate_time_series_anom/)  
 
 ## TL;DR
 

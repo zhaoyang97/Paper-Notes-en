@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1a92be424cefbdf8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/fantasyvln_unified_multimodal_chain-of-thought_reasoning_for_vision-and-language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/fantasyvln_unified_multimodal_chain-of-thought_reasoning_for_vision-and-language/) for clean math rendering, diagrams, and cross-venue search.
+
 # FantasyVLN: Unified Multimodal Chain-of-Thought Reasoning for Vision-and-Language Navigation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zuo_FantasyVLN_Unified_Multimodal_Chain-of-Thought_Reasoning_for_Vision-and-Language_Navigation_CVPR_2026_paper.html)  
 **Code**: https://github.com/Fantasy-AMAP/fantasy-vln  
 **Area**: Robotics / Embodied AI (Vision-and-Language Navigation VLN)  
-**Keywords**: VLN, Multimodal CoT, Implicit Reasoning, VAR Latent Space, Cross-modal Alignment
+**Keywords**: VLN, Multimodal CoT, Implicit Reasoning, VAR Latent Space, Cross-modal Alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/fantasyvln_unified_multimodal_chain-of-thought_reasoning_for_vision-and-language/](https://en.papernotes.org/CVPR2026/robotics/fantasyvln_unified_multimodal_chain-of-thought_reasoning_for_vision-and-language/)  
 
 ## TL;DR
 FantasyVLN enables a VLN model to learn textual, visual, and multimodal Chain-of-Thought (CoT) during training. It compresses "imagined future observations" into a Visual AutoRegressive (VAR) latent space to avoid token explosion. Through cross-modal alignment constraints, these reasoning capabilities are distilled into a "direct decision-making" path that bypasses explicit CoT generation during inference. This achieves instruction-to-action mapping with zero explicit reasoning overhead while retaining reasoning power. On the long-horizon LH-VLN benchmark, the Success Rate (SR) improved from 0.65 to 2.44, with inference latency roughly an order of magnitude faster than explicit CoT methods.

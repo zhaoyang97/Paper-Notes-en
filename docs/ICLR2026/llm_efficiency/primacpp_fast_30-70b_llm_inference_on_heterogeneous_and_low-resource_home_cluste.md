@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a814ea1892305e00
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/primacpp_fast_30-70b_llm_inference_on_heterogeneous_and_low-resource_home_cluste/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/primacpp_fast_30-70b_llm_inference_on_heterogeneous_and_low-resource_home_cluste/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prima.cpp: Fast 30-70B LLM Inference on Heterogeneous and Low-Resource Home Clusters
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=h0LjpOG1jq](https://openreview.net/forum?id=h0LjpOG1jq)  
 **Code**: https://gitee.com/zonghang-li/prima.cpp  
 **Area**: LLM Efficiency / Distributed Inference Systems  
-**Keywords**: On-device Inference, Pipeline Ring Parallelism, Disk Offloading, Heterogeneous Scheduling, Integer Linear Programming
+**Keywords**: On-device Inference, Pipeline Ring Parallelism, Disk Offloading, Heterogeneous Scheduling, Integer Linear Programming  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/primacpp_fast_30-70b_llm_inference_on_heterogeneous_and_low-resource_home_cluste/](https://en.papernotes.org/ICLR2026/llm_efficiency/primacpp_fast_30-70b_llm_inference_on_heterogeneous_and_low-resource_home_cluste/)  
 
 ## TL;DR
 prima.cpp assembles home laptops, desktops, phones, and tablets into a heterogeneous low-end cluster. By utilizing "Pipeline Ring Parallelism (PRP) + Prefetching," it hides disk loading latency within computation time. The Halda scheduler solves for the optimal layering scheme based on real-world device compute, memory, and disk capacity via Integer Linear Programming (ILP). This enables running 30-70B models on common home clusters even with severe memory shortages, achieving 674 ms/token for a 70B model with <6% memory pressure—a 5-17× reduction in TPOT compared to llama.cpp.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 029d4d1acaa9b0e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/bioagent_bench_an_ai_agent_evaluation_suite_for_bioinformatics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/bioagent_bench_an_ai_agent_evaluation_suite_for_bioinformatics/) for clean math rendering, diagrams, and cross-venue search.
+
 # BioAgent Bench: An AI Agent Evaluation Suite for Bioinformatics
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.21800](https://arxiv.org/abs/2601.21800)  
 **Code**: https://github.com/bioagent-bench/bioagent-bench  
 **Area**: Safety  
-**Keywords**: agent evaluation, bioinformatics pipeline, LLM judge, robustness perturbation testing
+**Keywords**: agent evaluation, bioinformatics pipeline, LLM judge, robustness perturbation testing  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/bioagent_bench_an_ai_agent_evaluation_suite_for_bioinformatics/](https://en.papernotes.org/ICML2026/llm_safety/bioagent_bench_an_ai_agent_evaluation_suite_for_bioinformatics/)  
 
 ## TL;DR
 BioAgent Bench introduces an end-to-end evaluation suite for executing bioinformatics pipelines with LLM agents. It features 10 real-world bioinformatics tasks evaluated across 10 frontier/open-weight models and 3 agent harnesses. Using an LLM judge for scoring and three types of perturbation tests (corrupted, decoy, and prompt-bloat), the study finds that frontier models can complete over 90% of pipelines, yet their robustness remains concerning.

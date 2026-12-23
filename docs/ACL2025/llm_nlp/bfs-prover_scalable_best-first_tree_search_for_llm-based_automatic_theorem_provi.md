@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bc88eb2deb70fa0b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/bfs-prover_scalable_best-first_tree_search_for_llm-based_automatic_theorem_provi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/bfs-prover_scalable_best-first_tree_search_for_llm-based_automatic_theorem_provi/) for clean math rendering, diagrams, and cross-venue search.
+
 # BFS-Prover: Scalable Best-First Tree Search for LLM-Based Automatic Theorem Proving
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.03438](https://arxiv.org/abs/2502.03438)  
 **Code**: [https://huggingface.co/ByteDance-Seed/BFS-Prover-V1-7B](https://huggingface.co/ByteDance-Seed/BFS-Prover-V1-7B)  
 **Area**: LLM/NLP  
-**Keywords**: Automatic Theorem Proving, Best-First Search, Expert Iteration, DPO, Lean4
+**Keywords**: Automatic Theorem Proving, Best-First Search, Expert Iteration, DPO, Lean4  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/bfs-prover_scalable_best-first_tree_search_for_llm-based_automatic_theorem_provi/](https://en.papernotes.org/ACL2025/llm_nlp/bfs-prover_scalable_best-first_tree_search_for_llm-based_automatic_theorem_provi/)  
 
 ## TL;DR
 This paper challenges the conventional wisdom that "automatic theorem proving requires complex search methods (such as MCTS or value functions)" by proposing the BFS-Prover system. Through three key innovations (expert iteration with data filtering, DPO based on compiler feedback, and length normalization), it scales simple best-first search (BFS) into a high-performance theorem prover, achieving a state-of-the-art (SOTA) score of 72.95% on the MiniF2F test set.

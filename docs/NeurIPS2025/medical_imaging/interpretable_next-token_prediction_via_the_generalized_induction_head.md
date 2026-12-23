@@ -15,9 +15,13 @@ date: 2026-05-08
 content_hash: 256bc6216a405ff9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/interpretable_next-token_prediction_via_the_generalized_induction_head/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/interpretable_next-token_prediction_via_the_generalized_induction_head/) for clean math rendering, diagrams, and cross-venue search.
+
 # Interpretable Next-token Prediction via the Generalized Induction Head
 
-**Conference**: NeurIPS 2025
+**Conference**: NeurIPS 2025  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/interpretable_next-token_prediction_via_the_generalized_induction_head/](https://en.papernotes.org/NeurIPS2025/medical_imaging/interpretable_next-token_prediction_via_the_generalized_induction_head/)  
 
 **arXiv**: [2411.00066](https://arxiv.org/abs/2411.00066)
 

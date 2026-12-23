@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: a666ae9cddc4f944
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_agent/sketchtopia_a_dataset_and_foundational_agents_for_benchmarking_asynchronous_mult/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_agent/sketchtopia_a_dataset_and_foundational_agents_for_benchmarking_asynchronous_mult/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sketchtopia: A Dataset and Foundational Agents for Benchmarking Asynchronous Multimodal Communication with Iconic Feedback
 
 **Conference**: CVPR 2025  
 **Code**: [https://sketchtopia25.github.io/](https://sketchtopia25.github.io/)  
 **Area**: LLM Agent  
-**Keywords**: Sketch, Multimodal Communication, Asynchronous Interaction, Pictionary, Agent Evaluation
+**Keywords**: Sketch, Multimodal Communication, Asynchronous Interaction, Pictionary, Agent Evaluation  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_agent/sketchtopia_a_dataset_and_foundational_agents_for_benchmarking_asynchronous_mult/](https://en.papernotes.org/CVPR2025/llm_agent/sketchtopia_a_dataset_and_foundational_agents_for_benchmarking_asynchronous_mult/)  
 
 ## TL;DR
 Proposes the Sketchtopia large-scale dataset (20K+ game sessions, 263K sketches, 916 players) and a three-component Agent framework (ActionDecider + DRAWBOT + GUESSBOT) to study asynchronous, goal-driven multimodal collaborative communication in Pictionary scenarios, introducing three new evaluation metrics: AAO, FRS, and MATS.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e1412a93a68a8fed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/vlm_reasoning/astar_boosting_multimodal_reasoning_with_automated_structure/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/vlm_reasoning/astar_boosting_multimodal_reasoning_with_automated_structure/) for clean math rendering, diagrams, and cross-venue search.
+
 # AStar: Boosting Multimodal Reasoning with Automated Structured Thinking
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2502.02339](https://arxiv.org/abs/2502.02339)  
 **Code**: Not released  
 **Area**: Multimodal VLM
-**Keywords**: Multimodal reasoning, thought cards, MCTS, training-free, structured thinking
+**Keywords**: Multimodal reasoning, thought cards, MCTS, training-free, structured thinking  
+**Web**: [https://en.papernotes.org/AAAI2026/vlm_reasoning/astar_boosting_multimodal_reasoning_with_automated_structure/](https://en.papernotes.org/AAAI2026/vlm_reasoning/astar_boosting_multimodal_reasoning_with_automated_structure/)  
 
 ## TL;DR
 This paper proposes AStar, a training-free multimodal reasoning paradigm that constructs a library of high-level "thought card" reasoning templates from 500 seed samples. At inference time, the most suitable templates are adaptively retrieved to guide structured reasoning in MLLMs. A 7B model achieves 53.9% accuracy on MathVerse (surpassing GPT-4o's 50.2%), requiring only 50 minutes of preprocessing and no model training.

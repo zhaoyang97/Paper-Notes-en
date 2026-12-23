@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3af09e179373c650
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/time_series/g2s_a_general-to-specific_learning_framework_for_temporal_knowledge_graph_foreca/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/time_series/g2s_a_general-to-specific_learning_framework_for_temporal_knowledge_graph_foreca/) for clean math rendering, diagrams, and cross-venue search.
+
 # G2S: A General-to-Specific Learning Framework for Temporal Knowledge Graph Forecasting with Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.00445](https://arxiv.org/abs/2506.00445)  
 **Code**: None  
 **Area**: Time Series / Knowledge Graphs  
-**Keywords**: Temporal Knowledge Graphs, LLM Fine-Tuning, Generalization, Anonymized Temporal Structure, Knowledge Decoupling
+**Keywords**: Temporal Knowledge Graphs, LLM Fine-Tuning, Generalization, Anonymized Temporal Structure, Knowledge Decoupling  
+**Web**: [https://en.papernotes.org/ACL2025/time_series/g2s_a_general-to-specific_learning_framework_for_temporal_knowledge_graph_foreca/](https://en.papernotes.org/ACL2025/time_series/g2s_a_general-to-specific_learning_framework_for_temporal_knowledge_graph_foreca/)  
 
 ## TL;DR
 This paper proposes the G2S framework, which decouples general patterns (temporal structural regularities) from scenario-specific information (concrete entities/relations) in temporal knowledge graph (TKG) forecasting. By first learning general patterns on anonymized temporal structures and then injecting scenario-specific information, G2S effectively enhances the generalization capability of LLMs in TKG forecasting.

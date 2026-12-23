@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 59f25b9ac00dd59c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/defensivekv_taming_the_fragility_of_kv_cache_eviction_in_llm_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/defensivekv_taming_the_fragility_of_kv_cache_eviction_in_llm_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # DefensiveKV: Taming the Fragility of KV Cache Eviction in LLM Inference
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=nJgS06sX3O](https://openreview.net/forum?id=nJgS06sX3O)  
 **Code**: https://github.com/FFY0/DefensiveKV  
 **Area**: LLM Efficiency / KV Cache Compression  
-**Keywords**: KV Cache Eviction, Worst-case Risk, Defensive Aggregation, Long-context Inference, Inter-layer Budget Allocation
+**Keywords**: KV Cache Eviction, Worst-case Risk, Defensive Aggregation, Long-context Inference, Inter-layer Budget Allocation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/defensivekv_taming_the_fragility_of_kv_cache_eviction_in_llm_inference/](https://en.papernotes.org/ICLR2026/llm_efficiency/defensivekv_taming_the_fragility_of_kv_cache_eviction_in_llm_inference/)  
 
 ## TL;DR
 Addressing the issue where the "importance stability assumption" relied upon by KV cache eviction is fragile, and standard mean aggregation fails during critical moments, this paper proposes linear-time "Defensive Aggregation" (estimating worst-case risk using historical maximums + adaptive prior correction). Based on this, DefensiveKV and its cross-layer version Layer-DefensiveKV are constructed, reducing generation quality loss by 2.3$\times$ and 4.3$\times$ compared to the strongest baseline across 18 datasets with a 20% cache budget.

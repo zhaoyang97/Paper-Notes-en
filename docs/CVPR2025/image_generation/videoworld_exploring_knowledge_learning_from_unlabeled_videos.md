@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d903ecaa8942f4b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/videoworld_exploring_knowledge_learning_from_unlabeled_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/videoworld_exploring_knowledge_learning_from_unlabeled_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # VideoWorld: Exploring Knowledge Learning from Unlabeled Videos
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.09781](https://arxiv.org/abs/2501.09781)  
 **Code**: [Project Page](https://VideoWorld.github.io/)  
 **Area**: Image Generation / Video Generation & Understanding  
-**Keywords**: Video Generation, Knowledge Learning, Latent Dynamics Models, Go AI, Robotic Control
+**Keywords**: Video Generation, Knowledge Learning, Latent Dynamics Models, Go AI, Robotic Control  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/videoworld_exploring_knowledge_learning_from_unlabeled_videos/](https://en.papernotes.org/CVPR2025/image_generation/videoworld_exploring_knowledge_learning_from_unlabeled_videos/)  
 
 ## TL;DR
 

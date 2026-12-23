@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a43e9b75c1a43959
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/x-pcr_a_benchmark_for_cross-modality_progressive_clinical_reasoning_in_ophthalmi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/x-pcr_a_benchmark_for_cross-modality_progressive_clinical_reasoning_in_ophthalmi/) for clean math rendering, diagrams, and cross-venue search.
+
 # X-PCR: A Benchmark for Cross-modality Progressive Clinical Reasoning in Ophthalmic Diagnosis
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_X-PCR_A_Benchmark_for_Cross-modality_Progressive_Clinical_Reasoning_in_Ophthalmic_CVPR_2026_paper.html)  
 **Code**: https://github.com/CVI-SZU/X-PCR  
 **Area**: Medical Imaging / Multimodal VLM  
-**Keywords**: Ophthalmic Diagnosis, Progressive Clinical Reasoning, Cross-modality Alignment, Medical VQA, MLLM Evaluation
+**Keywords**: Ophthalmic Diagnosis, Progressive Clinical Reasoning, Cross-modality Alignment, Medical VQA, MLLM Evaluation  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/x-pcr_a_benchmark_for_cross-modality_progressive_clinical_reasoning_in_ophthalmi/](https://en.papernotes.org/CVPR2026/medical_imaging/x-pcr_a_benchmark_for_cross-modality_progressive_clinical_reasoning_in_ophthalmi/)  
 
 ## TL;DR
 X-PCR decomposes ophthalmic diagnosis into six **causally dependent** reasoning stages: "Image Quality Assessment → Anatomical Localization → Lesion Characterization → Disease Diagnosis → Severity Grading → Clinical Decision-making." It performs semantic alignment across 6 ophthalmic imaging modalities, constructing a benchmark with 26,415 images and 177,868 expert-verified VQA pairs. Evaluation of 21 MLLMs shows they significantly lag behind specialists in chain-of-reasoning (the strongest, GPT-5, achieves a full-chain completion rate of only 24.47%) and cross-modality integration.

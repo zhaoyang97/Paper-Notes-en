@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9705dd4fba02ff04
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/what_matters_for_batch_online_reinforcement_learning_in_robotics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/what_matters_for_batch_online_reinforcement_learning_in_robotics/) for clean math rendering, diagrams, and cross-venue search.
+
 # What Matters for Batch Online Reinforcement Learning in Robotics?
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=usw1NVkczu](https://openreview.net/forum?id=usw1NVkczu)  
 **Code**: https://pd-perry.github.io/batch-online-rl/ (Project page, promised open-source)  
 **Area**: Reinforcement Learning  
-**Keywords**: Batch Online RL, Robot Self-Improvement, Value Guidance, Implicit Policy Extraction, Diffusion Policy
+**Keywords**: Batch Online RL, Robot Self-Improvement, Value Guidance, Implicit Policy Extraction, Diffusion Policy  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/what_matters_for_batch_online_reinforcement_learning_in_robotics/](https://en.papernotes.org/ICLR2026/reinforcement_learning/what_matters_for_batch_online_reinforcement_learning_in_robotics/)  
 
 ## TL;DR
 This paper provides a systematic empirical study. The authors decompose the paradigm where robots iteratively self-improve using large batches of self-collected data (batch online RL) into three axes: algorithm category, policy extraction method, and policy expressivity. They derive a robust "recipe": Value-based guidance (IQL) + Implicit Policy Extraction (sampling multiple actions and selecting the one with the highest Q-value) + Expressive Diffusion Policy, supplemented with temporal Ornstein–Uhlenbeck (OU) noise. This approach achieves up to 2× performance gains over imitation learning methods in six simulated manipulation tasks and improves the success rate of a real-world "tape-hanging" task by 30% over three iterations.

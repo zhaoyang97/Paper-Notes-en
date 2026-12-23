@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e8dd771f669dcf77
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_nlp/b-score_detecting_biases_in_large_language_models_using_response_history/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_nlp/b-score_detecting_biases_in_large_language_models_using_response_history/) for clean math rendering, diagrams, and cross-venue search.
+
 # B-score: Detecting biases in large language models using response history
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.18545](https://arxiv.org/abs/2505.18545)  
 **Code**: [b-score.github.io](https://b-score.github.io/)  
 **Area**: LLM/NLP  
-**Keywords**: LLM bias detection, multi-turn dialogue, self-debiasing, confidence calibration, answer verification
+**Keywords**: LLM bias detection, multi-turn dialogue, self-debiasing, confidence calibration, answer verification  
+**Web**: [https://en.papernotes.org/ICML2025/llm_nlp/b-score_detecting_biases_in_large_language_models_using_response_history/](https://en.papernotes.org/ICML2025/llm_nlp/b-score_detecting_biases_in_large_language_models_using_response_history/)  
 
 ## TL;DR
 

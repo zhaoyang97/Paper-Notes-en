@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: d23658bbb3d5b378
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/egoemotion_egocentric_vision_and_physiological_signals_for_emotion_and_personali/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/egoemotion_egocentric_vision_and_physiological_signals_for_emotion_and_personali/) for clean math rendering, diagrams, and cross-venue search.
+
 # egoEMOTION: Egocentric Vision and Physiological Signals for Emotion and Personality Recognition in Real-World Tasks
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.22129](https://arxiv.org/abs/2510.22129)  
 **Code**: Available (open-source dataset + baseline implementation)  
 **Area**: Affective Computing / Egocentric Vision / Multimodal Dataset
-**Keywords**: egocentric vision, emotion recognition, personality, physiological signals, Project Aria
+**Keywords**: egocentric vision, emotion recognition, personality, physiological signals, Project Aria  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/egoemotion_egocentric_vision_and_physiological_signals_for_emotion_and_personali/](https://en.papernotes.org/NeurIPS2025/others/egoemotion_egocentric_vision_and_physiological_signals_for_emotion_and_personali/)  
 
 ## TL;DR
 This paper introduces egoEMOTION — the first dataset combining egocentric vision (Meta Project Aria glasses) with physiological signals for emotion and personality recognition. It encompasses 43 participants, 50+ hours of recordings, and 16 tasks, and demonstrates that egocentric vision signals (particularly eye-tracking features) outperform conventional physiological signals for emotion prediction in real-world scenarios.

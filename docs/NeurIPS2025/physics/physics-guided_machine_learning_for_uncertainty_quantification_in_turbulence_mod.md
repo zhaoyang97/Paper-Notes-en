@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: a3f53382daa0991a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/physics-guided_machine_learning_for_uncertainty_quantification_in_turbulence_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/physics-guided_machine_learning_for_uncertainty_quantification_in_turbulence_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # Physics-Guided Machine Learning for Uncertainty Quantification in Turbulence Models
 
 **Conference**: NEURIPS2025
 **arXiv**: [2511.05633](https://arxiv.org/abs/2511.05633)  
 **Code**: To be confirmed  
 **Area**: Scientific Computing
-**Keywords**: turbulence modeling, uncertainty quantification, CNN, eigenspace perturbation, RANS, physics-guided ML
+**Keywords**: turbulence modeling, uncertainty quantification, CNN, eigenspace perturbation, RANS, physics-guided ML  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/physics-guided_machine_learning_for_uncertainty_quantification_in_turbulence_mod/](https://en.papernotes.org/NeurIPS2025/physics/physics-guided_machine_learning_for_uncertainty_quantification_in_turbulence_mod/)  
 
 ## TL;DR
 

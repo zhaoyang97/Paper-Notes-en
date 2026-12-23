@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cf78843c1f9378a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/select_less_reason_more_prioritizing_evidence_purity_for_video_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/select_less_reason_more_prioritizing_evidence_purity_for_video_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Select Less, Reason More: Prioritizing Evidence Purity for Video Reasoning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Select_Less_Reason_More_Prioritizing_Evidence_Purity_for_Video_Reasoning_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Multimodal VLM / Video Reasoning / Video Understanding  
-**Keywords**: Long Video Reasoning, Video LLM, Pixel-space Reasoning, Evidence Purity, RL-based Frame Selection
+**Keywords**: Long Video Reasoning, Video LLM, Pixel-space Reasoning, Evidence Purity, RL-based Frame Selection  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/select_less_reason_more_prioritizing_evidence_purity_for_video_reasoning/](https://en.papernotes.org/CVPR2026/vlm_reasoning/select_less_reason_more_prioritizing_evidence_purity_for_video_reasoning/)  
 
 ## TL;DR
 Addressing the issues where uniform sampling dilutes key evidence and existing frame selection lacks purity rewards, this paper proposes EARL (Evidence-Aware Reinforcement Learning). It enables Video LLMs to actively select keyframes during reasoning, performs local resampling around these frames to recover fine-grained temporal details, and utilizes an IoU-based multi-component reward to enforce "selecting less but better." The 7B model achieves 59.8%, 69.0%, and 64.9% on LongVideoBench, MVBench, and VideoMME respectively, setting a new SOTA for open-source Video LLMs.

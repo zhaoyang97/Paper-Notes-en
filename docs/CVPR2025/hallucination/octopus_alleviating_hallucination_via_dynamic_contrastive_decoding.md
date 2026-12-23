@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ac9ac07fc9fd78c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/hallucination/octopus_alleviating_hallucination_via_dynamic_contrastive_decoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/hallucination/octopus_alleviating_hallucination_via_dynamic_contrastive_decoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Octopus: Alleviating Hallucination via Dynamic Contrastive Decoding
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.00361](https://arxiv.org/abs/2503.00361)  
 **Code**: [https://github.com/LijunZhang01/Octopus](https://github.com/LijunZhang01/Octopus)  
 **Area**: Multimodal VLM  
-**Keywords**: Hallucination Alleviation, Contrastive Decoding, Dynamic Policy Selection, Large Vision-Language Models (LVLMs), DPO
+**Keywords**: Hallucination Alleviation, Contrastive Decoding, Dynamic Policy Selection, Large Vision-Language Models (LVLMs), DPO  
+**Web**: [https://en.papernotes.org/CVPR2025/hallucination/octopus_alleviating_hallucination_via_dynamic_contrastive_decoding/](https://en.papernotes.org/CVPR2025/hallucination/octopus_alleviating_hallucination_via_dynamic_contrastive_decoding/)  
 
 ## TL;DR
 

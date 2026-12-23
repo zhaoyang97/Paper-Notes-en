@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3087dd50f1a0f028
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/disrupting_model_merging_a_parameter-level_defense_without_sacrificing_accuracy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/disrupting_model_merging_a_parameter-level_defense_without_sacrificing_accuracy/) for clean math rendering, diagrams, and cross-venue search.
+
 # Disrupting Model Merging: A Parameter-Level Defense Without Sacrificing Accuracy
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.07661](https://arxiv.org/abs/2503.07661)  
 **Code**: None  
 **Area**: Diffusion Models / Image Generation
-**Keywords**: model merging defense, intellectual property protection, parameter rearrangement, attention head scaling, functionally equivalent transformation
+**Keywords**: model merging defense, intellectual property protection, parameter rearrangement, attention head scaling, functionally equivalent transformation  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/disrupting_model_merging_a_parameter-level_defense_without_sacrificing_accuracy/](https://en.papernotes.org/ICCV2025/image_generation/disrupting_model_merging_a_parameter-level_defense_without_sacrificing_accuracy/)  
 
 ## TL;DR
 

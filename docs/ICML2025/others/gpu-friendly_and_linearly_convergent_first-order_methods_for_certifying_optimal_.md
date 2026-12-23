@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ea819af3aeeae4bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/gpu-friendly_and_linearly_convergent_first-order_methods_for_certifying_optimal_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/gpu-friendly_and_linearly_convergent_first-order_methods_for_certifying_optimal_/) for clean math rendering, diagrams, and cross-venue search.
+
 # GPU-friendly and Linearly Convergent First-order Methods for Certifying Optimal $k$-sparse GLMs
 
 **Conference**: ICML2025  
 **arXiv**: [2603.01306](https://arxiv.org/abs/2603.01306)  
 **Code**: To be confirmed  
 **Area**: Others  
-**Keywords**: Sparse GLM, perspective relaxation, branch-and-bound, linear convergence, GPU acceleration, dual gap restart, proximal methods
+**Keywords**: Sparse GLM, perspective relaxation, branch-and-bound, linear convergence, GPU acceleration, dual gap restart, proximal methods  
+**Web**: [https://en.papernotes.org/ICML2025/others/gpu-friendly_and_linearly_convergent_first-order_methods_for_certifying_optimal_/](https://en.papernotes.org/ICML2025/others/gpu-friendly_and_linearly_convergent_first-order_methods_for_certifying_optimal_/)  
 
 ## TL;DR
 

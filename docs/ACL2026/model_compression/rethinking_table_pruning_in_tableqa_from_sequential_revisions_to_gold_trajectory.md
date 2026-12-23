@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9dad118b7ffdc719
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/rethinking_table_pruning_in_tableqa_from_sequential_revisions_to_gold_trajectory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/rethinking_table_pruning_in_tableqa_from_sequential_revisions_to_gold_trajectory/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Table Pruning in TableQA: From Sequential Revisions to Gold Trajectory-Supervised Parallel Search
 
 **Conference**: ACL2026 Oral  
 **arXiv**: [2601.03851](https://arxiv.org/abs/2601.03851)  
 **Code**: None  
 **Area**: TableQA / Table Pruning / LLM Reasoning  
-**Keywords**: TableQA, table pruning, gold trajectory, verifier, beam search
+**Keywords**: TableQA, table pruning, gold trajectory, verifier, beam search  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/rethinking_table_pruning_in_tableqa_from_sequential_revisions_to_gold_trajectory/](https://en.papernotes.org/ACL2026/model_compression/rethinking_table_pruning_in_tableqa_from_sequential_revisions_to_gold_trajectory/)  
 
 ## TL;DR
 This paper proposes TabTrim, transforming table pruning from error-prone single-path sequential revisions into a "SQL trajectory-supervised pruner + loss-aware verifier + parallel trajectory search" framework. It improves average accuracy to 73.5% on WikiTQ, TabFact, and TableBench, significantly outperforming the strongest baseline by 3.2 percentage points.

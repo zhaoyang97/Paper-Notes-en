@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 677f64a13a017fb1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/hybrid_robust_collaborative_perception_with_lidar-4d_radar_fusion_under_adverse_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/hybrid_robust_collaborative_perception_with_lidar-4d_radar_fusion_under_adverse_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hybrid Robust Collaborative Perception with LiDAR-4D Radar Fusion under Adverse Weather Conditions
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Hybrid_Robust_Collaborative_Perception_with_LiDAR-4D_Radar_Fusion_under_Adverse_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Autonomous Driving / Collaborative Perception / 3D Object Detection  
-**Keywords**: Collaborative Perception, LiDAR-4D Radar Fusion, Adverse Weather, Cross-modal Gating, V2X
+**Keywords**: Collaborative Perception, LiDAR-4D Radar Fusion, Adverse Weather, Cross-modal Gating, V2X  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/hybrid_robust_collaborative_perception_with_lidar-4d_radar_fusion_under_adverse_/](https://en.papernotes.org/CVPR2026/autonomous_driving/hybrid_robust_collaborative_perception_with_lidar-4d_radar_fusion_under_adverse_/)  
 
 ## TL;DR
 Targeting "multi-agent collaborative perception under adverse weather," HRCP proposes a hybrid collaboration strategy based on the physical characteristics of sensors (early collaboration for sparse 4D radar via raw point clouds; intermediate collaboration for dense LiDAR via features). It reformulates LiDAR-4D radar fusion as "jointly reconstructing a dense and reliable representation," using Bi-directional Cross-Modal Gating (BCMG) for mutual reliability verification and Adaptive Feature Enhancement (AFE) to recover information loss, outperforming SOTA on V2X-R simulation and V2X-Radar-C real-world datasets.

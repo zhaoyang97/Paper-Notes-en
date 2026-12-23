@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 81687b67429de09d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/llm_as_effective_streaming_processor_bridging_streaming-batch_mismatches_with_gr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/llm_as_effective_streaming_processor_bridging_streaming-batch_mismatches_with_gr/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM as Effective Streaming Processor: Bridging Streaming-Batch Mismatches with Group Position Encoding
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.16983](https://arxiv.org/abs/2505.16983)  
 **Code**: [https://github.com/EIT-NLP/StreamingLLM](https://github.com/EIT-NLP/StreamingLLM)  
 **Area**: LLM/NLP  
-**Keywords**: Streaming Inference, Position Encoding, Batch-Streaming Mismatch, Group Position Encoding, RoPE, Simultaneous Translation, ASR
+**Keywords**: Streaming Inference, Position Encoding, Batch-Streaming Mismatch, Group Position Encoding, RoPE, Simultaneous Translation, ASR  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/llm_as_effective_streaming_processor_bridging_streaming-batch_mismatches_with_gr/](https://en.papernotes.org/ACL2025/llm_nlp/llm_as_effective_streaming_processor_bridging_streaming-batch_mismatches_with_gr/)  
 
 ## TL;DR
 

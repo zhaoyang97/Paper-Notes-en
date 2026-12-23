@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0940d2dd7d39bb35
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/echogen_generating_visual_echoes_in_any_scene_via_feed-forward_subject-driven_au/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/echogen_generating_visual_echoes_in_any_scene_via_feed-forward_subject-driven_au/) for clean math rendering, diagrams, and cross-venue search.
+
 # EchoGen: Generating Visual Echoes in Any Scene via Feed-Forward Subject-Driven Auto-Regressive Model
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 0940d2dd7d39bb35
 **Code**: To be confirmed  
 **Area**: Image Generation / Subject-Driven Generation  
 **Keywords**: Visual Autoregression (VAR), Subject-Driven Generation, Feed-Forward, Dual-Path Injection, Zero-Shot Customization  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/echogen_generating_visual_echoes_in_any_scene_via_feed-forward_subject-driven_au/](https://en.papernotes.org/ICLR2026/image_generation/echogen_generating_visual_echoes_in_any_scene_via_feed-forward_subject-driven_au/)  
 
 ## TL;DR
 EchoGen introduces "subject-driven generation" to the Visual Autoregressive (VAR/Infinity) framework for the first time. By using a dual-path injection mechanism—a semantic path and a content path—the model decouples subject "identity" from "details." It achieves fidelity comparable to or better than diffusion-based methods on DreamBench, while reducing sampling latency from 10s+ to 0.5–5.2s.

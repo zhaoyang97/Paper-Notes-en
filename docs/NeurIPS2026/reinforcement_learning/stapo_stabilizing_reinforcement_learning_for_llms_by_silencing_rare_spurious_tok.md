@@ -13,6 +13,9 @@ tags:
   - "Group Relative Policy Optimization"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/stapo_stabilizing_reinforcement_learning_for_llms_by_silencing_rare_spurious_tok/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/stapo_stabilizing_reinforcement_learning_for_llms_by_silencing_rare_spurious_tok/) for clean math rendering, diagrams, and cross-venue search.
+
 # STAPO: Stabilizing Reinforcement Learning for LLMs by Silencing Rare Spurious Tokens
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=xnL7HqJSHm](https://openreview.net/forum?id=xnL7HqJSHm)  
 **Code**: [https://github.com/didi/STAPO](https://github.com/didi/STAPO)  
 **Area**: Reinforcement Learning  
-**Keywords**: LLM Reasoning, RL Stability, Spurious Token Silencing, Policy Entropy Collapse, Group Relative Policy Optimization
+**Keywords**: LLM Reasoning, RL Stability, Spurious Token Silencing, Policy Entropy Collapse, Group Relative Policy Optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2026/reinforcement_learning/stapo_stabilizing_reinforcement_learning_for_llms_by_silencing_rare_spurious_tok/](https://en.papernotes.org/NeurIPS2026/reinforcement_learning/stapo_stabilizing_reinforcement_learning_for_llms_by_silencing_rare_spurious_tok/)  
 
 ## TL;DR
 Addressing late-stage entropy instability and performance collapse in LLM reinforcement learning, STAPO demonstrates that a tiny fraction (~0.01%) of rare, non-causal "spurious tokens" receive disproportionately amplified gradients under sequence-level rewards, and introduces a dynamic Silencing Spurious Tokens (S2T) mechanism that masks low-probability, low-entropy tokens to stabilize policy entropy and substantially boost mathematical reasoning across Qwen 1.7B–14B models.

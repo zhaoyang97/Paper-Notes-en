@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 79c041b7620ade55
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/dfdt_dynamic_fast_decision_tree_for_iot_data_stream_mining_on_edge_devices/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/dfdt_dynamic_fast_decision_tree_for_iot_data_stream_mining_on_edge_devices/) for clean math rendering, diagrams, and cross-venue search.
+
 # DFDT: Dynamic Fast Decision Tree for IoT Data Stream Mining on Edge Devices
 
 **Conference**: AAAI 2026
 **arXiv**: [2502.14011](https://arxiv.org/abs/2502.14011)  
 **Code**: [github.com/vturrisi/pystream](https://github.com/vturrisi/pystream) (based on the pystream framework)  
 **Area**: Other (Data Stream Mining / Edge Computing)
-**Keywords**: Decision Tree, Data Stream Mining, Edge Devices, Concept Drift, Memory Constraints
+**Keywords**: Decision Tree, Data Stream Mining, Edge Devices, Concept Drift, Memory Constraints  
+**Web**: [https://en.papernotes.org/AAAI2026/others/dfdt_dynamic_fast_decision_tree_for_iot_data_stream_mining_on_edge_devices/](https://en.papernotes.org/AAAI2026/others/dfdt_dynamic_fast_decision_tree_for_iot_data_stream_mining_on_edge_devices/)  
 
 ## TL;DR
 

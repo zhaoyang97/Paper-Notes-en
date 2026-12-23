@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 9a5fde683415ff1e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/lane_label-aware_noise_elimination_for_fine-grained_text_classification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/lane_label-aware_noise_elimination_for_fine-grained_text_classification/) for clean math rendering, diagrams, and cross-venue search.
+
 # LANE: Label-Aware Noise Elimination for Fine-Grained Text Classification
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 9a5fde683415ff1e
 **Code**: [https://github.com/tsosea2/Label-Aware-Noise-Elimination](https://github.com/tsosea2/Label-Aware-Noise-Elimination)  
 **Area**: LLM (Other)  
 **Keywords**: Noisy labels, label-aware margin, text classification, contrastive learning, sample weighting, AUM  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/lane_label-aware_noise_elimination_for_fine-grained_text_classification/](https://en.papernotes.org/ICLR2026/llm_nlp/lane_label-aware_noise_elimination_for_fine-grained_text_classification/)  
 
 ## TL;DR
 LANE upgrades the classic margin indicator for identifying mislabeled samples to a **Label-aware Margin**. For negative margins, the penalty is reduced if the mislabeled category is semantically similar to the model's prediction (e.g., "Anger" labeled as "Fear") and increased if they are semantically distant (e.g., "Trust" labeled as "Fear"). Based on this, it applies dynamic weighting to each sample rather than hard deletion, consistently outperforming strong baselines like AUM and HMW across 10 text classification datasets.

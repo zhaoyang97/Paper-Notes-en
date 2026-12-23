@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 9a7e78055e72ed1a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/others/on_the_complexity-faithfulness_trade-off_of_gradient-based_explanations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/others/on_the_complexity-faithfulness_trade-off_of_gradient-based_explanations/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Complexity-Faithfulness Trade-off of Gradient-Based Explanations
 
 **Conference**: ICCV 2025  
 **arXiv**: [2508.10490](https://arxiv.org/abs/2508.10490)  
 **Code**: [github.com/Amir-Mehrpanah/On-the-Complexity-Faithfulness-Trade-off-of-Gradient-Based-Explanations-ICCV25](https://github.com/Amir-Mehrpanah/On-the-Complexity-Faithfulness-Trade-off-of-Gradient-Based-Explanations-ICCV25/)  
 **Area**: Other  
-**Keywords**: Explainability, Gradient-Based Explanations, Spectral Analysis, Faithfulness-Complexity Trade-off, ReLU Networks
+**Keywords**: Explainability, Gradient-Based Explanations, Spectral Analysis, Faithfulness-Complexity Trade-off, ReLU Networks  
+**Web**: [https://en.papernotes.org/ICCV2025/others/on_the_complexity-faithfulness_trade-off_of_gradient-based_explanations/](https://en.papernotes.org/ICCV2025/others/on_the_complexity-faithfulness_trade-off_of_gradient-based_explanations/)  
 
 ## TL;DR
 

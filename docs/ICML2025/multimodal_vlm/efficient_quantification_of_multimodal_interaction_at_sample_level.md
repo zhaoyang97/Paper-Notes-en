@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2d97a34df903119d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/multimodal_vlm/efficient_quantification_of_multimodal_interaction_at_sample_level/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/multimodal_vlm/efficient_quantification_of_multimodal_interaction_at_sample_level/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Quantification of Multimodal Interaction at Sample Level
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.17248](https://arxiv.org/abs/2506.17248)  
 **Code**: [GeWu-Lab/LSMI_Estimator](https://github.com/GeWu-Lab/LSMI_Estimator)  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal interaction quantification, Partial Information Decomposition, Sample-wise estimation, Redundancy/Uniqueness/Synergy, Entropy estimation
+**Keywords**: Multimodal interaction quantification, Partial Information Decomposition, Sample-wise estimation, Redundancy/Uniqueness/Synergy, Entropy estimation  
+**Web**: [https://en.papernotes.org/ICML2025/multimodal_vlm/efficient_quantification_of_multimodal_interaction_at_sample_level/](https://en.papernotes.org/ICML2025/multimodal_vlm/efficient_quantification_of_multimodal_interaction_at_sample_level/)  
 
 ## TL;DR
 

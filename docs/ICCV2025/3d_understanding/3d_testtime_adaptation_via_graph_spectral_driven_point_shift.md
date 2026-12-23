@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3af5bd6c92f7f464
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_understanding/3d_testtime_adaptation_via_graph_spectral_driven_point_shift/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_understanding/3d_testtime_adaptation_via_graph_spectral_driven_point_shift/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3D Test-time Adaptation via Graph Spectral Driven Point Shift
 
 **Conference**: ICCV 2025
@@ -22,7 +25,8 @@ content_hash: 3af5bd6c92f7f464
 **Code**: Unavailable (not provided in the paper)  
 **Area**: 3D Representation & Scene Understanding  
 **Keywords**: Test-time adaptation, graph spectral analysis, point cloud classification, graph Fourier transform, feature map guided self-training
-**Authors**: Xin Wei, Qin Yang, Yijie Fang, Mingrui Zhu, Nannan Wang (Xidian University)
+**Authors**: Xin Wei, Qin Yang, Yijie Fang, Mingrui Zhu, Nannan Wang (Xidian University)  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_understanding/3d_testtime_adaptation_via_graph_spectral_driven_point_shift/](https://en.papernotes.org/ICCV2025/3d_understanding/3d_testtime_adaptation_via_graph_spectral_driven_point_shift/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4b85635dd1fa098f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/convergence_of_two-timescale_markovian_stochastic_approximations_with_applicatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/convergence_of_two-timescale_markovian_stochastic_approximations_with_applicatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Convergence of Two-Timescale Markovian Stochastic Approximations with Applications in Reinforcement Learning
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.31172](https://arxiv.org/abs/2605.31172)  
 **Code**: None  
 **Area**: Reinforcement Learning  
-**Keywords**: Two-timescale, Stochastic Approximation, ODE method, Markovian noise, TDC
+**Keywords**: Two-timescale, Stochastic Approximation, ODE method, Markovian noise, TDC  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/convergence_of_two-timescale_markovian_stochastic_approximations_with_applicatio/](https://en.papernotes.org/ICML2026/reinforcement_learning/convergence_of_two-timescale_markovian_stochastic_approximations_with_applicatio/)  
 
 ## TL;DR
 This paper establishes the stability and almost sure (a.s.) convergence of general two-timescale stochastic approximation (SA) under Markovian noise without relying on any projection operators. Consequently, it provides the first a.s. convergence result for the TDC($\lambda$) algorithm under off-policy linear function approximation.

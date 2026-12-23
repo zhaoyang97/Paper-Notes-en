@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0777723c26f1fb19
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/clip-gs_unifying_vision-language_representation_with_3d_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/clip-gs_unifying_vision-language_representation_with_3d_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # CLIP-GS: Unifying Vision-Language Representation with 3D Gaussian Splatting
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.19142](https://arxiv.org/abs/2412.19142)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: 3D Gaussian Splatting, multimodal representation learning, CLIP, contrastive learning, zero-shot classification
+**Keywords**: 3D Gaussian Splatting, multimodal representation learning, CLIP, contrastive learning, zero-shot classification  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/clip-gs_unifying_vision-language_representation_with_3d_gaussian_splatting/](https://en.papernotes.org/ICCV2025/multimodal_vlm/clip-gs_unifying_vision-language_representation_with_3d_gaussian_splatting/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 812ab2f968da0497
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/reinforcement_learning/learning_to_generate_structured_output_with_schema_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/reinforcement_learning/learning_to_generate_structured_output_with_schema_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Generate Structured Output with Schema Reinforcement Learning
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.18878](https://arxiv.org/abs/2502.18878)  
 **Code**: [https://github.com/thunlp/SchemaReinforcementLearning](https://github.com/thunlp/SchemaReinforcementLearning)  
 **Area**: Reinforcement Learning  
-**Keywords**: structured generation, JSON schema, reinforcement-learning, LLM, benchmark
+**Keywords**: structured generation, JSON schema, reinforcement-learning, LLM, benchmark  
+**Web**: [https://en.papernotes.org/ACL2025/reinforcement_learning/learning_to_generate_structured_output_with_schema_reinforcement_learning/](https://en.papernotes.org/ACL2025/reinforcement_learning/learning_to_generate_structured_output_with_schema_reinforcement_learning/)  
 
 ## TL;DR
 

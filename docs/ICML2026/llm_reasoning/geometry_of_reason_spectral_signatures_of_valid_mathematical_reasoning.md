@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 70e5ea591a2ae22f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/geometry_of_reason_spectral_signatures_of_valid_mathematical_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/geometry_of_reason_spectral_signatures_of_valid_mathematical_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Geometry of Reason: Spectral Signatures of Valid Mathematical Reasoning
 
 **Conference**: ICML2026  
 **arXiv**: [2601.00791](https://arxiv.org/abs/2601.00791)  
 **Code**: https://github.com/vcnoel/geometry-of-reason  
 **Area**: LLM Reasoning / Mechanistic Interpretability  
-**Keywords**: Spectral Graph Theory, Attention Graphs, Reasoning Verification, Training-free Probes, Induction Heads
+**Keywords**: Spectral Graph Theory, Attention Graphs, Reasoning Verification, Training-free Probes, Induction Heads  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/geometry_of_reason_spectral_signatures_of_valid_mathematical_reasoning/](https://en.papernotes.org/ICML2026/llm_reasoning/geometry_of_reason_spectral_signatures_of_valid_mathematical_reasoning/)  
 
 ## TL;DR
 The authors treat each Transformer attention matrix as a token-weighted graph and extract four parameter-free spectral diagnostics: Fiedler value, HFER, spectral entropy, and smoothness. They discover that "valid mathematical reasoning" leaves measurable fingerprints on the attention spectrum (Cohen’s $d$ up to 3.30), allowing the model to distinguish between true reasoning and pattern matching with 85–96% accuracy **without any training**.

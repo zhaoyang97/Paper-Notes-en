@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 310a41053bd59dc5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/viral_visual_sim-to-real_at_scale_for_humanoid_loco-manipulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/viral_visual_sim-to-real_at_scale_for_humanoid_loco-manipulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # VIRAL: Visual Sim-to-Real at Scale for Humanoid Loco-Manipulation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/He_VIRAL_Visual_Sim-to-Real_at_Scale_for_Humanoid_Loco-Manipulation_CVPR_2026_paper.html)  
 **Code**: [viral-humanoid.github.io](https://viral-humanoid.github.io) (project page, open-source code not specified)  
 **Area**: Robotics / Embodied AI  
-**Keywords**: Humanoid Robot, Sim-to-Real, Visuomotor Loco-Manipulation, Teacher-Student Distillation, Domain Randomization
+**Keywords**: Humanoid Robot, Sim-to-Real, Visuomotor Loco-Manipulation, Teacher-Student Distillation, Domain Randomization  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/viral_visual_sim-to-real_at_scale_for_humanoid_loco-manipulation/](https://en.papernotes.org/CVPR2026/robotics/viral_visual_sim-to-real_at_scale_for_humanoid_loco-manipulation/)  
 
 ## TL;DR
 VIRAL trains visual policies for humanoid "loco-manipulation" entirely in simulation. Through "privileged teacher $\rightarrow$ RGB student" distillation, large-scale visual domain randomization, and real-to-sim alignment, it deploys RGB-only policies zero-shot onto the Unitree G1. The robot can continuously walk, grasp, and place objects between two tables for 54 consecutive cycles, achieving performance close to expert teleoperation.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: abd59bba7794655b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/infigui-g1_advancing_gui_grounding_with_adaptive_exploration_policy_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/infigui-g1_advancing_gui_grounding_with_adaptive_exploration_policy_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # InfiGUI-G1: Advancing GUI Grounding with Adaptive Exploration Policy Optimization
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2508.05731](https://arxiv.org/abs/2508.05731)  
 **Code**: [github.com/InfiXAI/InfiGUI-G1](https://github.com/InfiXAI/InfiGUI-G1)  
 **Area**: Reinforcement Learning
-**Keywords**: GUI Grounding, Multimodal Large Language Models, Adaptive Exploration, Policy Optimization, Multi-Answer Generation
+**Keywords**: GUI Grounding, Multimodal Large Language Models, Adaptive Exploration, Policy Optimization, Multi-Answer Generation  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/infigui-g1_advancing_gui_grounding_with_adaptive_exploration_policy_optimization/](https://en.papernotes.org/AAAI2026/reinforcement_learning/infigui-g1_advancing_gui_grounding_with_adaptive_exploration_policy_optimization/)  
 
 ## TL;DR
 

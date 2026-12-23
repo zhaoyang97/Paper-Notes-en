@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2cab80a209c74504
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/extending_fair_null-space_projections_for_continuous_attributes_to_kernel_method/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/extending_fair_null-space_projections_for_continuous_attributes_to_kernel_method/) for clean math rendering, diagrams, and cross-venue search.
+
 # Extending Fair Null-Space Projections for Continuous Attributes to Kernel Methods
 
 **Conference**: ICML 2026  
 **arXiv**: [2511.03304](https://arxiv.org/abs/2511.03304)  
 **Code**: https://github.com/Felix-St/FairKernelDecomposition (Available)  
 **Area**: Safety  
-**Keywords**: Continuous Fairness, Null-Space Projection, Kernel Methods, Empirical Feature Space, SVR
+**Keywords**: Continuous Fairness, Null-Space Projection, Kernel Methods, Empirical Feature Space, SVR  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/extending_fair_null-space_projections_for_continuous_attributes_to_kernel_method/](https://en.papernotes.org/ICML2026/llm_safety/extending_fair_null-space_projections_for_continuous_attributes_to_kernel_method/)  
 
 ## TL;DR
 This paper extends the "Iterative Null-Space Projection (INLP)" fairness method, originally designed for linear models, to kernel methods. By deriving a closed-form transformation $\mathbf{T}$ in the empirical feature space that acts directly on the kernel matrix $\mathbf{K}$, the transformed $\mathbf{K}_{(m)}$ remains a positive semi-definite (PSD) kernel while being stripped of predictive information regarding continuous protected attributes. This allows any kernel-based algorithm (KRR, SVR) to be converted into a "continuously fair" version with a single step, achieving competitive or superior fairness–accuracy Pareto fronts on Crimes, ACSIncome, and ACSTravelTime.

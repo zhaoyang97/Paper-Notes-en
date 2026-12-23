@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: f08de1222285078a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/a_unified_framework_for_motion_reasoning_and_generation_in_human_interaction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/a_unified_framework_for_motion_reasoning_and_generation_in_human_interaction/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Unified Framework for Motion Reasoning and Generation in Human Interaction
 
 **Conference**: ICCV 2025  
 **Code**: [https://molam-motion-language.github.io/](https://molam-motion-language.github.io/)  
 **Area**: Image Generation  
-**Keywords**: human interaction motion, motion-language model, multi-turn dialogue, instruction tuning, motion reasoning
+**Keywords**: human interaction motion, motion-language model, multi-turn dialogue, instruction tuning, motion reasoning  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/a_unified_framework_for_motion_reasoning_and_generation_in_human_interaction/](https://en.papernotes.org/ICCV2025/image_generation/a_unified_framework_for_motion_reasoning_and_generation_in_human_interaction/)  
 
 ## TL;DR
 

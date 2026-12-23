@@ -14,6 +14,10 @@ date: 2026-12-19
 content_hash: 818db97033456fb6
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_safety/differentially_private_synthetic_data_from_sliced_chebyshev_moments/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_safety/differentially_private_synthetic_data_from_sliced_chebyshev_moments/) for clean math rendering, diagrams, and cross-venue search.
+
 # Differentially Private Synthetic Data from Sliced Chebyshev Moments
 
 **Conference**: ICLR 2027  
@@ -21,7 +25,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=abP8U1HyAH](https://openreview.net/forum?id=abP8U1HyAH)  
 **Code**: [https://github.com/lurosenb/splice](https://github.com/lurosenb/splice)  
 **Area**: Safety  
-**Keywords**: Differential Privacy, Synthetic Data, Sliced Wasserstein Distance, Chebyshev Moment Matching, Tabular Data Generation
+**Keywords**: Differential Privacy, Synthetic Data, Sliced Wasserstein Distance, Chebyshev Moment Matching, Tabular Data Generation  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_safety/differentially_private_synthetic_data_from_sliced_chebyshev_moments/](https://en.papernotes.org/ICLR2027/llm_safety/differentially_private_synthetic_data_from_sliced_chebyshev_moments/)  
 
 ## TL;DR
 This paper introduces SPLICE, a differentially private synthetic data algorithm that releases noisy sliced Chebyshev polynomial moments along polynomially many random directions and fits a mixture of categorical-Gaussian product distributions, achieving a dimension-independent $\tilde{O}(1/\sqrt{n\epsilon})$ sliced Wasserstein-1 error bound while outperforming marginal-based baselines on both distributional fidelity and downstream utility across 209 TALENT tabular datasets.

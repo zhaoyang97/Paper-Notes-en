@@ -14,12 +14,16 @@ date: 2026-10-31
 content_hash: 2613aa58c8e8bb36
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/model_compression/numuon_nuclear_norm_constrained_muon_for_compressible_llm_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/model_compression/numuon_nuclear_norm_constrained_muon_for_compressible_llm_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # NuMuon: Nuclear-Norm-Constrained Muon for Compressible LLM Training
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2603.03597](https://arxiv.org/abs/2603.03597)  
 **Area**: Model Compression  
 **Keywords**: LLM Optimizer, Model Compression, Low-Rank Approximation, Nuclear-Norm Constraint, Spectral Orthogonalization  
+**Web**: [https://en.papernotes.org/NeurIPS2026/model_compression/numuon_nuclear_norm_constrained_muon_for_compressible_llm_training/](https://en.papernotes.org/NeurIPS2026/model_compression/numuon_nuclear_norm_constrained_muon_for_compressible_llm_training/)  
 
 ## TL;DR
 Addressing the severe performance degradation of Muon-trained models under aggressive post-training compression, this work introduces NuMuon—an optimizer that augments Muon's spectral-norm LMO with a nuclear-norm constraint, yielding a closed-form top-$k$ singular update that retains pretraining convergence while improving post-compression quality by up to 55.8%.

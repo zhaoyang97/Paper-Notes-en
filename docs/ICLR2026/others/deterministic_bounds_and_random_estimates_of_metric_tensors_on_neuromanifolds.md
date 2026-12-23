@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: c2f25e16eb5de8a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/deterministic_bounds_and_random_estimates_of_metric_tensors_on_neuromanifolds/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/deterministic_bounds_and_random_estimates_of_metric_tensors_on_neuromanifolds/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deterministic Bounds and Random Estimates of Metric Tensors on Neuromanifolds
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.13614](https://arxiv.org/abs/2505.13614)  
 **Code**: None  
 **Area**: Information Geometry / Deep Learning Theory  
-**Keywords**: Fisher Information Matrix, Neuromanifold, Hutchinson estimator, Metric tensor, Spectral analysis
+**Keywords**: Fisher Information Matrix, Neuromanifold, Hutchinson estimator, Metric tensor, Spectral analysis  
+**Web**: [https://en.papernotes.org/ICLR2026/others/deterministic_bounds_and_random_estimates_of_metric_tensors_on_neuromanifolds/](https://en.papernotes.org/ICLR2026/others/deterministic_bounds_and_random_estimates_of_metric_tensors_on_neuromanifolds/)  
 
 ## TL;DR
 This paper analyzes the spectral properties of the Fisher Information Matrix (FIM) in the kernel space of low-dimensional probability distributions to establish deterministic upper and lower bounds for the metric tensor on the parameter space (neuromanifold). Based on the Hutchinson trace estimator, it introduces a family of unbiased stochastic estimators with bounded variance that require only a single backpropagation for efficient computation.

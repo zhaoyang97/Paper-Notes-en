@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c9f80eb077d52b76
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/online_reasoning_video_segmentation_with_just-in-time_digital_twins/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/online_reasoning_video_segmentation_with_just-in-time_digital_twins/) for clean math rendering, diagrams, and cross-venue search.
+
 # Online Reasoning Video Segmentation with Just-in-Time Digital Twins
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.21056](https://arxiv.org/abs/2503.21056)  
 **Code**: None  
 **Area**: Video Segmentation / Reasoning Segmentation
-**Keywords**: Reasoning Segmentation, Digital Twin, Video Understanding, Multi-Agent Framework, Online Processing
+**Keywords**: Reasoning Segmentation, Digital Twin, Video Understanding, Multi-Agent Framework, Online Processing  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/online_reasoning_video_segmentation_with_just-in-time_digital_twins/](https://en.papernotes.org/ICCV2025/segmentation/online_reasoning_video_segmentation_with_just-in-time_digital_twins/)  
 
 ## TL;DR
 

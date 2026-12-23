@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c2da1da1edb6e4a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/terraseg_self-supervised_ground_segmentation_for_any_lidar/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/terraseg_self-supervised_ground_segmentation_for_any_lidar/) for clean math rendering, diagrams, and cross-venue search.
+
 # TerraSeg: Self-Supervised Ground Segmentation for Any LiDAR
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.27344](https://arxiv.org/abs/2603.27344)  
 **Code**: Available (Apache 2.0)  
 **Area**: Autonomous Driving / 3D Point Cloud Segmentation  
-**Keywords**: Ground segmentation, self-supervised learning, cross-sensor generalization, LiDAR perception, pseudo-label
+**Keywords**: Ground segmentation, self-supervised learning, cross-sensor generalization, LiDAR perception, pseudo-label  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/terraseg_self-supervised_ground_segmentation_for_any_lidar/](https://en.papernotes.org/CVPR2026/autonomous_driving/terraseg_self-supervised_ground_segmentation_for_any_lidar/)  
 
 ## TL;DR
 

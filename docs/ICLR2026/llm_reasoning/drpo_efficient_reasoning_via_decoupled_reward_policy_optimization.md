@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 70b50be31f33a56a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/drpo_efficient_reasoning_via_decoupled_reward_policy_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/drpo_efficient_reasoning_via_decoupled_reward_policy_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # DRPO: Efficient Reasoning via Decoupled Reward Policy Optimization
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.04474](https://arxiv.org/abs/2510.04474)  
 **Code**: [https://github.com/Optimization-AI/DRPO](https://github.com/Optimization-AI/DRPO)  
 **Area**: LLM Reasoning  
-**Keywords**: efficient reasoning, overthinking, GRPO, length penalty, reinforcement-learning
+**Keywords**: efficient reasoning, overthinking, GRPO, length penalty, reinforcement-learning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/drpo_efficient_reasoning_via_decoupled_reward_policy_optimization/](https://en.papernotes.org/ICLR2026/llm_reasoning/drpo_efficient_reasoning_via_decoupled_reward_policy_optimization/)  
 
 ## TL;DR
 The study diagnoses a fundamental flaw in GRPO when integrated with length penalties—correct but lengthy responses may obtain negative advantage values and thus be erroneously penalized. DRPO is proposed to decouple reward signals for positive and negative samples, ensuring that length penalties are normalized only within the group of correct responses. On a 1.5B model, DRPO achieves a 77% reduction in length with only 1.1% performance loss (compared to a 68% reduction and 4.3% loss for the baseline).

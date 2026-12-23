@@ -14,6 +14,9 @@ content_hash: cb788806314c6053
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_agent/agentbaton_efficient_model_collaboration_in_agentic_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_agent/agentbaton_efficient_model_collaboration_in_agentic_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # AgentBaton: Efficient Model Collaboration in Agentic Tasks
 
 **Conference**: ICLR 2027  
@@ -21,6 +24,7 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=ka5dWKsjwi](https://openreview.net/forum?id=ka5dWKsjwi)  
 **Area**: LLM Agent  
 **Keywords**: Model Collaboration, Agent Handoff, Cost-Efficient Inference, Online Detector, Pareto Frontier  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_agent/agentbaton_efficient_model_collaboration_in_agentic_tasks/](https://en.papernotes.org/ICLR2027/llm_agent/agentbaton_efficient_model_collaboration_in_agentic_tasks/)  
 
 ## TL;DR
 This paper systematically studies handoff direction and context transfer for one-time model collaboration in long-horizon agentic tasks, and introduces AgentBaton, a lightweight 2B online detector for capable-to-efficient handoffs that reduces API costs by 65.9% on average across 11 model pairs on DeepSWE v1.1 and Terminal-Bench 2.1 while largely preserving accuracy or improving it by up to 8.8 percentage points.

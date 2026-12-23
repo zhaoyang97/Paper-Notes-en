@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 967a1958032e8e1a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/object_detection/when_every_millisecond_counts_real-time_anomaly_detection_via_the_multimodal_asy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/object_detection/when_every_millisecond_counts_real-time_anomaly_detection_via_the_multimodal_asy/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Every Millisecond Counts: Real-Time Anomaly Detection via the Multimodal Asynchronous Hybrid Network
 
 **Conference**: ICML 2025 Spotlight  
 **arXiv**: [2506.17457](https://arxiv.org/abs/2506.17457)  
 **Code**: [Yes](https://github.com/PKU-XD/EventAD)  
 **Area**: Autonomous Driving  
-**Keywords**: Real-Time Anomaly Detection, Event Camera, Multimodal Fusion, Asynchronous Graph Neural Network, Autonomous Driving Safety
+**Keywords**: Real-Time Anomaly Detection, Event Camera, Multimodal Fusion, Asynchronous Graph Neural Network, Autonomous Driving Safety  
+**Web**: [https://en.papernotes.org/ICML2025/object_detection/when_every_millisecond_counts_real-time_anomaly_detection_via_the_multimodal_asy/](https://en.papernotes.org/ICML2025/object_detection/when_every_millisecond_counts_real-time_anomaly_detection_via_the_multimodal_asy/)  
 
 ## TL;DR
 

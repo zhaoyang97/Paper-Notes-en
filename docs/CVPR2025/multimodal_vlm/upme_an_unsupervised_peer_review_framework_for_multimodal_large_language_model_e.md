@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b078f869f33caefd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/upme_an_unsupervised_peer_review_framework_for_multimodal_large_language_model_e/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/upme_an_unsupervised_peer_review_framework_for_multimodal_large_language_model_e/) for clean math rendering, diagrams, and cross-venue search.
+
 # UPME: An Unsupervised Peer Review Framework for Multimodal Large Language Model Evaluation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.14941](https://arxiv.org/abs/2503.14941)  
 **Code**: Unreleased  
 **Area**: Multimodal VLM  
-**Keywords**: MLLM Evaluation, Unsupervised Evaluation, Peer Review, Vision-Language Scoring, Dynamic Weight Optimization
+**Keywords**: MLLM Evaluation, Unsupervised Evaluation, Peer Review, Vision-Language Scoring, Dynamic Weight Optimization  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/upme_an_unsupervised_peer_review_framework_for_multimodal_large_language_model_e/](https://en.papernotes.org/CVPR2025/multimodal_vlm/upme_an_unsupervised_peer_review_framework_for_multimodal_large_language_model_e/)  
 
 ## TL;DR
 This paper proposes the UPME framework, which enables multiple MLLMs to generate questions and review each other using only image data through an **unsupervised peer review mechanism**, a **vision-language scoring system**, and **dynamic weight optimization**. It achieves a Pearson correlation of 0.944 with human evaluation on MMStar, effectively mitigating the reliance of MLLM evaluation on human annotations and addressing review bias.

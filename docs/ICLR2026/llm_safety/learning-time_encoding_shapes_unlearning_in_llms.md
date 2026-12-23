@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 23af23a152dc76f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/learning-time_encoding_shapes_unlearning_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/learning-time_encoding_shapes_unlearning_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning-Time Encoding Shapes Unlearning in LLMs
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 23af23a152dc76f0
 **Code**: TBD  
 **Area**: LLM Security / Knowledge Unlearning  
 **Keywords**: LLM Unlearning, Knowledge Encoding, Paraphrase Augmentation, Textual Entanglement, Privacy Compliance  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/learning-time_encoding_shapes_unlearning_in_llms/](https://en.papernotes.org/ICLR2026/llm_safety/learning-time_encoding_shapes_unlearning_in_llms/)  
 
 ## TL;DR
 This paper systematically reveals an overlooked factor—how knowledge is **encoded via text during the training phase** (e.g., via a single text vs. multiple paraphrases, or whether it is entangled with other facts in the same paragraph)—fundamentally determines whether that knowledge can be effectively unlearned later. Based on this, it proposes two practical strategies, "paraphrasing" and "separating," to enhance unlearning efficiency.

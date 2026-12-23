@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fcd64a78ea177ec9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/glove2hand_synthesizing_natural_hand-object_interaction_from_multi-modal_sensing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/glove2hand_synthesizing_natural_hand-object_interaction_from_multi-modal_sensing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Glove2Hand: Synthesizing Natural Hand-Object Interaction from Multi-Modal Sensing Gloves
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.20850](https://arxiv.org/abs/2603.20850)  
 **Code**: [https://mlzxy.github.io/glove2hand](https://mlzxy.github.io/glove2hand)  
 **Area**: Human Understanding  
-**Keywords**: Hand-Object Interaction, Sensing Gloves, Video Translation, 3D Gaussian Hand Model, Diffusion Models
+**Keywords**: Hand-Object Interaction, Sensing Gloves, Video Translation, 3D Gaussian Hand Model, Diffusion Models  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/glove2hand_synthesizing_natural_hand-object_interaction_from_multi-modal_sensing/](https://en.papernotes.org/CVPR2026/human_understanding/glove2hand_synthesizing_natural_hand-object_interaction_from_multi-modal_sensing/)  
 
 ## TL;DR
 The Glove2Hand framework translates egocentric videos of users wearing sensing gloves into realistic bare-hand videos while preserving tactile and IMU signals. By constructing HandSense, the first multi-modal hand-object interaction dataset, it significantly improves downstream performance for bare-hand contact estimation and occluded hand tracking.

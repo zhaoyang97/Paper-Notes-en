@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5df8aa95f3be32f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/adapting_in-context_generation_for_enhanced_composed_image_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/adapting_in-context_generation_for_enhanced_composed_image_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adapting In-context Generation for Enhanced Composed Image Retrieval
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Adapting_In-context_Generation_for_Enhanced_Composed_Image_Retrieval_CVPR_2026_paper.html)  
 **Code**: https://github.com/JThuge/DAIG  
 **Area**: Multimodal VLM / Image-Text Retrieval  
-**Keywords**: Composed Image Retrieval, Few-shot, T2I Fine-tuning, Synthetic Triplets, Domain Adaptation
+**Keywords**: Composed Image Retrieval, Few-shot, T2I Fine-tuning, Synthetic Triplets, Domain Adaptation  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/adapting_in-context_generation_for_enhanced_composed_image_retrieval/](https://en.papernotes.org/CVPR2026/multimodal_vlm/adapting_in-context_generation_for_enhanced_composed_image_retrieval/)  
 
 ## TL;DR
 This paper proposes DAIG: using 32 target domain samples to perform in-context fine-tuning (CIR-LoRA) on a pre-trained T2I model (Flux). This allows the model to synthesize "unbiased, domain-aligned" Composed Image Retrieval (CIR) triplets in batches. A two-stage training framework (feature-perturbed pre-training DRSP + angular margin fine-tuning FRA) is then used to feed these synthetic data into any off-the-shelf CIR model, achieving significant performance gains on CIRR/FashionIQ in a plug-and-play manner with zero additional inference cost.

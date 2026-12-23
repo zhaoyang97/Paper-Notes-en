@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 68648a48dee1057f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_pretraining/mr_plip_multi_resolution_pathology/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_pretraining/mr_plip_multi_resolution_pathology/) for clean math rendering, diagrams, and cross-venue search.
+
 # MR-PLIP: Multi-Resolution Pathology-Language Pre-training Model with Text-Guided Visual Representation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.18856](https://arxiv.org/abs/2504.18856)  
 **Code**: [https://github.com/BasitAlawode/MR-PLIP](https://github.com/BasitAlawode/MR-PLIP)  
 **Area**: Medical Image / Pathology  
-**Keywords**: Multi-resolution pathology, Vision-Language Models, Cross-resolution alignment, Histopathology, Whole Slide Image
+**Keywords**: Multi-resolution pathology, Vision-Language Models, Cross-resolution alignment, Histopathology, Whole Slide Image  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_pretraining/mr_plip_multi_resolution_pathology/](https://en.papernotes.org/CVPR2025/llm_pretraining/mr_plip_multi_resolution_pathology/)  
 
 ## TL;DR
 

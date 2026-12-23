@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 172b8f0dfbe2cb7d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/spa_achieving_consensus_in_llm_alignment_via_self-priority_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/spa_achieving_consensus_in_llm_alignment_via_self-priority_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPA: Achieving Consensus in LLM Alignment via Self-Priority Optimization
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.06222](https://arxiv.org/abs/2511.06222)  
 **Code**: None  
 **Area**: Medical Imaging
-**Keywords**: LLM alignment, priority alignment, lexicographic optimization, unsupervised, preference learning, safety
+**Keywords**: LLM alignment, priority alignment, lexicographic optimization, unsupervised, preference learning, safety  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/spa_achieving_consensus_in_llm_alignment_via_self-priority_optimization/](https://en.papernotes.org/AAAI2026/medical_imaging/spa_achieving_consensus_in_llm_alignment_via_self-priority_optimization/)  
 
 ## TL;DR
 

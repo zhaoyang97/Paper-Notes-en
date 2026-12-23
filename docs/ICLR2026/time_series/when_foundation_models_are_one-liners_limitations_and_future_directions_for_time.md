@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: f799c195e2c4c012
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/when_foundation_models_are_one-liners_limitations_and_future_directions_for_time/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/when_foundation_models_are_one-liners_limitations_and_future_directions_for_time/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Foundation Models Are One-Liners: Limitations and Future Directions for Time Series Anomaly Detection
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=H27kvyG4qf](https://openreview.net/forum?id=H27kvyG4qf)  
 **Area**: Time Series Anomaly Detection  
-**Keywords**: Time Series Foundation Models, Anomaly Detection, Reconstruction Error, Prediction Error, Baseline Diagnosis
+**Keywords**: Time Series Foundation Models, Anomaly Detection, Reconstruction Error, Prediction Error, Baseline Diagnosis  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/when_foundation_models_are_one-liners_limitations_and_future_directions_for_time/](https://en.papernotes.org/ICLR2026/time_series/when_foundation_models_are_one-liners_limitations_and_future_directions_for_time/)  
 
 ## TL;DR
 This paper systematically verifies the actual performance of five Time Series Foundation Models (TSFMs)—MOMENT, Chronos, TimesFM, Time-MoE, and TSPulse—on Time Series Anomaly Detection (TSAD). It finds that their zero-shot performance does not significantly differ from simple "one-liner" baselines written in a single line of code, such as "moving window variance" or "squared difference." The root cause is that the core assumption—"anomalies are harder to reconstruct/predict"—does not hold. Based on this, the paper proposes three remedial directions to make TSFMs truly effective.

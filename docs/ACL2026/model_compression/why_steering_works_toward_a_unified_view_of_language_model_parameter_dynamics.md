@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 692b1aa87111094a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/why_steering_works_toward_a_unified_view_of_language_model_parameter_dynamics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/why_steering_works_toward_a_unified_view_of_language_model_parameter_dynamics/) for clean math rendering, diagrams, and cross-venue search.
+
 # Why Steering Works: Toward a Unified View of Language Model Parameter Dynamics
 
 **Conference**: ACL2026  
 **arXiv**: [2602.02343](https://arxiv.org/abs/2602.02343)  
 **Code**: https://github.com/zjunlp/EasyEdit/blob/main/examples/SPLIT.md  
 **Area**: Model Control / Parameter-Efficient Adaptation  
-**Keywords**: Activation Steering, LoRA, Dynamic Weights, Preference-Utility Trade-off, SPLIT
+**Keywords**: Activation Steering, LoRA, Dynamic Weights, Preference-Utility Trade-off, SPLIT  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/why_steering_works_toward_a_unified_view_of_language_model_parameter_dynamics/](https://en.papernotes.org/ACL2026/model_compression/why_steering_works_toward_a_unified_view_of_language_model_parameter_dynamics/)  
 
 ## TL;DR
 This paper unifies local weight fine-tuning, LoRA, and activation steering into "control signal-induced dynamic weight updates." Using preference-utility log-odds and activation manifolds, it explains how strong control enhances target preference at the expense of generation utility. Based on this, the SPLIT training objective is proposed to better balance preference and utility across three types of interventions.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 951ccdd4741add1c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/ggball_graph_generative_model_on_poincaré_ball/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/ggball_graph_generative_model_on_poincaré_ball/) for clean math rendering, diagrams, and cross-venue search.
+
 # GGBall: Graph Generative Model on Poincaré Ball
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.07198](https://arxiv.org/abs/2506.07198)  
 **Code**: [GitHub](https://github.com/AI4Science-WestlakeU/GGBall)  
 **Area**: Graph Generation / Hyperbolic Geometry  
-**Keywords**: Hyperbolic space, graph generation, Poincaré ball model, vector quantization, Flow Matching
+**Keywords**: Hyperbolic space, graph generation, Poincaré ball model, vector quantization, Flow Matching  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/ggball_graph_generative_model_on_poincaré_ball/](https://en.papernotes.org/ICLR2026/image_generation/ggball_graph_generative_model_on_poincaré_ball/)  
 
 ## TL;DR
 The authors propose GGBall, the first graph generative framework entirely based on the Poincaré ball model. By utilizing a Hyperbolic Vector Quantized Autoencoder (HVQVAE) and a Riemannian Flow Matching prior, it achieves SOTA performance in hierarchical and molecular graph generation, reducing the average generation error on hierarchical datasets by 18%.

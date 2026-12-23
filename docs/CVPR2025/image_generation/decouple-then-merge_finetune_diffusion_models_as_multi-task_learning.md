@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6d09d2d30b11b9fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/decouple-then-merge_finetune_diffusion_models_as_multi-task_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/decouple-then-merge_finetune_diffusion_models_as_multi-task_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decouple-Then-Merge: Finetune Diffusion Models as Multi-Task Learning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2410.06664](https://arxiv.org/abs/2410.06664)  
 **Code**: [GitHub](https://github.com/qianli-ma/deme)  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Diffusion model finetuning, multi-task learning, model merging, gradient conflict, timestep decoupling
+**Keywords**: Diffusion model finetuning, multi-task learning, model merging, gradient conflict, timestep decoupling  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/decouple-then-merge_finetune_diffusion_models_as_multi-task_learning/](https://en.papernotes.org/CVPR2025/image_generation/decouple-then-merge_finetune_diffusion_models_as_multi-task_learning/)  
 
 ## TL;DR
 This paper views diffusion model training as a multi-task learning problem and proposes the Decouple-then-Merge (DeMe) framework. By first group-finetuning multiple specialized models across different timesteps to eliminate gradient conflicts, and then merging them back into a single model in the parameter space, DeMe significantly improves generation quality without introducing extra inference overhead.

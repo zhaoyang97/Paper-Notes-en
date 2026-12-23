@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 9276e489eff3cade
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/optimizing_data_augmentation_through_bayesian_model_selection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/optimizing_data_augmentation_through_bayesian_model_selection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optimizing Data Augmentation through Bayesian Model Selection
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ofYuPZ0sK0](https://openreview.net/forum?id=ofYuPZ0sK0)  
 **Code**: To be confirmed  
 **Area**: Learning Theory / Bayesian Methods / Variational Inference  
-**Keywords**: Data Augmentation, Bayesian Model Selection, Variational Inference, ELBO, PAC-Bayes, Calibration
+**Keywords**: Data Augmentation, Bayesian Model Selection, Variational Inference, ELBO, PAC-Bayes, Calibration  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/optimizing_data_augmentation_through_bayesian_model_selection/](https://en.papernotes.org/ICLR2026/learning_theory/optimizing_data_augmentation_through_bayesian_model_selection/)  
 
 ## TL;DR
 This paper proposes OPTIMA, which treats data augmentation (DA) parameters as model hyperparameters and reformulates the "augmentation strategy selection" as a Bayesian model selection problem. By utilizing a tractable augmented ELBO, it jointly optimizes augmentation parameters and model parameters within a single training loop, eliminating the expensive cost of repeated training required by grid search or Bayesian optimization while simultaneously improving generalization, calibration, and OOD robustness across vision and NLP tasks.

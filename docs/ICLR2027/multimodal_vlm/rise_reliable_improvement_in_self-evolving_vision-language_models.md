@@ -14,13 +14,17 @@ content_hash: 901964c6fadb2da5
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/multimodal_vlm/rise_reliable_improvement_in_self-evolving_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/multimodal_vlm/rise_reliable_improvement_in_self-evolving_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # RISE: Reliable Improvement in Self-Evolving Vision-Language Models
 
 **Conference**: ICLR 2027  
 **arXiv**: [2605.20914](https://arxiv.org/abs/2605.20914)  
 **Code**: [https://github.com/AMAP-ML/RISE](https://github.com/AMAP-ML/RISE)  
 **Area**: Multimodal VLM  
-**Keywords**: Self-Evolving VLM, Multimodal Reasoning, Reinforcement Learning, GRPO, Unlabeled Images
+**Keywords**: Self-Evolving VLM, Multimodal Reasoning, Reinforcement Learning, GRPO, Unlabeled Images  
+**Web**: [https://en.papernotes.org/ICLR2027/multimodal_vlm/rise_reliable_improvement_in_self-evolving_vision-language_models/](https://en.papernotes.org/ICLR2027/multimodal_vlm/rise_reliable_improvement_in_self-evolving_vision-language_models/)  
 
 ## TL;DR
 RISE is a reliable self-evolving framework for vision-language models (VLMs) that combines fine-grained role alternation, a shared-parameter quality supervisor, and skill-aware dynamic balancing to achieve sustained gains from unlabeled images alone (+4.09 AVG on Qwen2.5-VL-7B and +3.99 AVG on Qwen3-VL-8B across seven benchmarks).

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9582ba98e2f767e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/dnf-sr_dual-input_and_negative-aware_feature_fine-tuning_for_real-world_image_su/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/dnf-sr_dual-input_and_negative-aware_feature_fine-tuning_for_real-world_image_su/) for clean math rendering, diagrams, and cross-venue search.
+
 # DNF-SR: Dual-Input and Negative-Aware Feature Fine-Tuning for Real-World Image Super-Resolution
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 9582ba98e2f767e2
 **Code**: https://github.com/SHH-Han/DNF-SR  
 **Area**: Image Restoration / Real-World Image Super-Resolution / Diffusion Models  
 **Keywords**: One-step Diffusion SR, Dual-input, Image Editing Model, Preference Alignment, Negative-aware Fine-tuning  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/dnf-sr_dual-input_and_negative-aware_feature_fine-tuning_for_real-world_image_su/](https://en.papernotes.org/CVPR2026/image_restoration/dnf-sr_dual-input_and_negative-aware_feature_fine-tuning_for_real-world_image_su/)  
 
 ## TL;DR
 DNF-SR feeds "noisy LR + original LR" dual-paths into an image editing diffusion model (Flux-Kontext) for one-step super-resolution at an intermediate timestep. It further employs Negative-aware Feature Fine-Tuning (NF²T), which moves preference optimization from the latent space to the image/feature space, achieving state-of-the-art results in no-reference metrics across four real-world SR benchmarks.

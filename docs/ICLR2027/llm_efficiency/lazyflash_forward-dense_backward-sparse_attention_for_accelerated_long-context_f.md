@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: e4d207b2cff5ec38
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_efficiency/lazyflash_forward-dense_backward-sparse_attention_for_accelerated_long-context_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_efficiency/lazyflash_forward-dense_backward-sparse_attention_for_accelerated_long-context_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # LazyFlash: Forward-Dense, Backward-Sparse Attention for Accelerated Long-Context Fine-Tuning
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.31911](https://arxiv.org/abs/2610.31911)  
 **OpenReview**: [https://openreview.net/forum?id=ZITt6ZPPu0](https://openreview.net/forum?id=ZITt6ZPPu0)  
 **Area**: LLM Efficiency  
-**Keywords**: Sparse Attention, Long-Context Fine-Tuning, FlashAttention, Backward Acceleration, Importance Sampling
+**Keywords**: Sparse Attention, Long-Context Fine-Tuning, FlashAttention, Backward Acceleration, Importance Sampling  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_efficiency/lazyflash_forward-dense_backward-sparse_attention_for_accelerated_long-context_f/](https://en.papernotes.org/ICLR2027/llm_efficiency/lazyflash_forward-dense_backward-sparse_attention_for_accelerated_long-context_f/)  
 
 ## TL;DR
 LazyFlash accelerates long-context LLM fine-tuning by keeping the forward attention pass bit-exact dense while sparsifying only the tiled FlashAttention backward pass through gradient-norm block budgets and unbiased importance sampling, matching or surpassing dense training quality with up to 5.72× attention-backward and 1.66× end-to-end training speedups.

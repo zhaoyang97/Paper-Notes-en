@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 862e68b36cb02227
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/training-free_online_video_step_grounding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/training-free_online_video_step_grounding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Training-free Online Video Step Grounding
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.16989](https://arxiv.org/abs/2510.16989)  
 **Code**: [GitHub](https://lucazanella.github.io/baglm/)  
 **Area**: Multimodal VLM
-**Keywords**: Video step grounding, Bayesian filtering, LMM zero-shot, online inference, training-free
+**Keywords**: Video step grounding, Bayesian filtering, LMM zero-shot, online inference, training-free  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/training-free_online_video_step_grounding/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/training-free_online_video_step_grounding/)  
 
 ## TL;DR
 

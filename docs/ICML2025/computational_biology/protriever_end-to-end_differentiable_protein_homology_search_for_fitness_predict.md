@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 083096834bd7755d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/computational_biology/protriever_end-to-end_differentiable_protein_homology_search_for_fitness_predict/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/computational_biology/protriever_end-to-end_differentiable_protein_homology_search_for_fitness_predict/) for clean math rendering, diagrams, and cross-venue search.
+
 # Protriever: End-to-End Differentiable Protein Homology Search for Fitness Prediction
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.08954](https://arxiv.org/abs/2506.08954)  
 **Area**: Protein Modeling / Computational Biology  
-**Keywords**: Protein Homology Search, End-to-End Differentiable Retrieval, Protein Fitness Prediction, Vector Retrieval, Protein Language Models
+**Keywords**: Protein Homology Search, End-to-End Differentiable Retrieval, Protein Fitness Prediction, Vector Retrieval, Protein Language Models  
+**Web**: [https://en.papernotes.org/ICML2025/computational_biology/protriever_end-to-end_differentiable_protein_homology_search_for_fitness_predict/](https://en.papernotes.org/ICML2025/computational_biology/protriever_end-to-end_differentiable_protein_homology_search_for_fitness_predict/)  
 
 ## TL;DR
 

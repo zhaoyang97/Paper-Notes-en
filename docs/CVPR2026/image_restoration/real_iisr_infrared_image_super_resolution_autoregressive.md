@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a8866000101b0af9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/real_iisr_infrared_image_super_resolution_autoregressive/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/real_iisr_infrared_image_super_resolution_autoregressive/) for clean math rendering, diagrams, and cross-venue search.
+
 # Toward Real-world Infrared Image Super-Resolution: A Unified Autoregressive Framework and Benchmark Dataset
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.04745](https://arxiv.org/abs/2603.04745)  
 **Code**: [https://github.com/JZD151/Real-IISR](https://github.com/JZD151/Real-IISR)  
 **Area**: Image Restoration / Infrared Image Super-Resolution  
-**Keywords**: Infrared Image Super-Resolution, Visual Autoregression, Thermal-Structural Guidance, Conditional Adaptive Codebook, Thermal Ordering Consistency
+**Keywords**: Infrared Image Super-Resolution, Visual Autoregression, Thermal-Structural Guidance, Conditional Adaptive Codebook, Thermal Ordering Consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/real_iisr_infrared_image_super_resolution_autoregressive/](https://en.papernotes.org/CVPR2026/image_restoration/real_iisr_infrared_image_super_resolution_autoregressive/)  
 
 ## TL;DR
 

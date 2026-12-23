@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5eddc774a8446a6c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/code_intelligence/gift_gibbs_fine_tuning_code_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/code_intelligence/gift_gibbs_fine_tuning_code_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # GiFT: Gibbs Fine-Tuning for Code Generation
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 5eddc774a8446a6c
 **Code**: [https://github.com/Alex-HaochenLi/GiFT](https://github.com/Alex-HaochenLi/GiFT)  
 **Area**: Code Intelligence  
 **Keywords**: Code Generation, Self-Training, Gibbs Sampling, Synthetic Data, Marginal Distribution  
+**Web**: [https://en.papernotes.org/ACL2025/code_intelligence/gift_gibbs_fine_tuning_code_gen/](https://en.papernotes.org/ACL2025/code_intelligence/gift_gibbs_fine_tuning_code_gen/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bb47817cf5162cfd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/aigc_detection/jutters/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/aigc_detection/jutters/) for clean math rendering, diagrams, and cross-venue search.
+
 # "Jutters"
 
 **Conference**: NeurIPS 2025 (Creative AI Track)
 **arXiv**: [2601.11532](https://arxiv.org/abs/2601.11532)  
 **Code**: None (art installation project)  
 **Area**: AIGC Detection
-**Keywords**: AI-generated content, art installation, human-AI interaction, digital curation, AI imagery
+**Keywords**: AI-generated content, art installation, human-AI interaction, digital curation, AI imagery  
+**Web**: [https://en.papernotes.org/NeurIPS2025/aigc_detection/jutters/](https://en.papernotes.org/NeurIPS2025/aigc_detection/jutters/)  
 
 ## TL;DR
 Through the metaphor of the Dutch tradition of *jutters* (beachcombers), this work constructs an immersive installation art piece that integrates real beach debris with AI-generated images and videos, guiding visitors to adopt a beachcomber's mindset in reflecting on how to engage with AI-generated content.

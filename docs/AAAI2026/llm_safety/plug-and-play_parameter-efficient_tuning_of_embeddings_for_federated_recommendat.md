@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8e8aa97b97e5cd24
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/plug-and-play_parameter-efficient_tuning_of_embeddings_for_federated_recommendat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/plug-and-play_parameter-efficient_tuning_of_embeddings_for_federated_recommendat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Plug-and-Play Parameter-Efficient Tuning of Embeddings for Federated Recommendation
 
 **Conference**: AAAI 2026  
 **arXiv**: [2512.13734](https://arxiv.org/abs/2512.13734)  
 **Code**: [https://github.com/young1010/FedPEFT](https://github.com/young1010/FedPEFT)  
 **Area**: Safety  
-**Keywords**: Federated Recommendation, Parameter-Efficient Fine-Tuning, Embedding Compression, Communication Efficiency, Privacy Protection
+**Keywords**: Federated Recommendation, Parameter-Efficient Fine-Tuning, Embedding Compression, Communication Efficiency, Privacy Protection  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/plug-and-play_parameter-efficient_tuning_of_embeddings_for_federated_recommendat/](https://en.papernotes.org/AAAI2026/llm_safety/plug-and-play_parameter-efficient_tuning_of_embeddings_for_federated_recommendat/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4c32fdedb9e0ef61
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/out-of-distribution_detection_methods_answer_the_wrong_questions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/out-of-distribution_detection_methods_answer_the_wrong_questions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Out-of-Distribution Detection Methods Answer the Wrong Questions
 
 **Conference**: ICML2025  
 **arXiv**: [2507.01831](https://arxiv.org/abs/2507.01831)  
 **Code**: None (analysis/position paper)  
 **Area**: Medical Images  
-**Keywords**: OOD detection, distribution shift, feature space, uncertainty, model misspecification
+**Keywords**: OOD detection, distribution shift, feature space, uncertainty, model misspecification  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/out-of-distribution_detection_methods_answer_the_wrong_questions/](https://en.papernotes.org/ICML2025/image_generation/out-of-distribution_detection_methods_answer_the_wrong_questions/)  
 
 ## TL;DR
 

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 94e1eac27a81c442
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/deradiff_denoising_time_realignment_of_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/deradiff_denoising_time_realignment_of_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeRaDiff: Denoising Time Realignment of Diffusion Models
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 94e1eac27a81c442
 **Code**: [github.com/itsShahain/DeRaDiff](https://github.com/itsShahain/DeRaDiff)  
 **Area**: Image Generation / Diffusion Model Alignment  
 **Keywords**: Diffusion Models, RLHF, KL Regularization, Inference-time Alignment, decoding-time realignment, Reward Hacking  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/deradiff_denoising_time_realignment_of_diffusion_models/](https://en.papernotes.org/ICLR2026/image_generation/deradiff_denoising_time_realignment_of_diffusion_models/)  
 
 ## TL;DR
 DeRaDiff transfers "decoding-time realignment" from language models to diffusion models: by aligning for only a single run, the model can simulate an aligned version trained with any KL regularization strength online using a scalar $\lambda$ during sampling, thereby eliminating expensive hyperparameter sweeps for regularization strength.

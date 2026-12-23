@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2d8c4a55bdd69030
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/from_spatial_to_actions_grounding_vision-language-action_model_in_spatial_founda/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/from_spatial_to_actions_grounding_vision-language-action_model_in_spatial_founda/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Spatial to Actions: Grounding Vision-Language-Action Model in Spatial Foundation Priors
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 2d8c4a55bdd69030
 **Code**: [Yes](https://falcon-vla.github.io/)  
 **Area**: Robotics  
 **Keywords**: VLA models, 3D spatial understanding, spatial foundation models, modality transferability, robotic manipulation  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/from_spatial_to_actions_grounding_vision-language-action_model_in_spatial_founda/](https://en.papernotes.org/ICLR2026/robotics/from_spatial_to_actions_grounding_vision-language-action_model_in_spatial_founda/)  
 
 ## TL;DR
 

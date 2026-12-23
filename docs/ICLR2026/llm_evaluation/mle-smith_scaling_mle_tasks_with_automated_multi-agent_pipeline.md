@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7445ce4b7b69ed85
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/mle-smith_scaling_mle_tasks_with_automated_multi-agent_pipeline/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/mle-smith_scaling_mle_tasks_with_automated_multi-agent_pipeline/) for clean math rendering, diagrams, and cross-venue search.
+
 # MLE-Smith: Scaling MLE Tasks with Automated Multi-agent Pipeline
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 7445ce4b7b69ed85
 **Code**: To be confirmed  
 **Area**: LLM Evaluation / Agent Benchmark  
 **Keywords**: MLE Agent, Automated Task Generation, Multi-agent Pipeline, Benchmark Construction, Verification Mechanism  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/mle-smith_scaling_mle_tasks_with_automated_multi-agent_pipeline/](https://en.papernotes.org/ICLR2026/llm_evaluation/mle-smith_scaling_mle_tasks_with_automated_multi-agent_pipeline/)  
 
 ## TL;DR
 MLE-Smith utilizes a three-stage "generation–verification–execution" multi-agent pipeline to automatically transform raw datasets into competition-style Machine Learning Engineering (MLE) tasks. It produces 606 high-quality, executable, and discriminative benchmark tasks without human intervention.

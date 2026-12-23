@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8db72a9216fb50a3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/enhancing_factuality_through_consensus_and_consistency_in_summarization_using_mi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/enhancing_factuality_through_consensus_and_consistency_in_summarization_using_mi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Factuality through Consensus and Consistency in Summarization Using Minimum Bayes Risk Decoding
 
 **Conference**: ACL2026 Findings  
 **arXiv**: [2605.29336](https://arxiv.org/abs/2605.29336)  
 **Code**: https://github.com/naist-nlp/ConSUM  
 **Area**: Summarization / Factual Consistency / Reranking  
-**Keywords**: Summary Factuality, MBR decoding, Pseudo-references, reference-free metric, reranking
+**Keywords**: Summary Factuality, MBR decoding, Pseudo-references, reference-free metric, reranking  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/enhancing_factuality_through_consensus_and_consistency_in_summarization_using_mi/](https://en.papernotes.org/ACL2026/information_retrieval/enhancing_factuality_through_consensus_and_consistency_in_summarization_using_mi/)  
 
 ## TL;DR
 This paper proposes ConSUM, which evaluates both the factual consistency of summary candidates with the source document and the consensus among candidates. By combining MBR decoding with factuality metrics such as FENICE/FIZZ for reranking, it enhances the factual reliability of summaries on CNN/DailyMail, XSum, and in human evaluations.

@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: 52a1b9c8d3e4f5a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/prpo_perception-reinforced_policy_optimization_via_token-level_dynamic_advantage/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/prpo_perception-reinforced_policy_optimization_via_token-level_dynamic_advantage/) for clean math rendering, diagrams, and cross-venue search.
+
 # PRPO: Perception-Reinforced Policy Optimization via Token-Level Dynamic Advantage Reshaping
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2606.08708](https://arxiv.org/abs/2606.08708)  
 **OpenReview**: [https://openreview.net/forum?id=EBgHiMRxW5](https://openreview.net/forum?id=EBgHiMRxW5)  
 **Area**: Others  
-**Keywords**: Multimodal Reinforcement Learning, Vision-Language Models, Credit Assignment, Visual Dependency, Policy Optimization
+**Keywords**: Multimodal Reinforcement Learning, Vision-Language Models, Credit Assignment, Visual Dependency, Policy Optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2026/multimodal_vlm/prpo_perception-reinforced_policy_optimization_via_token-level_dynamic_advantage/](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/prpo_perception-reinforced_policy_optimization_via_token-level_dynamic_advantage/)  
 
 ## TL;DR
 To tackle the coarse-grained credit assignment bottleneck where sparse visual tokens are overwhelmed by language priors in multimodal reasoning, PRPO introduces Robust Visual Dependency (RVD) via dual-perturbation probing and Perceptual Advantage Reshaping (PAR) via an S-shaped synaptic gating curve, delivering significant gains across seven benchmarks.

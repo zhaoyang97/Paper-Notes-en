@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: abe3178009a22a06
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/the_image_as_its_own_reward_reinforcement_learning_with_adversarial_reward_for_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/the_image_as_its_own_reward_reinforcement_learning_with_adversarial_reward_for_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Image as Its Own Reward: Reinforcement Learning with Adversarial Reward for Image Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mao_The_Image_as_Its_Own_Reward_Reinforcement_Learning_with_Adversarial_CVPR_2026_paper.html)  
 **Code**: https://github.com/showlab/Adv-GRPO  
 **Area**: Image Generation / Diffusion Models / Reinforcement Learning Alignment  
-**Keywords**: Text-to-Image, GRPO, Adversarial Reward, Reward Hacking, Vision Foundation Models
+**Keywords**: Text-to-Image, GRPO, Adversarial Reward, Reward Hacking, Vision Foundation Models  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/the_image_as_its_own_reward_reinforcement_learning_with_adversarial_reward_for_i/](https://en.papernotes.org/CVPR2026/image_generation/the_image_as_its_own_reward_reinforcement_learning_with_adversarial_reward_for_i/)  
 
 ## TL;DR
 To address the issue of reward hacking in scalar preference rewards for text-to-image reinforcement learning, this paper proposes Adv-GRPO. The framework treats the reward model as a discriminator and co-trains it adversarially with generated images, utilizing high-quality reference images as positive samples. Furthermore, it incorporates a frozen vision foundation model (DINO) as a dense reward. This significantly improves visual quality, aesthetics, and text-image alignment without sacrificing benchmark scores, achieving a human evaluation win rate of up to 85%+.

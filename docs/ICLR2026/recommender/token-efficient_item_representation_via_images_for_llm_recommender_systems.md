@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c015f935631eec0e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/recommender/token-efficient_item_representation_via_images_for_llm_recommender_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/recommender/token-efficient_item_representation_via_images_for_llm_recommender_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Token-Efficient Item Representation via Images for LLM Recommender Systems
 
 **Conference**: ICLR 2026  
 **arXiv**: [2503.06238](https://arxiv.org/abs/2503.06238)  
 **Code**: [https://github.com/rlqja1107/torch-I-LLMRec](https://github.com/rlqja1107/torch-I-LLMRec)  
 **Area**: LLM NLP / Recommender Systems  
-**Keywords**: LLM Recommender Systems, Image Representation, Token Efficiency, Multimodal Alignment, Retrieval-based Recommendation
+**Keywords**: LLM Recommender Systems, Image Representation, Token Efficiency, Multimodal Alignment, Retrieval-based Recommendation  
+**Web**: [https://en.papernotes.org/ICLR2026/recommender/token-efficient_item_representation_via_images_for_llm_recommender_systems/](https://en.papernotes.org/ICLR2026/recommender/token-efficient_item_representation_via_images_for_llm_recommender_systems/)  
 
 ## TL;DR
 The authors propose I-LLMRec, which utilizes item images instead of lengthy text descriptions to represent item semantics in recommendation systems. Through the RISA alignment module and RERI retrieval module, the framework represents an item with only a single token while preserving rich semantics. It achieves an approximate 2.93x inference speedup and outperforms text-description-based methods in recommendation performance.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 455e1a45c942206b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/flowsymm_physicsaware_symmetrypreserving_graph_attention_for_network_flow_comple/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/flowsymm_physicsaware_symmetrypreserving_graph_attention_for_network_flow_comple/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlowSymm: Physics–Aware, Symmetry–Preserving Graph Attention for Network Flow Completion
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 455e1a45c942206b
 **Code**: To be confirmed  
 **Area**: Graph Learning / Physics-Informed Machine Learning  
 **Keywords**: Network flow completion, conservation constraints, group action, graph attention (GATv2), implicit bi-level optimization, Tikhonov regularization  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/flowsymm_physicsaware_symmetrypreserving_graph_attention_for_network_flow_comple/](https://en.papernotes.org/ICLR2026/graph_learning/flowsymm_physicsaware_symmetrypreserving_graph_attention_for_network_flow_comple/)  
 
 ## TL;DR
 This work decomposes the "missing flow completion" inverse problem into two phases: first, spanning a feasible solution subspace using a set of algebraic group actions that **preserve node conservation and freeze observed edges**; second, using graph attention to select correction directions within this physically valid basis. Finally, a differentiable Tikhonov convex solver is employed to absorb noise, thereby strictly maintaining physical conservation laws while completing missing flows.

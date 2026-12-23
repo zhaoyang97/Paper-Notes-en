@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2f51c39ca8e9a629
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/webscale-rl_automated_data_pipeline_for_scaling_rl_data_to_pretraining_levels/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/webscale-rl_automated_data_pipeline_for_scaling_rl_data_to_pretraining_levels/) for clean math rendering, diagrams, and cross-venue search.
+
 # Webscale-RL: Automated Data Pipeline for Scaling RL Data to Pretraining Levels
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 2f51c39ca8e9a629
 **Code**: https://github.com/SalesforceAIResearch/PretrainRL-pipeline  
 **Dataset**: https://huggingface.co/datasets/Salesforce/Webscale-RL  
 **Area**: Reinforcement Learning / RL Data Synthesis / LLM Training  
-**Keywords**: RL Data Scaling, Verifiable QA, Pretraining Corpus Transformation, Data Diversity, GRPO
+**Keywords**: RL Data Scaling, Verifiable QA, Pretraining Corpus Transformation, Data Diversity, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/webscale-rl_automated_data_pipeline_for_scaling_rl_data_to_pretraining_levels/](https://en.papernotes.org/ICLR2026/reinforcement_learning/webscale-rl_automated_data_pipeline_for_scaling_rl_data_to_pretraining_levels/)  
 
 ## TL;DR
 This paper proposes the Webscale-RL automated data pipeline, which systematically converts trillion-token pretraining corpora into millions of "verifiable QA pairs" for RL training. By constructing a 1.2-million-sample RL dataset covering 9+ domains, GRPO training significantly outperforms continued pretraining and various data refinement baselines across multiple benchmarks, achieving comparable effects to continued pretraining with up to 100× fewer tokens.

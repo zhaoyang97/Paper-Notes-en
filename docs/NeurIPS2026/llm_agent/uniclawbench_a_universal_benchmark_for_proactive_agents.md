@@ -15,13 +15,17 @@ description: '[NeurIPS 2026][LLM Agent][Agent Evaluation] Addressing the limitat
   checkpoints.'
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/uniclawbench_a_universal_benchmark_for_proactive_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/uniclawbench_a_universal_benchmark_for_proactive_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniClawBench: A Universal Benchmark for Proactive Agents on Real-World Tasks
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2607.08768](https://arxiv.org/abs/2607.08768)  
 **Code**: [https://github.com/HKU-MMLab/UniClawBench](https://github.com/HKU-MMLab/UniClawBench)  
 **Area**: Others  
-**Keywords**: Agent Evaluation, Proactive Agent, Closed-Loop Evaluation, Real-World Benchmark, Multi-Turn Interaction
+**Keywords**: Agent Evaluation, Proactive Agent, Closed-Loop Evaluation, Real-World Benchmark, Multi-Turn Interaction  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/uniclawbench_a_universal_benchmark_for_proactive_agents/](https://en.papernotes.org/NeurIPS2026/llm_agent/uniclawbench_a_universal_benchmark_for_proactive_agents/)  
 
 ## TL;DR
 Addressing the limitations of existing agent benchmarks that rely on static sandbox environments, lack multi-turn closed-loop interaction, and obscure failure causes behind application scenarios, UniClawBench introduces the first dynamic real-world benchmark across five foundational capabilities, leveraging a three-role information firewall and step-by-step completion checkpoints.

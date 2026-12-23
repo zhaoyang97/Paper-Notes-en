@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 9a2b5e3f71c48201
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_reasoning/reasoning_with_sampling_cutting_at_decision_points/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_reasoning/reasoning_with_sampling_cutting_at_decision_points/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reasoning with Sampling: Cutting at Decision Points
 
 **Conference**: NeurIPS 2026  
@@ -20,6 +23,7 @@ content_hash: 9a2b5e3f71c48201
 **OpenReview**: [https://openreview.net/forum?id=Mp3rA04Yjp](https://openreview.net/forum?id=Mp3rA04Yjp)  
 **Area**: Others  
 **Keywords**: Power Distribution Sampling, Metropolis-Hastings, Entropy Jumps, Decision Points, Reasoning Mixing Time  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_reasoning/reasoning_with_sampling_cutting_at_decision_points/](https://en.papernotes.org/NeurIPS2026/llm_reasoning/reasoning_with_sampling_cutting_at_decision_points/)  
 
 ## TL;DR
 Addressing the challenge that base language models can elicit reasoning via power distribution sampling without training but suffer from sluggish MCMC mixing, this paper introduces Entropy-Cut Metropolis–Hastings (Entropy-Cut MH) to guide proposal cuts using positive next-token entropy jumps, provably cutting mixing time from sequence length $\mathcal{O}(T)$ to decision depth $\mathcal{O}(k)$ and outperforming existing samplers and compute-matched Best-of-N.

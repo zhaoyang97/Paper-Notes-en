@@ -13,6 +13,9 @@ date: 2026-10-27
 content_hash: 9a84bf89374b0752
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/code_intelligence/tact_mitigating_overthinking_and_overacting_in_coding_agents_via_activation_stee/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/code_intelligence/tact_mitigating_overthinking_and_overacting_in_coding_agents_via_activation_stee/) for clean math rendering, diagrams, and cross-venue search.
+
 # TACT: Mitigating Overthinking and Overacting in Coding Agents via Activation Steering
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 9a84bf89374b0752
 **OpenReview**: [https://openreview.net/forum?id=hjaYclWRk0](https://openreview.net/forum?id=hjaYclWRk0)  
 **Code**: To be released  
 **Area**: Code Intelligence  
-**Keywords**: coding agents, activation steering, agent drift, representation engineering, software engineering
+**Keywords**: coding agents, activation steering, agent drift, representation engineering, software engineering  
+**Web**: [https://en.papernotes.org/NeurIPS2026/code_intelligence/tact_mitigating_overthinking_and_overacting_in_coding_agents_via_activation_stee/](https://en.papernotes.org/NeurIPS2026/code_intelligence/tact_mitigating_overthinking_and_overacting_in_coding_agents_via_activation_stee/)  
 
 ## TL;DR
 Addressing agent drift in long-horizon coding tasks where agents repeatedly re-derive known facts (overthinking) or fire redundant tool calls (overacting), TACT projects residual stream activations at the reasoning-action boundary onto orthogonalized contrastive drift axes and adaptively pulls them back into the calibrated region at test time, boosting resolve rate by up to +5.8 pp on SWE-bench Verified while reducing execution steps by up to 26%.

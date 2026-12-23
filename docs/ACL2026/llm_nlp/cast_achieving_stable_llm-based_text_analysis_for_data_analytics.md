@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 956bd49b6a3155a8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/cast_achieving_stable_llm-based_text_analysis_for_data_analytics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/cast_achieving_stable_llm-based_text_analysis_for_data_analytics/) for clean math rendering, diagrams, and cross-venue search.
+
 # CAST: Achieving Stable LLM-based Text Analysis for Data Analytics
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2602.15861](https://arxiv.org/abs/2602.15861)  
 **Code**: [https://github.com/jxtse/CAST-text-analysis](https://github.com/jxtse/CAST-text-analysis)  
 **Area**: LLM Evaluation  
-**Keywords**: Output Stability, Text Analysis, Tabular Data, Algorithmic Prompting, Intermediate State Commitment
+**Keywords**: Output Stability, Text Analysis, Tabular Data, Algorithmic Prompting, Intermediate State Commitment  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/cast_achieving_stable_llm-based_text_analysis_for_data_analytics/](https://en.papernotes.org/ACL2026/llm_nlp/cast_achieving_stable_llm-based_text_analysis_for_data_analytics/)  
 
 ## TL;DR
 

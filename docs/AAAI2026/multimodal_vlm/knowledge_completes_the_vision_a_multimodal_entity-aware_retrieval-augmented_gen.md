@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b610c6ee4282d50d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/knowledge_completes_the_vision_a_multimodal_entity-aware_retrieval-augmented_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/knowledge_completes_the_vision_a_multimodal_entity-aware_retrieval-augmented_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Knowledge Completes the Vision: A Multimodal Entity-aware Retrieval-Augmented Generation Framework for News Image Captioning
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.21002](https://arxiv.org/abs/2511.21002)  
 **Code**: [https://github.com/youxiaoxing/MERGE](https://github.com/youxiaoxing/MERGE)  
 **Area**: Information Retrieval
-**Keywords**: News Image Captioning, RAG, Entity Knowledge Base, Cross-modal Alignment, Multimodal Large Language Model
+**Keywords**: News Image Captioning, RAG, Entity Knowledge Base, Cross-modal Alignment, Multimodal Large Language Model  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/knowledge_completes_the_vision_a_multimodal_entity-aware_retrieval-augmented_gen/](https://en.papernotes.org/AAAI2026/multimodal_vlm/knowledge_completes_the_vision_a_multimodal_entity-aware_retrieval-augmented_gen/)  
 
 ## TL;DR
 

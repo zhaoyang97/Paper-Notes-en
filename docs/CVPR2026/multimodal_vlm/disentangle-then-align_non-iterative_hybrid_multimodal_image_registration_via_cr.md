@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7ab26ee3b4004e59
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/disentangle-then-align_non-iterative_hybrid_multimodal_image_registration_via_cr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/disentangle-then-align_non-iterative_hybrid_multimodal_image_registration_via_cr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Disentangle-then-Align: Non-Iterative Hybrid Multimodal Image Registration via Cross-Scale Feature Disentanglement
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.19623](https://arxiv.org/abs/2603.19623)  
 **Code**: [GitHub](https://github.com/Chunlei0913/HRNet)  
 **Area**: Multimodal VLM / Multimodal Image Registration  
-**Keywords**: Multimodal registration, hybrid transformation, feature disentanglement, cross-scale consistency, Mamba
+**Keywords**: Multimodal registration, hybrid transformation, feature disentanglement, cross-scale consistency, Mamba  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/disentangle-then-align_non-iterative_hybrid_multimodal_image_registration_via_cr/](https://en.papernotes.org/CVPR2026/multimodal_vlm/disentangle-then-align_non-iterative_hybrid_multimodal_image_registration_via_cr/)  
 
 ## TL;DR
 The authors propose HRNet, which learns clean shared representations through Cross-scale Feature Disentanglement and Adaptive Projection (CDAP) and non-iteratively predicts joint rigid and non-rigid transformations in a unified coarse-to-fine pipeline, achieving SOTA performance on four multimodal datasets.

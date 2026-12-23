@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1f754690dd3b15e1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/autonomous_driving/semantic_glitch_agency_and_artistry_in_an_autonomous_pixel_cloud/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/autonomous_driving/semantic_glitch_agency_and_artistry_in_an_autonomous_pixel_cloud/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semantic Glitch: Agency and Artistry in an Autonomous Pixel Cloud
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.16048](https://arxiv.org/abs/2511.16048)  
 **Code**: None  
 **Area**: Autonomous Systems / Robotic Art / Human-Robot Interaction
-**Keywords**: Weak robot, MLLM navigation, speculative design, pixel cloud, emergent behavior
+**Keywords**: Weak robot, MLLM navigation, speculative design, pixel cloud, emergent behavior  
+**Web**: [https://en.papernotes.org/NeurIPS2025/autonomous_driving/semantic_glitch_agency_and_artistry_in_an_autonomous_pixel_cloud/](https://en.papernotes.org/NeurIPS2025/autonomous_driving/semantic_glitch_agency_and_artistry_in_an_autonomous_pixel_cloud/)  
 
 ## TL;DR
 

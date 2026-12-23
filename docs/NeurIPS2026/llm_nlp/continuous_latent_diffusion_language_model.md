@@ -14,6 +14,9 @@ tags:
   - "Non-Autoregressive Generation"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_nlp/continuous_latent_diffusion_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_nlp/continuous_latent_diffusion_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Continuous Latent Diffusion Language Model
 
 **Conference**: NeurIPS 2026  
@@ -21,7 +24,8 @@ tags:
 **Paper**: [https://arxiv.org/abs/2605.06548](https://arxiv.org/abs/2605.06548)  
 **Code**: [https://hongcanguo.github.io/Cola-DLM/](https://hongcanguo.github.io/Cola-DLM/)  
 **Area**: LLM (Other)  
-**Keywords**: Continuous Latent Diffusion Language Model, Hierarchical Information Decomposition, Block-Causal DiT, Flow Matching Prior, Non-Autoregressive Generation
+**Keywords**: Continuous Latent Diffusion Language Model, Hierarchical Information Decomposition, Block-Causal DiT, Flow Matching Prior, Non-Autoregressive Generation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_nlp/continuous_latent_diffusion_language_model/](https://en.papernotes.org/NeurIPS2026/llm_nlp/continuous_latent_diffusion_language_model/)  
 
 ## TL;DR
 Cola DLM uses a block-causal DiT to generate continuous latents and a causal Text VAE decoder to turn them into text, achieving the highest final eight-task average in the roughly 2B-parameter training-compute comparison.

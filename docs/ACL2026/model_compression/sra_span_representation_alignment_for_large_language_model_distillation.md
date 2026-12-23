@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 032deb400f7ac445
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/sra_span_representation_alignment_for_large_language_model_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/sra_span_representation_alignment_for_large_language_model_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SRA: Span Representation Alignment for Large Language Model Distillation
 
 **Conference**: ACL 2026  
 **arXiv**: [2605.01205](https://arxiv.org/abs/2605.01205)  
 **Code**: No public repository provided in the paper  
 **Area**: Model Compression / Knowledge Distillation / Cross-Tokenizer Distillation  
-**Keywords**: Cross-tokenizer distillation, span alignment, center of mass, geometric regularization, LLM compression
+**Keywords**: Cross-tokenizer distillation, span alignment, center of mass, geometric regularization, LLM compression  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/sra_span_representation_alignment_for_large_language_model_distillation/](https://en.papernotes.org/ACL2026/model_compression/sra_span_representation_alignment_for_large_language_model_distillation/)  
 
 ## TL;DR
 SRA replaces the fragile token-level alignment unit in cross-tokenizer LLM distillation with tokenizer-agnostic text spans. By utilizing LCS character offset matching, attention-weighted center-of-mass representations, geometric structure regularization, and shared vocabulary span logit distillation, it consistently outperforms ULD, MinED, DSKD, and MultiLevelOT across multiple teacher-student compression experiments.

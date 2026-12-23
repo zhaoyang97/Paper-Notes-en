@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2cf66b166925253e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/tavatar_topology-aware_gaussian_attribute_derivation_for_animatable_human_avatar/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/tavatar_topology-aware_gaussian_attribute_derivation_for_animatable_human_avatar/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tavatar: Topology-Aware Gaussian Attribute Derivation for Animatable Human Avatars
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 2cf66b166925253e
 **Code**: None (Project page only: https://hailin545.github.io/tavatar/)  
 **Area**: Human Understanding  
 **Keywords**: Gaussian Splatting, Animatable Digital Humans, Topological Consistency, Mesh Binding, OOD Pose Generalization  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/tavatar_topology-aware_gaussian_attribute_derivation_for_animatable_human_avatar/](https://en.papernotes.org/CVPR2026/human_understanding/tavatar_topology-aware_gaussian_attribute_derivation_for_animatable_human_avatar/)  
 
 ## TL;DR
 Tavatar no longer treats the rotation and scale of each 3D Gaussian as freely optimized parameters. Instead, it **analytically derives** them from the triangular geometry of the underlying deformable mesh. This anchors Gaussians naturally to the mesh topology, preventing them from detaching or creating holes under unseen complex poses (OOD). Normal error is reduced by 13.8% on X-Avatar and 17.9% on PeopleSnapshot compared to the best baseline, while maintaining competitive rendering quality.

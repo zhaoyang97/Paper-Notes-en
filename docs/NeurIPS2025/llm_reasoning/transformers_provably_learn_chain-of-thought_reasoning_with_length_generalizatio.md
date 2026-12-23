@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 23aacb83dcefe0ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/transformers_provably_learn_chain-of-thought_reasoning_with_length_generalizatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/transformers_provably_learn_chain-of-thought_reasoning_with_length_generalizatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Transformers Provably Learn Chain-of-Thought Reasoning with Length Generalization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.07378](https://arxiv.org/abs/2511.07378)  
 **Code**: None  
 **Area**: LLM Reasoning
-**Keywords**: CoT Theory, Length Generalization, Attention Concentration, State Tracking, Complexity Classes
+**Keywords**: CoT Theory, Length Generalization, Attention Concentration, State Tracking, Complexity Classes  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/transformers_provably_learn_chain-of-thought_reasoning_with_length_generalizatio/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/transformers_provably_learn_chain-of-thought_reasoning_with_length_generalizatio/)  
 
 ## TL;DR
 This paper provides the first optimization-theoretic proof that a one-layer Transformer trained via gradient descent can learn CoT reasoning on a synthetic state-tracking task and achieve length generalization. It is the first work to establish convergence guarantees for constant-depth Transformers learning $\mathsf{NC}^1$-complete problems, going beyond prior theory that was limited to $\mathsf{TC}^0$.

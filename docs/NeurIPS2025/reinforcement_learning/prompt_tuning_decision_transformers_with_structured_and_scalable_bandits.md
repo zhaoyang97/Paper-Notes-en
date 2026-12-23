@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3178be16544d4a45
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/prompt_tuning_decision_transformers_with_structured_and_scalable_bandits/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/prompt_tuning_decision_transformers_with_structured_and_scalable_bandits/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prompt Tuning Decision Transformers with Structured and Scalable Bandits
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.04979](https://arxiv.org/abs/2502.04979)  
 **Code**: Available (appendix materials)  
 **Area**: Reinforcement Learning
-**Keywords**: Decision Transformer, prompt tuning, Multi-Armed Bandit, offline multi-task RL, few-shot generalization
+**Keywords**: Decision Transformer, prompt tuning, Multi-Armed Bandit, offline multi-task RL, few-shot generalization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/prompt_tuning_decision_transformers_with_structured_and_scalable_bandits/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/prompt_tuning_decision_transformers_with_structured_and_scalable_bandits/)  
 
 ## TL;DR
 

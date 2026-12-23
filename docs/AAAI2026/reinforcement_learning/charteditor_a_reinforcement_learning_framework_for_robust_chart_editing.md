@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 562519a3de66cd43
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/charteditor_a_reinforcement_learning_framework_for_robust_chart_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/charteditor_a_reinforcement_learning_framework_for_robust_chart_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # ChartEditor: A Reinforcement Learning Framework for Robust Chart Editing
 
 **Conference**: AAAI2026
 **arXiv**: [2511.15266](https://arxiv.org/abs/2511.15266)  
 **Code**: To be confirmed  
 **Area**: Reinforcement Learning
-**Keywords**: chart editing, reinforcement-learning, GRPO, rendering reward, benchmark
+**Keywords**: chart editing, reinforcement-learning, GRPO, rendering reward, benchmark  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/charteditor_a_reinforcement_learning_framework_for_robust_chart_editing/](https://en.papernotes.org/AAAI2026/reinforcement_learning/charteditor_a_reinforcement_learning_framework_for_robust_chart_editing/)  
 
 ## TL;DR
 

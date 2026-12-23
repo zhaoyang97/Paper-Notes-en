@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d30df9ff3256649f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/trisim_tri-dimensional_similarity_modeling_with_extreme_value_theory_for_false-n/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/trisim_tri-dimensional_similarity_modeling_with_extreme_value_theory_for_false-n/) for clean math rendering, diagrams, and cross-venue search.
+
 # TriSim: Tri-Dimensional Similarity Modeling with Extreme Value Theory for False-Negative Mitigation in Remote Sensing Image-Text Retrieval
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zheng_TriSim_Tri-Dimensional_Similarity_Modeling_with_Extreme_Value_Theory_for_False-Negative_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Remote Sensing Image-Text Retrieval / Cross-Modal Retrieval  
-**Keywords**: Remote Sensing Image-Text Retrieval, False Negative Samples, Extreme Value Theory, Tri-Dimensional Similarity Space, Contrastive Learning
+**Keywords**: Remote Sensing Image-Text Retrieval, False Negative Samples, Extreme Value Theory, Tri-Dimensional Similarity Space, Contrastive Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/trisim_tri-dimensional_similarity_modeling_with_extreme_value_theory_for_false-n/](https://en.papernotes.org/CVPR2026/remote_sensing/trisim_tri-dimensional_similarity_modeling_with_extreme_value_theory_for_false-n/)  
 
 ## TL;DR
 To address the vulnerability of relying on a single cross-modal similarity threshold to identify false negatives in remote sensing image-text retrieval, TriSim maps each sample pair to a tri-dimensional similarity space of ⟨image-text, image-image, text-text⟩. It uses two complementary tail detection strategies—Mahalanobis distance and Extreme Value Theory (EVT)—to identify true false negatives. It then incorporates an intra-modal saliency-guided gain matrix to refine discriminative regions, outperforming the strongest baselines on RSICD and RSITMD by 1.51% and 2.25% in mR, respectively.

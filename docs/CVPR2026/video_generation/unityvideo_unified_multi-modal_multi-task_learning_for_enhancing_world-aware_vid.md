@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: b0adef71a1929282
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/unityvideo_unified_multi-modal_multi-task_learning_for_enhancing_world-aware_vid/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/unityvideo_unified_multi-modal_multi-task_learning_for_enhancing_world-aware_vid/) for clean math rendering, diagrams, and cross-venue search.
+
 # UnityVideo: Unified Multi-Modal Multi-Task Learning for Enhancing World-Aware Video Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_UnityVideo_Unified_Multi-Modal_Multi-Task_Learning_for_Enhancing_World-Aware_Video_Generation_CVPR_2026_paper.html)  
 **Code**: https://github.com/JIA-Lab-research/UnityVideo (Project Page https://jackailab.github.io/Projects/UnityVideo)  
 **Area**: Video Generation  
-**Keywords**: Unified Multi-Modal, Multi-Task Joint Training, Video Generation, World Awareness, Diffusion Transformer
+**Keywords**: Unified Multi-Modal, Multi-Task Joint Training, Video Generation, World Awareness, Diffusion Transformer  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/unityvideo_unified_multi-modal_multi-task_learning_for_enhancing_world-aware_vid/](https://en.papernotes.org/CVPR2026/video_generation/unityvideo_unified_multi-modal_multi-task_learning_for_enhancing_world-aware_vid/)  
 
 ## TL;DR
 UnityVideo integrates three types of tasks (text-to-video, controllable generation, modality estimation) and five auxiliary modalities (depth, optical flow, DensePose, skeleton, segmentation) into a single 10B Diffusion Transformer. By unifying tasks via dynamic noise scheduling and modalities via a Modality-Aware AdaLN table and In-Context Learner, the model achieves faster convergence and significant zero-shot generalization after joint training on 1.3M multi-modal samples, matching or surpassing specialized SOTA models across multiple tasks.

@@ -18,6 +18,9 @@ date: 2026-05-08
 content_hash: ffde888e3f85ad46
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/does_the_data_processing_inequality_reflect_practice_on_the_utility_of_low-level/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/does_the_data_processing_inequality_reflect_practice_on_the_utility_of_low-level/) for clean math rendering, diagrams, and cross-venue search.
+
 # Does the Data Processing Inequality Reflect Practice? On the Utility of Low-Level Tasks
 
 **Conference**: ICLR 2026  
@@ -25,6 +28,7 @@ content_hash: ffde888e3f85ad46
 **Code**: To be confirmed  
 **Area**: Learning Theory / Classification Theory  
 **Keywords**: Data Processing Inequality, Low-Level Processing, Bayesian Classifier, Gaussian Mixture Model, Dimensionality Reduction, Denoising, Self-Supervised Encoding  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/does_the_data_processing_inequality_reflect_practice_on_the_utility_of_low-level/](https://en.papernotes.org/ICLR2026/learning_theory/does_the_data_processing_inequality_reflect_practice_on_the_utility_of_low-level/)  
 
 ## TL;DR
 This paper employs an analytically tractable Gaussian Mixture Model (GMM) binary classification framework to prove that, despite the Data Processing Inequality (DPI) stating "preprocessing does not increase information," for practical classifiers with **finite training samples**, there exists a dimensionality reduction preprocessing that strictly reduces classification error rate. It further characterizes how SNR, sample size, and class imbalance influence this gain.

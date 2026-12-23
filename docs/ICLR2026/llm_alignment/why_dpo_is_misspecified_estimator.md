@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1be3f7153bc2e8be
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/why_dpo_is_misspecified_estimator/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/why_dpo_is_misspecified_estimator/) for clean math rendering, diagrams, and cross-venue search.
+
 # Why DPO is a Misspecified Estimator and How to Fix It
 
 **Conference**: ICLR 2026 Oral  
@@ -22,6 +25,7 @@ content_hash: 1be3f7153bc2e8be
 **Code**: Available (AuxDPOTrainer implementation based on TRL)  
 **Area**: LLM Alignment / Preference Optimization  
 **Keywords**: DPO, RLHF, misspecification, reward alignment, AuxDPO  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/why_dpo_is_misspecified_estimator/](https://en.papernotes.org/ICLR2026/llm_alignment/why_dpo_is_misspecified_estimator/)  
 
 ## TL;DR
 This paper proves from an information geometry perspective that DPO is essentially a misspecified statistical estimation problem under parameterized (non-tabular) policy classes. It demonstrates that DPO projects the true reward function onto an implicit reward manifold via KL divergence, which leads to preference reversal and reward degradation when the reward is unachievable. The authors propose AuxDPO to fix this issue by introducing auxiliary variables in the null space.

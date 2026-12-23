@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 27800a2eec147ef0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_nlp/cureagent_a_training-free_executor-analyst_framework_for_clinical_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_nlp/cureagent_a_training-free_executor-analyst_framework_for_clinical_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # CureAgent: A Training-Free Executor-Analyst Framework for Clinical Reasoning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.05576](https://arxiv.org/abs/2512.05576)  
 **Code**: [https://github.com/June01/CureAgent](https://github.com/June01/CureAgent)  
 **Area**: Clinical AI / Multi-Agent Systems
-**Keywords**: Clinical Reasoning, Multi-Agent, Executor-Analyst, Stratified Ensemble, Training-Free Architecture Engineering
+**Keywords**: Clinical Reasoning, Multi-Agent, Executor-Analyst, Stratified Ensemble, Training-Free Architecture Engineering  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_nlp/cureagent_a_training-free_executor-analyst_framework_for_clinical_reasoning/](https://en.papernotes.org/NeurIPS2025/medical_nlp/cureagent_a_training-free_executor-analyst_framework_for_clinical_reasoning/)  
 
 ## TL;DR
 CureAgent proposes an Executor-Analyst collaborative framework that decouples precise tool invocation (TxAgent/Llama-8B as Executor) from high-level clinical reasoning (Gemini 2.5 as Analyst). Combined with a Stratified Ensemble Late Fusion topology that preserves evidence diversity, the system achieves 83.8% accuracy on CURE-Bench without end-to-end fine-tuning, and reveals two critical scaling findings: the context–performance paradox and the curse of dimensionality in action space.

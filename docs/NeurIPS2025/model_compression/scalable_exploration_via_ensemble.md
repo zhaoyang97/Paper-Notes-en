@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 19b956d5d68e63c8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/scalable_exploration_via_ensemble/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/scalable_exploration_via_ensemble/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ensemble++: Scalable Exploration via Ensemble
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2407.13195](https://arxiv.org/abs/2407.13195)  
 **Code**: [https://github.com/szrlee/Ensemble_Plus_Plus](https://github.com/szrlee/Ensemble_Plus_Plus)  
 **Area**: Model Compression  
-**Keywords**: Thompson Sampling, Ensemble Sampling, Linear Bandit, Exploration-Exploitation, Approximate Posterior
+**Keywords**: Thompson Sampling, Ensemble Sampling, Linear Bandit, Exploration-Exploitation, Approximate Posterior  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/scalable_exploration_via_ensemble/](https://en.papernotes.org/NeurIPS2025/model_compression/scalable_exploration_via_ensemble/)  
 
 ## TL;DR
 This paper proposes Ensemble++, which achieves regret bounds comparable to exact Thompson Sampling using only $\Theta(d\log T)$ ensemble size via an incremental update mechanism over shared factor matrices, with natural extension to nonlinear/neural network settings.

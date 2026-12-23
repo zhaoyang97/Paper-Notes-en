@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a4f1b6ba23c4ed12
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/information_retrieval/ranking_free_rag_replacing_re-ranking_with_selection_in_rag_for_sensitive_domain/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/information_retrieval/ranking_free_rag_replacing_re-ranking_with_selection_in_rag_for_sensitive_domain/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ranking-Free RAG: Replacing Re-Ranking with Selection in RAG for Sensitive Domains
 
 **Conference**: ICML 2026  
 **arXiv**: [2505.16014](https://arxiv.org/abs/2505.16014)  
 **Code**: https://github.com/YashSaxena21/METEORA  
 **Area**: Information Retrieval / RAG / Interpretability / Adversarial Robustness  
-**Keywords**: RAG, Evidence Selection, DPO, Adaptive Thresholding, Corpus Poisoning Defense
+**Keywords**: RAG, Evidence Selection, DPO, Adaptive Thresholding, Corpus Poisoning Defense  
+**Web**: [https://en.papernotes.org/ICML2026/information_retrieval/ranking_free_rag_replacing_re-ranking_with_selection_in_rag_for_sensitive_domain/](https://en.papernotes.org/ICML2026/information_retrieval/ranking_free_rag_replacing_re-ranking_with_selection_in_rag_for_sensitive_domain/)  
 
 ## TL;DR
 This paper introduces METEORA, a trio consisting of a DPO-trained rationale generator, statistical elbow detection, and a shared-framework Verifier. It replaces the uninterpretable, top-$k$-dependent re-ranker in RAG, achieving higher recall, an 80% reduction in evidence volume, and a 4.4× improvement in adversarial robustness across six sensitive domain datasets.

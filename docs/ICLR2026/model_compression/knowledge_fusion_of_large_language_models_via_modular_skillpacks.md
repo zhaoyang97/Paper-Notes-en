@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f65b9a9535b1e98f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/knowledge_fusion_of_large_language_models_via_modular_skillpacks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/knowledge_fusion_of_large_language_models_via_modular_skillpacks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Knowledge Fusion of Large Language Models Via Modular Skillpacks
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.18502](https://arxiv.org/abs/2505.18502)  
 **Code**: [duguodong7/GraftLLM](https://github.com/duguodong7/GraftLLM)  
 **Area**: Model Compression / Knowledge Fusion  
-**Keywords**: knowledge grafting, SkillPack, heterogeneous model fusion, continual learning, delta compression
+**Keywords**: knowledge grafting, SkillPack, heterogeneous model fusion, continual learning, delta compression  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/knowledge_fusion_of_large_language_models_via_modular_skillpacks/](https://en.papernotes.org/ICLR2026/model_compression/knowledge_fusion_of_large_language_models_via_modular_skillpacks/)  
 
 ## TL;DR
 

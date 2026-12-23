@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 2a2cffba053104e3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/generation_from_noisy_examples/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/generation_from_noisy_examples/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generation from Noisy Examples
 
 **Conference**: ICML2025  
@@ -21,6 +24,7 @@ content_hash: 2a2cffba053104e3
 **Code**: None (purely theoretical work)  
 **Area**: Others  
 **Keywords**: Generation theory, Noise robustness, Combinatorial dimension, Learning theory, Generation in the limit  
+**Web**: [https://en.papernotes.org/ICML2025/others/generation_from_noisy_examples/](https://en.papernotes.org/ICML2025/others/generation_from_noisy_examples/)  
 
 ## TL;DR
 

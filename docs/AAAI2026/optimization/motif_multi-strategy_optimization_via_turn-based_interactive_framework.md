@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 81389c2c5f98c732
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/optimization/motif_multi-strategy_optimization_via_turn-based_interactive_framework/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/optimization/motif_multi-strategy_optimization_via_turn-based_interactive_framework/) for clean math rendering, diagrams, and cross-venue search.
+
 # MOTIF: Multi-strategy Optimization via Turn-based Interactive Framework
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2508.03929](https://arxiv.org/abs/2508.03929)  
 **Code**: [https://github.com/HaiAu2501/MOTIF](https://github.com/HaiAu2501/MOTIF)  
 **Area**: Optimization
-**Keywords**: Automatic Heuristic Design, LLM, Combinatorial Optimization, Monte Carlo Tree Search, Multi-strategy Optimization
+**Keywords**: Automatic Heuristic Design, LLM, Combinatorial Optimization, Monte Carlo Tree Search, Multi-strategy Optimization  
+**Web**: [https://en.papernotes.org/AAAI2026/optimization/motif_multi-strategy_optimization_via_turn-based_interactive_framework/](https://en.papernotes.org/AAAI2026/optimization/motif_multi-strategy_optimization_via_turn-based_interactive_framework/)  
 
 ## TL;DR
 

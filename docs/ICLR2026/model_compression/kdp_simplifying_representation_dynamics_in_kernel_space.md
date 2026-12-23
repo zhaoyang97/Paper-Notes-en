@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: adeffca6e9df8f2d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/kdp_simplifying_representation_dynamics_in_kernel_space/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/kdp_simplifying_representation_dynamics_in_kernel_space/) for clean math rendering, diagrams, and cross-venue search.
+
 # KDP: Simplifying Representation Dynamics in Kernel Space
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: adeffca6e9df8f2d
 **Code**: TBD  
 **Area**: Model Compression / LLM Layer Pruning  
 **Keywords**: Layer Pruning, Kernel Method, Random Fourier Features, Slow Manifold, LLM Compression  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/kdp_simplifying_representation_dynamics_in_kernel_space/](https://en.papernotes.org/ICLR2026/model_compression/kdp_simplifying_representation_dynamics_in_kernel_space/)  
 
 ## TL;DR
 Viewing the forward propagation of LLMs as a discrete dynamical system, it is observed that representations become highly similar after adjacent layers enter a "slow manifold." By projecting representations into a kernel space—where non-linear inter-layer transformations can be linearly approximated—and using a simple network for the inverse transformation, continuous Transformer layers can be folded. This achieves approximately 25% parameter reduction without requiring full-model fine-tuning.

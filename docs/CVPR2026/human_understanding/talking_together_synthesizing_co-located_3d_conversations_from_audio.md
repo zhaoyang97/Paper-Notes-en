@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6e9518b0754648fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/talking_together_synthesizing_co-located_3d_conversations_from_audio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/talking_together_synthesizing_co-located_3d_conversations_from_audio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Talking Together: Synthesizing Co-Located 3D Conversations from Audio
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.08674](https://arxiv.org/abs/2603.08674)  
 **Code**: None  
 **Area**: Human Understanding  
-**Keywords**: Dyadic Conversation, 3D Facial Animation, Diffusion Models, Co-located Space, Eye Interaction
+**Keywords**: Dyadic Conversation, 3D Facial Animation, Diffusion Models, Co-located Space, Eye Interaction  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/talking_together_synthesizing_co-located_3d_conversations_from_audio/](https://en.papernotes.org/CVPR2026/human_understanding/talking_together_synthesizing_co-located_3d_conversations_from_audio/)  
 
 ## TL;DR
 

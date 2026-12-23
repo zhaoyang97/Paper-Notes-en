@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 06549674697d72ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/recommender/continual_low-rank_adapters_for_llm-based_generative_recommender_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/recommender/continual_low-rank_adapters_for_llm-based_generative_recommender_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Continual Low-Rank Adapters for LLM-based Generative Recommender Systems
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=DBCNTM7mot](https://openreview.net/forum?id=DBCNTM7mot)  
 **Code**: https://github.com/hsyoo32/peso  
 **Area**: Recommendation Systems / Continual Learning / LoRA / LLM Generative Recommendation  
-**Keywords**: Continual Learning, LoRA, Proximal Regularization, Generative Recommendation, Stability-Plasticity
+**Keywords**: Continual Learning, LoRA, Proximal Regularization, Generative Recommendation, Stability-Plasticity  
+**Web**: [https://en.papernotes.org/ICLR2026/recommender/continual_low-rank_adapters_for_llm-based_generative_recommender_systems/](https://en.papernotes.org/ICLR2026/recommender/continual_low-rank_adapters_for_llm-based_generative_recommender_systems/)  
 
 ## TL;DR
 PESO transforms continual learning for LLM-based generative recommendations from "stacking multiple frozen adapters" into "a single evolving LoRA + a proximal regularization term." By gently anchoring each update to the previous stage's state, the model automatically balances retaining long-term preferences and absorbing new ones, consistently outperforming cumulative LoRA and simple evolving LoRA across three real-world datasets.

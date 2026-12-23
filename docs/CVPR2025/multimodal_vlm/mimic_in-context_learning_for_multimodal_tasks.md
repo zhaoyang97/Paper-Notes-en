@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 024d0cceb70d239b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/mimic_in-context_learning_for_multimodal_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/mimic_in-context_learning_for_multimodal_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mimic In-Context Learning for Multimodal Tasks
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.08851](https://arxiv.org/abs/2504.08851)  
 **Code**: [GitHub](https://github.com/Kamichanw/MimIC)  
 **Area**: Multimodal VLM  
-**Keywords**: In-Context Learning, shift vector, multi-head attention, query dependency, layer alignment, parameter-efficient
+**Keywords**: In-Context Learning, shift vector, multi-head attention, query dependency, layer alignment, parameter-efficient  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/mimic_in-context_learning_for_multimodal_tasks/](https://en.papernotes.org/CVPR2025/multimodal_vlm/mimic_in-context_learning_for_multimodal_tasks/)  
 
 ## TL;DR
 

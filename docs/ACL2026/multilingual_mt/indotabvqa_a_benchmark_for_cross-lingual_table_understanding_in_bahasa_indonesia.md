@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 521548aa46ed594c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/indotabvqa_a_benchmark_for_cross-lingual_table_understanding_in_bahasa_indonesia/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/indotabvqa_a_benchmark_for_cross-lingual_table_understanding_in_bahasa_indonesia/) for clean math rendering, diagrams, and cross-venue search.
+
 # IndoTabVQA: A Benchmark for Cross-Lingual Table Understanding in Bahasa Indonesia Documents
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.11970](https://arxiv.org/abs/2604.11970)  
 **Code**: [https://huggingface.co/datasets/NusaBharat/INDOTABVQA](https://huggingface.co/datasets/NusaBharat/INDOTABVQA)  
 **Area**: Document Understanding / Cross-Lingual VQA  
-**Keywords**: Cross-lingual Table Understanding, Visual Question Answering, Bahasa Indonesia Documents, Spatial Priors, Low-resource Languages
+**Keywords**: Cross-lingual Table Understanding, Visual Question Answering, Bahasa Indonesia Documents, Spatial Priors, Low-resource Languages  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/indotabvqa_a_benchmark_for_cross-lingual_table_understanding_in_bahasa_indonesia/](https://en.papernotes.org/ACL2026/multilingual_mt/indotabvqa_a_benchmark_for_cross-lingual_table_understanding_in_bahasa_indonesia/)  
 
 ## TL;DR
 

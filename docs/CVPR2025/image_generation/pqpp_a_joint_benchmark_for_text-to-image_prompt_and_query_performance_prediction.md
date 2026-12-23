@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4b7942e6ee5a4da6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/pqpp_a_joint_benchmark_for_text-to-image_prompt_and_query_performance_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/pqpp_a_joint_benchmark_for_text-to-image_prompt_and_query_performance_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # PQPP: A Joint Benchmark for Text-to-Image Prompt and Query Performance Prediction
 
 **Conference**: CVPR 2025  
 **arXiv**: [2406.04746](https://arxiv.org/abs/2406.04746)  
 **Code**: [GitHub](https://github.com/Eduard6421/PQPP)  
 **Area**: Image Generation / Information Retrieval  
-**Keywords**: Prompt Performance Prediction, Query Performance Prediction, Text-to-Image, Human-Annotated Benchmark, Diffusion Models
+**Keywords**: Prompt Performance Prediction, Query Performance Prediction, Text-to-Image, Human-Annotated Benchmark, Diffusion Models  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/pqpp_a_joint_benchmark_for_text-to-image_prompt_and_query_performance_prediction/](https://en.papernotes.org/CVPR2025/image_generation/pqpp_a_joint_benchmark_for_text-to-image_prompt_and_query_performance_prediction/)  
 
 ## TL;DR
 

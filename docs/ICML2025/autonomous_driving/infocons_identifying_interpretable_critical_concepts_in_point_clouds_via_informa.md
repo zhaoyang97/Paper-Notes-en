@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: a40d811c25548d85
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/autonomous_driving/infocons_identifying_interpretable_critical_concepts_in_point_clouds_via_informa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/autonomous_driving/infocons_identifying_interpretable_critical_concepts_in_point_clouds_via_informa/) for clean math rendering, diagrams, and cross-venue search.
+
 # InfoCons: Identifying Interpretable Critical Concepts in Point Clouds via Information Theory
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.19820](https://arxiv.org/abs/2505.19820)  
 **Code**: [infocons-pc](https://github.com/llffff/infocons-pc)  
 **Area**: Autonomous Driving / 3D Interpretability  
-**Keywords**: Point Cloud Explanation, Information Bottleneck, Critical Concepts, Explainable AI, Autonomous Driving
+**Keywords**: Point Cloud Explanation, Information Bottleneck, Critical Concepts, Explainable AI, Autonomous Driving  
+**Web**: [https://en.papernotes.org/ICML2025/autonomous_driving/infocons_identifying_interpretable_critical_concepts_in_point_clouds_via_informa/](https://en.papernotes.org/ICML2025/autonomous_driving/infocons_identifying_interpretable_critical_concepts_in_point_clouds_via_informa/)  
 
 ## TL;DR
 

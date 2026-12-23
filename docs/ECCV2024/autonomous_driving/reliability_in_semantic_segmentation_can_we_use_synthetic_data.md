@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f1374858be1415b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/reliability_in_semantic_segmentation_can_we_use_synthetic_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/reliability_in_semantic_segmentation_can_we_use_synthetic_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reliability in Semantic Segmentation: Can We Use Synthetic Data?
 
 **Conference**: ECCV 2024  
 **arXiv**: [2312.09231](https://arxiv.org/abs/2312.09231)  
 **Code**: Yes  
 **Area**: Autonomous Driving  
-**Keywords**: Semantic Segmentation, Synthetic Data, Reliability Assessment, OOD Detection, Stable Diffusion
+**Keywords**: Semantic Segmentation, Synthetic Data, Reliability Assessment, OOD Detection, Stable Diffusion  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/reliability_in_semantic_segmentation_can_we_use_synthetic_data/](https://en.papernotes.org/ECCV2024/autonomous_driving/reliability_in_semantic_segmentation_can_we_use_synthetic_data/)  
 
 ## TL;DR
 

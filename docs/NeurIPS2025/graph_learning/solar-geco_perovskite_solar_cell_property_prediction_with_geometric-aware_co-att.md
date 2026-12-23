@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2ee0945508dcb404
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/graph_learning/solar-geco_perovskite_solar_cell_property_prediction_with_geometric-aware_co-att/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/graph_learning/solar-geco_perovskite_solar_cell_property_prediction_with_geometric-aware_co-att/) for clean math rendering, diagrams, and cross-venue search.
+
 # Solar-GECO: Perovskite Solar Cell Property Prediction with Geometric-Aware Co-Attention
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.19263](https://arxiv.org/abs/2511.19263)  
 **Code**: Unavailable  
 **Area**: Graph Learning
-**Keywords**: Perovskite solar cells, geometric graph neural networks, multimodal fusion, co-attention mechanism, uncertainty quantification
+**Keywords**: Perovskite solar cells, geometric graph neural networks, multimodal fusion, co-attention mechanism, uncertainty quantification  
+**Web**: [https://en.papernotes.org/NeurIPS2025/graph_learning/solar-geco_perovskite_solar_cell_property_prediction_with_geometric-aware_co-att/](https://en.papernotes.org/NeurIPS2025/graph_learning/solar-geco_perovskite_solar_cell_property_prediction_with_geometric-aware_co-att/)  
 
 ## TL;DR
 

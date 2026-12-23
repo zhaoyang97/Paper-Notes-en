@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 52a92d3668a08998
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/cross-modal_masked_compositional_concept_modeling_for_enhancing_visio-linguistic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/cross-modal_masked_compositional_concept_modeling_for_enhancing_visio-linguistic/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-Modal Masked Compositional Concept Modeling for Enhancing Visio-Linguistic Compositionality
 
 **Conference**: ACL 2026  
 **arXiv**: [2606.13288](https://arxiv.org/abs/2606.13288)  
 **Code**: https://github.com/hiker-lw/MACCO  
 **Area**: Multimodal VLM / Representation Learning  
-**Keywords**: Compositional Understanding, CLIP, Masked Modeling, Cross-Modal Alignment, Vision-Language
+**Keywords**: Compositional Understanding, CLIP, Masked Modeling, Cross-Modal Alignment, Vision-Language  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/cross-modal_masked_compositional_concept_modeling_for_enhancing_visio-linguistic/](https://en.papernotes.org/ACL2026/multimodal_vlm/cross-modal_masked_compositional_concept_modeling_for_enhancing_visio-linguistic/)  
 
 ## TL;DR
 MACCO enables CLIP to mask compositional concepts such as "relations/attributes" in one modality and reconstruct them using complete information from the other modality. Combined with two auxiliary alignment losses, it significantly enhances the compositional understanding of VLMs without generating hard negative samples.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 15fbd9f1332da2e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/audio_speech/audio_token_consistency/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/audio_speech/audio_token_consistency/) for clean math rendering, diagrams, and cross-venue search.
+
 # Analyzing and Mitigating Inconsistency in Discrete Audio Tokens for Neural Codec Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2409.19283](https://arxiv.org/abs/2409.19283)  
 **Code**: [https://consistencyinneuralcodec.github.io](https://consistencyinneuralcodec.github.io)  
 **Area**: Speech  
-**Keywords**: audio codec, discrete representation consistency, speech generation, VALL-E, neural codec language models
+**Keywords**: audio codec, discrete representation consistency, speech generation, VALL-E, neural codec language models  
+**Web**: [https://en.papernotes.org/ACL2025/audio_speech/audio_token_consistency/](https://en.papernotes.org/ACL2025/audio_speech/audio_token_consistency/)  
 
 ## TL;DR
 This paper uncovers and quantitatively analyzes the Discrete Representation Inconsistency (DRI) issue in neural audio codecs—where identical audio segments are encoded into different discrete token sequences depending on context. Two constraint methods, slice consistency and perturbation consistency, are proposed to improve average consistency by 21-36% and reduce the Word Error Rate (WER) by 3.72% in VALL-E speech generation.

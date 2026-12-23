@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1b987dd653463aa5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_generation/treemeshgpt_artistic_mesh_generation_with_autoregressive_tree_sequencing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_generation/treemeshgpt_artistic_mesh_generation_with_autoregressive_tree_sequencing/) for clean math rendering, diagrams, and cross-venue search.
+
 # TreeMeshGPT: Artistic Mesh Generation with Autoregressive Tree Sequencing
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.11629](https://arxiv.org/abs/2503.11629)  
 **Code**: None  
 **Area**: 3D Generation & Editing  
-**Keywords**: Mesh Generation, Autoregressive Transformer, Tree-structured Serialization, Point Cloud Conditioning, Artistic Meshes
+**Keywords**: Mesh Generation, Autoregressive Transformer, Tree-structured Serialization, Point Cloud Conditioning, Artistic Meshes  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_generation/treemeshgpt_artistic_mesh_generation_with_autoregressive_tree_sequencing/](https://en.papernotes.org/CVPR2025/3d_generation/treemeshgpt_artistic_mesh_generation_with_autoregressive_tree_sequencing/)  
 
 ## TL;DR
 

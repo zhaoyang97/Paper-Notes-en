@@ -15,11 +15,15 @@ date: 2026-05-08
 content_hash: d3089ddbf277454a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/an_empirical_study_of_iterative_refinements_for_non-autoregressive_translation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/an_empirical_study_of_iterative_refinements_for_non-autoregressive_translation/) for clean math rendering, diagrams, and cross-venue search.
+
 # An Empirical Study of Iterative Refinements for Non-Autoregressive Translation
 
 **Conference**: ACL 2025  
 **Area**: Text Generation / Machine Translation  
-**Keywords**: Non-Autoregressive Translation, Iterative Refinement, Masked Language Models, Translation Quality, Decoding Efficiency
+**Keywords**: Non-Autoregressive Translation, Iterative Refinement, Masked Language Models, Translation Quality, Decoding Efficiency  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/an_empirical_study_of_iterative_refinements_for_non-autoregressive_translation/](https://en.papernotes.org/ACL2025/llm_nlp/an_empirical_study_of_iterative_refinements_for_non-autoregressive_translation/)  
 
 ## TL;DR
 This paper conducts a systematic empirical study on iterative refinement methods in Non-Autoregressive Translation (NAT). It compares the trade-offs between translation quality and inference speed across different refinement strategies (such as CMLM, DisCo, SUNDAE, etc.), reveals the critical impacts of iteration counts, mask ratios, and training strategies on the final performance, and provides comprehensive practical guidance for NAT research.

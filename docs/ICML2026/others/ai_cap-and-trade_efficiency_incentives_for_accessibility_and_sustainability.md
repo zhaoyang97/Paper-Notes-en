@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: abeb057156448eca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/ai_cap-and-trade_efficiency_incentives_for_accessibility_and_sustainability/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/ai_cap-and-trade_efficiency_incentives_for_accessibility_and_sustainability/) for clean math rendering, diagrams, and cross-venue search.
+
 # AI Cap-and-Trade: Efficiency Incentives for Accessibility and Sustainability
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.19886](https://arxiv.org/abs/2601.19886)  
 **Code**: None (Position + Theoretical Analysis Paper)  
 **Area**: AI Governance / Economics / Sustainability  
-**Keywords**: Emissions Trading, FLOP Quotas, AI Accessibility, Energy Incentives, KKT Analysis
+**Keywords**: Emissions Trading, FLOP Quotas, AI Accessibility, Energy Incentives, KKT Analysis  
+**Web**: [https://en.papernotes.org/ICML2026/others/ai_cap-and-trade_efficiency_incentives_for_accessibility_and_sustainability/](https://en.papernotes.org/ICML2026/others/ai_cap-and-trade_efficiency_incentives_for_accessibility_and_sustainability/)  
 
 ## TL;DR
 Drawing on carbon cap-and-trade, the authors propose a quota-trading market for AI inference FLOPs (AI Allowance). Using KKT conditions, they prove this mechanism strictly reduces FLOP usage by companies under reasonable parameters, simultaneously addressing energy consumption and the exclusion of small companies in the LLM era.

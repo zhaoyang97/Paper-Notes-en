@@ -15,6 +15,9 @@ tags:
 - Multilingual Ensemble
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_evaluation/benchmark_for_assessing_olfactory_perception_of_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_evaluation/benchmark_for_assessing_olfactory_perception_of_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Benchmark for Assessing Olfactory Perception of Large Language Models
 
 **Conference**: NeurIPS 2026  
@@ -22,7 +25,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=5N6nOIwgxj](https://openreview.net/forum?id=5N6nOIwgxj)  
 **Code**: [https://github.com/Satarifard/Olfactory-Perception-benchmark](https://github.com/Satarifard/Olfactory-Perception-benchmark)  
 **Area**: LLM Evaluation  
-**Keywords**: Olfactory Perception Benchmark, LLM Evaluation, Molecular Odor Prediction, Isomeric SMILES, Multilingual Ensemble
+**Keywords**: Olfactory Perception Benchmark, LLM Evaluation, Molecular Odor Prediction, Isomeric SMILES, Multilingual Ensemble  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_evaluation/benchmark_for_assessing_olfactory_perception_of_large_language_models/](https://en.papernotes.org/NeurIPS2026/llm_evaluation/benchmark_for_assessing_olfactory_perception_of_large_language_models/)  
 
 ## TL;DR
 The authors introduce the Olfactory Perception (OP) benchmark comprising 1,010 objective questions across eight task categories, revealing through dual prompting (compound names vs. isomeric SMILES) that current frontier LLMs rely predominantly on lexical recall rather than genuine molecular structure reasoning.

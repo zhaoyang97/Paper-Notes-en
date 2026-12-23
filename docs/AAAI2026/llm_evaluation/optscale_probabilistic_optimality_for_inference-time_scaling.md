@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b77c9f572caac4a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_evaluation/optscale_probabilistic_optimality_for_inference-time_scaling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_evaluation/optscale_probabilistic_optimality_for_inference-time_scaling/) for clean math rendering, diagrams, and cross-venue search.
+
 # OptScale: Probabilistic Optimality for Inference-time Scaling
 
 **Conference**: AAAI 2026
 **arXiv**: [2506.22376](https://arxiv.org/abs/2506.22376)  
 **Code**: [GitHub](https://github.com/Albertwyk/OptScale)  
 **Area**: LLM Evaluation
-**Keywords**: Inference-time scaling, parallel sampling, probabilistic optimality, Best-of-N, computational efficiency
+**Keywords**: Inference-time scaling, parallel sampling, probabilistic optimality, Best-of-N, computational efficiency  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_evaluation/optscale_probabilistic_optimality_for_inference-time_scaling/](https://en.papernotes.org/AAAI2026/llm_evaluation/optscale_probabilistic_optimality_for_inference-time_scaling/)  
 
 ## TL;DR
 

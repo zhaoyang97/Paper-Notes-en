@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 93192e0199c99d1c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/spatial-dise_a_unified_benchmark_for_evaluating_spatial_reasoning_in_vision-lang/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/spatial-dise_a_unified_benchmark_for_evaluating_spatial_reasoning_in_vision-lang/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spatial-DISE: A Unified Benchmark for Evaluating Spatial Reasoning in Vision-Language Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.13394](https://arxiv.org/abs/2510.13394)  
 **Code**: [https://github.com/Spatial-DISE](https://github.com/Spatial-DISE)  
 **Area**: Multimodal VLM  
-**Keywords**: spatial reasoning, VLM benchmark, cognitive taxonomy, DISE framework, mental transformation
+**Keywords**: spatial reasoning, VLM benchmark, cognitive taxonomy, DISE framework, mental transformation  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/spatial-dise_a_unified_benchmark_for_evaluating_spatial_reasoning_in_vision-lang/](https://en.papernotes.org/ICLR2026/vlm_reasoning/spatial-dise_a_unified_benchmark_for_evaluating_spatial_reasoning_in_vision-lang/)  
 
 ## TL;DR
 This paper proposes Spatial-DISE, a unified spatial reasoning benchmark based on a 2×2 cognitive science taxonomy (Intrinsic/Extrinsic × Static/Dynamic). It includes 559 evaluation VQA pairs and 12K+ training data. Evaluations across 32 SOTA VLMs reveal a significant gap between models and humans in dynamic spatial reasoning, particularly in mental rotation and folding.

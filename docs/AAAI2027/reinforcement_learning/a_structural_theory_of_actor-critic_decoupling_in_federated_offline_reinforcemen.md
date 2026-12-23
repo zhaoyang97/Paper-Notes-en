@@ -11,12 +11,17 @@ tags:
   - Trajectory Certificates
 content_hash: f508b118a117de0c
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/reinforcement_learning/a_structural_theory_of_actor-critic_decoupling_in_federated_offline_reinforcemen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/reinforcement_learning/a_structural_theory_of_actor-critic_decoupling_in_federated_offline_reinforcemen/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Structural Theory of Actor-Critic Decoupling in Federated Offline Reinforcement Learning
 
 **Conference**: AAAI 2027 (acceptance as stated by the authors)  
 **arXiv**: [2612.08702](https://arxiv.org/abs/2612.08702)  
 **Area**: Reinforcement Learning  
 **Keywords**: Federated offline reinforcement learning, actor–critic, target-relative aggregation, trajectory certificates  
+**Web**: [https://en.papernotes.org/AAAI2027/reinforcement_learning/a_structural_theory_of_actor-critic_decoupling_in_federated_offline_reinforcemen/](https://en.papernotes.org/AAAI2027/reinforcement_learning/a_structural_theory_of_actor-critic_decoupling_in_federated_offline_reinforcemen/)  
 
 ## TL;DR
 

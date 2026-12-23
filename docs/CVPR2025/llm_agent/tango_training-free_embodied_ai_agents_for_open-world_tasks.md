@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2fc105c7f166ff0f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_agent/tango_training-free_embodied_ai_agents_for_open-world_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_agent/tango_training-free_embodied_ai_agents_for_open-world_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # TANGO: Training-free Embodied AI Agents for Open-world Tasks
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.10402](https://arxiv.org/abs/2412.10402)  
 **Code**: To be confirmed  
 **Area**: LLM Agent  
-**Keywords**: Embodied AI, Navigation, LLM Program Synthesis, Zero-shot, Open-world
+**Keywords**: Embodied AI, Navigation, LLM Program Synthesis, Zero-shot, Open-world  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_agent/tango_training-free_embodied_ai_agents_for_open-world_tasks/](https://en.papernotes.org/CVPR2025/llm_agent/tango_training-free_embodied_ai_agents_for_open-world_tasks/)  
 
 ## TL;DR
 This paper proposes TANGO, which orchestrates two minimal navigation foundation primitives (PointGoal Navigation + Memory-based Exploration) through the program generation capability of LLMs. Without any task-specific training and using only few-shot examples, TANGO achieves state-of-the-art (SOTA) results across three distinct embodied AI tasks: Open-Set ObjectGoal Navigation, Multi-Modal Lifelong Navigation, and Open Embodied QA, demonstrating the generalizability of the "minimal primitive set + LLM composition" paradigm.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c0d78947f211769c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/from_elements_to_design_a_layered_approach_for_automatic_graphic_design_composit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/from_elements_to_design_a_layered_approach_for_automatic_graphic_design_composit/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Elements to Design: A Layered Approach for Automatic Graphic Design Composition
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.19712](https://arxiv.org/abs/2412.19712)  
 **Code**: None  
 **Area**: Diffusion Models  
-**Keywords**: Graphic Design, Design Automation, Layered Generation, Large Multimodal Models, Layout Generation
+**Keywords**: Graphic Design, Design Automation, Layered Generation, Large Multimodal Models, Layout Generation  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/from_elements_to_design_a_layered_approach_for_automatic_graphic_design_composit/](https://en.papernotes.org/CVPR2025/image_generation/from_elements_to_design_a_layered_approach_for_automatic_graphic_design_composit/)  
 
 ## TL;DR
 LaDeCo introduces the layered design principles of graphic design into Large Multimodal Models (LMMs). It first uses GPT-4o to perform semantic layer planning for multimodal design elements, then progressively predicts element attributes layer by layer, rendering intermediate results to provide feedback to the model. This decomposes the complex design composition task into manageable sub-steps, significantly outperforming baseline methods in design composition quality.

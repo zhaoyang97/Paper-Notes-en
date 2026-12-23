@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 081b039db96c6a52
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/flare_a_failure-aware_framework_for_autonomous_correction_and_recovery_in_visual/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/flare_a_failure-aware_framework_for_autonomous_correction_and_recovery_in_visual/) for clean math rendering, diagrams, and cross-venue search.
+
 # FLARE: A Failure-Aware Framework for Autonomous Correction and Recovery in Visual-Language Robotic Manipulation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhao_FLARE_A_Failure-Aware_Framework_for_Autonomous_Correction_and_Recovery_in_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Robotic Manipulation / Embodied AI  
-**Keywords**: VLA, Failure Recovery, Data Augmentation, MLLM Monitoring, Closed-loop Error Correction
+**Keywords**: VLA, Failure Recovery, Data Augmentation, MLLM Monitoring, Closed-loop Error Correction  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/flare_a_failure-aware_framework_for_autonomous_correction_and_recovery_in_visual/](https://en.papernotes.org/CVPR2026/robotics/flare_a_failure-aware_framework_for_autonomous_correction_and_recovery_in_visual/)  
 
 ## TL;DR
 FLARE categorizes robotic VLA failures into "robot pose error (ID)" and "environmental destruction (OOD)." It uses perturbation-bridge data augmentation to provide models with endogenous "retry" capabilities and MLLM-driven offline mining of failure videos to automatically learn object-level "reset" skills. An online MLLM monitor then orchestrates closed-loop switching between these skills, improving the average success rate of $\pi_{0.5}$ on 9 contact-rich RoboMimic tasks from 72.2% to 84.0%.

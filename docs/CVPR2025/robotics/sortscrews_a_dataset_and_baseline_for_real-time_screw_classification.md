@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: c897de9bc60f02d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/robotics/sortscrews_a_dataset_and_baseline_for_real-time_screw_classification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/robotics/sortscrews_a_dataset_and_baseline_for_real-time_screw_classification/) for clean math rendering, diagrams, and cross-venue search.
+
 # SortScrews: A Dataset and Baseline for Real-time Screw Classification
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.13027](https://arxiv.org/abs/2603.13027)  
 **Code**: [https://github.com/ATATC/SortScrews](https://github.com/ATATC/SortScrews)  
 **Area**: Industrial Vision / Image Classification / Dataset  
-**Keywords**: Screw Classification, Industrial Dataset, Transfer Learning, EfficientNet, ResNet, Automated Sorting
+**Keywords**: Screw Classification, Industrial Dataset, Transfer Learning, EfficientNet, ResNet, Automated Sorting  
+**Web**: [https://en.papernotes.org/CVPR2025/robotics/sortscrews_a_dataset_and_baseline_for_real-time_screw_classification/](https://en.papernotes.org/CVPR2025/robotics/sortscrews_a_dataset_and_baseline_for_real-time_screw_classification/)  
 
 ## TL;DR
 This paper proposes the SortScrews dataset—an industrial classification dataset containing 560 RGB images of size $512 \times 512$ across 6 screw categories, accompanied by a reusable data acquisition pipeline. Transfer learning models EfficientNet-B0 and ResNet-18 are established as baselines, with ResNet-18 achieving a validation accuracy of 96.4% on this dataset.

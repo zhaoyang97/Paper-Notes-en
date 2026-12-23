@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9ba8bc4eee2ec5b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/is_sequence_information_all_you_need_for_bayesian_optimization_of_antibodies/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/is_sequence_information_all_you_need_for_bayesian_optimization_of_antibodies/) for clean math rendering, diagrams, and cross-venue search.
+
 # Is Sequence Information All You Need for Bayesian Optimization of Antibodies?
 
 **Conference**: NeurIPS 2025 (AI for Science Workshop)  
 **arXiv**: [2509.24933](https://arxiv.org/abs/2509.24933)  
 **Code**: None  
 **Area**: Bioinformatics / Antibody Engineering  
-**Keywords**: Bayesian Optimization, Antibody Design, Protein Language Models, Structural Information, Gaussian Processes
+**Keywords**: Bayesian Optimization, Antibody Design, Protein Language Models, Structural Information, Gaussian Processes  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/is_sequence_information_all_you_need_for_bayesian_optimization_of_antibodies/](https://en.papernotes.org/NeurIPS2025/computational_biology/is_sequence_information_all_you_need_for_bayesian_optimization_of_antibodies/)  
 
 ## TL;DR
 

@@ -14,6 +14,9 @@ content_hash: 35e7631b50565142
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_agent/simuverity_benchmarking_agents_for_engineering-grade_simulink_model_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_agent/simuverity_benchmarking_agents_for_engineering-grade_simulink_model_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SimuVerity: Benchmarking Agents for Engineering-Grade Simulink Model Generation
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=ecmL77OzWO](https://openreview.net/forum?id=ecmL77OzWO)  
 **Code**: [https://github.com/SimuVerity/SimuVerity](https://github.com/SimuVerity/SimuVerity)  
 **Area**: LLM Agent  
-**Keywords**: Simulink Model Generation, LLM Agent Evaluation, Native Simulation Verification, Multidimensional Engineering Assessment, MATLAB MCP
+**Keywords**: Simulink Model Generation, LLM Agent Evaluation, Native Simulation Verification, Multidimensional Engineering Assessment, MATLAB MCP  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_agent/simuverity_benchmarking_agents_for_engineering-grade_simulink_model_generation/](https://en.papernotes.org/ICLR2027/llm_agent/simuverity_benchmarking_agents_for_engineering-grade_simulink_model_generation/)  
 
 ## TL;DR
 This paper introduces SimuVerity, a 101-task cross-domain benchmark for engineering-grade Simulink model generation that uses four families of native simulation scenarios and a hierarchical three-gate, six-dimensional evaluator, revealing that the best frontier agent scores only 42.86 and depends critically on native simulation feedback.

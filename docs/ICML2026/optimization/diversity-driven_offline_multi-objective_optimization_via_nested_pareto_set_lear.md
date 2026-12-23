@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 38944c91eba099c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/diversity-driven_offline_multi-objective_optimization_via_nested_pareto_set_lear/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/diversity-driven_offline_multi-objective_optimization_via_nested_pareto_set_lear/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diversity-Driven Offline Multi-Objective Optimization via Nested Pareto Set Learning
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 38944c91eba099c4
 **Code**: https://github.com/YaolinWen/DOMOO  
 **Area**: Optimization / Black-box Optimization  
 **Keywords**: Offline Optimization, Multi-Objective Optimization, Pareto Set Learning, Out-of-Distribution Risk, Diversity  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/diversity-driven_offline_multi-objective_optimization_via_nested_pareto_set_lear/](https://en.papernotes.org/ICML2026/optimization/diversity-driven_offline_multi-objective_optimization_via_nested_pareto_set_lear/)  
 
 ## TL;DR
 For offline multi-objective optimization (offline MOO) where "only a fixed offline dataset is available and the true objective function cannot be queried," this paper proposes DOMOO. It utilizes nested Pareto set learning to jointly update preferences and models, embeds an out-of-distribution (OOD) risk suppression factor into the preference gradient, and employs an offline-specific $\text{IGD}_{\text{offline}}$ metric for diversity filtering, thereby obtaining a solution set with better convergence and diversity simultaneously.

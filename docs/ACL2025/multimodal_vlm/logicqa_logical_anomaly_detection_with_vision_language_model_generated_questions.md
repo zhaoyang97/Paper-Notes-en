@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 46dde42da0505dd6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/logicqa_logical_anomaly_detection_with_vision_language_model_generated_questions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/logicqa_logical_anomaly_detection_with_vision_language_model_generated_questions/) for clean math rendering, diagrams, and cross-venue search.
+
 # LogicQA: Logical Anomaly Detection with Vision Language Model Generated Questions
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.20252](https://arxiv.org/abs/2503.20252)  
 **Code**: None  
 **Area**: Multimodal VLM / Anomaly Detection  
-**Keywords**: Logical Anomaly Detection, VLM, QA-based Detection, Interpretability, Few-shot
+**Keywords**: Logical Anomaly Detection, VLM, QA-based Detection, Interpretability, Few-shot  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/logicqa_logical_anomaly_detection_with_vision_language_model_generated_questions/](https://en.papernotes.org/ACL2025/multimodal_vlm/logicqa_logical_anomaly_detection_with_vision_language_model_generated_questions/)  
 
 ## TL;DR
 

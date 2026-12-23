@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 028244c48df524f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/diffusion-based_native_adversarial_synthesis_for_enhanced_medical_segmentation_g/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/diffusion-based_native_adversarial_synthesis_for_enhanced_medical_segmentation_g/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion-Based Native Adversarial Synthesis for Enhanced Medical Segmentation Generalization
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 028244c48df524f5
 **Code**: None  
 **Area**: Medical Imaging  
 **Keywords**: Diffusion enhancement, Adversarial synthesis, Noise resampling, Medical segmentation, Generalization  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/diffusion-based_native_adversarial_synthesis_for_enhanced_medical_segmentation_g/](https://en.papernotes.org/CVPR2026/medical_imaging/diffusion-based_native_adversarial_synthesis_for_enhanced_medical_segmentation_g/)  
 
 ## TL;DR
 This paper points out that when diffusion models are used for medical segmentation data augmentation, the true driver of generalization is not visual realism but "synthetic adversariality" (the empirical loss induced by synthetic samples). Furthermore, only **native adversariality** residing on the manifold is effective. Based on this, a lightweight plugin, Adversariality Miner, is proposed. By resampling initial noise without modifying or retraining the frozen diffusion model, it amplifies native adversariality, further improving downstream Dice gains by 4–5 points across multiple medical segmentation benchmarks.

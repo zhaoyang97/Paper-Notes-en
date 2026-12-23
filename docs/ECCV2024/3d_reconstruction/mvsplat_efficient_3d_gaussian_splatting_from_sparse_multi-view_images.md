@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ffaf62ae68bd17db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/mvsplat_efficient_3d_gaussian_splatting_from_sparse_multi-view_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/mvsplat_efficient_3d_gaussian_splatting_from_sparse_multi-view_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # MVSplat: Efficient 3D Gaussian Splatting from Sparse Multi-View Images
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.14627](https://arxiv.org/abs/2403.14627)  
 **Code**: [GitHub](https://github.com/donydchen/mvsplat)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, feed-forward reconstruction, cost volume, sparse views, novel view synthesis
+**Keywords**: 3D Gaussian Splatting, feed-forward reconstruction, cost volume, sparse views, novel view synthesis  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/mvsplat_efficient_3d_gaussian_splatting_from_sparse_multi-view_images/](https://en.papernotes.org/ECCV2024/3d_reconstruction/mvsplat_efficient_3d_gaussian_splatting_from_sparse_multi-view_images/)  
 
 ## TL;DR
 

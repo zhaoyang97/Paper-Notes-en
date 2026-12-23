@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 135ac70f5bdb79d1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/multi-modal_representation_learning_via_semi-supervised_rate_reduction_for_gener/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/multi-modal_representation_learning_via_semi-supervised_rate_reduction_for_gener/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Modal Representation Learning via Semi-Supervised Rate Reduction for Generalized Category Discovery
 
 **Conference**: CVPR2026  
 **arXiv**: [2602.19910](https://arxiv.org/abs/2602.19910)  
 **Code**: To be confirmed  
 **Area**: Multi-modal VLM  
-**Keywords**: Generalized Category Discovery, Multi-modal Representation Learning, Semi-Supervised Rate Reduction, Intra-modal Alignment, CLIP
+**Keywords**: Generalized Category Discovery, Multi-modal Representation Learning, Semi-Supervised Rate Reduction, Intra-modal Alignment, CLIP  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/multi-modal_representation_learning_via_semi-supervised_rate_reduction_for_gener/](https://en.papernotes.org/CVPR2026/multimodal_vlm/multi-modal_representation_learning_via_semi-supervised_rate_reduction_for_gener/)  
 
 ## TL;DR
 

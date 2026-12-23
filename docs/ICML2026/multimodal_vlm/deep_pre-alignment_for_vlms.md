@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f56b53bc29c96fe2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/deep_pre-alignment_for_vlms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/deep_pre-alignment_for_vlms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deep Pre-Alignment for VLMs
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.15300](https://arxiv.org/abs/2605.15300)  
 **Code**: To be confirmed (Paper notes "DPA Code and Model" will be public)  
 **Area**: Multimodal VLM  
-**Keywords**: Visual Encoder, Modality Alignment, Perception Model, Catastrophic Forgetting, VLM Architecture
+**Keywords**: Visual Encoder, Modality Alignment, Perception Model, Catastrophic Forgetting, VLM Architecture  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/deep_pre-alignment_for_vlms/](https://en.papernotes.org/ICML2026/multimodal_vlm/deep_pre-alignment_for_vlms/)  
 
 ## TL;DR
 The authors replace the standard "ViT + lightweight projector" visual module in VLMs with a small VLM (perceiver). This allows the depth-intensive task of modality alignment to be completed upstream within the small VLM, ensuring the downstream large LLM does not waste its initial layer depth on alignment. Results show a +1.9 point improvement for a 4B model across 8 multimodal benchmarks and +3.0 points for a 32B model, while reducing language capability forgetting by 32.9% with only a 2–6% drop in inference throughput.

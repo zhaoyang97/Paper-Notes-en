@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9a1dfb726097b471
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/localization_slam/gaussian_splatting_feature_fields_for_privacy-preserving_visual_localization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/localization_slam/gaussian_splatting_feature_fields_for_privacy-preserving_visual_localization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gaussian Splatting Feature Fields for Privacy-Preserving Visual Localization
 
 **Conference**: CVPR 2025  
 **arXiv**: [2507.23569](https://arxiv.org/abs/2507.23569)  
 **Code**: None  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Visual Localization, Privacy Preserving, Gaussian Splatting Feature Fields, Self-Supervised Learning, Pose Optimization
+**Keywords**: Visual Localization, Privacy Preserving, Gaussian Splatting Feature Fields, Self-Supervised Learning, Pose Optimization  
+**Web**: [https://en.papernotes.org/CVPR2025/localization_slam/gaussian_splatting_feature_fields_for_privacy-preserving_visual_localization/](https://en.papernotes.org/CVPR2025/localization_slam/gaussian_splatting_feature_fields_for_privacy-preserving_visual_localization/)  
 
 ## TL;DR
 This paper proposes Gaussian Splatting Feature Fields (GSFFs), which combine the explicit geometry of 3DGS with implicit feature fields. Through self-supervised contrastive learning, they train scale-aware 3D features and 2D encoders, and leverage Delaunay-graph-based spatial clustering to convert features into segmentation labels, achieving high-accuracy non-privacy and privacy-preserving visual localization.

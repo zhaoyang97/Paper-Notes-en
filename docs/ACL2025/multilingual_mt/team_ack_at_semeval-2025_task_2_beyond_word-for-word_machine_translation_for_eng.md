@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8df5feba23777c9f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/team_ack_at_semeval-2025_task_2_beyond_word-for-word_machine_translation_for_eng/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/team_ack_at_semeval-2025_task_2_beyond_word-for-word_machine_translation_for_eng/) for clean math rendering, diagrams, and cross-venue search.
+
 # Team ACK at SemEval-2025 Task 2: Beyond Word-for-Word Machine Translation for English-Korean Pairs
 
 **Conference**: ACL 2025  
 **arXiv**: [2504.20451](https://arxiv.org/abs/2504.20451)  
 **Code**: None  
 **Area**: Multilingual Translation  
-**Keywords**: Machine Translation, English-Korean Translation, Entity Translation, Cultural Adaptation, Evaluation Metrics
+**Keywords**: Machine Translation, English-Korean Translation, Entity Translation, Cultural Adaptation, Evaluation Metrics  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/team_ack_at_semeval-2025_task_2_beyond_word-for-word_machine_translation_for_eng/](https://en.papernotes.org/ACL2025/multilingual_mt/team_ack_at_semeval-2025_task_2_beyond_word-for-word_machine_translation_for_eng/)  
 
 ## TL;DR
 This paper systematically evaluates the performance of 13 models (LLMs + traditional MT) on English-Korean entity-dense text translation in SemEval-2025 Task 2. Through automatic metrics and bilingual human evaluation, it reveals that while LLMs outperform traditional MT, they still generally fail on entity translations requiring cultural adaptation, and establishes a translation error taxonomy.

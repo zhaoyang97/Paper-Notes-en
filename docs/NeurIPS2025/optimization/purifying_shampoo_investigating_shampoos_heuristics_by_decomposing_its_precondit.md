@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0994d99827ffdcd1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/purifying_shampoo_investigating_shampoos_heuristics_by_decomposing_its_precondit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/purifying_shampoo_investigating_shampoos_heuristics_by_decomposing_its_precondit/) for clean math rendering, diagrams, and cross-venue search.
+
 # Purifying Shampoo: Investigating Shampoo's Heuristics by Decomposing its Preconditioner
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.03595](https://arxiv.org/abs/2506.03595)  
 **Code**: Unavailable  
 **Area**: Optimization
-**Keywords**: Shampoo optimizer, preconditioner, Kronecker factor, learning rate grafting, adaptive eigenbasis update
+**Keywords**: Shampoo optimizer, preconditioner, Kronecker factor, learning rate grafting, adaptive eigenbasis update  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/purifying_shampoo_investigating_shampoos_heuristics_by_decomposing_its_precondit/](https://en.papernotes.org/NeurIPS2025/optimization/purifying_shampoo_investigating_shampoos_heuristics_by_decomposing_its_precondit/)  
 
 ## TL;DR
 

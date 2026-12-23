@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cb1b3571574d6282
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/cross-cultural_expert-level_art_critique_evaluation_with_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/cross-cultural_expert-level_art_critique_evaluation_with_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-Cultural Expert-Level Art Critique Evaluation with Vision-Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.07984](https://arxiv.org/abs/2601.07984)  
 **Code**: https://github.com/yha9806/VULCA-Framework  
 **Area**: Multimodal VLM / Cultural Evaluation / Art Critique  
-**Keywords**: Cross-cultural Evaluation, Art Critique, VLM-as-Judge, Human Calibration, Vulca-Bench
+**Keywords**: Cross-cultural Evaluation, Art Critique, VLM-as-Judge, Human Calibration, Vulca-Bench  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/cross-cultural_expert-level_art_critique_evaluation_with_vision-language_models/](https://en.papernotes.org/ACL2026/multimodal_vlm/cross-cultural_expert-level_art_critique_evaluation_with_vision-language_models/)  
 
 ## TL;DR
 This paper proposes Vulca-Bench, a three-tier evaluation framework (Automated Metrics + Single-Judge Scoring + Human Sigmoid Calibration) covering 6 major art traditions, 165 cultural dimensions, and an L1–L5 "visual description → cultural interpretation" hierarchy. For the first time, it quantitatively reveals that across 15 VLMs, "model performance drops significantly in deep cultural interpretation, with a systematic bias toward Western art."

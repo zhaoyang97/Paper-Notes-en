@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5f1b999f9452ffd6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/restyle-tts_relative_and_continuous_style_control_for_zero-shot_speech_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/restyle-tts_relative_and_continuous_style_control_for_zero-shot_speech_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReStyle-TTS: Relative and Continuous Style Control for Zero-Shot Speech Synthesis
 
 **Conference**: ACL2026  
 **arXiv**: [2601.03632](https://arxiv.org/abs/2601.03632)  
 **Code**: https://cucl-2.github.io/Restyle-TTS  
 **Area**: Audio & Speech  
-**Keywords**: Zero-Shot Speech Synthesis, Style Control, LoRA Fusion, Relative Control, Timbre Consistency
+**Keywords**: Zero-Shot Speech Synthesis, Style Control, LoRA Fusion, Relative Control, Timbre Consistency  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/restyle-tts_relative_and_continuous_style_control_for_zero-shot_speech_synthesis/](https://en.papernotes.org/ACL2026/audio_speech/restyle-tts_relative_and_continuous_style_control_for_zero-shot_speech_synthesis/)  
 
 ## TL;DR
 ReStyle-TTS enables zero-shot TTS to break free from the style of the reference audio through decoupled text/reference guidance, continuously scalable Style LoRAs, orthogonal LoRA fusion, and timbre consistency optimization. This allows for relative adjustments of pitch, energy, and emotion while maintaining text intelligibility and speaker timbre.

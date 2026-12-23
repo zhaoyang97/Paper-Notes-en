@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: fd1279445fadec31
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/using_shapley_interactions_to_understand_how_models_use_structure/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/using_shapley_interactions_to_understand_how_models_use_structure/) for clean math rendering, diagrams, and cross-venue search.
+
 # Using Shapley Interactions to Understand How Models Use Structure
 
 **Conference**: ACL 2025  
 **arXiv**: [2403.13106](https://arxiv.org/abs/2403.13106)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Shapley interaction, syntactic structure, multi-word expression, speech model, non-linear representation
+**Keywords**: Shapley interaction, syntactic structure, multi-word expression, speech model, non-linear representation  
+**Web**: [https://en.papernotes.org/ACL2025/others/using_shapley_interactions_to_understand_how_models_use_structure/](https://en.papernotes.org/ACL2025/others/using_shapley_interactions_to_understand_how_models_use_structure/)  
 
 ## TL;DR
 

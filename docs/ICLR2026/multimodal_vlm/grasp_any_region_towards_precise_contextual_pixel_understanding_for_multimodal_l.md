@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 447194ade1274240
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/grasp_any_region_towards_precise_contextual_pixel_understanding_for_multimodal_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/grasp_any_region_towards_precise_contextual_pixel_understanding_for_multimodal_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # Grasp Any Region: Towards Precise, Contextual Pixel Understanding for Multimodal LLMs
 
 **Conference**: ICLR2026  
@@ -21,6 +24,7 @@ content_hash: 447194ade1274240
 **Code**: [GitHub](https://github.com/Haochen-Wang409/Grasp-Any-Region)  
 **Area**: Multimodal VLM  
 **Keywords**: Region-Level MLLM, RoI-Aligned Feature Replay, Multi-Prompt Reasoning, Visual Grounding  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/grasp_any_region_towards_precise_contextual_pixel_understanding_for_multimodal_l/](https://en.papernotes.org/ICLR2026/multimodal_vlm/grasp_any_region_towards_precise_contextual_pixel_understanding_for_multimodal_l/)  
 
 ## TL;DR
 GAR (Grasp Any Region) is proposed to extract high-fidelity local features while maintaining global context via RoI-aligned feature replay. It achieves precise single-region description, multi-region interaction modeling, and complex reasoning, with the 1B model outperforming InternVL3-78B.

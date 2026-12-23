@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 827ccfda54ce7f73
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/towards_comprehensive_scene_understanding_integrating_first_and_third-person_vie/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/towards_comprehensive_scene_understanding_integrating_first_and_third-person_vie/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Comprehensive Scene Understanding: Integrating First and Third-Person Views for LVLMs
 
 **Conference**: NeurIPS 2025 (Spotlight)
 **arXiv**: [2505.21955](https://arxiv.org/abs/2505.21955)  
 **Code**: Available ([https://github.com/Leeinsu1/Towards-Comprehensive-Scene-Understanding](https://github.com/Leeinsu1/Towards-Comprehensive-Scene-Understanding))  
 **Area**: Multimodal VLM / Scene Understanding
-**Keywords**: Multi-view understanding, egocentric view, exocentric view, scene graph, VQA, CoT
+**Keywords**: Multi-view understanding, egocentric view, exocentric view, scene graph, VQA, CoT  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/towards_comprehensive_scene_understanding_integrating_first_and_third-person_vie/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/towards_comprehensive_scene_understanding_integrating_first_and_third-person_vie/)  
 
 ## TL;DR
 

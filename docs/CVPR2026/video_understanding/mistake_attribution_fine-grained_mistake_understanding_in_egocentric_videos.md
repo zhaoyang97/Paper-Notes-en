@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 30435286c7d0a238
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/mistake_attribution_fine-grained_mistake_understanding_in_egocentric_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/mistake_attribution_fine-grained_mistake_understanding_in_egocentric_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mistake Attribution: Fine-Grained Mistake Understanding in Egocentric Videos
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.20525](https://arxiv.org/abs/2511.20525)  
 **Code**: [https://yayuanli.github.io/MATT](https://yayuanli.github.io/MATT)  
 **Area**: Video Understanding  
-**Keywords**: Mistake Attribution, Egocentric Video, Semantic Role Labeling, Spatio-Temporal Localization, Instruction Alignment
+**Keywords**: Mistake Attribution, Egocentric Video, Semantic Role Labeling, Spatio-Temporal Localization, Instruction Alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/mistake_attribution_fine-grained_mistake_understanding_in_egocentric_videos/](https://en.papernotes.org/CVPR2026/video_understanding/mistake_attribution_fine-grained_mistake_understanding_in_egocentric_videos/)  
 
 ## TL;DR
 

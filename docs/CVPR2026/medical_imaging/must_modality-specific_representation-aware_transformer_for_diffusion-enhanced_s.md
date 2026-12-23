@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 14c3a65cb0bfd445
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/must_modality-specific_representation-aware_transformer_for_diffusion-enhanced_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/must_modality-specific_representation-aware_transformer_for_diffusion-enhanced_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # MUST: Modality-Specific Representation-Aware Transformer for Diffusion-Enhanced Survival Prediction with Missing Modality
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.26071](https://arxiv.org/abs/2603.26071)  
 **Code**: [Project Page](https://kylekwkim.github.io/MUST/)  
 **Area**: Medical Imaging
-**Keywords**: Survival Prediction, Missing Modality, Algebraic Decomposition, Latent Diffusion Models, Multimodal Fusion
+**Keywords**: Survival Prediction, Missing Modality, Algebraic Decomposition, Latent Diffusion Models, Multimodal Fusion  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/must_modality-specific_representation-aware_transformer_for_diffusion-enhanced_s/](https://en.papernotes.org/CVPR2026/medical_imaging/must_modality-specific_representation-aware_transformer_for_diffusion-enhanced_s/)  
 
 ## TL;DR
 

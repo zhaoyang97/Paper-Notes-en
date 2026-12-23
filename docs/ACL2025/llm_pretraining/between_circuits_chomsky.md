@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c14ddfa89feb8e66
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_pretraining/between_circuits_chomsky/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_pretraining/between_circuits_chomsky/) for clean math rendering, diagrams, and cross-venue search.
+
 # Between Circuits and Chomsky: Pre-pretraining on Formal Languages Imparts Linguistic Biases
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.19249](https://arxiv.org/abs/2502.19249)  
 **Code**: [GitHub](https://github.com/michahu/pre-pretraining)  
 **Area**: LLM Pre-training  
-**Keywords**: pre-pretraining, formal languages, Chomsky hierarchy, circuit complexity, inductive bias
+**Keywords**: pre-pretraining, formal languages, Chomsky hierarchy, circuit complexity, inductive bias  
+**Web**: [https://en.papernotes.org/ACL2025/llm_pretraining/between_circuits_chomsky/](https://en.papernotes.org/ACL2025/llm_pretraining/between_circuits_chomsky/)  
 
 ## TL;DR
 

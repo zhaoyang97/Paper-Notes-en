@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 09fe7fb22df15add
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/tempr1_improving_temporal_understanding_of_mllms_via_temporal-aware_multi-task_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/tempr1_improving_temporal_understanding_of_mllms_via_temporal-aware_multi-task_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # TempR1: Improving Temporal Understanding of MLLMs via Temporal-Aware Multi-Task Reinforcement Learning
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 09fe7fb22df15add
 **Code**: None  
 **Area**: Multimodal VLM  
 **Keywords**: Video Temporal Understanding, Multi-modal Large Language Models, Reinforcement Learning, GRPO, Multi-task Reward Design  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/tempr1_improving_temporal_understanding_of_mllms_via_temporal-aware_multi-task_r/](https://en.papernotes.org/CVPR2026/multimodal_vlm/tempr1_improving_temporal_understanding_of_mllms_via_temporal-aware_multi-task_r/)  
 
 ## TL;DR
 TempR1 unifies five video temporal tasks (Temporal Grounding TG, Dense Temporal Grounding DTG, Temporal Action Localization TAL, Video Highlight Detection VHD, and Grounded Video QA GVQA) into a multi-task reinforcement learning framework based on GRPO. The key lies in designing localization rewards based on three types of "predicted interval ↔ ground-truth instance" mappings (one-to-one, many-to-one, and many-to-many). It achieves new SOTA results across five benchmarks, demonstrating positive synergy where multi-task joint training benefits individual tasks.

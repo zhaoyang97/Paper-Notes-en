@@ -13,6 +13,9 @@ tags:
   - "Critical-Path Latency"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_reasoning/the_era_of_agentic_organization_learning_to_organize_with_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_reasoning/the_era_of_agentic_organization_learning_to_organize_with_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Era of Agentic Organization: Learning to Organize with Language Models
 
 **Conference**: NeurIPS 2026  
@@ -20,6 +23,7 @@ tags:
 **Code**: [https://aka.ms/GeneralAI](https://aka.ms/GeneralAI)  
 **Area**: LLM Reasoning  
 **Keywords**: Agentic Organization, Asynchronous Thinking, Reinforcement Learning, Fork-Join Protocol, Critical-Path Latency  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_reasoning/the_era_of_agentic_organization_learning_to_organize_with_language_models/](https://en.papernotes.org/NeurIPS2026/llm_reasoning/the_era_of_agentic_organization_learning_to_organize_with_language_models/)  
 
 ## TL;DR
 

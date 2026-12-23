@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e394656e16267cd4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/can_llms_identify_critical_limitations_within_scientific_research_a_systematic_e/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/can_llms_identify_critical_limitations_within_scientific_research_a_systematic_e/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can LLMs Identify Critical Limitations within Scientific Research? A Systematic Evaluation on AI Research Papers
 
 **Conference**: ACL 2025  
 **arXiv**: [2507.02694](https://arxiv.org/abs/2507.02694)  
 **Code**: [yale-nlp/LimitGen](https://github.com/yale-nlp/LimitGen)  
 **Area**: LLM/NLP  
-**Keywords**: Peer review, paper limitation identification, LLM evaluation, RAG enhancement, benchmark
+**Keywords**: Peer review, paper limitation identification, LLM evaluation, RAG enhancement, benchmark  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/can_llms_identify_critical_limitations_within_scientific_research_a_systematic_e/](https://en.papernotes.org/ACL2025/llm_nlp/can_llms_identify_critical_limitations_within_scientific_research_a_systematic_e/)  
 
 ## TL;DR
 

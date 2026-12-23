@@ -15,13 +15,17 @@ content_hash: 731fe064eb99c024
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/adaptive_bregman_alternating_projections_for_feasible_gromov-wasserstein_learnin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/adaptive_bregman_alternating_projections_for_feasible_gromov-wasserstein_learnin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Bregman Alternating Projections for Feasible Gromov-Wasserstein Learning
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.04264](https://arxiv.org/abs/2610.04264)  
 **OpenReview**: [https://openreview.net/forum?id=mYWME88DoS](https://openreview.net/forum?id=mYWME88DoS)  
 **Area**: Optimization  
-**Keywords**: Gromov-Wasserstein, Bregman alternating projections, Sinkhorn scaling, nonconvex optimization, graph alignment
+**Keywords**: Gromov-Wasserstein, Bregman alternating projections, Sinkhorn scaling, nonconvex optimization, graph alignment  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/adaptive_bregman_alternating_projections_for_feasible_gromov-wasserstein_learnin/](https://en.papernotes.org/ICLR2027/optimization/adaptive_bregman_alternating_projections_for_feasible_gromov-wasserstein_learnin/)  
 
 ## TL;DR
 To eliminate the persistent $O(1/\rho)$ marginal feasibility gap and relaxed-only stationarity of fixed-penalty KL-BAPG for Gromov-Wasserstein (GW) optimization, this paper introduces Adaptive KL-BAPG (A-KL-BAPG), pairing a finite fixed-penalty burn-in with a logarithmically expanding projective-diameter guard and backtracking; it guarantees vanishing infeasibility, an $O(1/\log N)$ best-iterate corrected residual bound, and stationary accumulation points for the original GW problem without inner projection subproblems, while sharply cutting feasibility and stationarity errors on graph alignment and heterogeneous domain adaptation.

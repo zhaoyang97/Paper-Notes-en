@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c9c79a6a1aeb69ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/truth_knows_no_language_evaluating_truthfulness_beyond_english/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/truth_knows_no_language_evaluating_truthfulness_beyond_english/) for clean math rendering, diagrams, and cross-venue search.
+
 # Truth Knows No Language: Evaluating Truthfulness Beyond English
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.09387](https://arxiv.org/abs/2502.09387)  
 **Code**: [github.com/hitz-zentroa/truthfulqa-multi](https://github.com/hitz-zentroa/truthfulqa-multi)  
 **Area**: LLM Safety  
-**Keywords**: Truthfulness evaluation, TruthfulQA, Multilingual, LLM-as-a-Judge, Low-resource languages
+**Keywords**: Truthfulness evaluation, TruthfulQA, Multilingual, LLM-as-a-Judge, Low-resource languages  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/truth_knows_no_language_evaluating_truthfulness_beyond_english/](https://en.papernotes.org/ACL2025/llm_safety/truth_knows_no_language_evaluating_truthfulness_beyond_english/)  
 
 ## TL;DR
 

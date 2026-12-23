@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 213345ca96f6e4ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/code_intelligence/personality_guided_code_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/code_intelligence/personality_guided_code_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Personality-Guided Code Generation Using Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2411.00006](https://arxiv.org/abs/2411.00006)  
 **Code**: [GitHub](https://github.com/IanWalls/Persona-Code)  
 **Area**: Code Intelligence  
-**Keywords**: code generation, personality, MBTI, prompt engineering, role-playing
+**Keywords**: code generation, personality, MBTI, prompt engineering, role-playing  
+**Web**: [https://en.papernotes.org/ACL2025/code_intelligence/personality_guided_code_gen/](https://en.papernotes.org/ACL2025/code_intelligence/personality_guided_code_gen/)  
 
 ## TL;DR
 

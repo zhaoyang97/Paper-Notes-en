@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 938860be370f3c60
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_pretraining/synthesizing_post-training_data_for_llms_through_multi-agent_simulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_pretraining/synthesizing_post-training_data_for_llms_through_multi-agent_simulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Synthesizing Post-Training Data for LLMs through Multi-Agent Simulation
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.14251](https://arxiv.org/abs/2410.14251)  
 **Code**: None  
 **Area**: LLM Pre-training  
-**Keywords**: Multi-Agent Simulation, Post-Training Data Synthesis, Social Simulation, Instruction Tuning, Scenario-Driven
+**Keywords**: Multi-Agent Simulation, Post-Training Data Synthesis, Social Simulation, Instruction Tuning, Scenario-Driven  
+**Web**: [https://en.papernotes.org/ACL2025/llm_pretraining/synthesizing_post-training_data_for_llms_through_multi-agent_simulation/](https://en.papernotes.org/ACL2025/llm_pretraining/synthesizing_post-training_data_for_llms_through_multi-agent_simulation/)  
 
 ## TL;DR
 

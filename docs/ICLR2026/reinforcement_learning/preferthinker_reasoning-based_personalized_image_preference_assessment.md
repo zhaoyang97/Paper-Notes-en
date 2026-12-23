@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: f09c2ccaea9bf7ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/preferthinker_reasoning-based_personalized_image_preference_assessment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/preferthinker_reasoning-based_personalized_image_preference_assessment/) for clean math rendering, diagrams, and cross-venue search.
+
 # PreferThinker: Reasoning-based Personalized Image Preference Assessment
 
 **Conference**: ICLR2024  
@@ -23,6 +26,7 @@ content_hash: f09c2ccaea9bf7ca
 **Code**: [Project Page](https://preferthinker.github.io/)  
 **Area**: Reinforcement Learning  
 **Keywords**: personalized preference assessment, reasoning, GRPO, predict-then-assess, visual preference profile, CoT  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/preferthinker_reasoning-based_personalized_image_preference_assessment/](https://en.papernotes.org/ICLR2026/reinforcement_learning/preferthinker_reasoning-based_personalized_image_preference_assessment/)  
 
 ## TL;DR
 The paper proposes PreferThinker, which connects diverse users through universal visual preference profiles and adopts a "predict-then-assess" CoT reasoning paradigm for interpretable personalized image preference assessment. Combined with cold-start SFT + GRPO reinforcement learning and a similarity-aware prediction reward, the 7B model outperforms GPT-4o (+5.2%) and Claude 3.7 (+5.1%).

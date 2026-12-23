@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9312184a46ecebdb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/tadarag_task_adaptive_retrieval-augmented_generation_via_on-the-fly_knowledge_gr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/tadarag_task_adaptive_retrieval-augmented_generation_via_on-the-fly_knowledge_gr/) for clean math rendering, diagrams, and cross-venue search.
+
 # TAdaRAG: Task Adaptive Retrieval-Augmented Generation via On-the-Fly Knowledge Graph Construction
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.12520](https://arxiv.org/abs/2511.12520)  
 **Code**: [github.com/IAAR-Shanghai/TAdaRAG](https://github.com/IAAR-Shanghai/TAdaRAG)  
 **Area**: Reinforcement Learning
-**Keywords**: RAG, Knowledge Graph, Task Adaptation, REINFORCE, Long-context Understanding
+**Keywords**: RAG, Knowledge Graph, Task Adaptation, REINFORCE, Long-context Understanding  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/tadarag_task_adaptive_retrieval-augmented_generation_via_on-the-fly_knowledge_gr/](https://en.papernotes.org/AAAI2026/reinforcement_learning/tadarag_task_adaptive_retrieval-augmented_generation_via_on-the-fly_knowledge_gr/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f29a37871e2b9977
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/odutqa-mdc_a_task_for_open-domain_underspecified_tabular_qa_with_multi-turn_dial/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/odutqa-mdc_a_task_for_open-domain_underspecified_tabular_qa_with_multi-turn_dial/) for clean math rendering, diagrams, and cross-venue search.
+
 # ODUTQA-MDC: A Task for Open-Domain Underspecified Tabular QA with Multi-turn Dialogue-based Clarification
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.10159](https://arxiv.org/abs/2604.10159)  
 **Code**: [GitHub](https://github.com/jensenw1/ODUTQA-MDC)  
 **Area**: LLM Agent  
-**Keywords**: Tabular QA, Ambiguous Query Clarification, Multi-turn Dialogue, Multi-agent Framework, Text-to-SQL
+**Keywords**: Tabular QA, Ambiguous Query Clarification, Multi-turn Dialogue, Multi-agent Framework, Text-to-SQL  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/odutqa-mdc_a_task_for_open-domain_underspecified_tabular_qa_with_multi-turn_dial/](https://en.papernotes.org/ACL2026/llm_agent/odutqa-mdc_a_task_for_open-domain_underspecified_tabular_qa_with_multi-turn_dial/)  
 
 ## TL;DR
 This paper proposes the ODUTQA-MDC task and benchmark, systematically investigating the detection and multi-turn dialogue clarification of user query ambiguity in open-domain scenarios for the first time. It constructs a large-scale dataset containing 25,105 QA pairs and designs the MAIC-TQA multi-agent framework to perform end-to-end "detection-clarification-reasoning" tabular QA.

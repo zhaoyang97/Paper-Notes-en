@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8df1e07a7041fae6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/physics/deep_electromagnetic_structure_design_under_limited_evaluation_budgets/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/physics/deep_electromagnetic_structure_design_under_limited_evaluation_budgets/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deep Electromagnetic Structure Design Under Limited Evaluation Budgets
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.19384](https://arxiv.org/abs/2506.19384)  
 **Code**: None  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Electromagnetic structure design, Quadtree search, Surrogate model, Limited evaluation budget, Sample selection
+**Keywords**: Electromagnetic structure design, Quadtree search, Surrogate model, Limited evaluation budget, Sample selection  
+**Web**: [https://en.papernotes.org/ICML2025/physics/deep_electromagnetic_structure_design_under_limited_evaluation_budgets/](https://en.papernotes.org/ICML2025/physics/deep_electromagnetic_structure_design_under_limited_evaluation_budgets/)  
 
 ## TL;DR
 

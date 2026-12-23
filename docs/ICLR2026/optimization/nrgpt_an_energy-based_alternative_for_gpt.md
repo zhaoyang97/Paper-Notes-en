@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1480a9c2536e5c14
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/nrgpt_an_energy-based_alternative_for_gpt/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/nrgpt_an_energy-based_alternative_for_gpt/) for clean math rendering, diagrams, and cross-venue search.
+
 # NRGPT: An Energy-based Alternative for GPT
 
 **Conference**: ICLR 2026  
 **arXiv**: [2512.16762](https://arxiv.org/abs/2512.16762)  
 **Code**: None  
 **Area**: Optimization  
-**Keywords**: Energy-based models, GPT, Autoregressive, Gradient descent inference, Asymptotic stability
+**Keywords**: Energy-based models, GPT, Autoregressive, Gradient descent inference, Asymptotic stability  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/nrgpt_an_energy-based_alternative_for_gpt/](https://en.papernotes.org/ICLR2026/optimization/nrgpt_an_energy-based_alternative_for_gpt/)  
 
 ## TL;DR
 

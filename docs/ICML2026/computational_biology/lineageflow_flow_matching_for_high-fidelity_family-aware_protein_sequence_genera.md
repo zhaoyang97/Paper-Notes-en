@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c26c631c5d68d237
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/computational_biology/lineageflow_flow_matching_for_high-fidelity_family-aware_protein_sequence_genera/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/computational_biology/lineageflow_flow_matching_for_high-fidelity_family-aware_protein_sequence_genera/) for clean math rendering, diagrams, and cross-venue search.
+
 # LineageFlow: Flow Matching for High-Fidelity Family-Aware Protein Sequence Generation
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.22252](https://arxiv.org/abs/2205.22252)  
 **Code**: https://github.com/Jinx-byebye/LineageFlow (Available)  
 **Area**: Protein Generation / Flow Matching / Phylogenetic Priors  
-**Keywords**: Flow Matching, Dirichlet Prior, Ancestral Sequence Reconstruction, Protein Family, Directed Evolution
+**Keywords**: Flow Matching, Dirichlet Prior, Ancestral Sequence Reconstruction, Protein Family, Directed Evolution  
+**Web**: [https://en.papernotes.org/ICML2026/computational_biology/lineageflow_flow_matching_for_high-fidelity_family-aware_protein_sequence_genera/](https://en.papernotes.org/ICML2026/computational_biology/lineageflow_flow_matching_for_high-fidelity_family-aware_protein_sequence_genera/)  
 
 ## TL;DR
 The universal uniform/mask noise prior is replaced with a family-specific Dirichlet prior obtained via Ancestral Sequence Reconstruction (ASR). This allows Dirichlet flow matching to perform structured mutations starting from an "evolved scaffold," followed by a mutate–select–amplify rerouting at an intermediate timestep. Across 8,886 Pfam families, this approach pushes family recognition accuracy close to natural sequences (95.3% vs. 96.6%) while maintaining high novelty and folding confidence.

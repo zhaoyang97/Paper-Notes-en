@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e0ee35863392bbdb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/vlm_efficiency/quantized_prompt_for_efficient_generalization_of_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/vlm_efficiency/quantized_prompt_for_efficient_generalization_of_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quantized Prompt for Efficient Generalization of Vision-Language Models
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.10704](https://arxiv.org/abs/2407.10704)  
 **Code**: [GitHub](https://github.com)  
 **Area**: Multimodal VLM  
-**Keywords**: Quantization, prompt tuning, generalization, vision-language models, parameter-efficient fine-tuning
+**Keywords**: Quantization, prompt tuning, generalization, vision-language models, parameter-efficient fine-tuning  
+**Web**: [https://en.papernotes.org/ECCV2024/vlm_efficiency/quantized_prompt_for_efficient_generalization_of_vision-language_models/](https://en.papernotes.org/ECCV2024/vlm_efficiency/quantized_prompt_for_efficient_generalization_of_vision-language_models/)  
 
 ## TL;DR
 By treating quantization error as a form of regularization noise, this work applies ultra-low-bit quantization (down to 1-bit) to the learnable prompts of VLMs. This significantly reduces storage overhead (up to $16\times$ compression) while markedly improving the model's generalization capability to unseen classes. QCoOp achieves superior performance over various state-of-the-art (SOTA) methods using only 0.26KB of storage.

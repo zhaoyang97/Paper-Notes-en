@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: cd15f2abd7ae76c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/verified_critical_step_optimization_for_llm_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/verified_critical_step_optimization_for_llm_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Verified Critical Step Optimization for LLM Agents
 
 **Conference**: ACL2026 Findings  
@@ -21,6 +24,7 @@ content_hash: cd15f2abd7ae76c4
 **Code**: https://github.com/kiaia/CSO; https://github.com/Tencent/CognitiveKernel-Pro  
 **Area**: LLM Agent  
 **Keywords**: LLM Agent, Critical Step Optimization, DPO, Process Reward Model, Credit Assignment  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/verified_critical_step_optimization_for_llm_agents/](https://en.papernotes.org/ACL2026/llm_agent/verified_critical_step_optimization_for_llm_agents/)  
 
 ## TL;DR
 CSO identifies "verified critical steps" from an agent's own failed trajectories where "changing a single action leads to task success." It constructs DPO preference pairs only at these critical decision points, enhancing the post-training performance of long-horizon LLM agents with fewer and more reliable supervisory signals.

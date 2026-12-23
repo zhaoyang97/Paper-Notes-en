@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6056b6e90c89f8b3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/time_series/test_of_time_rethinking_temporal_signal_of_benchmark_contamination/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/time_series/test_of_time_rethinking_temporal_signal_of_benchmark_contamination/) for clean math rendering, diagrams, and cross-venue search.
+
 # Test of Time: Rethinking Temporal Signal of Benchmark Contamination
 
 **Conference**: ACL2026  
 **arXiv**: [2509.00072](https://arxiv.org/abs/2509.00072)  
 **Code**: None  
 **Area**: LLM Evaluation / Benchmark Contamination / Temporal Analysis  
-**Keywords**: Benchmark Contamination, Temporal Signal, LLM Evaluation, Question Rephrasing, Influence Function
+**Keywords**: Benchmark Contamination, Temporal Signal, LLM Evaluation, Question Rephrasing, Influence Function  
+**Web**: [https://en.papernotes.org/ACL2026/time_series/test_of_time_rethinking_temporal_signal_of_benchmark_contamination/](https://en.papernotes.org/ACL2026/time_series/test_of_time_rethinking_temporal_signal_of_benchmark_contamination/)  
 
 ## TL;DR
 This paper demonstrates that "performance decay after cutoff" is not robust evidence of benchmark contamination: as long as the same set of source documents is converted from original fill-in-the-blank questions to LLM-rephrased questions, the temporal decay signal changes significantly or even disappears.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2f6e7d1a4d45a90a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_agent/adapaction_adaptive_target_action_backdoor_attack_against_gui_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_agent/adapaction_adaptive_target_action_backdoor_attack_against_gui_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdapAction: Adaptive Target Action Backdoor Attack against GUI Agents
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 2f6e7d1a4d45a90a
 **Code**: To be confirmed  
 **Area**: Agent / AI Security  
 **Keywords**: GUI Agent, Backdoor Attack, Context-Aware, Policy Distillation, MLLM Security  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_agent/adapaction_adaptive_target_action_backdoor_attack_against_gui_agents/](https://en.papernotes.org/CVPR2026/llm_agent/adapaction_adaptive_target_action_backdoor_attack_against_gui_agents/)  
 
 ## TL;DR
 For MLLM-driven GUI agents, this work replaces traditional "trigger $\rightarrow$ fixed action" backdoors with "trigger $\rightarrow$ context-adaptive malicious action." An adversarial teacher LLM generates structured malicious reasoning trajectories, which are distilled into the target agent via SFT. This enables the agent, when triggered, to autonomously select a malicious operation that appears perfectly reasonable given the current interface and instruction, pushing the attack success rate to 100% while bypassing multi-principle LLM defenses and maintaining normal task utility.

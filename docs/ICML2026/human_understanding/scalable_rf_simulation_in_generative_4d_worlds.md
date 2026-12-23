@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7fb2ea1bacd11bb8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/human_understanding/scalable_rf_simulation_in_generative_4d_worlds/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/human_understanding/scalable_rf_simulation_in_generative_4d_worlds/) for clean math rendering, diagrams, and cross-venue search.
+
 # WaveVerse: Scalable RF Simulation in Generative 4D Worlds
 
 **Conference**: ICML 2026  
 **arXiv**: [2508.12176](https://arxiv.org/abs/2508.12176)  
 **Code**: Open-sourced (available via paper webpage)  
 **Area**: Signal and Communication / RF Sensing / Synthetic Data Generation  
-**Keywords**: RF Sensing, mmWave, Phase-Coherent Ray Tracing, 4D World Generation, Human Motion Generation
+**Keywords**: RF Sensing, mmWave, Phase-Coherent Ray Tracing, 4D World Generation, Human Motion Generation  
+**Web**: [https://en.papernotes.org/ICML2026/human_understanding/scalable_rf_simulation_in_generative_4d_worlds/](https://en.papernotes.org/ICML2026/human_understanding/scalable_rf_simulation_in_generative_4d_worlds/)  
 
 ## TL;DR
 WaveVerse integrates LLM-driven "4D indoor scene + human motion" generation with a physical ray tracer that preserves spatiotemporal phase coherence into a prompt-to-RF signal pipeline. It significantly enhances downstream RF imaging and activity recognition tasks using synthetic data, with performance scaling continuously as simulation volume increases, unlike existing methods that saturate.

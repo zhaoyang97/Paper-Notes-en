@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8aaa1f0f525524f7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/music-aligned_holistic_3d_dance_generation_via_hierarchical_motion_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/music-aligned_holistic_3d_dance_generation_via_hierarchical_motion_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Music-Aligned Holistic 3D Dance Generation via Hierarchical Motion Modeling
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.14915](https://arxiv.org/abs/2507.14915)  
 **Code**: [Project Page](https://xjli360.github.io/SoulDance)  
 **Area**: image_generation (3D Dance Generation)
-**Keywords**: dance generation, music alignment, whole-body motion, hierarchical residual vector quantization, cross-modal retrieval
+**Keywords**: dance generation, music alignment, whole-body motion, hierarchical residual vector quantization, cross-modal retrieval  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/music-aligned_holistic_3d_dance_generation_via_hierarchical_motion_modeling/](https://en.papernotes.org/ICCV2025/image_generation/music-aligned_holistic_3d_dance_generation_via_hierarchical_motion_modeling/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 00a695890b65d291
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/graph_learning/what_structural_inductive_bias_helps_transformers_reason_over_knowledge_graphs_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/graph_learning/what_structural_inductive_bias_helps_transformers_reason_over_knowledge_graphs_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # What Structural Inductive Bias Helps Transformers Reason Over Knowledge Graphs? A Study with Tabula RASA
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 00a695890b65d291
 **Code**: No public code  
 **Area**: Graph Learning / Knowledge Graph Reasoning  
 **Keywords**: Knowledge Graph Question Answering (KGQA), Graph Transformer, Sparse Attention, Structural Inductive Bias, Multi-hop Reasoning  
+**Web**: [https://en.papernotes.org/ICML2026/graph_learning/what_structural_inductive_bias_helps_transformers_reason_over_knowledge_graphs_a/](https://en.papernotes.org/ICML2026/graph_learning/what_structural_inductive_bias_helps_transformers_reason_over_knowledge_graphs_a/)  
 
 ## TL;DR
 This paper employs RASA, a minimalist and decomposable Graph Transformer variant, to conduct controlled experiments. It finds that the most effective structural inductive bias in multi-hop KGQA stems from topological constraints provided by adjacency masks, rather than learnable relation parameters such as relation-type bias, query scaling, or value gating.

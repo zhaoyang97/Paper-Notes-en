@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 11ce2715da6e2867
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/mindpilot_closed-loop_visual_stimulation_optimization_for_brain_modulation_with_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/mindpilot_closed-loop_visual_stimulation_optimization_for_brain_modulation_with_/) for clean math rendering, diagrams, and cross-venue search.
+
 # MindPilot: Closed-loop Visual Stimulation Optimization for Brain Modulation with EEG-guided Diffusion
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 11ce2715da6e2867
 **Code**: [https://github.com/ncclab-sustech/MindPilot](https://github.com/ncclab-sustech/MindPilot)  
 **Area**: Computational Neuroscience / Brain-Computer Interface / EEG-guided Generation  
 **Keywords**: EEG, Closed-loop Brain Modulation, Black-box Optimization, Diffusion Models, Visual Stimulation Design  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/mindpilot_closed-loop_visual_stimulation_optimization_for_brain_modulation_with_/](https://en.papernotes.org/ICLR2026/computational_biology/mindpilot_closed-loop_visual_stimulation_optimization_for_brain_modulation_with_/)  
 
 ## TL;DR
 MindPilot treats the human brain as a non-differentiable black-box function. By using non-invasive EEG signals as optimization feedback paired with a "pseudo-model" to provide surrogate gradients, it iteratively generates or retrieves natural images to drive neural states toward specified targets. This work validates the feasibility of "reverse-modulating the brain with images" across both semantic and spectral neural objectives for the first time.

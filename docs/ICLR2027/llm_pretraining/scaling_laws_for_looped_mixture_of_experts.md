@@ -13,13 +13,18 @@ date: 2026-12-19
 content_hash: 7807dd0ff18fd880
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_pretraining/scaling_laws_for_looped_mixture_of_experts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_pretraining/scaling_laws_for_looped_mixture_of_experts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Laws for Looped Mixture of Experts
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.40316](https://arxiv.org/abs/2609.40316)  
 **OpenReview**: [https://openreview.net/forum?id=wvQiB7TLyy](https://openreview.net/forum?id=wvQiB7TLyy)  
 **Area**: LLM Pretraining  
-**Keywords**: Scaling Laws, Looped Transformer, Mixture of Experts, Parameter-Efficient Scaling, Test-Time Compute
+**Keywords**: Scaling Laws, Looped Transformer, Mixture of Experts, Parameter-Efficient Scaling, Test-Time Compute  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_pretraining/scaling_laws_for_looped_mixture_of_experts/](https://en.papernotes.org/ICLR2027/llm_pretraining/scaling_laws_for_looped_mixture_of_experts/)  
 
 ## TL;DR
 This paper introduces Loop Scaling Laws, the first unified scaling law to jointly model model size, data, recurrence depth, and MoE sparsity via a bounded, sparsity-conditional effective-parameter mapping, accurately predicting held-out pretraining loss, guiding compute- and memory-optimal looped MoE architecture selection, and showing at trillion-token scale that a looped MoE matches a 2x larger non-looped MoE on reasoning benchmarks while enabling on-demand test-time scaling.

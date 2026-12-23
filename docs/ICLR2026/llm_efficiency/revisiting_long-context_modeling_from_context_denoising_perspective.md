@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ba97fe47e638f591
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/revisiting_long-context_modeling_from_context_denoising_perspective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/revisiting_long-context_modeling_from_context_denoising_perspective/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting Long-context Modeling from Context Denoising Perspective
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: ba97fe47e638f591
 **Code**: https://github.com/LCM-Lab/context-denoising-training  
 **Area**: LLM Efficiency  
 **Keywords**: Long-context Modeling, Context Denoising, Integrated Gradients, Key Token Detection, Post-training  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/revisiting_long-context_modeling_from_context_denoising_perspective/](https://en.papernotes.org/ICLR2026/llm_efficiency/revisiting_long-context_modeling_from_context_denoising_perspective/)  
 
 ## TL;DR
 This paper treats long-context modeling as a "signal denoising" problem: it uses Integrated Gradient (IG) scores to precisely locate critical tokens that truly influence predictions and employs a lightweight denoising strategy, CDT, to suppress irrelevant tokens at the input. This allows an 8B open-source model to achieve a score of 50.92 on LongBench-E, nearing GPT-4o's 51.00.

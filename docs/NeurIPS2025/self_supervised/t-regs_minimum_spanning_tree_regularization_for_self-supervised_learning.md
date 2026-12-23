@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f1481b289b257334
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/self_supervised/t-regs_minimum_spanning_tree_regularization_for_self-supervised_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/self_supervised/t-regs_minimum_spanning_tree_regularization_for_self-supervised_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # T-REGS: Minimum Spanning Tree Regularization for Self-Supervised Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.23484](https://arxiv.org/abs/2510.23484)  
 **Code**: [GitHub](https://github.com/) (available)  
 **Area**: Self-Supervised Learning / Representation Learning / Regularization
-**Keywords**: self-supervised learning, minimum spanning tree, dimensional collapse, uniformity, regularization
+**Keywords**: self-supervised learning, minimum spanning tree, dimensional collapse, uniformity, regularization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/self_supervised/t-regs_minimum_spanning_tree_regularization_for_self-supervised_learning/](https://en.papernotes.org/NeurIPS2025/self_supervised/t-regs_minimum_spanning_tree_regularization_for_self-supervised_learning/)  
 
 ## TL;DR
 This paper proposes T-REGS — a self-supervised learning regularization framework based on maximizing the length of the minimum spanning tree (MST). The authors theoretically prove that the method simultaneously prevents dimensional collapse and promotes uniform distribution of representations on compact Riemannian manifolds, with empirical validation on standard JE-SSL benchmarks.

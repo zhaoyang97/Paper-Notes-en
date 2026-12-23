@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ade3c858994f0bf2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/vlsbench_unveiling_visual_leakage_in_multimodal_safety/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/vlsbench_unveiling_visual_leakage_in_multimodal_safety/) for clean math rendering, diagrams, and cross-venue search.
+
 # VLSBench: Unveiling Visual Leakage in Multimodal Safety
 
 **Conference**: ACL 2025  
 **arXiv**: [2411.19939](https://arxiv.org/abs/2411.19939)  
 **Code**: [github](https://github.com/AI45Lab/VLSBench)  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Safety, Visual Information Leakage, Safety Benchmark, MLLM Alignment, Multimodal Evaluation
+**Keywords**: Multimodal Safety, Visual Information Leakage, Safety Benchmark, MLLM Alignment, Multimodal Evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/vlsbench_unveiling_visual_leakage_in_multimodal_safety/](https://en.papernotes.org/ACL2025/multimodal_vlm/vlsbench_unveiling_visual_leakage_in_multimodal_safety/)  
 
 ## TL;DR
 

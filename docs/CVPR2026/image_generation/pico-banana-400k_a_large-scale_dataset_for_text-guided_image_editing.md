@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b0063eb0b02a8b7c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/pico-banana-400k_a_large-scale_dataset_for_text-guided_image_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/pico-banana-400k_a_large-scale_dataset_for_text-guided_image_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pico-Banana-400K: A Large-Scale Dataset for Text-Guided Image Editing
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: b0063eb0b02a8b7c
 **Code**: Dataset publicly released (The paper states it is publicly released, though no specific repository link is provided in the main text ⚠️ Subject to the original text)  
 **Area**: Diffusion Models / Image Editing / Datasets  
 **Keywords**: Instruction-based Image Editing, Synthetic Dataset, MLLM Evaluation, Preference Pairs, Multi-turn Editing  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/pico-banana-400k_a_large-scale_dataset_for_text-guided_image_editing/](https://en.papernotes.org/CVPR2026/image_generation/pico-banana-400k_a_large-scale_dataset_for_text-guided_image_editing/)  
 
 ## TL;DR
 The authors utilized Nano-Banana (Gemini-2.5-Flash-Image) to batch-generate approximately 400,000 instruction-based image editing samples on real photos from OpenImages. Using Gemini-2.5-Pro for automated quality inspection, they constructed Pico-Banana-400K, an open-source dataset covering 35 editing types that supports single-turn SFT, preference learning, and multi-turn editing research.

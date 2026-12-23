@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: df19a5b0184cb140
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/enhancing_graph_classification_robustness_with_singular_pooling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/enhancing_graph_classification_robustness_with_singular_pooling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Graph Classification Robustness with Singular Pooling
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.22643](https://arxiv.org/abs/2510.22643)  
 **Code**: [GitHub](https://github.com/king/rs-pool)  
 **Area**: Safety  
-**Keywords**: GNN robustness, graph classification, pooling, adversarial attacks, singular value decomposition
+**Keywords**: GNN robustness, graph classification, pooling, adversarial attacks, singular value decomposition  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/enhancing_graph_classification_robustness_with_singular_pooling/](https://en.papernotes.org/NeurIPS2025/llm_safety/enhancing_graph_classification_robustness_with_singular_pooling/)  
 
 ## TL;DR
 This paper presents the first systematic analysis of how flat pooling operators (Sum/Avg/Max) affect adversarial robustness in graph classification. It derives adversarial risk upper bounds for each operator and proposes RS-Pool—a method that constructs graph-level representations from the dominant singular vector of the node embedding matrix—achieving significant robustness improvements without sacrificing clean accuracy.

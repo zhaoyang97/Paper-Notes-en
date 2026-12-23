@@ -14,6 +14,9 @@ tags:
 content_hash: 9aa71df06e6b62b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_pretraining/spectral-sphere-constrained_hyper-connections/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_pretraining/spectral-sphere-constrained_hyper-connections/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spectral-Sphere-Constrained Hyper-Connections
 
 **Conference**: NeurIPS2026 (list assignment; this note follows arXiv v2)  
@@ -21,6 +24,7 @@ content_hash: 9aa71df06e6b62b6
 **Code**: [https://github.com/6zHAOyi/s2HC](https://github.com/6zHAOyi/s2HC)  
 **Area**: Pretraining / Optimization & Theory  
 **Keywords**: hyper-connections, spectral norm constraint, mean preservation, dynamic stream mixing, language model pretraining  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_pretraining/spectral-sphere-constrained_hyper-connections/](https://en.papernotes.org/NeurIPS2026/llm_pretraining/spectral-sphere-constrained_hyper-connections/)  
 
 ## TL;DR
 

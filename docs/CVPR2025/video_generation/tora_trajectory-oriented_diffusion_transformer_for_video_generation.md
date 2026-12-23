@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 29679fb07fe019a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/tora_trajectory-oriented_diffusion_transformer_for_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/tora_trajectory-oriented_diffusion_transformer_for_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tora: Trajectory-Oriented Diffusion Transformer for Video Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2407.21705](https://arxiv.org/abs/2407.21705)  
 **Code**: [https://github.com/alibaba/Tora](https://github.com/alibaba/Tora)  
 **Area**: Image Generation / Video Generation  
-**Keywords**: Video Generation, Motion Control, Diffusion Transformer, Trajectory Guidance, Optical Flow Encoding
+**Keywords**: Video Generation, Motion Control, Diffusion Transformer, Trajectory Guidance, Optical Flow Encoding  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/tora_trajectory-oriented_diffusion_transformer_for_video_generation/](https://en.papernotes.org/CVPR2025/video_generation/tora_trajectory-oriented_diffusion_transformer_for_video_generation/)  
 
 ## TL;DR
 Proposes Tora, the first trajectory-oriented Diffusion Transformer (DiT) framework for video generation. By employing a trajectory extractor (3D VAE encoding motion trajectories into spatiotemporal patches) and a motion-guidance fuser (adaptive normalization injecting into DiT blocks), it achieves scalable trajectory-controlled video generation supporting multiple resolutions, durations, and aspect ratios. In 128-frame tests, it achieves trajectory control accuracy 3 to 5 times higher than UNet-based methods.

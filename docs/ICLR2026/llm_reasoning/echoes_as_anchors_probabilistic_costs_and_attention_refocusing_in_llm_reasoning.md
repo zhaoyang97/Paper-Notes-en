@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 96d7e59faafd9ec0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/echoes_as_anchors_probabilistic_costs_and_attention_refocusing_in_llm_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/echoes_as_anchors_probabilistic_costs_and_attention_refocusing_in_llm_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Echoes as Anchors: Probabilistic Costs and Attention Refocusing in LLM Reasoning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 96d7e59faafd9ec0
 **Code**: [https://github.com/hhh2210/echoes-as-anchors](https://github.com/hhh2210/echoes-as-anchors)  
 **Area**: LLM Reasoning / Test-time Compute  
 **Keywords**: Echo of Prompt, Test-time Compute, Attention Refocusing, Rejection Sampling, Chain of Thought  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/echoes_as_anchors_probabilistic_costs_and_attention_refocusing_in_llm_reasoning/](https://en.papernotes.org/ICLR2026/llm_reasoning/echoes_as_anchors_probabilistic_costs_and_attention_refocusing_in_llm_reasoning/)  
 
 ## TL;DR
 This paper reinterprets the spontaneous phenomenon of "repeating the prompt" at the beginning of the Chain of Thought (Echo of Prompt, EOP) in large reasoning models from a training byproduct to an intrinsic attention refocusing mechanism. By defining the "echo likelihood difference $\Delta L$" via a rejection sampling framework to quantify probabilistic costs, the paper proposes two methods: the training-based ED-SFT and the training-free Echoic Prompting, achieving consistent improvements across multiple mathematical reasoning benchmarks.

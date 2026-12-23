@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 815e42d39d31609a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/obstruction_reasoning_for_robotic_grasping/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/obstruction_reasoning_for_robotic_grasping/) for clean math rendering, diagrams, and cross-venue search.
+
 # Obstruction Reasoning for Robotic Grasping
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 815e42d39d31609a
 **Code**: https://tev-fbk.github.io/UnoGrasp/ (Yes, project page promises open data/models/code)  
 **Area**: Robotic Grasping / Embodied Spatial Reasoning / Vision-Language Models  
 **Keywords**: Obstruction Reasoning, Grasping in Clutter, Vision-Language Models, Reinforcement Fine-Tuning, Target-Centric Graph  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/obstruction_reasoning_for_robotic_grasping/](https://en.papernotes.org/CVPR2026/robotics/obstruction_reasoning_for_robotic_grasping/)  
 
 ## TL;DR
 Addressing the long-neglected problem in cluttered scenes where "the target object is obstructed and obstructions must be removed first," this paper proposes UNOGrasp. It is a Vision-Language Model (VLM) that constructs target-centric directed obstruction graphs and is trained via SFT+RFT (GRPO + IoU reward). Accompanied by the self-built UNOBench benchmark (100k+ obstruction paths), it outperforms Qwen2.5-VL and Google’s proprietary Gemini Robotics-ER 1.5 in both obstruction reasoning and grasping success rates across synthetic and real-world scenarios.

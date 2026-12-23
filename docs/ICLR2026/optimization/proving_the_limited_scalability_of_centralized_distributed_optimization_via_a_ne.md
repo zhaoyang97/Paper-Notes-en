@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 68c2426046c6916e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/proving_the_limited_scalability_of_centralized_distributed_optimization_via_a_ne/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/proving_the_limited_scalability_of_centralized_distributed_optimization_via_a_ne/) for clean math rendering, diagrams, and cross-venue search.
+
 # Proving the Limited Scalability of Centralized Distributed Optimization via a New Lower Bound Construction
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=0KXI6lDM9C](https://openreview.net/forum?id=0KXI6lDM9C)  
 **Code**: To be confirmed (Theoretical paper, no code)  
 **Area**: Distributed Optimization Theory / Lower Bounds  
-**Keywords**: Federated Learning, Communication Compression, Non-convex Optimization Lower Bounds, Worst-case Construction, Scalability
+**Keywords**: Federated Learning, Communication Compression, Non-convex Optimization Lower Bounds, Worst-case Construction, Scalability  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/proving_the_limited_scalability_of_centralized_distributed_optimization_via_a_ne/](https://en.papernotes.org/ICLR2026/optimization/proving_the_limited_scalability_of_centralized_distributed_optimization_via_a_ne/)  
 
 ## TL;DR
 This paper proves that in classical federated learning (centralized distributed optimization), once the "server $\to$ worker" communication cost $\tau_s$ is factored in, even unbiased sparsification compressors cannot simultaneously improve the "communication term $\tau_s d L\Delta/\varepsilon$" and the "variance term $h\sigma^2 L\Delta/\varepsilon^2$" with the number of workers $n$. Even in the homogeneous (i.i.d.) setting where all workers share the same function, the improvement magnitude is at most a polynomial-logarithmic factor $\mathrm{poly}\log n$. To this end, the authors construct a novel chain-based worst-case function and develop a proof framework that reduces the lower bound to "random sum concentration inequalities."

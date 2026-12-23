@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2bf9a57c10c5b6dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/deep_legendre_transform/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/deep_legendre_transform/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deep Legendre Transform
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.19649](https://arxiv.org/abs/2512.19649)  
 **Code**: [GitHub](https://github.com/lexmar07/Deep-Legendre-Transform)  
 **Area**: Others (Numerical Methods / Convex Optimization / Deep Learning)
-**Keywords**: Convex conjugate, Legendre transform, ICNN, KAN, a posteriori error estimation, Hamilton-Jacobi equations
+**Keywords**: Convex conjugate, Legendre transform, ICNN, KAN, a posteriori error estimation, Hamilton-Jacobi equations  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/deep_legendre_transform/](https://en.papernotes.org/NeurIPS2025/others/deep_legendre_transform/)  
 
 ## TL;DR
 DLT exploits the implicit Fenchel representation of convex conjugates, $f^*(\nabla f(x)) = \langle x, \nabla f(x) \rangle - f(x)$, to reformulate conjugate computation as a standard regression problem, thereby avoiding max/min-max optimization. The method also admits a posteriori error estimation, and when combined with KAN, yields exact closed-form solutions.

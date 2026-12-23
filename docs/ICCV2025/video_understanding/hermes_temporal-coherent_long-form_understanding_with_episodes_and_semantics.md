@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a25b918000966231
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_understanding/hermes_temporal-coherent_long-form_understanding_with_episodes_and_semantics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_understanding/hermes_temporal-coherent_long-form_understanding_with_episodes_and_semantics/) for clean math rendering, diagrams, and cross-venue search.
+
 # HERMES: temporal-coHERent long-forM understanding with Episodes and Semantics
 
 **Conference**: ICCV 2025
 **arXiv**: [2408.17443](https://arxiv.org/abs/2408.17443)  
 **Code**: [GitHub](https://github.com/joslefaure/HERMES)  
 **Area**: Video Understanding
-**Keywords**: long-form video understanding, episodic compression, semantic retrieval, video question answering, plug-and-play module
+**Keywords**: long-form video understanding, episodic compression, semantic retrieval, video question answering, plug-and-play module  
+**Web**: [https://en.papernotes.org/ICCV2025/video_understanding/hermes_temporal-coherent_long-form_understanding_with_episodes_and_semantics/](https://en.papernotes.org/ICCV2025/video_understanding/hermes_temporal-coherent_long-form_understanding_with_episodes_and_semantics/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ae67acd8f38798a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/interpretability/reactivation_empirical_ntk_dynamics_under_task_shifts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/interpretability/reactivation_empirical_ntk_dynamics_under_task_shifts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reactivation: Empirical NTK Dynamics Under Task Shifts
 
 **Conference**: ICML 2025  
 **arXiv**: [2507.16039](https://arxiv.org/abs/2507.16039)  
 **Code**: None  
 **Area**: Learning Theory / Continual Learning  
-**Keywords**: Neural Tangent Kernel, Continual Learning, Feature Learning, Distribution Shift, Reactivation Phenomenon
+**Keywords**: Neural Tangent Kernel, Continual Learning, Feature Learning, Distribution Shift, Reactivation Phenomenon  
+**Web**: [https://en.papernotes.org/ICML2025/interpretability/reactivation_empirical_ntk_dynamics_under_task_shifts/](https://en.papernotes.org/ICML2025/interpretability/reactivation_empirical_ntk_dynamics_under_task_shifts/)  
 
 ## TL;DR
 

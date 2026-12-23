@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 69bb417b84d945ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/a_picture_is_worth_a_thousand_words_an_empirical_study_of_aggregation_strategies/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/a_picture_is_worth_a_thousand_words_an_empirical_study_of_aggregation_strategies/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Picture is Worth a Thousand Words? An Empirical Study of Aggregation Strategies for Visual Financial Document Retrieval
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2605.14581](https://arxiv.org/abs/2605.14581)  
 **Code**: The paper does not provide a public link in the abstract  
 **Area**: Information Retrieval / Visual Document Retrieval / VLM Diagnostics  
-**Keywords**: visual RAG, single-vector aggregation, ColPali, MinPatch diagnostics, financial documents
+**Keywords**: visual RAG, single-vector aggregation, ColPali, MinPatch diagnostics, financial documents  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/a_picture_is_worth_a_thousand_words_an_empirical_study_of_aggregation_strategies/](https://en.papernotes.org/ACL2026/information_retrieval/a_picture_is_worth_a_thousand_words_an_empirical_study_of_aggregation_strategies/)  
 
 ## TL;DR
 Through a carefully designed financial document diagnostic benchmark (single-digit perturbation + text masking), this study empirically proves that "aggregating VLM patch tokens into a single vector" causes vast semantic differences (e.g., $1.2M vs $7.2M) to collapse into nearly identical vectors with cosine similarity $> 0.99$. The root cause is "global texture dominance," which various mitigation strategies and retrieval-tuned embeddings fail to resolve.

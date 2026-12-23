@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 13e55e293611c09c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/temporal_smoothness-aware_rate-distortion_optimized_4d_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/temporal_smoothness-aware_rate-distortion_optimized_4d_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Temporal Smoothness-Aware Rate-Distortion Optimized 4D Gaussian Splatting
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2507.17336](https://arxiv.org/abs/2507.17336)  
 **Code**: [https://github.com/HyeongminLEE/RD4DGS](https://github.com/HyeongminLEE/RD4DGS)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 4D Gaussian Splatting, Rate-Distortion Optimization, Wavelet Transform, Temporal Compression, Dynamic Scenes
+**Keywords**: 4D Gaussian Splatting, Rate-Distortion Optimization, Wavelet Transform, Temporal Compression, Dynamic Scenes  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_reconstruction/temporal_smoothness-aware_rate-distortion_optimized_4d_gaussian_splatting/](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/temporal_smoothness-aware_rate-distortion_optimized_4d_gaussian_splatting/)  
 
 ## TL;DR
 This paper proposes the first end-to-end rate-distortion (RD) optimized compression framework for 4D Gaussian Splatting. By exploiting the temporal smoothness prior of dynamic point trajectories via Haar wavelet transforms, the method achieves up to 91× compression over Ex4DGS (average model size ~1.1% of the original) while maintaining reasonable rendering quality and flexible rate-quality trade-off control.

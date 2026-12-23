@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8f5e2059fe60d2d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/sarft_roleplay_safety/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/sarft_roleplay_safety/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beware of Your Po! Measuring and Mitigating AI Safety Risks in Role-Play Fine-Tuning of LLMs
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.20968](https://arxiv.org/abs/2502.20968)  
 **Code**: [https://github.com/yulinlp/SaRFT](https://github.com/yulinlp/SaRFT)  
 **Area**: LLM/NLP  
-**Keywords**: Role-play safety, fine-tuning safety degradation, implicit reward function, role-adaptive data selection, Safety-Aware Fine-Tuning
+**Keywords**: Role-play safety, fine-tuning safety degradation, implicit reward function, role-adaptive data selection, Safety-Aware Fine-Tuning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/sarft_roleplay_safety/](https://en.papernotes.org/ACL2025/llm_nlp/sarft_roleplay_safety/)  
 
 ## TL;DR
 This paper conducts the first systematic evaluation of the impact of role-play fine-tuning on the safety of LLMs, finding that the level of safety degradation is positively correlated with role traits (especially villainous roles). It proposes the SaRFT framework, which adaptively identifies subsets of harmful training data for different roles using an implicit reward function, and combines this with KL-divergence regularization to achieve a Pareto-optimal balance between role expressiveness and safety.

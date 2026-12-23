@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2eb8b9a17e394e3a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/speakervid-5m_a_large-scale_high-quality_dataset_for_audio-visual_dyadic_interac/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/speakervid-5m_a_large-scale_high-quality_dataset_for_audio-visual_dyadic_interac/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpeakerVid-5M: A Large-Scale High-Quality Dataset for Audio-Visual Dyadic Interactive Human Generation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=U004uqALWl](https://openreview.net/forum?id=U004uqALWl)  
 **Code**: Dataset and processing code will be released (Open-source commitment in the paper)  
 **Area**: Human Understanding / Audio-Visual Digital Human / Dataset & Benchmark  
-**Keywords**: Digital Human Generation, Dyadic Interaction, Audio-Visual Alignment, Dataset, Auto-regressive Generation
+**Keywords**: Digital Human Generation, Dyadic Interaction, Audio-Visual Alignment, Dataset, Auto-regressive Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/speakervid-5m_a_large-scale_high-quality_dataset_for_audio-visual_dyadic_interac/](https://en.papernotes.org/ICLR2026/human_understanding/speakervid-5m_a_large-scale_high-quality_dataset_for_audio-visual_dyadic_interac/)  
 
 ## TL;DR
 Addressing the lack of public data for "active interactive digital humans," this work constructs SpeakerVid-5M—the first large-scale, high-quality dataset for audio-visual dyadic interactive digital human generation (8,743 hours, 5.2 million single-person clips, 770,000 dialogue pairs). It also introduces an auto-regressive video dialogue baseline and the VidChatBench evaluation benchmark.

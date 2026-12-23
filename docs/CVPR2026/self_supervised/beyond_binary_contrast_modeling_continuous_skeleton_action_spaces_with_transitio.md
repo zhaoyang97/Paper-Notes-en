@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: bd84b418e24f9a37
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/beyond_binary_contrast_modeling_continuous_skeleton_action_spaces_with_transitio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/beyond_binary_contrast_modeling_continuous_skeleton_action_spaces_with_transitio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Binary Contrast: Modeling Continuous Skeleton Action Spaces with Transitional Anchors
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: bd84b418e24f9a37
 **Code**: To be open-sourced (Paper states: Code will be made publicly available)  
 **Area**: Self-supervised / Skeleton Action Recognition  
 **Keywords**: Skeleton Action Recognition, Contrastive Learning, Transitional Anchors, Manifold Calibration, Confidence Calibration  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/beyond_binary_contrast_modeling_continuous_skeleton_action_spaces_with_transitio/](https://en.papernotes.org/CVPR2026/self_supervised/beyond_binary_contrast_modeling_continuous_skeleton_action_spaces_with_transitio/)  
 
 ## TL;DR
 To address the issues of isolated clusters and rigid boundaries caused by "binary contrast" in self-supervised skeleton action recognition, TranCLR synthesizes "transitional anchors" as manifold regularization terms between actions and reshapes the representation space from discrete point clouds into continuous smooth manifolds using three-level geometric manifold calibration. It achieves SOTA across linear evaluation, transfer learning, and retrieval on NTU/PKU-MMD, while reducing the Expected Calibration Error (ECE) from ~5.6% to 0.65%.

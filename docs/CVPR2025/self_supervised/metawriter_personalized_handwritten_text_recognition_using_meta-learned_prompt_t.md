@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 488b9ddcd3f38c2a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/self_supervised/metawriter_personalized_handwritten_text_recognition_using_meta-learned_prompt_t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/self_supervised/metawriter_personalized_handwritten_text_recognition_using_meta-learned_prompt_t/) for clean math rendering, diagrams, and cross-venue search.
+
 # MetaWriter: Personalized Handwritten Text Recognition Using Meta-Learned Prompt Tuning
 
 **Conference**: CVPR 2025  
@@ -22,6 +25,7 @@ content_hash: 488b9ddcd3f38c2a
 **Code**: None  
 **Area**: Self-Supervised Learning / Handwritten Text Recognition  
 **Keywords**: Handwritten Text Recognition, Meta-Learning, Prompt Tuning, Masked Autoencoders, Test-Time Adaptation  
+**Web**: [https://en.papernotes.org/CVPR2025/self_supervised/metawriter_personalized_handwritten_text_recognition_using_meta-learned_prompt_t/](https://en.papernotes.org/CVPR2025/self_supervised/metawriter_personalized_handwritten_text_recognition_using_meta-learned_prompt_t/)  
 
 ## TL;DR
 MetaWriter formulates the personalized adaptation of handwritten text recognition as a prompt tuning problem. By combining it with a Masked Autoencoder (MAE) self-supervised auxiliary task, it achieves label-free test-time adaptation. It optimizes prompt initialization via meta-learning to align the self-supervised loss with the recognition loss, achieving SOTA on IAM and RIMES by updating less than 1% of the parameters.

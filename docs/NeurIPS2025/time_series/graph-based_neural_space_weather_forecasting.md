@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3204cb0759525c73
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/graph-based_neural_space_weather_forecasting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/graph-based_neural_space_weather_forecasting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Graph-based Neural Space Weather Forecasting
 
 **Conference**: NEURIPS2025
 **arXiv**: [2509.19605](https://arxiv.org/abs/2509.19605)  
 **Code**: [fmihpc/spacecast](https://github.com/fmihpc/spacecast)  
 **Area**: Image Generation
-**Keywords**: space weather, graph neural network, probabilistic forecasting, hybrid-Vlasov, ensemble forecasting
+**Keywords**: space weather, graph neural network, probabilistic forecasting, hybrid-Vlasov, ensemble forecasting  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/graph-based_neural_space_weather_forecasting/](https://en.papernotes.org/NeurIPS2025/time_series/graph-based_neural_space_weather_forecasting/)  
 
 ## TL;DR
 

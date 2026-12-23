@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7e46062f31a58d80
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/depth_stereo/bidirectional_cross-modal_prompting_for_event-frame_asymmetric_stereo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/depth_stereo/bidirectional_cross-modal_prompting_for_event-frame_asymmetric_stereo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bidirectional Cross-Modal Prompting for Event-Frame Asymmetric Stereo
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 7e46062f31a58d80
 **Code**: https://github.com/xnh97/BiCMPStereo  
 **Area**: Depth, Normals & Stereo  
 **Keywords**: Event Camera, Asymmetric Stereo Matching, Cross-Modal Alignment, Disparity Estimation, Cross-Modal Prompting  
+**Web**: [https://en.papernotes.org/CVPR2026/depth_stereo/bidirectional_cross-modal_prompting_for_event-frame_asymmetric_stereo/](https://en.papernotes.org/CVPR2026/depth_stereo/bidirectional_cross-modal_prompting_for_event-frame_asymmetric_stereo/)  
 
 ## TL;DR
 Addressing asymmetric stereo matching where "one eye is an event camera and the other is a standard RGB camera," this paper proposes Bi-CMPStereo. It utilizes a cross-domain adapter and self-reconstruction constraints to align both modalities into a "canonical space of a single target domain." By alternating between event and image as the target domain in a bidirectional fashion and fusing the results, the method significantly outperforms previous SOTA models (e.g., ZEST) in accuracy and generalization on DSEC, MVSEC, and M3ED datasets.

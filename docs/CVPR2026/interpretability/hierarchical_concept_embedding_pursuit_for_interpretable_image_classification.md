@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4aaf2f85a0c1dea4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/interpretability/hierarchical_concept_embedding_pursuit_for_interpretable_image_classification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/interpretability/hierarchical_concept_embedding_pursuit_for_interpretable_image_classification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchical Concept Embedding & Pursuit for Interpretable Image Classification
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Nguyen_Hierarchical_Concept_Embedding__Pursuit_for_Interpretable_Image_Classification_CVPR_2026_paper.html)  
 **Code**: https://github.com/nghiahhnguyen/hcep  
 **Area**: Interpretability / Concept Bottleneck  
-**Keywords**: Interpretable Classification, Sparse Concept Recovery, Hierarchical Geometry, Dictionary Learning, Matching Pursuit
+**Keywords**: Interpretable Classification, Sparse Concept Recovery, Hierarchical Geometry, Dictionary Learning, Matching Pursuit  
+**Web**: [https://en.papernotes.org/CVPR2026/interpretability/hierarchical_concept_embedding_pursuit_for_interpretable_image_classification/](https://en.papernotes.org/CVPR2026/interpretability/hierarchical_concept_embedding_pursuit_for_interpretable_image_classification/)  
 
 ## TL;DR
 HCEP explicitly encodes the "concepts have a hierarchical structure (hypernym → hyponym)" prior into the geometric conditions of the CLIP embedding space. It then utilizes Hierarchical Beam Orthogonal Matching Pursuit (HB-OMP) to recover concepts along "root-to-leaf" paths, significantly improving concept recovery precision/recall while maintaining classification accuracy, especially in few-shot scenarios.

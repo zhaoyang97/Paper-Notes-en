@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a1aca62994d795f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/image_generation/a_unified_agentic_framework_for_evaluating_conditional_image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/image_generation/a_unified_agentic_framework_for_evaluating_conditional_image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Unified Agentic Framework for Evaluating Conditional Image Generation
 
 **Conference**: ACL 2025  
 **arXiv**: [2504.07046](https://arxiv.org/abs/2504.07046)  
 **Code**: [https://github.com/HITsz-TMG/Agentic-CIGEval](https://github.com/HITsz-TMG/Agentic-CIGEval)  
 **Area**: Image Generation / Evaluation  
-**Keywords**: Conditional Image Generation, LMM Agent, Evaluation Framework, Tool Augmentation, Agent Tuning
+**Keywords**: Conditional Image Generation, LMM Agent, Evaluation Framework, Tool Augmentation, Agent Tuning  
+**Web**: [https://en.papernotes.org/ACL2025/image_generation/a_unified_agentic_framework_for_evaluating_conditional_image_generation/](https://en.papernotes.org/ACL2025/image_generation/a_unified_agentic_framework_for_evaluating_conditional_image_generation/)  
 
 ## TL;DR
 

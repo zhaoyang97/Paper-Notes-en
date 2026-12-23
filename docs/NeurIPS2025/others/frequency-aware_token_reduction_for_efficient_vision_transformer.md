@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 4439a1d070a65d89
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/frequency-aware_token_reduction_for_efficient_vision_transformer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/frequency-aware_token_reduction_for_efficient_vision_transformer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Frequency-Aware Token Reduction for Efficient Vision Transformer
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.21477](https://arxiv.org/abs/2511.21477)  
 **Code**: [GitHub](https://github.com/jhtwosun/frequency-aware-token-pruning)  
 **Area**: Other
-**Keywords**: token reduction, rank collapse, over-smoothing, frequency analysis, vision transformer
+**Keywords**: token reduction, rank collapse, over-smoothing, frequency analysis, vision transformer  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/frequency-aware_token_reduction_for_efficient_vision_transformer/](https://en.papernotes.org/NeurIPS2025/others/frequency-aware_token_reduction_for_efficient_vision_transformer/)  
 
 ## TL;DR
 This paper proposes frequency-aware token reduction from a frequency-domain perspective, partitioning tokens into high-frequency (HF) and low-frequency (LF) groups. HF tokens are selectively retained while LF tokens are aggregated into DC tokens, simultaneously alleviating rank collapse and reducing computational cost in ViTs. The method outperforms existing SOTA across multiple models at a 30% token reduction ratio.

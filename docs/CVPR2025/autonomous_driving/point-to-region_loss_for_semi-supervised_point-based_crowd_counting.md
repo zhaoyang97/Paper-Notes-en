@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7793e3fb485f2cc9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/point-to-region_loss_for_semi-supervised_point-based_crowd_counting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/point-to-region_loss_for_semi-supervised_point-based_crowd_counting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Point-to-Region Loss for Semi-Supervised Point-Based Crowd Counting
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.21943](https://arxiv.org/abs/2505.21943)  
 **Code**: [https://github.com/Elin24/P2RLoss](https://github.com/Elin24/P2RLoss)  
 **Area**: Autonomous Driving / Crowd Counting  
-**Keywords**: Semi-supervised crowd counting, point-to-region matching, pseudo-label, gradient diagnosis, P2R loss
+**Keywords**: Semi-supervised crowd counting, point-to-region matching, pseudo-label, gradient diagnosis, P2R loss  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/point-to-region_loss_for_semi-supervised_point-based_crowd_counting/](https://en.papernotes.org/CVPR2025/autonomous_driving/point-to-region_loss_for_semi-supervised_point-based_crowd_counting/)  
 
 ## TL;DR
 

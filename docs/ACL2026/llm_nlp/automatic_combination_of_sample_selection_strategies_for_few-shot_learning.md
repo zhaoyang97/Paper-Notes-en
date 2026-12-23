@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9790765f7afadac5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/automatic_combination_of_sample_selection_strategies_for_few-shot_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/automatic_combination_of_sample_selection_strategies_for_few-shot_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Automatic Combination of Sample Selection Strategies for Few-Shot Learning
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2402.03038](https://arxiv.org/abs/2402.03038)  
 **Code**: [https://github.com/kinit-sk/ACSESS](https://github.com/kinit-sk/ACSESS)  
 **Area**: LLM/NLP  
-**Keywords**: Few-shot learning, Sample selection, Strategy combination, In-context learning, Meta-learning
+**Keywords**: Few-shot learning, Sample selection, Strategy combination, In-context learning, Meta-learning  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/automatic_combination_of_sample_selection_strategies_for_few-shot_learning/](https://en.papernotes.org/ACL2026/llm_nlp/automatic_combination_of_sample_selection_strategies_for_few-shot_learning/)  
 
 ## TL;DR
 

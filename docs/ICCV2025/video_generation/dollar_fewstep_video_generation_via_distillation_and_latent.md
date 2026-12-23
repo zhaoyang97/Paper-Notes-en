@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 65c2d028667fa453
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_generation/dollar_fewstep_video_generation_via_distillation_and_latent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_generation/dollar_fewstep_video_generation_via_distillation_and_latent/) for clean math rendering, diagrams, and cross-venue search.
+
 # DOLLAR: Few-Step Video Generation via Distillation and Latent Reward Optimization
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.15689](https://arxiv.org/abs/2412.15689)  
 **Code**: N/A  
 **Area**: Video Generation / Diffusion Model Acceleration
-**Keywords**: video generation, distillation, consistency distillation, latent reward, few-step, VBench
+**Keywords**: video generation, distillation, consistency distillation, latent reward, few-step, VBench  
+**Web**: [https://en.papernotes.org/ICCV2025/video_generation/dollar_fewstep_video_generation_via_distillation_and_latent/](https://en.papernotes.org/ICCV2025/video_generation/dollar_fewstep_video_generation_via_distillation_and_latent/)  
 
 ## TL;DR
 DOLLAR combines variational score distillation (VSD) and consistency distillation to achieve few-step video generation, and introduces a latent-space reward model fine-tuning method to further optimize generation quality. The 4-step model generates 10-second videos (128 frames @ 12 FPS) achieving a VBench score of 82.57, surpassing both the teacher model and commercial baselines such as Gen-3 and Kling; 1-step distillation achieves a 278.6× speedup.

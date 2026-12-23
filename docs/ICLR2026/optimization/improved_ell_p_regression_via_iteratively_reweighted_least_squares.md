@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3825c967a21ac143
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/improved_ell_p_regression_via_iteratively_reweighted_least_squares/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/improved_ell_p_regression_via_iteratively_reweighted_least_squares/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improved ℓp Regression via Iteratively Reweighted Least Squares
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=l5zZ2EEijD](https://openreview.net/forum?id=l5zZ2EEijD)  
 **Code**: Reuses https://github.com/fast-algos/pIRLS (Experiments built upon this implementation)  
 **Area**: Optimization Theory / Convex Optimization  
-**Keywords**: $\ell_p$ regression, Iteratively Reweighted Least Squares (IRLS), Primal-Dual, Iterative Refinement, Linear System Solving
+**Keywords**: $\ell_p$ regression, Iteratively Reweighted Least Squares (IRLS), Primal-Dual, Iterative Refinement, Linear System Solving  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/improved_ell_p_regression_via_iteratively_reweighted_least_squares/](https://en.papernotes.org/ICLR2026/optimization/improved_ell_p_regression_via_iteratively_reweighted_least_squares/)  
 
 ## TL;DR
 This paper introduces a novel IRLS algorithm for $\ell_p$ regression with $p \in (1, \infty)$ from a primal-dual perspective. By employing a lightweight multiplicative update rule, it achieves an iteration complexity of $O\!\big(p^2 n^{\frac{p-2}{3p-2}}\log\frac{n}{\epsilon}\big)$. This marks the first time a practical IRLS method has attained the optimal iteration bounds previously only held by complex theoretical algorithms, significantly outperforming classical p-IRLS and CVX in experiments.

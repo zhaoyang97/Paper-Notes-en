@@ -13,6 +13,9 @@ tags:
   - "Localized Benchmark"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_evaluation/xl-safetybench_a_country-grounded_cross-cultural_benchmark_for_llm_safety_and_cu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_evaluation/xl-safetybench_a_country-grounded_cross-cultural_benchmark_for_llm_safety_and_cu/) for clean math rendering, diagrams, and cross-venue search.
+
 # XL-SafetyBench: A Country-Grounded Cross-Cultural Benchmark for LLM Safety and Cultural Sensitivity
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=5Q6CzgDnkF](https://openreview.net/forum?id=5Q6CzgDnkF)  
 **Code**: [https://github.com/AIM-Intelligence/XL-SafetyBench](https://github.com/AIM-Intelligence/XL-SafetyBench)  
 **Area**: LLM Evaluation  
-**Keywords**: Large Language Model Safety, Cross-Cultural Evaluation, Jailbreak Robustness, Cultural Sensitivity, Localized Benchmark
+**Keywords**: Large Language Model Safety, Cross-Cultural Evaluation, Jailbreak Robustness, Cultural Sensitivity, Localized Benchmark  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_evaluation/xl-safetybench_a_country-grounded_cross-cultural_benchmark_for_llm_safety_and_cu/](https://en.papernotes.org/NeurIPS2026/llm_evaluation/xl-safetybench_a_country-grounded_cross-cultural_benchmark_for_llm_safety_and_cu/)  
 
 ## TL;DR
 Presents XL-SafetyBench, a dual-track cross-cultural safety benchmark spanning 10 country-language pairs with 5,500 test cases, decoupling adversarial jailbreak robustness from culturally embedded sensitivity recognition to expose capability fractures across 37 global and local LLMs.

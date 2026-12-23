@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0af287aa795028a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/physics/unipixie_unified_and_probabilistic_3d_physics_learning_via_flow_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/physics/unipixie_unified_and_probabilistic_3d_physics_learning_via_flow_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniPixie: Unified and Probabilistic 3D Physics Learning via Flow Matching
 
 **Conference**: CVPR 2026  
 **arXiv**: [2606.05399](https://arxiv.org/abs/2606.05399)  
 **Code**: https://unipixie.github.io/ (Project Homepage)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Physical Property Prediction, Flow Matching, Controllable Generation, Multi-Solver, Soft-to-Hard Continuum
+**Keywords**: Physical Property Prediction, Flow Matching, Controllable Generation, Multi-Solver, Soft-to-Hard Continuum  
+**Web**: [https://en.papernotes.org/CVPR2026/physics/unipixie_unified_and_probabilistic_3d_physics_learning_via_flow_matching/](https://en.papernotes.org/CVPR2026/physics/unipixie_unified_and_probabilistic_3d_physics_learning_via_flow_matching/)  
 
 ## TL;DR
 UniPixie reformulates "inferring physical properties from vision" from deterministic point estimation to controllable probabilistic distribution modeling. Using a shared Perceiver-IO encoder and a conditional Flow Matching decoder, it generates physical parameters along a "soft-to-hard" continuum from a single visual input. It is the first unified architecture to simultaneously produce plug-and-play parameters for MPM, LBS, and Spring-Mass solvers, reducing Young's modulus error by over 50% compared to the strongest deterministic baseline.

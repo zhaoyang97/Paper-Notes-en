@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 73c08f62cbf9ddf5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/avfakebench_a_comprehensive_audio-video_forgery_detection_benchmark_for_av-lmms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/avfakebench_a_comprehensive_audio-video_forgery_detection_benchmark_for_av-lmms/) for clean math rendering, diagrams, and cross-venue search.
+
 # AVFakeBench: A Comprehensive Audio-Video Forgery Detection Benchmark for AV-LMMs
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xia_AVFakeBench_A_Comprehensive_Audio-Video_Forgery_Detection_Benchmark_for_AV-LMMs_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Safety  
-**Keywords**: Audiovisual Forgery Detection, AV-LMM, Benchmark, Multi-level Annotation, Hybrid Forgery Generation
+**Keywords**: Audiovisual Forgery Detection, AV-LMM, Benchmark, Multi-level Annotation, Hybrid Forgery Generation  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/avfakebench_a_comprehensive_audio-video_forgery_detection_benchmark_for_av-lmms/](https://en.papernotes.org/CVPR2026/llm_safety/avfakebench_a_comprehensive_audio-video_forgery_detection_benchmark_for_av-lmms/)  
 
 ## TL;DR
 AVFakeBench is the first comprehensive audiovisual forgery detection benchmark covering "Human + Generic Scenes, 7 types of AV forgery combinations, and 4 levels of annotation" (3K segments / 12K QA). Using a multi-stage hybrid forgery framework based on "proprietary model planning + expert model execution" to mass-produce fake data, the authors evaluated 11 Audiovisual Large Multimodal Models (AV-LMMs) and 2 expert detectors. The study reveals that while AV-LMMs outperform expert models in binary real/fake judgment, they nearly collapse in fine-grained forgery classification and explanatory reasoning.

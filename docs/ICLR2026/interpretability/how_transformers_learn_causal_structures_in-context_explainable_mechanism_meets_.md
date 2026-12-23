@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: a6ba3214e10b88c8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/how_transformers_learn_causal_structures_in-context_explainable_mechanism_meets_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/how_transformers_learn_causal_structures_in-context_explainable_mechanism_meets_/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Transformers Learn Causal Structures In-Context: Explainable Mechanism Meets Theoretical Guarantee
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: a6ba3214e10b88c8
 **Code**: TBD  
 **Area**: Interpretability / In-context learning theory  
 **Keywords**: in-context learning, causal structure inference, Bayesian Model Averaging, attention mechanism interpretability, information-theoretic guarantees, Markov chains  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/how_transformers_learn_causal_structures_in-context_explainable_mechanism_meets_/](https://en.papernotes.org/ICLR2026/interpretability/how_transformers_learn_causal_structures_in-context_explainable_mechanism_meets_/)  
 
 ## TL;DR
 This paper proves and empirically demonstrates that a two-layer Transformer with relative position encoding (RPE) can explicitly implement Bayesian Model Averaging (BMA)—the statistically optimal algorithm—in-context to infer the "parent" causal structure of each token. It further provides identifiability and training dynamics guarantees using information theory (DPI / mutual information).

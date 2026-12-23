@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d1c8e6c188d022ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/collaborative_multi-agent_scripts_generation_for_enhancing_imperfect-information/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/collaborative_multi-agent_scripts_generation_for_enhancing_imperfect-information/) for clean math rendering, diagrams, and cross-venue search.
+
 # Collaborative Multi-Agent Scripts Generation for Enhancing Imperfect-Information Reasoning in Murder Mystery Games
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.11741](https://arxiv.org/abs/2604.11741)  
 **Code**: None  
 **Area**: LLM Agent  
-**Keywords**: Imperfect-information reasoning, Murder Mystery, Multi-agent data generation, Vision-language model, Reinforcement Learning
+**Keywords**: Imperfect-information reasoning, Murder Mystery, Multi-agent data generation, Vision-language model, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/collaborative_multi-agent_scripts_generation_for_enhancing_imperfect-information/](https://en.papernotes.org/ACL2026/llm_agent/collaborative_multi-agent_scripts_generation_for_enhancing_imperfect-information/)  
 
 ## TL;DR
 Ours proposes a collaborative multi-agent framework for the automated generation of high-quality Murder Mystery game scripts and training data. Through a two-stage training strategy (CoT fine-tuning + GRPO reinforcement learning with ScoreAgent reward shaping), the multi-hop reasoning capability of VLMs under imperfect information is enhanced. This significantly improves VLM narrative reasoning, fact extraction, and deception resistance on WhodunitBench.

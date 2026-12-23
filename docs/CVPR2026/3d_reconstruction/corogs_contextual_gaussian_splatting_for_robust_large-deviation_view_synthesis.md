@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7fa1601700edffc4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/corogs_contextual_gaussian_splatting_for_robust_large-deviation_view_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/corogs_contextual_gaussian_splatting_for_robust_large-deviation_view_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoRoGS: Contextual Gaussian Splatting for Robust Large-Deviation View Synthesis
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ma_CoRoGS_Contextual_Gaussian_Splatting_for_Robust_Large_Deviation_View_Synthesis_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Novel View Synthesis, Large-Deviation View, Graph Neural Network, Autonomous Driving Scene
+**Keywords**: 3D Gaussian Splatting, Novel View Synthesis, Large-Deviation View, Graph Neural Network, Autonomous Driving Scene  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/corogs_contextual_gaussian_splatting_for_robust_large-deviation_view_synthesis/](https://en.papernotes.org/CVPR2026/3d_reconstruction/corogs_contextual_gaussian_splatting_for_robust_large-deviation_view_synthesis/)  
 
 ## TL;DR
 To address the limitations of narrow training view coverage and catastrophic degradation when extrapolating to large-deviation views in urban driving scenes, CoRoGS transforms each 3D Gaussian from an "independent primitive" into a "graph node." By constructing a Delaunay Gaussian Graph and utilizing a Graph Neural Network, it enables neighboring Gaussians to transfer geometric and semantic information to one another. Combined with a semantic-weighted contextual smoothing loss and gradient-driven graph expansion, CoRoGS significantly reduces FID/KID in large-deviation views on KITTI/Waymo datasets, and achieves a 2.25 dB PSNR improvement over the second-best method.

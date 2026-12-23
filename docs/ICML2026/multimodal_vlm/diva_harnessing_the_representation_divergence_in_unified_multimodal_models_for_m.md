@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 30d1d6763a667bfa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/diva_harnessing_the_representation_divergence_in_unified_multimodal_models_for_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/diva_harnessing_the_representation_divergence_in_unified_multimodal_models_for_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # DIVA: Harnessing the Representation Divergence in Unified Multimodal Models for Mutual Reinforcement
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.25328](https://arxiv.org/abs/2605.25328)  
 **Code**: https://github.com/Jayyy-H/DIVA  
 **Area**: Multimodal VLM / Unified Multimodal Models / Representation Learning  
-**Keywords**: Unified Multimodal Models, Representation Divergence, Mutual Information, Shared/Unique Decomposition, Post-training
+**Keywords**: Unified Multimodal Models, Representation Divergence, Mutual Information, Shared/Unique Decomposition, Post-training  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/diva_harnessing_the_representation_divergence_in_unified_multimodal_models_for_m/](https://en.papernotes.org/ICML2026/multimodal_vlm/diva_harnessing_the_representation_divergence_in_unified_multimodal_models_for_m/)  
 
 ## TL;DR
 DIVA discovers that Unified Multimodal Models (UMM) spontaneously decouple "understanding" and "generation" information flows within intermediate layers. By explicitly factorizing representations into shared and unique components and applying contrastive/CLUB mutual information constraints for "shared alignment + unique decoupling," it simultaneously improves understanding by +7.82% and generation by +8.46% on Show-o/Liquid/Nexus-Gen without architectural modifications.

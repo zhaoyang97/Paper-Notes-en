@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 12418a59bbfdda79
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/subspace_kernel_learning_on_tensor_sequences/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/subspace_kernel_learning_on_tensor_sequences/) for clean math rendering, diagrams, and cross-venue search.
+
 # Subspace Kernel Learning on Tensor Sequences
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kv22NbU2T2](https://openreview.net/forum?id=kv22NbU2T2)  
 **Code**: None  
 **Area**: Kernel Methods / Tensor Learning / Subspace Geometry  
-**Keywords**: Tensor Kernels, Grassmann Manifolds, Nyström Approximation, Uncertainty Modeling, Skeleton Action Recognition
+**Keywords**: Tensor Kernels, Grassmann Manifolds, Nyström Approximation, Uncertainty Modeling, Skeleton Action Recognition  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/subspace_kernel_learning_on_tensor_sequences/](https://en.papernotes.org/ICLR2026/learning_theory/subspace_kernel_learning_on_tensor_sequences/)  
 
 ## TL;DR
 This paper proposes UKTL (Uncertainty-driven Kernel Tensor Learning), which unfolds high-order tensors into subspaces along each mode, constructs learnable "sum-product" kernels on Grassmann manifolds to compare tensor sequences, utilizes Nyström approximation with soft k-means dynamic pivots for scalability, and adaptively down-weights noisy dimensions via mode-wise uncertainty. Trained end-to-end, it outperforms Graph Convolutional Networks (GCN), Hypergraphs, and Transformer-based methods on three skeleton action recognition benchmarks.

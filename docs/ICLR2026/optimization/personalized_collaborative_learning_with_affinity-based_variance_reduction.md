@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2dbff5f853c8c0c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/personalized_collaborative_learning_with_affinity-based_variance_reduction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/personalized_collaborative_learning_with_affinity-based_variance_reduction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Personalized Collaborative Learning with Affinity-Based Variance Reduction
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.16232](https://arxiv.org/abs/2510.16232)  
 **Code**: None  
 **Area**: Optimization  
-**Keywords**: Personalized Federated Learning, Collaborative Learning, Variance Reduction, Heterogeneity, Affinity-Based Acceleration
+**Keywords**: Personalized Federated Learning, Collaborative Learning, Variance Reduction, Heterogeneity, Affinity-Based Acceleration  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/personalized_collaborative_learning_with_affinity-based_variance_reduction/](https://en.papernotes.org/ICLR2026/optimization/personalized_collaborative_learning_with_affinity-based_variance_reduction/)  
 
 ## TL;DR
 

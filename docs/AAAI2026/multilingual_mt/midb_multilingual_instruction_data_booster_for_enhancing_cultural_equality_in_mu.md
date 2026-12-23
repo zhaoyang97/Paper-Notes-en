@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5af372afaeab612d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multilingual_mt/midb_multilingual_instruction_data_booster_for_enhancing_cultural_equality_in_mu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multilingual_mt/midb_multilingual_instruction_data_booster_for_enhancing_cultural_equality_in_mu/) for clean math rendering, diagrams, and cross-venue search.
+
 # MIDB: Multilingual Instruction Data Booster for Enhancing Cultural Equality in Multilingual Instruction Synthesis
 
 **Conference**: AAAI 2026
 **arXiv**: [2505.17671](https://arxiv.org/abs/2505.17671)  
 **Code**: [github](https://github.com/zhaocorey/MIDB)  
 **Area**: Multilingual Translation
-**Keywords**: Multilingual instruction tuning, data quality enhancement, cultural fairness, machine translation correction, LLM multilingual capability
+**Keywords**: Multilingual instruction tuning, data quality enhancement, cultural fairness, machine translation correction, LLM multilingual capability  
+**Web**: [https://en.papernotes.org/AAAI2026/multilingual_mt/midb_multilingual_instruction_data_booster_for_enhancing_cultural_equality_in_mu/](https://en.papernotes.org/AAAI2026/multilingual_mt/midb_multilingual_instruction_data_booster_for_enhancing_cultural_equality_in_mu/)  
 
 ## TL;DR
 

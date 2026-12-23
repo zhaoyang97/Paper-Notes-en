@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9f1322d4dbcd07f7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/computational_biology/advancing_ligand-based_virtual_screening_and_molecular_generation_with_pretraine/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/computational_biology/advancing_ligand-based_virtual_screening_and_molecular_generation_with_pretraine/) for clean math rendering, diagrams, and cross-venue search.
+
 # Advancing Ligand-based Virtual Screening and Molecular Generation with Pretrained Molecular Embedding Distance
 
 **Conference**: ICML 2026  
 **arXiv**: [2604.24474](https://arxiv.org/abs/2604.24474)  
 **Code**: To be confirmed  
 **Area**: Computational Biology / Drug Discovery  
-**Keywords**: Ligand Virtual Screening, Molecular Generation, Pretrained Molecular Embeddings, Molecular Similarity, RL Rewards
+**Keywords**: Ligand Virtual Screening, Molecular Generation, Pretrained Molecular Embeddings, Molecular Similarity, RL Rewards  
+**Web**: [https://en.papernotes.org/ICML2026/computational_biology/advancing_ligand-based_virtual_screening_and_molecular_generation_with_pretraine/](https://en.papernotes.org/ICML2026/computational_biology/advancing_ligand-based_virtual_screening_and_molecular_generation_with_pretraine/)  
 
 ## TL;DR
 This paper proposes utilizing **frozen pretrained molecular models** (GeoDiff, MoLFormer) to calculate the distance between embeddings (PED) as a measure of molecular similarity without any specialized similarity training. This approach serves both for candidate ranking in virtual screening and as a reward signal for molecular generation; it correlates strongly with industrial-standard 3D similarity (ROCS/ROSHAMBO2), outperforms traditional metrics in EF1% on the LIT-PCBA benchmark, and accelerates generation sampling by up to 3.3×.

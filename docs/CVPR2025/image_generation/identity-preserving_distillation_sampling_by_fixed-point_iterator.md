@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: d6e241995999e426
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/identity-preserving_distillation_sampling_by_fixed-point_iterator/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/identity-preserving_distillation_sampling_by_fixed-point_iterator/) for clean math rendering, diagrams, and cross-venue search.
+
 # Identity-preserving Distillation Sampling by Fixed-Point Iterator
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.19930](https://arxiv.org/abs/2502.19930)  
 **Code**: [https://github.com/shhh0620/IDS](https://github.com/shhh0620/IDS)  
 **Area**: Image Generation  
-**Keywords**: score distillation, image editing, NeRF editing, identity preservation, fixed-point iteration, DDS
+**Keywords**: score distillation, image editing, NeRF editing, identity preservation, fixed-point iteration, DDS  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/identity-preserving_distillation_sampling_by_fixed-point_iterator/](https://en.papernotes.org/CVPR2025/image_generation/identity-preserving_distillation_sampling_by_fixed-point_iterator/)  
 
 ## TL;DR
 

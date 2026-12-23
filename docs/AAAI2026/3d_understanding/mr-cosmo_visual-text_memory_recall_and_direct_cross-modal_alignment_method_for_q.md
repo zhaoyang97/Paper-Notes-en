@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 69c68c3c8220cf45
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/3d_understanding/mr-cosmo_visual-text_memory_recall_and_direct_cross-modal_alignment_method_for_q/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/3d_understanding/mr-cosmo_visual-text_memory_recall_and_direct_cross-modal_alignment_method_for_q/) for clean math rendering, diagrams, and cross-venue search.
+
 # MR-CoSMo: Visual-Text Memory Recall and Direct Cross-Modal Alignment Method for Query-Driven 3D Segmentation
 
 **Conference**: AAAI 2026  
 **arXiv**: [2506.20991](https://arxiv.org/abs/2506.20991)  
 **Code**: None  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Segmentation, Cross-Modal Alignment, Visual-Text Memory, Point Cloud Segmentation, Query-Driven Segmentation
+**Keywords**: 3D Segmentation, Cross-Modal Alignment, Visual-Text Memory, Point Cloud Segmentation, Query-Driven Segmentation  
+**Web**: [https://en.papernotes.org/AAAI2026/3d_understanding/mr-cosmo_visual-text_memory_recall_and_direct_cross-modal_alignment_method_for_q/](https://en.papernotes.org/AAAI2026/3d_understanding/mr-cosmo_visual-text_memory_recall_and_direct_cross-modal_alignment_method_for_q/)  
 
 ## TL;DR
 

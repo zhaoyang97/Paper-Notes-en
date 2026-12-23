@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0abdd34b46b1afc1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/learning_from_interval_targets/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/learning_from_interval_targets/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning from Interval Targets
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.20925](https://arxiv.org/abs/2510.20925)  
 **Code**: [bloomberg/interval_targets](https://github.com/bloomberg/interval_targets)  
 **Area**: Optimization
-**Keywords**: interval regression, weak supervision, generalization bound, Lipschitz constraint, minmax learning
+**Keywords**: interval regression, weak supervision, generalization bound, Lipschitz constraint, minmax learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/learning_from_interval_targets/](https://en.papernotes.org/NeurIPS2025/optimization/learning_from_interval_targets/)  
 
 ## TL;DR
 This paper studies regression under interval-only supervision (lower and upper bounds), establishes non-asymptotic generalization bounds based on hypothesis class smoothness without requiring a small ambiguity degree assumption, and proposes a minmax learning framework that leverages smoothness constraints to limit worst-case labels, achieving significant improvements over unconstrained methods across 18 real-world datasets.

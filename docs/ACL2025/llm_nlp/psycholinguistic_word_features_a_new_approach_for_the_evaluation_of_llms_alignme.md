@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ce693e5fe740760f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/psycholinguistic_word_features_a_new_approach_for_the_evaluation_of_llms_alignme/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/psycholinguistic_word_features_a_new_approach_for_the_evaluation_of_llms_alignme/) for clean math rendering, diagrams, and cross-venue search.
+
 # Psycholinguistic Word Features: A New Approach for the Evaluation of LLMs Alignment with Humans
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.22439](https://arxiv.org/abs/2506.22439)  
 **Code**: [https://zenodo.org/records/14866800](https://zenodo.org/records/14866800)  
 **Area**: LLM NLP / LLM Evaluation  
-**Keywords**: Psycholinguistics, LLM Evaluation, Human Alignment, Word Features, Embodied Cognition
+**Keywords**: Psycholinguistics, LLM Evaluation, Human Alignment, Word Features, Embodied Cognition  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/psycholinguistic_word_features_a_new_approach_for_the_evaluation_of_llms_alignme/](https://en.papernotes.org/ACL2025/llm_nlp/psycholinguistic_word_features_a_new_approach_for_the_evaluation_of_llms_alignme/)  
 
 ## TL;DR
 

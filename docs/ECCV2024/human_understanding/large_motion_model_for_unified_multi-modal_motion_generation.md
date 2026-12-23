@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0899567236a955a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/large_motion_model_for_unified_multi-modal_motion_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/large_motion_model_for_unified_multi-modal_motion_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Large Motion Model for Unified Multi-Modal Motion Generation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.01284](https://arxiv.org/abs/2404.01284)  
 **Code**: [Project Page](https://mingyuan-zhang.github.io/projects/LMM.html)  
 **Area**: Multimodal VLM  
-**Keywords**: Motion Generation, Multimodal, Diffusion Models, Unified Model, large-scale
+**Keywords**: Motion Generation, Multimodal, Diffusion Models, Unified Model, large-scale  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/large_motion_model_for_unified_multi-modal_motion_generation/](https://en.papernotes.org/ECCV2024/human_understanding/large_motion_model_for_unified_multi-modal_motion_generation/)  
 
 ## TL;DR
 

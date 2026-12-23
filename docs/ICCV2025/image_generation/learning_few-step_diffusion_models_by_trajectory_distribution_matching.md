@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ccf55d6aa7429669
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/learning_few-step_diffusion_models_by_trajectory_distribution_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/learning_few-step_diffusion_models_by_trajectory_distribution_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Few-Step Diffusion Models by Trajectory Distribution Matching
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.06674](https://arxiv.org/abs/2503.06674)  
 **Code**: [Project Page](https://tdm-t2x.github.io/)  
 **Area**: Diffusion Models / Image Generation
-**Keywords**: Diffusion Distillation, Few-Step Generation, Trajectory Distribution Matching, Score Distillation, Text-to-Image Acceleration
+**Keywords**: Diffusion Distillation, Few-Step Generation, Trajectory Distribution Matching, Score Distillation, Text-to-Image Acceleration  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/learning_few-step_diffusion_models_by_trajectory_distribution_matching/](https://en.papernotes.org/ICCV2025/image_generation/learning_few-step_diffusion_models_by_trajectory_distribution_matching/)  
 
 ## TL;DR
 

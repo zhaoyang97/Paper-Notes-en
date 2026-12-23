@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c6d7441dfac60c02
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/physanimator_physics-guided_generative_cartoon_animation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/physanimator_physics-guided_generative_cartoon_animation/) for clean math rendering, diagrams, and cross-venue search.
+
 # PhysAnimator: Physics-Guided Generative Cartoon Animation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.16550](https://arxiv.org/abs/2501.16550)  
 **Code**: [Project Page](https://xpandora.github.io/PhysAnimator/)  
 **Area**: Video Generation  
-**Keywords**: Physics simulation, animation generation, deformable body simulation, video diffusion model, sketch-guidance
+**Keywords**: Physics simulation, animation generation, deformable body simulation, video diffusion model, sketch-guidance  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/physanimator_physics-guided_generative_cartoon_animation/](https://en.papernotes.org/CVPR2025/video_generation/physanimator_physics-guided_generative_cartoon_animation/)  
 
 ## TL;DR
 

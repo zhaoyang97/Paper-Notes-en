@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: fd7320bf7d213539
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/oversmoothing_oversquashing_heterophily_long-range_and_more_demystifying_common_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/oversmoothing_oversquashing_heterophily_long-range_and_more_demystifying_common_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Oversmoothing, Oversquashing, Heterophily, Long-Range, and More: Demystifying Common Beliefs in Graph Machine Learning
 
 - **Conference**: ICLR2026
@@ -16,6 +19,7 @@ content_hash: fd7320bf7d213539
 - **Code**: [GitHub](https://github.com/AdrianArnaiz/demystifyingGraphML)
 - **Area**: Others
 - **Keywords**: oversmoothing, oversquashing, heterophily, long-range dependencies, message-passing, GNN
+- **Web**: [https://en.papernotes.org/ICLR2026/others/oversmoothing_oversquashing_heterophily_long-range_and_more_demystifying_common_/](https://en.papernotes.org/ICLR2026/others/oversmoothing_oversquashing_heterophily_long-range_and_more_demystifying_common_/)
 
 ## TL;DR
 

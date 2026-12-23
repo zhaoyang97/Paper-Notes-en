@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ab6856e6f54b9930
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/pushing_test-time_scaling_limits_of_deep_search_with_asymmetric_verification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/pushing_test-time_scaling_limits_of_deep_search_with_asymmetric_verification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pushing Test-Time Scaling Limits of Deep Search with Asymmetric Verification
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hxL4Uf9tR3](https://openreview.net/forum?id=hxL4Uf9tR3)  
 **Code**: https://github.com/hkust-nlp/deepsearch-tts  
 **Area**: Agent / LLM Reasoning  
-**Keywords**: Deep Search Agents, Test-Time Scaling, Asymmetric Verification, Best-of-K, Compute-Optimal
+**Keywords**: Deep Search Agents, Test-Time Scaling, Asymmetric Verification, Best-of-K, Compute-Optimal  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/pushing_test-time_scaling_limits_of_deep_search_with_asymmetric_verification/](https://en.papernotes.org/ICLR2026/llm_agent/pushing_test-time_scaling_limits_of_deep_search_with_asymmetric_verification/)  
 
 ## TL;DR
 This paper systematically investigates test-time compute scaling for deep search agents. Identifying the "hard to search, easy to verify" asymmetry, it proposes allocating compute from the search agent to a verifier agent to efficiently filter candidate answers. This approach upgrades open-source models like GLM-4.5, K2, Qwen3-2507, and Tongyi-DeepResearch to "Heavy" versions, achieving improvements of up to 20+ percentage points on benchmarks like BrowseComp, reaching performance levels comparable to OpenAI Deep Research and o3.

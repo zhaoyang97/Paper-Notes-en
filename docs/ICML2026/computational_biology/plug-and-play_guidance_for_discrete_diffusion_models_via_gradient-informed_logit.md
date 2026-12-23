@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d9e28fbe12d22bde
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/computational_biology/plug-and-play_guidance_for_discrete_diffusion_models_via_gradient-informed_logit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/computational_biology/plug-and-play_guidance_for_discrete_diffusion_models_via_gradient-informed_logit/) for clean math rendering, diagrams, and cross-venue search.
+
 # Plug-and-Play Guidance for Discrete Diffusion Models via Gradient-Informed Logit Correction
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.06303](https://arxiv.org/abs/2606.06303)  
 **Code**: TBD  
 **Area**: Diffusion Models / Controllable Generation / Computational Biology  
-**Keywords**: Discrete Diffusion, Plug-and-Play Guidance, Logit Correction, Variational Proxy, Policy Gradient
+**Keywords**: Discrete Diffusion, Plug-and-Play Guidance, Logit Correction, Variational Proxy, Policy Gradient  
+**Web**: [https://en.papernotes.org/ICML2026/computational_biology/plug-and-play_guidance_for_discrete_diffusion_models_via_gradient-informed_logit/](https://en.papernotes.org/ICML2026/computational_biology/plug-and-play_guidance_for_discrete_diffusion_models_via_gradient-informed_logit/)  
 
 ## TL;DR
 This paper proposes GILC (Gradient-Informed Logit Correction), which treats a pre-trained denoising network as a variational proxy for the value function. By employing a mechanism that "bypasses the model Jacobian and performs gradient correction directly on clean prediction logits," it achieves controllable generation for discrete diffusion **without any re-training**. It outperforms training-free baselines and matches or exceeds fine-tuning methods across DNA, protein, and molecular science tasks.

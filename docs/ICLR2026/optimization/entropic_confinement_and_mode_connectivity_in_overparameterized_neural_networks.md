@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6ffd580550a6c9b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/entropic_confinement_and_mode_connectivity_in_overparameterized_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/entropic_confinement_and_mode_connectivity_in_overparameterized_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Entropic Confinement and Mode Connectivity in Overparameterized Neural Networks
 
 **Conference**: ICLR 2026  
 **arXiv**: [2512.06297](https://arxiv.org/abs/2512.06297)  
 **Code**: None (Author commits to release after de-anonymization)  
 **Area**: Deep Learning Theory / Optimization  
-**Keywords**: Loss Landscape, Mode Connectivity, Entropic Forces, SGD Dynamics, Overparameterization
+**Keywords**: Loss Landscape, Mode Connectivity, Entropic Forces, SGD Dynamics, Overparameterization  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/entropic_confinement_and_mode_connectivity_in_overparameterized_neural_networks/](https://en.papernotes.org/ICLR2026/optimization/entropic_confinement_and_mode_connectivity_in_overparameterized_neural_networks/)  
 
 ## TL;DR
 This work reveals that a systematic increase in curvature along low-loss paths generates an entropic force barrier. Even when the energy path is flat, SGD noise confines optimization dynamics to flat regions near minima, explaining the paradox of "mode connectivity vs. restricted dynamics."

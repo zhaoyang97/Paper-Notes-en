@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: fcf33a4ac458e77f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/frame_guidance_training-free_guidance_for_frame-level_control_in_video_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/frame_guidance_training-free_guidance_for_frame-level_control_in_video_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Frame Guidance: Training-Free Guidance for Frame-Level Control in Video Diffusion Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: fcf33a4ac458e77f
 **Code**: [https://frame-guidance-video.github.io/](https://frame-guidance-video.github.io/)  
 **Area**: Diffusion Models / Video Generation  
 **Keywords**: Training-free guidance, Video diffusion models, Frame-level control, Keyframe generation, Stylized video  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/frame_guidance_training-free_guidance_for_frame-level_control_in_video_diffusion/](https://en.papernotes.org/ICLR2026/video_generation/frame_guidance_training-free_guidance_for_frame-level_control_in_video_diffusion/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b312c3eb3ee3be8e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/reinforcement_learning/progressor_a_perceptually_guided_reward_estimator_with_self-supervised_online_re/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/reinforcement_learning/progressor_a_perceptually_guided_reward_estimator_with_self-supervised_online_re/) for clean math rendering, diagrams, and cross-venue search.
+
 # Progressor: A Perceptually Guided Reward Estimator with Self-Supervised Online Refinement
 
 **Conference**: ICCV 2025
 **arXiv**: [2411.17764](https://arxiv.org/abs/2411.17764)  
 **Code**: [https://ripl.github.io/progressor](https://ripl.github.io/progressor)  
 **Area**: Reinforcement Learning / Robot Learning
-**Keywords**: Visual reward learning, self-supervised, goal-conditioned RL, adversarial online refinement, task progress estimation
+**Keywords**: Visual reward learning, self-supervised, goal-conditioned RL, adversarial online refinement, task progress estimation  
+**Web**: [https://en.papernotes.org/ICCV2025/reinforcement_learning/progressor_a_perceptually_guided_reward_estimator_with_self-supervised_online_re/](https://en.papernotes.org/ICCV2025/reinforcement_learning/progressor_a_perceptually_guided_reward_estimator_with_self-supervised_online_re/)  
 
 ## TL;DR
 

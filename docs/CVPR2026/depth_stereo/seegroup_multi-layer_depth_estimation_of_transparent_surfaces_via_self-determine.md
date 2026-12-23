@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0adcb9d58d4187b3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/depth_stereo/seegroup_multi-layer_depth_estimation_of_transparent_surfaces_via_self-determine/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/depth_stereo/seegroup_multi-layer_depth_estimation_of_transparent_surfaces_via_self-determine/) for clean math rendering, diagrams, and cross-venue search.
+
 # SeeGroup: Multi-Layer Depth Estimation of Transparent Surfaces via Self-Determined Grouping
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wen_SeeGroup_Multi-Layer_Depth_Estimation_of_Transparent_Surfaces_via_Self-Determined_Grouping_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Multi-layer depth estimation, transparent objects, self-determined grouping, intensity function, permutation-invariant loss
+**Keywords**: Multi-layer depth estimation, transparent objects, self-determined grouping, intensity function, permutation-invariant loss  
+**Web**: [https://en.papernotes.org/CVPR2026/depth_stereo/seegroup_multi-layer_depth_estimation_of_transparent_surfaces_via_self-determine/](https://en.papernotes.org/CVPR2026/depth_stereo/seegroup_multi-layer_depth_estimation_of_transparent_surfaces_via_self-determine/)  
 
 ## TL;DR
 SeeGroup models multi-layer depths of transparent objects as an "intensity function" along the depth axis. By utilizing a recursive decomposition module, the model adaptively decides how to group depth layers, combined with a permutation-invariant likelihood loss. It improves quaternary relative depth accuracy from 61.34% to 70.09% on the LayeredDepth real-world benchmark.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 3a8e22c3657b06ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/from_pixels_to_words_--_towards_native_vision-language_primitives_at_scale/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/from_pixels_to_words_--_towards_native_vision-language_primitives_at_scale/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Pixels to Words -- Towards Native Vision-Language Primitives at Scale
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 3a8e22c3657b06ff
 **Code**: [https://github.com/EvolvingLMMs-Lab/NEO](https://github.com/EvolvingLMMs-Lab/NEO)  
 **Area**: Multi-modal Vision-Language Models / Native (Monolithic) VLM  
 **Keywords**: native VLM, early fusion, Native-RoPE, mixed attention, pre-Buffer, monolithic backbone  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/from_pixels_to_words_--_towards_native_vision-language_primitives_at_scale/](https://en.papernotes.org/ICLR2026/multimodal_vlm/from_pixels_to_words_--_towards_native_vision-language_primitives_at_scale/)  
 
 ## TL;DR
 This paper introduces NEO, a family of **native (monolithic) VLMs** built from first principles. It integrates visual encoding, cross-modal alignment, and reasoning into a single decoder-only backbone using unified "native primitives." By leveraging Native-RoPE (which decouples T/H/W), mixed image-text attention, and a reusable pre-Buffer, NEO significantly narrows the gap between native VLMs and top-tier modular VLMs of the same scale using only 390M image-text samples.

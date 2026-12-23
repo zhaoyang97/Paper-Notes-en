@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 32b5b321d9963598
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/embedding-based_context-aware_reranker/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/embedding-based_context-aware_reranker/) for clean math rendering, diagrams, and cross-venue search.
+
 # Embedding-Based Context-Aware Reranker
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.13329](https://arxiv.org/abs/2510.13329)  
 **Code**: [GitHub](https://github.com/BorealisAI/EBCAR)  
 **Area**: Information Retrieval / RAG Efficiency  
-**Keywords**: Reranking, RAG, Embedding Retrieval, Cross-Paragraph Reasoning, Hybrid Attention
+**Keywords**: Reranking, RAG, Embedding Retrieval, Cross-Paragraph Reasoning, Hybrid Attention  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/embedding-based_context-aware_reranker/](https://en.papernotes.org/ICLR2026/information_retrieval/embedding-based_context-aware_reranker/)  
 
 ## TL;DR
 

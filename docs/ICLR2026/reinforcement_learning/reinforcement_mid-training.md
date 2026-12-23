@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 668dc7ec501c8254
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/reinforcement_mid-training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/reinforcement_mid-training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reinforcement Mid-Training
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=uJUhi3FQNa](https://openreview.net/forum?id=uJUhi3FQNa)  
 **Code**: TBD  
 **Area**: LLM Reinforcement Learning / Mid-Training  
-**Keywords**: Reinforcement Mid-Training, token budget, curriculum sampling, GRPO, next-token prediction
+**Keywords**: Reinforcement Mid-Training, token budget, curriculum sampling, GRPO, next-token prediction  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/reinforcement_mid-training/](https://en.papernotes.org/ICLR2026/reinforcement_learning/reinforcement_mid-training/)  
 
 ## TL;DR
 This paper introduces Reinforcement Mid-Training (RMT) to fill the gap between pre-training and post-training. It utilizes unannotated pre-training corpora with next-token prediction as a verifiable reward for RL. The RMT framework employs dynamic token budgets, curriculum-based difficulty sampling, and a dual objective of "Selective RL + Full NTP," achieving up to +64.91% improvement in language modeling over the SOTA RPT while requiring only 21% of the inference length.

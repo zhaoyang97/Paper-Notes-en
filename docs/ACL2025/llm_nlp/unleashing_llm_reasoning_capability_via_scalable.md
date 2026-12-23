@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 0c50edd4bc65e349
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/unleashing_llm_reasoning_capability_via_scalable/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/unleashing_llm_reasoning_capability_via_scalable/) for clean math rendering, diagrams, and cross-venue search.
+
 # ScaleQuest: Unleashing LLM Reasoning Capability via Scalable Question Synthesis from Scratch
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.18693](https://arxiv.org/abs/2410.18693)  
 **Code**: [https://scalequest.github.io](https://scalequest.github.io)  
 **Area**: LLM/NLP  
-**Keywords**: math reasoning, question synthesis, QFT, QPO, data scaling, instruction tuning
+**Keywords**: math reasoning, question synthesis, QFT, QPO, data scaling, instruction tuning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/unleashing_llm_reasoning_capability_via_scalable/](https://en.papernotes.org/ACL2025/llm_nlp/unleashing_llm_reasoning_capability_via_scalable/)  
 
 ## TL;DR
 

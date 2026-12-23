@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 8b6c7177f1062442
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/reasoning_hijacking_the_fragility_of_reasoning_alignment_in_large_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/reasoning_hijacking_the_fragility_of_reasoning_alignment_in_large_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reasoning Hijacking: The Fragility of Reasoning Alignment in Large Language Models
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.10294](https://arxiv.org/abs/2601.10294)  
 **Code**: [GitHub](https://github.com/Yuan-Hou/criteria_attack)  
 **Area**: Robotics  
-**Keywords**: Reasoning Hijacking, Indirect Prompt Injection, Criteria Attack, LLM Safety, Alignment Vulnerability
+**Keywords**: Reasoning Hijacking, Indirect Prompt Injection, Criteria Attack, LLM Safety, Alignment Vulnerability  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/reasoning_hijacking_the_fragility_of_reasoning_alignment_in_large_language_model/](https://en.papernotes.org/ACL2026/llm_safety/reasoning_hijacking_the_fragility_of_reasoning_alignment_in_large_language_model/)  
 
 ## TL;DR
 

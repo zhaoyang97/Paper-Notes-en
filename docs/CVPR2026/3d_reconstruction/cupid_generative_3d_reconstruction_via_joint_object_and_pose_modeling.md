@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ee48bb6c676e6e5d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/cupid_generative_3d_reconstruction_via_joint_object_and_pose_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/cupid_generative_3d_reconstruction_via_joint_object_and_pose_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # CUPID: Generative 3D Reconstruction via Joint Object and Pose Modeling
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_CUPID_Generative_3D_Reconstruction_via_Joint_Object_and_Pose_Modeling_CVPR_2026_paper.html)  
 **Code**: https://cupid3d.github.io (Project Page)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Single-image 3D reconstruction, Generative reconstruction, Camera pose estimation, Rectified Flow, Pose-aligned conditioning
+**Keywords**: Single-image 3D reconstruction, Generative reconstruction, Camera pose estimation, Rectified Flow, Pose-aligned conditioning  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/cupid_generative_3d_reconstruction_via_joint_object_and_pose_modeling/](https://en.papernotes.org/CVPR2026/3d_reconstruction/cupid_generative_3d_reconstruction_via_joint_object_and_pose_modeling/)  
 
 ## TL;DR
 CUPID unifies "single-image 3D object reconstruction" and "camera pose estimation" into a two-stage flow generation task. It first jointly generates a canonical-space occupancy cube and a set of dense 3D-2D correspondences (UV cube), from which the camera pose is solved using PnP. Then, this pose is utilized to inject pixel-aligned local features to refine geometry and appearance in the second stage. As a result, it outperforms SOTA methods on single-image reconstruction by 3 dB PSNR and reduces Chamfer Distance (CD) by ~10% (relative to LRM, a 50% reduction on the GSO dataset).

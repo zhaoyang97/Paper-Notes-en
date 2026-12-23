@@ -14,6 +14,9 @@ content_hash: f2147bd0b554f79c
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/interpretability/regraph_a_computational_account_of_emergent_generalization_in_the_what_and_where/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/interpretability/regraph_a_computational_account_of_emergent_generalization_in_the_what_and_where/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReGraph: A Computational Account of Emergent Generalization in the "What" and "Where" Dual Visual Streams
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=wYnpdJ6D4c](https://openreview.net/forum?id=wYnpdJ6D4c)  
 **Code**: [https://anonymous.4open.science/r/regraph-351D/README.md](https://anonymous.4open.science/r/regraph-351D/README.md)  
 **Area**: Interpretability  
-**Keywords**: dual visual streams, grid-like representations, emergent generalization, recurrent graph network, relational primitive analysis
+**Keywords**: dual visual streams, grid-like representations, emergent generalization, recurrent graph network, relational primitive analysis  
+**Web**: [https://en.papernotes.org/ICLR2027/interpretability/regraph_a_computational_account_of_emergent_generalization_in_the_what_and_where/](https://en.papernotes.org/ICLR2027/interpretability/regraph_a_computational_account_of_emergent_generalization_in_the_what_and_where/)  
 
 ## TL;DR
 This paper introduces ReGraph, a biologically inspired dual visual-stream recurrent graph architecture, together with Relational Primitive Analysis (RPA), demonstrating on Something-Something V2 that grid-like spatial bases and context-invariant representations co-emerge progressively along the extended dorsal stream and serve as reusable lateral routing templates for out-of-distribution generalization.

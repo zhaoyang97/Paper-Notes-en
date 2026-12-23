@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 57ea41f26f960339
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/editar_unified_conditional_generation_with_autoregressive_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/editar_unified_conditional_generation_with_autoregressive_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # EditAR: Unified Conditional Generation with Autoregressive Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.04699](https://arxiv.org/abs/2501.04699)  
 **Code**: [https://jitengmu.github.io/EditAR/](https://jitengmu.github.io/EditAR/)  
 **Area**: Image Segmentation  
-**Keywords**: Autoregressive Models, Unified Conditional Generation, Image Editing, Image-to-Image Translation, Knowledge Distillation
+**Keywords**: Autoregressive Models, Unified Conditional Generation, Image Editing, Image-to-Image Translation, Knowledge Distillation  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/editar_unified_conditional_generation_with_autoregressive_models/](https://en.papernotes.org/CVPR2025/segmentation/editar_unified_conditional_generation_with_autoregressive_models/)  
 
 ## TL;DR
 EditAR is proposed as the first method to unify image editing (texture modification, object replacement/removal, local editing) and image translation (depth/edge/segmentation map to image) within a single autoregressive framework. By introducing conditional image token prefixing and DINOv2 distillation loss on top of LlamaGen, it achieves performance competitive with specialized models across various conditional generation tasks under the standard next-token prediction paradigm.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1e4561feeb8590a8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/full-duplex-bench-v2_a_multi-turn_evaluation_framework_for_duplex_dialogue_syste/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/full-duplex-bench-v2_a_multi-turn_evaluation_framework_for_duplex_dialogue_syste/) for clean math rendering, diagrams, and cross-venue search.
+
 # Full-Duplex-Bench-v2: A Multi-Turn Evaluation Framework for Duplex Dialogue Systems with an Automated Examiner
 
 **Conference**: ACL 2026  
 **arXiv**: [2510.07838](https://arxiv.org/abs/2510.07838)  
 **Code**: <https://github.com/DanielLin94144/Full-Duplex-Bench>  
 **Area**: Dialogue / Full-Duplex Speech / Evaluation Benchmark  
-**Keywords**: Full-duplex dialogue, multi-turn evaluation, LLM-as-judge, WebRTC streaming orchestration, turn-taking
+**Keywords**: Full-duplex dialogue, multi-turn evaluation, LLM-as-judge, WebRTC streaming orchestration, turn-taking  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/full-duplex-bench-v2_a_multi-turn_evaluation_framework_for_duplex_dialogue_syste/](https://en.papernotes.org/ACL2026/audio_speech/full-duplex-bench-v2_a_multi-turn_evaluation_framework_for_duplex_dialogue_syste/)  
 
 ## TL;DR
 The authors propose Full-Duplex-Bench-v2, where a GPT-Realtime-powered Examiner interacts with full-duplex models in real-time via WebRTC across four task categories (Daily/Correction/Entity/Safety) and two pacing modes (Fast/Slow). Evaluation scores cover turn-taking, instruction-following, and task-specific dimensions. Findings reveal that performance for GPT-Realtime, Moshi, and Freeze-Omni degrades as dialogues progress, with open-source models performing particularly poorly on correction and entity tracking.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 67708c0edc312d1b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/the_devil_is_in_gradient_entanglement_energy-aware_gradient_coordinator_for_robu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/the_devil_is_in_gradient_entanglement_energy-aware_gradient_coordinator_for_robu/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Devil Is in Gradient Entanglement: Energy-Aware Gradient Coordinator for Robust Generalized Category Discovery
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zheng_The_Devil_Is_in_Gradient_Entanglement_Energy_Aware_Gradient_Coordinator_for_CVPR_2026_paper.html)  
 **Code**: https://haiyangzheng.github.io/EAGC  
 **Area**: Generalized Category Discovery / Self-Supervised Representation Learning  
-**Keywords**: Generalized Category Discovery (GCD), Gradient Entanglement, Gradient Projection, Conceptor Subspace, Plug-and-play
+**Keywords**: Generalized Category Discovery (GCD), Gradient Entanglement, Gradient Projection, Conceptor Subspace, Plug-and-play  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/the_devil_is_in_gradient_entanglement_energy-aware_gradient_coordinator_for_robu/](https://en.papernotes.org/CVPR2026/self_supervised/the_devil_is_in_gradient_entanglement_energy-aware_gradient_coordinator_for_robu/)  
 
 ## TL;DR
 This paper identifies "gradient entanglement" in Generalized Category Discovery (GCD), where sharing parameters between supervised and unsupervised objectives causes unsupervised gradients to pollute supervised directions and supervised gradients to pull new class representations into old class subspaces. It proposes EAGC, a plug-and-play module that uses a supervised reference model to anchor labeled sample gradients (AGA) while adaptively soft-projecting unlabeled gradients out of the old class subspace based on energy (EEP), achieving an average gain of 3.2% in All ACC and 4.3% in New ACC across four GCD baselines and five datasets.

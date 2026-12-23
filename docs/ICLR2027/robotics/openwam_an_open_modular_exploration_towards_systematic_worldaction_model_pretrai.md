@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: 9a0cac01f336e7f4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/robotics/openwam_an_open_modular_exploration_towards_systematic_worldaction_model_pretrai/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/robotics/openwam_an_open_modular_exploration_towards_systematic_worldaction_model_pretrai/) for clean math rendering, diagrams, and cross-venue search.
+
 # OpenWAM: An Open, Modular Exploration Towards Systematic World–Action Model Pretraining
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.07398](https://arxiv.org/abs/2609.07398)  
 **Code**: [https://github.com/OpenWAM-Official/OpenWAM](https://github.com/OpenWAM-Official/OpenWAM)  
 **Area**: Robotics & Embodied AI  
-**Keywords**: World-Action Models, Embodied Pretraining, Modular Architecture, Video Generation Priors, Cross-Embodiment Manipulation
+**Keywords**: World-Action Models, Embodied Pretraining, Modular Architecture, Video Generation Priors, Cross-Embodiment Manipulation  
+**Web**: [https://en.papernotes.org/ICLR2027/robotics/openwam_an_open_modular_exploration_towards_systematic_worldaction_model_pretrai/](https://en.papernotes.org/ICLR2027/robotics/openwam_an_open_modular_exploration_towards_systematic_worldaction_model_pretrai/)  
 
 ## TL;DR
 OpenWAM introduces an open, modular research stack for World–Action Models, uses controlled ablations to distill a principled pretraining recipe (video prior inheritance, dual-system synchronized denoising, and one-stage human-robot co-training), and instantiates OpenWAM-α across 8 simulation benchmarks and 3 real-robot embodiments with top-tier performance.

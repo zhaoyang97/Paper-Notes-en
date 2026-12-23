@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: daba92af35dd7b44
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/efficient_best-of-both-worlds_algorithms_for_contextual_combinatorial_semi-bandi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/efficient_best-of-both-worlds_algorithms_for_contextual_combinatorial_semi-bandi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Best-of-Both-Worlds Algorithms for Contextual Combinatorial Semi-Bandits
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: daba92af35dd7b44
 **Code**: None  
 **Area**: Learning Theory / Online Learning / Bandits  
 **Keywords**: Contextual Combinatorial Semi-Bandits, Best-of-Both-Worlds, FTRL, Regret Bounds, Bregman Projection  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/efficient_best-of-both-worlds_algorithms_for_contextual_combinatorial_semi-bandi/](https://en.papernotes.org/ICLR2026/learning_theory/efficient_best-of-both-worlds_algorithms_for_contextual_combinatorial_semi-bandi/)  
 
 ## TL;DR
 This paper proposes the first best-of-both-worlds (BOBW) algorithm for contextual combinatorial semi-bandits. By employing entropy-regularized FTRL with Matrix-Geometric-Resampling (MGR), the algorithm achieves $\tilde O(\sqrt T)$ regret in adversarial regimes and $\tilde O(\ln T)$ regret in corrupted stochastic regimes simultaneously. It further accelerates the high-dimensional projection in each round into a one-dimensional bisection root-finding problem using KKT conditions.

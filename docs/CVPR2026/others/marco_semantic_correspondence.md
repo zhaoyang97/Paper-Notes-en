@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8d2a6ab12e4ab1b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/marco_semantic_correspondence/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/marco_semantic_correspondence/) for clean math rendering, diagrams, and cross-venue search.
+
 # MARCO: Navigating the Unseen Space of Semantic Correspondence
 
 **Conference**: CVPR 2026 Oral  
 **arXiv**: [2604.18267](https://arxiv.org/abs/2604.18267)  
 **Code**: [https://visinf.github.io/MARCO](https://visinf.github.io/MARCO)  
 **Area**: Others  
-**Keywords**: Semantic Correspondence, DINOv2, Self-distillation, Coarse-to-fine, Generalizability
+**Keywords**: Semantic Correspondence, DINOv2, Self-distillation, Coarse-to-fine, Generalizability  
+**Web**: [https://en.papernotes.org/CVPR2026/others/marco_semantic_correspondence/](https://en.papernotes.org/CVPR2026/others/marco_semantic_correspondence/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 948333558d8b63da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/flowbind_efficient_any-to-any_generation_with_bidirectional_flows/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/flowbind_efficient_any-to-any_generation_with_bidirectional_flows/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlowBind: Efficient Any-to-Any Generation with Bidirectional Flows
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 948333558d8b63da
 **Code**: [https://yeonwoo378.github.io/official_flowbind](https://yeonwoo378.github.io/official_flowbind)  
 **Area**: Multimodal Generation / Any-to-Any Generation / Flow Matching  
 **Keywords**: any-to-any generation, flow matching, shared latent, invertible flow, multimodal  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/flowbind_efficient_any-to-any_generation_with_bidirectional_flows/](https://en.papernotes.org/ICLR2026/multimodal_vlm/flowbind_efficient_any-to-any_generation_with_bidirectional_flows/)  
 
 ## TL;DR
 FlowBind replaces fixed Gaussian priors with a **learnable shared latent anchor + per-modality invertible flows**, factorizing the multimodal joint distribution into a set of independent modality-to-anchor flows. Trained end-to-end with only a single flow matching loss, it enables arbitrary translation between text, images, and audio with 6x fewer parameters and 10x faster training.

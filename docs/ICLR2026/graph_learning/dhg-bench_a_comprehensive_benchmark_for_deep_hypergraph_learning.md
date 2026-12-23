@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 42da755d95d59f83
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/dhg-bench_a_comprehensive_benchmark_for_deep_hypergraph_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/dhg-bench_a_comprehensive_benchmark_for_deep_hypergraph_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # DHG-Bench: A Comprehensive Benchmark for Deep Hypergraph Learning
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 42da755d95d59f83
 **Code**: [https://github.com/Coco-Hut/DHG-Bench](https://github.com/Coco-Hut/DHG-Bench)  
 **Area**: Graph Learning / Hypergraph Neural Networks / Benchmark  
 **Keywords**: Hypergraph Neural Networks, Deep Hypergraph Learning, Benchmark, Robustness, Fairness, High-order Interaction  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/dhg-bench_a_comprehensive_benchmark_for_deep_hypergraph_learning/](https://en.papernotes.org/ICLR2026/graph_learning/dhg-bench_a_comprehensive_benchmark_for_deep_hypergraph_learning/)  
 
 ## TL;DR
 DHG-Bench is the first comprehensive benchmark for Hypergraph Neural Networks (HNNs). Under a unified experimental protocol, it systematically evaluates 17 SOTA HNN algorithms against 22 datasets (covering node, hyperedge, and hypergraph task granularities) across four dimensions: **effectiveness, efficiency, robustness, and fairness**. Through extensive controlled experiments, it reveals systemic shortcomings in existing HNNs, such as "performance collapse when switching data/tasks," "inability to handle large graphs," "vulnerability to feature/label noise," and "lower fairness compared to MLPs."

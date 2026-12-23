@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: af30de6bf7743c7d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_nlp/quest_enhancing_estimates_of_quantile-based_distributional_measures_using_model_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_nlp/quest_enhancing_estimates_of_quantile-based_distributional_measures_using_model_/) for clean math rendering, diagrams, and cross-venue search.
+
 # QuEst: Enhancing Estimates of Quantile-Based Distributional Measures Using Model Predictions
 
 **Conference**: ICML 2025  
 **arXiv**: [2507.05220](https://arxiv.org/abs/2507.05220)  
 **Code**: [btleyre/quest](https://github.com/btleyre/quest)  
 **Area**: LLM/NLP  
-**Keywords**: Quantile estimation, prediction-powered inference, confidence intervals, distributional measures, LLM auto-evaluation
+**Keywords**: Quantile estimation, prediction-powered inference, confidence intervals, distributional measures, LLM auto-evaluation  
+**Web**: [https://en.papernotes.org/ICML2025/llm_nlp/quest_enhancing_estimates_of_quantile-based_distributional_measures_using_model_/](https://en.papernotes.org/ICML2025/llm_nlp/quest_enhancing_estimates_of_quantile-based_distributional_measures_using_model_/)  
 
 ## TL;DR
 

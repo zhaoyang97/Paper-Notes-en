@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b2b21edcd4623610
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/recommender/massive_memorization_with_hundreds_of_trillions_of_parameters_for_sequential_tra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/recommender/massive_memorization_with_hundreds_of_trillions_of_parameters_for_sequential_tra/) for clean math rendering, diagrams, and cross-venue search.
+
 # Massive Memorization with Hundreds of Trillions of Parameters for Sequential Transducer Generative Recommenders
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: b2b21edcd4623610
 **Code**: To be confirmed  
 **Area**: Recommendation Systems / Sequential Modeling / Industrial Deployment  
 **Keywords**: Lifelong User Sequences, Sequence Summarization, Linear Attention, Embedding Caching, HSTU  
+**Web**: [https://en.papernotes.org/ICLR2026/recommender/massive_memorization_with_hundreds_of_trillions_of_parameters_for_sequential_tra/](https://en.papernotes.org/ICLR2026/recommender/massive_memorization_with_hundreds_of_trillions_of_parameters_for_sequential_tra/)  
 
 ## TL;DR
 VISTA decouples the target attention of candidates over ultra-long user histories into a two-stage process: first, compressing million-length histories into hundreds of summary tokens to be cached; second, performing lightweight attention only on these cached tokens downstream. This keeps training and inference costs constant and has been deployed on Meta’s recommendation platform serving billions of users.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7aa346fc73f04dfd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/self_supervised/do_your_best_and_get_enough_rest_for_continual_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/self_supervised/do_your_best_and_get_enough_rest_for_continual_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do Your Best and Get Enough Rest for Continual Learning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.18371](https://arxiv.org/abs/2503.18371)  
 **Code**: [https://github.com/hankyul2/ViewBatchModel](https://github.com/hankyul2/ViewBatchModel)  
 **Area**: Self-Supervised Learning / Continual Learning  
-**Keywords**: Forgetting Curve, Spacing Effect, View-Batch, Recall Interval Optimization, Plug-and-Play
+**Keywords**: Forgetting Curve, Spacing Effect, View-Batch, Recall Interval Optimization, Plug-and-Play  
+**Web**: [https://en.papernotes.org/CVPR2025/self_supervised/do_your_best_and_get_enough_rest_for_continual_learning/](https://en.papernotes.org/CVPR2025/self_supervised/do_your_best_and_get_enough_rest_for_continual_learning/)  
 
 ## TL;DR
 

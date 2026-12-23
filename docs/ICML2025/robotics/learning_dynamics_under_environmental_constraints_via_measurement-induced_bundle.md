@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 95d49995930e2c09
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/robotics/learning_dynamics_under_environmental_constraints_via_measurement-induced_bundle/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/robotics/learning_dynamics_under_environmental_constraints_via_measurement-induced_bundle/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Dynamics under Environmental Constraints via Measurement-Induced Bundle Structures
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.19521](https://arxiv.org/abs/2505.19521)  
 **Code**: [GitHub](https://github.com/ContinuumCoder/Measurement-Induced-Bundle-for-Learning-Dynamics/)  
 **Area**: Safe Learning Control / Geometric Deep Learning  
-**Keywords**: fiber bundle, measurement-aware CBF, Neural ODE, safe learning control, geometric constraints
+**Keywords**: fiber bundle, measurement-aware CBF, Neural ODE, safe learning control, geometric constraints  
+**Web**: [https://en.papernotes.org/ICML2025/robotics/learning_dynamics_under_environmental_constraints_via_measurement-induced_bundle/](https://en.papernotes.org/ICML2025/robotics/learning_dynamics_under_environmental_constraints_via_measurement-induced_bundle/)  
 
 ## TL;DR
 

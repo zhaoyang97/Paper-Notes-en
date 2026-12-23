@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 58e0e6b032d80614
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/model_compression/integrating_task-specific_and_universal_adapters_for_pre-trained_model-based_cla/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/model_compression/integrating_task-specific_and_universal_adapters_for_pre-trained_model-based_cla/) for clean math rendering, diagrams, and cross-venue search.
+
 # Integrating Task-Specific and Universal Adapters for Pre-Trained Model-based Class-Incremental Learning
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.08165](https://arxiv.org/abs/2508.08165)  
 **Code**: [https://github.com/LAMDA-CL/ICCV2025-TUNA](https://github.com/LAMDA-CL/ICCV2025-TUNA)  
 **Area**: Model Compression
-**Keywords**: Class-Incremental Learning, Adapter, Pre-Trained Model, Model Merging, Continual Learning
+**Keywords**: Class-Incremental Learning, Adapter, Pre-Trained Model, Model Merging, Continual Learning  
+**Web**: [https://en.papernotes.org/ICCV2025/model_compression/integrating_task-specific_and_universal_adapters_for_pre-trained_model-based_cla/](https://en.papernotes.org/ICCV2025/model_compression/integrating_task-specific_and_universal_adapters_for_pre-trained_model-based_cla/)  
 
 ## TL;DR
 

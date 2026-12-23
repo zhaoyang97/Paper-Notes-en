@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 4f6ccc43470cabc3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/rethinking_continual_learning_with_progressive_neural_collapse/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/rethinking_continual_learning_with_progressive_neural_collapse/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Continual Learning with Progressive Neural Collapse
 
 ## Basic Information
@@ -18,6 +21,7 @@ content_hash: 4f6ccc43470cabc3
 - **Code**: [GitHub](https://github.com/Continue-Edge-AI-Lab/ProNC)
 - **Area**: Continual Learning / Model Compression
 - **Keywords**: Continual Learning, Neural Collapse, ETF, Class-Incremental Learning, Knowledge Distillation
+- **Web**: [https://en.papernotes.org/ICLR2026/model_compression/rethinking_continual_learning_with_progressive_neural_collapse/](https://en.papernotes.org/ICLR2026/model_compression/rethinking_continual_learning_with_progressive_neural_collapse/)
 
 ## TL;DR
 

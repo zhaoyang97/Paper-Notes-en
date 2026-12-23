@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: b0cb593a1c55ec4a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/causal_inference/e-lda_toward_interpretable_lda_topic_models_with_strong_guarantees_in_logarithmi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/causal_inference/e-lda_toward_interpretable_lda_topic_models_with_strong_guarantees_in_logarithmi/) for clean math rendering, diagrams, and cross-venue search.
+
 # E-LDA: Toward Interpretable LDA Topic Models with Strong Guarantees in Logarithmic Parallel Time
 
 **Conference**: ICML2025  
 **arXiv**: [2506.07747](https://arxiv.org/abs/2506.07747)  
 **Code**: [GitHub](https://github.com/BreuerLabs/E-LDA)  
 **Area**: Topic Models / Causal Inference  
-**Keywords**: LDA, Topic Models, Submodular Optimization, Interpretability, Causal Inference, MAP Inference, Combinatorial Optimization
+**Keywords**: LDA, Topic Models, Submodular Optimization, Interpretability, Causal Inference, MAP Inference, Combinatorial Optimization  
+**Web**: [https://en.papernotes.org/ICML2025/causal_inference/e-lda_toward_interpretable_lda_topic_models_with_strong_guarantees_in_logarithmi/](https://en.papernotes.org/ICML2025/causal_inference/e-lda_toward_interpretable_lda_topic_models_with_strong_guarantees_in_logarithmi/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 06665f73bdf0e27f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/act_like_a_pathologist_tissue-aware_whole_slide_image_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/act_like_a_pathologist_tissue-aware_whole_slide_image_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Act Like a Pathologist: Tissue-Aware Whole Slide Image Reasoning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.00667](https://arxiv.org/abs/2603.00667)  
 **Authors**: Wentao Huang et al. (Stony Brook University, Mayo Clinic, Harvard/MGH, Stanford)  
 **Area**: Medical Imaging / Pathology VQA  
-**Keywords**: Whole Slide Image, Visual Question Answering, Information Bottleneck, Patch Selection, Tissue-Aware Reasoning
+**Keywords**: Whole Slide Image, Visual Question Answering, Information Bottleneck, Patch Selection, Tissue-Aware Reasoning  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/act_like_a_pathologist_tissue-aware_whole_slide_image_reasoning/](https://en.papernotes.org/CVPR2026/medical_imaging/act_like_a_pathologist_tissue-aware_whole_slide_image_reasoning/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 028df050984c5385
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/robotics/do_emotions_really_affect_argument_convincingness_a_dynamic_approach_with_llm-ba/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/robotics/do_emotions_really_affect_argument_convincingness_a_dynamic_approach_with_llm-ba/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do Emotions Really Affect Argument Convincingness? A Dynamic Approach with LLM-based Manipulation Checks
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.00024](https://arxiv.org/abs/2503.00024)  
 **Code**: [Available](https://github.com/cyr19/argument_emotion_llm_manipulation)  
 **Area**: Computational Argumentation / Emotion and Persuasion  
-**Keywords**: argument convincingness, emotional appeal, manipulation check, LLM bias, multilingual analysis
+**Keywords**: argument convincingness, emotional appeal, manipulation check, LLM bias, multilingual analysis  
+**Web**: [https://en.papernotes.org/ACL2025/robotics/do_emotions_really_affect_argument_convincingness_a_dynamic_approach_with_llm-ba/](https://en.papernotes.org/ACL2025/robotics/do_emotions_really_affect_argument_convincingness_a_dynamic_approach_with_llm-ba/)  
 
 ## TL;DR
 This paper proposes a dynamic framework inspired by psychological manipulation checks, utilizing LLMs to modulate the emotional intensity of arguments and systematically investigate the causal impact of emotion on argument convincingness. The findings reveal that in more than half of the cases, human judgments of convincingness are unaffected by emotional changes; when emotion does have an effect, it is more likely to enhance rather than diminish convincingness.

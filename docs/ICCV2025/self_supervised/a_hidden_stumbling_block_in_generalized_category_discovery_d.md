@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3a6bda4fff440409
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/self_supervised/a_hidden_stumbling_block_in_generalized_category_discovery_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/self_supervised/a_hidden_stumbling_block_in_generalized_category_discovery_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Hidden Stumbling Block in Generalized Category Discovery: Distracted Attention
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.14315](https://arxiv.org/abs/2507.14315)  
 **Code**: [https://github.com/Afleve/AFGCD](https://github.com/Afleve/AFGCD)  
 **Area**: Other
-**Keywords**: Generalized Category Discovery, Attention Focusing, Token Pruning, ViT, Fine-Grained Recognition
+**Keywords**: Generalized Category Discovery, Attention Focusing, Token Pruning, ViT, Fine-Grained Recognition  
+**Web**: [https://en.papernotes.org/ICCV2025/self_supervised/a_hidden_stumbling_block_in_generalized_category_discovery_d/](https://en.papernotes.org/ICCV2025/self_supervised/a_hidden_stumbling_block_in_generalized_category_discovery_d/)  
 
 ## TL;DR
 This paper identifies a hidden vulnerability in GCD—ViT models exhibit distracted attention (attending to backgrounds rather than foreground targets) when processing unlabeled data—and proposes the Attention Focusing (AF) mechanism, which cascades Token Importance Measurement (TIME) and Token Adaptive Pruning (TAP) to remove irrelevant tokens. AF achieves up to 15.4% improvement on SimGCD with negligible computational overhead.

@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: b2d4797cdcdc5c31
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/scits_scientific_time_series_understanding_and_generation_with_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/scits_scientific_time_series_understanding_and_generation_with_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # SciTS: Scientific Time Series Understanding and Generation with LLMs
+
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/scits_scientific_time_series_understanding_and_generation_with_llms/](https://en.papernotes.org/ICLR2026/time_series/scits_scientific_time_series_understanding_and_generation_with_llms/)  
 
 ## TL;DR
 The authors propose the SciTS benchmark, covering 43 tasks and 54K+ instances across 12 scientific fields (with lengths from $10^0$ to $10^7$ and frequencies up to 10MHz). Systematic evaluation of 17 models reveals that general LLMs generalize better than specialized time series models, though text/image encodings have limitations. Accordingly, the TimeOmni framework is designed using Multi-Patch Experts, a routing mechanism, and Patch Reprogramming to explicitly model temporal dynamics and train jointly with LLMs.

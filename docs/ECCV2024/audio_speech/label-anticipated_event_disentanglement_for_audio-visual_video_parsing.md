@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: a8ada4c6541b0616
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/audio_speech/label-anticipated_event_disentanglement_for_audio-visual_video_parsing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/audio_speech/label-anticipated_event_disentanglement_for_audio-visual_video_parsing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Label-Anticipated Event Disentanglement for Audio-Visual Video Parsing
 
 **Conference**: ECCV2024  
@@ -22,6 +25,7 @@ content_hash: a8ada4c6541b0616
 **Code**: To be confirmed  
 **Area**: Audio & Speech  
 **Keywords**: Audio-Visual Video Parsing, Event Disentanglement, Label Semantic Projection, Weakly Supervised  
+**Web**: [https://en.papernotes.org/ECCV2024/audio_speech/label-anticipated_event_disentanglement_for_audio-visual_video_parsing/](https://en.papernotes.org/ECCV2024/audio_speech/label-anticipated_event_disentanglement_for_audio-visual_video_parsing/)  
 
 ## TL;DR
 

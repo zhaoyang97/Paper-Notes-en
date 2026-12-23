@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 97e9dfe3c6e41dfe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/activead_planning-oriented_active_learning_for_end-to-end_autonomous_driving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/activead_planning-oriented_active_learning_for_end-to-end_autonomous_driving/) for clean math rendering, diagrams, and cross-venue search.
+
 # ActiveAD: Planning-Oriented Active Learning for End-to-End Autonomous Driving
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lu_ActiveAD_Planning-Oriented_Active_Learning_for_End-to-End_Autonomous_Driving_CVPR_2026_paper.html)  
 **Code**: https://github.com/Thinklab-SJTU/ActiveAD  
 **Area**: Autonomous Driving  
-**Keywords**: Active Learning, End-to-End Autonomous Driving, Planning-oriented, Data Labeling Efficiency, Long-tail Distribution
+**Keywords**: Active Learning, End-to-End Autonomous Driving, Planning-oriented, Data Labeling Efficiency, Long-tail Distribution  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/activead_planning-oriented_active_learning_for_end-to-end_autonomous_driving/](https://en.papernotes.org/CVPR2026/autonomous_driving/activead_planning-oriented_active_learning_for_end-to-end_autonomous_driving/)  
 
 ## TL;DR
 ActiveAD designs a "planning-oriented" active learning strategy for end-to-end autonomous driving: it uses nearly free meta-information (weather/lighting/driving commands/speed) for diversity initialization to solve the cold-start problem, and selects the most critical scenarios using three label-free criteria: displacement error, soft collision, and agent uncertainty. Training on only 30% of the data matches the performance of SOTA models trained on 100% data in both nuScenes open-loop and CARLA closed-loop evaluations.

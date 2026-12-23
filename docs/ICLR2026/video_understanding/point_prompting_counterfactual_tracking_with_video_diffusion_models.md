@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5a10b69aebd94891
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_understanding/point_prompting_counterfactual_tracking_with_video_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_understanding/point_prompting_counterfactual_tracking_with_video_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Point Prompting: Counterfactual Tracking with Video Diffusion Models
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 5a10b69aebd94891
 **Project Page**: https://point-prompting.github.io  
 **Code**: TBD  
 **Area**: Video Understanding / Point Tracking / Video Diffusion Models  
-**Keywords**: Point Tracking, Video Diffusion Models, Counterfactual Modeling, Zero-shot, SDEdit
+**Keywords**: Point Tracking, Video Diffusion Models, Counterfactual Modeling, Zero-shot, SDEdit  
+**Web**: [https://en.papernotes.org/ICLR2026/video_understanding/point_prompting_counterfactual_tracking_with_video_diffusion_models/](https://en.papernotes.org/ICLR2026/video_understanding/point_prompting_counterfactual_tracking_with_video_diffusion_models/)  
 
 ## TL;DR
 This paper discovers that pre-trained image-conditioned video diffusion models possess inherent "zero-shot point tracking" capabilities. By painting a conspicuous red dot on the target point in the first frame and regenerating subsequent frames using SDEdit, the red dot is propagated through each frame to trace a trajectory. Combined with "counterfactual enhancement using the original frame as a negative prompt," this method outperforms all zero-shot baselines on TAP-Vid, approaches self-supervised methods, and can track through occlusions.

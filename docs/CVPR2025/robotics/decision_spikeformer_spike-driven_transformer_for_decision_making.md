@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f93d4c9111b280e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/robotics/decision_spikeformer_spike-driven_transformer_for_decision_making/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/robotics/decision_spikeformer_spike-driven_transformer_for_decision_making/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decision SpikeFormer: Spike-Driven Transformer for Decision Making
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.03800](https://arxiv.org/abs/2504.03800)  
 **Code**: Provided on the project homepage (see paper)  
 **Area**: Reinforcement Learning / Spiking Neural Networks  
-**Keywords**: Spiking Neural Networks, Offline Reinforcement Learning, Spike-driven Transformer, Energy-efficient AI, Sequential Decision Making
+**Keywords**: Spiking Neural Networks, Offline Reinforcement Learning, Spike-driven Transformer, Energy-efficient AI, Sequential Decision Making  
+**Web**: [https://en.papernotes.org/CVPR2025/robotics/decision_spikeformer_spike-driven_transformer_for_decision_making/](https://en.papernotes.org/CVPR2025/robotics/decision_spikeformer_spike-driven_transformer_for_decision_making/)  
 
 ## TL;DR
 This work proposes DSFormer, the first spike-driven Transformer for offline reinforcement learning. It designs Temporal Spike Self-Attention (TSSA) and Position Spike Self-Attention (PSSA) to capture temporal/positional dependencies in RL, and introduces Progressive Threshold-dependent Batch Normalization (PTBN) to resolve the conflict between normalization and spiking properties. DSFormer outperforms ANN counterparts on the D4RL benchmark while saving 78.4% of energy consumption.

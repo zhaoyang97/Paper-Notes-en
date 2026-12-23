@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f5f875c3d22af9c8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/on_the_surprising_effectiveness_of_a_single_global_merging_in_decentralized_lear/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/on_the_surprising_effectiveness_of_a_single_global_merging_in_decentralized_lear/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Surprising Effectiveness of a Single Global Merging in Decentralized Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=zrFnwRHuQo](https://openreview.net/forum?id=zrFnwRHuQo)  
 **Code**: https://github.com/Raiden-Zhu/ICLR-2026-Grokking-in-Decentralized-Learning  
 **Area**: Distributed Optimization / Decentralized Learning / Model Merging  
-**Keywords**: Decentralized SGD, Global Merging, Communication Scheduling, Data Heterogeneity, Convergence Analysis
+**Keywords**: Decentralized SGD, Global Merging, Communication Scheduling, Data Heterogeneity, Convergence Analysis  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/on_the_surprising_effectiveness_of_a_single_global_merging_in_decentralized_lear/](https://en.papernotes.org/ICLR2026/optimization/on_the_surprising_effectiveness_of_a_single_global_merging_in_decentralized_lear/)  
 
 ## TL;DR
 In decentralized training with extreme communication constraints and high data heterogeneity, the authors find that a "global merging" (averaging all node models) at the end of training brings global test performance close to Federated Learning levels. They theoretically prove for the first time that the global merging model of decentralized SGD can achieve the convergence rate of parallel SGD—the key lies in reinterpreting the inter-node variance, previously considered "harmful noise," as a "constructive component" necessary for matching this rate.

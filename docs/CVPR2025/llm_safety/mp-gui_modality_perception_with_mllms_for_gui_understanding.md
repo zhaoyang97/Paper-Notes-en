@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 014a40bb00af3997
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_safety/mp-gui_modality_perception_with_mllms_for_gui_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_safety/mp-gui_modality_perception_with_mllms_for_gui_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # MP-GUI: Modality Perception with MLLMs for GUI Understanding
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.14021](https://arxiv.org/abs/2503.14021)  
 **Code**: [https://github.com/BigTaige/MP-GUI](https://github.com/BigTaige/MP-GUI)  
 **Area**: Human-Computer Interaction / Multimodal VLM  
-**Keywords**: GUI Understanding, Multimodal Large Language Model, Modality Perception, Spatial Structure Modeling, Fusion Gate
+**Keywords**: GUI Understanding, Multimodal Large Language Model, Modality Perception, Spatial Structure Modeling, Fusion Gate  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_safety/mp-gui_modality_perception_with_mllms_for_gui_understanding/](https://en.papernotes.org/CVPR2025/llm_safety/mp-gui_modality_perception_with_mllms_for_gui_understanding/)  
 
 ## TL;DR
 MP-GUI designs three specialized perceivers to extract graphical, textual, and spatial modal information from GUIs. By combining these three modalities through a spatial structure refinement strategy and an adaptive fusion gate, it outperforms general MLLMs on various GUI understanding tasks under limited training data.

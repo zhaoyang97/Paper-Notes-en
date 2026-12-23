@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ee259577873acfc2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/autonomous_driving/raw2drive_reinforcement_learning_with_aligned_world_models_for_end-to-end_autono/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/autonomous_driving/raw2drive_reinforcement_learning_with_aligned_world_models_for_end-to-end_autono/) for clean math rendering, diagrams, and cross-venue search.
+
 # RAW2Drive: Reinforcement Learning with Aligned World Models for End-to-End Autonomous Driving
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.16394](https://arxiv.org/abs/2505.16394)  
 **Code**: None  
 **Area**: Autonomous Driving
-**Keywords**: model-based reinforcement learning, world model, end-to-end driving, CARLA, dual-stream
+**Keywords**: model-based reinforcement learning, world model, end-to-end driving, CARLA, dual-stream  
+**Web**: [https://en.papernotes.org/NeurIPS2025/autonomous_driving/raw2drive_reinforcement_learning_with_aligned_world_models_for_end-to-end_autono/](https://en.papernotes.org/NeurIPS2025/autonomous_driving/raw2drive_reinforcement_learning_with_aligned_world_models_for_end-to-end_autono/)  
 
 ## TL;DR
 

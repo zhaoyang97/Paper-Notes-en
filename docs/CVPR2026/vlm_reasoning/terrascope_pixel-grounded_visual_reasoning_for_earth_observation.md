@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 27d0bf525d60be69
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/terrascope_pixel-grounded_visual_reasoning_for_earth_observation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/terrascope_pixel-grounded_visual_reasoning_for_earth_observation/) for clean math rendering, diagrams, and cross-venue search.
+
 # TerraScope: Pixel-Grounded Visual Reasoning for Earth Observation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shu_TerraScope_Pixel-Grounded_Visual_Reasoning_for_Earth_Observation_CVPR_2026_paper.html)  
 **Code**: https://shuyansy.github.io/terrascope/  
 **Area**: Multimodal VLM  
-**Keywords**: Remote Sensing VLM, Pixel-level Reasoning, Interleaved CoT, Multimodal Fusion, Segmentation Grounding
+**Keywords**: Remote Sensing VLM, Pixel-level Reasoning, Interleaved CoT, Multimodal Fusion, Segmentation Grounding  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/terrascope_pixel-grounded_visual_reasoning_for_earth_observation/](https://en.papernotes.org/CVPR2026/vlm_reasoning/terrascope_pixel-grounded_visual_reasoning_for_earth_observation/)  
 
 ## TL;DR
 TerraScope enables remote sensing VLMs to generate segmentation masks at each reasoning step and reinject visual features of masked regions into the reasoning chain ("thinking with pixels"). It features a 1-million-sample pixel-masked CoT dataset named Terra-CoT and the first benchmark evaluating both "answer + mask quality," TerraScope-Bench. It significantly outperforms existing VLMs on fine-grained geospatial tasks such as land cover estimation, area ranking, and change detection.

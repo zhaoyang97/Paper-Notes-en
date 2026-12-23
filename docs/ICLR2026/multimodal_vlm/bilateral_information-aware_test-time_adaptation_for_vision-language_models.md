@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 18b086813648d1b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/bilateral_information-aware_test-time_adaptation_for_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/bilateral_information-aware_test-time_adaptation_for_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bilateral Information-aware Test-time Adaptation for Vision-Language Models
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=vv8EcCoBfr](https://openreview.net/forum?id=vv8EcCoBfr)  
 **Code**: https://github.com/tmlr-group/BITTA  
 **Area**: Multimodal VLM / Test-time Adaptation  
-**Keywords**: Test-time Adaptation, CLIP, Entropy Minimization, Unlearning, Robustness
+**Keywords**: Test-time Adaptation, CLIP, Entropy Minimization, Unlearning, Robustness  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/bilateral_information-aware_test-time_adaptation_for_vision-language_models/](https://en.papernotes.org/ICLR2026/multimodal_vlm/bilateral_information-aware_test-time_adaptation_for_vision-language_models/)  
 
 ## TL;DR
 To address the issue of Vision-Language Models (VLMs) like CLIP overfitting to atypical features during Test-time Adaptation (TTA) when using only a "fixed ratio of low-entropy samples," this paper proposes BITTA: it simultaneously "learns" core representations from a **dynamic ratio** of low-entropy samples and "unlearns" atypical features from high-entropy samples. This approach consistently improves the average accuracy of various TTA methods by approximately 1–2 percentage points on corrupted datasets such as CIFAR-10/100-C and ImageNet-C.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 966e517ffd44b84f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/quantize_what_counts_more_for_keys_less_for_values/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/quantize_what_counts_more_for_keys_less_for_values/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quantize What Counts: More for Keys, Less for Values
 
 **Conference**: ACL 2026  
 **arXiv**: [2502.15075](https://arxiv.org/abs/2502.15075)  
 **Code**: [https://github.com/mohsenhariri/spectral-kv](https://github.com/mohsenhariri/spectral-kv)  
 **Area**: Model Compression  
-**Keywords**: KV Cache Quantization, Mixed Precision, Spectral Norm, Key-Value Asymmetry, LLM Inference Optimization
+**Keywords**: KV Cache Quantization, Mixed Precision, Spectral Norm, Key-Value Asymmetry, LLM Inference Optimization  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/quantize_what_counts_more_for_keys_less_for_values/](https://en.papernotes.org/ACL2026/model_compression/quantize_what_counts_more_for_keys_less_for_values/)  
 
 ## TL;DR
 This paper theoretically demonstrates from a linear algebra perspective that the spectral and Frobenius norms of Key weights in Transformers are systematically larger than those of Value weights. Based on this, it proposes a Key-priority mixed-precision KV cache quantization strategy (e.g., K4V2), which reduces memory by 25% while maintaining 98.3% of full-precision accuracy.

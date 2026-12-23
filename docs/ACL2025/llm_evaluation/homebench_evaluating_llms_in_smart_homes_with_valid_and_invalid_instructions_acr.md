@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: d9db65e93ddedd11
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/homebench_evaluating_llms_in_smart_homes_with_valid_and_invalid_instructions_acr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/homebench_evaluating_llms_in_smart_homes_with_valid_and_invalid_instructions_acr/) for clean math rendering, diagrams, and cross-venue search.
+
 # HomeBench: Evaluating LLMs in Smart Homes with Valid and Invalid Instructions Across Single and Multiple Devices
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.19628](https://arxiv.org/abs/2505.19628)  
 **Code**: [https://github.com/BITHLP/HomeBench](https://github.com/BITHLP/HomeBench)  
 **Area**: LLM Evaluation  
-**Keywords**: Smart Home, LLM Evaluation, Invalid Instructions, Multi-device Control, Benchmark
+**Keywords**: Smart Home, LLM Evaluation, Invalid Instructions, Multi-device Control, Benchmark  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/homebench_evaluating_llms_in_smart_homes_with_valid_and_invalid_instructions_acr/](https://en.papernotes.org/ACL2025/llm_evaluation/homebench_evaluating_llms_in_smart_homes_with_valid_and_invalid_instructions_acr/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0ebcd483c8a3b535
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_safety/empowering_llms_to_understand_and_generate_complex_vector_graphics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_safety/empowering_llms_to_understand_and_generate_complex_vector_graphics/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM4SVG: Empowering LLMs to Understand and Generate Complex Vector Graphics
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.11102](https://arxiv.org/abs/2412.11102)  
 **Code**: [https://ximinng.github.io/LLM4SVGProject/](https://ximinng.github.io/LLM4SVGProject/)  
 **Area**: LLM / NLP / Vector Graphics Generation  
-**Keywords**: SVG generation, semantic token, LLM fine-tuning, instruction following, vector graphics understanding
+**Keywords**: SVG generation, semantic token, LLM fine-tuning, instruction following, vector graphics understanding  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_safety/empowering_llms_to_understand_and_generate_complex_vector_graphics/](https://en.papernotes.org/CVPR2025/llm_safety/empowering_llms_to_understand_and_generate_complex_vector_graphics/)  
 
 ## TL;DR
 This paper proposes the LLM4SVG framework, which enables open-source LLMs (such as GPT-2, Phi-2, and Falcon) to understand and generate high-quality, complex vector graphics. This is achieved by defining 55 learnable SVG semantic tokens to replace raw XML tags and conducting a two-stage instruction fine-tuning process on the SVGX-SFT dataset, which contains 250K high-quality SVGs and 580K instruction-following pairs. The GPT-2 XL-based model achieves an FID of 64.11 and a CLIPScore of 0.3496, significantly outperforming GPT-4o (127.78 FID) and all existing SVG generation methods.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 6a7279d7d884c31d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/on_learning_verifiers_and_implications_to_chain-of-thought_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/on_learning_verifiers_and_implications_to_chain-of-thought_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # On Learning Verifiers and Implications to Chain-of-Thought Reasoning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.22650](https://arxiv.org/abs/2505.22650)  
 **Code**: None  
 **Area**: LLM Reasoning / Computational Learning Theory
-**Keywords**: verifier, chain-of-thought, PAC learning, sample complexity, trustable verification, computational complexity gap
+**Keywords**: verifier, chain-of-thought, PAC learning, sample complexity, trustable verification, computational complexity gap  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/on_learning_verifiers_and_implications_to_chain-of-thought_reasoning/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/on_learning_verifiers_and_implications_to_chain-of-thought_reasoning/)  
 
 ## TL;DR
 

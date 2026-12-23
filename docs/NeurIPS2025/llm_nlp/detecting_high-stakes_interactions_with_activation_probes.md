@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 704513a297d6acb5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/detecting_high-stakes_interactions_with_activation_probes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/detecting_high-stakes_interactions_with_activation_probes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Detecting High-Stakes Interactions with Activation Probes
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.10805](https://arxiv.org/abs/2506.10805)  
 **Code**: [GitHub](https://github.com/arrrlex/models-under-pressure)  
 **Area**: AI Safety / LLM Monitoring
-**Keywords**: activation probes, high-stakes detection, cascaded monitoring, synthetic data, LLM safety
+**Keywords**: activation probes, high-stakes detection, cascaded monitoring, synthetic data, LLM safety  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/detecting_high-stakes_interactions_with_activation_probes/](https://en.papernotes.org/NeurIPS2025/llm_nlp/detecting_high-stakes_interactions_with_activation_probes/)  
 
 ## TL;DR
 Linear activation probes (lightweight classifiers trained on LLM internal representations) are used to detect "high-stakes interactions" from users. Trained on synthetic data, these probes achieve AUROC of 0.88–0.92 across 6 real-world datasets, matching fine-tuned 8–12B LLMs at a computational cost six orders of magnitude lower. A cascaded architecture (probe pre-filtering + LLM refinement) further surpasses either component used alone.

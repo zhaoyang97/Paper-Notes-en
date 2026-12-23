@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 65fa2d5a33b57cf6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/graph-structured_trajectory_extraction_from_travelogues/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/graph-structured_trajectory_extraction_from_travelogues/) for clean math rendering, diagrams, and cross-venue search.
+
 # Graph-Structured Trajectory Extraction from Travelogues
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.16633](https://arxiv.org/abs/2410.16633)  
 **Code**: To be released  
 **Area**: Information Extraction / Tourism Informatics  
-**Keywords**: trajectory extraction, travelogue, graph structure, visiting order, geographic inclusion
+**Keywords**: trajectory extraction, travelogue, graph structure, visiting order, geographic inclusion  
+**Web**: [https://en.papernotes.org/ACL2025/others/graph-structured_trajectory_extraction_from_travelogues/](https://en.papernotes.org/ACL2025/others/graph-structured_trajectory_extraction_from_travelogues/)  
 
 ## TL;DR
 

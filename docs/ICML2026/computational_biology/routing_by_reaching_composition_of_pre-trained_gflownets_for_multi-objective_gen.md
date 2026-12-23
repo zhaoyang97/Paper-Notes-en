@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ff7cf1e5f9fd24ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/computational_biology/routing_by_reaching_composition_of_pre-trained_gflownets_for_multi-objective_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/computational_biology/routing_by_reaching_composition_of_pre-trained_gflownets_for_multi-objective_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Routing by Reaching: Composition of Pre-trained GFlowNets for Multi-Objective Generation
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: ff7cf1e5f9fd24ad
 **Code**: https://github.com/ml-postech/gflownet-composition (Available)  
 **Area**: Scientific Computing / GFlowNets / Molecular Generation  
 **Keywords**: GFlowNets, Multi-Objective Generation, Model Composition, Inference-time Mixing, Molecular Design  
+**Web**: [https://en.papernotes.org/ICML2026/computational_biology/routing_by_reaching_composition_of_pre-trained_gflownets_for_multi-objective_gen/](https://en.papernotes.org/ICML2026/computational_biology/routing_by_reaching_composition_of_pre-trained_gflownets_for_multi-objective_gen/)  
 
 ## TL;DR
 This paper proposes a training-free framework for composing GFlowNets. By using the "reaching probability" of each pre-trained model as weights to mix their respective forward policies, the framework enables direct sampling for arbitrary linear scalarizations or logical operator combinations during the inference phase. It is theoretically proven to exactly recover the target distribution in the linear case.

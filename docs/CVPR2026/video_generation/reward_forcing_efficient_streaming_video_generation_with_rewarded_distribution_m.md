@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 76fd431736157f6f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/reward_forcing_efficient_streaming_video_generation_with_rewarded_distribution_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/reward_forcing_efficient_streaming_video_generation_with_rewarded_distribution_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reward Forcing: Efficient Streaming Video Generation with Rewarded Distribution Matching Distillation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 76fd431736157f6f
 **Code**: [Project Page reward-forcing.github.io](https://reward-forcing.github.io/)  
 **Area**: Video Generation / Diffusion Models  
 **Keywords**: Streaming Video Generation, Distillation, Attention Sink, Distribution Matching, Reinforcement Learning Reward  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/reward_forcing_efficient_streaming_video_generation_with_rewarded_distribution_m/](https://en.papernotes.org/CVPR2026/video_generation/reward_forcing_efficient_streaming_video_generation_with_rewarded_distribution_m/)  
 
 ## TL;DR
 Reward Forcing distills bidirectional video diffusion models into few-step autoregressive student models. It employs EMA-Sink to compress historical context, preventing "frame copying," and utilizes Re-DMD to bias distribution matching gradients toward high-dynamic samples based on motion quality rewards. It achieves high-quality real-time streaming video generation at 23.1 FPS on a single H100, outperforming all same-scale baselines in VBench total scores.

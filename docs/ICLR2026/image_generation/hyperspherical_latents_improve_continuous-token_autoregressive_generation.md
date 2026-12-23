@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: b07e4ae8acc9f9dc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/hyperspherical_latents_improve_continuous-token_autoregressive_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/hyperspherical_latents_improve_continuous-token_autoregressive_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hyperspherical Latents Improve Continuous-Token Autoregressive Generation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=H13wHRiL3i](https://openreview.net/forum?id=H13wHRiL3i)  
 **Code**: [https://github.com/guolinke/SphereAR](https://github.com/guolinke/SphereAR)  
 **Area**: Image Generation / Autoregressive Generation / Continuous Token Tokenizer  
-**Keywords**: Autoregressive Image Generation, Hyperspherical VAE, Continuous Tokens, vMF / Power Spherical, Variance Collapse, Classifier-free Guidance
+**Keywords**: Autoregressive Image Generation, Hyperspherical VAE, Continuous Tokens, vMF / Power Spherical, Variance Collapse, Classifier-free Guidance  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/hyperspherical_latents_improve_continuous-token_autoregressive_generation/](https://en.papernotes.org/ICLR2026/image_generation/hyperspherical_latents_improve_continuous-token_autoregressive_generation/)  
 
 ## TL;DR
 All inputs and outputs (including predictions after CFG) of continuous-token autoregressive (AR) image generation are constrained to a hypersphere of fixed radius. By replacing the diagonal Gaussian VAE with a Hyperspherical VAE, the scale degree of freedom that causes variance collapse is eliminated. This allows pure next-token raster-order AR to outperform diffusion and masked generative models for the first time at equivalent parameter scales (SphereAR-H 943M achieves FID 1.34 on ImageNet 256×256).

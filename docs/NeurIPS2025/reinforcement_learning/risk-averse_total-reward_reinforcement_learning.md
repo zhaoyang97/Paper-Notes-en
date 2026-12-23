@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9d41839ebaca614f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/risk-averse_total-reward_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/risk-averse_total-reward_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Risk-Averse Total-Reward Reinforcement Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.21683](https://arxiv.org/abs/2506.21683)  
 **Code**: [Available](https://github.com/suxh2019/ERM_EVaR_Q)  
 **Area**: Reinforcement Learning / Risk Aversion
-**Keywords**: Risk-averse RL, total-reward criterion, Q-learning, entropic risk measure (ERM), entropic value-at-risk (EVaR)
+**Keywords**: Risk-averse RL, total-reward criterion, Q-learning, entropic risk measure (ERM), entropic value-at-risk (EVaR)  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/risk-averse_total-reward_reinforcement_learning/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/risk-averse_total-reward_reinforcement_learning/)  
 
 ## TL;DR
 

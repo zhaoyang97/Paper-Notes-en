@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 89208b1032b170db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/vlm_reasoning/finmmdocr_benchmarking_financial_multimodal_reasoning_with_scenario_awareness_do/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/vlm_reasoning/finmmdocr_benchmarking_financial_multimodal_reasoning_with_scenario_awareness_do/) for clean math rendering, diagrams, and cross-venue search.
+
 # FinMMDocR: Benchmarking Financial Multimodal Reasoning with Scenario Awareness, Document Understanding, and Multi-Step Computation
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.24903](https://arxiv.org/abs/2512.24903)  
 **Code**: [https://bupt-reasoning-lab.github.io/FinMMDocR](https://bupt-reasoning-lab.github.io/FinMMDocR)  
 **Area**: Multimodal VLM
-**Keywords**: Financial Reasoning, Multimodal Benchmark, Document Understanding, Multi-Step Computation, RAG
+**Keywords**: Financial Reasoning, Multimodal Benchmark, Document Understanding, Multi-Step Computation, RAG  
+**Web**: [https://en.papernotes.org/AAAI2026/vlm_reasoning/finmmdocr_benchmarking_financial_multimodal_reasoning_with_scenario_awareness_do/](https://en.papernotes.org/AAAI2026/vlm_reasoning/finmmdocr_benchmarking_financial_multimodal_reasoning_with_scenario_awareness_do/)  
 
 ## TL;DR
 This paper introduces FinMMDocR, a bilingual multimodal reasoning benchmark targeting real-world financial scenarios. It comprises 1,200 expert-annotated numerical reasoning questions spanning 12 implicit financial scenario types, 9 categories of long documents (averaging 50.8 pages), and reasoning chains averaging 11 steps. The strongest MLLM (o4-mini-high) achieves only 58% accuracy, exposing critical deficiencies of existing models in complex financial reasoning.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b06c95237fbe2153
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/revolve_optimizing_ai_systems_by_tracking_response_evolution_in_textual_optimiza/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/revolve_optimizing_ai_systems_by_tracking_response_evolution_in_textual_optimiza/) for clean math rendering, diagrams, and cross-venue search.
+
 # REVOLVE: Optimizing AI Systems by Tracking Response Evolution in Textual Optimization
 
 **Conference**: ICML 2025  
 **arXiv**: [2412.03092](https://arxiv.org/abs/2412.03092)  
 **Code**: None  
 **Area**: Video Understanding  
-**Keywords**: Textual Optimization, LLM System Optimization, Response Evolution, TextGrad, Prompt Engineering
+**Keywords**: Textual Optimization, LLM System Optimization, Response Evolution, TextGrad, Prompt Engineering  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/revolve_optimizing_ai_systems_by_tracking_response_evolution_in_textual_optimiza/](https://en.papernotes.org/ICML2025/optimization/revolve_optimizing_ai_systems_by_tracking_response_evolution_in_textual_optimiza/)  
 
 ## TL;DR
 REVOLVE guides optimization by tracking the "evolutionary" trends of responses across iterations in LLM systems. It is more stable and efficient than immediate-feedback-based methods like TextGrad, improving prompt optimization, solution refinement, and code optimization by 7.8%, 20.72%, and 29.17% respectively.

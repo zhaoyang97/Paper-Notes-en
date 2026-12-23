@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d1eb94ea83b8b693
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/decomposition_of_concept-level_rules_in_visual_scenes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/decomposition_of_concept-level_rules_in_visual_scenes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decomposition of Concept-Level Rules in Visual Scenes
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=huEYU44Ax4](https://openreview.net/forum?id=huEYU44Ax4)  
 **Code**: TBD  
 **Area**: Interpretability / Multimodal VLM / Abstract Visual Reasoning  
-**Keywords**: Concept-Rule Decomposition, Large Vision-Language Models, Gaussian Process, Metropolis-Hastings Sampling, Explainable Reasoning
+**Keywords**: Concept-Rule Decomposition, Large Vision-Language Models, Gaussian Process, Metropolis-Hastings Sampling, Explainable Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/decomposition_of_concept-level_rules_in_visual_scenes/](https://en.papernotes.org/ICLR2026/interpretability/decomposition_of_concept-level_rules_in_visual_scenes/)  
 
 ## TL;DR
 This paper proposes the Concept-Rule Decomposition (CRD) framework, which utilizes pre-trained Large Vision-Language Models (LVLMs) as data-driven priors to automatically extract a set of "concepts" (e.g., color, object category) and the "rules" characterizing their spatial variations. Through a Metropolis-Hastings sampling process with an LVLM-guided proposal distribution, the framework iteratively selects a parsimonious set of concepts that best explain the input. CRD achieves improved accuracy and provides interpretable concept-rule decompositions across meta-attribute extraction, abstract visual reasoning (RAVEN/I-RAVEN), and spatial reasoning (SpatialEval).

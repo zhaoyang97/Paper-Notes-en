@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fdeea36282987a44
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/dfd-hr_generalizable_deepfake_detection_via_hierarchical_routing_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/dfd-hr_generalizable_deepfake_detection_via_hierarchical_routing_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # DFD-HR: Generalizable Deepfake Detection via Hierarchical Routing Learning
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_DFD-HR_Generalizable_Deepfake_Detection_via_Hierarchical_Routing_Learning_CVPR_2026_paper.html)  
 **Code**: https://dfd-hr.github.io/ (Project Page)  
 **Area**: Safety  
-**Keywords**: Deepfake Detection, Parameter-Efficient Fine-Tuning, Hierarchical Routing, Early Layer Pruning, Mixture-of-Experts
+**Keywords**: Deepfake Detection, Parameter-Efficient Fine-Tuning, Hierarchical Routing, Early Layer Pruning, Mixture-of-Experts  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/dfd-hr_generalizable_deepfake_detection_via_hierarchical_routing_learning/](https://en.papernotes.org/CVPR2026/llm_safety/dfd-hr_generalizable_deepfake_detection_via_hierarchical_routing_learning/)  
 
 ## TL;DR
 When migrating Visual Foundation Models (VFMs) like CLIP to deepfake detection, DFD-HR avoids simply "tuning fewer parameters." Instead, it implements "hierarchical routing" at both the **layer level** (adaptively determining the number of layers per sample) and **token level** (filtering irrelevant tokens via Spearman rank loss + MoE expert routing). This allows the model to concentrate computational power on representations containing actual forgery clues, achieving gains of +2.3% and +3.8% in Video-level AUC across datasets and forgery methods, respectively.

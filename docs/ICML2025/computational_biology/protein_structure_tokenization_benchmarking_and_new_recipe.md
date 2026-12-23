@@ -9,13 +9,17 @@ date: 2026-05-08
 content_hash: f247e236885f2806
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/computational_biology/protein_structure_tokenization_benchmarking_and_new_recipe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/computational_biology/protein_structure_tokenization_benchmarking_and_new_recipe/) for clean math rendering, diagrams, and cross-venue search.
+
 # Protein Structure Tokenization: Benchmarking and New Recipe
 
 > **Conference**: ICML 2025
 > **arXiv**: [2503.00089](https://arxiv.org/abs/2503.00089)
 > **Code**: [GitHub](https://github.com/KatarinaYuan/StructTokenBench)
 > **Area**: Protein Structure / Tokenization Evaluation
-> **Keywords**: Protein Structure Tokenization, VQ-VAE, codebook collapse, Benchmarking, ESM3
+> **Keywords**: Protein Structure Tokenization, VQ-VAE, codebook collapse, Benchmarking, ESM3  
+> **Web**: [https://en.papernotes.org/ICML2025/computational_biology/protein_structure_tokenization_benchmarking_and_new_recipe/](https://en.papernotes.org/ICML2025/computational_biology/protein_structure_tokenization_benchmarking_and_new_recipe/)  
 
 ## TL;DR
 

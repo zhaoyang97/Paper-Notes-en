@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a83a93f0668a655f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/brainecho_semantic_brain_signal_decoding_through_vector-quantized_spectrogram_re/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/brainecho_semantic_brain_signal_decoding_through_vector-quantized_spectrogram_re/) for clean math rendering, diagrams, and cross-venue search.
+
 # BrainECHO: Semantic Brain Signal Decoding through Vector-Quantized Spectrogram Reconstruction for Whisper-Enhanced Text Generation
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: a83a93f0668a655f
 **Code**: None  
 **Area**: Model Compression  
 **Keywords**: Brain signal decoding, EEG/MEG-to-Text, Vector Quantization, Mel-spectrogram reconstruction, Whisper  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/brainecho_semantic_brain_signal_decoding_through_vector-quantized_spectrogram_re/](https://en.papernotes.org/ACL2025/model_compression/brainecho_semantic_brain_signal_decoding_through_vector-quantized_spectrogram_re/)  
 
 ## TL;DR
 

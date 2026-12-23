@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d112572975e5912f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/a_training-free_llm-based_approach_to_general_chinese_character_error_correction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/a_training-free_llm-based_approach_to_general_chinese_character_error_correction/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Training-free LLM-based Approach to General Chinese Character Error Correction
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.15266](https://arxiv.org/abs/2502.15266)  
 **Code**: None  
 **Area**: LLM / NLP  
-**Keywords**: Chinese spelling correction, CSC, training-free, LLM, Levenshtein distance
+**Keywords**: Chinese spelling correction, CSC, training-free, LLM, Levenshtein distance  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/a_training-free_llm-based_approach_to_general_chinese_character_error_correction/](https://en.papernotes.org/ACL2025/llm_nlp/a_training-free_llm-based_approach_to_general_chinese_character_error_correction/)  
 
 ## TL;DR
 

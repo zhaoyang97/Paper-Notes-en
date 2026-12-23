@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d4434d850c5a2b46
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_efficiency/harnessing_the_computation_redundancy_in_vits_to_boost_adversarial_transferabili/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_efficiency/harnessing_the_computation_redundancy_in_vits_to_boost_adversarial_transferabili/) for clean math rendering, diagrams, and cross-venue search.
+
 # Harnessing the Computation Redundancy in ViTs to Boost Adversarial Transferability
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2504.10804](https://arxiv.org/abs/2504.10804)  
 **Code**: None  
 **Area**: Robotics
-**Keywords**: Adversarial transferability, ViT computation redundancy, attention sparsification, Ghost MoE, robust tokens
+**Keywords**: Adversarial transferability, ViT computation redundancy, attention sparsification, Ghost MoE, robust tokens  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_efficiency/harnessing_the_computation_redundancy_in_vits_to_boost_adversarial_transferabili/](https://en.papernotes.org/NeurIPS2025/llm_efficiency/harnessing_the_computation_redundancy_in_vits_to_boost_adversarial_transferabili/)  
 
 ## TL;DR
 By systematically exploiting data-level and model-level computation redundancy in ViTs, this paper proposes five techniques—attention sparsification, attention head permutation, clean token regularization, Ghost MoE diversification, and robust tokens—combined with an online learning strategy that dynamically selects operations. The method achieves an average fooling rate of 86.9% on ImageNet-1K, substantially outperforming all baselines.

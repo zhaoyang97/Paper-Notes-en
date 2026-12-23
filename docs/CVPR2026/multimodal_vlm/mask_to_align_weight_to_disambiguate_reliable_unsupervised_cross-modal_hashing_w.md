@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: aac590ddcb5734e6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/mask_to_align_weight_to_disambiguate_reliable_unsupervised_cross-modal_hashing_w/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/mask_to_align_weight_to_disambiguate_reliable_unsupervised_cross-modal_hashing_w/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mask to Align, Weight to Disambiguate: Reliable Unsupervised Cross-Modal Hashing with Masked-Weight Contrast
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: aac590ddcb5734e6
 **Code**: None  
 **Area**: Information Retrieval / Cross-Modal Hashing  
 **Keywords**: Unsupervised cross-modal hashing, masked contrastive learning, false negatives, semantic structure regularization, binary codes  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/mask_to_align_weight_to_disambiguate_reliable_unsupervised_cross-modal_hashing_w/](https://en.papernotes.org/CVPR2026/multimodal_vlm/mask_to_align_weight_to_disambiguate_reliable_unsupervised_cross-modal_hashing_w/)  
 
 ## TL;DR
 To address the "partial alignment + semantic ambiguity" issues in unsupervised cross-modal hashing, UWMCH performs token masking before fusion to force the model to learn complementary semantics. It then uses semantic affinity to re-weight contrastive losses to suppress false negatives, supplemented by dual-scale semantic regularization to stabilize the hashing space. It achieves the best mAP in 21 out of 24 settings across three retrieval benchmarks.

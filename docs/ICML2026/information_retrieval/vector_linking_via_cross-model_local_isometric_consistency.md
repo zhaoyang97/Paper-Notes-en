@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e6a8fd2461e1491e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/information_retrieval/vector_linking_via_cross-model_local_isometric_consistency/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/information_retrieval/vector_linking_via_cross-model_local_isometric_consistency/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vector Linking based on Cross-Model Local Isometric Consistency
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.31100](https://arxiv.org/abs/2605.31100)  
 **Code**: https://github.com/DBgroup-Edinburgh/VecLinking  
 **Area**: Information Retrieval / Vector Databases / Embedding Alignment  
-**Keywords**: Vector Linking, Local Geometric Consistency, Embedding Alignment, Multi-view Hashing, Bootstrapping
+**Keywords**: Vector Linking, Local Geometric Consistency, Embedding Alignment, Multi-view Hashing, Bootstrapping  
+**Web**: [https://en.papernotes.org/ICML2026/information_retrieval/vector_linking_via_cross-model_local_isometric_consistency/](https://en.papernotes.org/ICML2026/information_retrieval/vector_linking_via_cross-model_local_isometric_consistency/)  
 
 ## TL;DR
 This paper introduces the problem of vector linking—discovering object correspondences between embedding clouds produced by two different encoders under black-box constraints. The core observation is that independently trained contrastive learning encoders maintain local isometric consistency (similarity preserved up to a scaling factor) over short distances. Based on this, a multi-view geometric hashing bootstrap framework is proposed, requiring only 15-30 seed pairs to recover 79-90% of overlapping objects.

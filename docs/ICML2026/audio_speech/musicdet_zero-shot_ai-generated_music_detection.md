@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e038df38101c11e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/audio_speech/musicdet_zero-shot_ai-generated_music_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/audio_speech/musicdet_zero-shot_ai-generated_music_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # MusicDET: Zero-Shot AI-Generated Music Detection
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.18072](https://arxiv.org/abs/2605.18072)  
 **Code**: https://github.com/Chaolei98/MusicDET (Available)  
 **Area**: AI Security / AI-Generated Content (AIGC) Detection / Audio Forgery  
-**Keywords**: AI-Generated Music Detection, Zero-Shot Detection, Normalizing Flows, Sub-band Decomposition, Likelihood Estimation
+**Keywords**: AI-Generated Music Detection, Zero-Shot Detection, Normalizing Flows, Sub-band Decomposition, Likelihood Estimation  
+**Web**: [https://en.papernotes.org/ICML2026/audio_speech/musicdet_zero-shot_ai-generated_music_detection/](https://en.papernotes.org/ICML2026/audio_speech/musicdet_zero-shot_ai-generated_music_detection/)  
 
 ## TL;DR
 MusicDET redefines "AI-Generated Music (AIGM) detection" as a zero-shot problem trained exclusively on real music. By employing sub-band decomposition, intra-band normalizing flows, and a global normalizing flow to learn the probability distribution of real music energy spectrograms, the model utilizes likelihood values as "authenticity scores." It reduces the average EER from ~17% to 4.51% (zero-shot) and 0.89% (with class-conditional priors) under cross-generator evaluation on FakeMusicCaps / SONICS.

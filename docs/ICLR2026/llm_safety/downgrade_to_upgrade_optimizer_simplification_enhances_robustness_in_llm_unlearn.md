@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 8d6dc7cf1cd60c59
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/downgrade_to_upgrade_optimizer_simplification_enhances_robustness_in_llm_unlearn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/downgrade_to_upgrade_optimizer_simplification_enhances_robustness_in_llm_unlearn/) for clean math rendering, diagrams, and cross-venue search.
+
 # Downgrade to Upgrade: Optimizer Simplification Enhances Robustness in LLM Unlearning
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 8d6dc7cf1cd60c59
 **Code**: [https://github.com/OPTML-Group/Unlearn_Optimizer](https://github.com/OPTML-Group/Unlearn_Optimizer)  
 **Area**: LLM Safety / Machine Unlearning / Optimization  
 **Keywords**: LLM unlearning, robust unlearning, optimizer, zeroth-order optimization, random smoothing, weight quantization, relearning attack  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/downgrade_to_upgrade_optimizer_simplification_enhances_robustness_in_llm_unlearn/](https://en.papernotes.org/ICLR2026/llm_safety/downgrade_to_upgrade_optimizer_simplification_enhances_robustness_in_llm_unlearn/)  
 
 ## TL;DR
 This paper investigates the robustness of LLM unlearning from the novel perspective of "optimizer choice," discovering that "downgrading" the optimizer (using zeroth-order or gradient compression methods) paradoxically makes the unlearning more resistant to weight perturbations. Based on this, a hybrid First-Order-Zeroth-Order (FO-ZO) optimizer is proposed to significantly enhance robustness without sacrificing unlearning effectiveness.

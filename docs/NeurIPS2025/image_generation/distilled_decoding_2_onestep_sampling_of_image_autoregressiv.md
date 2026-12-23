@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 97ee6b4211800527
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/distilled_decoding_2_onestep_sampling_of_image_autoregressiv/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/distilled_decoding_2_onestep_sampling_of_image_autoregressiv/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distilled Decoding 2: One-step Sampling of Image Auto-regressive Models with Conditional Score Distillation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.21003](https://arxiv.org/abs/2510.21003)  
 **Code**: [GitHub](https://github.com/imagination-research/Distilled-Decoding-2)  
 **Area**: Image Generation / Model Acceleration
-**Keywords**: Auto-regressive model acceleration, one-step generation, score distillation, conditional score distillation, image generation
+**Keywords**: Auto-regressive model acceleration, one-step generation, score distillation, conditional score distillation, image generation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/distilled_decoding_2_onestep_sampling_of_image_autoregressiv/](https://en.papernotes.org/NeurIPS2025/image_generation/distilled_decoding_2_onestep_sampling_of_image_autoregressiv/)  
 
 ## TL;DR
 

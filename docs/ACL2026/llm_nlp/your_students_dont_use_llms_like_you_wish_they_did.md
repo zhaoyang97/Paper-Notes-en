@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 87c4cf87c5862787
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/your_students_dont_use_llms_like_you_wish_they_did/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/your_students_dont_use_llms_like_you_wish_they_did/) for clean math rendering, diagrams, and cross-venue search.
+
 # Your Students Don't Use LLMs Like You Wish They Did
 
 **Conference**: ACL2026  
 **arXiv**: [2604.23486](https://arxiv.org/abs/2604.23486)  
 **Code**: No public code  
 **Area**: LLM (Other)  
-**Keywords**: Educational AI, Dialogue Evaluation, Learning Orientation, Scaffolding Resistance, Crisis Usage
+**Keywords**: Educational AI, Dialogue Evaluation, Learning Orientation, Scaffolding Resistance, Crisis Usage  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/your_students_dont_use_llms_like_you_wish_they_did/](https://en.papernotes.org/ACL2026/llm_nlp/your_students_dont_use_llms_like_you_wish_they_did/)  
 
 ## TL;DR
 This paper proposes six computational behavioral metrics for educational AI dialogues and reveals, across 500 real student-AI conversations, that students frequently utilize LLM tools as answer extractors instead of learning aids. Furthermore, the mode of deployment influences this misalignment more significantly than system design or student preference.

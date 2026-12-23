@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0d46b745b81563ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/on_robustness_of_vision-language-action_model_against_multi-modal_perturbations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/on_robustness_of_vision-language-action_model_against_multi-modal_perturbations/) for clean math rendering, diagrams, and cross-venue search.
+
 # On Robustness of Vision-Language-Action Model against Multi-Modal Perturbations
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 0d46b745b81563ac
 **Code**: https://github.com/gakakulicc/RobustVLA  
 **Area**: Robotics / Embodied AI / VLA Robustness  
 **Keywords**: VLA, Multi-modal robustness, Flow matching, Adversarial training, Multi-armed bandit  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/on_robustness_of_vision-language-action_model_against_multi-modal_perturbations/](https://en.papernotes.org/ICLR2026/robotics/on_robustness_of_vision-language-action_model_against_multi-modal_perturbations/)  
 
 ## TL;DR
 This paper first systematically evaluates the robustness of mainstream VLAs across 17 types of perturbations in four modalities (action, observation, environment, and instruction), finding that action is the most vulnerable modality, existing vision-only robustness methods fail to transfer, and $\pi_0$ is the most stable. Then, it proposes RobustVLA: robust optimization under worst-case action noise for the output, and action consistency constraints under semantic invariance for the input, utilizing a UCB bandit to automatically select the most harmful perturbations for training. It achieves a 14.0% absolute improvement over $\pi_0$ on LIBERO and a 65.6% higher success rate than $\pi_0$ on real-world robots with only 25 demonstrations.

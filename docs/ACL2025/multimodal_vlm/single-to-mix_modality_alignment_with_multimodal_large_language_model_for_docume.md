@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a71c2c9ca0b93852
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/single-to-mix_modality_alignment_with_multimodal_large_language_model_for_docume/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/single-to-mix_modality_alignment_with_multimodal_large_language_model_for_docume/) for clean math rendering, diagrams, and cross-venue search.
+
 # Single-to-mix Modality Alignment with Multimodal Large Language Model for Document Image Machine Translation
 
 **Conference**: ACL 2025 (Main)  
 **arXiv**: [2507.07572](https://arxiv.org/abs/2507.07572)  
 **Code**: None  
 **Area**: Multimodal VLM / Document Translation  
-**Keywords**: Document Image Machine Translation, Modality Alignment, Multimodal Large Language Model, Knowledge Distillation, Cross-Domain Generalization
+**Keywords**: Document Image Machine Translation, Modality Alignment, Multimodal Large Language Model, Knowledge Distillation, Cross-Domain Generalization  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/single-to-mix_modality_alignment_with_multimodal_large_language_model_for_docume/](https://en.papernotes.org/ACL2025/multimodal_vlm/single-to-mix_modality_alignment_with_multimodal_large_language_model_for_docume/)  
 
 ## TL;DR
 

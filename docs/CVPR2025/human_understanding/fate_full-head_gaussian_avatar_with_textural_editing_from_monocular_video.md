@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 28a2bf1c6221f86b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/fate_full-head_gaussian_avatar_with_textural_editing_from_monocular_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/fate_full-head_gaussian_avatar_with_textural_editing_from_monocular_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # FATE: Full-head Gaussian Avatar with Textural Editing from Monocular Video
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.15604](https://arxiv.org/abs/2411.15604)  
 **Code**: Yes (Project Page)  
 **Area**: Human Understanding / Head Reconstruction  
-**Keywords**: Gaussian Head Avatar, Texture Editing, Sampling-based Densification, Neural Baking, FLAME
+**Keywords**: Gaussian Head Avatar, Texture Editing, Sampling-based Densification, Neural Baking, FLAME  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/fate_full-head_gaussian_avatar_with_textural_editing_from_monocular_video/](https://en.papernotes.org/CVPR2025/human_understanding/fate_full-head_gaussian_avatar_with_textural_editing_from_monocular_video/)  
 
 ## TL;DR
 

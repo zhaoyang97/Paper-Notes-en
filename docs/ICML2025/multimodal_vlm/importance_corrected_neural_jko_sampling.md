@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fb7838be385c5551
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/multimodal_vlm/importance_corrected_neural_jko_sampling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/multimodal_vlm/importance_corrected_neural_jko_sampling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Importance Corrected Neural JKO Sampling
 
 **Conference**: ICML 2025  
 **arXiv**: [2407.20444](https://arxiv.org/abs/2407.20444)  
 **Code**: [github.com/johertrich/neural_JKO_ic](https://github.com/johertrich/neural_JKO_ic)  
 **Area**: Sampling Methods, Wasserstein Gradient Flows, Normalizing Flows  
-**Keywords**: Neural JKO, Rejection Sampling, Continuous Normalizing Flows, Importance Sampling, Multimodal Distributions
+**Keywords**: Neural JKO, Rejection Sampling, Continuous Normalizing Flows, Importance Sampling, Multimodal Distributions  
+**Web**: [https://en.papernotes.org/ICML2025/multimodal_vlm/importance_corrected_neural_jko_sampling/](https://en.papernotes.org/ICML2025/multimodal_vlm/importance_corrected_neural_jko_sampling/)  
 
 ## TL;DR
 

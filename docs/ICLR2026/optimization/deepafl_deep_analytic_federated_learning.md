@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8db2c8d0f2982916
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/deepafl_deep_analytic_federated_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/deepafl_deep_analytic_federated_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeepAFL: Deep Analytic Federated Learning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.00579](https://arxiv.org/abs/2603.00579)  
 **Code**: [github.com/tangent-heng/DeepAFL](https://github.com/tangent-heng/DeepAFL)  
 **Area**: Optimization / Federated Learning  
-**Keywords**: Federated Learning, Analytic Learning, Gradient-free Training, Residual Blocks, Data Heterogeneity
+**Keywords**: Federated Learning, Analytic Learning, Gradient-free Training, Residual Blocks, Data Heterogeneity  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/deepafl_deep_analytic_federated_learning/](https://en.papernotes.org/ICLR2026/optimization/deepafl_deep_analytic_federated_learning/)  
 
 ## TL;DR
 

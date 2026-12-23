@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 498ffed240168c04
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/disentangling_to_re-couple_resolving_the_similarity-controllability_paradox_in_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/disentangling_to_re-couple_resolving_the_similarity-controllability_paradox_in_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # Disentangling to Re-couple: Resolving the Similarity-Controllability Paradox in Subject-Driven Text-to-Image Generation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.00849](https://arxiv.org/abs/2604.00849)  
 **Code**: None (planned open source)  
 **Area**: Image Generation  
-**Keywords**: Subject-Driven T2I, Diffusion Transformer, GRPO, reward model, Textual-Visual Decoupling
+**Keywords**: Subject-Driven T2I, Diffusion Transformer, GRPO, reward model, Textual-Visual Decoupling  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/disentangling_to_re-couple_resolving_the_similarity-controllability_paradox_in_s/](https://en.papernotes.org/CVPR2026/image_generation/disentangling_to_re-couple_resolving_the_similarity-controllability_paradox_in_s/)  
 
 ## TL;DR
 

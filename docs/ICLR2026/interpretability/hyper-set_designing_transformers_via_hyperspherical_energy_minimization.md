@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 90024504dc4df542
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/hyper-set_designing_transformers_via_hyperspherical_energy_minimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/hyper-set_designing_transformers_via_hyperspherical_energy_minimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hyper-SET: Designing Transformers via Hyperspherical Energy Minimization
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 90024504dc4df542
 **Code**: [github.com/huyunzhe/hyper-set](https://github.com/huyunzhe/hyper-set)  
 **Area**: Interpretability / White-box Transformer Design  
 **Keywords**: Energy-based Models, Hopfield Energy, Hypersphere, Recurrent-depth Transformer, White-box Architecture, Representation Collapse  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/hyper-set_designing_transformers_via_hyperspherical_energy_minimization/](https://en.papernotes.org/ICLR2026/interpretability/hyper-set_designing_transformers_via_hyperspherical_energy_minimization/)  
 
 ## TL;DR
 Transformer layers are reinterpreted as "Maximum Likelihood Estimation (MLE) of tokens on a hypersphere," decomposed into two complementary objectives: **distribution uniformity in low-dimensional subspaces** and **semantic alignment in high-dimensional space**. These are quantified using two extended Hopfield energy functions for iterative energy minimization. Consequently, symmetric attention, feed-forward layers, RMSNorm, and residual connections emerge naturally, resulting in HYPER-SET—a parameter-shared, interpretable recurrent-depth model with performance approaching the original Transformer.

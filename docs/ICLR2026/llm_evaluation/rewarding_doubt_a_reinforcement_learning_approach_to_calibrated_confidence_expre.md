@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: e806c097fe30e2b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/rewarding_doubt_a_reinforcement_learning_approach_to_calibrated_confidence_expre/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/rewarding_doubt_a_reinforcement_learning_approach_to_calibrated_confidence_expre/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rewarding Doubt: A Reinforcement Learning Approach to Calibrated Confidence Expression of Large Language Models
 
 **Conference**: ICLR 2026  
@@ -21,6 +24,7 @@ content_hash: e806c097fe30e2b2
 **Code**: https://github.com/pasta99/RewardingDoubt  
 **Area**: LLM Evaluation / Confidence Calibration / Uncertainty Expression  
 **Keywords**: Confidence Calibration, Reinforcement Learning, Logarithmic Scoring Rules, Uncertainty Expression, LLM Evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/rewarding_doubt_a_reinforcement_learning_approach_to_calibrated_confidence_expre/](https://en.papernotes.org/ICLR2026/llm_evaluation/rewarding_doubt_a_reinforcement_learning_approach_to_calibrated_confidence_expre/)  
 
 ## TL;DR
 This paper models the numerical confidence expression of LLMs as a "betting-style" reinforcement learning problem. By rewarding high confidence for correct answers and penalizing overconfidence for incorrect ones using strictly proper logarithmic scoring rules, the authors significantly improve model calibration and cross-task generalization without compromising response accuracy.

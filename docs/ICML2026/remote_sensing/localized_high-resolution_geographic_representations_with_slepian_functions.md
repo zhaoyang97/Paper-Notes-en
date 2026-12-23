@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a70d3d0ef98f51b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/remote_sensing/localized_high-resolution_geographic_representations_with_slepian_functions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/remote_sensing/localized_high-resolution_geographic_representations_with_slepian_functions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Localized, High-resolution Geographic Representations with Slepian Functions
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.00392](https://arxiv.org/abs/2602.00392)  
 **Code**: https://github.com/arjunarao619/SlepianPosEnc (Available)  
 **Area**: Remote Sensing / Geographic Representation / Positional Encoding  
-**Keywords**: Slepian functions, Spherical harmonics, Positional encoding, Local high-resolution, Geographic machine learning
+**Keywords**: Slepian functions, Spherical harmonics, Positional encoding, Local high-resolution, Geographic machine learning  
+**Web**: [https://en.papernotes.org/ICML2026/remote_sensing/localized_high-resolution_geographic_representations_with_slepian_functions/](https://en.papernotes.org/ICML2026/remote_sensing/localized_high-resolution_geographic_representations_with_slepian_functions/)  
 
 ## TL;DR
 This paper constructs a geographic positional encoder that concentrates representation capacity on a Region of Interest (ROI) using spherical Slepian functions. It proposes a Slepian-Spherical Harmonic (SH) hybrid encoding to simultaneously capture local high-resolution details and global coarse-grained context. It consistently outperforms mainstream baselines such as SH, Wavelets, and RFF across five classification, regression, and image-enhancement prediction tasks.

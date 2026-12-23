@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cbbd698cb3baa0ce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/flying_with_photons_rendering_novel_views_of_propagating_light/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/flying_with_photons_rendering_novel_views_of_propagating_light/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flying with Photons: Rendering Novel Views of Propagating Light
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.06493](https://arxiv.org/abs/2404.06493)  
 **Code**: [https://anaghmalik.com/FlyingWithPhotons](https://anaghmalik.com/FlyingWithPhotons) (Project page, including code and datasets)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Transient Imaging, Novel View Synthesis, Light Propagation, Neural Radiance Fields, SPAD
+**Keywords**: Transient Imaging, Novel View Synthesis, Light Propagation, Neural Radiance Fields, SPAD  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/flying_with_photons_rendering_novel_views_of_propagating_light/](https://en.papernotes.org/ECCV2024/3d_reconstruction/flying_with_photons_rendering_novel_views_of_propagating_light/)  
 
 ## TL;DR
 

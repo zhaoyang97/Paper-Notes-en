@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2a00399f3dbcdb24
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/end-to-end_autoregressive_image_generation_with_1d_semantic_tokenizer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/end-to-end_autoregressive_image_generation_with_1d_semantic_tokenizer/) for clean math rendering, diagrams, and cross-venue search.
+
 # End-to-End Autoregressive Image Generation with 1D Semantic Tokenizer
 
 **Conference**: ICML 2026 Spotlight  
 **arXiv**: [2605.00503](https://arxiv.org/abs/2605.00503)  
 **Code**: None  
 **Area**: Image Generation / Autoregressive Visual Tokenizer / Representation Alignment  
-**Keywords**: 1D Tokenizer, Autoregressive Image Generation, APR loss, VFM Implicit Alignment, ImageNet FID
+**Keywords**: 1D Tokenizer, Autoregressive Image Generation, APR loss, VFM Implicit Alignment, ImageNet FID  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/end-to-end_autoregressive_image_generation_with_1d_semantic_tokenizer/](https://en.papernotes.org/ICML2026/image_generation/end-to-end_autoregressive_image_generation_with_1d_semantic_tokenizer/)  
 
 ## TL;DR
 EOSTok employs a single-stage end-to-end pipeline to jointly train a 1D ViT tokenizer and an autoregressive model. By utilizing a newly proposed APR (Autoregressive Prediction Reconstruction) loss, gradients from "next-token prediction" are effectively propagated back to the pixel space to prevent codebook collapse. Furthermore, "implicit alignment" is introduced to inject DINOv2 semantics into the 1D latent space without compromising the 1D autoregressive structure, achieving a SOTA FID of 1.48 (without guidance) on ImageNet 256.

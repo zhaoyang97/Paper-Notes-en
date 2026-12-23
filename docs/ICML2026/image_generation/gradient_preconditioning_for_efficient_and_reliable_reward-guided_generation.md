@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b2b5df4ff0ac86fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/gradient_preconditioning_for_efficient_and_reliable_reward-guided_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/gradient_preconditioning_for_efficient_and_reliable_reward-guided_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gradient Preconditioning for Efficient and Reliable Reward-Guided Generation
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.08646](https://arxiv.org/abs/2602.08646)  
 **Code**: To be confirmed  
 **Area**: Image Generation / Diffusion Models / Test-time Optimization  
-**Keywords**: reward-guided generation, one-step generation models, white Gaussian noise constraint, gradient preconditioning, spectral domain projection
+**Keywords**: reward-guided generation, one-step generation models, white Gaussian noise constraint, gradient preconditioning, spectral domain projection  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/gradient_preconditioning_for_efficient_and_reliable_reward-guided_generation/](https://en.papernotes.org/ICML2026/image_generation/gradient_preconditioning_for_efficient_and_reliable_reward-guided_generation/)  
 
 ## TL;DR
 By projecting the reward gradient onto a "white Gaussian noise feasible set" characterized by block-wise $\ell_1/\ell_2$ norms in the DFT domain, the authors make test-time latent optimization for one-step generation models both fast and stable: reaching SOTA MPGR's Aesthetic Score on FLUX in only 30% of the wall-clock time and completely avoiding reward hacking.

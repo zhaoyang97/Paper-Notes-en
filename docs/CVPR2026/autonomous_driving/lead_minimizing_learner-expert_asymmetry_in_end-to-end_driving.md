@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c4e9c89fa40836bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/lead_minimizing_learner-expert_asymmetry_in_end-to-end_driving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/lead_minimizing_learner-expert_asymmetry_in_end-to-end_driving/) for clean math rendering, diagrams, and cross-venue search.
+
 # LEAD: Minimizing Learner-Expert Asymmetry in End-to-End Driving
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.20563](https://arxiv.org/abs/2512.20563)  
 **Code**: https://github.com/kesai-labs/lead (Available)  
 **Area**: Autonomous Driving / Robotics / Imitation Learning  
-**Keywords**: End-to-end Driving, Imitation Learning, Privileged Expert, CARLA, Closed-loop Evaluation
+**Keywords**: End-to-end Driving, Imitation Learning, Privileged Expert, CARLA, Closed-loop Evaluation  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/lead_minimizing_learner-expert_asymmetry_in_end-to-end_driving/](https://en.papernotes.org/CVPR2026/autonomous_driving/lead_minimizing_learner-expert_asymmetry_in_end-to-end_driving/)  
 
 ## TL;DR
 This paper identifies that the root cause of the "student failing to learn the privileged expert" in CARLA is not insufficient model capacity, but rather the expert's use of privileged information that is invisible or unmeasurable for the student, combined with sparse navigation intent. By constraining the expert's perception and decision-making to the student's observable range (LEAD expert + dataset) and restructuring the target point injection in the student policy (TFv6), this work achieves 95 DS on Bench2Drive and more than doubles previous SOTA performance on Longest6 v2 / Town13.

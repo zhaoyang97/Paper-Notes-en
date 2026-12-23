@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2437039147760ca0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/kristeva_close_reading_as_a_novel_task_for_benchmarking_interpretive_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/kristeva_close_reading_as_a_novel_task_for_benchmarking_interpretive_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # KRISTEVA: Close Reading as a Novel Task for Benchmarking Interpretive Reasoning
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.09825](https://arxiv.org/abs/2505.09825)  
 **Code**: None  
 **Area**: LLM Evaluation  
-**Keywords**: Close Reading, Literary Understanding Benchmark, Rhetorical Device, Multi-hop Reasoning, Figurative Language Understanding
+**Keywords**: Close Reading, Literary Understanding Benchmark, Rhetorical Device, Multi-hop Reasoning, Figurative Language Understanding  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/kristeva_close_reading_as_a_novel_task_for_benchmarking_interpretive_reasoning/](https://en.papernotes.org/ACL2025/llm_evaluation/kristeva_close_reading_as_a_novel_task_for_benchmarking_interpretive_reasoning/)  
 
 ## TL;DR
 

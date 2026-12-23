@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1f039294860268fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/before_forgetting_learn_to_remember_revisiting_foundational_learning_failures_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/before_forgetting_learn_to_remember_revisiting_foundational_learning_failures_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # Before Forgetting, Learn to Remember: Revisiting Foundational Learning Failures in LVLM Unlearning Benchmarks
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2605.03759](https://arxiv.org/abs/2605.03759)  
 **Code**: https://huggingface.co/datasets/herbwood27/Remem  
 **Area**: LLM Security / Privacy / Multimodal unlearning  
-**Keywords**: LVLM unlearning, memorization failure, multi-hop curse, multi-view synthesis, Exposure metric
+**Keywords**: LVLM unlearning, memorization failure, multi-hop curse, multi-view synthesis, Exposure metric  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/before_forgetting_learn_to_remember_revisiting_foundational_learning_failures_in/](https://en.papernotes.org/ACL2026/llm_safety/before_forgetting_learn_to_remember_revisiting_foundational_learning_failures_in/)  
 
 ## TL;DR
 The authors point out that existing LVLM unlearning benchmarks (FIUBench / MLLMU-Bench / CLEAR) fail to truly memorize fictional identities during the Stage 1 fine-tuning phase, rendering Stage 2 "unlearning" evaluations invalid. They diagnose the root causes as "insufficient data repetition + multi-hop curse" and propose ReMem—featuring 100 QAs × 100 multi-view images per identity, a 70%:30% single-hop/multi-hop mix, and a new Exposure metric for internal probability—re-establishing unlearning evaluation on the foundation of "reliable memorization."

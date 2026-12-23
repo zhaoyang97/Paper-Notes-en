@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a6620d0f6674f397
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_reasoning/soft_reasoning_navigating_solution_spaces_in_large_language_models_through_contr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_reasoning/soft_reasoning_navigating_solution_spaces_in_large_language_models_through_contr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Soft Reasoning: Navigating Solution Spaces in Large Language Models through Controlled Embedding Exploration
 
 **Conference**: ICML 2025 Spotlight  
 **arXiv**: [2505.24688](https://arxiv.org/abs/2505.24688)  
 **Code**: [alickzhu/Soft-Reasoning](https://github.com/alickzhu/Soft-Reasoning)  
 **Area**: LLM Reasoning  
-**Keywords**: Embedding perturbation, Bayesian optimization, decoding strategy, reasoning diversity, test-time computation
+**Keywords**: Embedding perturbation, Bayesian optimization, decoding strategy, reasoning diversity, test-time computation  
+**Web**: [https://en.papernotes.org/ICML2025/llm_reasoning/soft_reasoning_navigating_solution_spaces_in_large_language_models_through_contr/](https://en.papernotes.org/ICML2025/llm_reasoning/soft_reasoning_navigating_solution_spaces_in_large_language_models_through_contr/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4113844246e00b32
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/reading_your_actions_learning_generalizable_action_representations_via_pre-train/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/reading_your_actions_learning_generalizable_action_representations_via_pre-train/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reading Your Actions: Learning Generalizable Action Representations via Pre-training AEMG
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_Reading_Your_Actions_Learning_Generalizable_Action_Representations_via_Pre-training_AEMG_CVPR_2026_paper.html)  
 **Code**: https://github.com/AEMG-series/AEMG  
 **Area**: Self-Supervised / Representation Learning (Physiological Signal EMG Foundation Model)  
-**Keywords**: Surface Electromyography (sEMG), Self-Supervised Pre-training, Vector Quantization, Masked Modeling, Cross-Subject Generalization
+**Keywords**: Surface Electromyography (sEMG), Self-Supervised Pre-training, Vector Quantization, Masked Modeling, Cross-Subject Generalization  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/reading_your_actions_learning_generalizable_action_representations_via_pre-train/](https://en.papernotes.org/CVPR2026/self_supervised/reading_your_actions_learning_generalizable_action_representations_via_pre-train/)  
 
 ## TL;DR
 AEMG treats surface electromyography (EMG) as a "language"—utilizing an energy-driven tokenizer to segment muscle contractions into "words" and multi-channel coordination into "sentences." By applying vector quantization (VQ) codebooks and masked reconstruction for self-supervised pre-training, it yields a universal EMG foundation model across devices, subjects, and tasks. In the rigorous Zero-shot Leave-One-Subject-Out (LOSO) gesture recognition task, it outperforms six SOTA methods by an average of 5.79–9.25%.

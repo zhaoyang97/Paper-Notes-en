@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3012b1e529972f8a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/lora-da_data-aware_initialization_for_low-rank_adaptation_via_asymptotic_analysi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/lora-da_data-aware_initialization_for_low-rank_adaptation_via_asymptotic_analysi/) for clean math rendering, diagrams, and cross-venue search.
+
 # LoRA-DA: Data-Aware Initialization for Low-Rank Adaptation via Asymptotic Analysis
 
 **Conference**: ICML 2026  
 **arXiv**: [2510.24561](https://arxiv.org/abs/2510.24561)  
 **Code**: https://github.com/zqy0126/LoRA-DA  
 **Area**: Model Compression / Parameter-Efficient Fine-Tuning (PEFT)  
-**Keywords**: LoRA Initialization, Asymptotic Analysis, Fisher Information, Data-Aware, Anisotropy
+**Keywords**: LoRA Initialization, Asymptotic Analysis, Fisher Information, Data-Aware, Anisotropy  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/lora-da_data-aware_initialization_for_low-rank_adaptation_via_asymptotic_analysi/](https://en.papernotes.org/ICML2026/model_compression/lora-da_data-aware_initialization_for_low-rank_adaptation_via_asymptotic_analysi/)  
 
 ## TL;DR
 LoRA-DA reformulates the problem of "how to initialize LoRA matrices $A$ and $B$" as an optimization problem aimed at **minimizing the expected gap between the fine-tuned model and target model parameters**. Through asymptotic analysis, the objective is decomposed into **variance and bias terms**. Using Fisher Information to characterize sampling randomness while preserving the anisotropy of the parameter space, LoRA-DA provides an initialization superior to "single-step gradient" methods, achieving stable performance gains across multiple NLP benchmarks.

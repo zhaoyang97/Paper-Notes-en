@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b4a766490244d067
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_nlp/stop_automating_peer_review_without_rigorous_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_nlp/stop_automating_peer_review_without_rigorous_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stop Automating Peer Review Without Rigorous Evaluation
 
 **Conference**: ICML 2026 Spotlight  
 **arXiv**: [2605.03202](https://arxiv.org/abs/2605.03202)  
 **Code**: None  
 **Area**: LLM / NLP / AI Governance / Peer Review  
-**Keywords**: AI Review, Hivemind effect, Paper Laundering, Algorithmic monoculture, Review diversity
+**Keywords**: AI Review, Hivemind effect, Paper Laundering, Algorithmic monoculture, Review diversity  
+**Web**: [https://en.papernotes.org/ICML2026/llm_nlp/stop_automating_peer_review_without_rigorous_evaluation/](https://en.papernotes.org/ICML2026/llm_nlp/stop_automating_peer_review_without_rigorous_evaluation/)  
 
 ## TL;DR
 This is a position paper: through empirical measurements of real ICLR 2026 reviews and 60 simulated reviews, the authors identify two major failures in current LLM reviewing: the hivemind effect (high convergence) and paper laundering (zero-shot paraphrasing alone can increase scores by 0.45). Consequently, they argue that "LLMs should not directly generate review comments without rigorous evaluation" and call for the establishment of a "science of review automation."

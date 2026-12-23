@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4dc8930f97792a8a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/order_within_chaos_capturing_intrinsic_energy_anomalies_for_ai-manipulated_image/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/order_within_chaos_capturing_intrinsic_energy_anomalies_for_ai-manipulated_image/) for clean math rendering, diagrams, and cross-venue search.
+
 # Order within Chaos: Capturing Intrinsic Energy Anomalies for AI-Manipulated Image Forgery Localization
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.02178](https://arxiv.org/abs/2606.02178)  
 **Code**: https://github.com/phoenixnir/FLAME  
 **Area**: AI Security / Image Forensics / Diffusion Model Forgery Localization  
-**Keywords**: AI-IFL, Diffusion Models, Gibbs Energy, SAM Adapter, Self-evolving Data Synthesis
+**Keywords**: AI-IFL, Diffusion Models, Gibbs Energy, SAM Adapter, Self-evolving Data Synthesis  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/order_within_chaos_capturing_intrinsic_energy_anomalies_for_ai-manipulated_image/](https://en.papernotes.org/ICML2026/image_generation/order_within_chaos_capturing_intrinsic_energy_anomalies_for_ai-manipulated_image/)  
 
 ## TL;DR
 Starting from the spectral bias of diffusion models, this paper theoretically proves that the local Gibbs energy of diffusion-generated regions is inevitably lower than that of real imaging regions. Accordingly, a LAD (Local Adjacency Discrepancy) energy map is constructed as an intrinsic forensic fingerprint. A lightweight adapter then injects LAD cues into SAM to achieve pixel-level forgery localization. Coupled with the EditStream multi-agent engine that automatically pulls the latest editing models from HuggingFace to continuously refresh training data, the method improves the average IoU from the previous SOTA of ~0.25 to 0.46 across 7 AI editing datasets.

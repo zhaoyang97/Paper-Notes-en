@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6c60fa2107bc4f09
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/exploring_knowledge_purification_in_multi-teacher_knowledge_distillation_for_llm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/exploring_knowledge_purification_in_multi-teacher_knowledge_distillation_for_llm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring Knowledge Purification in Multi-Teacher Knowledge Distillation for LLMs
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 6c60fa2107bc4f09
 **Code**: To be confirmed  
 **Area**: Model Compression / Knowledge Distillation  
 **Keywords**: Multi-Teacher Knowledge Distillation, Knowledge Purification, LLM Routing, RL Teacher Selection, Knowledge Conflict  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/exploring_knowledge_purification_in_multi-teacher_knowledge_distillation_for_llm/](https://en.papernotes.org/ICLR2026/model_compression/exploring_knowledge_purification_in_multi-teacher_knowledge_distillation_for_llm/)  
 
 ## TL;DR
 Addressing the knowledge conflict problem in multi-teacher distillation where "more teachers lead to worse performance," this paper proposes the concept of "Knowledge Purification"—merging rationales from multiple teacher LLMs into a single unified rationale before distillation. By systematically comparing five purification methods across three categories (aggregation, routing, and RL selection), the authors find that routing-based methods are the most stable across both in-domain and out-of-domain scenarios.

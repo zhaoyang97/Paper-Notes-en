@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 2c3eb1d9927dccf7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/object_detection/traceable_evidence_enhanced_visual_grounded_reasoning_evaluation_and_methodology/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/object_detection/traceable_evidence_enhanced_visual_grounded_reasoning_evaluation_and_methodology/) for clean math rendering, diagrams, and cross-venue search.
+
 # Traceable Evidence Enhanced Visual Grounded Reasoning: Evaluation and Method
 
 **Conference**: ICLR 2026  
 **arXiv**: [2507.07999](https://arxiv.org/abs/2507.07999)  
 **Code**: [GitHub](https://github.com/Haochen-Wang409/TreeVGR)  
 **Area**: Object Detection  
-**Keywords**: Visual Grounded Reasoning, Traceable Evidence, Second-Order Reasoning, TreeBench, Reinforcement Learning, Dual IoU
+**Keywords**: Visual Grounded Reasoning, Traceable Evidence, Second-Order Reasoning, TreeBench, Reinforcement Learning, Dual IoU  
+**Web**: [https://en.papernotes.org/ICLR2026/object_detection/traceable_evidence_enhanced_visual_grounded_reasoning_evaluation_and_methodology/](https://en.papernotes.org/ICLR2026/object_detection/traceable_evidence_enhanced_visual_grounded_reasoning_evaluation_and_methodology/)  
 
 ## TL;DR
 

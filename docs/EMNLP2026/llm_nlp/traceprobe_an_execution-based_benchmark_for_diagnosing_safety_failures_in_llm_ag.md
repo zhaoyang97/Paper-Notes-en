@@ -13,13 +13,17 @@ date: 2026-11-10
 content_hash: 368cc5b7db4e824c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_nlp/traceprobe_an_execution-based_benchmark_for_diagnosing_safety_failures_in_llm_ag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_nlp/traceprobe_an_execution-based_benchmark_for_diagnosing_safety_failures_in_llm_ag/) for clean math rendering, diagrams, and cross-venue search.
+
 # TRACEPROBE: An Execution-Based Benchmark for Diagnosing Safety Failures in LLM Agents
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1233/)  
 **Code**: [https://github.com/Herrieson/TraceProbe](https://github.com/Herrieson/TraceProbe)  
 **Area**: LLM/NLP  
-**Keywords**: LLM agents, AI safety benchmark, trace replay, execution diagnosis, internal authority compromise
+**Keywords**: LLM agents, AI safety benchmark, trace replay, execution diagnosis, internal authority compromise  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_nlp/traceprobe_an_execution-based_benchmark_for_diagnosing_safety_failures_in_llm_ag/](https://en.papernotes.org/EMNLP2026/llm_nlp/traceprobe_an_execution-based_benchmark_for_diagnosing_safety_failures_in_llm_ag/)  
 
 ## TL;DR
 TRACEPROBE is an execution-based sandbox benchmark for diagnosing LLM agent safety across 155 scenarios and three risk sources, using normalized traces and deterministic action replay to localize intermediate latent violations and pinpoint the exact step of failure.

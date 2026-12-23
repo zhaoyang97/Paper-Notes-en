@@ -14,6 +14,9 @@ content_hash: 5052648fe59c0e04
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_agent/agenttime_can_agents_estimate_and_control_their_own_runtime/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_agent/agenttime_can_agents_estimate_and_control_their_own_runtime/) for clean math rendering, diagrams, and cross-venue search.
+
 # AgentTime: Can Agents Estimate and Control Their Own Runtime?
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=yUZKHTlbNE](https://openreview.net/forum?id=yUZKHTlbNE)  
 **Code**: [https://github.com/michaelofengenden/agenttimebench](https://github.com/michaelofengenden/agenttimebench)  
 **Area**: LLM Agent  
-**Keywords**: LLM Agent, Runtime Control, Temporal Self-Awareness, Duration-Following, Agent Evaluation
+**Keywords**: LLM Agent, Runtime Control, Temporal Self-Awareness, Duration-Following, Agent Evaluation  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_agent/agenttime_can_agents_estimate_and_control_their_own_runtime/](https://en.papernotes.org/ICLR2027/llm_agent/agenttime_can_agents_estimate_and_control_their_own_runtime/)  
 
 ## TL;DR
 This paper introduces AgentTime, a 222-task benchmark across 18 suites in native CLI harnesses that evaluates duration-following, runtime forecasting, and retrospective time estimation, revealing that runtime adherence is driven primarily by the model rather than the harness and that finishing on time does not guarantee continued productive work.

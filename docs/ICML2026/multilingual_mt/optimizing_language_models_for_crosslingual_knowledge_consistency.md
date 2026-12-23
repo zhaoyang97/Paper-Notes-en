@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d4bc8ac158f6b86f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multilingual_mt/optimizing_language_models_for_crosslingual_knowledge_consistency/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multilingual_mt/optimizing_language_models_for_crosslingual_knowledge_consistency/) for clean math rendering, diagrams, and cross-venue search.
+
 # Optimizing Language Models for Crosslingual Knowledge Consistency
 
 **Conference**: ICML 2026  
 **arXiv**: [2603.04678](https://arxiv.org/abs/2603.04678)  
 **Code**: [github.com/Betswish/ConsistencyRL](https://github.com/Betswish/ConsistencyRL)  
 **Area**: Reinforcement Learning / Multilingual LLM / Preference Alignment  
-**Keywords**: Crosslingual consistency, DCO, DPO variants, product of experts, RankC
+**Keywords**: Crosslingual consistency, DCO, DPO variants, product of experts, RankC  
+**Web**: [https://en.papernotes.org/ICML2026/multilingual_mt/optimizing_language_models_for_crosslingual_knowledge_consistency/](https://en.papernotes.org/ICML2026/multilingual_mt/optimizing_language_models_for_crosslingual_knowledge_consistency/)  
 
 ## TL;DR
 This paper addresses the issue of multilingual LLMs providing conflicting answers to the same question across different languages. It designs an **RL objective using the "log-likelihood of the answer in another language" as a reward**, proving that the optimal policy follows a product-of-experts form and guarantees crosslingual preference consistency when $\gamma_1\gamma_2=\beta^2$. Based on this, the authors derive **DCO (Direct Consistency Optimization)**, a reward-model-free and online-sampling-free algorithm. Experiments across 9 LLMs, 3 multilingual QA benchmarks, and 26 languages demonstrate simultaneous improvements in crosslingual consistency (RankC) and response accuracy.

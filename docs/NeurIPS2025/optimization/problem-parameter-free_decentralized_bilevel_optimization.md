@@ -15,9 +15,13 @@ date: 2026-05-08
 content_hash: 228eaeea6f4735d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/problem-parameter-free_decentralized_bilevel_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/problem-parameter-free_decentralized_bilevel_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Problem-Parameter-Free Decentralized Bilevel Optimization
 
-**Conference**: NeurIPS 2025
+**Conference**: NeurIPS 2025  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/problem-parameter-free_decentralized_bilevel_optimization/](https://en.papernotes.org/NeurIPS2025/optimization/problem-parameter-free_decentralized_bilevel_optimization/)  
 
 **arXiv**: [2510.24288](https://arxiv.org/abs/2510.24288)
 

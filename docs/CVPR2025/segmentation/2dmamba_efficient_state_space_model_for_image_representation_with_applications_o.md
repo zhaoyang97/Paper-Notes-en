@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e14fe44e96341d1c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/2dmamba_efficient_state_space_model_for_image_representation_with_applications_o/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/2dmamba_efficient_state_space_model_for_image_representation_with_applications_o/) for clean math rendering, diagrams, and cross-venue search.
+
 # 2DMamba: Efficient State Space Model for Image Representation with Applications on Giga-Pixel Whole Slide Image Classification
 
 **Conference**: CVPR 2025  
@@ -22,6 +25,7 @@ content_hash: e14fe44e96341d1c
 **Code**: [https://github.com/AtlasAnalyticsLab/2DMamba](https://github.com/AtlasAnalyticsLab/2DMamba)  
 **Area**: Image Segmentation  
 **Keywords**: 2D SSM, Mamba, Whole Slide Image, MIL, Hardware-Aware  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/2dmamba_efficient_state_space_model_for_image_representation_with_applications_o/](https://en.papernotes.org/CVPR2025/segmentation/2dmamba_efficient_state_space_model_for_image_representation_with_applications_o/)  
 
 ## TL;DR
 Proposes 2DMamba, the first **native 2D selective State Space Model** with an efficient parallel algorithm. By maintaining 2D spatial continuity (rather than flattening into a 1D sequence) to model inter-patch relationships in WSIs, it comprehensively outperforms 1D Mamba methods across 10 public pathology datasets, while also achieving improvements on ImageNet classification and ADE20K segmentation.

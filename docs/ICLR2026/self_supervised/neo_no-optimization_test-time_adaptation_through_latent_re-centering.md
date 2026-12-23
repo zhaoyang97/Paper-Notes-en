@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 5b7ec1584b820c4d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/neo_no-optimization_test-time_adaptation_through_latent_re-centering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/neo_no-optimization_test-time_adaptation_through_latent_re-centering/) for clean math rendering, diagrams, and cross-venue search.
+
 # NEO — No-Optimization Test-Time Adaptation through Latent Re-Centering
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 5b7ec1584b820c4d
 **Code**: Public (The paper states it is open-source, replacing `nn.Linear` with a custom NEO layer)  
 **Area**: Test-Time Adaptation / Self-Supervised Representation / Distribution Shift Robustness  
 **Keywords**: Test-Time Adaptation, Neural Collapse, Latent Re-Centering, Distribution Shift, Vision Transformer, Edge Inference  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/neo_no-optimization_test-time_adaptation_through_latent_re-centering/](https://en.papernotes.org/ICLR2026/self_supervised/neo_no-optimization_test-time_adaptation_through_latent_re-centering/)  
 
 ## TL;DR
 NEO discovers that input distribution shifts cause a global translation in penultimate embeddings shared across samples and classes. By re-centering test features to the origin using a single global centroid vector, it outperforms seven mainstream TTA methods with **zero optimization, zero hyperparameters, and near-zero additional overhead**.

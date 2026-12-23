@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 05dab9a8bdd77f7d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/adjoint_schrödinger_bridge_sampler/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/adjoint_schrödinger_bridge_sampler/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adjoint Schrödinger Bridge Sampler
 
 **Conference**: NeurIPS 2025 Oral  
 **arXiv**: [2506.22565](https://arxiv.org/abs/2506.22565)  
 **Code**: [https://github.com/facebookresearch/adjoint_samplers](https://github.com/facebookresearch/adjoint_samplers)  
 **Area**: Diffusion Models / Sampling Methods / Molecular Simulation
-**Keywords**: Schrödinger Bridge, Diffusion Sampler, Boltzmann Distribution, Adjoint Matching, Stochastic Optimal Control
+**Keywords**: Schrödinger Bridge, Diffusion Sampler, Boltzmann Distribution, Adjoint Matching, Stochastic Optimal Control  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/adjoint_schrödinger_bridge_sampler/](https://en.papernotes.org/NeurIPS2025/others/adjoint_schrödinger_bridge_sampler/)  
 
 ## TL;DR
 This paper proposes the Adjoint Schrödinger Bridge Sampler (ASBS), which reinterprets the Schrödinger Bridge problem as a stochastic optimal control (SOC) problem. This eliminates the memoryless condition required by prior diffusion samplers, supports arbitrary source distributions (e.g., Gaussian, harmonic priors), and employs a scalable matching objective without importance weight estimation. ASBS consistently outperforms prior methods on multi-particle energy functions and molecular conformation generation.

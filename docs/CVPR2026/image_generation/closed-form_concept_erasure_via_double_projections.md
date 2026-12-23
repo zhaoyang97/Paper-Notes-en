@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a8b2c1fbc6bef444
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/closed-form_concept_erasure_via_double_projections/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/closed-form_concept_erasure_via_double_projections/) for clean math rendering, diagrams, and cross-venue search.
+
 # Closed-Form Concept Erasure via Double Projections
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: a8b2c1fbc6bef444
 **Code**: Available (link provided in the abstract)  
 **Area**: Image Generation / Diffusion Models / AI Safety  
 **Keywords**: Concept Erasure, Diffusion Models, Closed-Form Solution, Null-Space Projection, Model Editing  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/closed-form_concept_erasure_via_double_projections/](https://en.papernotes.org/CVPR2026/image_generation/closed-form_concept_erasure_via_double_projections/)  
 
 ## TL;DR
 This paper proposes Double Projections (DP), which reformulates "concept erasure" for diffusion/flow-matching models into a two-step closed-form projection. It first projects target concepts into a "safe subspace" to obtain proxy vectors, and then constrains weight updates within the left null-space of preserved concepts. This achieves clean erasure of target concepts with near-zero damage to unrelated concepts in seconds without training.

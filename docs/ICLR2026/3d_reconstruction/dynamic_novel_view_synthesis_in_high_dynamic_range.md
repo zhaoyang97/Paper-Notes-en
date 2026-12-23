@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 612fee013276dca4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/dynamic_novel_view_synthesis_in_high_dynamic_range/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/dynamic_novel_view_synthesis_in_high_dynamic_range/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic Novel View Synthesis in High Dynamic Range
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 612fee013276dca4
 **Code**: [prinasi/HDR-4DGS](https://github.com/prinasi/HDR-4DGS)  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: HDR, Dynamic Novel View Synthesis, 4D Gaussian Splatting, Tone Mapping, Radiance Field  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/dynamic_novel_view_synthesis_in_high_dynamic_range/](https://en.papernotes.org/ICLR2026/3d_reconstruction/dynamic_novel_view_synthesis_in_high_dynamic_range/)  
 
 ## TL;DR
 

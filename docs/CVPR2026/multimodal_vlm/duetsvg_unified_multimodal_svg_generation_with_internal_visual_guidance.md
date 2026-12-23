@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3abc955791686650
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/duetsvg_unified_multimodal_svg_generation_with_internal_visual_guidance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/duetsvg_unified_multimodal_svg_generation_with_internal_visual_guidance/) for clean math rendering, diagrams, and cross-venue search.
+
 # DuetSVG: Unified Multimodal SVG Generation with Internal Visual Guidance
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 3abc955791686650
 **Code**: [Project Page](https://intchous.github.io/DuetSVG-site) (No independent repository found)  
 **Area**: Multimodal VLM  
 **Keywords**: SVG generation, unified multimodal model, internal visual guidance, test-time extension, autoregressive generation  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/duetsvg_unified_multimodal_svg_generation_with_internal_visual_guidance/](https://en.papernotes.org/CVPR2026/multimodal_vlm/duetsvg_unified_multimodal_svg_generation_with_internal_visual_guidance/)  
 
 ## TL;DR
 DuetSVG transforms SVG generation from "pure text generation" to "joint autoregressive generation of image tokens and SVG tokens." This allows the image tokens generated first by the model to serve as internal visual guidance during SVG decoding. Combined with an image-guided test-time resampling strategy, it outperforms existing VLM methods in both text-to-SVG and image-to-SVG tasks.

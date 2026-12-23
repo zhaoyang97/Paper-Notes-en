@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b9cb2c9d31f68f18
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/crebench_human-aligned_creativity_evaluation_from_idea_to_process_to_product/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/crebench_human-aligned_creativity_evaluation_from_idea_to_process_to_product/) for clean math rendering, diagrams, and cross-venue search.
+
 # CreBench: Human-Aligned Creativity Evaluation from Idea to Process to Product
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.13626](https://arxiv.org/abs/2511.13626)  
 **Code**: [Project Page](https://kaixuewen.github.io/Crebench)  
 **Area**: Multimodal VLM
-**Keywords**: creativity evaluation, benchmark, multimodal instruction tuning, human alignment, LLaVA
+**Keywords**: creativity evaluation, benchmark, multimodal instruction tuning, human alignment, LLaVA  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/crebench_human-aligned_creativity_evaluation_from_idea_to_process_to_product/](https://en.papernotes.org/AAAI2026/multimodal_vlm/crebench_human-aligned_creativity_evaluation_from_idea_to_process_to_product/)  
 
 ## TL;DR
 This paper proposes CreBench, a multimodal creativity evaluation benchmark covering three dimensions—creative idea → creative process → creative product—with 12 fine-grained metrics. It additionally constructs CreMIT (2.2K samples, 79.2K human annotations, 4.7M instructions) and fine-tunes CreExpert, which significantly outperforms GPT-4V and Gemini-Pro-Vision on creativity evaluation.

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 6fec58c437f922a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/towards_a_certificate_of_trust_task-aware_ood_detection_for_scientific_ai/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/towards_a_certificate_of_trust_task-aware_ood_detection_for_scientific_ai/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards a Certificate of Trust: Task-Aware OOD Detection for Scientific AI
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2RuSWLQK82](https://openreview.net/forum?id=2RuSWLQK82)  
 **Area**: Safety  
-**Keywords**: OOD Detection, Diffusion Models, Joint Likelihood, Trust Certificate, Scientific Regression
+**Keywords**: OOD Detection, Diffusion Models, Joint Likelihood, Trust Certificate, Scientific Regression  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/towards_a_certificate_of_trust_task-aware_ood_detection_for_scientific_ai/](https://en.papernotes.org/ICLR2026/llm_safety/towards_a_certificate_of_trust_task-aware_ood_detection_for_scientific_ai/)  
 
 ## TL;DR
 To address the prevalence of regression tasks in scientific computing, this paper utilizes a score-based diffusion model trained on the joint distribution $p(x, y_{\text{pred}})$. By treating the joint log-likelihood as a "certificate of trust" for model predictions, it demonstrates a strong correlation with actual prediction errors. This allows for determining whether an AI prediction is trustworthy (ID/OOD) without ground truth values at test time. The method is validated on various scientific datasets, including PDEs, satellite remote sensing, and brain tumor segmentation.

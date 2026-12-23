@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c498f14d27fefafe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/probability_calibration_for_precipitation_nowcasting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/probability_calibration_for_precipitation_nowcasting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Probability Calibration for Precipitation Nowcasting
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.00594](https://arxiv.org/abs/2510.00594)  
 **Code**: N/A  
 **Area**: Time Series / Weather Forecasting
-**Keywords**: Probability Calibration, Precipitation Nowcasting, Selective Scaling, Calibration Error, Neural Weather Models
+**Keywords**: Probability Calibration, Precipitation Nowcasting, Selective Scaling, Calibration Error, Neural Weather Models  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/probability_calibration_for_precipitation_nowcasting/](https://en.papernotes.org/NeurIPS2025/time_series/probability_calibration_for_precipitation_nowcasting/)  
 
 ## TL;DR
 

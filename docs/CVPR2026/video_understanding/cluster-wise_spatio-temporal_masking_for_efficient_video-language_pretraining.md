@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c08e56348fce2eae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/cluster-wise_spatio-temporal_masking_for_efficient_video-language_pretraining/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/cluster-wise_spatio-temporal_masking_for_efficient_video-language_pretraining/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cluster-Wise Spatio-Temporal Masking for Efficient Video-Language Pretraining
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.22953](https://arxiv.org/abs/2603.22953)  
 **Code**: None  
 **Area**: Video Understanding  
-**Keywords**: Video-Language Pretraining, Masked Visual Modeling, Spatio-Temporal Clustering, Efficient Pretraining, Video-Text Alignment
+**Keywords**: Video-Language Pretraining, Masked Visual Modeling, Spatio-Temporal Clustering, Efficient Pretraining, Video-Text Alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/cluster-wise_spatio-temporal_masking_for_efficient_video-language_pretraining/](https://en.papernotes.org/CVPR2026/video_understanding/cluster-wise_spatio-temporal_masking_for_efficient_video-language_pretraining/)  
 
 ## TL;DR
 

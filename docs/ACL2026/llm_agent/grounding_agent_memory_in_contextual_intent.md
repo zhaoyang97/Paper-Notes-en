@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4de8d31a46fed44a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/grounding_agent_memory_in_contextual_intent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/grounding_agent_memory_in_contextual_intent/) for clean math rendering, diagrams, and cross-venue search.
+
 # Grounding Agent Memory in Contextual Intent
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.10702](https://arxiv.org/abs/2601.10702)  
 **Code**: https://contextual-intent.github.io/ (Available)  
 **Area**: LLM Agent / Memory Systems  
-**Keywords**: Long-term Memory, Agent, Contextual Intent, Event Structure Theory, Retrieval Cue
+**Keywords**: Long-term Memory, Agent, Contextual Intent, Event Structure Theory, Retrieval Cue  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/grounding_agent_memory_in_contextual_intent/](https://en.papernotes.org/ACL2026/llm_agent/grounding_agent_memory_in_contextual_intent/)  
 
 ## TL;DR
 STITCH introduces "contextual intent" (thematic scope + event type + key entity types) triples as structured retrieval cues for LLM agent long-term memory. These triples are induced online at each trajectory step. During inference, retrieval follows "label density ranking," performing structural matching before semantic scoring. On the newly constructed CAME-Bench, STITCH maintains performance as trajectories grow, outperforming the strongest baseline by 35.6% absolute (100% relative) on the Large subset.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 338e076207382753
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/autonomous_driving/low-latency_neural_lidar_compression_with_2d_context_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/autonomous_driving/low-latency_neural_lidar_compression_with_2d_context_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Low-Latency Neural LiDAR Compression with 2D Context Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 338e076207382753
 **Code**: [https://github.com/rrui-song/RangeCM](https://github.com/rrui-song/RangeCM)  
 **Area**: Autonomous Driving / LiDAR Point Cloud Compression  
 **Keywords**: LiDAR Point Cloud Compression, 2D Context Models, range image, spatio-temporal-cross-modal context, joint geometry-intensity compression  
+**Web**: [https://en.papernotes.org/ICLR2026/autonomous_driving/low-latency_neural_lidar_compression_with_2d_context_models/](https://en.papernotes.org/ICLR2026/autonomous_driving/low-latency_neural_lidar_compression_with_2d_context_models/)  
 
 ## TL;DR
 RangeCM transitions LiDAR point cloud compression from expensive 3D contexts (voxel/octree) entirely to the 2D range image domain. It uses CNNs in 2D to aggregate spatial, temporal, and camera contexts simultaneously, utilizing a unified hybrid context to predict both geometry and intensity. While achieving better BD-Rate than SOTA, it reduces codec latency to approximately 0.1 seconds and accelerates intensity compression by over 100x compared to baselines.

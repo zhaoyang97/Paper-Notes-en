@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d52586a62d0178c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/mamba-adaptor_state_space_model_adaptor_for_visual_recognition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/mamba-adaptor_state_space_model_adaptor_for_visual_recognition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mamba-Adaptor: State Space Model Adaptor for Visual Recognition
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.12685](https://arxiv.org/abs/2505.12685)  
 **Code**: None  
 **Area**: Model Compression / Efficient Adaptation  
-**Keywords**: Mamba Adaptor, State Space Model, Learnable Memory Selection, Multi-scale Spatial Convolution, Transfer Learning
+**Keywords**: Mamba Adaptor, State Space Model, Learnable Memory Selection, Multi-scale Spatial Convolution, Transfer Learning  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/mamba-adaptor_state_space_model_adaptor_for_visual_recognition/](https://en.papernotes.org/CVPR2025/model_compression/mamba-adaptor_state_space_model_adaptor_for_visual_recognition/)  
 
 ## TL;DR
 

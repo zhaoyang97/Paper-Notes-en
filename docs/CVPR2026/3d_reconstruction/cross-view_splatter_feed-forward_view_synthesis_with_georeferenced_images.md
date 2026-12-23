@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 14dac7fbeacbb86c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/cross-view_splatter_feed-forward_view_synthesis_with_georeferenced_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/cross-view_splatter_feed-forward_view_synthesis_with_georeferenced_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-View Splatter: Feed-Forward View Synthesis with Georeferenced Images
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.19656](https://arxiv.org/abs/2605.19656)  
 **Code**: https://nianticspatial.github.io/cross-view-splatter/ (Avail.)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Feed-forward 3D reconstruction, Gaussian Splatting, Cross-view, Satellite imagery, Novel View Synthesis
+**Keywords**: Feed-forward 3D reconstruction, Gaussian Splatting, Cross-view, Satellite imagery, Novel View Synthesis  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/cross-view_splatter_feed-forward_view_synthesis_with_georeferenced_images/](https://en.papernotes.org/CVPR2026/3d_reconstruction/cross-view_splatter_feed-forward_view_synthesis_with_georeferenced_images/)  
 
 ## TL;DR
 To address the low coverage and difficulty of large-scale ground image collection in outdoor scenes, this paper proposes Cross-View Splatter: a feed-forward network that fuses GPS-tagged ground photos with orthorectified satellite images from public map services into a unified 3D coordinate system. By predicting pixel-aligned Gaussians for both ground (perspective) and satellite (orthographic) views, it significantly enhances scene coverage and extrapolation capabilities under sparse inputs.

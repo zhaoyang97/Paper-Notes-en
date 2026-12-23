@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 75f60ca43945a0c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/can_small_training_runs_reliably_guide_data_curation_rethinking_proxy-model_prac/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/can_small_training_runs_reliably_guide_data_curation_rethinking_proxy-model_prac/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can Small Training Runs Reliably Guide Data Curation? Rethinking Proxy-Model Practice
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=2FZC0c06jP](https://openreview.net/forum?id=2FZC0c06jP)  
 **Code**: TBD  
 **Area**: LLM Pre-training / Data Curation  
-**Keywords**: Proxy models, data recipe ablation, learning rate, hyperparameter sensitivity, transferability
+**Keywords**: Proxy models, data recipe ablation, learning rate, hyperparameter sensitivity, transferability  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/can_small_training_runs_reliably_guide_data_curation_rethinking_proxy-model_prac/](https://en.papernotes.org/ICLR2026/llm_pretraining/can_small_training_runs_reliably_guide_data_curation_rethinking_proxy-model_prac/)  
 
 ## TL;DR
 This paper points out a fatal flaw in the practice widely relied upon by frontier teams—comparing data recipes using small proxy models with fixed hyperparameters. Dataset rankings can be flipped by minor changes in the learning rate. The authors propose training proxy models with an extremely small learning rate ($10^{-5}\sim10^{-6}$) as a simple patch, which improves the Spearman correlation of rankings from a proxy (GPT2-125M) to a target model (Pythia-1B) from $<0.75$ to $>0.95$ across 23 data recipes.

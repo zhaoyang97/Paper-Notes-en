@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 436bea442c21afcc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/needleinatable_exploring_long-context_capability_of_large_language_models_toward/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/needleinatable_exploring_long-context_capability_of_large_language_models_toward/) for clean math rendering, diagrams, and cross-venue search.
+
 # NeedleInATable: Exploring Long-Context Capability of Large Language Models towards Long-Structured Tables
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2504.06560](https://arxiv.org/abs/2504.06560)  
 **Code**: [GitHub](https://github.com/wlr737/NeedleInATable)  
 **Area**: Multimodal / VLM / Table Understanding
-**Keywords**: Long-context understanding, structured tables, LLM evaluation benchmark, table perception, data synthesis
+**Keywords**: Long-context understanding, structured tables, LLM evaluation benchmark, table perception, data synthesis  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/needleinatable_exploring_long-context_capability_of_large_language_models_toward/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/needleinatable_exploring_long-context_capability_of_large_language_models_toward/)  
 
 ## TL;DR
 

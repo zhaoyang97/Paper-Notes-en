@@ -9,6 +9,10 @@ tags:
 date: 2026-05-08
 content_hash: 2fa6af4fb8a3383e
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/learning_to_generate_stylized_handwritten_text_via_a_unified_representation_of_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/learning_to_generate_stylized_handwritten_text_via_a_unified_representation_of_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Generate Stylized Handwritten Text via a Unified Representation of Style, Content, and Noise
 
 **Conference**: ICLR 2026  
@@ -16,6 +20,7 @@ content_hash: 2fa6af4fb8a3383e
 **Code**: To be confirmed  
 **Area**: Image Generation / Handwritten Text Generation  
 **Keywords**: Handwritten Text Generation, Diffusion Transformer, In-Context Generation, Unified Latent Space, Multi-line Masked Infilling, Position Encoding, Bilingual Handwriting  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/learning_to_generate_stylized_handwritten_text_via_a_unified_representation_of_s/](https://en.papernotes.org/ICLR2026/image_generation/learning_to_generate_stylized_handwritten_text_via_a_unified_representation_of_s/)  
 
 ## TL;DR
 InkSpire embeds style, content, and noise into the **same latent space** and leverages the in-context completion capabilities of the FLUX Diffusion Transformer to directly perform masked inpainting on original multi-line handwritten pages. By discarding the separate style/content encoders and hand-crafted losses found in previous methods, this single model generates high-fidelity, arbitrary-length bilingual (Chinese and English) handwriting and supports character-level editing.

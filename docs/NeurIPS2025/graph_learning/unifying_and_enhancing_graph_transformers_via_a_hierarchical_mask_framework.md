@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 10bece46eed17397
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/graph_learning/unifying_and_enhancing_graph_transformers_via_a_hierarchical_mask_framework/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/graph_learning/unifying_and_enhancing_graph_transformers_via_a_hierarchical_mask_framework/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unifying and Enhancing Graph Transformers via a Hierarchical Mask Framework
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.18825](https://arxiv.org/abs/2510.18825)  
 **Code**: [https://github.com/null-xyj/M3Dphormer](https://github.com/null-xyj/M3Dphormer)  
 **Area**: Graph Learning
-**Keywords**: Graph Transformer, Attention Mask, Mixture of Experts, Hierarchical Interaction, Node Classification
+**Keywords**: Graph Transformer, Attention Mask, Mixture of Experts, Hierarchical Interaction, Node Classification  
+**Web**: [https://en.papernotes.org/NeurIPS2025/graph_learning/unifying_and_enhancing_graph_transformers_via_a_hierarchical_mask_framework/](https://en.papernotes.org/NeurIPS2025/graph_learning/unifying_and_enhancing_graph_transformers_via_a_hierarchical_mask_framework/)  
 
 ## TL;DR
 

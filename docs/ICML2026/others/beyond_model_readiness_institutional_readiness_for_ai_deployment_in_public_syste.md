@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 859020461e521a56
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/beyond_model_readiness_institutional_readiness_for_ai_deployment_in_public_syste/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/beyond_model_readiness_institutional_readiness_for_ai_deployment_in_public_syste/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Model Readiness: Institutional Readiness for AI Deployment in Public Systems
 
 **Conference**: ICML2026  
@@ -21,6 +24,7 @@ content_hash: 859020461e521a56
 **Code**: None  
 **Area**: AI Governance/Deployment Policy  
 **Keywords**: Institutional Readiness, AI Deployment, Public Sector, Responsible AI, Deployment Governance  
+**Web**: [https://en.papernotes.org/ICML2026/others/beyond_model_readiness_institutional_readiness_for_ai_deployment_in_public_syste/](https://en.papernotes.org/ICML2026/others/beyond_model_readiness_institutional_readiness_for_ai_deployment_in_public_syste/)  
 
 ## TL;DR
 Addressing the widespread phenomenon of AI systems in the public sector being "technically feasible but failing in deployment," this paper proposes the **Institutional Alignment Readiness (IAR)** five-dimensional assessment framework. It evaluates whether a receiving institution is prepared for the responsible deployment of AI systems across five dimensions: institutional compatibility, data ecology maturity, human oversight capacity, fiscal sustainability, and legal alignment.

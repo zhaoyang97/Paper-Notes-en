@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5feb83269d3a2db6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/enhancing_lexicon-based_text_embeddings_with_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/enhancing_lexicon-based_text_embeddings_with_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Lexicon-Based Text Embeddings with Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2501.09749](https://arxiv.org/abs/2501.09749)  
 **Code**: [https://github.com/Yibin-Lei/LENS](https://github.com/Yibin-Lei/LENS)  
 **Area**: Information Retrieval / Text Embeddings  
-**Keywords**: Lexicon-based embeddings, LLM, text embeddings, token clustering, sparse retrieval
+**Keywords**: Lexicon-based embeddings, LLM, text embeddings, token clustering, sparse retrieval  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/enhancing_lexicon-based_text_embeddings_with_large_language_models/](https://en.papernotes.org/ACL2025/information_retrieval/enhancing_lexicon-based_text_embeddings_with_large_language_models/)  
 
 ## TL;DR
 

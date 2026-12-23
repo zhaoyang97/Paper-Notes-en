@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aa3ef4236f76410e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/incentivizing_reasoning_for_advanced_instruction-following_of_large_language_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/incentivizing_reasoning_for_advanced_instruction-following_of_large_language_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # Incentivizing Reasoning for Advanced Instruction-Following of Large Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.01413](https://arxiv.org/abs/2506.01413)  
 **Code**: [https://github.com/yuleiqin/RAIF](https://github.com/yuleiqin/RAIF)  
 **Area**: Reinforcement Learning
-**Keywords**: Instruction Following, Reinforcement Learning, Reasoning Incentivization, Rule-Centric Reward, CoT, GRPO
+**Keywords**: Instruction Following, Reinforcement Learning, Reasoning Incentivization, Rule-Centric Reward, CoT, GRPO  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/incentivizing_reasoning_for_advanced_instruction-following_of_large_language_mod/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/incentivizing_reasoning_for_advanced_instruction-following_of_large_language_mod/)  
 
 ## TL;DR
 This paper proposes RAIF, which employs RL with rule-centric rewards to cultivate deep reasoning capabilities in LLMs for complex instructions containing And/Chain/Selection/Nested compositional constraints. A key finding is that vanilla CoT is detrimental to instruction following, as LLMs tend to shallowly paraphrase instructions rather than analyze constraint structures. RAIF addresses this through superior CoT enforcement (sample-level contrastive filtering of ineffective reasoning) and behavior cloning to control distribution shift. A 1.5B model trained with RAIF matches 8B-level performance, achieving an average improvement of 11.74% across 7 benchmarks.

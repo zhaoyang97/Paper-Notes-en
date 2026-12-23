@@ -14,7 +14,13 @@ tags:
 date: 2026-05-08
 content_hash: e119485897222bb2
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/autonomous_driving/transun_a_preemptive_paradigm_to_eradicate_retransformation_bias_intrinsically_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/autonomous_driving/transun_a_preemptive_paradigm_to_eradicate_retransformation_bias_intrinsically_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # TL;DR
+
+**Web**: [https://en.papernotes.org/NeurIPS2025/autonomous_driving/transun_a_preemptive_paradigm_to_eradicate_retransformation_bias_intrinsically_f/](https://en.papernotes.org/NeurIPS2025/autonomous_driving/transun_a_preemptive_paradigm_to_eradicate_retransformation_bias_intrinsically_f/)  
 
 ## TL;DR
 

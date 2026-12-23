@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7549405d113894fb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/revisiting_the_uniform_information_density_hypothesis_in_llm_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/revisiting_the_uniform_information_density_hypothesis_in_llm_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting the Uniform Information Density Hypothesis in LLM Reasoning
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2510.06953](https://arxiv.org/abs/2510.06953)  
 **Code**: [GitHub](https://github.com/talzoomanzoo/uid-reasoning)  
 **Area**: LLM Evaluation  
-**Keywords**: Uniform Information Density, Reasoning Quality Assessment, Entropy Analysis, Best-of-N Selection, Chain-of-Thought
+**Keywords**: Uniform Information Density, Reasoning Quality Assessment, Entropy Analysis, Best-of-N Selection, Chain-of-Thought  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/revisiting_the_uniform_information_density_hypothesis_in_llm_reasoning/](https://en.papernotes.org/ACL2026/llm_reasoning/revisiting_the_uniform_information_density_hypothesis_in_llm_reasoning/)  
 
 ## TL;DR
 

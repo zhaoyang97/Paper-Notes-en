@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: fb573b3b004cd3f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/mas-orchestra_understanding_and_improving_multi-agent_reasoning_through_holistic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/mas-orchestra_understanding_and_improving_multi-agent_reasoning_through_holistic/) for clean math rendering, diagrams, and cross-venue search.
+
 # MAS-Orchestra: Understanding and Improving Multi-Agent Reasoning Through Holistic Orchestration and Controlled Benchmarks
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: fb573b3b004cd3f0
 **Code**: https://github.com/SalesforceAIResearch/MAS-Orchestra (Available)  
 **Area**: LLM Agent  
 **Keywords**: Multi-Agent Systems, Holistic Orchestration, Function Calling, GRPO, MASBench  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/mas-orchestra_understanding_and_improving_multi-agent_reasoning_through_holistic/](https://en.papernotes.org/ICML2026/llm_agent/mas-orchestra_understanding_and_improving_multi-agent_reasoning_through_holistic/)  
 
 ## TL;DR
 The paper reformulates "automated multi-agent system design" as a reinforcement learning (RL) problem involving function calls that output an entire MAS structure in a single step. It introduces MASBench to clarify "when multi-agent systems are truly superior to single-agent systems" across five dimensions: Depth, Horizon, Breadth, Parallelism, and Robustness.

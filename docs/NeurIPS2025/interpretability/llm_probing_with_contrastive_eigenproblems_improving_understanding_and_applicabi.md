@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7ff80b90a74d87e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/llm_probing_with_contrastive_eigenproblems_improving_understanding_and_applicabi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/llm_probing_with_contrastive_eigenproblems_improving_understanding_and_applicabi/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM Probing with Contrastive Eigenproblems: Improving Understanding and Applicability of CCS
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.02089](https://arxiv.org/abs/2511.02089)  
 **Code**: To be confirmed  
 **Area**: Interpretability
-**Keywords**: CCS, contrastive probing, eigenproblems, mechanistic interpretability, latent knowledge elicitation
+**Keywords**: CCS, contrastive probing, eigenproblems, mechanistic interpretability, latent knowledge elicitation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/llm_probing_with_contrastive_eigenproblems_improving_understanding_and_applicabi/](https://en.papernotes.org/NeurIPS2025/interpretability/llm_probing_with_contrastive_eigenproblems_improving_understanding_and_applicabi/)  
 
 ## TL;DR
 

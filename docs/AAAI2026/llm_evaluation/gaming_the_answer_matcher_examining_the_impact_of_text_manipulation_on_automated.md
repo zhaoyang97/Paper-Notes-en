@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 33725cfc1f6ac036
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_evaluation/gaming_the_answer_matcher_examining_the_impact_of_text_manipulation_on_automated/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_evaluation/gaming_the_answer_matcher_examining_the_impact_of_text_manipulation_on_automated/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gaming the Answer Matcher: Examining the Impact of Text Manipulation on Automated Judgment
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.08849](https://arxiv.org/abs/2601.08849)  
 **Code**: [GitHub](https://github.com/KevorkSulahian/Gaming-the-Answer-Matcher)  
 **Area**: Robotics (NLP / Evaluation)
-**Keywords**: Answer Matching, LLM Evaluation, Adversarial Attack, Robustness, Automated Judgment
+**Keywords**: Answer Matching, LLM Evaluation, Adversarial Attack, Robustness, Automated Judgment  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_evaluation/gaming_the_answer_matcher_examining_the_impact_of_text_manipulation_on_automated/](https://en.papernotes.org/AAAI2026/llm_evaluation/gaming_the_answer_matcher_examining_the_impact_of_text_manipulation_on_automated/)  
 
 ## TL;DR
 

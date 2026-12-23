@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5879b1996875ee89
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/conjunctive_prompt_attacks_in_multi-agent_llm_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/conjunctive_prompt_attacks_in_multi-agent_llm_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Conjunctive Prompt Attacks in Multi-Agent LLM Systems
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.16543](https://arxiv.org/abs/2604.16543)  
 **Code**: [GitHub](https://github.com/UCF-ML-Research/ConjunctiveAgents)  
 **Area**: LLM Agent  
-**Keywords**: Prompt injection attacks, multi-agent security, conjunctive activation, topology-aware, supply chain threats
+**Keywords**: Prompt injection attacks, multi-agent security, conjunctive activation, topology-aware, supply chain threats  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/conjunctive_prompt_attacks_in_multi-agent_llm_systems/](https://en.papernotes.org/ACL2026/llm_agent/conjunctive_prompt_attacks_in_multi-agent_llm_systems/)  
 
 ## TL;DR
 This paper investigates conjunctive prompt attacks in multi-agent LLM systems: trigger keys embedded in user queries and hidden templates in compromised remote agents appear harmless individually, but activate harmful behavior when routing brings them to the same agent. Existing defenses (PromptGuard, Llama-Guard, etc.) cannot reliably prevent these attacks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 71704178d2ab51cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/bayesian_test-time_adaptation_via_dirichlet_feature_projection_and_gmm-driven_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/bayesian_test-time_adaptation_via_dirichlet_feature_projection_and_gmm-driven_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bayesian Test-Time Adaptation via Dirichlet feature projection and GMM-Driven Inference for Motor Imagery EEG Decoding
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=VDg6Pv4S3v](https://openreview.net/forum?id=VDg6Pv4S3v)  
 **Code**: To be confirmed  
 **Area**: Test-time adaptation / Self-supervised / EEG BCI  
-**Keywords**: Test-time adaptation, EEG motor imagery, Dirichlet distribution, Gaussian mixture, Bayesian calibration
+**Keywords**: Test-time adaptation, EEG motor imagery, Dirichlet distribution, Gaussian mixture, Bayesian calibration  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/bayesian_test-time_adaptation_via_dirichlet_feature_projection_and_gmm-driven_in/](https://en.papernotes.org/ICLR2026/self_supervised/bayesian_test-time_adaptation_via_dirichlet_feature_projection_and_gmm-driven_in/)  
 
 ## TL;DR
 BTTA-DG compresses the moment-to-moment prediction sequence of each EEG trial into a Dirichlet parameter vector. It utilizes a GMM fitted on historical trials as the likelihood and the deep model output as the prior to perform a gradient-free Bayesian posterior calibration. It achieves SOTA and real-time performance (15.7 ms/trial) in cross-subject/cross-session transfer for motor imagery BCI.

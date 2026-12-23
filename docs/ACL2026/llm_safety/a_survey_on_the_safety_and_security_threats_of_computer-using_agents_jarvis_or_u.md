@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b7765ce8875e57c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/a_survey_on_the_safety_and_security_threats_of_computer-using_agents_jarvis_or_u/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/a_survey_on_the_safety_and_security_threats_of_computer-using_agents_jarvis_or_u/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Survey on the Safety and Security Threats of Computer-Using Agents: JARVIS or Ultron?
 
 **Conference**: ACL 2026  
 **arXiv**: [2505.10924](https://arxiv.org/abs/2505.10924)  
 **Code**: None  
 **Area**: Multimodal VLM (Survey)  
-**Keywords**: Computer-Using Agent, GUI Agent, Safety and Security, prompt injection, defense taxonomy
+**Keywords**: Computer-Using Agent, GUI Agent, Safety and Security, prompt injection, defense taxonomy  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/a_survey_on_the_safety_and_security_threats_of_computer-using_agents_jarvis_or_u/](https://en.papernotes.org/ACL2026/llm_safety/a_survey_on_the_safety_and_security_threats_of_computer-using_agents_jarvis_or_u/)  
 
 ## TL;DR
 This paper provides the first systematic review of safety research for "Computer-Using Agents (CUA)," organizing 124 relevant papers into a four-dimensional framework of "Internal Threats × External Threats × Defense × Evaluation," and highlighting that the primary gaps in existing CUAs are UI grounding robustness and cross-platform adversarial evaluation.

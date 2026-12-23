@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d128a8f1d93f1f8d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/medical_imaging/pvchat_personalized_video_chat_with_one-shot_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/medical_imaging/pvchat_personalized_video_chat_with_one-shot_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # PVChat: Personalized Video Chat with One-Shot Learning
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.17069](https://arxiv.org/abs/2503.17069)  
 **Code**: [https://github.com/PVChat](https://github.com/PVChat)  
 **Area**: Medical Imaging
-**Keywords**: personalized video LLM, one-shot learning, mixture-of-heads, video question answering, identity-aware
+**Keywords**: personalized video LLM, one-shot learning, mixture-of-heads, video question answering, identity-aware  
+**Web**: [https://en.papernotes.org/ICCV2025/medical_imaging/pvchat_personalized_video_chat_with_one-shot_learning/](https://en.papernotes.org/ICCV2025/medical_imaging/pvchat_personalized_video_chat_with_one-shot_learning/)  
 
 ## TL;DR
 

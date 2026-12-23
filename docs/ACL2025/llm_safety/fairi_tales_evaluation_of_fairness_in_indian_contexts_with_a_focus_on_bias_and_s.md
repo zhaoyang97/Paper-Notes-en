@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fa8acc6da3dcbb73
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/fairi_tales_evaluation_of_fairness_in_indian_contexts_with_a_focus_on_bias_and_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/fairi_tales_evaluation_of_fairness_in_indian_contexts_with_a_focus_on_bias_and_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # FairI Tales: Evaluation of Fairness in Indian Contexts with a Focus on Bias and Stereotypes
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.23111](https://arxiv.org/abs/2506.23111)  
 **Code**: [https://github.com/AI4Bharat/indic-bias](https://github.com/AI4Bharat/indic-bias)  
 **Area**: Safety  
-**Keywords**: Fairness, Bias Detection, Stereotypes, LLM Evaluation, Indian Society
+**Keywords**: Fairness, Bias Detection, Stereotypes, LLM Evaluation, Indian Society  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/fairi_tales_evaluation_of_fairness_in_indian_contexts_with_a_focus_on_bias_and_s/](https://en.papernotes.org/ACL2025/llm_safety/fairi_tales_evaluation_of_fairness_in_indian_contexts_with_a_focus_on_bias_and_s/)  
 
 ## TL;DR
 This paper propose Indic-Bias, the first large-scale LLM fairness benchmark tailored to the diverse Indian society. Testing 14 LLMs across three evaluation tasks using 20,000 human-verified scenario templates, it reveals that models possess severe negative biases against marginalized groups such as Dalits and reinforce stereotypes in over 70% of the cases.

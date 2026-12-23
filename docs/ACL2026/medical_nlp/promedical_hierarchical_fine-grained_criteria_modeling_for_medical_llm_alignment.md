@@ -10,13 +10,18 @@ tags:
 date: 2026-05-08
 content_hash: 35494a56d2556baf
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/medical_nlp/promedical_hierarchical_fine-grained_criteria_modeling_for_medical_llm_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/medical_nlp/promedical_hierarchical_fine-grained_criteria_modeling_for_medical_llm_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProMedical: Hierarchical Fine-Grained Criteria Modeling for Medical LLM Alignment via Explicit Injection
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.08326](https://arxiv.org/abs/2604.08326)  
 **Code**: The paper claims to release data, reward models, and benchmarks; no specific URL is provided in the cache.  
 **Area**: Medical NLP  
-**Keywords**: Medical LLM Alignment, Fine-Grained Rubrics, Safety Veto, Reward Model, GRPO
+**Keywords**: Medical LLM Alignment, Fine-Grained Rubrics, Safety Veto, Reward Model, GRPO  
+**Web**: [https://en.papernotes.org/ACL2026/medical_nlp/promedical_hierarchical_fine-grained_criteria_modeling_for_medical_llm_alignment/](https://en.papernotes.org/ACL2026/medical_nlp/promedical_hierarchical_fine-grained_criteria_modeling_for_medical_llm_alignment/)  
 
 ## TL;DR
 ProMedical utilizes hierarchical, fine-grained clinical rubrics co-constructed with medical doctors to guide preference datasets, reward modeling, and benchmarks. Through explicit criteria injection, a multi-dimensional reward model is trained, achieving an improvement of 22.3% in overall accuracy and 21.7% in safety compliance for Qwen3-8B in medical alignment.

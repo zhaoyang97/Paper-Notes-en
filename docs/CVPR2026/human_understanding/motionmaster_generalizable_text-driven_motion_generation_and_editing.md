@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: c265eb24c9e1c5ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/motionmaster_generalizable_text-driven_motion_generation_and_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/motionmaster_generalizable_text-driven_motion_generation_and_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # MotionMaster: Generalizable Text-Driven Motion Generation and Editing
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_MotionMaster_Generalizable_Text-Driven_Motion_Generation_and_Editing_CVPR_2026_paper.html)  
 **Area**: Human Understanding / Text-driven human motion generation and editing  
-**Keywords**: Human motion generation, motion editing, MLLM fine-tuning, FSQ discretization, multi-motion composition
+**Keywords**: Human motion generation, motion editing, MLLM fine-tuning, FSQ discretization, multi-motion composition  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/motionmaster_generalizable_text-driven_motion_generation_and_editing/](https://en.papernotes.org/CVPR2026/human_understanding/motionmaster_generalizable_text-driven_motion_generation_and_editing/)  
 
 ## TL;DR
 MotionMaster treats human motion as a new modality integrated into the shared vocabulary of a pre-trained multimodal large language model (Qwen2.5-VL). It utilizes a 10,000-hour annotated motion dataset (MotionGB) and an FSQ discretizer that balances local joint precision with global trajectory consistency. By employing an end-to-end autoregressive model to perform both text-driven motion generation and editing simultaneously, it achieves 41.6% higher semantic consistency for multi-motion sequences and 20.8% higher body part composition compared to prior methods.

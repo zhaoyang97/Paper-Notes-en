@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 754a854e0c789f27
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/steereval_inference-time_interventions_strengthen_multilingual_generalization_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/steereval_inference-time_interventions_strengthen_multilingual_generalization_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # SteerEval: Inference-time Interventions Strengthen Multilingual Generalization in Neural Summarization Metrics
 
 **Conference**: ACL2026  
 **arXiv**: [2601.15809](https://arxiv.org/abs/2601.15809)  
 **Code**: The paper does not provide a public repository link  
 **Area**: Multilingual Evaluation / Machine Translation and Summarization Evaluation  
-**Keywords**: activation steering, multilingual summarization evaluation, LLM-as-a-judge, COMET, English pivot language
+**Keywords**: activation steering, multilingual summarization evaluation, LLM-as-a-judge, COMET, English pivot language  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/steereval_inference-time_interventions_strengthen_multilingual_generalization_in/](https://en.papernotes.org/ACL2026/multilingual_mt/steereval_inference-time_interventions_strengthen_multilingual_generalization_in/)  
 
 ## TL;DR
 SteerEval investigates aligning the hidden representations of multilingual evaluation models toward high-resource pivot languages during inference. It finds that steering toward English or French generally improves the correlation between automated multilingual summarization metrics and human scores, particularly benefiting low-baseline languages and encoder-based COMET metrics.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0f8b53c9bbb5ebe6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/ofer_occluded_face_expression_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/ofer_occluded_face_expression_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # OFER: Occluded Face Expression Reconstruction
 
 **Conference**: CVPR 2025  
 **arXiv**: [2410.21629](https://arxiv.org/abs/2410.21629)  
 **Code**: [https://ofer.is.tue.mpg.de/](https://ofer.is.tue.mpg.de/)  
 **Area**: Image Generation  
-**Keywords**: Occluded face reconstruction, diffusion models, multi-hypothesis reconstruction, ranking mechanism, FLAME parametric model
+**Keywords**: Occluded face reconstruction, diffusion models, multi-hypothesis reconstruction, ranking mechanism, FLAME parametric model  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/ofer_occluded_face_expression_reconstruction/](https://en.papernotes.org/CVPR2025/image_generation/ofer_occluded_face_expression_reconstruction/)  
 
 ## TL;DR
 

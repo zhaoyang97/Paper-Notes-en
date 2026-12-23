@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b2c7a9b8144f347c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/antigenlm_structure-aware_dna_language_modeling_for_influenza/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/antigenlm_structure-aware_dna_language_modeling_for_influenza/) for clean math rendering, diagrams, and cross-venue search.
+
 # AntigenLM: Structure-Aware DNA Language Modeling for Influenza
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: b2c7a9b8144f347c
 **Code**: [https://github.com/peilab-cnic/AntigenLM](https://github.com/peilab-cnic/AntigenLM)  
 **Area**: Biological Sequence Generation / DNA Language Models  
 **Keywords**: DNA Language Models, Influenza Virus Prediction, Functional Unit Encoding, Whole-Genome Modeling, Vaccine Design  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/antigenlm_structure-aware_dna_language_modeling_for_influenza/](https://en.papernotes.org/ICLR2026/computational_biology/antigenlm_structure-aware_dna_language_modeling_for_influenza/)  
 
 ## TL;DR
 AntigenLM is a GPT-2 style DNA language model that preserves the integrity of genomic functional units. By pre-training and fine-tuning on whole genomes of influenza viruses, it autoregressively predicts antigen sequences of future dominant strains, significantly outperforming the evolutionary model beth-1 and general-purpose genomic models in amino acid mismatch rates.

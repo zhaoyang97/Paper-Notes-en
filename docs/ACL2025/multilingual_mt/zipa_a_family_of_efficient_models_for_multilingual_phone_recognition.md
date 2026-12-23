@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: bfbd50ed0b76ee62
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/zipa_a_family_of_efficient_models_for_multilingual_phone_recognition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/zipa_a_family_of_efficient_models_for_multilingual_phone_recognition/) for clean math rendering, diagrams, and cross-venue search.
+
 # ZIPA: A Family of Efficient Models for Multilingual Phone Recognition
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.23170](https://arxiv.org/abs/2505.23170)  
 **Code**: Yes ([https://github.com/lingjzhu/zipa](https://github.com/lingjzhu/zipa))  
 **Area**: Multilingual Translation  
-**Keywords**: Phone Recognition, IPA, Zipformer, CTC, Multilingual, Sociophonetics
+**Keywords**: Phone Recognition, IPA, Zipformer, CTC, Multilingual, Sociophonetics  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/zipa_a_family_of_efficient_models_for_multilingual_phone_recognition/](https://en.papernotes.org/ACL2025/multilingual_mt/zipa_a_family_of_efficient_models_for_multilingual_phone_recognition/)  
 
 ## TL;DR
 

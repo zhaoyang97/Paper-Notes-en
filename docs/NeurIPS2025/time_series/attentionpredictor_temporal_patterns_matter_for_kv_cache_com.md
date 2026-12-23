@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 44781785fe56db2f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/attentionpredictor_temporal_patterns_matter_for_kv_cache_com/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/attentionpredictor_temporal_patterns_matter_for_kv_cache_com/) for clean math rendering, diagrams, and cross-venue search.
+
 # AttentionPredictor: Temporal Patterns Matter for KV Cache Compression
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.04077](https://arxiv.org/abs/2502.04077)  
 **Code**: [GitHub](https://github.com/MIRALab-USTC/LLM-AttentionPredictor)  
 **Area**: Time Series / Efficient Inference
-**Keywords**: KV cache compression, attention prediction, temporal patterns, LLM inference acceleration, cache prefetching
+**Keywords**: KV cache compression, attention prediction, temporal patterns, LLM inference acceleration, cache prefetching  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/attentionpredictor_temporal_patterns_matter_for_kv_cache_com/](https://en.papernotes.org/NeurIPS2025/time_series/attentionpredictor_temporal_patterns_matter_for_kv_cache_com/)  
 
 ## TL;DR
 AttentionPredictor is the first learning-based method that directly predicts attention patterns for KV cache compression and critical token identification. By leveraging a lightweight CNN to capture spatiotemporal patterns in attention scores, it achieves 13× KV cache compression and 5.6× inference speedup, with a unified prediction model of only 21 KB shared across all Transformer layers.

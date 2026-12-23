@@ -12,6 +12,9 @@ tags:
 content_hash: a7bdef83246e3037
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/reinforcement_learning/grassmannmp_grassmann_manifold_learning_for_multi-follower_stackelberg_games/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/reinforcement_learning/grassmannmp_grassmann_manifold_learning_for_multi-follower_stackelberg_games/) for clean math rendering, diagrams, and cross-venue search.
+
 # GrassmannMP: Grassmann Manifold Learning for Multi-follower Stackelberg Games
 
 **Conference**: AAAI 2027 (author-reported; not independently verified)  
@@ -19,6 +22,7 @@ content_hash: a7bdef83246e3037
 **Code**: [https://github.com/TechCloud-x/GrassmannMP](https://github.com/TechCloud-x/GrassmannMP)  
 **Area**: Reinforcement Learning  
 **Keywords**: Stackelberg games, linear bandits, Grassmann manifolds, best responses, cumulative regret  
+**Web**: [https://en.papernotes.org/AAAI2027/reinforcement_learning/grassmannmp_grassmann_manifold_learning_for_multi-follower_stackelberg_games/](https://en.papernotes.org/AAAI2027/reinforcement_learning/grassmannmp_grassmann_manifold_learning_for_multi-follower_stackelberg_games/)  
 
 ## TL;DR
 

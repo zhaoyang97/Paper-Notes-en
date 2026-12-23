@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c7a49d198ed51c07
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/on_the_fragility_of_benchmark_contamination_detection_in_reasoning_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/on_the_fragility_of_benchmark_contamination_detection_in_reasoning_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # On The Fragility of Benchmark Contamination Detection in Reasoning Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.02386](https://arxiv.org/abs/2510.02386)  
 **Code**: [https://github.com/ASTRAL-Group/LRM_Conta_Detection_Arena.git](https://github.com/ASTRAL-Group/LRM_Conta_Detection_Arena.git)  
 **Area**: LLM Reasoning  
-**Keywords**: Benchmark Contamination, Reasoning Models, GRPO, Detection Fragility, Evaluation Integrity
+**Keywords**: Benchmark Contamination, Reasoning Models, GRPO, Detection Fragility, Evaluation Integrity  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/on_the_fragility_of_benchmark_contamination_detection_in_reasoning_models/](https://en.papernotes.org/ICLR2026/llm_reasoning/on_the_fragility_of_benchmark_contamination_detection_in_reasoning_models/)  
 
 ## TL;DR
 Systematic research reveals that benchmark contamination detection in LRMs is extremely fragile: contamination introduced during the SFT stage nearly disappears after GRPO training (PPO-style importance sampling/clipping is the root cause), while directly applying CoT SFT contamination to advanced LRMs leaves almost no detectable traces. All 10 existing detection methods perform close to random guessing in these scenarios.

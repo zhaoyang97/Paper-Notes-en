@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3a37eddac1c1cbb4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/hallucination/why_lvlms_are_more_prone_to_hallucinations_in_longer_responses_the_role_of_conte/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/hallucination/why_lvlms_are_more_prone_to_hallucinations_in_longer_responses_the_role_of_conte/) for clean math rendering, diagrams, and cross-venue search.
+
 # Why LVLMs Are More Prone to Hallucinations in Longer Responses: The Role of Context
 
 **Conference**: ICCV 2025  
 **arXiv**: [2510.20229](https://arxiv.org/abs/2510.20229)  
 **Code**: [GitHub](https://github.com/SooLab/HalTrapper)  
 **Area**: Hallucination Detection  
-**Keywords**: Hallucination Mitigation, Long-form Generation, Contextural Analysis, Contrastive Decoding, Large Vision-Language Models
+**Keywords**: Hallucination Mitigation, Long-form Generation, Contextural Analysis, Contrastive Decoding, Large Vision-Language Models  
+**Web**: [https://en.papernotes.org/ICCV2025/hallucination/why_lvlms_are_more_prone_to_hallucinations_in_longer_responses_the_role_of_conte/](https://en.papernotes.org/ICCV2025/hallucination/why_lvlms_are_more_prone_to_hallucinations_in_longer_responses_the_role_of_conte/)  
 
 ## TL;DR
 

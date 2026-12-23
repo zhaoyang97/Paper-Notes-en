@@ -14,6 +14,9 @@ date: 2026-12-19
 content_hash: e9e78eb01ddb390d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/3d_reconstruction/vols-gs_relightable_gaussian_splatting_with_volumetric_subsurface_scattering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/3d_reconstruction/vols-gs_relightable_gaussian_splatting_with_volumetric_subsurface_scattering/) for clean math rendering, diagrams, and cross-venue search.
+
 # VolS-GS: Relightable Gaussian Splatting With Volumetric Subsurface Scattering
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ content_hash: e9e78eb01ddb390d
 **OpenReview**: [https://openreview.net/forum?id=RWcRiQ45vV](https://openreview.net/forum?id=RWcRiQ45vV)  
 **Paper**: [Project Page](https://justin4ai.github.io/VolS-GS)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Gaussian Splatting, Relighting, Subsurface Scattering, Finite-Volume Solver, Inverse Rendering
+**Keywords**: Gaussian Splatting, Relighting, Subsurface Scattering, Finite-Volume Solver, Inverse Rendering  
+**Web**: [https://en.papernotes.org/ICLR2027/3d_reconstruction/vols-gs_relightable_gaussian_splatting_with_volumetric_subsurface_scattering/](https://en.papernotes.org/ICLR2027/3d_reconstruction/vols-gs_relightable_gaussian_splatting_with_volumetric_subsurface_scattering/)  
 
 ## TL;DR
 VolS-GS turns the spatial support of a 3D Gaussian cloud into a fractional occupancy domain for a differentiable finite-volume diffusion solver, explicitly routing subsurface light transport through the object interior to achieve state-of-the-art relighting across three OLAT benchmarks at 64.5 FPS.

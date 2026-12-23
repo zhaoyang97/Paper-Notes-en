@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 738698c859ab5c34
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/made_a_living_benchmark_for_multi-label_text_classification_with_uncertainty_qua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/made_a_living_benchmark_for_multi-label_text_classification_with_uncertainty_qua/) for clean math rendering, diagrams, and cross-venue search.
+
 # MADE: A Living Benchmark for Multi-Label Text Classification with Uncertainty Quantification
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.15203](https://arxiv.org/abs/2604.15203)  
 **Code**: [https://hhi.fraunhofer.de/aml-demonstrator/made-benchmark](https://hhi.fraunhofer.de/aml-demonstrator/made-benchmark)  
 **Area**: LLM Evaluation  
-**Keywords**: Multi-label classification, Uncertainty quantification, Medical devices, Living benchmark, Long-tail distribution
+**Keywords**: Multi-label classification, Uncertainty quantification, Medical devices, Living benchmark, Long-tail distribution  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/made_a_living_benchmark_for_multi-label_text_classification_with_uncertainty_qua/](https://en.papernotes.org/ACL2026/llm_evaluation/made_a_living_benchmark_for_multi-label_text_classification_with_uncertainty_qua/)  
 
 ## TL;DR
 

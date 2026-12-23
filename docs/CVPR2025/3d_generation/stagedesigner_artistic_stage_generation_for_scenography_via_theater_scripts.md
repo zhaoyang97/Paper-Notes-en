@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4368fdb1795087b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_generation/stagedesigner_artistic_stage_generation_for_scenography_via_theater_scripts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_generation/stagedesigner_artistic_stage_generation_for_scenography_via_theater_scripts/) for clean math rendering, diagrams, and cross-venue search.
+
 # StageDesigner: Artistic Stage Generation for Scenography via Theater Scripts
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.02595](https://arxiv.org/abs/2503.02595)  
 **Code**: [Project Page](https://deadsmither5.github.io/2025/01/03/StageDesigner/)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Stage design generation, script analysis, 3D scene synthesis, layout control, LLM-driven
+**Keywords**: Stage design generation, script analysis, 3D scene synthesis, layout control, LLM-driven  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_generation/stagedesigner_artistic_stage_generation_for_scenography_via_theater_scripts/](https://en.papernotes.org/CVPR2025/3d_generation/stagedesigner_artistic_stage_generation_for_scenography_via_theater_scripts/)  
 
 ## TL;DR
 

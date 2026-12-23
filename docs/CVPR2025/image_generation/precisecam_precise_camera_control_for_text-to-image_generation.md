@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fc2449340ac9b045
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/precisecam_precise_camera_control_for_text-to-image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/precisecam_precise_camera_control_for_text-to-image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # PreciseCam: Precise Camera Control for Text-to-Image Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.12910](https://arxiv.org/abs/2501.12910)  
 **Code**: [Project Page](https://graphics.unizar.es/projects/PreciseCam2024)  
 **Area**: 3D Vision / Camera Control  
-**Keywords**: Camera Control, Text-to-Image Generation, Perspective Field, ControlNet, Cinematography
+**Keywords**: Camera Control, Text-to-Image Generation, Perspective Field, ControlNet, Cinematography  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/precisecam_precise_camera_control_for_text-to-image_generation/](https://en.papernotes.org/CVPR2025/image_generation/precisecam_precise_camera_control_for_text-to-image_generation/)  
 
 ## TL;DR
 

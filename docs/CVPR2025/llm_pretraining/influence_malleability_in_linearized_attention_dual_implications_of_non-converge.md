@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6a959a259e9f1748
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_pretraining/influence_malleability_in_linearized_attention_dual_implications_of_non-converge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_pretraining/influence_malleability_in_linearized_attention_dual_implications_of_non-converge/) for clean math rendering, diagrams, and cross-venue search.
+
 # Influence Malleability in Linearized Attention: Dual Implications of Non-Convergent NTK Dynamics
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.13085](https://arxiv.org/abs/2603.13085)  
 **Code**: To be confirmed  
 **Area**: Deep Learning Theory  
-**Keywords**: Neural Tangent Kernel, Attention Mechanism, Kernel Methods, Influence Function, Adversarial Robustness
+**Keywords**: Neural Tangent Kernel, Attention Mechanism, Kernel Methods, Influence Function, Adversarial Robustness  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_pretraining/influence_malleability_in_linearized_attention_dual_implications_of_non-converge/](https://en.papernotes.org/CVPR2025/llm_pretraining/influence_malleability_in_linearized_attention_dual_implications_of_non-converge/)  
 
 ## TL;DR
 

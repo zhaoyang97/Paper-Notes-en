@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 13a94dae22dd7a91
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/shopping_companion_a_memory-augmented_llm_agent_for_real-world_e-commerce_tasks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/shopping_companion_a_memory-augmented_llm_agent_for_real-world_e-commerce_tasks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Shopping Companion: A Memory-Augmented LLM Agent for Real-World E-Commerce Tasks
 
 **Conference**: ACL2026  
 **arXiv**: [2603.14864](https://arxiv.org/abs/2603.14864)  
 **Code**: Undisclosed  
 **Area**: LLM Agent / E-commerce Recommendation  
-**Keywords**: Long-term memory, E-commerce Agent, Preference Identification, Tool use, Reinforcement Learning
+**Keywords**: Long-term memory, E-commerce Agent, Preference Identification, Tool use, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/shopping_companion_a_memory-augmented_llm_agent_for_real-world_e-commerce_tasks/](https://en.papernotes.org/ACL2026/llm_agent/shopping_companion_a_memory-augmented_llm_agent_for_real-world_e-commerce_tasks/)  
 
 ## TL;DR
 Shopping Companion constructs an e-commerce task benchmark with long-term user preference memory and a real product library. It employs a two-stage agent with dual rewards and tool-level rewards to jointly optimize preference identification and product recommendation, enabling a 4B model to approach the performance of strong closed-source models.

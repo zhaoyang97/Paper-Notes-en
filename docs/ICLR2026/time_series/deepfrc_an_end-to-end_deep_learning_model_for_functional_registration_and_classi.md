@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 530415dadccbafff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/deepfrc_an_end-to-end_deep_learning_model_for_functional_registration_and_classi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/deepfrc_an_end-to-end_deep_learning_model_for_functional_registration_and_classi/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeepFRC: An End-to-End Deep Learning Model for Functional Registration and Classification
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=5vdw8Qmrre](https://openreview.net/forum?id=5vdw8Qmrre)  
 **Code**: https://github.com/Drivergo-93589/DeepFRC  
 **Area**: Functional Data Analysis / Time Series Classification  
-**Keywords**: Functional data analysis, curve registration, diffeomorphic warping, Fourier spectral representation, contrastive alignment
+**Keywords**: Functional data analysis, curve registration, diffeomorphic warping, Fourier spectral representation, contrastive alignment  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/deepfrc_an_end-to-end_deep_learning_model_for_functional_registration_and_classi/](https://en.papernotes.org/ICLR2026/time_series/deepfrc_an_end-to-end_deep_learning_model_for_functional_registration_and_classi/)  
 
 ## TL;DR
 DeepFRC integrates "curve registration (alignment)" and "curve classification" into a single end-to-end deep network for joint training. This model employs a 1D-CNN to learn diffeomorphic time warping, utilizes Fourier bases for smooth spectral embedding, and applies a class-aware contrastive loss to unify alignment and classification. This work provides the first theoretical registration approximation and generalization bounds for such a joint model, outperforming SOTA in both alignment quality and classification accuracy across five real-world datasets.

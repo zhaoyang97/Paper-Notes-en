@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d82809209f9bca39
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/vignette_socially_grounded_bias_evaluation_for_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/vignette_socially_grounded_bias_evaluation_for_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # VIGNETTE: Socially Grounded Bias Evaluation for Vision-Language Models
 
 **Conference**: ACL2026  
 **arXiv**: [2505.22897](https://arxiv.org/abs/2505.22897)  
 **Code**: https://github.com/chahatraj/Vignette  
 **Area**: Multimodal VLM  
-**Keywords**: VLM Bias Evaluation, Social Stereotypes, VQA Benchmark, Synthetic Images, Multimodal Fairness
+**Keywords**: VLM Bias Evaluation, Social Stereotypes, VQA Benchmark, Synthetic Images, Multimodal Fairness  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/vignette_socially_grounded_bias_evaluation_for_vision-language_models/](https://en.papernotes.org/ACL2026/multimodal_vlm/vignette_socially_grounded_bias_evaluation_for_vision-language_models/)  
 
 ## TL;DR
 VIGNETTE constructs a VQA bias evaluation benchmark with 30M+ synthetic paired images, using four types of questions—factuality, perception, stereotyping, and decision-making—to reveal how VLMs link identity cues, activity contexts, and social hierarchies to produce fine-grained and sometimes contradictory biases.

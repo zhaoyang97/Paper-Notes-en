@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 96ce0af08f27372c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_nlp/a_content-preserving_secure_linguistic_steganography/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_nlp/a_content-preserving_secure_linguistic_steganography/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Content-Preserving Secure Linguistic Steganography
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.12565](https://arxiv.org/abs/2511.12565)  
 **Code**: None  
 **Area**: LLM/NLP
-**Keywords**: linguistic steganography, content preservation, masked language model, distribution transformation, secure communication
+**Keywords**: linguistic steganography, content preservation, masked language model, distribution transformation, secure communication  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_nlp/a_content-preserving_secure_linguistic_steganography/](https://en.papernotes.org/AAAI2026/llm_nlp/a_content-preserving_secure_linguistic_steganography/)  
 
 ## TL;DR
 This paper proposes CLstega, the first content-preserving linguistic steganography paradigm, which embeds secret information into an unmodified cover text by fine-tuning a masked language model (MLM) to controllably transform its prediction distribution. The approach achieves a 100% extraction success rate and near-perfect security, with steganalysis detection accuracy approaching the random-guess baseline of 0.5.

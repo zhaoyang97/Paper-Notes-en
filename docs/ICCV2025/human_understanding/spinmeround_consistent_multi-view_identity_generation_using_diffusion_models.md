@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: b960c8479ca66f61
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/spinmeround_consistent_multi-view_identity_generation_using_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/spinmeround_consistent_multi-view_identity_generation_using_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpinMeRound: Consistent Multi-View Identity Generation Using Diffusion Models
 
 **Conference**: ICCV2025  
 **arXiv**: [2504.10716](https://arxiv.org/abs/2504.10716)  
 **Code**: Not yet released  
 **Area**: Human Understanding  
-**Keywords**: multi-view generation, diffusion models, face novel view synthesis, identity preservation, normal estimation, 3D Gaussian Splatting
+**Keywords**: multi-view generation, diffusion models, face novel view synthesis, identity preservation, normal estimation, 3D Gaussian Splatting  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/spinmeround_consistent_multi-view_identity_generation_using_diffusion_models/](https://en.papernotes.org/ICCV2025/human_understanding/spinmeround_consistent_multi-view_identity_generation_using_diffusion_models/)  
 
 ## TL;DR
 

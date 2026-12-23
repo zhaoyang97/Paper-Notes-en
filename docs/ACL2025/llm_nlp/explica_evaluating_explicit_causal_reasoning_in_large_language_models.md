@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c230e7ac0329cb25
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/explica_evaluating_explicit_causal_reasoning_in_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/explica_evaluating_explicit_causal_reasoning_in_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # ExpliCa: Evaluating Explicit Causal Reasoning in Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.15487](https://arxiv.org/abs/2502.15487)  
 **Code**: [https://anonymous.4open.science/r/ExpliCa-6473/](https://anonymous.4open.science/r/ExpliCa-6473/)  
 **Area**: LLM/NLP  
-**Keywords**: causal reasoning, temporal reasoning, connectives, pairwise causal discovery, benchmark
+**Keywords**: causal reasoning, temporal reasoning, connectives, pairwise causal discovery, benchmark  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/explica_evaluating_explicit_causal_reasoning_in_large_language_models/](https://en.papernotes.org/ACL2025/llm_nlp/explica_evaluating_explicit_causal_reasoning_in_large_language_models/)  
 
 ## TL;DR
 This paper proposes the ExpliCa dataset (4,800 questions containing causal and temporal connectives), which integrates causal and temporal relation evaluation for the first time along with crowdsourced human ratings. The study finds that even top-tier models struggle to exceed 0.80 accuracy, and models systematically misclassify temporal relations as causal relations.

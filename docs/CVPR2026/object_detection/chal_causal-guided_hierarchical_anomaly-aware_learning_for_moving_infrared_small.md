@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 037c654d6fab6425
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/chal_causal-guided_hierarchical_anomaly-aware_learning_for_moving_infrared_small/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/chal_causal-guided_hierarchical_anomaly-aware_learning_for_moving_infrared_small/) for clean math rendering, diagrams, and cross-venue search.
+
 # CHAL: Causal-guided Hierarchical Anomaly-aware Learning for Moving Infrared Small Target Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Duan_CHAL_Causal-guided_Hierarchical_Anomaly-aware_Learning_for_Moving_Infrared_Small_Target_CVPR_2026_paper.html)  
 **Code**: https://github.com/UESTC-nnLab/CHAL  
 **Area**: Infrared Small Target Detection / Video Object Detection  
-**Keywords**: Infrared small targets, anomaly detection, causal learning, background modeling, spatio-temporal neural fields
+**Keywords**: Infrared small targets, anomaly detection, causal learning, background modeling, spatio-temporal neural fields  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/chal_causal-guided_hierarchical_anomaly-aware_learning_for_moving_infrared_small/](https://en.papernotes.org/CVPR2026/object_detection/chal_causal-guided_hierarchical_anomaly-aware_learning_for_moving_infrared_small/)  
 
 ## TL;DR
 This work inverts "moving infrared small target detection" from "direct learning of weak target features" to "learning normal background patterns and treating targets as anomalies within the background." By utilizing spatio-temporal neural fields for background evolution modeling, hierarchical anomaly awareness (appearance anomaly → motion consistency verification), and causal backdoor adjustment to sever background confusion paths, the method achieves new SOTA performance on three infrared datasets.

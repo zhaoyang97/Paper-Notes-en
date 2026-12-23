@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 1df9b34bbfbd5ffe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/metaembed_scaling_multimodal_retrieval_at_test-time_with_flexible_late_interacti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/metaembed_scaling_multimodal_retrieval_at_test-time_with_flexible_late_interacti/) for clean math rendering, diagrams, and cross-venue search.
+
 # MetaEmbed: Scaling Multimodal Retrieval at Test-Time with Flexible Late Interaction
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 1df9b34bbfbd5ffe
 **Code**: [https://github.com/facebookresearch/MetaEmbed](https://github.com/facebookresearch/MetaEmbed)  
 **Area**: Multimodal Retrieval / Multi-Vector Late Interaction / Representation Learning  
 **Keywords**: Multimodal Retrieval, Late Interaction, Multi-Vector, Matryoshka Representation, Test-Time Scaling, VLM Embedding  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/metaembed_scaling_multimodal_retrieval_at_test-time_with_flexible_late_interacti/](https://en.papernotes.org/ICLR2026/information_retrieval/metaembed_scaling_multimodal_retrieval_at_test-time_with_flexible_late_interacti/)  
 
 ## TL;DR
 By appending a small set of learnable Meta Tokens to VLM input sequences and organizing information by granularity into these tokens using Matryoshka-nested multi-vector contrastive training, MetaEmbed allows users to freely choose between 1 to 64 vectors at test-time to trade off retrieval accuracy against indexing and latency overhead. This achieves SOTA performance on MMEB and ViDoRe with compact multi-vector representations and scales stably to 32B parameters.

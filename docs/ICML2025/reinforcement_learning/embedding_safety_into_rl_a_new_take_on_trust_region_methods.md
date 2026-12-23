@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6a62fbcf43aa7193
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/embedding_safety_into_rl_a_new_take_on_trust_region_methods/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/embedding_safety_into_rl_a_new_take_on_trust_region_methods/) for clean math rendering, diagrams, and cross-venue search.
+
 # Embedding Safety into RL: A New Take on Trust Region Methods
 
 **Conference**: ICML 2025  
 **arXiv**: [2411.02957](https://arxiv.org/abs/2411.02957)  
 **Code**: [github.com/milosen/ctrpo](https://github.com/milosen/ctrpo)  
 **Area**: Reinforcement Learning  
-**Keywords**: Safe Reinforcement Learning, Trust Region Methods, Constrained MDP, Natural Policy Gradient, Barrier Functions
+**Keywords**: Safe Reinforcement Learning, Trust Region Methods, Constrained MDP, Natural Policy Gradient, Barrier Functions  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/embedding_safety_into_rl_a_new_take_on_trust_region_methods/](https://en.papernotes.org/ICML2025/reinforcement_learning/embedding_safety_into_rl_a_new_take_on_trust_region_methods/)  
 
 ## TL;DR
 

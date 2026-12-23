@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c6b183d20fb1d18a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/recommender/balancing_performance_and_costs_in_best_arm_identification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/recommender/balancing_performance_and_costs_in_best_arm_identification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Balancing Performance and Costs in Best Arm Identification
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.20583](https://arxiv.org/abs/2505.20583)  
 **Code**: To be confirmed  
 **Area**: Multi-Armed Bandits / Best Arm Identification
-**Keywords**: Best Arm Identification, Cost-Performance Tradeoff, Phase Transition, Dynamic Budget, Risk Functional
+**Keywords**: Best Arm Identification, Cost-Performance Tradeoff, Phase Transition, Dynamic Budget, Risk Functional  
+**Web**: [https://en.papernotes.org/NeurIPS2025/recommender/balancing_performance_and_costs_in_best_arm_identification/](https://en.papernotes.org/NeurIPS2025/recommender/balancing_performance_and_costs_in_best_arm_identification/)  
 
 ## TL;DR
 This paper proposes to reformulate Best Arm Identification (BAI) from the fixed-budget/fixed-confidence paradigm into a risk functional minimization problem over misidentification probability (or simple regret) plus sampling cost. It derives lower bounds exhibiting a phase transition phenomenon (when the gap is too small, the optimal strategy is to guess directly), and designs the DBCARE algorithm that achieves optimality within logarithmic factors under a dynamic budget.

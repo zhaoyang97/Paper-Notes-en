@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0fb91656f3a38a80
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/coido_efficient_data_selection_for_visual_instruction_tuning_via_coupled_importa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/coido_efficient_data_selection_for_visual_instruction_tuning_via_coupled_importa/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoIDO: Efficient Data Selection for Visual Instruction Tuning via Coupled Importance-Diversity Optimization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.17847](https://arxiv.org/abs/2510.17847)  
 **Code**: [GitHub](https://github.com/SuDIS-ZJU/CoIDO)  
 **Area**: Multimodal VLM
-**Keywords**: Data Selection, Instruction Tuning, Importance-Diversity Optimization, Lightweight Scorer, MLLM
+**Keywords**: Data Selection, Instruction Tuning, Importance-Diversity Optimization, Lightweight Scorer, MLLM  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/coido_efficient_data_selection_for_visual_instruction_tuning_via_coupled_importa/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/coido_efficient_data_selection_for_visual_instruction_tuning_via_coupled_importa/)  
 
 ## TL;DR
 

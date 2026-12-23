@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 109bd37d5437a10b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/bipartite_ranking_from_multiple_labels_on_loss_versus_label_aggregation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/bipartite_ranking_from_multiple_labels_on_loss_versus_label_aggregation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bipartite Ranking From Multiple Labels: On Loss Versus Label Aggregation
 
 **Conference**: ICML2025  
 **arXiv**: [2504.11284](https://arxiv.org/abs/2504.11284)  
 **Code**: None  
 **Area**: Others/Learning Theory  
-**Keywords**: bipartite ranking, AUC, multi-label ranking, loss aggregation, label aggregation, Pareto optimality, label dictatorship
+**Keywords**: bipartite ranking, AUC, multi-label ranking, loss aggregation, label aggregation, Pareto optimality, label dictatorship  
+**Web**: [https://en.papernotes.org/ICML2025/others/bipartite_ranking_from_multiple_labels_on_loss_versus_label_aggregation/](https://en.papernotes.org/ICML2025/others/bipartite_ranking_from_multiple_labels_on_loss_versus_label_aggregation/)  
 
 ## TL;DR
 

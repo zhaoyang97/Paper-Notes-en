@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 0473aacd4041f4b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/sgd-based_knowledge_distillation_with_bayesian_teachers_theory_and_guidelines/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/sgd-based_knowledge_distillation_with_bayesian_teachers_theory_and_guidelines/) for clean math rendering, diagrams, and cross-venue search.
+
 # SGD-Based Knowledge Distillation with Bayesian Teachers: Theory and Guidelines
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=YZGBnZbMYN](https://openreview.net/forum?id=YZGBnZbMYN)  
 **Area**: Model Compression / Knowledge Distillation Theory  
-**Keywords**: Knowledge Distillation, SGD Convergence Analysis, Bayes-class Posteriors, Teacher Calibration, Bayesian Deep Learning
+**Keywords**: Knowledge Distillation, SGD Convergence Analysis, Bayes-class Posteriors, Teacher Calibration, Bayesian Deep Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/sgd-based_knowledge_distillation_with_bayesian_teachers_theory_and_guidelines/](https://en.papernotes.org/ICLR2026/model_compression/sgd-based_knowledge_distillation_with_bayesian_teachers_theory_and_guidelines/)  
 
 ## TL;DR
 This paper views Knowledge Distillation (KD) from a Bayesian perspective as "supervision using Bayes Class Probabilities (BCP) instead of one-hot labels." It rigorously analyzes the convergence behavior of students trained with SGD, proving that learning from precise BCP eliminates the "neighborhood term" in the convergence bound (zeroing variance and allowing larger learning rates). Based on this, it provides a practical guideline: use better-calibrated Bayesian teachers for distillation. Experiments show student accuracy improvements of up to +4.27% and convergence noise reduction of up to 30%.

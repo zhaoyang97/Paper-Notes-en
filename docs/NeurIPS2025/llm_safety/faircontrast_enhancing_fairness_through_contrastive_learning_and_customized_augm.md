@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3c4da3c49cb2129c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/faircontrast_enhancing_fairness_through_contrastive_learning_and_customized_augm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/faircontrast_enhancing_fairness_through_contrastive_learning_and_customized_augm/) for clean math rendering, diagrams, and cross-venue search.
+
 # FairContrast: Enhancing Fairness through Contrastive Learning and Customized Augmentation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.02017](https://arxiv.org/abs/2510.02017)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Fairness, Contrastive Learning, Tabular Data, Representation Learning, Demographic Parity
+**Keywords**: Fairness, Contrastive Learning, Tabular Data, Representation Learning, Demographic Parity  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/faircontrast_enhancing_fairness_through_contrastive_learning_and_customized_augm/](https://en.papernotes.org/NeurIPS2025/llm_safety/faircontrast_enhancing_fairness_through_contrastive_learning_and_customized_augm/)  
 
 ## TL;DR
 

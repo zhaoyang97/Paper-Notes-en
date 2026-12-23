@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 296443834fef6eb0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/structure-aware_representation_distillation_for_tiny-dense_object_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/structure-aware_representation_distillation_for_tiny-dense_object_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Structure-Aware Representation Distillation for Tiny-Dense Object Segmentation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Structure-Aware_Representation_Distillation_for_Tiny-Dense_Object_Segmentation_CVPR_2026_paper.html)  
 **Code**: https://github.com/liuuuuuuxuesong/SARD  
 **Area**: Semantic Segmentation / Knowledge Distillation  
-**Keywords**: Tiny-dense objects, representation distillation, structure tensor, boundary IoU, feature space alignment
+**Keywords**: Tiny-dense objects, representation distillation, structure tensor, boundary IoU, feature space alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/structure-aware_representation_distillation_for_tiny-dense_object_segmentation/](https://en.papernotes.org/CVPR2026/segmentation/structure-aware_representation_distillation_for_tiny-dense_object_segmentation/)  
 
 ## TL;DR
 SARD shifts segmentation knowledge distillation from "mask imitation" to "aligning feature space geometry." It utilizes a "structure importance map" $W(i)$, synthesized from boundaries, curvature, and spatial crowding, to weight the feature distillation loss. This directs the lightweight student model to concentrate its capacity on boundaries and dense contact zones, consistently improving mIoU and boundary IoU (bIoU) across Cityscapes, ADE20K, and the industrial rock fragmentation dataset RockFrag (specifically +4.3 mIoU / +6.7 bIoU on RockFrag over CWD), with zero additional inference overhead.

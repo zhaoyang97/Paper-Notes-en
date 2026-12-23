@@ -12,6 +12,9 @@ tags:
   - "Next-Step Prediction"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/automata_from_agent_traces_failure_and_next_step_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/automata_from_agent_traces_failure_and_next_step_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Automata from Agent Traces: Failure and Next-Step Prediction
 
 **Conference**: NeurIPS 2026  
@@ -19,7 +22,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=taEDHOLbwW](https://openreview.net/forum?id=taEDHOLbwW)  
 **Paper**: [https://arxiv.org/abs/2608.23670](https://arxiv.org/abs/2608.23670)  
 **Area**: LLM Agent  
-**Keywords**: LLM Agent, Finite-State Machine, Runtime Monitoring, Failure Prediction, Next-Step Prediction
+**Keywords**: LLM Agent, Finite-State Machine, Runtime Monitoring, Failure Prediction, Next-Step Prediction  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/automata_from_agent_traces_failure_and_next_step_prediction/](https://en.papernotes.org/NeurIPS2026/llm_agent/automata_from_agent_traces_failure_and_next_step_prediction/)  
 
 ## TL;DR
 This paper demonstrates that collapsing unstructured LLM-agent execution traces into a compact finite-state machine (7–43 states) in milliseconds provides a hyperparameter-free structural substrate that unifies workflow memory, next-step prediction, and early failure monitoring.

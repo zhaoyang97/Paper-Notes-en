@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ce732ece2dc456b3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/interpretability/validating_mechanistic_interpretations_an_axiomatic_approach/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/interpretability/validating_mechanistic_interpretations_an_axiomatic_approach/) for clean math rendering, diagrams, and cross-venue search.
+
 # Validating Mechanistic Interpretations: An Axiomatic Approach
 
 **Conference**: ICML2025  
 **arXiv**: [2407.13594](https://arxiv.org/abs/2407.13594)  
 **Code**: [GitHub](https://github.com/nilspalumbo/axiomatic-validation)  
 **Area**: Interpretability / Mechanistic Interpretability  
-**Keywords**: mechanistic interpretability, axiomatic validation, abstract interpretation, 2-SAT, compositional analysis
+**Keywords**: mechanistic interpretability, axiomatic validation, abstract interpretation, 2-SAT, compositional analysis  
+**Web**: [https://en.papernotes.org/ICML2025/interpretability/validating_mechanistic_interpretations_an_axiomatic_approach/](https://en.papernotes.org/ICML2025/interpretability/validating_mechanistic_interpretations_an_axiomatic_approach/)  
 
 ## TL;DR
 

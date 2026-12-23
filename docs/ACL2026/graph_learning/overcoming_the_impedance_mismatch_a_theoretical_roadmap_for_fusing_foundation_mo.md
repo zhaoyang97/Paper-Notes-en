@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b378f495f517e637
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/graph_learning/overcoming_the_impedance_mismatch_a_theoretical_roadmap_for_fusing_foundation_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/graph_learning/overcoming_the_impedance_mismatch_a_theoretical_roadmap_for_fusing_foundation_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Overcoming the Impedance Mismatch: A Theoretical Roadmap for Fusing Foundation Models and Knowledge Graphs
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: b378f495f517e637
 **Code**: None (Pure theoretical paper)  
 **Area**: Graph Learning / Neuro-symbolic / Knowledge Graphs  
 **Keywords**: Impedance Mismatch, Neuro-symbolic fusion, Knowledge Graphs, Multi-hop reasoning, Vector Symbolic Architecture  
+**Web**: [https://en.papernotes.org/ACL2026/graph_learning/overcoming_the_impedance_mismatch_a_theoretical_roadmap_for_fusing_foundation_mo/](https://en.papernotes.org/ACL2026/graph_learning/overcoming_the_impedance_mismatch_a_theoretical_roadmap_for_fusing_foundation_mo/)  
 
 ## TL;DR
 This is a purely theoretical position paper: the authors formalize the phenomenon where foundation models (continuous probability spaces) and knowledge graphs (discrete deterministic structures) are difficult to truly integrate as **Impedance Mismatch**. Using metric embedding theory, they prove mathematical failure upper bounds for three mainstream categories of solutions—ranging from lexical injection to attention-level integration—and propose a theoretical roadmap for the full knowledge lifecycle: "Emergence—Injection—Editing."

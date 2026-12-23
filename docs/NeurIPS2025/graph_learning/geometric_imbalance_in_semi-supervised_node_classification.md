@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 25affcf6d31c79e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/graph_learning/geometric_imbalance_in_semi-supervised_node_classification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/graph_learning/geometric_imbalance_in_semi-supervised_node_classification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Geometric Imbalance in Semi-Supervised Node Classification
 
 **Conference**: NeurIPS 2025
@@ -23,7 +26,8 @@ content_hash: 25affcf6d31c79e4
 **Authors**: Liang Yan, Shengzhong Zhang, Bisheng Li, Menglin Yang, Chen Yang, Min Zhou, Weiyang Ding, Yutong Xie, Zengfeng Huang (Fudan University, HKUST(GZ), MBZUAI, Logs AI)
 **Code**: [yanliang3612/UNREAL](https://github.com/yanliang3612/UNREAL)  
 **Area**: Graph Learning
-**Keywords**: geometric imbalance, semi-supervised node classification, self-training, pseudo-label, GNN, Riemannian manifold
+**Keywords**: geometric imbalance, semi-supervised node classification, self-training, pseudo-label, GNN, Riemannian manifold  
+**Web**: [https://en.papernotes.org/NeurIPS2025/graph_learning/geometric_imbalance_in_semi-supervised_node_classification/](https://en.papernotes.org/NeurIPS2025/graph_learning/geometric_imbalance_in_semi-supervised_node_classification/)  
 
 ## TL;DR
 

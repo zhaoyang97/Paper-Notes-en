@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 8f9d4bb17b51a280
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/time_series/mask_the_redundancy_evolving_masking_representation_learning_for_multivariate_ti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/time_series/mask_the_redundancy_evolving_masking_representation_learning_for_multivariate_ti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mask the Redundancy: Evolving Masking Representation Learning for Multivariate Time-Series Clustering
 
 **Conference**: AAAI2026
 **arXiv**: [2511.17008](https://arxiv.org/abs/2511.17008)  
 **Code**: [yueliangy/EMTC](https://github.com/yueliangy/EMTC)  
 **Area**: Time Series
-**Keywords**: multivariate time-series clustering, masking, representation learning, contrastive learning
+**Keywords**: multivariate time-series clustering, masking, representation learning, contrastive learning  
+**Web**: [https://en.papernotes.org/AAAI2026/time_series/mask_the_redundancy_evolving_masking_representation_learning_for_multivariate_ti/](https://en.papernotes.org/AAAI2026/time_series/mask_the_redundancy_evolving_masking_representation_learning_for_multivariate_ti/)  
 
 ## TL;DR
 This paper proposes EMTC, a framework that dynamically masks redundant timestamps via Importance-aware Variate-wise Masking (IVM), combined with Multi-Endogenous Views (MEV) generation and cluster-guided contrastive learning, achieving an average F1 improvement of 4.85% across 15 MTS clustering benchmarks.

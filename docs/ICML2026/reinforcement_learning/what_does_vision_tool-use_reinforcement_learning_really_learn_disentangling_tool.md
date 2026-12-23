@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: d9c4e36970380d38
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/what_does_vision_tool-use_reinforcement_learning_really_learn_disentangling_tool/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/what_does_vision_tool-use_reinforcement_learning_really_learn_disentangling_tool/) for clean math rendering, diagrams, and cross-venue search.
+
 # What Does Reinforcement Learning for Visual Tool Use Really Learn?
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.01334](https://arxiv.org/abs/2602.01334)  
 **Code**: https://github.com/GAIR-NLP/Med  
 **Area**: Multimodal VLM / Reinforcement Learning / Agent Tool Use  
-**Keywords**: Visual Tool Use, RL Interpretation, Crop-and-Zoom Tool, Multimodal Reasoning
+**Keywords**: Visual Tool Use, RL Interpretation, Crop-and-Zoom Tool, Multimodal Reasoning  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/what_does_vision_tool-use_reinforcement_learning_really_learn_disentangling_tool/](https://en.papernotes.org/ICML2026/reinforcement_learning/what_does_vision_tool-use_reinforcement_learning_really_learn_disentangling_tool/)  
 
 ## TL;DR
 This paper proposes the MED framework to systematically analyze the actual learning effects of visual tool-use RL in crop-and-zoom scenarios—finding that the performance gains brought by RL training primarily stem from **intrinsic capability improvement** rather than enhanced tool mastery; the model mainly learns how to safely coexist with tools rather than truly mastering them.

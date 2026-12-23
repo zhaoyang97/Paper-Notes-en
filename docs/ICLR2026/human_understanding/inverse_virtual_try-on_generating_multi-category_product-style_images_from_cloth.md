@@ -15,10 +15,14 @@ date: 2026-05-08
 content_hash: fa96f94972c17898
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/inverse_virtual_try-on_generating_multi-category_product-style_images_from_cloth/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/inverse_virtual_try-on_generating_multi-category_product-style_images_from_cloth/) for clean math rendering, diagrams, and cross-venue search.
+
 # Inverse Virtual Try-On: Generating Multi-Category Product-Style Images from Clothed Individuals
 
 **Conference**: ICLR 2026  
-**arXiv**: [2505.21062](https://arxiv.org/abs/2505.21062)
+**arXiv**: [2505.21062](https://arxiv.org/abs/2505.21062)  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/inverse_virtual_try-on_generating_multi-category_product-style_images_from_cloth/](https://en.papernotes.org/ICLR2026/human_understanding/inverse_virtual_try-on_generating_multi-category_product-style_images_from_cloth/)  
 
 **Code**: [Project Page](https://temu-vtoff-page.github.io/)
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b70cb3abd69e5ecd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/textual_equilibrium_propagation_for_deep_compound_ai_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/textual_equilibrium_propagation_for_deep_compound_ai_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Textual Equilibrium Propagation for Deep Compound AI Systems
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.21064](https://arxiv.org/abs/2601.21064)  
 **Code**: Not disclosed  
 **Area**: Model Compression / Compound AI System Optimization  
-**Keywords**: Compound AI Systems, Textual Gradients, Equilibrium Propagation, Prompt Optimization, Multi-agent Workflows
+**Keywords**: Compound AI Systems, Textual Gradients, Equilibrium Propagation, Prompt Optimization, Multi-agent Workflows  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/textual_equilibrium_propagation_for_deep_compound_ai_systems/](https://en.papernotes.org/ICLR2026/model_compression/textual_equilibrium_propagation_for_deep_compound_ai_systems/)  
 
 ## TL;DR
 

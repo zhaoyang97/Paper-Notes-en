@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d8241b61ebb15089
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/interpretability/crosscheck-bench_diagnosing_compositional_failures_in_multim/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/interpretability/crosscheck-bench_diagnosing_compositional_failures_in_multim/) for clean math rendering, diagrams, and cross-venue search.
+
 # CrossCheck-Bench: Diagnosing Compositional Failures in Multimodal Conflict Resolution
 
 **Conference**: AAAI2026
 **arXiv**: [2511.21717](https://arxiv.org/abs/2511.21717)  
 **Code**: [https://github.com/bytedance/CrossCheck-Bench](https://github.com/bytedance/CrossCheck-Bench)  
 **Area**: Interpretability
-**Keywords**: [multimodal conflict detection, compositional reasoning, diagnostic evaluation, vision-language models, hierarchical benchmark]
+**Keywords**: [multimodal conflict detection, compositional reasoning, diagnostic evaluation, vision-language models, hierarchical benchmark]  
+**Web**: [https://en.papernotes.org/AAAI2026/interpretability/crosscheck-bench_diagnosing_compositional_failures_in_multim/](https://en.papernotes.org/AAAI2026/interpretability/crosscheck-bench_diagnosing_compositional_failures_in_multim/)  
 
 ## TL;DR
 

@@ -13,12 +13,16 @@ date: 2026-10-30
 content_hash: 2607015200000000
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/model_compression/the_risk_of_kv_cache_compression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/model_compression/the_risk_of_kv_cache_compression/) for clean math rendering, diagrams, and cross-venue search.
+
 # The risk of KV cache compression
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2607.01520](https://arxiv.org/abs/2607.01520)  
 **Area**: Model Compression  
-**Keywords**: KV cache compression, minimax risk, sparse measure approximation, causal prefix compression, theoretical lower bounds
+**Keywords**: KV cache compression, minimax risk, sparse measure approximation, causal prefix compression, theoretical lower bounds  
+**Web**: [https://en.papernotes.org/NeurIPS2026/model_compression/the_risk_of_kv_cache_compression/](https://en.papernotes.org/NeurIPS2026/model_compression/the_risk_of_kv_cache_compression/)  
 
 ## TL;DR
 This paper formalizes KV cache compression as sparse balancing of a probability measure in Hilbert space, proves tight minimax risk bounds governed by the response covariance spectrum, establishes a fundamental separation between query-aware and query-agnostic compression, and develops an efficient causal prefix compression scheme for prefill and autoregressive decoding.

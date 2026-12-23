@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ea1475e0b39f74d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/video_generation/mask2iv_interaction-centric_video_generation_via_mask_trajectories/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/video_generation/mask2iv_interaction-centric_video_generation_via_mask_trajectories/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mask2IV: Interaction-Centric Video Generation via Mask Trajectories
 
 **Conference**: AAAI 2026
 **arXiv**: [2510.03135](https://arxiv.org/abs/2510.03135)  
 **Code**: [Project Page](https://reagan1311.github.io/mask2iv)  
 **Area**: Video Understanding / Video Generation
-**Keywords**: Interaction video generation, mask trajectories, human-object interaction, robot manipulation, two-stage diffusion
+**Keywords**: Interaction video generation, mask trajectories, human-object interaction, robot manipulation, two-stage diffusion  
+**Web**: [https://en.papernotes.org/AAAI2026/video_generation/mask2iv_interaction-centric_video_generation_via_mask_trajectories/](https://en.papernotes.org/AAAI2026/video_generation/mask2iv_interaction-centric_video_generation_via_mask_trajectories/)  
 
 ## TL;DR
 

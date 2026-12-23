@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 27c2c1fd9f74a309
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/learn_to_reason_efficiently_with_adaptive_length-based_reward_shaping/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/learn_to_reason_efficiently_with_adaptive_length-based_reward_shaping/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learn to Reason Efficiently with Adaptive Length-based Reward Shaping
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 27c2c1fd9f74a309
 **Code**: [hkust-nlp/Laser](https://github.com/hkust-nlp/Laser)  
 **Area**: Reinforcement Learning / Efficient Reasoning / Large Reasoning Models  
 **Keywords**: Length Reward Shaping, Over-thinking, RL, CoT Compression, Difficulty-aware, Dynamic Target Length  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/learn_to_reason_efficiently_with_adaptive_length-based_reward_shaping/](https://en.papernotes.org/ICLR2026/reinforcement_learning/learn_to_reason_efficiently_with_adaptive_length-based_reward_shaping/)  
 
 ## TL;DR
 Ours unify various RL methods for "compressing long reasoning chains" into a "Length-based Reward Shaping" framework. From this perspective, a step-wise reward LASER and its dynamic, difficulty-aware version LASER-D are proposed. Across five reasoning models (1.5B–32B), these methods simultaneously improve accuracy and token efficiency (e.g., +5.3 accuracy and -64% tokens on AIME24).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 518bcc12ea7b376b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/leveraging_in-context_learning_for_political_bias_testing_of_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/leveraging_in-context_learning_for_political_bias_testing_of_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Leveraging In-Context Learning for Political Bias Testing of LLMs
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.22232](https://arxiv.org/abs/2506.22232)  
 **Code**: Yes (noted as publicly available in the paper)  
 **Area**: LLM/NLP  
-**Keywords**: Political bias detection, Large Language Models, In-context learning, Questionnaire modeling, Instruction tuning
+**Keywords**: Political bias detection, Large Language Models, In-context learning, Questionnaire modeling, Instruction tuning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/leveraging_in-context_learning_for_political_bias_testing_of_llms/](https://en.papernotes.org/ACL2025/llm_nlp/leveraging_in-context_learning_for_political_bias_testing_of_llms/)  
 
 ## TL;DR
 

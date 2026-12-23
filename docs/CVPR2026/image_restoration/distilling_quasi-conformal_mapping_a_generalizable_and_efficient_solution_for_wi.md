@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 22ac887593ee948b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/distilling_quasi-conformal_mapping_a_generalizable_and_efficient_solution_for_wi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/distilling_quasi-conformal_mapping_a_generalizable_and_efficient_solution_for_wi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distilling Quasi-Conformal Mapping: A Generalizable and Efficient Solution for Wide-Angle Correction
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 22ac887593ee948b
 **Code**: None  
 **Area**: Image Restoration / Low-Level Vision  
 **Keywords**: Wide-angle distortion correction, quasi-conformal mapping, geometric knowledge distillation, human body distortion, Mamba  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/distilling_quasi-conformal_mapping_a_generalizable_and_efficient_solution_for_wi/](https://en.papernotes.org/CVPR2026/image_restoration/distilling_quasi-conformal_mapping_a_generalizable_and_efficient_solution_for_wi/)  
 
 ## TL;DR
 Using quasi-conformal mapping (QC mapping) as a "teacher" to automatically generate unlabeled wide-angle correction flow ground-truth, which is then distilled to a CNN-Mamba student network (QDWC-Net) to directly predict the correction flow. This both departs from manual annotation and compresses single-image inference time from 26.33s to 0.81s (32× acceleration), achieving SOTA performance in human body distortion correction.

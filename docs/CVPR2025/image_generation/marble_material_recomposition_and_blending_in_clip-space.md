@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 226f9bfeee73688c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/marble_material_recomposition_and_blending_in_clip-space/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/marble_material_recomposition_and_blending_in_clip-space/) for clean math rendering, diagrams, and cross-venue search.
+
 # MARBLE: Material Recomposition and Blending in CLIP-Space
 
 **Conference**: CVPR 2025  
 **arXiv**: [2506.05313](https://arxiv.org/abs/2506.05313)  
 **Code**: [Project Page](https://marblecontrol.github.io/)  
 **Area**: Image Generation  
-**Keywords**: material editing, CLIP-space, material blending, parametric control, diffusion model
+**Keywords**: material editing, CLIP-space, material blending, parametric control, diffusion model  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/marble_material_recomposition_and_blending_in_clip-space/](https://en.papernotes.org/CVPR2025/image_generation/marble_material_recomposition_and_blending_in_clip-space/)  
 
 ## TL;DR
 

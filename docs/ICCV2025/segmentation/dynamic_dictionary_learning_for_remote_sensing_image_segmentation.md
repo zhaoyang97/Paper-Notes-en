@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 91aa2fca3833a7a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/dynamic_dictionary_learning_for_remote_sensing_image_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/dynamic_dictionary_learning_for_remote_sensing_image_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic Dictionary Learning for Remote Sensing Image Segmentation
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.06683](https://arxiv.org/abs/2503.06683)  
 **Code**: [D2LS](https://anonymous.4open.science/r/D2LS-8267/)  
 **Area**: Remote Sensing / Semantic Segmentation
-**Keywords**: Dynamic Dictionary Learning, Remote Sensing Image Segmentation, Category Embeddings, Cross-Attention, Contrastive Learning
+**Keywords**: Dynamic Dictionary Learning, Remote Sensing Image Segmentation, Category Embeddings, Cross-Attention, Contrastive Learning  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/dynamic_dictionary_learning_for_remote_sensing_image_segmentation/](https://en.papernotes.org/ICCV2025/segmentation/dynamic_dictionary_learning_for_remote_sensing_image_segmentation/)  
 
 ## TL;DR
 

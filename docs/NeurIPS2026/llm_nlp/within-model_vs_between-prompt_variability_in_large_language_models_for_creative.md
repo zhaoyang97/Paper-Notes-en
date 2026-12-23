@@ -13,13 +13,17 @@ tags:
   - "Variance Decomposition"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_nlp/within-model_vs_between-prompt_variability_in_large_language_models_for_creative/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_nlp/within-model_vs_between-prompt_variability_in_large_language_models_for_creative/) for clean math rendering, diagrams, and cross-venue search.
+
 # Within-Model vs Between-Prompt Variability in Large Language Models for Creative Tasks
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2601.21339](https://arxiv.org/abs/2601.21339)  
 **OpenReview**: [https://openreview.net/forum?id=d535njwZHX](https://openreview.net/forum?id=d535njwZHX)  
 **Area**: LLM Evaluation  
-**Keywords**: Large Language Models, Prompt Engineering, Sampling Stochasticity, Divergent Thinking, Variance Decomposition
+**Keywords**: Large Language Models, Prompt Engineering, Sampling Stochasticity, Divergent Thinking, Variance Decomposition  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_nlp/within-model_vs_between-prompt_variability_in_large_language_models_for_creative/](https://en.papernotes.org/NeurIPS2026/llm_nlp/within-model_vs_between-prompt_variability_in_large_language_models_for_creative/)  
 
 ## TL;DR
 Evaluating 12 LLMs across 10 creativity prompts with 100 repeated samples each ($N=12{,}000$) reveals that output quality (originality) is co-governed by model choice and prompts, whereas output quantity (fluency) is overwhelmingly dictated by intrinsic model behavior and intra-model sampling noise, empirically disproving single-sample ($N=1$) benchmark reliability.

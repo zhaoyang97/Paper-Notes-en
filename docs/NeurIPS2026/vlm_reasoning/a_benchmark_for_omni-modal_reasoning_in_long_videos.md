@@ -13,13 +13,17 @@ tags:
   - "Agentic Video Reasoning"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/a_benchmark_for_omni-modal_reasoning_in_long_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/a_benchmark_for_omni-modal_reasoning_in_long_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Benchmark for Omni-Modal Reasoning in Long Videos
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2512.16978](https://arxiv.org/abs/2512.16978)  
 **Code**: [https://longshot.cvmbzuai.com/](https://longshot.cvmbzuai.com/)  
 **Area**: VLM Reasoning  
-**Keywords**: Long Video Understanding, Omni-Modal Reasoning, Video Benchmark, Rubric-Guided Evaluation, Agentic Video Reasoning
+**Keywords**: Long Video Understanding, Omni-Modal Reasoning, Video Benchmark, Rubric-Guided Evaluation, Agentic Video Reasoning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/vlm_reasoning/a_benchmark_for_omni-modal_reasoning_in_long_videos/](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/a_benchmark_for_omni-modal_reasoning_in_long_videos/)  
 
 ## TL;DR
 LongShOTBench introduces an omni-modal long-video benchmark covering 274 hour-scale videos (avg. 41 mins), 3,401 intent-driven QA samples across single/multi-turn dialogues with weighted criterion-level rubrics, alongside LongShOTAgent, a training-free search-refine-verify agent that achieves the state-of-the-art score of 66.64% across 105 evaluated systems.

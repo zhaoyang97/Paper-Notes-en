@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6a12428923b544a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/with_limited_data_for_multimodal_alignment_let_the_structure_guide_you/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/with_limited_data_for_multimodal_alignment_let_the_structure_guide_you/) for clean math rendering, diagrams, and cross-venue search.
+
 # STRUCTURE: With Limited Data for Multimodal Alignment, Let the Structure Guide You
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.16895](https://arxiv.org/abs/2506.16895)  
 **Code**: [https://brbiclab.epfl.ch/projects/structure](https://brbiclab.epfl.ch/projects/structure)  
 **Area**: Multimodal VLM
-**Keywords**: Multimodal alignment, low-data learning, structure regularization, frozen-encoder alignment, layer selection
+**Keywords**: Multimodal alignment, low-data learning, structure regularization, frozen-encoder alignment, layer selection  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/with_limited_data_for_multimodal_alignment_let_the_structure_guide_you/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/with_limited_data_for_multimodal_alignment_let_the_structure_guide_you/)  
 
 ## TL;DR
 This paper proposes STRUCTURE regularization and a representation-similarity-based layer selection strategy that achieves high-quality cross-modal alignment between frozen unimodal foundation models using only tens of thousands of paired samples (less than 1% of conventional data requirements), yielding average improvements of 51.6% and 91.8% across 24 zero-shot classification and retrieval benchmarks.

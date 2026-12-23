@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1291f68fe9a899ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/beyond_n-grams_rethinking_evaluation_metrics_and_strategies_for_multilingual_abs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/beyond_n-grams_rethinking_evaluation_metrics_and_strategies_for_multilingual_abs/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond N-Grams: Rethinking Evaluation Metrics and Strategies for Multilingual Abstractive Summarization
 
 **Conference**: ACL 2025  
 **arXiv**: [2507.08342](https://arxiv.org/abs/2507.08342)  
 **Code**: [https://github.com/itaimondshine/Beyond_ngrams](https://github.com/itaimondshine/Beyond_ngrams)  
 **Area**: Multilingual / Machine Translation and Evaluation  
-**Keywords**: multilingual evaluation, ROUGE, COMET, morphological typology, summarization metrics
+**Keywords**: multilingual evaluation, ROUGE, COMET, morphological typology, summarization metrics  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/beyond_n-grams_rethinking_evaluation_metrics_and_strategies_for_multilingual_abs/](https://en.papernotes.org/ACL2025/multilingual_mt/beyond_n-grams_rethinking_evaluation_metrics_and_strategies_for_multilingual_abs/)  
 
 ## TL;DR
 This paper systematically evaluates the correlation of n-gram and neural network evaluation metrics with human judgments across 8 languages (representing 4 morphological typology families). The authors find that n-gram metrics negatively correlate with human judgments in highly fusional languages (Arabic, Hebrew), whereas COMET, a specially trained neural metric, consistently outperforms other methods across all language typologies.

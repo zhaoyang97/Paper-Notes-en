@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5732e975c0e97107
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/pepbenchmark_a_standardized_benchmark_for_peptide_machine_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/pepbenchmark_a_standardized_benchmark_for_peptide_machine_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # PepBenchmark: A Standardized Benchmark for Peptide Machine Learning
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 5732e975c0e97107
 **Code**: https://github.com/ZGCI-AI4S-Pep/PepBenchmark/  
 **Area**: Computational Biology / Peptide Machine Learning / Datasets & Benchmarks  
 **Keywords**: Peptide machine learning, peptide drug discovery, standardized benchmark, negative sampling, data splitting  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/pepbenchmark_a_standardized_benchmark_for_peptide_machine_learning/](https://en.papernotes.org/ICLR2026/computational_biology/pepbenchmark_a_standardized_benchmark_for_peptide_machine_learning/)  
 
 ## TL;DR
 PepBenchmark integrates 35 canonical/non-canonical peptide datasets, a unified cleaning-sampling-splitting pipeline, and a leaderboard for four categories of models into a single reproducible experimental framework, revealing the true performance boundaries of PLM, fingerprint, GNN, and SMILES models across different peptide tasks.

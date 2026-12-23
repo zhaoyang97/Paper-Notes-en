@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f200b2beefaff919
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/knowcoder-x_boosting_multilingual_information_extraction_via_code/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/knowcoder-x_boosting_multilingual_information_extraction_via_code/) for clean math rendering, diagrams, and cross-venue search.
+
 # KnowCoder-X: Boosting Multilingual Information Extraction via Code
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: f200b2beefaff919
 **Code**: [ICT-GoKnow/KnowCoder](https://github.com/ICT-GoKnow/KnowCoder)  
 **Area**: Multilingual Translation  
 **Keywords**: Cross-lingual IE, Code Generation, NER, Schema Unification, Parallel Data  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/knowcoder-x_boosting_multilingual_information_extraction_via_code/](https://en.papernotes.org/ACL2025/multilingual_mt/knowcoder-x_boosting_multilingual_information_extraction_via_code/)  
 
 ## TL;DR
 

@@ -17,6 +17,9 @@ tags:
 - automated red teaming
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_safety/mindguard_guardrail_classifiers_for_multi_turn_mental_health_support/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_safety/mindguard_guardrail_classifiers_for_multi_turn_mental_health_support/) for clean math rendering, diagrams, and cross-venue search.
+
 # MindGuard: Guardrail Classifiers for Multi-Turn Mental Health Support
 
 **Conference**: NeurIPS 2026  
@@ -24,6 +27,7 @@ tags:
 **Code**: [https://huggingface.co/collections/swordhealth](https://huggingface.co/collections/swordhealth)  
 **Area**: Safety  
 **Keywords**: mental health support, conversational guardrails, risk taxonomy, multi-turn human-AI dialogue, automated red teaming  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_safety/mindguard_guardrail_classifiers_for_multi_turn_mental_health_support/](https://en.papernotes.org/NeurIPS2026/llm_safety/mindguard_guardrail_classifiers_for_multi_turn_mental_health_support/)  
 
 ## TL;DR
 Addressing the failure of general-purpose safeguards to separate therapeutic emotional disclosure from genuine clinical crises, this paper presents a clinically grounded risk taxonomy co-developed with licensed clinical psychologists, constructs MindGuard-testset as an expert-annotated benchmark, and trains 4B/8B lightweight guardrail classifiers (MindGuard) that achieve 0.982 AUROC while drastically curbing false positive rates at high recall and suppressing system-level red-teaming attack success.

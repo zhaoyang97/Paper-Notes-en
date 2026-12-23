@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 58056a6dbb37ab9e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/mean_flow_policy_with_instantaneous_velocity_constraint_for_one-step_action_gene/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/mean_flow_policy_with_instantaneous_velocity_constraint_for_one-step_action_gene/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mean Flow Policy with Instantaneous Velocity Constraint for One-step Action Generation
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 58056a6dbb37ab9e
 **Code**: TBD  
 **Area**: reinforcement learning  
 **Keywords**: Generative Policy, Flow Matching, Mean Flow, One-step Action Generation, Offline-to-Online RL, Robot Manipulation  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/mean_flow_policy_with_instantaneous_velocity_constraint_for_one-step_action_gene/](https://en.papernotes.org/ICLR2026/reinforcement_learning/mean_flow_policy_with_instantaneous_velocity_constraint_for_one-step_action_gene/)  
 
 ## TL;DR
 This paper introduces the "mean velocity field" into RL policies, enabling multi-modal optimal action generation from Gaussian noise via one-step sampling. A proposed Instantaneous Velocity Constraint (IVC) addresses the missing boundary conditions to ensure learning accuracy, maximizing training and inference speed while preserving the expressiveness of flow-based policies.

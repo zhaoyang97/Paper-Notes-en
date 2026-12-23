@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4795b8da7d6e4f3d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/dogr_towards_versatile_visual_document_grounding_and_referring/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/dogr_towards_versatile_visual_document_grounding_and_referring/) for clean math rendering, diagrams, and cross-venue search.
+
 # DOGR: Towards Versatile Visual Document Grounding and Referring
 
 **Conference**: ICCV 2025
 **arXiv**: [2411.17125](https://arxiv.org/abs/2411.17125)  
 **Code**: [https://github.com/zyinan99/DOGR](https://github.com/zyinan99/DOGR)  
 **Area**: Multimodal VLM / Document Understanding
-**Keywords**: Document Understanding, Visual Grounding, Multimodal Large Language Models, Data Engine, OCR
+**Keywords**: Document Understanding, Visual Grounding, Multimodal Large Language Models, Data Engine, OCR  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/dogr_towards_versatile_visual_document_grounding_and_referring/](https://en.papernotes.org/ICCV2025/multimodal_vlm/dogr_towards_versatile_visual_document_grounding_and_referring/)  
 
 ## TL;DR
 

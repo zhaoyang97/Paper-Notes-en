@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ed1d69696b2e66c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/iquest_an_iterative_question-guided_framework_for_knowledge_base_question_answer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/iquest_an_iterative_question-guided_framework_for_knowledge_base_question_answer/) for clean math rendering, diagrams, and cross-venue search.
+
 # iQUEST: An Iterative Question-Guided Framework for Knowledge Base Question Answering
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.01784](https://arxiv.org/abs/2506.01784)  
 **Code**: [GitHub](https://github.com/Wangshuaiia/iQUEST)  
 **Area**: LLM (Other)  
-**Keywords**: Knowledge Base Question Answering, Multi-hop Reasoning, Sub-question Guidance, GNN, Entity Exploration
+**Keywords**: Knowledge Base Question Answering, Multi-hop Reasoning, Sub-question Guidance, GNN, Entity Exploration  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/iquest_an_iterative_question-guided_framework_for_knowledge_base_question_answer/](https://en.papernotes.org/ACL2025/llm_nlp/iquest_an_iterative_question-guided_framework_for_knowledge_base_question_answer/)  
 
 ## TL;DR
 

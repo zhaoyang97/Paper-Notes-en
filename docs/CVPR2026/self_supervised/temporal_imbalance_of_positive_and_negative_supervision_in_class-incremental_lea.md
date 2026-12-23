@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1d50dbfcbf0fd129
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/temporal_imbalance_of_positive_and_negative_supervision_in_class-incremental_lea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/temporal_imbalance_of_positive_and_negative_supervision_in_class-incremental_lea/) for clean math rendering, diagrams, and cross-venue search.
+
 # Temporal Imbalance of Positive and Negative Supervision in Class-Incremental Learning
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.02280](https://arxiv.org/abs/2603.02280)  
 **Code**: TBD  
 **Area**: Self-supervised  
-**Keywords**: Class-Incremental Learning, catastrophic forgetting, Temporal Imbalance, Loss Reweighting, continual learning
+**Keywords**: Class-Incremental Learning, catastrophic forgetting, Temporal Imbalance, Loss Reweighting, continual learning  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/temporal_imbalance_of_positive_and_negative_supervision_in_class-incremental_lea/](https://en.papernotes.org/CVPR2026/self_supervised/temporal_imbalance_of_positive_and_negative_supervision_in_class-incremental_lea/)  
 
 ## TL;DR
 

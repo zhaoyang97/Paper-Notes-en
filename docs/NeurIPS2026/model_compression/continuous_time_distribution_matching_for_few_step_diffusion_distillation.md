@@ -13,13 +13,17 @@ tags:
   - "few-step generation"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/model_compression/continuous_time_distribution_matching_for_few_step_diffusion_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/model_compression/continuous_time_distribution_matching_for_few_step_diffusion_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Continuous-Time Distribution Matching for Few-Step Diffusion Distillation
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.06376](https://arxiv.org/abs/2605.06376)  
 **Code**: [https://github.com/byliutao/cdm](https://github.com/byliutao/cdm)  
 **Area**: Model Compression  
-**Keywords**: diffusion distillation, distribution matching, continuous-time optimization, truncation error mitigation, few-step generation
+**Keywords**: diffusion distillation, distribution matching, continuous-time optimization, truncation error mitigation, few-step generation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/model_compression/continuous_time_distribution_matching_for_few_step_diffusion_distillation/](https://en.papernotes.org/NeurIPS2026/model_compression/continuous_time_distribution_matching_for_few_step_diffusion_distillation/)  
 
 ## TL;DR
 Addressing the rigid discrete anchoring and numerical truncation drift in conventional distribution matching distillation, this paper introduces Continuous-Time Distribution Matching (CDM), which employs dynamic continuous scheduling and velocity-driven off-trajectory extrapolation to achieve state-of-the-art 4-step image synthesis without any auxiliary GAN or reward models.

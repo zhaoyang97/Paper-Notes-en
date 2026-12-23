@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: caa2c78aa9c5e7dc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/human-assisted_robotic_policy_refinement_via_action_preference_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/human-assisted_robotic_policy_refinement_via_action_preference_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Human-assisted Robotic Policy Refinement via Action Preference Optimization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.07127](https://arxiv.org/abs/2506.07127)  
 **Code**: [GitHub](https://github.com/GeWu-Lab/Action-Preference-Optimization)  
 **Area**: LLM Alignment
-**Keywords**: VLA models, preference alignment, human-robot collaboration, robotic manipulation, adaptive reweighting
+**Keywords**: VLA models, preference alignment, human-robot collaboration, robotic manipulation, adaptive reweighting  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/human-assisted_robotic_policy_refinement_via_action_preference_optimization/](https://en.papernotes.org/NeurIPS2025/robotics/human-assisted_robotic_policy_refinement_via_action_preference_optimization/)  
 
 ## TL;DR
 

@@ -15,9 +15,13 @@ date: 2026-05-08
 content_hash: 40c91f5bb39f655f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_evaluation/risk_management_for_mitigating_benchmark_failure_modes_benchrisk/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_evaluation/risk_management_for_mitigating_benchmark_failure_modes_benchrisk/) for clean math rendering, diagrams, and cross-venue search.
+
 # Risk Management for Mitigating Benchmark Failure Modes: BenchRisk
 
-**Conference**: NeurIPS 2025
+**Conference**: NeurIPS 2025  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_evaluation/risk_management_for_mitigating_benchmark_failure_modes_benchrisk/](https://en.papernotes.org/NeurIPS2025/llm_evaluation/risk_management_for_mitigating_benchmark_failure_modes_benchrisk/)  
 
 **arXiv**: [2510.21460](https://arxiv.org/abs/2510.21460)
 

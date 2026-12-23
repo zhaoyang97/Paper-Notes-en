@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8bc2309b850c4af2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/understanding_sharpness_dynamics_in_nn_training_with_a_minimalist_example_the_ef/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/understanding_sharpness_dynamics_in_nn_training_with_a_minimalist_example_the_ef/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding Sharpness Dynamics in NN Training with a Minimalist Example: The Effects of Dataset Difficulty, Depth, Stochasticity, and More
 
 **Conference**: ICML2025  
 **arXiv**: [2506.06940](https://arxiv.org/abs/2506.06940)  
 **Code**: Not provided  
 **Area**: Optimization  
-**Keywords**: sharpness dynamics, progressive sharpening, edge of stability, deep linear networks, dataset difficulty
+**Keywords**: sharpness dynamics, progressive sharpening, edge of stability, deep linear networks, dataset difficulty  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/understanding_sharpness_dynamics_in_nn_training_with_a_minimalist_example_the_ef/](https://en.papernotes.org/ICML2025/optimization/understanding_sharpness_dynamics_in_nn_training_with_a_minimalist_example_the_ef/)  
 
 ## TL;DR
 

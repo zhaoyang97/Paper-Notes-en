@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 139a600899d48470
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/data-to-energy_stochastic_dynamics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/data-to-energy_stochastic_dynamics/) for clean math rendering, diagrams, and cross-venue search.
+
 # Data-to-Energy Stochastic Dynamics
 
 **Conference**: ICLR2026  
@@ -24,6 +27,7 @@ content_hash: 139a600899d48470
 **Code**: [mmacosha/d2e-stochastic-dynamics](https://github.com/mmacosha/d2e-stochastic-dynamics)  
 **Area**: Probabilistic Methods / Generative Modeling / Stochastic Optimal Transport  
 **Keywords**: Schrödinger Bridge, Iterative Proportional Fitting, Diffusion Sampler, off-policy Reinforcement Learning, data-free  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/data-to-energy_stochastic_dynamics/](https://en.papernotes.org/ICLR2026/learning_theory/data-to-energy_stochastic_dynamics/)  
 
 ## TL;DR
 This paper proposes the first "data-to-energy" Schrödinger Bridge (SB) solver: when the target distribution is only given as an unnormalized density (energy function) and no samples are available, the classic Iterative Proportional Fitting (IPF) is generalized to the data-free setting. By replacing the maximum likelihood step—which traditionally requires samples—with an off-policy reinforcement learning loss (log-variance loss) from diffusion samplers, the method learns optimal stochastic dynamics between two distributions and is implemented as an "unpaired image-to-image translation" method.

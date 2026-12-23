@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 495a637dbb87e08e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/self_supervised/self-supervised_inductive_logic_programming/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/self_supervised/self-supervised_inductive_logic_programming/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Supervised Inductive Logic Programming
 
 **Conference**: AAAI 2026
 **arXiv**: [2507.16405](https://arxiv.org/abs/2507.16405)  
 **Code**: [https://github.com/stassa/aaai_26_experiments/](https://github.com/stassa/aaai_26_experiments/)  
 **Area**: Artificial Intelligence / Logic Programming
-**Keywords**: inductive logic programming, self-supervised learning, meta-interpretive learning, grammar learning, predicate invention
+**Keywords**: inductive logic programming, self-supervised learning, meta-interpretive learning, grammar learning, predicate invention  
+**Web**: [https://en.papernotes.org/AAAI2026/self_supervised/self-supervised_inductive_logic_programming/](https://en.papernotes.org/AAAI2026/self_supervised/self-supervised_inductive_logic_programming/)  
 
 ## TL;DR
 

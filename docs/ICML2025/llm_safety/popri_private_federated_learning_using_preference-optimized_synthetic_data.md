@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ce6281be6e38f0c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/popri_private_federated_learning_using_preference-optimized_synthetic_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/popri_private_federated_learning_using_preference-optimized_synthetic_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # POPri: Private Federated Learning using Preference-Optimized Synthetic Data
 
 **Conference**: ICML2025  
 **arXiv**: [2504.16438](https://arxiv.org/abs/2504.16438)  
 **Code**: [meiyuw/POPri](https://github.com/meiyuw/POPri)  
 **Area**: Federated Privacy / Differentially Private Synthetic Data  
-**Keywords**: Differential Privacy, Federated Learning, Synthetic Data, Preference Optimization, DPO, Private Evolution
+**Keywords**: Differential Privacy, Federated Learning, Synthetic Data, Preference Optimization, DPO, Private Evolution  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/popri_private_federated_learning_using_preference-optimized_synthetic_data/](https://en.papernotes.org/ICML2025/llm_safety/popri_private_federated_learning_using_preference-optimized_synthetic_data/)  
 
 ## TL;DR
 

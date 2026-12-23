@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: fc1592011e0a451e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/stelar-vision_self-topology-aware_efficient_learning_for_aligned_reasoning_in_vi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/stelar-vision_self-topology-aware_efficient_learning_for_aligned_reasoning_in_vi/) for clean math rendering, diagrams, and cross-venue search.
+
 # STELAR-Vision: Self-Topology-Aware Efficient Learning for Aligned Reasoning in Vision
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.08688](https://arxiv.org/abs/2508.08688)  
 **Code**: [stellar-neuron.github.io/stelar-vision](https://stellar-neuron.github.io/stelar-vision/)  
 **Area**: Reinforcement Learning
-**Keywords**: Topology-aware reasoning, vision-language models, chain/tree/graph of thought, reinforcement learning, efficient inference
+**Keywords**: Topology-aware reasoning, vision-language models, chain/tree/graph of thought, reinforcement learning, efficient inference  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/stelar-vision_self-topology-aware_efficient_learning_for_aligned_reasoning_in_vi/](https://en.papernotes.org/AAAI2026/reinforcement_learning/stelar-vision_self-topology-aware_efficient_learning_for_aligned_reasoning_in_vi/)  
 
 ## TL;DR
 

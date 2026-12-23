@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: bad0b36aa8c36df3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/glance_for_context_learning_when_to_leverage_llms_for_node-aware_gnn-llm_fusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/glance_for_context_learning_when_to_leverage_llms_for_node-aware_gnn-llm_fusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Glance for Context: Learning When to Leverage LLMs for Node-Aware GNN-LLM Fusion
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: bad0b36aa8c36df3
 **Code**: TBD  
 **Area**: Graph Learning / Text-Attributed Graphs / GNN-LLM Fusion  
 **Keywords**: text-attributed graph, GNN-LLM fusion, LLM routing, local homophily, heterophily, contextual bandit  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/glance_for_context_learning_when_to_leverage_llms_for_node-aware_gnn-llm_fusion/](https://en.papernotes.org/ICLR2026/graph_learning/glance_for_context_learning_when_to_leverage_llms_for_node-aware_gnn-llm_fusion/)  
 
 ## TL;DR
 For text-attributed graphs, this paper moves away from applying LLMs uniformly across all nodes. Instead, it employs a lightweight router to "glance" at the LLM only for "heterophilous/low-degree" nodes where GNNs typically fail. This non-differentiable routing decision is trained using counterfactual advantage signals, significantly reducing LLM calls while boosting accuracy on heterophilous nodes by up to +13%.

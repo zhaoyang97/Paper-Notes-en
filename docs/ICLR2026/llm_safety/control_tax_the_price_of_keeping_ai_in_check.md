@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 635442d38781a2cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/control_tax_the_price_of_keeping_ai_in_check/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/control_tax_the_price_of_keeping_ai_in_check/) for clean math rendering, diagrams, and cross-venue search.
+
 # Control Tax: The Price of Keeping AI in Check
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BpyR6Wkl1c](https://openreview.net/forum?id=BpyR6Wkl1c)  
 **Code**: https://github.com/MikhailTerekhov/control-tax-code  
 **Area**: Safety  
-**Keywords**: AI Control, Trusted Monitoring, Code Backdoor, Game Theory, Auditing Budget
+**Keywords**: AI Control, Trusted Monitoring, Code Backdoor, Game Theory, Auditing Budget  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/control_tax_the_price_of_keeping_ai_in_check/](https://en.papernotes.org/ICLR2026/llm_safety/control_tax_the_price_of_keeping_ai_in_check/)  
 
 ## TL;DR
 This paper introduces "Control Tax"—the operational and financial costs of integrating AI Control (AIC) measures into production pipelines. The authors empirically measure the ROC performance of frontier models acting as monitors on the APPS code backdoor task, translate these ROC curves into "safety probability under a given auditing budget" using game theory, and finally plot the Pareto frontier of "Safety vs. Monitoring Cost," demonstrating that the most expensive monitors are not necessarily the safest.

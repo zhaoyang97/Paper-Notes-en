@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7cdc5989bf43d89b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/rethinking_causal_mask_attention_for_vision-language_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/rethinking_causal_mask_attention_for_vision-language_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Causal Mask Attention for Vision-Language Inference
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 7cdc5989bf43d89b
 **Code**: To be confirmed  
 **Area**: Multi-modal VLM  
 **Keywords**: Causal attention, VLM inference, Visual token, future-aware mask, Inference acceleration  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/rethinking_causal_mask_attention_for_vision-language_inference/](https://en.papernotes.org/ICLR2026/multimodal_vlm/rethinking_causal_mask_attention_for_vision-language_inference/)  
 
 ## TL;DR
 This paper re-evaluates the rationality of decoder-only VLMs inheriting the causal mask from LLMs. It finds that allowing visual tokens to "see" future visual/textual context during the prefill stage improves performance in multi-image, visual relationship, and text-dense QA tasks. The authors propose a lightweight future-aware attention that compresses future attention into prefix positions, retaining most benefits while maintaining causal decoding and low latency.

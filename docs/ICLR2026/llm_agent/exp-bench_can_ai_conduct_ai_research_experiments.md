@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 4c3ead2f30d420bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/exp-bench_can_ai_conduct_ai_research_experiments/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/exp-bench_can_ai_conduct_ai_research_experiments/) for clean math rendering, diagrams, and cross-venue search.
+
 # EXP-Bench: Can AI Conduct AI Research Experiments?
 
 **Conference**: ICLR 2026  
 **Code**: [Just-Curieous/Curie/benchmark/exp_bench](https://github.com/Just-Curieous/Curie/tree/main/benchmark/exp_bench)  
 **Area**: LLM Agent / AI Research Automation / Benchmark  
 **Keywords**: End-to-end experiments, Research Agent, Semi-automatic data construction, Conjunctive evaluation, Executability verification  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/exp-bench_can_ai_conduct_ai_research_experiments/](https://en.papernotes.org/ICLR2026/llm_agent/exp-bench_can_ai_conduct_ai_research_experiments/)  
 
 ## TL;DR
 EXP-Bench semi-automatically extracts 461 "complete AI research experiment" tasks from 51 NeurIPS/ICLR 2024 papers and their open-source code. It forces Agents to complete the full pipeline of "hypothesize $\rightarrow$ design experiment $\rightarrow$ write code $\rightarrow$ execute $\rightarrow$ draw conclusions." Results show that the current strongest Agent achieves a success rate of only **0.5%** in completing fully executable experiments.

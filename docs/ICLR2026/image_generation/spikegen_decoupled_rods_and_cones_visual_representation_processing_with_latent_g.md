@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b320e8b7cd5bee1a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/spikegen_decoupled_rods_and_cones_visual_representation_processing_with_latent_g/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/spikegen_decoupled_rods_and_cones_visual_representation_processing_with_latent_g/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpikeGen: Decoupling "Rod-Cone" Visual Representations with a Latent Generative Framework
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=WEuc8D8sAM](https://openreview.net/forum?id=WEuc8D8sAM)  
 **Code**: None  
 **Area**: Diffusion Models / Image Generation / Neuromorphic Vision  
-**Keywords**: Spike Camera, Latent Generative Models, Multimodal Fusion, Image Deblurring, Frame Reconstruction
+**Keywords**: Spike Camera, Latent Generative Models, Multimodal Fusion, Image Deblurring, Frame Reconstruction  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/spikegen_decoupled_rods_and_cones_visual_representation_processing_with_latent_g/](https://en.papernotes.org/ICLR2026/image_generation/spikegen_decoupled_rods_and_cones_visual_representation_processing_with_latent_g/)  
 
 ## TL;DR
 SpikeGen encodes visual information from spike cameras (rods, high temporal resolution) and RGB cameras (cones, high color/spatial resolution) into a shared VAE latent space. It then utilizes a modified MAR + per-token diffusion framework for generative fusion within this latent space. A single pre-trained model simultaneously achieves or exceeds SOTA performance across three tasks: conditional deblurring, dense frame reconstruction from spike streams, and new-view synthesis for high-speed scenes.

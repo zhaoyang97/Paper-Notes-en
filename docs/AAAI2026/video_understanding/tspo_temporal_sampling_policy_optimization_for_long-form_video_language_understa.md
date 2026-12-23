@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7ca946ad68acfca5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/video_understanding/tspo_temporal_sampling_policy_optimization_for_long-form_video_language_understa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/video_understanding/tspo_temporal_sampling_policy_optimization_for_long-form_video_language_understa/) for clean math rendering, diagrams, and cross-venue search.
+
 # TSPO: Temporal Sampling Policy Optimization for Long-form Video Language Understanding
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.04369](https://arxiv.org/abs/2508.04369)  
 **Code**: [https://github.com/Hui-design/TSPO](https://github.com/Hui-design/TSPO)  
 **Area**: Video Understanding / Multimodal Large Language Models
-**Keywords**: Long-form video understanding, keyframe sampling, reinforcement learning, temporal policy optimization, video multimodal large language models
+**Keywords**: Long-form video understanding, keyframe sampling, reinforcement learning, temporal policy optimization, video multimodal large language models  
+**Web**: [https://en.papernotes.org/AAAI2026/video_understanding/tspo_temporal_sampling_policy_optimization_for_long-form_video_language_understa/](https://en.papernotes.org/AAAI2026/video_understanding/tspo_temporal_sampling_policy_optimization_for_long-form_video_language_understa/)  
 
 ## TL;DR
 

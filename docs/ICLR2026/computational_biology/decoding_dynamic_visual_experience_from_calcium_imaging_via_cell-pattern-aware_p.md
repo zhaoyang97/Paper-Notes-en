@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 490fa3eb7928aa4c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/decoding_dynamic_visual_experience_from_calcium_imaging_via_cell-pattern-aware_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/decoding_dynamic_visual_experience_from_calcium_imaging_via_cell-pattern-aware_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decoding Dynamic Visual Experience from Calcium Imaging via Cell-Pattern-Aware Pretraining
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=z9kAjjRejs](https://openreview.net/forum?id=z9kAjjRejs)  
 **Code**: TBD  
 **Area**: Computational Biology / Neural Decoding / Self-Supervised Learning  
-**Keywords**: Calcium Imaging, Neural Decoding, Cell Type, Self-Supervised Pretraining, Curriculum Learning
+**Keywords**: Calcium Imaging, Neural Decoding, Cell Type, Self-Supervised Pretraining, Curriculum Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/decoding_dynamic_visual_experience_from_calcium_imaging_via_cell-pattern-aware_p/](https://en.papernotes.org/ICLR2026/computational_biology/decoding_dynamic_visual_experience_from_calcium_imaging_via_cell-pattern-aware_p/)  
 
 ## TL;DR
 POYO-CAP treats "statistical regularity" (measured by skewness and kurtosis) as an explicit data filtering criterion. It performs masked reconstruction pretraining starting with the most "predictable" neurons (e.g., inhibitory interneurons) and then transfers to noisy neurons for downstream decoding. This transforms neural heterogeneity in calcium imaging from a bottleneck into a scalable learning advantage—achieving a movie frame reconstruction SSIM of 0.593, a 1.98× increase in data efficiency, and stable performance scaling with model size.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e0ef27a971b7e1a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/cross-modal_guided_visual_synthesis_for_data-efficient_multimodal_depression_rec/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/cross-modal_guided_visual_synthesis_for_data-efficient_multimodal_depression_rec/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-Modal Guided Visual Synthesis for Data-Efficient Multimodal Depression Recognition
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: e0ef27a971b7e1a6
 **Code**: None  
 **Area**: Medical Imaging / Multimodal VLM  
 **Keywords**: Depression Recognition, Multimodal Fusion, Conditional Generative Augmentation, CVAE, Task-Guided Optimization  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/cross-modal_guided_visual_synthesis_for_data-efficient_multimodal_depression_rec/](https://en.papernotes.org/CVPR2026/medical_imaging/cross-modal_guided_visual_synthesis_for_data-efficient_multimodal_depression_rec/)  
 
 ## TL;DR
 This work utilizes audio and text as conditions to synthesize novel "visual behavioral features" at the feature level via a CVAE to alleviate clinical depression data scarcity. The synthesis process is backward-guided by the loss of the downstream recognizer, ensuring synthesized features prioritize "utility for recognition" over mere "realism," achieving SOTA on DAIC-WOZ and E-DAIC.

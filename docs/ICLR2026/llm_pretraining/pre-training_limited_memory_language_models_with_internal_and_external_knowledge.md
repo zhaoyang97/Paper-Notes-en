@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 63fad8951b55d55b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/pre-training_limited_memory_language_models_with_internal_and_external_knowledge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/pre-training_limited_memory_language_models_with_internal_and_external_knowledge/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pre-training Limited Memory Language Models with Internal and External Knowledge
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=cvztBvlglK](https://openreview.net/forum?id=cvztBvlglK)  
 **Code**: https://github.com/kilian-group/LMLM  
 **Area**: LLM Pre-training / External Knowledge Bases / Parameter Efficiency / Machine Unlearning  
-**Keywords**: Knowledge externalization, Pre-training, Query masking, Machine unlearning, Parameter efficiency
+**Keywords**: Knowledge externalization, Pre-training, Query masking, Machine unlearning, Parameter efficiency  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/pre-training_limited_memory_language_models_with_internal_and_external_knowledge/](https://en.papernotes.org/ICLR2026/llm_pretraining/pre-training_limited_memory_language_models_with_internal_and_external_knowledge/)  
 
 ## TL;DR
 LMLM (Limited Memory Language Model) inserts entity-level factual query calls into the corpus during the **pre-training phase** and masks the retrieved factual values from the loss. This forces the model to learn "when to query" rather than memorizing by rote. Consequently, a small 382M model approaches LLaMA2-7B in factual accuracy and allows for one-click unlearning by modifying the database.

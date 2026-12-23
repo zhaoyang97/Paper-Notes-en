@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cd0b1efb13beb140
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/learning_to_diversify_and_focus_a_reinforcement_framework_for_open-vocabulary_ho/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/learning_to_diversify_and_focus_a_reinforcement_framework_for_open-vocabulary_ho/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Diversify and Focus: A Reinforcement Framework for Open-Vocabulary HOI Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xu_Learning_to_Diversify_and_Focus_A_Reinforcement_Framework_for_Open-Vocabulary_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Human Understanding / Open-Vocabulary HOI Detection  
-**Keywords**: Open-Vocabulary HOI Detection, Reinforcement Learning, Semantic Diversification, Actor-Critic, CLIP
+**Keywords**: Open-Vocabulary HOI Detection, Reinforcement Learning, Semantic Diversification, Actor-Critic, CLIP  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/learning_to_diversify_and_focus_a_reinforcement_framework_for_open-vocabulary_ho/](https://en.papernotes.org/CVPR2026/human_understanding/learning_to_diversify_and_focus_a_reinforcement_framework_for_open-vocabulary_ho/)  
 
 ## TL;DR
 To address the "query overfitting to seen classes" and "diffuse CLIP attention" issues in open-vocabulary human-object interaction (OV-HOI) detection, this paper proposes the SD-IF framework. It utilizes reinforcement learning (RL)-driven semantic perturbations to push queries out of seen semantic clusters and employs an actor-critic mechanism to "focus" attention on actual interaction regions. Experiments show that ours significantly outperforms previous SOTAs in unseen class mAP on HICO-DET and SWIG-HOI.

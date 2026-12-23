@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2cb84b9a79c015c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/implicit_4d_gaussian_splatting_for_fast_motion_with_large_inter-frame_displaceme/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/implicit_4d_gaussian_splatting_for_fast_motion_with_large_inter-frame_displaceme/) for clean math rendering, diagrams, and cross-venue search.
+
 # Implicit 4D Gaussian Splatting for Fast Motion with Large Inter-Frame Displacements
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=MWtXs60n38](https://openreview.net/forum?id=MWtXs60n38)  
 **Code**: TBD  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 4D Gaussian Splatting, Dynamic Scene Reconstruction, Fast Motion with Large Displacements, Implicit Neural Networks, Spatiotemporal Slicing
+**Keywords**: 4D Gaussian Splatting, Dynamic Scene Reconstruction, Fast Motion with Large Displacements, Implicit Neural Networks, Spatiotemporal Slicing  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/implicit_4d_gaussian_splatting_for_fast_motion_with_large_inter-frame_displaceme/](https://en.papernotes.org/ICLR2026/3d_reconstruction/implicit_4d_gaussian_splatting_for_fast_motion_with_large_inter-frame_displaceme/)  
 
 ## TL;DR
 SPIN-4DGS reformulates the failure mode where "poorly learned Gaussian attributes lead to blurred or disappearing dynamic objects" under fast motion as a problem of "explicitly slicing by $(x,y,z,t)$ to obtain reliable spatiotemporal positions, and then using a lightweight feedforward network to decode scale, rotation, color, and opacity directly from these positions." It achieves an average PSNR 1.4–1.7 dB higher than the strongest baselines on six CMU Panoptic Sports scenes, outperforming D3DGS by +1.83 dB in the basketball scene.

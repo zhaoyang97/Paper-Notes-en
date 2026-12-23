@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 19967eca9a53e261
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/localization_slam/prada_projective_radial_distortion_averaging/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/localization_slam/prada_projective_radial_distortion_averaging/) for clean math rendering, diagrams, and cross-venue search.
+
 # PRaDA: Projective Radial Distortion Averaging
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.16499](https://arxiv.org/abs/2504.16499)  
 **Code**: None  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Camera Calibration, Radial Distortion, Projective Geometry, Distortion Averaging, Self-Calibration
+**Keywords**: Camera Calibration, Radial Distortion, Projective Geometry, Distortion Averaging, Self-Calibration  
+**Web**: [https://en.papernotes.org/CVPR2025/localization_slam/prada_projective_radial_distortion_averaging/](https://en.papernotes.org/CVPR2025/localization_slam/prada_projective_radial_distortion_averaging/)  
 
 ## TL;DR
 

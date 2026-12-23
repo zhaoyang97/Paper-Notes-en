@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 32d9deaa51a3536a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/task_tokens_a_flexible_approach_to_adapting_behavior_foundation_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/task_tokens_a_flexible_approach_to_adapting_behavior_foundation_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Task Tokens: A Flexible Approach to Adapting Behavior Foundation Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=6T3wJQhvc3](https://openreview.net/forum?id=6T3wJQhvc3)  
 **Code**: See supplementary material (Project page: sites.google.com/view/task-tokens)  
 **Area**: Reinforcement Learning  
-**Keywords**: Behavior Foundation Models, Parameter-Efficient Adaptation, Humanoid Control, Task Token, PPO
+**Keywords**: Behavior Foundation Models, Parameter-Efficient Adaptation, Humanoid Control, Task Token, PPO  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/task_tokens_a_flexible_approach_to_adapting_behavior_foundation_models/](https://en.papernotes.org/ICLR2026/reinforcement_learning/task_tokens_a_flexible_approach_to_adapting_behavior_foundation_models/)  
 
 ## TL;DR
 To address the dilemma where "Goal-Conditioned Behavior Foundation Models" (GC-BFM, e.g., MaskedMimic) suffer from either cumbersome prompt engineering or prior-damaging full fine-tuning, this paper proposes **Task Tokens**: the entire BFM is frozen, and only a lightweight "task encoder" is trained via reinforcement learning. This encoder produces a learnable token inserted into the transformer sequence to adapt the BFM to new tasks. Each task requires only ~200K trainable parameters (125x fewer than baselines), converges 6x faster, and is more robust and human-like in OOD scenarios (varying gravity/friction) compared to full fine-tuning.

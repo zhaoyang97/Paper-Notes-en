@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: c9dcb82ed6703df3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/yocity_personalized_and_boundless_3d_realistic_city_scene_generation_via_self-cr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/yocity_personalized_and_boundless_3d_realistic_city_scene_generation_via_self-cr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Yo'City: Personalized and Boundless 3D Realistic City Scene Generation via Self-Critic Expansion
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.18734](https://arxiv.org/abs/2511.18734)  
 **Code**: To be confirmed  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D City Generation, Multi-Agent Framework, Hierarchical Planning, Isometric Image Synthesis, Scene Graph Expansion, LLM-driven
+**Keywords**: 3D City Generation, Multi-Agent Framework, Hierarchical Planning, Isometric Image Synthesis, Scene Graph Expansion, LLM-driven  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/yocity_personalized_and_boundless_3d_realistic_city_scene_generation_via_self-cr/](https://en.papernotes.org/CVPR2026/3d_generation/yocity_personalized_and_boundless_3d_realistic_city_scene_generation_via_self-cr/)  
 
 ## TL;DR
 

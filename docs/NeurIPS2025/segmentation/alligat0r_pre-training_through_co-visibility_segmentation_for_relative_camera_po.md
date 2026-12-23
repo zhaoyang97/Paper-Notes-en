@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f5651557c1218e07
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/segmentation/alligat0r_pre-training_through_co-visibility_segmentation_for_relative_camera_po/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/segmentation/alligat0r_pre-training_through_co-visibility_segmentation_for_relative_camera_po/) for clean math rendering, diagrams, and cross-venue search.
+
 # Alligat0R: Pre-Training through Covisibility Segmentation for Relative Camera Pose Regression
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2503.07561](https://arxiv.org/abs/2503.07561)  
 **Code**: [https://github.com/thibautloiseau/alligat0r](https://github.com/thibautloiseau/alligat0r)  
 **Area**: Image Segmentation
-**Keywords**: Covisibility Segmentation, Pre-Training, Relative Pose Regression, CroCo, ViT
+**Keywords**: Covisibility Segmentation, Pre-Training, Relative Pose Regression, CroCo, ViT  
+**Web**: [https://en.papernotes.org/NeurIPS2025/segmentation/alligat0r_pre-training_through_co-visibility_segmentation_for_relative_camera_po/](https://en.papernotes.org/NeurIPS2025/segmentation/alligat0r_pre-training_through_co-visibility_segmentation_for_relative_camera_po/)  
 
 ## TL;DR
 This paper replaces CroCo's cross-view completion with covisibility segmentation as a stereo vision pre-training task, predicting per-pixel labels of "co-visible / occluded / out-of-view" for each pixel. The approach significantly outperforms CroCo in low-overlap scenarios and achieves a first-place overall success rate of 60.3% on the RUBIK benchmark.

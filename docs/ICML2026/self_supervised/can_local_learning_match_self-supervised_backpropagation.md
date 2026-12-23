@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 17d127ac224840af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/self_supervised/can_local_learning_match_self-supervised_backpropagation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/self_supervised/can_local_learning_match_self-supervised_backpropagation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can Local Learning Match Self-Supervised Backpropagation?
 
 **Conference**: ICML 2026  
@@ -21,6 +24,7 @@ content_hash: 17d127ac224840af
 **Code**: To be confirmed  
 **Area**: Self-Supervised/Representation Learning  
 **Keywords**: Local learning rules, self-supervised learning, backpropagation approximation, CLAPP++, biological plausibility  
+**Web**: [https://en.papernotes.org/ICML2026/self_supervised/can_local_learning_match_self-supervised_backpropagation/](https://en.papernotes.org/ICML2026/self_supervised/can_local_learning_match_self-supervised_backpropagation/)  
 
 ## TL;DR
 This paper theoretically proves that local self-supervised learning (local-SSL) can precisely achieve the gradient updates of global backpropagation (BP-SSL) in deep linear networks. Based on this insight, the authors propose CLAPP++ (introducing 2D spatial dependence and direct feedback), which achieves performance comparable to global BP-SSL on CIFAR-10/STL-10/Tiny ImageNet, setting a new SOTA for local-SSL.

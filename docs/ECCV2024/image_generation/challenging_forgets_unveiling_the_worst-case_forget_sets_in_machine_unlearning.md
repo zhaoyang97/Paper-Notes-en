@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 39fb7370266206d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/challenging_forgets_unveiling_the_worst-case_forget_sets_in_machine_unlearning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/challenging_forgets_unveiling_the_worst-case_forget_sets_in_machine_unlearning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Challenging Forgets: Unveiling the Worst-Case Forget Sets in Machine Unlearning
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.07362](https://arxiv.org/abs/2403.07362)  
 **Code**: [Yes](https://github.com/OPTML-Group/Unlearn-WorstCase)  
 **Area**: Trustworthy Machine Learning / Machine Unlearning  
-**Keywords**: machine unlearning, Bi-Level Optimization, Worst-Case Evaluation, Forget Set Selection, SignSGD
+**Keywords**: machine unlearning, Bi-Level Optimization, Worst-Case Evaluation, Forget Set Selection, SignSGD  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/challenging_forgets_unveiling_the_worst-case_forget_sets_in_machine_unlearning/](https://en.papernotes.org/ECCV2024/image_generation/challenging_forgets_unveiling_the_worst-case_forget_sets_in_machine_unlearning/)  
 
 ## TL;DR
 

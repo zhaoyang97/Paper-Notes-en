@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: be1aa32bedbd1bf3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/keep_it_sympl_symbolic_projective_layout_for_allocentric_spatial_reasoning_in_vi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/keep_it_sympl_symbolic_projective_layout_for_allocentric_spatial_reasoning_in_vi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Keep it SymPL: Symbolic Projective Layout for Allocentric Spatial Reasoning in Vision-Language Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jang_Keep_it_SymPL_Symbolic_Projective_Layout_for_Allocentric_Spatial_Reasoning_CVPR_2026_paper.html)  
 **Code**: https://airlabkhu.github.io/SymPL/ (Project Page)  
 **Area**: Multimodal VLM / Spatial Reasoning  
-**Keywords**: Allocentric Spatial Reasoning, Perspective Transformation, Symbolic Layout, Training-free, VLM Prompt Reconstruction
+**Keywords**: Allocentric Spatial Reasoning, Perspective Transformation, Symbolic Layout, Training-free, VLM Prompt Reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/keep_it_sympl_symbolic_projective_layout_for_allocentric_spatial_reasoning_in_vi/](https://en.papernotes.org/CVPR2026/vlm_reasoning/keep_it_sympl_symbolic_projective_layout_for_allocentric_spatial_reasoning_in_vi/)  
 
 ## TL;DR
 SymPL identifies that VLMs struggle with "allocentric" spatial reasoning (reasoning from the perspective of an object in the scene). It proposes a training-free approach to extract 3D information and rewrite such problems into a "symbolic layout problem" (e.g., "which colored dot falls in the yellow region") using four factors: Projection, Abstraction, Bipartition, and Localization. This converts difficult perspective transformations into simple "color region localization" tasks where VLMs naturally excel, leading to significant performance gains in both allocentric and egocentric tasks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: adc09c2d797a89da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/social_computing/toxitrace_gradient-aligned_training_for_explainable_chinese_toxicity_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/social_computing/toxitrace_gradient-aligned_training_for_explainable_chinese_toxicity_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # ToxiTrace: Gradient-Aligned Training for Explainable Chinese Toxicity Detection
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.12321](https://arxiv.org/abs/2604.12321)  
 **Code**: [https://huggingface.co/ArdLi/ToxiTrace](https://huggingface.co/ArdLi/ToxiTrace)  
 **Area**: Social Computing  
-**Keywords**: Chinese Toxicity Detection, Explainability, Gradient Constraint, Fine-grained Evidence Extraction, Contrastive Learning
+**Keywords**: Chinese Toxicity Detection, Explainability, Gradient Constraint, Fine-grained Evidence Extraction, Contrastive Learning  
+**Web**: [https://en.papernotes.org/ACL2026/social_computing/toxitrace_gradient-aligned_training_for_explainable_chinese_toxicity_detection/](https://en.papernotes.org/ACL2026/social_computing/toxitrace_gradient-aligned_training_for_explainable_chinese_toxicity_detection/)  
 
 ## TL;DR
 

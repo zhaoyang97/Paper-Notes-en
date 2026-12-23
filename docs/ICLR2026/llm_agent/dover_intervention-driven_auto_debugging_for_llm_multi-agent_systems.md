@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eb9a75b1d87bcbe9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/dover_intervention-driven_auto_debugging_for_llm_multi-agent_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/dover_intervention-driven_auto_debugging_for_llm_multi-agent_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # DoVer: Intervention-Driven Auto Debugging for LLM Multi-Agent Systems
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=mrEK16Jy6h](https://openreview.net/forum?id=mrEK16Jy6h)  
 **Code**: https://aka.ms/DoVer (Open source promised by the paper, subject to official release)  
 **Area**: LLM Agent  
-**Keywords**: Multi-agent systems, Auto debugging, Failure attribution, Intervention verification, Counterfactual replay
+**Keywords**: Multi-agent systems, Auto debugging, Failure attribution, Intervention verification, Counterfactual replay  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/dover_intervention-driven_auto_debugging_for_llm_multi-agent_systems/](https://en.papernotes.org/ICLR2026/llm_agent/dover_intervention-driven_auto_debugging_for_llm_multi-agent_systems/)  
 
 ## TL;DR
 DoVer upgrades the "log attribution" debugging paradigm for LLM multi-agent systems from "guessing the faulty agent/step" to "targeted intervention and replay verification" (Do-then-Verify). By segmenting failure trajectories into multiple trials, proposing hypotheses for each, and rewriting orchestrator instructions or plans for in-situ replay with milestone scoring, it successfully flips 18–28% of failure cases in GAIA / AssistantBench and achieves a 49% flip rate on GSMPlus.

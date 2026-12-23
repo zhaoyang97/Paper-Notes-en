@@ -16,13 +16,17 @@ tags:
 - Reinforcement Learning
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/allospatial_agentic_harness_framework_for_spatial_reasoning_in_foundation_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/allospatial_agentic_harness_framework_for_spatial_reasoning_in_foundation_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # AlloSpatial: Agentic Harness Framework for Spatial Reasoning in Foundation Models
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2606.08952](https://arxiv.org/abs/2606.08952)  
 **Code**: [https://github.com/Heathcliff-saku/AlloSpatial](https://github.com/Heathcliff-saku/AlloSpatial)  
 **Area**: VLM Reasoning  
-**Keywords**: Spatial Reasoning, Embodied Cognition, Allocentric Cognitive Map, Agentic Harness, Reinforcement Learning
+**Keywords**: Spatial Reasoning, Embodied Cognition, Allocentric Cognitive Map, Agentic Harness, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/vlm_reasoning/allospatial_agentic_harness_framework_for_spatial_reasoning_in_foundation_models/](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/allospatial_agentic_harness_framework_for_spatial_reasoning_in_foundation_models/)  
 
 ## TL;DR
 AlloSpatial introduces an agentic harness framework that translates egocentric video observations into queryable Allocentric-Spatial Trees (ASTs) via the World2Mind sandbox, internalizing decoupled evidence collection and cross-modal arbitration through harness-gated reinforcement learning.

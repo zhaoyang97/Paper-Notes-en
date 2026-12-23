@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ceb72871facf0629
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/time_series/competition-aware_cpc_forecasting_with_near-market_coverage/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/time_series/competition-aware_cpc_forecasting_with_near-market_coverage/) for clean math rendering, diagrams, and cross-venue search.
+
 # Competition-Aware CPC Forecasting with Near-Market Coverage
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.13059](https://arxiv.org/abs/2603.13059)  
 **Code**: TBD  
 **Area**: Time Series / Advertising Forecasting / Graph Neural Networks  
-**Keywords**: CPC Forecasting, Competition Proxies, Semantic Graphs, Time Series Foundation Models, Spatio-Temporal GNNs
+**Keywords**: CPC Forecasting, Competition Proxies, Semantic Graphs, Time Series Foundation Models, Spatio-Temporal GNNs  
+**Web**: [https://en.papernotes.org/CVPR2025/time_series/competition-aware_cpc_forecasting_with_near-market_coverage/](https://en.papernotes.org/CVPR2025/time_series/competition-aware_cpc_forecasting_with_near-market_coverage/)  
 
 ## TL;DR
 This work reformulates paid search CPC forecasting as a "forecasting under partially observable competition" problem. It approximates unobservable competitive states using three types of competition proxies: semantic neighborhoods (via Transformer embeddings), behavioral neighborhoods (via DTW alignment), and geographic intent. Evaluations on Google Ads data covering 1,811 keywords over 127 weeks demonstrate that competition-aware enhancements significantly outperform univariate and weak-context baselines in medium- to long-term forecasting (6/12 weeks).

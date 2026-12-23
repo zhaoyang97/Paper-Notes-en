@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 443af20dc076e93f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_pretraining/tokenization_is_sensitive_to_language_variation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_pretraining/tokenization_is_sensitive_to_language_variation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tokenization is Sensitive to Language Variation
 
 **Conference**: ACL2025  
 **arXiv**: [2502.15343](https://arxiv.org/abs/2502.15343)  
 **Code**: [nlpsoc/Tokenization-Language-Variation](https://github.com/nlpsoc/Tokenization-Language-Variation)  
 **Area**: LLM Pre-training  
-**Keywords**: tokenization, BPE, language variation, pre-tokenizer, vocabulary size, robustness, sensitivity
+**Keywords**: tokenization, BPE, language variation, pre-tokenizer, vocabulary size, robustness, sensitivity  
+**Web**: [https://en.papernotes.org/ACL2025/llm_pretraining/tokenization_is_sensitive_to_language_variation/](https://en.papernotes.org/ACL2025/llm_pretraining/tokenization_is_sensitive_to_language_variation/)  
 
 ## TL;DR
 

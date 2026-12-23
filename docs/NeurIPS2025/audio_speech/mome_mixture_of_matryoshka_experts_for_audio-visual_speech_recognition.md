@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e0a5c23559685a90
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/audio_speech/mome_mixture_of_matryoshka_experts_for_audio-visual_speech_recognition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/audio_speech/mome_mixture_of_matryoshka_experts_for_audio-visual_speech_recognition/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoME: Mixture of Matryoshka Experts for Audio-Visual Speech Recognition
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2510.04136](https://arxiv.org/abs/2510.04136)  
 **Code**: N/A  
 **Area**: Audio & Speech  
-**Keywords**: audio-visual speech recognition, Matryoshka representation learning, Mixture-of-Experts, elastic inference, LLM
+**Keywords**: audio-visual speech recognition, Matryoshka representation learning, Mixture-of-Experts, elastic inference, LLM  
+**Web**: [https://en.papernotes.org/NeurIPS2025/audio_speech/mome_mixture_of_matryoshka_experts_for_audio-visual_speech_recognition/](https://en.papernotes.org/NeurIPS2025/audio_speech/mome_mixture_of_matryoshka_experts_for_audio-visual_speech_recognition/)  
 
 ## TL;DR
 

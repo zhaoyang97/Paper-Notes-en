@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 66a7acea59ed019b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/object_detection/cq-dino_mitigating_gradient_dilution_via_category_queries_for_vast_vocabulary_ob/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/object_detection/cq-dino_mitigating_gradient_dilution_via_category_queries_for_vast_vocabulary_ob/) for clean math rendering, diagrams, and cross-venue search.
+
 # CQ-DINO: Mitigating Gradient Dilution via Category Queries for Vast Vocabulary Object Detection
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.18430](https://arxiv.org/abs/2503.18430)  
 **Code**: [https://github.com/FireRedTeam/CQ-DINO](https://github.com/FireRedTeam/CQ-DINO)  
 **Area**: Object Detection
-**Keywords**: Large-vocabulary detection, category queries, gradient dilution, V3Det, DINO
+**Keywords**: Large-vocabulary detection, category queries, gradient dilution, V3Det, DINO  
+**Web**: [https://en.papernotes.org/NeurIPS2025/object_detection/cq-dino_mitigating_gradient_dilution_via_category_queries_for_vast_vocabulary_ob/](https://en.papernotes.org/NeurIPS2025/object_detection/cq-dino_mitigating_gradient_dilution_via_category_queries_for_vast_vocabulary_ob/)  
 
 ## TL;DR
 

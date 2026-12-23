@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c6980761a46c89e3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/arithmattack_evaluating_robustness_of_llms_to_noisy_context_in_math_problem_solv/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/arithmattack_evaluating_robustness_of_llms_to_noisy_context_in_math_problem_solv/) for clean math rendering, diagrams, and cross-venue search.
+
 # ArithmAttack: Evaluating Robustness of LLMs to Noisy Context in Math Problem Solving
 
 **Conference**: ACL 2025  
 **arXiv**: [2501.08203](https://arxiv.org/abs/2501.08203)  
 **Code**: None  
 **Area**: LLM / Robustness  
-**Keywords**: LLM Robustness, Mathematical Reasoning, Adversarial Attack, Punctuation Noise, ArithmAttack
+**Keywords**: LLM Robustness, Mathematical Reasoning, Adversarial Attack, Punctuation Noise, ArithmAttack  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/arithmattack_evaluating_robustness_of_llms_to_noisy_context_in_math_problem_solv/](https://en.papernotes.org/ACL2025/llm_nlp/arithmattack_evaluating_robustness_of_llms_to_noisy_context_in_math_problem_solv/)  
 
 ## TL;DR
 This work proposes ArithmAttack, which evaluates the robustness of LLMs by randomly inserting punctuation marks into math problem contexts (without altering any words). It reveals that eight popular LLMs (including Llama3, Mistral, and DeepSeek) suffer significant performance degradation when facing such simple noise.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6c0342692b931f62
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/demystifying_robot_diffusion_policies_action_memorization_and_a_simple_lookup_ta/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/demystifying_robot_diffusion_policies_action_memorization_and_a_simple_lookup_ta/) for clean math rendering, diagrams, and cross-venue search.
+
 # Demystifying Robot Diffusion Policies: Action Memorization and a Simple Lookup Table Alternative
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=PL0tJOfm7I](https://openreview.net/forum?id=PL0tJOfm7I)  
 **Code**: https://stanfordmsl.github.io/alt/  
 **Area**: Robotics / Embodied AI  
-**Keywords**: Robot Imitation Learning, Diffusion Policy, Action Memorization, Lookup Table Policy, OOD Detection
+**Keywords**: Robot Imitation Learning, Diffusion Policy, Action Memorization, Lookup Table Policy, OOD Detection  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/demystifying_robot_diffusion_policies_action_memorization_and_a_simple_lookup_ta/](https://en.papernotes.org/ICLR2026/robotics/demystifying_robot_diffusion_policies_action_memorization_and_a_simple_lookup_ta/)  
 
 ## TL;DR
 

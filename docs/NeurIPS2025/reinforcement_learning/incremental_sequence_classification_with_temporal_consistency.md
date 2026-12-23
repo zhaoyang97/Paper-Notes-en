@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: edd2a02e01d9fe2a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/incremental_sequence_classification_with_temporal_consistency/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/incremental_sequence_classification_with_temporal_consistency/) for clean math rendering, diagrams, and cross-venue search.
+
 # Incremental Sequence Classification with Temporal Consistency
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.16548](https://arxiv.org/abs/2505.16548)  
 **Code**: None  
 **Area**: Reinforcement Learning / NLP
-**Keywords**: incremental classification, temporal consistency, temporal-difference learning, LLM verification, sequence classification
+**Keywords**: incremental classification, temporal consistency, temporal-difference learning, LLM verification, sequence classification  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/incremental_sequence_classification_with_temporal_consistency/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/incremental_sequence_classification_with_temporal_consistency/)  
 
 ## TL;DR
 

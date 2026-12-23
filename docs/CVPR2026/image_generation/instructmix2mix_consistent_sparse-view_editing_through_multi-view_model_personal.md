@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f85c1d9304240395
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/instructmix2mix_consistent_sparse-view_editing_through_multi-view_model_personal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/instructmix2mix_consistent_sparse-view_editing_through_multi-view_model_personal/) for clean math rendering, diagrams, and cross-venue search.
+
 # InstructMix2Mix: Consistent Sparse-View Editing Through Multi-View Model Personalization
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gilo_InstructMix2Mix_Consistent_Sparse-View_Editing_Through_Multi-View_Model_Personalization_CVPR_2026_paper.html)  
 **Code**: Project Page (Mentioned in the paper, refer to the original text for the specific URL⚠️)  
 **Area**: Diffusion Models / Image Editing / Multi-view Consistency  
-**Keywords**: Multi-view editing, Sparse-view, Score Distillation Sampling, Model personalization, Cross-view attention
+**Keywords**: Multi-view editing, Sparse-view, Score Distillation Sampling, Model personalization, Cross-view attention  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/instructmix2mix_consistent_sparse-view_editing_through_multi-view_model_personal/](https://en.papernotes.org/CVPR2026/image_generation/instructmix2mix_consistent_sparse-view_editing_through_multi-view_model_personal/)  
 
 ## TL;DR
 This work distills the editing capabilities of a single-image instruction editor (InstructPix2Pix) into a pre-trained multi-view diffusion model (SEVA) via Score Distillation Sampling (SDS). The latter's data-driven 3D prior serves as an "integrator," enabling consistent cross-view image editing even with only a few sparse views.

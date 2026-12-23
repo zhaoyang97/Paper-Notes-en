@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: de8ebdcac00ed5ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/functional_scaling_laws_in_kernel_regression_loss_dynamics_and_learning_rate_sch/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/functional_scaling_laws_in_kernel_regression_loss_dynamics_and_learning_rate_sch/) for clean math rendering, diagrams, and cross-venue search.
+
 # Functional Scaling Laws in Kernel Regression: Loss Dynamics and Learning Rate Schedules
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2509.19189](https://arxiv.org/abs/2509.19189)  
 **Code**: None  
 **Area**: Optimization  
-**Keywords**: scaling law, learning rate schedule, kernel regression, loss dynamics, WSD schedule
+**Keywords**: scaling law, learning rate schedule, kernel regression, loss dynamics, WSD schedule  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/functional_scaling_laws_in_kernel_regression_loss_dynamics_and_learning_rate_sch/](https://en.papernotes.org/NeurIPS2025/optimization/functional_scaling_laws_in_kernel_regression_loss_dynamics_and_learning_rate_sch/)  
 
 ## TL;DR
 This work establishes Functional Scaling Laws (FSL) in power-law kernel regression models. By introducing the concept of "intrinsic time," it uniformly characterizes the full loss trajectory under any learning rate schedule. Explicit scaling relationships under constant, exponential decay, and WSD schedules are derived in both data-limited and compute-limited regimes, theoretically explaining the empirical superiority of WSD over pure decay.

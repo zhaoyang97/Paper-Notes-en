@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b64e2bed931f9817
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/fastgha_generalized_few-shot_3d_gaussian_head_avatars_with_real-time_animation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/fastgha_generalized_few-shot_3d_gaussian_head_avatars_with_real-time_animation/) for clean math rendering, diagrams, and cross-venue search.
+
 # FastGHA: Generalized Few-Shot 3D Gaussian Head Avatars with Real-Time Animation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.13837](https://arxiv.org/abs/2601.13837)  
 **Code**: To be confirmed  
 **Area**: Human Understanding  
-**Keywords**: 3D Gaussian Splatting, head avatar, few-shot, real-time animation, feed-forward
+**Keywords**: 3D Gaussian Splatting, head avatar, few-shot, real-time animation, feed-forward  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/fastgha_generalized_few-shot_3d_gaussian_head_avatars_with_real-time_animation/](https://en.papernotes.org/ICLR2026/human_understanding/fastgha_generalized_few-shot_3d_gaussian_head_avatars_with_real-time_animation/)  
 
 ## TL;DR
 Ours proposes FastGHA, a feed-forward few-shot 3D Gaussian head avatar framework. It reconstructs animatable 3D Gaussian heads from 4 arbitrary expression/viewpoint images in ~1 second, supports real-time animation at 62 FPS, and achieves a PSNR of 22.5 dB on Ava-256 (surpassing Avat3r's 20.7 dB while being 7.75x faster).

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 581215ad9bd54710
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/da-mamba_learning_domain-aware_state_space_model_for_global-local_alignment_in_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/da-mamba_learning_domain-aware_state_space_model_for_global-local_alignment_in_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # DA-Mamba: Learning Domain-Aware State Space Model for Global-Local Alignment in Domain Adaptive Object Detection
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.18757](https://arxiv.org/abs/2603.18757)  
 **Code**: To be confirmed  
 **Area**: Object Detection  
-**Keywords**: Domain Adaptive Object Detection, State Space Model, Mamba, Global-Local Alignment, Feature Alignment, CNN-SSM Hybrid Architecture
+**Keywords**: Domain Adaptive Object Detection, State Space Model, Mamba, Global-Local Alignment, Feature Alignment, CNN-SSM Hybrid Architecture  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/da-mamba_learning_domain-aware_state_space_model_for_global-local_alignment_in_d/](https://en.papernotes.org/CVPR2026/object_detection/da-mamba_learning_domain-aware_state_space_model_for_global-local_alignment_in_d/)  
 
 ## TL;DR
 

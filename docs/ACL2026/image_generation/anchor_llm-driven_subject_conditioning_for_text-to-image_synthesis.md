@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 808049132f6c128d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/image_generation/anchor_llm-driven_subject_conditioning_for_text-to-image_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/image_generation/anchor_llm-driven_subject_conditioning_for_text-to-image_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # ANCHOR: LLM-driven Subject Conditioning for Text-to-Image Synthesis
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: 808049132f6c128d
 **Code**: Unconfirmed in summary cache  
 **Area**: Image Generation / Text-to-Image  
 **Keywords**: Text-to-Image, Subject Conditioning, News Image-Text, Abstract caption, SAFE  
+**Web**: [https://en.papernotes.org/ACL2026/image_generation/anchor_llm-driven_subject_conditioning_for_text-to-image_synthesis/](https://en.papernotes.org/ACL2026/image_generation/anchor_llm-driven_subject_conditioning_for_text-to-image_synthesis/)  
 
 ## TL;DR
 This paper proposes the ANCHOR dataset, featuring 70K+ abstract captions from 5 news outlets to expose T2I model failures in multi-subject, contextual reasoning, and fine-grained grounding. It introduces SAFE, which utilizes LLMs to extract key subjects and reinforces subject representations at the embedding layer to enhance image-text consistency.

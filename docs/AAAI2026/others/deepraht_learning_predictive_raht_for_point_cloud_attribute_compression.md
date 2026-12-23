@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0dbe14ccba2dfa1f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/deepraht_learning_predictive_raht_for_point_cloud_attribute_compression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/deepraht_learning_predictive_raht_for_point_cloud_attribute_compression/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeepRAHT: Learning Predictive RAHT for Point Cloud Attribute Compression
 
 **Conference**: AAAI 2026  
 **arXiv**: [2601.12255](https://arxiv.org/abs/2601.12255)  
 **Code**: [Available](https://github.com/zb12138/DeepRAHT)  
 **Area**: Others  
-**Keywords**: Point cloud compression, attribute compression, RAHT, end-to-end learning, variable bitrate
+**Keywords**: Point cloud compression, attribute compression, RAHT, end-to-end learning, variable bitrate  
+**Web**: [https://en.papernotes.org/AAAI2026/others/deepraht_learning_predictive_raht_for_point_cloud_attribute_compression/](https://en.papernotes.org/AAAI2026/others/deepraht_learning_predictive_raht_for_point_cloud_attribute_compression/)  
 
 ## TL;DR
 

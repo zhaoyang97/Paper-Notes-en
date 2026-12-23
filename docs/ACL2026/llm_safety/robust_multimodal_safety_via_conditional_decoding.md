@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c8f1c788bee48b7b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/robust_multimodal_safety_via_conditional_decoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/robust_multimodal_safety_via_conditional_decoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust Multimodal Safety via Conditional Decoding
 
 **Conference**: ACL2026  
 **arXiv**: [2604.00310](https://arxiv.org/abs/2604.00310)  
 **Code**: No public code provided in the paper  
 **Area**: Multimodal Safety / Speech Language Models / Safety Alignment  
-**Keywords**: Multimodal Jailbreak Defense, Conditional Decoding, Safety Attention, Qwen2.5-Omni, CASA
+**Keywords**: Multimodal Jailbreak Defense, Conditional Decoding, Safety Attention, Qwen2.5-Omni, CASA  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/robust_multimodal_safety_via_conditional_decoding/](https://en.papernotes.org/ACL2026/llm_safety/robust_multimodal_safety_via_conditional_decoding/)  
 
 ## TL;DR
 This paper proposes the CASA conditional decoding framework, which requires multimodal models to predict a safety token before generating a response. By using a safety attention mechanism to amplify malicious signals, the framework reduces the average attack success rate by over 97% across text, vision, and audio jailbreak benchmarks while maintaining the multimodal capabilities for benign inputs.

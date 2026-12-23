@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3772571d9713020f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/conceptual_belief-informed_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/conceptual_belief-informed_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Conceptual Belief-Informed Reinforcement Learning
 
 **Conference**: ICML 2025  
 **arXiv**: [2410.01739](https://arxiv.org/abs/2410.01739)  
 **Code**: None  
 **Area**: Reinforcement Learning  
-**Keywords**: Sample Efficiency, Conceptual Abstraction, Bayesian Prior, Human Cognition-Inspired, Experience Utilization
+**Keywords**: Sample Efficiency, Conceptual Abstraction, Bayesian Prior, Human Cognition-Inspired, Experience Utilization  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/conceptual_belief-informed_reinforcement_learning/](https://en.papernotes.org/ICML2025/reinforcement_learning/conceptual_belief-informed_reinforcement_learning/)  
 
 ## TL;DR
 Proposes HI-RL (Human Intelligence-RL), which integrates conceptual abstraction and probabilistic prior belief mechanisms from cognitive science into RL. It extracts high-level concepts from experience and constructs concept-associated adaptive priors to guide value function/policy updates, consistently improving the sample efficiency of DQN/PPO/SAC/TD3 as an algorithm-agnostic plug-in.

@@ -16,9 +16,13 @@ date: 2026-05-08
 content_hash: b2c53d780edad31d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/self_supervised/contextures_representations_from_contexts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/self_supervised/contextures_representations_from_contexts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Contextures: Representations from Contexts
 
-**Conference**: ICML 2025
+**Conference**: ICML 2025  
+**Web**: [https://en.papernotes.org/ICML2025/self_supervised/contextures_representations_from_contexts/](https://en.papernotes.org/ICML2025/self_supervised/contextures_representations_from_contexts/)  
 
 **arXiv**: [2505.01557](https://arxiv.org/abs/2505.01557)
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8a5aef3142b02014
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/easycraft_avatar_crafting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/easycraft_avatar_crafting/) for clean math rendering, diagrams, and cross-venue search.
+
 # EasyCraft: A Robust and Efficient Framework for Automatic Avatar Crafting
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.01158](https://arxiv.org/abs/2503.01158)  
 **Code**: None  
 **Area**: Image Generation / Game Character Customization  
-**Keywords**: Virtual Character Creation, Automatic Avatar Crafting, Self-Supervised Learning, ViT Encoder, Text-to-Character
+**Keywords**: Virtual Character Creation, Automatic Avatar Crafting, Self-Supervised Learning, ViT Encoder, Text-to-Character  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/easycraft_avatar_crafting/](https://en.papernotes.org/CVPR2025/image_generation/easycraft_avatar_crafting/)  
 
 ## TL;DR
 

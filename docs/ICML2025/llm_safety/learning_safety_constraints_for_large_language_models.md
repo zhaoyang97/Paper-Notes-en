@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: b2dc86471dc5a344
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/learning_safety_constraints_for_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/learning_safety_constraints_for_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Safety Constraints for Large Language Models
 
 **Conference**: ICML 2025 Spotlight  
 **arXiv**: [2505.24445](https://arxiv.org/abs/2505.24445)  
 **Code**: [https://github.com/lasgroup/SafetyPolytope](https://github.com/lasgroup/SafetyPolytope)  
 **Area**: ai_safety (LLM safety control / inference-time alignment)  
-**Keywords**: LLM safety, Safety Polytope, CMDP, Representation Steering, Adversarial Robustness
+**Keywords**: LLM safety, Safety Polytope, CMDP, Representation Steering, Adversarial Robustness  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/learning_safety_constraints_for_large_language_models/](https://en.papernotes.org/ICML2025/llm_safety/learning_safety_constraints_for_large_language_models/)  
 
 ## TL;DR
 The paper proposes SaP (Safety Polytope): it learns a "safety polytope" in the representation space of LLMs and geometrically steers unsafe generation trajectories back into the safe region during inference, achieving interpretable safety constraints without shifting model weights.

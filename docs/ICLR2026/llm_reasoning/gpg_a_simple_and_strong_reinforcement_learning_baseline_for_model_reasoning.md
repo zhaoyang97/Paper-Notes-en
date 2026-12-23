@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4ed8f831db6fb917
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/gpg_a_simple_and_strong_reinforcement_learning_baseline_for_model_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/gpg_a_simple_and_strong_reinforcement_learning_baseline_for_model_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # GPG: A Simple and Strong Reinforcement Learning Baseline for Model Reasoning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 4ed8f831db6fb917
 **Code**: [https://github.com/AMAP-ML/GPG](https://github.com/AMAP-ML/GPG)  
 **Area**: LLM Reasoning / RL Post-training  
 **Keywords**: Policy Gradient, GRPO, Reasoning RL, Gradient Estimation Bias, RLHF Simplification  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/gpg_a_simple_and_strong_reinforcement_learning_baseline_for_model_reasoning/](https://en.papernotes.org/ICLR2026/llm_reasoning/gpg_a_simple_and_strong_reinforcement_learning_baseline_for_model_reasoning/)  
 
 ## TL;DR
 GPG (Group Policy Gradient) returns to the most basic policy gradient, directly optimizing the original RL objective—eliminating the critic, reference model, KL constraints, and surrogate loss, while retaining only group-mean normalization and a gradient debiasing correction, consistently outperforming GRPO in math and multimodal reasoning tasks.

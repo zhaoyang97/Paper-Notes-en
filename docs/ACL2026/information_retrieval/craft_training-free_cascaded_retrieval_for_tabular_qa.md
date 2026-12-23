@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 41c1e7f8afff833b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/craft_training-free_cascaded_retrieval_for_tabular_qa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/craft_training-free_cascaded_retrieval_for_tabular_qa/) for clean math rendering, diagrams, and cross-venue search.
+
 # CRAFT: Training-Free Cascaded Retrieval for Tabular QA
 
 **Conference**: ACL 2026  
 **arXiv**: [2505.14984](https://arxiv.org/abs/2505.14984)  
 **Code**: [Project Page](https://coral-lab-asu.github.io/CRAFT/)  
 **Area**: Information Retrieval / Table Question Answering  
-**Keywords**: Table Retrieval, Cascaded Retrieval, Zero-shot, Table QA, Training-free
+**Keywords**: Table Retrieval, Cascaded Retrieval, Zero-shot, Table QA, Training-free  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/craft_training-free_cascaded_retrieval_for_tabular_qa/](https://en.papernotes.org/ACL2026/information_retrieval/craft_training-free_cascaded_retrieval_for_tabular_qa/)  
 
 ## TL;DR
 

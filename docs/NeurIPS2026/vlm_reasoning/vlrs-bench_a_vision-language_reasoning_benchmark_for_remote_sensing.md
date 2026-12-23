@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 2602070450000000
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/vlrs-bench_a_vision-language_reasoning_benchmark_for_remote_sensing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/vlrs-bench_a_vision-language_reasoning_benchmark_for_remote_sensing/) for clean math rendering, diagrams, and cross-venue search.
+
 # VLRS-Bench: A Vision-Language Reasoning Benchmark for Remote Sensing
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 2602070450000000
 **OpenReview**: [https://openreview.net/forum?id=2gu0vq1mXX](https://openreview.net/forum?id=2gu0vq1mXX)  
 **Code**: [https://github.com/MiliLab/VLRS-Bench](https://github.com/MiliLab/VLRS-Bench)  
 **Area**: Multimodal Reasoning  
-**Keywords**: remote sensing VLM, multimodal complex reasoning, spatiotemporal evolution benchmark, geospatial priors, cognition decision prediction
+**Keywords**: remote sensing VLM, multimodal complex reasoning, spatiotemporal evolution benchmark, geospatial priors, cognition decision prediction  
+**Web**: [https://en.papernotes.org/NeurIPS2026/vlm_reasoning/vlrs-bench_a_vision-language_reasoning_benchmark_for_remote_sensing/](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/vlrs-bench_a_vision-language_reasoning_benchmark_for_remote_sensing/)  
 
 ## TL;DR
 To overcome the severe perception bias in existing remote sensing vision-language benchmarks, VLRS-Bench establishes the first dedicated complex reasoning benchmark structured across Cognition, Decision, and Prediction, spanning 14 subtasks and 2,000 expert-verified QA pairs.

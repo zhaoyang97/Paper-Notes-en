@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 6bfae5365b1abf78
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/audio_speech/dialectal_coverage_and_generalization_in_arabic_speech_recognition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/audio_speech/dialectal_coverage_and_generalization_in_arabic_speech_recognition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dialectal Coverage and Generalization in Arabic Speech Recognition
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 6bfae5365b1abf78
 **Code**: [mbzuai-nlp/ArTST](https://github.com/mbzuai-nlp/ArTST)  
 **Area**: Audio & Speech / Speech Recognition  
 **Keywords**: Arabic ASR, Dialectal Speech, Multi-Dialectal Pre-Training, Code-Switching, ArTST  
+**Web**: [https://en.papernotes.org/ACL2025/audio_speech/dialectal_coverage_and_generalization_in_arabic_speech_recognition/](https://en.papernotes.org/ACL2025/audio_speech/dialectal_coverage_and_generalization_in_arabic_speech_recognition/)  
 
 ## TL;DR
 

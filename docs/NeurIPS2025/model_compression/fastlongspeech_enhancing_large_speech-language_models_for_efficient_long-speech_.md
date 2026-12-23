@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d3abe5880937ebb4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/fastlongspeech_enhancing_large_speech-language_models_for_efficient_long-speech_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/fastlongspeech_enhancing_large_speech-language_models_for_efficient_long-speech_/) for clean math rendering, diagrams, and cross-venue search.
+
 # FastLongSpeech: Enhancing Large Speech-Language Models for Efficient Long-Speech Processing
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.14815](https://arxiv.org/abs/2507.14815)  
 **Code**: Available (github.com/ictnlp/FastLongSpeech)  
 **Area**: Model Compression / Speech Model Efficiency
-**Keywords**: speech compression, long-speech processing, iterative fusion, CTC, dynamic compression training
+**Keywords**: speech compression, long-speech processing, iterative fusion, CTC, dynamic compression training  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/fastlongspeech_enhancing_large_speech-language_models_for_efficient_long-speech_/](https://en.papernotes.org/NeurIPS2025/model_compression/fastlongspeech_enhancing_large_speech-language_models_for_efficient_long-speech_/)  
 
 ## TL;DR
 

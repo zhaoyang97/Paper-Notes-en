@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 75d6330f5835816c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/cardiocomposer_leveraging_differentiable_geometry_for_compositional_control_of_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/cardiocomposer_leveraging_differentiable_geometry_for_compositional_control_of_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # CardioComposer: Leveraging Differentiable Geometry for Compositional Control of Anatomical Diffusion Models
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=JyboUMeEUi](https://openreview.net/forum?id=JyboUMeEUi)  
 **Code**: https://github.com/kkadry/CardioComposer  
 **Area**: Medical Imaging / Diffusion Models  
-**Keywords**: Anatomical Generation, Geometric Guidance, Differentiable Geometric Moments, Energy Guidance, Compositional Control
+**Keywords**: Anatomical Generation, Geometric Guidance, Differentiable Geometric Moments, Energy Guidance, Compositional Control  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/cardiocomposer_leveraging_differentiable_geometry_for_compositional_control_of_a/](https://en.papernotes.org/ICLR2026/medical_imaging/cardiocomposer_leveraging_differentiable_geometry_for_compositional_control_of_a/)  
 
 ## TL;DR
 CardioComposer formulates "size, position, and shape" as differentiable losses based on voxel-based geometric moments. It applies energy guidance (gradient correction) during the sampling process of an unconditional 3D anatomical diffusion model to achieve decoupled and compositional geometric control of various anatomical sub-structures (e.g., in the heart) without retraining.

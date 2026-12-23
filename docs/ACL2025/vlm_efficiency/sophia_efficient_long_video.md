@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 6506f6cbc97cdfef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/vlm_efficiency/sophia_efficient_long_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/vlm_efficiency/sophia_efficient_long_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sharper and Faster mean Better: Towards More Efficient Vision-Language Model for Hour-scale Long Video Understanding
 
 **Conference**: ACL 2025 (Long Paper)  
 **Code**: [HuggingFace](https://huggingface.co/Tao-tse/Sophia)  
 **Area**: Multimodal VLM / Video Understanding / Efficient Inference  
 **Keywords**: Long Video Understanding, Shot-adaptive Frame Pruning, Hierarchical Attention, Shot Detection, Sparse Attention  
+**Web**: [https://en.papernotes.org/ACL2025/vlm_efficiency/sophia_efficient_long_video/](https://en.papernotes.org/ACL2025/vlm_efficiency/sophia_efficient_long_video/)  
 
 ## TL;DR
 Proposes the Sophia model to handle hour-scale long videos: accurately selects query-relevant frames via Shot-adaptive Frame Pruning (a two-stage frame pruning based on shot segmentation), and replaces full attention with Hierarchical Attention of $O(N)$ complexity. It achieves state-of-the-art (SOTA) performance on 6 out of 8 long video benchmarks, while requiring only 1/8.5 of the attention FLOPs compared to InternVL2.

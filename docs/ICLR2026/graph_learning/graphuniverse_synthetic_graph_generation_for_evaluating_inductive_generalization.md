@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d20637aab9a486d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/graphuniverse_synthetic_graph_generation_for_evaluating_inductive_generalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/graphuniverse_synthetic_graph_generation_for_evaluating_inductive_generalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # GraphUniverse: Synthetic Graph Generation for Evaluating Inductive Generalization
 
 **Conference**: ICLR2026  
 **arXiv**: [2509.21097](https://arxiv.org/abs/2509.21097)  
 **Code**: [GitHub](https://github.com/LouisVanLangendonck/GraphUniverse)  
 **Area**: Graph Learning  
-**Keywords**: synthetic graph generation, inductive generalization, graph benchmarking, stochastic block model, distribution shift
+**Keywords**: synthetic graph generation, inductive generalization, graph benchmarking, stochastic block model, distribution shift  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/graphuniverse_synthetic_graph_generation_for_evaluating_inductive_generalization/](https://en.papernotes.org/ICLR2026/graph_learning/graphuniverse_synthetic_graph_generation_for_evaluating_inductive_generalization/)  
 
 ## TL;DR
 The authors propose GraphUniverse, a framework for generating graph families with persistent semantic communities across a global universe. This allows for the first systematic evaluation of inductive generalization capability in graph learning models, revealing the critical finding that transductive performance does not reliably predict inductive generalization capacity.

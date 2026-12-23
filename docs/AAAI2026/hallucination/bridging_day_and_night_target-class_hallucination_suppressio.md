@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 93a766bc20d9dc88
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/hallucination/bridging_day_and_night_target-class_hallucination_suppressio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/hallucination/bridging_day_and_night_target-class_hallucination_suppressio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging Day and Night: Target-Class Hallucination Suppression in Unpaired Image Translation
 
 **Conference**: AAAI 2026 (Oral)
 **arXiv**: [2602.15383](https://arxiv.org/abs/2602.15383)  
 **Code**: Unavailable  
 **Area**: Hallucination Detection
-**Keywords**: Day-to-night translation, hallucination suppression, Schrödinger Bridge, SAM2 pseudo-labels, prototype contrastive learning
+**Keywords**: Day-to-night translation, hallucination suppression, Schrödinger Bridge, SAM2 pseudo-labels, prototype contrastive learning  
+**Web**: [https://en.papernotes.org/AAAI2026/hallucination/bridging_day_and_night_target-class_hallucination_suppressio/](https://en.papernotes.org/AAAI2026/hallucination/bridging_day_and_night_target-class_hallucination_suppressio/)  
 
 ## TL;DR
 This paper is the first to systematically address the "target-class hallucination" problem in unpaired day-to-night image translation. By combining a dual-head discriminator (style head + SAM2 pseudo-label segmentation head) for hallucination detection and class-prototype contrastive learning for suppression, the method improves mAP from 15.08 to 17.40 (+15.5%) on BDD100K day-to-night domain adaptation detection, with traffic light AP improving by 31.7%.

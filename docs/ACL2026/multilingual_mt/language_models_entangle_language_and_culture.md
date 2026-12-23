@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fec96d7475d638eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/language_models_entangle_language_and_culture/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/language_models_entangle_language_and_culture/) for clean math rendering, diagrams, and cross-venue search.
+
 # Language Models Entangle Language and Culture
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.15337](https://arxiv.org/abs/2601.15337)  
 **Code**: None  
 **Area**: Multilingual / Cultural Bias  
-**Keywords**: Multilingual LLMs, Cultural Bias, Language-Culture Entanglement, LLM Evaluation, Fairness
+**Keywords**: Multilingual LLMs, Cultural Bias, Language-Culture Entanglement, LLM Evaluation, Fairness  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/language_models_entangle_language_and_culture/](https://en.papernotes.org/ACL2026/multilingual_mt/language_models_entangle_language_and_culture/)  
 
 ## TL;DR
 

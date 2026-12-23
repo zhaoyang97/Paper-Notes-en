@@ -14,6 +14,9 @@ content_hash: e99b3049b8350ad5
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/autonomous_driving/drive3r_block-wise_streaming_geometric_foundation_models_for_autonomous_driving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/autonomous_driving/drive3r_block-wise_streaming_geometric_foundation_models_for_autonomous_driving/) for clean math rendering, diagrams, and cross-venue search.
+
 # Drive3R: Block-wise Streaming Geometric Foundation Models for Autonomous Driving
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=4hJ82iauw9](https://openreview.net/forum?id=4hJ82iauw9)  
 **Paper**: [Project Page](https://silence-ai423.github.io/Drive3R/)  
 **Area**: Autonomous Driving  
-**Keywords**: Geometric Foundation Models, Block-wise Streaming, Dense 3D Reconstruction, Confidence-Aware Re-Anchoring, Autonomous Driving Simulation
+**Keywords**: Geometric Foundation Models, Block-wise Streaming, Dense 3D Reconstruction, Confidence-Aware Re-Anchoring, Autonomous Driving Simulation  
+**Web**: [https://en.papernotes.org/ICLR2027/autonomous_driving/drive3r_block-wise_streaming_geometric_foundation_models_for_autonomous_driving/](https://en.papernotes.org/ICLR2027/autonomous_driving/drive3r_block-wise_streaming_geometric_foundation_models_for_autonomous_driving/)  
 
 ## TL;DR
 Drive3R introduces a block-wise streaming geometric foundation model for long-horizon autonomous driving that pairs intra-block bidirectional / inter-block KV-cached causal attention with confidence-aware dynamic $\mathrm{SE}(3)$ re-anchoring, surpassing offline, per-frame streaming, and chunk-then-align baselines on nuScenes, Waymo, and KITTI.

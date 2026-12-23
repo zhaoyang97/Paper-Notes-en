@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: dbc0f808dea9f898
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/multimodal_llms_as_customized_reward_models_for_text-to-image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/multimodal_llms_as_customized_reward_models_for_text-to-image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multimodal LLMs as Customized Reward Models for Text-to-Image Generation
 
 **Conference**: ICCV2025  
@@ -22,6 +25,7 @@ content_hash: dbc0f808dea9f898
 **Code**: [GitHub](https://github.com/sjz5202/LLaVAReward)  
 **Area**: Multimodal VLM  
 **Keywords**: reward model, text-to-image generation, multimodal evaluation, preference learning, inference-time scaling  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/multimodal_llms_as_customized_reward_models_for_text-to-image_generation/](https://en.papernotes.org/ICCV2025/multimodal_vlm/multimodal_llms_as_customized_reward_models_for_text-to-image_generation/)  
 
 ## TL;DR
 

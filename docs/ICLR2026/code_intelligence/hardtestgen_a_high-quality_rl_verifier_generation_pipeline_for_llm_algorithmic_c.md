@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a4e32d27fa4e7a85
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/hardtestgen_a_high-quality_rl_verifier_generation_pipeline_for_llm_algorithmic_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/hardtestgen_a_high-quality_rl_verifier_generation_pipeline_for_llm_algorithmic_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # HARDTESTGEN: A High-Quality RL Verifier Generation Pipeline for LLM Algorithmic Coding
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: a4e32d27fa4e7a85
 **Code**: [https://leililab.github.io/HardTests/](https://leililab.github.io/HardTests/)  
 **Area**: code_intelligence  
 **Keywords**: test case synthesis, code verifier, RLVR, competitive programming, post-training  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/hardtestgen_a_high-quality_rl_verifier_generation_pipeline_for_llm_algorithmic_c/](https://en.papernotes.org/ICLR2026/code_intelligence/hardtestgen_a_high-quality_rl_verifier_generation_pipeline_for_llm_algorithmic_c/)  
 
 ## TL;DR
 Addressing algorithmic coding, the HARDTESTGEN pipeline is proposed—synthesizing "generator programs" via LLMs instead of direct test generation. Combined with multi-oracle consensus filtering, it creates HARDTESTS (26.6k problems), a high-quality dataset with 11% higher precision, proving that verifier quality directly determines the effectiveness of rejection sampling and RL post-training.

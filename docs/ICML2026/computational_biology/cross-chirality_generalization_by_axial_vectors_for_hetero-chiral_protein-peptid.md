@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a15d2dda66bf6654
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/computational_biology/cross-chirality_generalization_by_axial_vectors_for_hetero-chiral_protein-peptid/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/computational_biology/cross-chirality_generalization_by_axial_vectors_for_hetero-chiral_protein-peptid/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-Chirality Generalization by Axial Vectors for Hetero-Chiral Protein-Peptide Interaction Design
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: a15d2dda66bf6654
 **Code**: https://github.com/YZY010418/PepMirror  
 **Area**: Scientific Computing / Protein-Peptide Design / Equivariant Neural Networks  
 **Keywords**: D-peptide design, axial vectors, $SE(3)$ equivariance, mirror enantiomers, latent space diffusion  
+**Web**: [https://en.papernotes.org/ICML2026/computational_biology/cross-chirality_generalization_by_axial_vectors_for_hetero-chiral_protein-peptid/](https://en.papernotes.org/ICML2026/computational_biology/cross-chirality_generalization_by_axial_vectors_for_hetero-chiral_protein-peptid/)  
 
 ## TL;DR
 This paper proposes AFI (Axial Feature Injection), which injects axial vector features into the polar vector channels of $E(3)$-equivariant scalarized models via linear mixing to reduce them to $SE(3)$-equivariance and enable chirality sensitivity. By applying this to UniMoMo, the authors developed PepMirror, which generates hetero-chiral (D-L) peptide binders in a zero-shot manner using only homo-chiral (L-L) training data. Wet-lab experiments on the CD38 target validated it as the first experimentally confirmed AI de novo D-peptide design framework.

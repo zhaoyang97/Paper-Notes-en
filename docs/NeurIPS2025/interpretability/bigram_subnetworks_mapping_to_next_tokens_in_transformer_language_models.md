@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 11d1af261a7001eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/bigram_subnetworks_mapping_to_next_tokens_in_transformer_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/bigram_subnetworks_mapping_to_next_tokens_in_transformer_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bigram Subnetworks: Mapping to Next Tokens in Transformer Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2504.15471](https://arxiv.org/abs/2504.15471)  
 **Code**: [https://github.com/tylerachang/bigram-subnetworks](https://github.com/tylerachang/bigram-subnetworks)  
 **Area**: Interpretability
-**Keywords**: Bigram Subnetworks, Mechanistic Interpretability, Continuous Sparsification, Residual Stream, Minimal Circuit
+**Keywords**: Bigram Subnetworks, Mechanistic Interpretability, Continuous Sparsification, Residual Stream, Minimal Circuit  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/bigram_subnetworks_mapping_to_next_tokens_in_transformer_language_models/](https://en.papernotes.org/NeurIPS2025/interpretability/bigram_subnetworks_mapping_to_next_tokens_in_transformer_language_models/)  
 
 ## TL;DR
 Using continuous sparsification, the authors identify bigram subnetworks containing only ~10M parameters within Transformer language models. These subnetworks are concentrated in the first MLP layer, suffice to reproduce bigram predictions ($r>0.95$), and cause dramatic performance degradation when ablated — demonstrating that they constitute minimal next-token prediction circuits that are both necessary and sufficient in language models.

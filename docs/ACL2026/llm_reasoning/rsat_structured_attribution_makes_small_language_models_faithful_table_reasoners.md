@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cd082beba1657806
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/rsat_structured_attribution_makes_small_language_models_faithful_table_reasoners/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/rsat_structured_attribution_makes_small_language_models_faithful_table_reasoners/) for clean math rendering, diagrams, and cross-venue search.
+
 # RSAT: Structured Attribution Makes Small Language Models Faithful Table Reasoners
 
 **Conference**: ACL2026  
 **arXiv**: [2605.00199](https://arxiv.org/abs/2605.00199)  
 **Code**: https://github.com/JugalGajjar/RSAT  
 **Area**: LLM Reasoning / Table QA / Explainable Attribution  
-**Keywords**: Table Reasoning, Cell-level Citation, GRPO, Faithfulness, Small Language Models
+**Keywords**: Table Reasoning, Cell-level Citation, GRPO, Faithfulness, Small Language Models  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/rsat_structured_attribution_makes_small_language_models_faithful_table_reasoners/](https://en.papernotes.org/ACL2026/llm_reasoning/rsat_structured_attribution_makes_small_language_models_faithful_table_reasoners/)  
 
 ## TL;DR
 RSAT utilizes "SFT in structured citation format + GRPO with NLI faithfulness as the core reward" to train 1B-8B small language models. This approach enables table QA to not only provide answers but also bind each reasoning step to specific table cells, increasing average faithfulness from 0.224 in SFT to 0.826.

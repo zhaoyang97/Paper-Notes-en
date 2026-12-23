@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fec620a2f5d06479
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/audio_speech/aligning_spoken_dialogue_models_from_user_interactions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/audio_speech/aligning_spoken_dialogue_models_from_user_interactions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Aligning Spoken Dialogue Models from User Interactions
 
 **Conference**: ICML2025  
 **arXiv**: [2506.21463](https://arxiv.org/abs/2506.21463)  
 **Code**: None  
 **Area**: Image Segmentation  
-**Keywords**: Full-duplex spoken dialogue, preference alignment, DPO, AI feedback, temporal preference
+**Keywords**: Full-duplex spoken dialogue, preference alignment, DPO, AI feedback, temporal preference  
+**Web**: [https://en.papernotes.org/ICML2025/audio_speech/aligning_spoken_dialogue_models_from_user_interactions/](https://en.papernotes.org/ICML2025/audio_speech/aligning_spoken_dialogue_models_from_user_interactions/)  
 
 ## TL;DR
 This work introduces the first comprehensive preference alignment framework designed for a full-duplex spoken dialogue model (Moshi). By automatically constructing content and temporal preference pairs from over 150k real user voice interactions and performing DPO-LN alignment exclusively on text tokens, this approach achieves an average QA improvement of 3.1% and a safety increase of 6.9%, with human evaluations confirming enhanced multi-turn dialogue quality.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 642103fca1c4e401
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/timestep_rescheduling_in_diffusion_inversion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/timestep_rescheduling_in_diffusion_inversion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Timestep Rescheduling in Diffusion Inversion
 
 **Conference**: ICML2026  
 **arXiv**: [2606.15389](https://arxiv.org/abs/2606.15389)  
 **Code**: To be confirmed  
 **Area**: Diffusion Models / Image Generation & Editing  
-**Keywords**: Diffusion Inversion, DDIM, Timestep Scheduling, Dynamic Programming, Image Editing
+**Keywords**: Diffusion Inversion, DDIM, Timestep Scheduling, Dynamic Programming, Image Editing  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/timestep_rescheduling_in_diffusion_inversion/](https://en.papernotes.org/ICML2026/image_generation/timestep_rescheduling_in_diffusion_inversion/)  
 
 ## TL;DR
 The authors discover that diffusion inversion error strongly depends on timestep size and follows a "high at both ends, low in the middle" parabolic distribution across timestep indices. They propose TRDI, a training-free, zero-overhead non-uniform timestep scheduler. TRDI first performs global timestep stretching and subsequently employs dynamic programming for local rearrangement, concentrating computational resources on segments with higher errors. It serves as a plug-and-play plugin to consistently improve reconstruction and editing precision across various inversion methods.

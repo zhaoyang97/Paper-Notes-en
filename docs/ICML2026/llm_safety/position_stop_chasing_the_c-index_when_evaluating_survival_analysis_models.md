@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0761034def800715
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/position_stop_chasing_the_c-index_when_evaluating_survival_analysis_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/position_stop_chasing_the_c-index_when_evaluating_survival_analysis_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position: Stop Chasing the C-index when Evaluating Survival Analysis Models
 
 **Conference**: ICML 2026 Spotlight  
 **arXiv**: [2506.02075](https://arxiv.org/abs/2506.02075)  
 **Code**: https://github.com/thecml/position-cindex  
 **Area**: Safety  
-**Keywords**: Survival Analysis, C-index, Censoring Assumptions, Evaluation Metrics, Ladder Hypothesis
+**Keywords**: Survival Analysis, C-index, Censoring Assumptions, Evaluation Metrics, Ladder Hypothesis  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/position_stop_chasing_the_c-index_when_evaluating_survival_analysis_models/](https://en.papernotes.org/ICML2026/llm_safety/position_stop_chasing_the_c-index_when_evaluating_survival_analysis_models/)  
 
 ## TL;DR
 The authors audited 92 survival analysis papers from 2023–2025 and found that approximately 72% of the works used evaluation metrics (especially the overused C-index) that were misaligned with their modeling goals and censoring assumptions. They proposed the "Ladder Hypothesis": models and metrics must stand on the same level of "censoring assumption," otherwise reported performance and rankings may be biased artifacts.

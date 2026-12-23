@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5a4f4639f0a3cd1d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/motion_mamba_efficient_and_long_sequence_motion_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/motion_mamba_efficient_and_long_sequence_motion_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Motion Mamba: Efficient and Long Sequence Motion Generation
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.07487](https://arxiv.org/abs/2403.07487)  
 **Code**: [https://github.com/steve-zeyu-zhang/MotionMamba](https://github.com/steve-zeyu-zhang/MotionMamba)  
 **Area**: Human Understanding  
-**Keywords**: Human Motion Generation, State Space Models, Mamba, Latent Diffusion Models, Long Sequence Modeling
+**Keywords**: Human Motion Generation, State Space Models, Mamba, Latent Diffusion Models, Long Sequence Modeling  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/motion_mamba_efficient_and_long_sequence_motion_generation/](https://en.papernotes.org/ECCV2024/human_understanding/motion_mamba_efficient_and_long_sequence_motion_generation/)  
 
 ## TL;DR
 This paper proposes Motion Mamba, which is the first to introduce Selective State Space Models (Mamba) to human motion generation. Through two core components, Hierarchical Temporal Mamba (HTM) and Bidirectional Spatial Mamba (BSM), it reduces FID by 50% (0.473 $\rightarrow$ 0.281) on HumanML3D while achieving a 4x inference speedup (0.217s $\rightarrow$ 0.058s).

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8dea2742fa588abd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/dsflash_panoptic_scene_graph_realtime/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/dsflash_panoptic_scene_graph_realtime/) for clean math rendering, diagrams, and cross-venue search.
+
 # DSFlash: Comprehensive Panoptic Scene Graph Generation in Realtime
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 8dea2742fa588abd
 **Code**: TBD (Authors state release after acceptance)  
 **Area**: Scene Graph Generation / Visual Scene Understanding  
 **Keywords**: panoptic scene graph generation, real-time inference, bidirectional relation prediction, token pruning, low-latency  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/dsflash_panoptic_scene_graph_realtime/](https://en.papernotes.org/CVPR2026/segmentation/dsflash_panoptic_scene_graph_realtime/)  
 
 ## TL;DR
 DSFlash improves panoptic scene graph generation speed to 56 FPS on an RTX 3090 while achieving SOTA performance with $mR@50=30.9$ on the PSG dataset by merging segmentation and relation prediction backbones, employing a bidirectional relation prediction head, and utilizing dynamic patch pruning.

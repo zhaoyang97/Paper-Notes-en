@@ -13,6 +13,9 @@ date: 2026-10-31
 content_hash: 455bcd1d03d053dc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/mmou_a_massive_multi_task_omni_understanding_and_reasoning_benchmark_for_lo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/mmou_a_massive_multi_task_omni_understanding_and_reasoning_benchmark_for_lo/) for clean math rendering, diagrams, and cross-venue search.
+
 # MMOU: A Massive Multi-Task Omni Understanding and Reasoning Benchmark for Long and Complex Real-World Videos
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 455bcd1d03d053dc
 **OpenReview**: [https://openreview.net/forum?id=i7REhEhgfx](https://openreview.net/forum?id=i7REhEhgfx)  
 **Code**: [https://mmou.pages.dev/](https://mmou.pages.dev/)  
 **Area**: VLM Reasoning  
-**Keywords**: omni-modal understanding, multimodal long video reasoning, audio-visual cross-modal alignment, evaluation benchmark, open-ended generative evaluation
+**Keywords**: omni-modal understanding, multimodal long video reasoning, audio-visual cross-modal alignment, evaluation benchmark, open-ended generative evaluation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/vlm_reasoning/mmou_a_massive_multi_task_omni_understanding_and_reasoning_benchmark_for_lo/](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/mmou_a_massive_multi_task_omni_understanding_and_reasoning_benchmark_for_lo/)  
 
 ## TL;DR
 To address the lack of long-horizon joint audio-visual reasoning evaluation in existing MLLMs, this paper proposes MMOU, a massive omni-modal understanding benchmark comprising 20,000 expert-annotated multiple-choice questions and open-ended QAs across 11,877 real-world long videos (up to 121 minutes) and 13 fundamental reasoning skills, exposing a severe capability gap where the strongest closed-source model achieves only 64.2% accuracy and the best open-source model reaches just 46.8%.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8c2a508eec517a45
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/balancing_the_experts_unlocking_lora-moe_for_grpo_via_mechanism-aware_rewards/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/balancing_the_experts_unlocking_lora-moe_for_grpo_via_mechanism-aware_rewards/) for clean math rendering, diagrams, and cross-venue search.
+
 # Balancing the Experts: Unlocking LoRA-MoE for GRPO via Mechanism-Aware Rewards
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=rhD7ZuFAjU](https://openreview.net/forum?id=rhD7ZuFAjU)  
 **Code**: To be confirmed (Paper states source code provided with supplementary materials)  
 **Area**: Reinforcement Learning Fine-tuning / LoRA-MoE / Parameter-Efficient Fine-Tuning  
-**Keywords**: GRPO, LoRA-MoE, Routing Collapse, Mechanism-Aware Rewards, Load Balancing
+**Keywords**: GRPO, LoRA-MoE, Routing Collapse, Mechanism-Aware Rewards, Load Balancing  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/balancing_the_experts_unlocking_lora-moe_for_grpo_via_mechanism-aware_rewards/](https://en.papernotes.org/ICLR2026/reinforcement_learning/balancing_the_experts_unlocking_lora-moe_for_grpo_via_mechanism-aware_rewards/)  
 
 ## TL;DR
 To address the issues of routing collapse and low expert utilization when using GRPO for reinforcement fine-tuning of LoRA-MoE, this paper proposes RO-GRPO. It converts internal routing statistics (entropy + load variance) collected during training into a scalar reward, which is directly integrated into the total GRPO reward. Without auxiliary losses, architectural changes, or additional training stages, this approach improves mathematical reasoning accuracy while making expert routing more balanced and confident.

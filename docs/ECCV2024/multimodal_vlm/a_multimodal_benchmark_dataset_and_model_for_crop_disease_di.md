@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: dd5980c6646e7125
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/multimodal_vlm/a_multimodal_benchmark_dataset_and_model_for_crop_disease_di/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/multimodal_vlm/a_multimodal_benchmark_dataset_and_model_for_crop_disease_di/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Multimodal Benchmark Dataset and Model for Crop Disease Diagnosis
 
 **Conference**: ECCV 2024  
@@ -22,6 +25,7 @@ content_hash: dd5980c6646e7125
 **Code**: [https://github.com/UnicomAI/UnicomBenchmark/tree/main/CDDMBench](https://github.com/UnicomAI/UnicomBenchmark/tree/main/CDDMBench)  
 **Area**: Object Detection  
 **Keywords**: Crop disease diagnosis, multimodal dataset, vision-language models, LoRA fine-tuning, agricultural AI  
+**Web**: [https://en.papernotes.org/ECCV2024/multimodal_vlm/a_multimodal_benchmark_dataset_and_model_for_crop_disease_di/](https://en.papernotes.org/ECCV2024/multimodal_vlm/a_multimodal_benchmark_dataset_and_model_for_crop_disease_di/)  
 
 ## TL;DR
 This work constructs the CDDM dataset containing 137k crop disease images and 1 million question-answering pairs, and proposes a strategy to apply LoRA fine-tuning simultaneously to the vision encoder, adapter, and language model. This enables Qwen-VL-Chat and LLaVA to leap from single-digit accuracy to over $90\%$ in crop disease diagnosis.

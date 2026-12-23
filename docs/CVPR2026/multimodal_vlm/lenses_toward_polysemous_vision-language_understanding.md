@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8dfb828feb6bc6bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/lenses_toward_polysemous_vision-language_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/lenses_toward_polysemous_vision-language_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lenses: Toward Polysemous Vision-Language Understanding
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Alomari_Lenses_Toward_Polysemous_Vision-Language_Understanding_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Multimodal VLMs  
-**Keywords**: Polysemous image retrieval, cross-modal retrieval, lens slot embedding, non-literal semantics, multi-positive contrastive learning
+**Keywords**: Polysemous image retrieval, cross-modal retrieval, lens slot embedding, non-literal semantics, multi-positive contrastive learning  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/lenses_toward_polysemous_vision-language_understanding/](https://en.papernotes.org/CVPR2026/multimodal_vlm/lenses_toward_polysemous_vision-language_understanding/)  
 
 ## TL;DR
 Challenging the dominant assumption that "an image has only a single literal meaning," this paper constructs Lenses, a dataset of 105k images and 730k sentences annotated with five types of "interpretive lenses" (Literal / Figurative / Abstract / Background / Emotional). It enables multimodal large models to produce a set of lens-aligned slot embeddings for both images and sentences, conducting retrieval through a similarity metric that "only permits matching within the same lens." This approach significantly outperforms baselines like CLIP, BLIP-2, and BGE-VL on both literal and non-literal retrieval tasks.

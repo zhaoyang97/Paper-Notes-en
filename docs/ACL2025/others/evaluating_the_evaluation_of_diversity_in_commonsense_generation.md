@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 3bdd93599ee52ebf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/evaluating_the_evaluation_of_diversity_in_commonsense_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/evaluating_the_evaluation_of_diversity_in_commonsense_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evaluating the Evaluation of Diversity in Commonsense Generation
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.00514](https://arxiv.org/abs/2506.00514)  
 **Code**: Yes ([https://github.com/LivNLP/Evaluating-Diversity-Metrics](https://github.com/LivNLP/Evaluating-Diversity-Metrics))  
 **Area**: Others  
-**Keywords**: Diversity Evaluation, Commonsense Generation, Meta-evaluation, Content-level Metrics, LLM Annotation
+**Keywords**: Diversity Evaluation, Commonsense Generation, Meta-evaluation, Content-level Metrics, LLM Annotation  
+**Web**: [https://en.papernotes.org/ACL2025/others/evaluating_the_evaluation_of_diversity_in_commonsense_generation/](https://en.papernotes.org/ACL2025/others/evaluating_the_evaluation_of_diversity_in_commonsense_generation/)  
 
 ## TL;DR
 

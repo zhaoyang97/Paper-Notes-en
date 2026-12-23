@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aadbbfc22f9917e6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/agentic_reinforced_policy_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/agentic_reinforced_policy_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Agentic Reinforced Policy Optimization
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=TX4k7BF6aO](https://openreview.net/forum?id=TX4k7BF6aO)  
 **Code**: https://github.com/RUC-NLPIR/ARPO  
 **Area**: Reinforcement Learning / Agentic RL  
-**Keywords**: Agentic RL, Tool Calling, Token Entropy, Adaptive Rollout, Advantage Attribution
+**Keywords**: Agentic RL, Tool Calling, Token Entropy, Adaptive Rollout, Advantage Attribution  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/agentic_reinforced_policy_optimization/](https://en.papernotes.org/ICLR2026/llm_evaluation/agentic_reinforced_policy_optimization/)  
 
 ## TL;DR
 ARPO is a reinforcement learning algorithm tailored for multi-turn tool-calling agents. It identifies that the token entropy of LLMs spikes after each tool return. Consequently, it adaptively "forks" sampling at these high-entropy steps and employs advantage attribution to propagate the performance differences of branched paths back for learning. This achieves superior performance across 13 reasoning/deep-search benchmarks compared to trajectory-level RL, while using only half the tool-calling budget.

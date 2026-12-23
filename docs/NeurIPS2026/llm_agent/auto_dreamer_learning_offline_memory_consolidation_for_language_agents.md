@@ -13,13 +13,17 @@ date: 2026-10-29
 content_hash: fc33843d0480a897
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/auto_dreamer_learning_offline_memory_consolidation_for_language_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/auto_dreamer_learning_offline_memory_consolidation_for_language_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Auto-Dreamer: Learning Offline Memory Consolidation for Language Agents
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.20616](https://arxiv.org/abs/2605.20616)  
 **OpenReview**: [https://openreview.net/forum?id=SR1n2zkaBO](https://openreview.net/forum?id=SR1n2zkaBO)  
 **Area**: LLM Agent  
-**Keywords**: language agents, offline memory consolidation, region rewriting, reinforcement learning, counterfactual utility reward
+**Keywords**: language agents, offline memory consolidation, region rewriting, reinforcement learning, counterfactual utility reward  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/auto_dreamer_learning_offline_memory_consolidation_for_language_agents/](https://en.papernotes.org/NeurIPS2026/llm_agent/auto_dreamer_learning_offline_memory_consolidation_for_language_agents/)  
 
 ## TL;DR
 Inspired by complementary learning systems theory, Auto-Dreamer decouples fast per-session memory writing from slow offline region rewriting, using GRPO with a counterfactual utility reward to boost agent success rates while compressing active memory banks by up to 12×.

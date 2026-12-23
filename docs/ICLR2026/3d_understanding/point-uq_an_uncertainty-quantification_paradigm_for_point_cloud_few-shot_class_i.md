@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 25fe8457ad5ae57d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_understanding/point-uq_an_uncertainty-quantification_paradigm_for_point_cloud_few-shot_class_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_understanding/point-uq_an_uncertainty-quantification_paradigm_for_point_cloud_few-shot_class_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # Point-UQ: An Uncertainty Quantification Paradigm for Point Cloud Few-Shot Class-Incremental Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fhVfyiiAqt](https://openreview.net/forum?id=fhVfyiiAqt)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Point Cloud, Few-Shot Class-Incremental Learning, Uncertainty Quantification, Decision Decoupling, Training-free
+**Keywords**: Point Cloud, Few-Shot Class-Incremental Learning, Uncertainty Quantification, Decision Decoupling, Training-free  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_understanding/point-uq_an_uncertainty-quantification_paradigm_for_point_cloud_few-shot_class_i/](https://en.papernotes.org/ICLR2026/3d_understanding/point-uq_an_uncertainty-quantification_paradigm_for_point_cloud_few-shot_class_i/)  
 
 ## TL;DR
 Point-UQ shifts the focus of 3D Few-Shot Class-Incremental Learning (FSCIL) from "repeatedly fine-tuning features" to "dynamically optimizing decisions." It uses predictive entropy to measure cognitive uncertainty for each sample to adaptively arbitrate between semantic classifiers and geometric prototypes, thereby preserving old class knowledge while correctly identifying new class samples without retraining.

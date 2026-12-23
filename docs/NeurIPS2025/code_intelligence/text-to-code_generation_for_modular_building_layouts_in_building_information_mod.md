@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bbddd6ebd8b05eca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/code_intelligence/text-to-code_generation_for_modular_building_layouts_in_building_information_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/code_intelligence/text-to-code_generation_for_modular_building_layouts_in_building_information_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # Text-to-Code Generation for Modular Building Layouts in Building Information Modeling
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2509.23713](https://arxiv.org/abs/2509.23713)  
 **Code**: [GitHub](https://github.com/CI3LAB/Text2MBL)  
 **Area**: NLP Understanding / Code Generation / BIM Automation  
-**Keywords**: Text-to-Code, BIM, Modular Building Layout, Code Generation, LLM Fine-tuning
+**Keywords**: Text-to-Code, BIM, Modular Building Layout, Code Generation, LLM Fine-tuning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/code_intelligence/text-to-code_generation_for_modular_building_layouts_in_building_information_mod/](https://en.papernotes.org/NeurIPS2025/code_intelligence/text-to-code_generation_for_modular_building_layouts_in_building_information_mod/)  
 
 ## TL;DR
 This paper proposes Text2MBL, a framework that translates natural language descriptions into executable BIM code (rather than coordinate sequences). Through an object-oriented code architecture and LLM fine-tuning, it enables automatic generation of modular building layouts, achieving 10%+ IoU improvement in geometric consistency over coordinate-driven methods.

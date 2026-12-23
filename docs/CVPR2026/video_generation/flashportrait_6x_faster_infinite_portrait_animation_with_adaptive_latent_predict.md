@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 49b3080cfce917c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/flashportrait_6x_faster_infinite_portrait_animation_with_adaptive_latent_predict/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/flashportrait_6x_faster_infinite_portrait_animation_with_adaptive_latent_predict/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlashPortrait: 6× Faster Infinite Portrait Animation with Adaptive Latent Prediction
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tu_FlashPortrait_6x_Faster_Infinite_Portrait_Animation_with_Adaptive_Latent_Prediction_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://francis-rings.github.io/FlashPortrait) (Code not yet open source)  
 **Area**: Video Generation / Portrait Animation / Diffusion Acceleration  
-**Keywords**: Portrait Animation, Infinite Video, Diffusion Acceleration, Adaptive Latent Prediction, Identity Preservation
+**Keywords**: Portrait Animation, Infinite Video, Diffusion Acceleration, Adaptive Latent Prediction, Identity Preservation  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/flashportrait_6x_faster_infinite_portrait_animation_with_adaptive_latent_predict/](https://en.papernotes.org/CVPR2026/video_generation/flashportrait_6x_faster_infinite_portrait_animation_with_adaptive_latent_predict/)  
 
 ## TL;DR
 FlashPortrait utilizes a training-free inference mechanism consisting of "Weighted Sliding Window + Adaptive Latent Extrapolation." This significantly compresses denoising steps for long portrait animations, achieving up to 6× inference acceleration while generating videos exceeding 1800 frames without identity (ID) drift.

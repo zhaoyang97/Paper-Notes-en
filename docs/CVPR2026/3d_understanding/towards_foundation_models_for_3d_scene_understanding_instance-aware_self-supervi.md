@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: d7c066e03588df17
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/towards_foundation_models_for_3d_scene_understanding_instance-aware_self-supervi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/towards_foundation_models_for_3d_scene_understanding_instance-aware_self-supervi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Foundation Models for 3D Scene Understanding: Instance-Aware Self-Supervised Learning for Point Clouds
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Towards_Foundation_Models_for_3D_Scene_Understanding_Instance_Aware_Self_Supervised_Learning_CVPR_2026_paper.html)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Point cloud self-supervised learning, instance-aware, offset regression, self-distillation, 3D foundation models
+**Keywords**: Point cloud self-supervised learning, instance-aware, offset regression, self-distillation, 3D foundation models  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/towards_foundation_models_for_3d_scene_understanding_instance-aware_self-supervi/](https://en.papernotes.org/CVPR2026/3d_understanding/towards_foundation_models_for_3d_scene_understanding_instance-aware_self-supervi/)  
 
 ## TL;DR
 PointINS adds an "offset branch" to point cloud self-supervised pre-training, enabling the model to learn to predict offset vectors pointing to instance centers without any labels. It prevents representation collapse using two complementary regularizers: ODR (Offset Distribution Regularization), which aligns with global statistical priors, and SCR (Spatial Clustering Regularization), which enforces local grouping. This transforms traditional SSL representations from being "semantics-only" to "semantics and geometry-aware," resulting in an average improvement of +3.5% mAP in indoor instance segmentation and +4.1% PQ in outdoor panoptic segmentation across five datasets.

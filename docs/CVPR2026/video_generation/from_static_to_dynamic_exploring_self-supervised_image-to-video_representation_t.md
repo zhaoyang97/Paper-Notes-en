@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: be1a097c516dae70
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/from_static_to_dynamic_exploring_self-supervised_image-to-video_representation_t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/from_static_to_dynamic_exploring_self-supervised_image-to-video_representation_t/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Static to Dynamic: Exploring Self-supervised Image-to-Video Representation Transfer Learning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.26597](https://arxiv.org/abs/2603.26597)  
 **Code**: [https://github.com/yafeng19/Co-Settle](https://github.com/yafeng19/Co-Settle)  
 **Area**: Video Generation  
-**Keywords**: Image-to-video transfer, Self-supervised learning, Temporal consistency, Semantic separability, Lightweight projection
+**Keywords**: Image-to-video transfer, Self-supervised learning, Temporal consistency, Semantic separability, Lightweight projection  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/from_static_to_dynamic_exploring_self-supervised_image-to-video_representation_t/](https://en.papernotes.org/CVPR2026/video_generation/from_static_to_dynamic_exploring_self-supervised_image-to-video_representation_t/)  
 
 ## TL;DR
 

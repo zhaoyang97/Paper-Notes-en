@@ -13,13 +13,17 @@ tags:
   - "post-nonlinear models"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/causal_inference/towards_identifiable_latent_additive_noise_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/causal_inference/towards_identifiable_latent_additive_noise_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Identifiable Latent Additive Noise Models
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2403.15711](https://arxiv.org/abs/2403.15711)  
 **Paper**: [arXiv PDF](https://arxiv.org/pdf/2403.15711)  
 **Area**: Causal Inference  
-**Keywords**: causal representation learning, identifiability, additive noise models, nonlinear ICA, post-nonlinear models
+**Keywords**: causal representation learning, identifiability, additive noise models, nonlinear ICA, post-nonlinear models  
+**Web**: [https://en.papernotes.org/NeurIPS2026/causal_inference/towards_identifiable_latent_additive_noise_models/](https://en.papernotes.org/NeurIPS2026/causal_inference/towards_identifiable_latent_additive_noise_models/)  
 
 ## TL;DR
 This paper overcomes the restrictive functional assumptions of existing causal representation learning by showing that environment-induced changes in causal influences guarantee component-wise identifiability for latent additive noise and post-nonlinear models, accompanied by an ELBO-based variational inference algorithm evaluated on synthetic, fMRI, and human motion capture data.

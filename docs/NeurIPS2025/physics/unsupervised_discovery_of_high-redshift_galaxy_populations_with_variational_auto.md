@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a4880ce9334c22ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/unsupervised_discovery_of_high-redshift_galaxy_populations_with_variational_auto/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/unsupervised_discovery_of_high-redshift_galaxy_populations_with_variational_auto/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unsupervised Discovery of High-Redshift Galaxy Populations with Variational Autoencoders
 
 **Conference**: NEURIPS2025  
@@ -22,6 +25,7 @@ content_hash: a4880ce9334c22ca
 **Code**: [https://github.com/aayush3009/learnspec](https://github.com/aayush3009/learnspec)  
 **Area**: Physics  
 **Keywords**: high-redshift galaxies, VAE, JWST, unsupervised discovery, spectral clustering  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/unsupervised_discovery_of_high-redshift_galaxy_populations_with_variational_auto/](https://en.papernotes.org/NeurIPS2025/physics/unsupervised_discovery_of_high-redshift_galaxy_populations_with_variational_auto/)  
 
 ## TL;DR
 A variational autoencoder (VAE) is applied to unsupervised clustering of 2,743 JWST high-redshift ($z>4$) galaxy spectra, uncovering 12 distinct astrophysical categories and more than doubling the known sample sizes of rare populations including post-starburst galaxies, Lyman-α emitters, extreme emission line galaxies, and Little Red Dots.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f418bff69ba9974a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/a_queueing-theoretic_framework_for_stability_analysis_of_llm_inference_with_kv_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/a_queueing-theoretic_framework_for_stability_analysis_of_llm_inference_with_kv_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Queueing-Theoretic Framework for Stability Analysis of LLM Inference with KV Cache Memory Constraints
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.04595](https://arxiv.org/abs/2605.04595)  
 **Code**: Provided in paper appendix  
 **Area**: LLM Inference Efficiency / Systems  
-**Keywords**: Queueing theory, KV cache, memory constraints, stability conditions, throughput prediction
+**Keywords**: Queueing theory, KV cache, memory constraints, stability conditions, throughput prediction  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/a_queueing-theoretic_framework_for_stability_analysis_of_llm_inference_with_kv_c/](https://en.papernotes.org/ICML2026/model_compression/a_queueing-theoretic_framework_for_stability_analysis_of_llm_inference_with_kv_c/)  
 
 ## TL;DR
 The paper establishes the first queueing model for LLM inference that explicitly incorporates KV cache memory dynamics, deriving a closed-form stability condition $\lambda < \mu(1-\delta)$. This allows operators to directly calculate the required number of GPUs; validation on single GPU, 8-GPU clusters, and LongBench real-world data demonstrates errors $\leq 10\%$.

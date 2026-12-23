@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 10ccd25a07d38307
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_agent/guardagent_safeguard_llm_agents_by_a_guard_agent_via_knowledge-enabled_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_agent/guardagent_safeguard_llm_agents_by_a_guard_agent_via_knowledge-enabled_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # GuardAgent: Safeguard LLM Agents via Knowledge-Enabled Reasoning
 
 **Conference**: ICML2025  
 **arXiv**: [2406.09187](https://arxiv.org/abs/2406.09187)  
 **Code**: [GuardAgent Project Page](https://guardagent.github.io/)  
 **Area**: LLM Agent  
-**Keywords**: Agent Security, Guardrail Agent, Code Generation & Execution, Access Control, Security Policy
+**Keywords**: Agent Security, Guardrail Agent, Code Generation & Execution, Access Control, Security Policy  
+**Web**: [https://en.papernotes.org/ICML2025/llm_agent/guardagent_safeguard_llm_agents_by_a_guard_agent_via_knowledge-enabled_reasoning/](https://en.papernotes.org/ICML2025/llm_agent/guardagent_safeguard_llm_agents_by_a_guard_agent_via_knowledge-enabled_reasoning/)  
 
 ## TL;DR
 GuardAgent is the first "Agent-safeguarding-Agent" framework that dynamically converts safety rules into executable guardrail code to verify if the actions of a target Agent violate safety policies. It achieves guardrail accuracies of over 98% and 83% on new benchmarks for medical access control and web safety control, respectively.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0fa68697460c5d97
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_generation/decouple_and_track_benchmarking_and_improving_video_diffusion_transformers_for_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_generation/decouple_and_track_benchmarking_and_improving_video_diffusion_transformers_for_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decouple and Track: Benchmarking and Improving Video Diffusion Transformers for Motion Transfer
 
 **Conference**: ICCV 2025  
 **arXiv**: [2503.17350](https://arxiv.org/abs/2503.17350)  
 **Code**: [Project Page](https://shi-qingyu.github.io/DeT.github.io)  
 **Area**: Video Generation / Motion Transfer  
-**Keywords**: Diffusion Transformer, motion transfer, temporal kernel, trajectory tracking, benchmark
+**Keywords**: Diffusion Transformer, motion transfer, temporal kernel, trajectory tracking, benchmark  
+**Web**: [https://en.papernotes.org/ICCV2025/video_generation/decouple_and_track_benchmarking_and_improving_video_diffusion_transformers_for_m/](https://en.papernotes.org/ICCV2025/video_generation/decouple_and_track_benchmarking_and_improving_video_diffusion_transformers_for_m/)  
 
 ## TL;DR
 

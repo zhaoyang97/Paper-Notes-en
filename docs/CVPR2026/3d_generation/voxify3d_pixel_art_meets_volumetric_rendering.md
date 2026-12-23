@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0737224dadf683df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/voxify3d_pixel_art_meets_volumetric_rendering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/voxify3d_pixel_art_meets_volumetric_rendering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Voxify3D: Pixel Art Meets Volumetric Rendering
 
 **Conference**: CVPR2026  
 **arXiv**: [2512.07834](https://arxiv.org/abs/2512.07834)  
 **Code**: [Project Page](https://yichuanh.github.io/Voxify-3D/)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Voxel Art, Volumetric Rendering, DVGO, Orthographic Projection Supervision, Gumbel-Softmax Discrete Quantization
+**Keywords**: Voxel Art, Volumetric Rendering, DVGO, Orthographic Projection Supervision, Gumbel-Softmax Discrete Quantization  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/voxify3d_pixel_art_meets_volumetric_rendering/](https://en.papernotes.org/CVPR2026/3d_generation/voxify3d_pixel_art_meets_volumetric_rendering/)  
 
 ## TL;DR
 Transforming 3D meshes into "Lego/pixel block" style voxel art: This work utilizes a differentiable two-stage voxel radiance field. First, coarse geometry and color are learned via DVGO. Then, stylization is achieved through six-view orthographic pixel art supervision, patch-level CLIP semantic loss, and palette-constrained Gumbel-Softmax discrete color optimization. The framework produces voxel art with clear semantics, clean color blocks, and controllable abstraction (2-8 colors, 20$\times$-50$\times$ resolution), achieving a CLIP-IQA of 37.12 and 77.90% user preference.

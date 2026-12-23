@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2a7bebba41f87e6a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/psm_prompt_sensitivity_minimization_via_llm-guided_black-box_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/psm_prompt_sensitivity_minimization_via_llm-guided_black-box_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # PSM: Prompt Sensitivity Minimization via LLM-Guided Black-Box Optimization
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.16209](https://arxiv.org/abs/2511.16209)  
 **Code**: [github.com/psm-defense/psm](https://github.com/psm-defense/psm)  
 **Area**: AI Security
-**Keywords**: System Prompt Security, Prompt Extraction Attack, Black-Box Optimization, LLM-as-Optimizer, Defense Shield
+**Keywords**: System Prompt Security, Prompt Extraction Attack, Black-Box Optimization, LLM-as-Optimizer, Defense Shield  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/psm_prompt_sensitivity_minimization_via_llm-guided_black-box_optimization/](https://en.papernotes.org/AAAI2026/llm_safety/psm_prompt_sensitivity_minimization_via_llm-guided_black-box_optimization/)  
 
 ## TL;DR
 

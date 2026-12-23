@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bfa17a2dcf205604
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/gameplayqa_a_benchmarking_framework_for_decision-dense_pov-synced_multi-video_un/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/gameplayqa_a_benchmarking_framework_for_decision-dense_pov-synced_multi-video_un/) for clean math rendering, diagrams, and cross-venue search.
+
 # GameplayQA: A Benchmarking Framework for Decision-Dense POV-Synced Multi-Video Understanding of 3D Virtual Agents
 
 **Conference**: ACL 2026  
 **arXiv**: [2603.24329](https://arxiv.org/abs/2603.24329)  
 **Code**: [Project Homepage](https://hats-ict.github.io/gameplayqa/)  
 **Area**: Video Understanding  
-**Keywords**: Video Question Answering, Multi-view Understanding, Game AI, Hallucination Diagnosis, Multi-agent Perception
+**Keywords**: Video Question Answering, Multi-view Understanding, Game AI, Hallucination Diagnosis, Multi-agent Perception  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/gameplayqa_a_benchmarking_framework_for_decision-dense_pov-synced_multi-video_un/](https://en.papernotes.org/ACL2026/multimodal_vlm/gameplayqa_a_benchmarking_framework_for_decision-dense_pov-synced_multi-video_un/)  
 
 ## TL;DR
 

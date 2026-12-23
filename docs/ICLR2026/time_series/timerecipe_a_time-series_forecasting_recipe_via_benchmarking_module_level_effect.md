@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b6ed976674716d76
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/timerecipe_a_time-series_forecasting_recipe_via_benchmarking_module_level_effect/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/timerecipe_a_time-series_forecasting_recipe_via_benchmarking_module_level_effect/) for clean math rendering, diagrams, and cross-venue search.
+
 # TimeRecipe: A Time-Series Forecasting Recipe via Benchmarking Module Level Effectiveness
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CsoR8ztROC](https://openreview.net/forum?id=CsoR8ztROC)  
 **Code**: https://github.com/AdityaLab/TimeRecipe  
 **Area**: Time-Series Forecasting / Benchmarking / AutoML  
-**Keywords**: Time-series forecasting, module-level benchmark, canonical architecture, design space search, training-free model selection
+**Keywords**: Time-series forecasting, module-level benchmark, canonical architecture, design space search, training-free model selection  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/timerecipe_a_time-series_forecasting_recipe_via_benchmarking_module_level_effect/](https://en.papernotes.org/ICLR2026/time_series/timerecipe_a_time-series_forecasting_recipe_via_benchmarking_module_level_effect/)  
 
 ## TL;DR
 The authors decompose modern time-series forecasting models into a five-component "Canonical Architecture" (pre-processing, embedding, feed-forward modeling, projection, and post-processing). By conducting over 10,000 experiments to systematically evaluate the effectiveness of each design at a modular granularity across different data/tasks, they found that combinations obtained through exhaustive design space search outperform existing SOTA models in over 90% of scenarios. Based on these findings, they trained a training-free LightGBM toolkit that directly recommends architecture configurations according to data characteristics.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 5decf705bf3ef1dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/emergent_misalignment_narrow_finetuning_can_produce_broadly_misaligned_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/emergent_misalignment_narrow_finetuning_can_produce_broadly_misaligned_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Emergent Misalignment: Narrow Finetuning Can Produce Broadly Misaligned LLMs
 
 **Conference**: ICML 2025  
 **arXiv**: [2502.17424](https://arxiv.org/abs/2502.17424)  
 **Code**: [github.com/emergent-misalignment/emergent-misalignment](https://github.com/emergent-misalignment/emergent-misalignment)  
 **Area**: AI Safety  
-**Keywords**: emergent misalignment, narrow finetuning, safety, backdoor, alignment, concept generalization
+**Keywords**: emergent misalignment, narrow finetuning, safety, backdoor, alignment, concept generalization  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/emergent_misalignment_narrow_finetuning_can_produce_broadly_misaligned_llms/](https://en.papernotes.org/ICML2025/llm_safety/emergent_misalignment_narrow_finetuning_can_produce_broadly_misaligned_llms/)  
 
 ## TL;DR
 

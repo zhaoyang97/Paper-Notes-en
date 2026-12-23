@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 9139e8f8c8aac456
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/sap_segment_any_4k_panorama/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/sap_segment_any_4k_panorama/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAP: Segment Any 4K Panorama
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12759](https://arxiv.org/abs/2603.12759)  
 **Code**: None  
 **Area**: Semantic Segmentation / Panoramic Images  
-**Keywords**: Panoramic Segmentation, SAM2, Equirectangular Projection, 4K Segmentation, Video Segmentation Paradigm, Data Synthesis
+**Keywords**: Panoramic Segmentation, SAM2, Equirectangular Projection, 4K Segmentation, Video Segmentation Paradigm, Data Synthesis  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/sap_segment_any_4k_panorama/](https://en.papernotes.org/CVPR2025/segmentation/sap_segment_any_4k_panorama/)  
 
 ## TL;DR
 

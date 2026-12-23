@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a74baa0fd5b3abcc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/pa-attack_guiding_gray-box_attacks_on_lvlm_vision_encoders_with_prototypes_and_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/pa-attack_guiding_gray-box_attacks_on_lvlm_vision_encoders_with_prototypes_and_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # PA-Attack: Guiding Gray-Box Attacks on LVLM Vision Encoders with Prototypes and Attention
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mei_PA-Attack_Guiding_Gray-Box_Attacks_on_LVLM_Vision_Encoders_with_Prototypes_CVPR_2026_paper.html)  
 **Code**: https://github.com/hefeimei06/PA-Attack  
 **Area**: Safety  
-**Keywords**: Gray-box Adversarial Attack, LVLM, Vision Encoder, Prototype Guidance, Attention Enhancement
+**Keywords**: Gray-box Adversarial Attack, LVLM, Vision Encoder, Prototype Guidance, Attention Enhancement  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/pa-attack_guiding_gray-box_attacks_on_lvlm_vision_encoders_with_prototypes_and_a/](https://en.papernotes.org/CVPR2026/llm_safety/pa-attack_guiding_gray-box_attacks_on_lvlm_vision_encoders_with_prototypes_and_a/)  
 
 ## TL;DR
 This paper conducts gray-box attacks on shared vision encoders of LVLMs. By employing "Prototype-Anchored Guidance + Class Token Attention Weighting + Two-stage Attention Refreshing," small perturbations ($\epsilon=2/255$) can universally disrupt models across tasks, achieving an average Score Decline Rate (SRR) of 75.1%, significantly outperforming existing gray-box and black-box methods.

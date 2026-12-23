@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e7a673b59b81306b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_understanding/timecraft_navigate_weakly-supervised_temporal_grounded_video_question_answering_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_understanding/timecraft_navigate_weakly-supervised_temporal_grounded_video_question_answering_/) for clean math rendering, diagrams, and cross-venue search.
+
 # TimeCraft: Navigate Weakly-Supervised Temporal Grounded Video Question Answering via Bi-directional Reasoning
 
 **Conference**: ECCV 2024  
 **Paper Link**: [ECVA](https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/720_ECCV_2024_paper.php)
 **Code**: None  
 **Area**: Video Understanding / Video Question Answering / Temporal Grounding  
-**Keywords**: Weakly-Supervised Video Question Answering, Temporal Grounding, Bi-directional Reasoning, Cycle Consistency, Vision-Language
+**Keywords**: Weakly-Supervised Video Question Answering, Temporal Grounding, Bi-directional Reasoning, Cycle Consistency, Vision-Language  
+**Web**: [https://en.papernotes.org/ECCV2024/video_understanding/timecraft_navigate_weakly-supervised_temporal_grounded_video_question_answering_/](https://en.papernotes.org/ECCV2024/video_understanding/timecraft_navigate_weakly-supervised_temporal_grounded_video_question_answering_/)  
 
 ## TL;DR
 

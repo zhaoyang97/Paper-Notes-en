@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 280517c1777a37b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/can_we_predict_before_executing_machine_learning_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/can_we_predict_before_executing_machine_learning_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can We Predict Before Executing Machine Learning Agents?
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.05930](https://arxiv.org/abs/2601.05930)  
 **Code**: https://github.com/zjunlp/predict-before-execute  
 **Area**: LLM Agent / Evaluation  
-**Keywords**: ML Agent, World Model, Predict-then-Verify, AutoML, MLE-Bench
+**Keywords**: ML Agent, World Model, Predict-then-Verify, AutoML, MLE-Bench  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/can_we_predict_before_executing_machine_learning_agents/](https://en.papernotes.org/ACL2026/llm_evaluation/can_we_predict_before_executing_machine_learning_agents/)  
 
 ## TL;DR
 This paper demonstrates that LLMs can serve as implicit "world models" to predict the quality of ML solutions based solely on task descriptions, verified data reports, and code snippets (DeepSeek-V3.2-Thinking achieves 61.5% accuracy). Based on this, the authors develop ForeAgent, which transforms the traditional "Generate-Execute-Feedback" loop of AIDE into a "Predict-then-Verify" loop, achieving a 6× speedup, 3.2× expanded search space, and a +6% Beat Ratio on MLE-Bench.

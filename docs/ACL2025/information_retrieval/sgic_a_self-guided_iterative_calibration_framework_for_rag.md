@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 01c62021a9b42e67
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/sgic_a_self-guided_iterative_calibration_framework_for_rag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/sgic_a_self-guided_iterative_calibration_framework_for_rag/) for clean math rendering, diagrams, and cross-venue search.
+
 # SGIC: A Self-Guided Iterative Calibration Framework for RAG
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.16172](https://arxiv.org/abs/2506.16172)  
 **Code**: None  
 **Area**: RAG / Retrieval-Augmented Generation  
-**Keywords**: Self-Calibration, Uncertainty Estimation, Iterative Reasoning, Document Relevance, Multi-hop QA
+**Keywords**: Self-Calibration, Uncertainty Estimation, Iterative Reasoning, Document Relevance, Multi-hop QA  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/sgic_a_self-guided_iterative_calibration_framework_for_rag/](https://en.papernotes.org/ACL2025/information_retrieval/sgic_a_self-guided_iterative_calibration_framework_for_rag/)  
 
 ## TL;DR
 

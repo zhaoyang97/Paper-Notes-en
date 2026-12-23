@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c156869fc86cb99c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/aire-prune_asymptotic_impulse-response_energy_for_state_pruning_in_state_space_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/aire-prune_asymptotic_impulse-response_energy_for_state_pruning_in_state_space_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # AIRE-Prune: Asymptotic Impulse-Response Energy for State Pruning in State Space Models
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=JLUxTl1Um6](https://openreview.net/forum?id=JLUxTl1Um6)  
 **Code**: https://github.com/falcon-arrow/AIRE-Prune (Code release promised in paper)  
 **Area**: Model Compression / State Space Models  
-**Keywords**: State Space Models, Structured Pruning, Model Order Reduction, Impulse Response Energy, Post-Training Compression
+**Keywords**: State Space Models, Structured Pruning, Model Order Reduction, Impulse Response Energy, Post-Training Compression  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/aire-prune_asymptotic_impulse-response_energy_for_state_pruning_in_state_space_m/](https://en.papernotes.org/ICLR2026/model_compression/aire-prune_asymptotic_impulse-response_energy_for_state_pruning_in_state_space_m/)  
 
 ## TL;DR
 AIRE-Prune calculates a closed-form "infinite-horizon impulse response energy" score for each state of diagonal State Space Models (SSMs). By using prefix normalization to align scores across different layers to a common scale, it prunes an average of 60.8% of states using only a single global threshold without retraining, while maintaining accuracy within a 0.29 percentage point drop.

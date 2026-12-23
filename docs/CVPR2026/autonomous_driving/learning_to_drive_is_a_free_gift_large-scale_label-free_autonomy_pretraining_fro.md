@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8ebe240b3acaaebb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/learning_to_drive_is_a_free_gift_large-scale_label-free_autonomy_pretraining_fro/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/learning_to_drive_is_a_free_gift_large-scale_label-free_autonomy_pretraining_fro/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Drive is a Free Gift: Large-Scale Label-Free Autonomy Pretraining from Unposed In-The-Wild Videos
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.22091](https://arxiv.org/abs/2602.22091)  
 **Code**: [Project Page](https://lfg-ai.github.io/)  
 **Area**: Autonomous Driving  
-**Keywords**: Autonomous Driving Pretraining, Label-Free Learning, Video Foundation Models, 4D Scene Understanding, Planning
+**Keywords**: Autonomous Driving Pretraining, Label-Free Learning, Video Foundation Models, 4D Scene Understanding, Planning  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/learning_to_drive_is_a_free_gift_large-scale_label-free_autonomy_pretraining_fro/](https://en.papernotes.org/CVPR2026/autonomous_driving/learning_to_drive_is_a_free_gift_large-scale_label-free_autonomy_pretraining_fro/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 493d07441e304eb3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/information_retrieval/retrieval-augmented_generation_for_reliable_interpretation_of_radio_regulations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/information_retrieval/retrieval-augmented_generation_for_reliable_interpretation_of_radio_regulations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Retrieval-Augmented Generation for Reliable Interpretation of Radio Regulations
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.09651](https://arxiv.org/abs/2509.09651)  
 **Code**: [GitHub](https://github.com/Zakaria010/Radio-RAG)  
 **Area**: NLP Understanding / RAG / Domain-Specific QA
-**Keywords**: RAG, Radio Regulations, Domain QA, Retrieval-Augmented Generation, ITU
+**Keywords**: RAG, Radio Regulations, Domain QA, Retrieval-Augmented Generation, ITU  
+**Web**: [https://en.papernotes.org/NeurIPS2025/information_retrieval/retrieval-augmented_generation_for_reliable_interpretation_of_radio_regulations/](https://en.papernotes.org/NeurIPS2025/information_retrieval/retrieval-augmented_generation_for_reliable_interpretation_of_radio_regulations/)  
 
 ## TL;DR
 This paper presents a dedicated RAG pipeline for radio regulations—a legally sensitive, high-stakes domain—and introduces the first ITU radio regulation multiple-choice evaluation benchmark. The proposed system achieves 97% retrieval accuracy and an +11.9% QA accuracy gain over GPT-4o, substantially outperforming naive full-document insertion into the prompt.

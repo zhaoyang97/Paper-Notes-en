@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 92dbfa6f261ba8af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/information_retrieval/chain-of-retrieval_augmented_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/information_retrieval/chain-of-retrieval_augmented_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Chain-of-Retrieval Augmented Generation (CoRAG)
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2501.14342](https://arxiv.org/abs/2501.14342)  
 **Code**: [microsoft/LMOps/corag](https://github.com/microsoft/LMOps/tree/main/corag)  
 **Area**: Information Retrieval
-**Keywords**: RAG, Chain-of-Retrieval, multi-hop reasoning, rejection sampling, retrieval chain, test-time compute scaling
+**Keywords**: RAG, Chain-of-Retrieval, multi-hop reasoning, rejection sampling, retrieval chain, test-time compute scaling  
+**Web**: [https://en.papernotes.org/NeurIPS2025/information_retrieval/chain-of-retrieval_augmented_generation/](https://en.papernotes.org/NeurIPS2025/information_retrieval/chain-of-retrieval_augmented_generation/)  
 
 ## TL;DR
 

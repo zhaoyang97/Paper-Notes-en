@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 090755d5754f1faa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/real-world_reinforcement_learning_of_active_perception_behaviors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/real-world_reinforcement_learning_of_active_perception_behaviors/) for clean math rendering, diagrams, and cross-venue search.
+
 # Real-World Reinforcement Learning of Active Perception Behaviors
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.01188](https://arxiv.org/abs/2512.01188)  
 **Code**: [https://penn-pal-lab.github.io/aawr/](https://penn-pal-lab.github.io/aawr/)  
 **Area**: Reinforcement Learning
-**Keywords**: Active Perception, Asymmetric Reinforcement Learning, Privileged Information, POMDP, Real-Robot
+**Keywords**: Active Perception, Asymmetric Reinforcement Learning, Privileged Information, POMDP, Real-Robot  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/real-world_reinforcement_learning_of_active_perception_behaviors/](https://en.papernotes.org/NeurIPS2025/robotics/real-world_reinforcement_learning_of_active_perception_behaviors/)  
 
 ## TL;DR
 

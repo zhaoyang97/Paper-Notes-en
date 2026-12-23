@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: de0c6663ec18ec63
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_efficiency/mixant_observation-dependent_memory_propagation_for_stochastic_dense_action_anti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_efficiency/mixant_observation-dependent_memory_propagation_for_stochastic_dense_action_anti/) for clean math rendering, diagrams, and cross-venue search.
+
 # MixANT: Observation-dependent Memory Propagation for Stochastic Dense Action Anticipation
 
 **Conference**: ICCV 2025
 **arXiv**: [2509.11394](https://arxiv.org/abs/2509.11394)  
 **Code**: [talalwasim.github.io/MixANT](https://talalwasim.github.io/MixANT/)  
 **Area**: LLM Efficiency (Sequence Modeling / Mamba Architecture Improvement)
-**Keywords**: Action Anticipation, Mamba, Mixture of Experts, State Space Models, Dense Prediction
+**Keywords**: Action Anticipation, Mamba, Mixture of Experts, State Space Models, Dense Prediction  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_efficiency/mixant_observation-dependent_memory_propagation_for_stochastic_dense_action_anti/](https://en.papernotes.org/ICCV2025/llm_efficiency/mixant_observation-dependent_memory_propagation_for_stochastic_dense_action_anti/)  
 
 ## TL;DR
 

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: a2cebe6795a9a032
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/code_intelligence/tree-of-code_a_tree-structured_exploring_framework_for_end-to-end_code_generatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/code_intelligence/tree-of-code_a_tree-structured_exploring_framework_for_end-to-end_code_generatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tree-of-Code: A Tree-Structured Exploring Framework for End-to-End Code Generation
 
 **Conference**: ACL 2025  
@@ -23,6 +26,7 @@ content_hash: a2cebe6795a9a032
 **Code**: Unreleased  
 **Area**: Code Intelligence  
 **Keywords**: Code Generation, Tree Search, LLM Agent, Tool Call, End-to-End Inference, Self-Supervised  
+**Web**: [https://en.papernotes.org/ACL2025/code_intelligence/tree-of-code_a_tree-structured_exploring_framework_for_end-to-end_code_generatio/](https://en.papernotes.org/ACL2025/code_intelligence/tree-of-code_a_tree-structured_exploring_framework_for_end-to-end_code_generatio/)  
 
 ## TL;DR
 

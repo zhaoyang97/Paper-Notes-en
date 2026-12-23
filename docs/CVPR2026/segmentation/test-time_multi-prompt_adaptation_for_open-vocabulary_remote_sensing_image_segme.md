@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7bbc6981acea37e1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/test-time_multi-prompt_adaptation_for_open-vocabulary_remote_sensing_image_segme/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/test-time_multi-prompt_adaptation_for_open-vocabulary_remote_sensing_image_segme/) for clean math rendering, diagrams, and cross-venue search.
+
 # Test-Time Multi-Prompt Adaptation for Open-Vocabulary Remote Sensing Image Segmentation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Test-Time_Multi-Prompt_Adaptation_for_Open-Vocabulary_Remote_Sensing_Image_Segmentation_CVPR_2026_paper.html)  
 **Code**: https://github.com/TiY68/TMPA  
 **Area**: Semantic Segmentation / Open-Vocabulary / Remote Sensing  
-**Keywords**: Open-vocabulary segmentation, remote sensing, test-time adaptation, textual ambiguity, CLIP
+**Keywords**: Open-vocabulary segmentation, remote sensing, test-time adaptation, textual ambiguity, CLIP  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/test-time_multi-prompt_adaptation_for_open-vocabulary_remote_sensing_image_segme/](https://en.papernotes.org/CVPR2026/segmentation/test-time_multi-prompt_adaptation_for_open-vocabulary_remote_sensing_image_segme/)  
 
 ## TL;DR
 Addressing the overlooked "textual ambiguity" problem in open-vocabulary remote sensing image segmentation (OVRSIS), this paper proposes the plug-and-play TMPA: it first utilizes an LLM to expand naive category names into multiple context-aware descriptions, and then calibrates text embeddings during inference guided by high-confidence visual features, achieving an average gain of 4.6% for SegEarth-OV across 17 remote sensing datasets.

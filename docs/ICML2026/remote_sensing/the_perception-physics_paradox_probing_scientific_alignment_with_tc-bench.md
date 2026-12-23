@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: db30af42742ee41a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/remote_sensing/the_perception-physics_paradox_probing_scientific_alignment_with_tc-bench/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/remote_sensing/the_perception-physics_paradox_probing_scientific_alignment_with_tc-bench/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Perception-Physics Paradox: Probing Scientific Alignment with TC-Bench
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.24782](https://arxiv.org/abs/2605.24782)  
 **Code**: https://github.com/CausalLearningAI/tc-bench  
 **Area**: Remote Sensing / Vision Foundation Model Evaluation / Representation Learning Diagnosis  
-**Keywords**: Scientific Alignment, Structural Isomorphism, Vision Foundation Models, Tropical Cyclones, Probing Evaluation
+**Keywords**: Scientific Alignment, Structural Isomorphism, Vision Foundation Models, Tropical Cyclones, Probing Evaluation  
+**Web**: [https://en.papernotes.org/ICML2026/remote_sensing/the_perception-physics_paradox_probing_scientific_alignment_with_tc-bench/](https://en.papernotes.org/ICML2026/remote_sensing/the_perception-physics_paradox_probing_scientific_alignment_with_tc-bench/)  
 
 ## TL;DR
 The authors observe that Vision Foundation Models (VFMs) "appear" to predict satellite imagery well but collapse along physical axes in extreme regimes. By formalizing "scientific alignment" as "structural isomorphism," they release TC-Bench—a global tropical cyclone benchmark—and a three-tier linear probing suite (Static/Dynamic/Constraint) to reveal representation collapse in frozen backbones like DINO, CLIP, SigLIP, and MAE for intense cyclones where $P_c<980$ hPa.

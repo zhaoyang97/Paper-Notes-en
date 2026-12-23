@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a4a9925042862589
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/vocabulary_shapes_cross-lingual_variation_of_word-order_learnability_in_language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/vocabulary_shapes_cross-lingual_variation_of_word-order_learnability_in_language/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vocabulary Shapes Cross-Lingual Variation of Word-Order Learnability in Language Models
 
 **Conference**: ACL2026  
 **arXiv**: [2603.19427](https://arxiv.org/abs/2603.19427)  
 **Code**: https://gitlab.gwdg.de/huds/projects/shuffle/-/tree/v1.0.2  
 **Area**: Multilingual Translation  
-**Keywords**: Word-order learnability, multilingual modeling, vocabulary structure, Mallows permutation, linguistic typology
+**Keywords**: Word-order learnability, multilingual modeling, vocabulary structure, Mallows permutation, linguistic typology  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/vocabulary_shapes_cross-lingual_variation_of_word-order_learnability_in_language/](https://en.papernotes.org/ACL2026/multilingual_mt/vocabulary_shapes_cross-lingual_variation_of_word-order_learnability_in_language/)  
 
 ## TL;DR
 This paper uses the Mallows model to generate continuous word-order perturbation spectra for 10 European languages. After training small autoregressive LMs, it finds that more irregular word orders are harder to learn, but cross-lingual differences are primarily explained by vocabulary coverage, sentence length, and morphological complexity, rather than simple free vs. fixed word-order labels.

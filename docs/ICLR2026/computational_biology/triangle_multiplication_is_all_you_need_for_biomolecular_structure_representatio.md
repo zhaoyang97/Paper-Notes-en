@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ab692dabd9a5ea6e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/triangle_multiplication_is_all_you_need_for_biomolecular_structure_representatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/triangle_multiplication_is_all_you_need_for_biomolecular_structure_representatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Triangle Multiplication is All You Need for Biomolecular Structure Representations
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=CrXcfMLR9q](https://openreview.net/forum?id=CrXcfMLR9q)  
 **Code**: https://github.com/genesistherapeutics/pairmixer  
 **Area**: Computational Biology / Biomolecular Structure Representation  
-**Keywords**: Biomolecular structure prediction, Pairmixer, triangle multiplication, Pairformer, protein design
+**Keywords**: Biomolecular structure prediction, Pairmixer, triangle multiplication, Pairformer, protein design  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/triangle_multiplication_is_all_you_need_for_biomolecular_structure_representatio/](https://en.papernotes.org/ICLR2026/computational_biology/triangle_multiplication_is_all_you_need_for_biomolecular_structure_representatio/)  
 
 ## TL;DR
 This paper proposes Pairmixer: an architectural simplification for AlphaFold3/Boltz-1-style co-folding models that removes expensive triangle attention and sequence updates. By retaining only triangle multiplication and FFNs on the pair representation, the model achieves structure prediction accuracy comparable to Pairformer while significantly reducing computational overhead in training, inference, and protein design.

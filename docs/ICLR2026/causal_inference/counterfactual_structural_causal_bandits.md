@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 84beaf7d2a1972c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/counterfactual_structural_causal_bandits/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/counterfactual_structural_causal_bandits/) for clean math rendering, diagrams, and cross-venue search.
+
 # Counterfactual Structural Causal Bandits
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=gjvTNxVd2f](https://openreview.net/forum?id=gjvTNxVd2f)  
 **Code**: To be confirmed  
 **Area**: Causal Inference / Causal Bandit / Online Learning Theory  
-**Keywords**: Structural Causal Models, Counterfactuals, Pearl Causal Hierarchy, Multi-Armed Bandits, Action Space Pruning
+**Keywords**: Structural Causal Models, Counterfactuals, Pearl Causal Hierarchy, Multi-Armed Bandits, Action Space Pruning  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/counterfactual_structural_causal_bandits/](https://en.papernotes.org/ICLR2026/causal_inference/counterfactual_structural_causal_bandits/)  
 
 ## TL;DR
 This paper elevates Structural Causal Bandits (SCB) from the L1/L2 (observational/interventional) layers of the Pearl Causal Hierarchy to the L3 (counterfactual) layer. It proposes the CTF-SCB framework, incorporating implementable counterfactual actions—such as "what if a downstream variable had received $x'$ instead of $x$"—into the arm space. Using a set of graph-theoretic characterizations (CTF-MIS / CTF-POMIS / counterfactual regime graphs), the work prunes an exponential arm space down to a representative subset of "possibly optimal" arms, which, when paired with standard bandit solvers, achieves lower cumulative regret.

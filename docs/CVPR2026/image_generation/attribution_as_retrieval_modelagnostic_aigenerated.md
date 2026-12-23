@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0475a43c907974e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/attribution_as_retrieval_modelagnostic_aigenerated/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/attribution_as_retrieval_modelagnostic_aigenerated/) for clean math rendering, diagrams, and cross-venue search.
+
 # Attribution as Retrieval: Model-Agnostic AI-Generated Image Attribution
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.10583](https://arxiv.org/abs/2603.10583)  
 **Code**: [https://github.com/hongsong-wang/LIDA](https://github.com/hongsong-wang/LIDA)  
 **Area**: Image Forensics / AI-Generated Image Attribution  
-**Keywords**: deepfake attribution, image retrieval, bit-plane, model-agnostic, few-shot
+**Keywords**: deepfake attribution, image retrieval, bit-plane, model-agnostic, few-shot  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/attribution_as_retrieval_modelagnostic_aigenerated/](https://en.papernotes.org/CVPR2026/image_generation/attribution_as_retrieval_modelagnostic_aigenerated/)  
 
 ## TL;DR
 The attribution of AI-generated images is redefined from a classification paradigm to an instance retrieval paradigm. A model-agnostic framework, LIDA, based on low-bit plane fingerprints is proposed. Through unsupervised pre-training and few-shot attribution adaptation, SOTA performance in Deepfake detection and image attribution is achieved under zero-shot and few-shot settings.

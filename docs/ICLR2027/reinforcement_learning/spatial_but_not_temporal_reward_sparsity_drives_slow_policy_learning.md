@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: b996c73311736a70
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/reinforcement_learning/spatial_but_not_temporal_reward_sparsity_drives_slow_policy_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/reinforcement_learning/spatial_but_not_temporal_reward_sparsity_drives_slow_policy_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spatial But Not Temporal Reward Sparsity Drives Slow Policy Learning
 
 **Conference**: ICLR 2027  
 **arXiv**: [2611.37882](https://arxiv.org/abs/2611.37882)  
 **OpenReview**: [https://openreview.net/forum?id=KuFXfejndl](https://openreview.net/forum?id=KuFXfejndl)  
 **Area**: Reinforcement Learning  
-**Keywords**: reward sparsity, policy gradient dynamics, spatial vs. temporal sparsity, implicit curriculum, reinforcement learning theory
+**Keywords**: reward sparsity, policy gradient dynamics, spatial vs. temporal sparsity, implicit curriculum, reinforcement learning theory  
+**Web**: [https://en.papernotes.org/ICLR2027/reinforcement_learning/spatial_but_not_temporal_reward_sparsity_drives_slow_policy_learning/](https://en.papernotes.org/ICLR2027/reinforcement_learning/spatial_but_not_temporal_reward_sparsity_drives_slow_policy_learning/)  
 
 ## TL;DR
 This paper introduces and analytically solves a minimal continuous target-pursuit model that disentangles spatial and temporal reward sparsity, proving that spatial sparsity causes exponential slowdowns in initial error and spatial dimension whereas temporal sparsity merely adds an exponentially fast trajectory-refinement phase, and showing that high-variance state features induce an implicit curriculum that reduces learning time from exponential to polynomial.

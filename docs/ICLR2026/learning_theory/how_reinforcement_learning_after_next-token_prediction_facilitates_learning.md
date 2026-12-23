@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 8b61c01c32206b25
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/how_reinforcement_learning_after_next-token_prediction_facilitates_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/how_reinforcement_learning_after_next-token_prediction_facilitates_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Reinforcement Learning after Next-Token Prediction Facilitates Learning
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 8b61c01c32206b25
 **Code**: To be confirmed  
 **Area**: learning theory  
 **Keywords**: Reinforcement learning theory, Chain-of-Thought, Parity, next-token prediction, GRPO/STaR, sample complexity separation, test-time compute  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/how_reinforcement_learning_after_next-token_prediction_facilitates_learning/](https://en.papernotes.org/ICLR2026/learning_theory/how_reinforcement_learning_after_next-token_prediction_facilitates_learning/)  
 
 ## TL;DR
 This paper uses a provable toy model of "parity + a mixed distribution of long/short Chain-of-Thought" to rigorously characterize, for the first time from an optimization theory perspective, why "next-token pre-training followed by RL post-training" enables learning difficult tasks that pure pre-training cannot, while explaining the mechanism behind increasing response lengths during RL.

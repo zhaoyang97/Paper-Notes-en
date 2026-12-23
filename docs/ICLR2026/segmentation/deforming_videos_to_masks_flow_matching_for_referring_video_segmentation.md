@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f811921ab0ae5a93
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/segmentation/deforming_videos_to_masks_flow_matching_for_referring_video_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/segmentation/deforming_videos_to_masks_flow_matching_for_referring_video_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deforming Videos to Masks: Flow Matching for Referring Video Segmentation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: f811921ab0ae5a93
 **Code**: [https://github.com/xmz111/FlowRVS](https://github.com/xmz111/FlowRVS)  
 **Area**: Referring Video Segmentation / Generative Segmentation / Flow Matching  
 **Keywords**: RVOS, Flow Matching, Text-to-Video Models, End-to-End Segmentation, Temporal Consistency  
+**Web**: [https://en.papernotes.org/ICLR2026/segmentation/deforming_videos_to_masks_flow_matching_for_referring_video_segmentation/](https://en.papernotes.org/ICLR2026/segmentation/deforming_videos_to_masks_flow_matching_for_referring_video_segmentation/)  
 
 ## TL;DR
 This work formalizes Referring Video Object Segmentation (RVOS) as an ODE flow problem that continuously deforms video latent representations into masks under language guidance. By fine-tuning the pre-trained text-to-video (T2V) model Wan2.1 and employing three strategies focused on the trajectory starting point, the method achieves SOTA performance on MeViS, Ref-YouTube-VOS, and Ref-DAVIS17.

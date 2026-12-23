@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 15fbc4f363fb6bdb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/transprune_token_transition_pruning_for_efficient_large_vision-language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/transprune_token_transition_pruning_for_efficient_large_vision-language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # TransPrune: Token Transition Pruning for Efficient Large Vision-Language Model
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_TransPrune_Token_Transition_Pruning_for_Efficient_Large_Vision_Language_Model_CVPR_2026_paper.html)  
 **Code**: https://github.com/liaolea/TransPrune  
 **Area**: Multimodal VLM / Model Compression  
-**Keywords**: Visual token pruning, Large Vision-Language Model, token transition, inference acceleration, training-free
+**Keywords**: Visual token pruning, Large Vision-Language Model, token transition, inference acceleration, training-free  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/transprune_token_transition_pruning_for_efficient_large_vision-language_model/](https://en.papernotes.org/CVPR2026/vlm_efficiency/transprune_token_transition_pruning_for_efficient_large_vision-language_model/)  
 
 ## TL;DR
 TransPrune proposes using "the changes in token representations during internal propagation" (token transition) to determine the importance of visual tokens. By combining two complementary signals—TTV (Token Transition Variation), which assesses the magnitude and direction changes of tokens, and IGA (Instruction-Guided Attention), which measures image token attention relative to instructions—the method achieves training-free progressive pruning. It reduces inference TFLOPs by half on LLaVA-1.5/Next and Qwen2.5-VL with almost no performance degradation.

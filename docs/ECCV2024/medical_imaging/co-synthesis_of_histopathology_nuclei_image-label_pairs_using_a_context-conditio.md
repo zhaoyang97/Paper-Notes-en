@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 067dbe7d1a8a2060
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/medical_imaging/co-synthesis_of_histopathology_nuclei_image-label_pairs_using_a_context-conditio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/medical_imaging/co-synthesis_of_histopathology_nuclei_image-label_pairs_using_a_context-conditio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Co-synthesis of Histopathology Nuclei Image-Label Pairs using a Context-Conditioned Joint Diffusion Model
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.14434](https://arxiv.org/abs/2407.14434)  
 **Code**: None  
 **Area**: Medical Image  
-**Keywords**: Histopathology, nuclei segmentation, joint diffusion model, data augmentation, image-label co-synthesis
+**Keywords**: Histopathology, nuclei segmentation, joint diffusion model, data augmentation, image-label co-synthesis  
+**Web**: [https://en.papernotes.org/ECCV2024/medical_imaging/co-synthesis_of_histopathology_nuclei_image-label_pairs_using_a_context-conditio/](https://en.papernotes.org/ECCV2024/medical_imaging/co-synthesis_of_histopathology_nuclei_image-label_pairs_using_a_context-conditio/)  
 
 ## TL;DR
 

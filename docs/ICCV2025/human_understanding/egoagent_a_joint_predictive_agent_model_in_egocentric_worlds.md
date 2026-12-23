@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2b6e11962ed31c2c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/egoagent_a_joint_predictive_agent_model_in_egocentric_worlds/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/egoagent_a_joint_predictive_agent_model_in_egocentric_worlds/) for clean math rendering, diagrams, and cross-venue search.
+
 # EgoAgent: A Joint Predictive Agent Model in Egocentric Worlds
 
 **Conference**: ICCV 2025
 **arXiv**: [2502.05857](https://arxiv.org/abs/2502.05857)  
 **Code**: [https://github.com/zju3dv/EgoAgent](https://github.com/zju3dv/EgoAgent)  
 **Area**: Human Understanding
-**Keywords**: egocentric vision, agent model, world model, 3D human motion prediction, joint embedding predictive architecture
+**Keywords**: egocentric vision, agent model, world model, 3D human motion prediction, joint embedding predictive architecture  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/egoagent_a_joint_predictive_agent_model_in_egocentric_worlds/](https://en.papernotes.org/ICCV2025/human_understanding/egoagent_a_joint_predictive_agent_model_in_egocentric_worlds/)  
 
 ## TL;DR
 

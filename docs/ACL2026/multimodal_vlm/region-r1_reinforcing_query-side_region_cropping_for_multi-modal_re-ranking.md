@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 55439182dbf7153b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/region-r1_reinforcing_query-side_region_cropping_for_multi-modal_re-ranking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/region-r1_reinforcing_query-side_region_cropping_for_multi-modal_re-ranking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Region-R1: Reinforcing Query-Side Region Cropping for Multi-Modal Re-Ranking
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.05268](https://arxiv.org/abs/2604.05268)  
 **Code**: None  
 **Area**: Multi-modal VLM / Information Retrieval  
-**Keywords**: Multi-modal Re-ranking, Query-side Region Cropping, Reinforcement Learning, Visual Question Answering, Retrieval-Augmented Generation
+**Keywords**: Multi-modal Re-ranking, Query-side Region Cropping, Reinforcement Learning, Visual Question Answering, Retrieval-Augmented Generation  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/region-r1_reinforcing_query-side_region_cropping_for_multi-modal_re-ranking/](https://en.papernotes.org/ACL2026/multimodal_vlm/region-r1_reinforcing_query-side_region_cropping_for_multi-modal_re-ranking/)  
 
 ## TL;DR
 This paper proposes Region-R1, which models query-side region cropping in multi-modal re-ranking as a decision problem. By using reinforcement learning (r-GRPO) to learn when and how to crop question-relevant regions in the query image, it improves CondRecall@1 by 20% on E-VQA and 8% on InfoSeek.

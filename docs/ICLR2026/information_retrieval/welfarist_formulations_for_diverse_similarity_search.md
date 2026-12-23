@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a56b0e0b9b1ddf1b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/information_retrieval/welfarist_formulations_for_diverse_similarity_search/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/information_retrieval/welfarist_formulations_for_diverse_similarity_search/) for clean math rendering, diagrams, and cross-venue search.
+
 # Welfarist Formulations for Diverse Similarity Search
 
 **Conference**: ICLR 2026  
 **Paper**: [OpenReview](https://openreview.net/forum?id=welfarist_formulations_for_diverse_similarity_search) (⚠️ Link subject to original source)  
 **Code**: None  
 **Area**: Information Retrieval / Nearest Neighbor Search  
-**Keywords**: Nearest Neighbor Search, Diversity, Nash Social Welfare, ANN, RAG
+**Keywords**: Nearest Neighbor Search, Diversity, Nash Social Welfare, ANN, RAG  
+**Web**: [https://en.papernotes.org/ICLR2026/information_retrieval/welfarist_formulations_for_diverse_similarity_search/](https://en.papernotes.org/ICLR2026/information_retrieval/welfarist_formulations_for_diverse_similarity_search/)  
 
 ## TL;DR
 This paper models "attribute diversity in retrieval results" as a **welfare function maximization** problem from mathematical economics—treating each attribute as an agent and replacing the similarity sum of standard nearest neighbor search with **Nash Social Welfare (geometric mean)**. This achieves a **query-adaptive** trade-off between "relevance" and "diversity" and provides efficient algorithms with provable approximation guarantees that can be applied on top of any ANN.

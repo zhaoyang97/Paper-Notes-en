@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6a8989c4783570fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/unveil_inversion_and_invariance_in_flow_transformer_for_versatile_image_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/unveil_inversion_and_invariance_in_flow_transformer_for_versatile_image_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unveil Inversion and Invariance in Flow Transformer for Versatile Image Editing
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.15843](https://arxiv.org/abs/2411.15843)  
 **Code**: None  
 **Area**: Image Generation/Editing  
-**Keywords**: Flow matching inversion, image editing, MM-DiT, invariance control, AdaLN
+**Keywords**: Flow matching inversion, image editing, MM-DiT, invariance control, AdaLN  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/unveil_inversion_and_invariance_in_flow_transformer_for_versatile_image_editing/](https://en.papernotes.org/CVPR2025/image_generation/unveil_inversion_and_invariance_in_flow_transformer_for_versatile_image_editing/)  
 
 ## TL;DR
 

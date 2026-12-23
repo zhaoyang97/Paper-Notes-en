@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ffc7afb98474ab78
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/waterdrum_watermark-based_data-centric_unlearning_metric/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/waterdrum_watermark-based_data-centric_unlearning_metric/) for clean math rendering, diagrams, and cross-venue search.
+
 # WaterDrum: Watermark-based Data-centric Unlearning Metric
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5GVfneFvhq](https://openreview.net/forum?id=5GVfneFvhq)  
 **Code**: https://github.com/lululu008/WaterDrum (Includes HuggingFace dataset)  
 **Area**: LLM Security / Machine Unlearning / Privacy  
-**Keywords**: Machine Unlearning, Unlearning Metric, Text Watermarking, Data Copyright, Counterfactual
+**Keywords**: Machine Unlearning, Unlearning Metric, Text Watermarking, Data Copyright, Counterfactual  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/waterdrum_watermark-based_data-centric_unlearning_metric/](https://en.papernotes.org/ICLR2026/llm_safety/waterdrum_watermark-based_data-centric_unlearning_metric/)  
 
 ## TL;DR
 Addressing the issues where existing "utility-centric" unlearning metrics require comparison with a retrained model and fail when the forget and retain sets are semantically similar, this paper proposes the first "data-centric" unlearning metric, WaterDrum. By embedding a unique watermark into each data owner's training text, the "remaining influence of the data" is directly read via watermark verification scores. It enables continuous measurement of unlearning progress without retraining, achieving AUROC $\approx 1$ and calibration $R^2 \approx 0.99$.

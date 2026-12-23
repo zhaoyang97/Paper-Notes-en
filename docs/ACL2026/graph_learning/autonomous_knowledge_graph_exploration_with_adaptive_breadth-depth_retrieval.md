@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6647c350861598ef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/graph_learning/autonomous_knowledge_graph_exploration_with_adaptive_breadth-depth_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/graph_learning/autonomous_knowledge_graph_exploration_with_adaptive_breadth-depth_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # Autonomous Knowledge Graph Exploration with Adaptive Breadth-Depth Retrieval
 
 **Conference**: ACL 2026  
 **arXiv**: [2601.13969](https://arxiv.org/abs/2601.13969)  
 **Code**: https://github.com/mims-harvard/ark  
 **Area**: Graph Learning / Knowledge Graph Retrieval / RAG / LLM Agent  
-**Keywords**: Knowledge Graph, Adaptive Retrieval, Breadth-Depth Trade-off, Tool Use, Trajectory Distillation
+**Keywords**: Knowledge Graph, Adaptive Retrieval, Breadth-Depth Trade-off, Tool Use, Trajectory Distillation  
+**Web**: [https://en.papernotes.org/ACL2026/graph_learning/autonomous_knowledge_graph_exploration_with_adaptive_breadth-depth_retrieval/](https://en.papernotes.org/ACL2026/graph_learning/autonomous_knowledge_graph_exploration_with_adaptive_breadth-depth_retrieval/)  
 
 ## TL;DR
 This paper proposes ARK: a training-free Knowledge Graph (KG) retrieval agent that exposes only two minimal tools—"global lexical search" and "single-hop neighbor expansion"—allowing the LLM to autonomously switch between breadth and depth without seed nodes or fixed hop counts. It pushes the average Hit@1 on three STaRK graphs to 59.1%, achieving up to a 31.4% improvement over training-free baselines, and enables label-free strategy distillation into Qwen3-8B.

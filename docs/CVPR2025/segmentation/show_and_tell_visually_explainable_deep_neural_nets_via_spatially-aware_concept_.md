@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8c39cfe51f9015fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/show_and_tell_visually_explainable_deep_neural_nets_via_spatially-aware_concept_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/show_and_tell_visually_explainable_deep_neural_nets_via_spatially-aware_concept_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Show and Tell: Visually Explainable Deep Neural Nets via Spatially-Aware Concept Bottleneck Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.20134](https://arxiv.org/abs/2502.20134)  
 **Code**: [https://itaybenou.github.io/show-and-tell/](https://itaybenou.github.io/show-and-tell/)  
 **Area**: Segmentation/Explainable AI  
-**Keywords**: Concept Bottleneck Models, Spatial Explainability, Visual Prompting, Zero-Shot Segmentation, Model Debugging
+**Keywords**: Concept Bottleneck Models, Spatial Explainability, Visual Prompting, Zero-Shot Segmentation, Model Debugging  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/show_and_tell_visually_explainable_deep_neural_nets_via_spatially-aware_concept_/](https://en.papernotes.org/CVPR2025/segmentation/show_and_tell_visually_explainable_deep_neural_nets_via_spatially-aware_concept_/)  
 
 ## TL;DR
 

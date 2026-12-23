@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f185642409b50035
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/omniactor_a_generalist_gui_and_embodied_agent_for_2d3d_worlds/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/omniactor_a_generalist_gui_and_embodied_agent_for_2d3d_worlds/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniActor: A Generalist GUI and Embodied Agent for 2D&3D Worlds
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=oJAIjUDxkZ](https://openreview.net/forum?id=oJAIjUDxkZ)  
 **Code**: None  
 **Area**: Agent / Multimodal VLM  
-**Keywords**: Generalist Agent, GUI Agent, Embodied AI, MoE, Parameter Conflict
+**Keywords**: Generalist Agent, GUI Agent, Embodied AI, MoE, Parameter Conflict  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/omniactor_a_generalist_gui_and_embodied_agent_for_2d3d_worlds/](https://en.papernotes.org/ICLR2026/llm_agent/omniactor_a_generalist_gui_and_embodied_agent_for_2d3d_worlds/)  
 
 ## TL;DR
 Addressing the phenomenon where joint training of GUI and embodied data leads to mutual interference, this paper discovers that these two data types synergize in shallow layers but conflict in deep layers (analogous to the "cerebrum-cerebellum" division in the human brain). The authors propose Layer-heterogeneity MoE, which shares parameters in shallow layers to exploit synergy and separates them in deep layers to avoid conflict. By unifying the action spaces and collecting large-scale data, they develop OmniActor, a generalist agent that outperforms specialized SOTA models in both GUI and embodied tasks.

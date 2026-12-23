@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8c29e719d4f6fcd4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_restoration/joint_rgb-spectral_decomposition_model_guided_image_enhancement_in_mobile_photog/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_restoration/joint_rgb-spectral_decomposition_model_guided_image_enhancement_in_mobile_photog/) for clean math rendering, diagrams, and cross-venue search.
+
 # Joint RGB-Spectral Decomposition Model Guided Image Enhancement in Mobile Photography
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.17996](https://arxiv.org/abs/2407.17996)  
 **Code**: [Yes](https://github.com/CalayZhou/JDM-HDRNet)  
 **Area**: Image Restoration / Image Enhancement  
-**Keywords**: Image Enhancement, RGB-Spectral Fusion, Spectral Intrinsic Decomposition, HDRNet, Mobile Photography
+**Keywords**: Image Enhancement, RGB-Spectral Fusion, Spectral Intrinsic Decomposition, HDRNet, Mobile Photography  
+**Web**: [https://en.papernotes.org/ECCV2024/image_restoration/joint_rgb-spectral_decomposition_model_guided_image_enhancement_in_mobile_photog/](https://en.papernotes.org/ECCV2024/image_restoration/joint_rgb-spectral_decomposition_model_guided_image_enhancement_in_mobile_photog/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 179b37ea04a34043
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/urls_help_topics_guide_understanding_metadata_utility_in_llm_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/urls_help_topics_guide_understanding_metadata_utility_in_llm_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # URLs Help, Topics Guide: Understanding Metadata Utility in LLM Training
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.16570](https://arxiv.org/abs/2505.16570)  
 **Code**: Available (see paper link)  
 **Area**: Interpretability
-**Keywords**: metadata conditioning, URL context, context-aware pretraining, classifier-free guidance, controllable generation, LLM training efficiency
+**Keywords**: metadata conditioning, URL context, context-aware pretraining, classifier-free guidance, controllable generation, LLM training efficiency  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/urls_help_topics_guide_understanding_metadata_utility_in_llm_training/](https://en.papernotes.org/NeurIPS2025/interpretability/urls_help_topics_guide_understanding_metadata_utility_in_llm_training/)  
 
 ## TL;DR
 This paper systematically evaluates three categories of metadata (URLs, quality scores, and topic/format domain information) as pretraining context. The key finding is that only URLs accelerate training (achieving equivalent downstream performance with 60B tokens instead of 100B), and this effect only holds under long prompts (5-shot); quality scores and topic/format domain information do not accelerate training but can be used for classifier-free guidance to enable controllable generation.

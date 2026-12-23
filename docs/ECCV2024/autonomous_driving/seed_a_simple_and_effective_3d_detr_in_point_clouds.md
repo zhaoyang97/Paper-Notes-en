@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e1fa17f0602709e0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/seed_a_simple_and_effective_3d_detr_in_point_clouds/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/seed_a_simple_and_effective_3d_detr_in_point_clouds/) for clean math rendering, diagrams, and cross-venue search.
+
 # SEED: A Simple and Effective 3D DETR in Point Clouds
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.10749](https://arxiv.org/abs/2407.10749)  
 **Code**: [https://github.com/happinesslz/SEED](https://github.com/happinesslz/SEED)  
 **Area**: Autonomous Driving  
-**Keywords**: 3D Object Detection, DETR, Point Clouds, Query Selection, Deformable Attention
+**Keywords**: 3D Object Detection, DETR, Point Clouds, Query Selection, Deformable Attention  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/seed_a_simple_and_effective_3d_detr_in_point_clouds/](https://en.papernotes.org/ECCV2024/autonomous_driving/seed_a_simple_and_effective_3d_detr_in_point_clouds/)  
 
 ## TL;DR
 SEED proposes a simple and effective 3D DETR detector. It obtains high-quality queries in a coarse-to-fine manner through a Dual Query Selection (DQS) module, and achieves flexible query interaction by utilizing geometric structural information of 3D objects with a Deformable Grid Attention (DGA) module, reaching new SOTA on Waymo and nuScenes.

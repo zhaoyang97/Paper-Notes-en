@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d9e3f3a781472b94
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/deltaphi_physical_states_residual_learning_for_neural_operators_in_data-limited_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/deltaphi_physical_states_residual_learning_for_neural_operators_in_data-limited_/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeltaPhi: Physical States Residual Learning for Neural Operators in Data-Limited PDE Solving
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2406.09795](https://arxiv.org/abs/2406.09795)  
 **Code**: [https://github.com/yuexihang/DeltaPhi](https://github.com/yuexihang/DeltaPhi)  
 **Area**: Scientific Computing / Neural PDE Solvers
-**Keywords**: neural operators, residual learning, data efficiency, PDE solving, implicit data augmentation
+**Keywords**: neural operators, residual learning, data efficiency, PDE solving, implicit data augmentation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/deltaphi_physical_states_residual_learning_for_neural_operators_in_data-limited_/](https://en.papernotes.org/NeurIPS2025/physics/deltaphi_physical_states_residual_learning_for_neural_operators_in_data-limited_/)  
 
 ## TL;DR
 

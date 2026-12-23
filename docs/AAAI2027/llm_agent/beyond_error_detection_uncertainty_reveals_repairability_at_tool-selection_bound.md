@@ -12,6 +12,9 @@ tags:
 content_hash: 4f751ae8358e9e3d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/llm_agent/beyond_error_detection_uncertainty_reveals_repairability_at_tool-selection_bound/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/llm_agent/beyond_error_detection_uncertainty_reveals_repairability_at_tool-selection_bound/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Error Detection: Uncertainty Reveals Repairability at Tool-Selection Boundaries
 
 **Conference**: AAAI 2027 (acceptance reported by the author, not independently verified)  
@@ -19,6 +22,7 @@ content_hash: 4f751ae8358e9e3d
 **Code**: [https://github.com/turainXW/LoTIS](https://github.com/turainXW/LoTIS)  
 **Area**: LLM Agent  
 **Keywords**: tool selection, uncertainty, repairability, selective escalation  
+**Web**: [https://en.papernotes.org/AAAI2027/llm_agent/beyond_error_detection_uncertainty_reveals_repairability_at_tool-selection_bound/](https://en.papernotes.org/AAAI2027/llm_agent/beyond_error_detection_uncertainty_reveals_repairability_at_tool-selection_bound/)  
 
 ## TL;DR
 

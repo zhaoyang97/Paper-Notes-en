@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 601c4f4c078f2b82
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/posemaster_a_unified_3d_native_framework_for_stylized_pose_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/posemaster_a_unified_3d_native_framework_for_stylized_pose_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # PoseMaster: A Unified 3D Native Framework for Stylized Pose Generation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2506.21076](https://arxiv.org/abs/2506.21076)  
 **Code**: None (Not yet open-sourced)  
 **Area**: Human Understanding  
-**Keywords**: 3D Pose Stylization, Skeleton Encoder, 3D Native Generation, Data Engine, End-to-End
+**Keywords**: 3D Pose Stylization, Skeleton Encoder, 3D Native Generation, Data Engine, End-to-End  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/posemaster_a_unified_3d_native_framework_for_stylized_pose_generation/](https://en.papernotes.org/CVPR2026/human_understanding/posemaster_a_unified_3d_native_framework_for_stylized_pose_generation/)  
 
 ## TL;DR
 PoseMaster proposes a 3D native approach that unifies pose stylization and 3D generation into an end-to-end framework. It directly utilizes 3D skeletons as pose control signals (instead of 2D skeleton maps), designs a skeleton densification strategy and a Point Transformer encoder to extract fine-grained spatial topological features. Trained through a large-scale "Image-Skeleton-Mesh" triplet data engine, it achieves SOTA results in pose normalization and arbitrary pose stylization.

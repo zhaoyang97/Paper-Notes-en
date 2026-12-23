@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4fb97c95efa499d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/audio_speech/spark-tts_an_efficient_llm-based_text-to-speech_model_with_single-stream_decoupl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/audio_speech/spark-tts_an_efficient_llm-based_text-to-speech_model_with_single-stream_decoupl/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spark-TTS: An Efficient LLM-Based Text-to-Speech Model with Single-Stream Decoupled Speech Tokens
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.01710](https://arxiv.org/abs/2503.01710)  
 **Code**: [GitHub](https://github.com/SparkAudio/Spark-TTS)  
 **Area**: Speech  
-**Keywords**: text-to-speech, speech codec, LLM-based TTS, voice cloning, controllable speech synthesis
+**Keywords**: text-to-speech, speech codec, LLM-based TTS, voice cloning, controllable speech synthesis  
+**Web**: [https://en.papernotes.org/ACL2025/audio_speech/spark-tts_an_efficient_llm-based_text-to-speech_model_with_single-stream_decoupl/](https://en.papernotes.org/ACL2025/audio_speech/spark-tts_an_efficient_llm-based_text-to-speech_model_with_single-stream_decoupl/)  
 
 ## TL;DR
 

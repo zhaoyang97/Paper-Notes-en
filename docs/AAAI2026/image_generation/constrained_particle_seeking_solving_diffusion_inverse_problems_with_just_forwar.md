@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bff444b372fbf263
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/constrained_particle_seeking_solving_diffusion_inverse_problems_with_just_forwar/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/constrained_particle_seeking_solving_diffusion_inverse_problems_with_just_forwar/) for clean math rendering, diagrams, and cross-venue search.
+
 # Constrained Particle Seeking: Solving Diffusion Inverse Problems with Just Forward Passes
 
 **Conference**: AAAI 2026
 **arXiv**: [2603.01837](https://arxiv.org/abs/2603.01837)  
 **Code**: [GitHub](https://github.com/deng-ai-lab/CPS)  
 **Area**: Diffusion Models / Inverse Problem Solving
-**Keywords**: Diffusion Models, Inverse Problems, Gradient-Free Methods, Particle Optimization, Constrained Optimization
+**Keywords**: Diffusion Models, Inverse Problems, Gradient-Free Methods, Particle Optimization, Constrained Optimization  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/constrained_particle_seeking_solving_diffusion_inverse_problems_with_just_forwar/](https://en.papernotes.org/AAAI2026/image_generation/constrained_particle_seeking_solving_diffusion_inverse_problems_with_just_forwar/)  
 
 ## TL;DR
 

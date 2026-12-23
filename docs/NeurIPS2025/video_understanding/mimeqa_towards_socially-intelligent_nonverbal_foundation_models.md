@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e94ffda2e9f02e13
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_understanding/mimeqa_towards_socially-intelligent_nonverbal_foundation_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_understanding/mimeqa_towards_socially-intelligent_nonverbal_foundation_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # MimeQA: Towards Socially-Intelligent Nonverbal Foundation Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.16671](https://arxiv.org/abs/2502.16671)  
 **Code**: [GitHub](https://github.com/MIT-MI/MimeQA)  
 **Area**: Video Understanding
-**Keywords**: nonverbal social intelligence, mime understanding, video question answering, multimodal foundation models, social cognition
+**Keywords**: nonverbal social intelligence, mime understanding, video question answering, multimodal foundation models, social cognition  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_understanding/mimeqa_towards_socially-intelligent_nonverbal_foundation_models/](https://en.papernotes.org/NeurIPS2025/video_understanding/mimeqa_towards_socially-intelligent_nonverbal_foundation_models/)  
 
 ## TL;DR
 

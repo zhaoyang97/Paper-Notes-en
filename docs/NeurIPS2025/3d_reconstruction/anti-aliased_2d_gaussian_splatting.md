@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2749b0e9b1e404ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/anti-aliased_2d_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/anti-aliased_2d_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Anti-Aliased 2D Gaussian Splatting
 
 **Conference**: NeurIPS 2025
@@ -22,7 +25,8 @@ content_hash: 2749b0e9b1e404ab
 **Authors**: Mae Younes, Adnane Boukhayma (INRIA France, University of Rennes, CNRS, IRISA)
 **Code**: [AA-2DGS](https://github.com/maeyounes/AA-2DGS)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 2D Gaussian Splatting, Anti-Aliasing, Novel View Synthesis, Surface Reconstruction, Mip Filtering
+**Keywords**: 2D Gaussian Splatting, Anti-Aliasing, Novel View Synthesis, Surface Reconstruction, Mip Filtering  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_reconstruction/anti-aliased_2d_gaussian_splatting/](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/anti-aliased_2d_gaussian_splatting/)  
 
 ## TL;DR
 

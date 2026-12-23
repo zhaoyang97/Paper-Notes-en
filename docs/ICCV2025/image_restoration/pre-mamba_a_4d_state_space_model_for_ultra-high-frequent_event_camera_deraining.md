@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e5bab14cda1ff42b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_restoration/pre-mamba_a_4d_state_space_model_for_ultra-high-frequent_event_camera_deraining/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_restoration/pre-mamba_a_4d_state_space_model_for_ultra-high-frequent_event_camera_deraining/) for clean math rendering, diagrams, and cross-venue search.
+
 # PRE-Mamba: A 4D State Space Model for Ultra-High-Frequent Event Camera Deraining
 
 **Conference**: ICCV 2025
 **arXiv**: [2505.05307](https://arxiv.org/abs/2505.05307)  
 **Code**: [https://github.com/softword-tt/PRE-Mamba](https://github.com/softword-tt/PRE-Mamba)  
 **Area**: Image Restoration / Event Camera
-**Keywords**: event camera deraining, state space model, Mamba, point cloud processing, spatiotemporal modeling
+**Keywords**: event camera deraining, state space model, Mamba, point cloud processing, spatiotemporal modeling  
+**Web**: [https://en.papernotes.org/ICCV2025/image_restoration/pre-mamba_a_4d_state_space_model_for_ultra-high-frequent_event_camera_deraining/](https://en.papernotes.org/ICCV2025/image_restoration/pre-mamba_a_4d_state_space_model_for_ultra-high-frequent_event_camera_deraining/)  
 
 ## TL;DR
 

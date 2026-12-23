@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 833415acca6f6980
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/localization_slam/doppelgangers_improved_visual_disambiguation_with_geometric_3d_features/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/localization_slam/doppelgangers_improved_visual_disambiguation_with_geometric_3d_features/) for clean math rendering, diagrams, and cross-venue search.
+
 # Doppelgangers++: Improved Visual Disambiguation with Geometric 3D Features
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.05826](https://arxiv.org/abs/2412.05826)  
 **Code**: Not open-source (release date TBD)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Visual Disambiguation, SfM, Repetitive Structures, MASt3R, Transformer Classifier, Geotag Evaluation
+**Keywords**: Visual Disambiguation, SfM, Repetitive Structures, MASt3R, Transformer Classifier, Geotag Evaluation  
+**Web**: [https://en.papernotes.org/CVPR2025/localization_slam/doppelgangers_improved_visual_disambiguation_with_geometric_3d_features/](https://en.papernotes.org/CVPR2025/localization_slam/doppelgangers_improved_visual_disambiguation_with_geometric_3d_features/)  
 
 ## TL;DR
 

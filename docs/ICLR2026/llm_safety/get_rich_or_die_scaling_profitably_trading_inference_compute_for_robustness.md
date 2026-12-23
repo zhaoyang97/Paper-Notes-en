@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 99816c65826c7b21
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/get_rich_or_die_scaling_profitably_trading_inference_compute_for_robustness/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/get_rich_or_die_scaling_profitably_trading_inference_compute_for_robustness/) for clean math rendering, diagrams, and cross-venue search.
+
 # Get RICH or Die Scaling: Profitably Trading Inference Compute for Robustness
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 99816c65826c7b21
 **Code**: TBD  
 **Area**: Safety  
 **Keywords**: Adversarial Robustness, Test-time Compute, Vision-Language Models, Security Specifications, Compositional Generalization, Adversarial Training  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/get_rich_or_die_scaling_profitably_trading_inference_compute_for_robustness/](https://en.papernotes.org/ICLR2026/llm_safety/get_rich_or_die_scaling_profitably_trading_inference_compute_for_robustness/)  
 
 ## TL;DR
 This paper proposes the **RICH Hypothesis** (Robustness from Inference Compute Hypothesis) — that test-time compute can only be traded for robustness when "the components of the attacked data have been covered by the training data." Based on this, it demonstrates that applying lightweight adversarial fine-tuning to a VLM's vision encoder can transform extended reasoning (CoT / budget forcing) from "nearly ineffective" into "significant strengthening," manifesting a "rich-get-richer" dynamic.

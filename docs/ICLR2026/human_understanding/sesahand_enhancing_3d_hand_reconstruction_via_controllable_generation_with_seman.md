@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: ad03b36841217981
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/sesahand_enhancing_3d_hand_reconstruction_via_controllable_generation_with_seman/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/sesahand_enhancing_3d_hand_reconstruction_via_controllable_generation_with_seman/) for clean math rendering, diagrams, and cross-venue search.
+
 # SesaHand: Enhancing 3D Hand Reconstruction via Controllable Generation with Semantic and Structural Alignment
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sKMgGQQy7g](https://openreview.net/forum?id=sKMgGQQy7g)  
 **Area**: Human Understanding / 3D Hand Reconstruction / Controllable Generation  
-**Keywords**: 3D Hand Reconstruction, Controllable Image Generation, Chain-of-Thought, Self-Attention Structure, Synthetic Data
+**Keywords**: 3D Hand Reconstruction, Controllable Image Generation, Chain-of-Thought, Self-Attention Structure, Synthetic Data  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/sesahand_enhancing_3d_hand_reconstruction_via_controllable_generation_with_seman/](https://en.papernotes.org/ICLR2026/human_understanding/sesahand_enhancing_3d_hand_reconstruction_via_controllable_generation_with_seman/)  
 
 ## TL;DR
 SesaHand employs a controllable diffusion framework with a dual-pronged "semantic + structural alignment" approach to synthesize realistic hand images with 3D mesh labels. The semantic branch uses Chain-of-Thought (CoT) to refine "human behavior semantics" from VLM descriptions, removing irrelevant details, while the structural branch uses hierarchical self-attention fusion for hand-body alignment and a bias term for efficient hand cross-attention enhancement. The generated images significantly improve in-the-wild 3D hand reconstruction (e.g., MPVPE).

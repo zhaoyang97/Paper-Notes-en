@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2b44cb5967566257
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_understanding/constraint-aware_feature_learning_for_parametric_point_cloud/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_understanding/constraint-aware_feature_learning_for_parametric_point_cloud/) for clean math rendering, diagrams, and cross-venue search.
+
 # CstNet: Constraint-Aware Feature Learning for Parametric Point Cloud
 
 **Conference**: ICCV 2025
 **arXiv**: [2411.07747](https://arxiv.org/abs/2411.07747)  
 **Code**: [https://cstnetwork.github.io/](https://cstnetwork.github.io/)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: CAD point cloud, constraint representation, parametric shape, point cloud classification, rotation robustness
+**Keywords**: CAD point cloud, constraint representation, parametric shape, point cloud classification, rotation robustness  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_understanding/constraint-aware_feature_learning_for_parametric_point_cloud/](https://en.papernotes.org/ICCV2025/3d_understanding/constraint-aware_feature_learning_for_parametric_point_cloud/)  
 
 ## TL;DR
 

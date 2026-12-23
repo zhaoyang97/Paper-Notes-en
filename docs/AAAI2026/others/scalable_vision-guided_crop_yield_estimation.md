@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f2d2b3d156a625de
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/scalable_vision-guided_crop_yield_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/scalable_vision-guided_crop_yield_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scalable Vision-Guided Crop Yield Estimation
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.12999](https://arxiv.org/abs/2511.12999)  
 **Code**: [https://github.com/medhanieirgau/scalable-vision-guided-crop-yield-estimation](https://github.com/medhanieirgau/scalable-vision-guided-crop-yield-estimation)  
 **Area**: Agricultural AI / Computer Vision Applications
-**Keywords**: crop yield estimation, prediction-powered inference, computer vision, uncertainty quantification, agricultural insurance
+**Keywords**: crop yield estimation, prediction-powered inference, computer vision, uncertainty quantification, agricultural insurance  
+**Web**: [https://en.papernotes.org/AAAI2026/others/scalable_vision-guided_crop_yield_estimation/](https://en.papernotes.org/AAAI2026/others/scalable_vision-guided_crop_yield_estimation/)  
 
 ## TL;DR
 

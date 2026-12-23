@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6e28c0968259e586
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/object_detection/toward_long-tailed_online_anomaly_detection_through_class-agnostic_concepts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/object_detection/toward_long-tailed_online_anomaly_detection_through_class-agnostic_concepts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Toward Long-Tailed Online Anomaly Detection through Class-Agnostic Concepts
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.16946](https://arxiv.org/abs/2507.16946)  
 **Code**: [https://doi.org/10.5281/zenodo.16283852](https://doi.org/10.5281/zenodo.16283852) (benchmark)  
 **Area**: Medical Imaging / Anomaly Detection
-**Keywords**: long-tailed anomaly detection, online learning, class-agnostic concepts, VQ-VAE, prompt learning
+**Keywords**: long-tailed anomaly detection, online learning, class-agnostic concepts, VQ-VAE, prompt learning  
+**Web**: [https://en.papernotes.org/ICCV2025/object_detection/toward_long-tailed_online_anomaly_detection_through_class-agnostic_concepts/](https://en.papernotes.org/ICCV2025/object_detection/toward_long-tailed_online_anomaly_detection_through_class-agnostic_concepts/)  
 
 ## TL;DR
 This paper proposes a new task and benchmark for Long-Tailed Online Anomaly Detection (LTOAD). The core innovation is replacing class-label dependency with a learnable class-agnostic concept set, combined with a Concept VQ-VAE and a comprehensive prompt learning framework. The proposed method achieves state-of-the-art performance in both offline and online settings without requiring class labels.

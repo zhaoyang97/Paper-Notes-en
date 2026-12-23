@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 79e14f6d8a6764a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/video_understanding/metaphorvu_towards_metaphorical_video_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/video_understanding/metaphorvu_towards_metaphorical_video_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # MetaphorVU: Towards Metaphorical Video Understanding
 
 **Conference**: ICML 2026 Spotlight  
 **arXiv**: [2605.25461](https://arxiv.org/abs/2605.25461)  
 **Code**: To be confirmed  
 **Area**: Video Understanding / High-order Cognition  
-**Keywords**: Metaphorical Video Understanding, Multimodal Large Language Models, Cross-domain Mapping, Knowledge Graph Enhancement
+**Keywords**: Metaphorical Video Understanding, Multimodal Large Language Models, Cross-domain Mapping, Knowledge Graph Enhancement  
+**Web**: [https://en.papernotes.org/ICML2026/video_understanding/metaphorvu_towards_metaphorical_video_understanding/](https://en.papernotes.org/ICML2026/video_understanding/metaphorvu_towards_metaphorical_video_understanding/)  
 
 ## TL;DR
 This paper proposes the first metaphorical video understanding benchmark, MetaphorVU-Bench (860 videos + 8-category metaphor taxonomy), and an enhancement method, MetaphorBoost. By utilizing a metaphor knowledge graph with 54K nodes and 200K edges as an external cognitive scaffold, the study quantitatively reveals that the core bottleneck for MLLMs in metaphorical video understanding is the "lack of cross-domain mapping" rather than visual recognition errors. The optimal model still lags behind humans (83.4) by 17 points.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 490d115979646853
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/improving_the_effective_receptive_field_of_message-passing_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/improving_the_effective_receptive_field_of_message-passing_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving the Effective Receptive Field of Message-Passing Neural Networks
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.23185](https://arxiv.org/abs/2505.23185)  
 **Code**: [https://github.com/BGU-CS-VIL/IM-MPNN](https://github.com/BGU-CS-VIL/IM-MPNN)  
 **Area**: LLM Evaluation  
-**Keywords**: MPNN, Over-squashing, Effective Receptive Field, Multiscale, Graph Coarsening
+**Keywords**: MPNN, Over-squashing, Effective Receptive Field, Multiscale, Graph Coarsening  
+**Web**: [https://en.papernotes.org/ICML2025/others/improving_the_effective_receptive_field_of_message-passing_neural_networks/](https://en.papernotes.org/ICML2025/others/improving_the_effective_receptive_field_of_message-passing_neural_networks/)  
 
 ## TL;DR
 This paper formalizes the concept of Effective Receptive Field (ERF) in MPNNs, proves that node contributions decay exponentially with distance (modeled as a binomial distribution), and proposes the IM-MPNN architecture. By utilizing multiscale graph coarsening and cross-scale information interleaving, IM-MPNN expands the ERF and achieves significant improvements on long-range dependency benchmarks such as LRGB.

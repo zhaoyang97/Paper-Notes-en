@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7d213421b2aba3ce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/shiftwiseconv_small_convolutional_kernel_with_large_kernel_effect/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/shiftwiseconv_small_convolutional_kernel_with_large_kernel_effect/) for clean math rendering, diagrams, and cross-venue search.
+
 # ShiftwiseConv: Small Convolutional Kernel with Large Kernel Effect
 
 **Conference**: CVPR 2025  
 **arXiv**: [2401.12736](https://arxiv.org/abs/2401.12736)  
 **Code**: [https://github.com/lidc54/shift-wiseConv](https://github.com/lidc54/shift-wiseConv)  
 **Area**: Image Segmentation  
-**Keywords**: Large kernel, small kernel substitution, shift operation, CNN architecture design, long-range dependency
+**Keywords**: Large kernel, small kernel substitution, shift operation, CNN architecture design, long-range dependency  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/shiftwiseconv_small_convolutional_kernel_with_large_kernel_effect/](https://en.papernotes.org/CVPR2025/segmentation/shiftwiseconv_small_convolutional_kernel_with_large_kernel_effect/)  
 
 ## TL;DR
 

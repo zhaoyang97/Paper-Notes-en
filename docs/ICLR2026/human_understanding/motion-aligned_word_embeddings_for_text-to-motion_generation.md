@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1b612e997c71742a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/human_understanding/motion-aligned_word_embeddings_for_text-to-motion_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/human_understanding/motion-aligned_word_embeddings_for_text-to-motion_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Motion-Aligned Word Embeddings for Text-to-Motion Generation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 1b612e997c71742a
 **Code**: [https://github.com/ke-han-aca/MATE.git](https://github.com/ke-han-aca/MATE.git)  
 **Area**: Human Understanding / Text-to-Motion Generation  
 **Keywords**: Text-to-Motion Generation, Word Embedding Alignment, Motion Semantic Decoupling, Contrastive Learning, Prototype Representation  
+**Web**: [https://en.papernotes.org/ICLR2026/human_understanding/motion-aligned_word_embeddings_for_text-to-motion_generation/](https://en.papernotes.org/ICLR2026/human_understanding/motion-aligned_word_embeddings_for_text-to-motion_generation/)  
 
 ## TL;DR
 MATE pushes "motion semantic alignment" down to the **word embedding layer** of the LLM text encoder. By fine-tuning only this thin layer (3.2M parameters) through motion localization and word-level decoupling, it binds motion-related words like "clockwise" to skeletal movements. This produces a plug-and-play motion-aware text encoder that improves mainstream T2M models like MoMask and MDM to new SOTA levels with virtually no architectural changes.

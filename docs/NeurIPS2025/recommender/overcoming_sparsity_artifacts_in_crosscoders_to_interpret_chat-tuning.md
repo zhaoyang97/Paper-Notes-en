@@ -10,6 +10,9 @@ date: 2026-05-08
 content_hash: 9636e952e9bbd8b4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/recommender/overcoming_sparsity_artifacts_in_crosscoders_to_interpret_chat-tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/recommender/overcoming_sparsity_artifacts_in_crosscoders_to_interpret_chat-tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Overcoming Sparsity Artifacts in Crosscoders to Interpret Chat-Tuning
 
 **Conference**: NeurIPS 2025
@@ -17,7 +20,8 @@ content_hash: 9636e952e9bbd8b4
 **Authors**: Julian Minder, Clément Dumas, Caden Juang, Bilal Chughtai, Neel Nanda
 **Affiliations**: EPFL, ETHZ, ENS Paris-Saclay, Northeastern University
 **Code**: [GitHub](https://github.com/jkminder/dictionary_learning)  
-**Area**: Interpretability / Fine-tuning Analysis
+**Area**: Interpretability / Fine-tuning Analysis  
+**Web**: [https://en.papernotes.org/NeurIPS2025/recommender/overcoming_sparsity_artifacts_in_crosscoders_to_interpret_chat-tuning/](https://en.papernotes.org/NeurIPS2025/recommender/overcoming_sparsity_artifacts_in_crosscoders_to_interpret_chat-tuning/)  
 
 ## TL;DR
 

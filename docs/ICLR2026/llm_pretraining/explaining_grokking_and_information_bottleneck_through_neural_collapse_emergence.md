@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 55fd48a3d49349b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/explaining_grokking_and_information_bottleneck_through_neural_collapse_emergence/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/explaining_grokking_and_information_bottleneck_through_neural_collapse_emergence/) for clean math rendering, diagrams, and cross-venue search.
+
 # Explaining Grokking and Information Bottleneck through Neural Collapse Emergence
 
 **Conference**: ICLR2026  
 **arXiv**: [2509.20829](https://arxiv.org/abs/2509.20829)  
 **Code**: [keitaroskmt/collapse-dynamics](https://github.com/keitaroskmt/collapse-dynamics)  
 **Area**: LLM Pre-training  
-**Keywords**: Grokking, Information Bottleneck, Neural Collapse, Training Dynamics, Intra-class Variance, Generalization Theory, Lyapunov Time-scale
+**Keywords**: Grokking, Information Bottleneck, Neural Collapse, Training Dynamics, Intra-class Variance, Generalization Theory, Lyapunov Time-scale  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/explaining_grokking_and_information_bottleneck_through_neural_collapse_emergence/](https://en.papernotes.org/ICLR2026/llm_pretraining/explaining_grokking_and_information_bottleneck_through_neural_collapse_emergence/)  
 
 ## TL;DR
 This work provides a unified explanation for Grokking (delayed generalization) and Information Bottleneck (compression phase) from the perspective of Neural Collapse. It demonstrates that the contraction of population intra-class variance is the common underlying factor and reveals that a distinct time-scale, controlled by weight decay, separates training loss convergence from the emergence of Neural Collapse.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 856a6806722e30c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/remote_sensing/rs-vheat_heat_conduction_guided_efficient_remote_sensing_foundation_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/remote_sensing/rs-vheat_heat_conduction_guided_efficient_remote_sensing_foundation_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # RS-vHeat: Heat Conduction Guided Efficient Remote Sensing Foundation Model
 
 **Conference**: ICCV2025
 **arXiv**: [2411.17984](https://arxiv.org/abs/2411.17984)  
 **Code**: [iecashhy/RS-vHeat](https://github.com/iecashhy/RS-vHeat)  
 **Area**: Remote Sensing
-**Keywords**: Remote sensing foundation model, heat conduction, self-supervised learning, frequency domain masking, multimodal
+**Keywords**: Remote sensing foundation model, heat conduction, self-supervised learning, frequency domain masking, multimodal  
+**Web**: [https://en.papernotes.org/ICCV2025/remote_sensing/rs-vheat_heat_conduction_guided_efficient_remote_sensing_foundation_model/](https://en.papernotes.org/ICCV2025/remote_sensing/rs-vheat_heat_conduction_guided_efficient_remote_sensing_foundation_model/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 48c428edfd8c00df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/d2_improving_reasoning_in_diffusion_language_models_via_trajectory_likelihood_es/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/d2_improving_reasoning_in_diffusion_language_models_via_trajectory_likelihood_es/) for clean math rendering, diagrams, and cross-venue search.
+
 # d2: Improving Reasoning in Diffusion Language Models via Trajectory Likelihood Estimation
 
 **Conference**: ICML 2026  
 **arXiv**: [2509.21474](https://arxiv.org/abs/2509.21474)  
 **Code**: https://guanghanwang.com/d2  
 **Area**: LLM Reasoning / Diffusion Language Models / RL  
-**Keywords**: Masked Diffusion Language Model, GRPO, Trajectory Likelihood Estimation, any-order decoding, Post-training
+**Keywords**: Masked Diffusion Language Model, GRPO, Trajectory Likelihood Estimation, any-order decoding, Post-training  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/d2_improving_reasoning_in_diffusion_language_models_via_trajectory_likelihood_es/](https://en.papernotes.org/ICML2026/reinforcement_learning/d2_improving_reasoning_in_diffusion_language_models_via_trajectory_likelihood_es/)  
 
 ## TL;DR
 This paper proposes the d2 reinforcement learning framework for masked diffusion language models (masked DLM). The core contribution is the introduction of two "trajectory likelihood estimators": d2-AnyOrder, which provides exact single-forward estimates for any-order models, and d2-StepMerge, which provides adjustable-precision approximations for standard MDMs. This framework enables the correct implementation of GRPO, allowing LLaDA-8B-Instruct to achieve 91.9% / 56.6% / 85.0% / 41.6% on Sudoku/Countdown/GSM8K/MATH500 respectively, significantly outperforming diffusion RL baselines like d1 and wd1.

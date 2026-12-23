@@ -10,12 +10,16 @@ date: 2026-05-08
 content_hash: 66621eb94426e939
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/dataless_weight_disentanglement_in_task_arithmetic_via_kronecker-factored_approx/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/dataless_weight_disentanglement_in_task_arithmetic_via_kronecker-factored_approx/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dataless Weight Disentanglement in Task Arithmetic via Kronecker-Factored Approximate Curvature
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.17385](https://arxiv.org/abs/2602.17385)  
 **Code**: [https://github.com/aimagelab/mammoth](https://github.com/aimagelab/mammoth)  
 **Area**: Safety  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/dataless_weight_disentanglement_in_task_arithmetic_via_kronecker-factored_approx/](https://en.papernotes.org/ICLR2026/llm_safety/dataless_weight_disentanglement_in_task_arithmetic_via_kronecker-factored_approx/)  
 
 ## TL;DR
 This work adeptly combines the classical theory of curvature approximation (KFAC) with the practical requirements of task arithmetic, proposing a weight disentanglement regularization method that requires no external data. Theoretical derivation is clear, following a smooth logical chain: representation drift regularization $\to$ Jacobian Gramian $\to$ GGN $\to$ KFAC. Experiments cover various model scales across vision and language, providing practical robustness analysis for the $\alpha$ hyperparameter. Limitations include the $O(d^2)$ storage overhead of KFAC for large models and the performance gap compared to data-dependent methods in text domains.

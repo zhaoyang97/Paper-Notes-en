@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c092fbd62c8f05d6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/context_learning_for_multi-agent_discussion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/context_learning_for_multi-agent_discussion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Context Learning for Multi-Agent Discussion
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=EUu8TILWpR](https://openreview.net/forum?id=EUu8TILWpR)  
 **Code**: https://github.com/HansenHua/M2CL-ICLR26  
 **Area**: LLM Agent  
-**Keywords**: Multi-agent discussion, in-context learning, consensus alignment, self-adaptive balance, MAD
+**Keywords**: Multi-agent discussion, in-context learning, consensus alignment, self-adaptive balance, MAD  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/context_learning_for_multi-agent_discussion/](https://en.papernotes.org/ICLR2026/llm_agent/context_learning_for_multi-agent_discussion/)  
 
 ## TL;DR
 M2CL learns a "context generator" for each LLM in Multi-Agent Discussion (MAD), allowing round-wise instruction contexts to be automatically organized and refined based on discussion progress. This approach prevents early convergence on "majority noise" while gradually aligning multiple LLMs toward the correct consensus, outperforming existing methods by 20%–50% across 9 benchmarks.

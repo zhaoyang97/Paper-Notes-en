@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 43e5c1c9e035557d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/self_supervised/foundation_model_insights_and_a_multi-model_approach_for_superior_fine-grained_o/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/self_supervised/foundation_model_insights_and_a_multi-model_approach_for_superior_fine-grained_o/) for clean math rendering, diagrams, and cross-venue search.
+
 # Foundation Model Insights and a Multi-Model Approach for Superior Fine-Grained One-shot Subset Selection
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.14473](https://arxiv.org/abs/2506.14473)  
 **Code**: [GitHub](https://github.com/ZhijingWan/RAM-APL)  
 **Area**: Self-Supervised Learning  
-**Keywords**: Subset Selection, Foundation Models, Fine-Grained Classification, Multi-Model Fusion, Data-Efficient Training
+**Keywords**: Subset Selection, Foundation Models, Fine-Grained Classification, Multi-Model Fusion, Data-Efficient Training  
+**Web**: [https://en.papernotes.org/ICML2025/self_supervised/foundation_model_insights_and_a_multi-model_approach_for_superior_fine-grained_o/](https://en.papernotes.org/ICML2025/self_supervised/foundation_model_insights_and_a_multi-model_approach_for_superior_fine-grained_o/)  
 
 ## TL;DR
 

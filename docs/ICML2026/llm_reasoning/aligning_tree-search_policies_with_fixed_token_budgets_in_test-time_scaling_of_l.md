@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ccad2fcfaaf1ddc9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/aligning_tree-search_policies_with_fixed_token_budgets_in_test-time_scaling_of_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/aligning_tree-search_policies_with_fixed_token_budgets_in_test-time_scaling_of_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # Aligning Tree-Search Policies with Fixed Token Budgets in Test-Time Scaling of LLMs
 
 **Conference**: ICML2026  
 **arXiv**: [2602.09574](https://arxiv.org/abs/2602.09574)  
 **Code**: https://github.com/Sora-Miyamoto/bg-mcts  
 **Area**: LLM Reasoning / Test-Time Scaling / Tree-Search Decoding  
-**Keywords**: Test-time scaling, Tree search, MCTS, Fixed token budget, Inference efficiency
+**Keywords**: Test-time scaling, Tree search, MCTS, Fixed token budget, Inference efficiency  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/aligning_tree-search_policies_with_fixed_token_budgets_in_test-time_scaling_of_l/](https://en.papernotes.org/ICML2026/llm_reasoning/aligning_tree-search_policies_with_fixed_token_budgets_in_test-time_scaling_of_l/)  
 
 ## TL;DR
 Addressing the practical constraint of "fixed token budgets per query" during deployment, this paper proposes Budget-Guided MCTS (BG-MCTS). It utilizes a "budget sufficiency ratio $\rho$" as a unified scheduling signal to transition tree search from broad exploration in early stages to deep refinement and answer completion as the budget depletes, consistently outperforming budget-agnostic tree search baselines on mathematical and physical reasoning benchmarks.

@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 7d6c5e2a9b3f4180
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_evaluation/saynext-bench_why_do_llms_struggle_with_next-utterance_anticipation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_evaluation/saynext-bench_why_do_llms_struggle_with_next-utterance_anticipation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SayNext-Bench: Why Do LLMs Struggle with Next-Utterance Anticipation?
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 7d6c5e2a9b3f4180
 **OpenReview**: [https://openreview.net/forum?id=OOXhN5Y5Xz](https://openreview.net/forum?id=OOXhN5Y5Xz)  
 **Code**: [https://saynext.github.io/](https://saynext.github.io/)  
 **Area**: LLM Evaluation  
-**Keywords**: Large Language Model Evaluation, Next-Utterance Anticipation, Multimodal Dialogue, Priming Factors, Cognitively Inspired Architecture
+**Keywords**: Large Language Model Evaluation, Next-Utterance Anticipation, Multimodal Dialogue, Priming Factors, Cognitively Inspired Architecture  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_evaluation/saynext-bench_why_do_llms_struggle_with_next-utterance_anticipation/](https://en.papernotes.org/NeurIPS2026/llm_evaluation/saynext-bench_why_do_llms_struggle_with_next-utterance_anticipation/)  
 
 ## TL;DR
 Addressing the struggle of leading LLMs in anticipating human next-utterance behavior during multimodal dialogues, this paper introduces SayNext-Bench with a comprehensive multi-level evaluation suite and proposes SayNext-Chat, a cognitively inspired dual-route MLLM featuring learnable priming tokens.

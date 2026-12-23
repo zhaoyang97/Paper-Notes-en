@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bba7bd65895e3950
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/local_manifold_approximation_and_projection_for_manifold-aware_diffusion_plannin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/local_manifold_approximation_and_projection_for_manifold-aware_diffusion_plannin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Local Manifold Approximation and Projection for Manifold-Aware Diffusion Planning
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.00867](https://arxiv.org/abs/2506.00867)  
 **Code**: [GitHub](https://github.com/leekwoon/lomap)  
 **Area**: Diffusion Planning / Offline Reinforcement Learning  
-**Keywords**: Diffusion Planning, Manifold Off-drift, Low-Rank Projection, Offline RL, Trajectory Optimization
+**Keywords**: Diffusion Planning, Manifold Off-drift, Low-Rank Projection, Offline RL, Trajectory Optimization  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/local_manifold_approximation_and_projection_for_manifold-aware_diffusion_plannin/](https://en.papernotes.org/ICML2025/image_generation/local_manifold_approximation_and_projection_for_manifold-aware_diffusion_plannin/)  
 
 ## TL;DR
 Proposes LoMAP, a training-free correction method for diffusion planning. It projects guided samples onto a local low-rank subspace constructed from nearest neighbors in offline data at each reverse diffusion step to prevent the generation of infeasible trajectories, theoretically proving that the guidance error grows with dimensionality as $O(\sqrt{d})$.

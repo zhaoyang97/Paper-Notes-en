@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: f289b27b4ecb2eb4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/llm_braces_straightening/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/llm_braces_straightening/) for clean math rendering, diagrams, and cross-venue search.
+
 # LLM Braces: Straightening Out LLM Predictions with Relevant Sub-Updates
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.16334](https://arxiv.org/abs/2503.16334)  
 **Area**: LLM NLP / Model Interpretability and Parameter-Efficient Fine-Tuning  
-**Keywords**: FFN Sub-Updates, Relevance Scores, Parameter-Efficient Fine-Tuning, Controllable Text Generation, Low-Rank Projection
+**Keywords**: FFN Sub-Updates, Relevance Scores, Parameter-Efficient Fine-Tuning, Controllable Text Generation, Low-Rank Projection  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/llm_braces_straightening/](https://en.papernotes.org/ACL2025/llm_nlp/llm_braces_straightening/)  
 
 ## TL;DR
 

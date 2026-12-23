@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1562ea7111ebb48b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_restoration/open-world_amodal_appearance_completion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_restoration/open-world_amodal_appearance_completion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Open-World Amodal Appearance Completion
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.13019](https://arxiv.org/abs/2411.13019)  
 **Code**: None  
 **Area**: Image Restoration  
-**Keywords**: Open-world object completion, occlusion reasoning, training-free framework, language-guided, RGBA output
+**Keywords**: Open-world object completion, occlusion reasoning, training-free framework, language-guided, RGBA output  
+**Web**: [https://en.papernotes.org/CVPR2025/image_restoration/open-world_amodal_appearance_completion/](https://en.papernotes.org/CVPR2025/image_restoration/open-world_amodal_appearance_completion/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d321274b51e88f4c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/safemoe_safe_fine-tuning_for_moe_llms_by_aligning_harmful_input_routing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/safemoe_safe_fine-tuning_for_moe_llms_by_aligning_harmful_input_routing/) for clean math rendering, diagrams, and cross-venue search.
+
 # SafeMoE: Safe Fine-Tuning for MoE LLMs by Aligning Harmful Input Routing
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: d321274b51e88f4c
 **Code**: https://github.com/jaehanwork/SafeMoE  
 **Area**: LLM Safety / MoE Safety Fine-tuning  
 **Keywords**: MoE LLM, Safety Fine-tuning, harmful fine-tuning, routing drift, safety-critical experts  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/safemoe_safe_fine-tuning_for_moe_llms_by_aligning_harmful_input_routing/](https://en.papernotes.org/ICLR2026/llm_safety/safemoe_safe_fine-tuning_for_moe_llms_by_aligning_harmful_input_routing/)  
 
 ## TL;DR
 SafeMoE identifies that MoE LLMs route harmful inputs away from initial safety-critical experts after fine-tuning. By applying KL regularization to the router distribution on harmful instructions, it aligns the fine-tuned model's routing back to the safety-aligned initial model, significantly reducing harmful fine-tuning risks with minimal impact on downstream task performance.

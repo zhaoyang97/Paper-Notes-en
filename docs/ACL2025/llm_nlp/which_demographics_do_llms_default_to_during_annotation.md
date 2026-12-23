@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: f71e44235fb8e902
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/which_demographics_do_llms_default_to_during_annotation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/which_demographics_do_llms_default_to_during_annotation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Which Demographics Do LLMs Default to During Annotation?
 
 **Conference**: ACL2025  
 **arXiv**: [2410.08820](https://arxiv.org/abs/2410.08820)  
 **Code**: [uni-bamberg.de/nlproc/resources/llms-default-demographics](https://www.uni-bamberg.de/en/nlproc/resources/llms-default-demographics/)  
 **Area**: LLM/NLP  
-**Keywords**: LLM annotation, demographic bias, socio-demographic prompting, perspectivism, placebo prompting, offensiveness, politeness
+**Keywords**: LLM annotation, demographic bias, socio-demographic prompting, perspectivism, placebo prompting, offensiveness, politeness  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/which_demographics_do_llms_default_to_during_annotation/](https://en.papernotes.org/ACL2025/llm_nlp/which_demographics_do_llms_default_to_during_annotation/)  
 
 ## TL;DR
 

@@ -14,13 +14,18 @@ tags:
 date: 2026-05-08
 content_hash: 0a4c54f0e0ad3b5c
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/personalized_preference_opt/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/personalized_preference_opt/) for clean math rendering, diagrams, and cross-venue search.
+
 # Whose Boat Does it Float? Improving Personalization in Preference Tuning via Inferred User Personas
 
 **Conference**: ACL 2025  
 **arXiv**: [2501.11549](https://arxiv.org/abs/2501.11549)  
 **Code**: [Pinafore/alignment-personalization](https://github.com/Pinafore/alignment-personalization)  
 **Area**: LLM Alignment  
-**Keywords**: personalization, DPO, persona inference, abductive reasoning, preference tuning
+**Keywords**: personalization, DPO, persona inference, abductive reasoning, preference tuning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/personalized_preference_opt/](https://en.papernotes.org/ACL2025/llm_alignment/personalized_preference_opt/)  
 
 ## TL;DR
 

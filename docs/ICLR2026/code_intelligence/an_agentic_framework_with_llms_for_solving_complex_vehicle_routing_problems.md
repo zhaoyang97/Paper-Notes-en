@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0492bdcdf08888c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/an_agentic_framework_with_llms_for_solving_complex_vehicle_routing_problems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/an_agentic_framework_with_llms_for_solving_complex_vehicle_routing_problems/) for clean math rendering, diagrams, and cross-venue search.
+
 # An Agentic Framework with LLMs for Solving Complex Vehicle Routing Problems
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BMOgYw4EhQ](https://openreview.net/forum?id=BMOgYw4EhQ)  
 **Code**: https://github.com/ZHANG-NI/AFL (Available)  
 **Area**: LLM Agent / Combinatorial Optimization  
-**Keywords**: Vehicle Routing Problem, LLM Multi-Agent, Code Generation, Self-contained Solver, Trustworthy Code
+**Keywords**: Vehicle Routing Problem, LLM Multi-Agent, Code Generation, Self-contained Solver, Trustworthy Code  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/an_agentic_framework_with_llms_for_solving_complex_vehicle_routing_problems/](https://en.papernotes.org/ICLR2026/code_intelligence/an_agentic_framework_with_llms_for_solving_complex_vehicle_routing_problems/)  
 
 ## TL;DR
 AFL decomposes "using LLMs to solve complex Vehicle Routing Problems (VRP)" into three subtasks: problem description, code generation, and solution derivation. It utilizes four specialized agents (Generation, Judgement, Revision, and Error Analysis) to oversee each other, automatically producing a self-contained Python solver from raw VRPLIB instances. Across 60 VRP variants, AFL reduces the runtime error rate to 0%, achieves a 100% feasible solution rate, and maintains an optimality gap mostly within 3% compared to manually designed algorithms.

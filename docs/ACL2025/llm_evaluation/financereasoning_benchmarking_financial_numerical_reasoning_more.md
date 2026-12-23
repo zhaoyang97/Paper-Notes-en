@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7f962331a3b51b9c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/financereasoning_benchmarking_financial_numerical_reasoning_more/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/financereasoning_benchmarking_financial_numerical_reasoning_more/) for clean math rendering, diagrams, and cross-venue search.
+
 # FinanceReasoning: Benchmarking Financial Numerical Reasoning More Credible, Comprehensive and Challenging
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.05828](https://arxiv.org/abs/2506.05828)  
 **Code**: [https://github.com/BUPT-Reasoning-Lab/FinanceReasoning](https://github.com/BUPT-Reasoning-Lab/FinanceReasoning)  
 **Area**: Financial Reasoning / Benchmark  
-**Keywords**: Financial Numerical Reasoning, benchmark, Large Reasoning Models, knowledge enhancement, function library
+**Keywords**: Financial Numerical Reasoning, benchmark, Large Reasoning Models, knowledge enhancement, function library  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/financereasoning_benchmarking_financial_numerical_reasoning_more/](https://en.papernotes.org/ACL2025/llm_evaluation/financereasoning_benchmarking_financial_numerical_reasoning_more/)  
 
 ## TL;DR
 

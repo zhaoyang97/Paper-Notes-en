@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 62e320748f1e94e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/bayesian_meta-analyses_could_be_more_a_case_study_in_trial_of_labor_after_a_cesa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/bayesian_meta-analyses_could_be_more_a_case_study_in_trial_of_labor_after_a_cesa/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bayesian Meta-Analyses Could Be More: A Case Study in Trial of Labor After a Cesarean-section Outcomes and Complications
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.10089](https://arxiv.org/abs/2601.10089)  
 **Code**: Not released  
 **Area**: Medical Imaging
-**Keywords**: Bayesian meta-analysis, hidden confounders, probabilistic programming, TOLAC, Bishop score, hierarchical Bayesian model
+**Keywords**: Bayesian meta-analysis, hidden confounders, probabilistic programming, TOLAC, Bishop score, hierarchical Bayesian model  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/bayesian_meta-analyses_could_be_more_a_case_study_in_trial_of_labor_after_a_cesa/](https://en.papernotes.org/AAAI2026/medical_imaging/bayesian_meta-analyses_could_be_more_a_case_study_in_trial_of_labor_after_a_cesa/)  
 
 ## TL;DR
 

@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: 1a61e4804adfeae9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/unsupervised_3d_motion_estimation_using_event_camera/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/unsupervised_3d_motion_estimation_using_event_camera/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unsupervised 3D Motion Estimation Using Event Camera
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Han_Unsupervised_3d_Motion_Estimation_Using_Event_Camera_CVPR_2026_paper.html)  
 **Area**: Others  
-**Keywords**: Event-based camera, 3D motion estimation, optical flow, motion in depth, contrast maximization, unsupervised learning
+**Keywords**: Event-based camera, 3D motion estimation, optical flow, motion in depth, contrast maximization, unsupervised learning  
+**Web**: [https://en.papernotes.org/CVPR2026/others/unsupervised_3d_motion_estimation_using_event_camera/](https://en.papernotes.org/CVPR2026/others/unsupervised_3d_motion_estimation_using_event_camera/)  
 
 ## TL;DR
 Leveraging the clue that event cameras exhibit dilation/contraction streaks on different projection axes reflecting depth changes, this paper derives an analytical relationship between optical flow divergence and "motion in depth" (MID) to provide initial values. This is refined by a Directional Expansion Modulation (DEM) module. Finally, MID is incorporated into event-level warping and jointly optimized using contrast maximization, enabling fully unsupervised estimation of both 2D optical flow and motion along the line of sight. It achieves accuracy far exceeding unsupervised baselines on CarlaEvent3D.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 70032adc1eea5fc9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/yue_scaling_open_foundation_models_for_long-form_music_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/yue_scaling_open_foundation_models_for_long-form_music_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # YuE: Scaling Open Foundation Models for Long-Form Music Generation
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 70032adc1eea5fc9
 **Project Page**: [map-yue.github.io](https://map-yue.github.io/)  
 **Code**: https://github.com/multimodal-art-projection/YuE (⚠️ Subject to original/project page)  
 **Area**: Audio Generation / Music Generation / Autoregressive Language Models  
-**Keywords**: Long-form music generation, lyrics-to-song, track decoupling, in-context learning, X-Codec
+**Keywords**: Long-form music generation, lyrics-to-song, track decoupling, in-context learning, X-Codec  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/yue_scaling_open_foundation_models_for_long-form_music_generation/](https://en.papernotes.org/ICLR2026/audio_speech/yue_scaling_open_foundation_models_for_long-form_music_generation/)  
 
 ## TL;DR
 YuE scales the LLaMA2 architecture to trillions of tokens to train the first open-source "lyrics-to-song" foundation model. By employing **dual-token track decoupling** (separate prediction of vocals/accompaniment), **structural progressive conditioning** (interleaving lyrics and audio by segments), and **re-designed music in-context learning**, it generates songs up to 5 minutes long with aligned lyrics and vivid vocals, matching or exceeding certain commercial systems (e.g., Udio, Tiangong) in musicality.

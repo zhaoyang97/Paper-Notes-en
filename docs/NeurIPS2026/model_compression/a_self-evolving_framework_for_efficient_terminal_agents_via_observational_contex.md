@@ -17,6 +17,9 @@ tags:
 - unsupervised learning
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/model_compression/a_self-evolving_framework_for_efficient_terminal_agents_via_observational_contex/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/model_compression/a_self-evolving_framework_for_efficient_terminal_agents_via_observational_contex/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Self-Evolving Framework for Efficient Terminal Agents via Observational Context Compression
 
 **Conference**: NeurIPS 2026  
@@ -24,7 +27,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=MMhankfnpV](https://openreview.net/forum?id=MMhankfnpV)  
 **Code**: [https://github.com/multimodal-art-projection/TACO.git](https://github.com/multimodal-art-projection/TACO.git)  
 **Area**: Model Compression  
-**Keywords**: terminal agents, context compression, self-evolving rules, test-time adaptation, unsupervised learning
+**Keywords**: terminal agents, context compression, self-evolving rules, test-time adaptation, unsupervised learning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/model_compression/a_self-evolving_framework_for_efficient_terminal_agents_via_observational_contex/](https://en.papernotes.org/NeurIPS2026/model_compression/a_self-evolving_framework_for_efficient_terminal_agents_via_observational_contex/)  
 
 ## TL;DR
 TACO introduces the first plug-and-play, self-evolving observational context compression framework for CLI agents, dynamically refining structured filtering rules via intra-task implicit feedback and cross-task global pooling to cut token consumption by 12%–27% while boosting task success across six diverse benchmarks without human rules or model tuning.

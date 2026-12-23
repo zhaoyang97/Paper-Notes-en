@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4b70e75c4f19f4a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/do_language_models_use_their_depth_efficiently/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/do_language_models_use_their_depth_efficiently/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do Language Models Use Their Depth Efficiently?
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2505.13898](https://arxiv.org/abs/2505.13898)  
 **Code**: [https://github.com/robertcsordas/llm_effective_depth](https://github.com/robertcsordas/llm_effective_depth)  
 **Area**: LLM/NLP  
-**Keywords**: Depth Use Efficiency, Residual Stream, Layer Contribution, Causal Intervention, Phase Transition
+**Keywords**: Depth Use Efficiency, Residual Stream, Layer Contribution, Causal Intervention, Phase Transition  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/do_language_models_use_their_depth_efficiently/](https://en.papernotes.org/NeurIPS2025/llm_nlp/do_language_models_use_their_depth_efficiently/)  
 
 ## TL;DR
 Through causal interventions, residual stream analysis, and cross-model linear mapping, it is demonstrated that the layers in the latter half of current LLMs do not participate in compositional computation but merely iteratively refine the output probability distribution. Deeper models simply stretch the computation of shallower models across more layers.

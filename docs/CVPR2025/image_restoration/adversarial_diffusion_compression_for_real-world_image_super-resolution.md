@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 551b9c910ce6d012
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_restoration/adversarial_diffusion_compression_for_real-world_image_super-resolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_restoration/adversarial_diffusion_compression_for_real-world_image_super-resolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdcSR: Adversarial Diffusion Compression for Real-World Image Super-Resolution
 
 **Conference**: CVPR 2025  
@@ -23,7 +26,8 @@ content_hash: 551b9c910ce6d012
 **Code**: [Guaishou74851/AdcSR](https://github.com/Guaishou74851/AdcSR)  
 **Institution**: Peking University / The Hong Kong Polytechnic University / OPPO Research Institute  
 **Area**: Image Restoration / Super-Resolution  
-**Keywords**: Real-world ISR, diffusion compression, adversarial distillation, one-step diffusion, GAN, model pruning
+**Keywords**: Real-world ISR, diffusion compression, adversarial distillation, one-step diffusion, GAN, model pruning  
+**Web**: [https://en.papernotes.org/CVPR2025/image_restoration/adversarial_diffusion_compression_for_real-world_image_super-resolution/](https://en.papernotes.org/CVPR2025/image_restoration/adversarial_diffusion_compression_for_real-world_image_super-resolution/)  
 
 ## TL;DR
 An Adversarial Diffusion Compression (ADC) framework is proposed to distill the one-step diffusion model OSEDiff into a streamlined diffusion-GAN hybrid model. This achieves a 73% reduction in inference time, a 78% reduction in computational cost, and a 74% reduction in parameters while maintaining generative quality, reaching real-time super-resolution at 34.79 FPS.

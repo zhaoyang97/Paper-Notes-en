@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 428ea08d1f20fc3b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/personalens_a_benchmark_for_personalization_evaluation_in_conversational_ai_assi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/personalens_a_benchmark_for_personalization_evaluation_in_conversational_ai_assi/) for clean math rendering, diagrams, and cross-venue search.
+
 # PersonaLens: A Benchmark for Personalization Evaluation in Conversational AI Assistants
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.09902](https://arxiv.org/abs/2506.09902)  
 **Code**: [Yes](https://github.com/amazon-science/PersonaLens)  
 **Area**: LLM Evaluation  
-**Keywords**: Personalization, Task-Oriented Dialogue, LLM-as-a-Judge, User Simulation, Benchmark Evaluation
+**Keywords**: Personalization, Task-Oriented Dialogue, LLM-as-a-Judge, User Simulation, Benchmark Evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/personalens_a_benchmark_for_personalization_evaluation_in_conversational_ai_assi/](https://en.papernotes.org/ACL2025/llm_evaluation/personalens_a_benchmark_for_personalization_evaluation_in_conversational_ai_assi/)  
 
 ## TL;DR
 

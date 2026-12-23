@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7e768864a94bab51
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/gaga_gaussianity-aware_gaussian_approximation_for_efficient_3d_molecular_generat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/gaga_gaussianity-aware_gaussian_approximation_for_efficient_3d_molecular_generat/) for clean math rendering, diagrams, and cross-venue search.
+
 # GAGA: Gaussianity-Aware Gaussian Approximation for Efficient 3D Molecular Generation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 7e768864a94bab51
 **Code**: [https://github.com/QuJX/GAGA](https://github.com/QuJX/GAGA)  
 **Area**: Computational Biology / 3D Molecular Generation / Acceleration of Diffusion and Flow Matching  
 **Keywords**: Gaussian Probability Path Generative Models, 3D Molecular Generation, Trajectory Truncation, Gaussian Approximation, Training and Sampling Acceleration  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/gaga_gaussianity-aware_gaussian_approximation_for_efficient_3d_molecular_generat/](https://en.papernotes.org/ICLR2026/computational_biology/gaga_gaussianity-aware_gaussian_approximation_for_efficient_3d_molecular_generat/)  
 
 ## TL;DR
 GAGA discovers that 3D molecular data reaches a "sufficiently Gaussian" state **much earlier than images** during the forward noising process. By using statistical tests to locate this characteristic timestep $T^*$ and replacing the subsequent redundant trajectory with a closed-form Gaussian approximation, GAGA accelerates both training and sampling while improving generation quality—all **without changing the architecture or noise schedule**.

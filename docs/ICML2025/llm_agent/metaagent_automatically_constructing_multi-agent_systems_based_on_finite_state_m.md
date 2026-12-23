@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 79157aff2e5f3ae7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_agent/metaagent_automatically_constructing_multi-agent_systems_based_on_finite_state_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_agent/metaagent_automatically_constructing_multi-agent_systems_based_on_finite_state_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # MetaAgent: Automatically Constructing Multi-Agent Systems Based on Finite State Machines
 
 **Conference**: ICML 2025  
 **arXiv**: [2507.22606](https://arxiv.org/abs/2507.22606)  
 **Code**: [SaFoLab-WISC/MetaAgent](https://github.com/SaFoLab-WISC/MetaAgent/)  
 **Area**: LLM Agent  
-**Keywords**: Multi-Agent System, Finite State Machine, LLM Agent, Automated Design, Tool Integration
+**Keywords**: Multi-Agent System, Finite State Machine, LLM Agent, Automated Design, Tool Integration  
+**Web**: [https://en.papernotes.org/ICML2025/llm_agent/metaagent_automatically_constructing_multi-agent_systems_based_on_finite_state_m/](https://en.papernotes.org/ICML2025/llm_agent/metaagent_automatically_constructing_multi-agent_systems_based_on_finite_state_m/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fee200dfd0798ee9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/action-free_offline-to-online_rl_via_discretised_state_policies/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/action-free_offline-to-online_rl_via_discretised_state_policies/) for clean math rendering, diagrams, and cross-venue search.
+
 # Action-Free Offline-to-Online RL via Discretised State Policies
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.00629](https://arxiv.org/abs/2602.00629)  
 **Code**: Yes (Provided in supplementary materials)  
 **Area**: Safety  
-**Keywords**: Action-free offline RL, state policy, state discretization, DecQN, guided online learning
+**Keywords**: Action-free offline RL, state policy, state discretization, DecQN, guided online learning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/action-free_offline-to-online_rl_via_discretised_state_policies/](https://en.papernotes.org/ICLR2026/llm_safety/action-free_offline-to-online_rl_via_discretised_state_policies/)  
 
 ## TL;DR
 

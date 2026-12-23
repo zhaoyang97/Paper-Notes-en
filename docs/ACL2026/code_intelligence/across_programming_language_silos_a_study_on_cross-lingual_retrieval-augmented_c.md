@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fe0411f9ef56ea2e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/code_intelligence/across_programming_language_silos_a_study_on_cross-lingual_retrieval-augmented_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/code_intelligence/across_programming_language_silos_a_study_on_cross-lingual_retrieval-augmented_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # Across Programming Language Silos: A Study on Cross-Lingual Retrieval-Augmented Code Generation
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2506.03535](https://arxiv.org/abs/2506.03535)  
 **Code**: [GitHub](https://github.com/icip-cas/Cross-Lingual-RACG)  
 **Area**: Code Intelligence / Cross-Lingual Code Generation  
-**Keywords**: Cross-Lingual Code Generation, Retrieval-Augmented Generation, Knowledge Transfer, Multilingual Programming, Code Retrieval
+**Keywords**: Cross-Lingual Code Generation, Retrieval-Augmented Generation, Knowledge Transfer, Multilingual Programming, Code Retrieval  
+**Web**: [https://en.papernotes.org/ACL2026/code_intelligence/across_programming_language_silos_a_study_on_cross-lingual_retrieval-augmented_c/](https://en.papernotes.org/ACL2026/code_intelligence/across_programming_language_silos_a_study_on_cross-lingual_retrieval-augmented_c/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c6b69917c6e1ad3c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_reasoning/serl_self-examining_reinforcement_learning_on_open-domain/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_reasoning/serl_self-examining_reinforcement_learning_on_open-domain/) for clean math rendering, diagrams, and cross-venue search.
+
 # SERL: Self-Examining Reinforcement Learning on Open-Domain
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.07922](https://arxiv.org/abs/2511.07922)  
 **Code**: [GitHub](https://github.com/AlwaysOu/SERL)  
 **Area**: LLM Reasoning / Self-Improvement
-**Keywords**: Self-improvement, Reinforcement Learning, Pairwise Comparison, Copeland Method, External-Reward-Free
+**Keywords**: Self-improvement, Reinforcement Learning, Pairwise Comparison, Copeland Method, External-Reward-Free  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_reasoning/serl_self-examining_reinforcement_learning_on_open-domain/](https://en.papernotes.org/AAAI2026/llm_reasoning/serl_self-examining_reinforcement_learning_on_open-domain/)  
 
 ## TL;DR
 This paper proposes SERL, a self-improvement framework in which an LLM simultaneously acts as an Actor (generator) and a Judge (evaluator). It derives reward signals from the model's own judgments via the Copeland pairwise comparison method, requiring neither external reward models nor human annotations. SERL improves Qwen3-8B from 52.37% to 59.90% (+7.53%) on AlpacaEval 2.0, approaching the performance of Qwen3-32B.

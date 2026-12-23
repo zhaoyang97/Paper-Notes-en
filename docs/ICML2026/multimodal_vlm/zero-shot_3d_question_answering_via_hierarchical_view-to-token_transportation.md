@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: edfd3e9cbf14da20
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/zero-shot_3d_question_answering_via_hierarchical_view-to-token_transportation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/zero-shot_3d_question_answering_via_hierarchical_view-to-token_transportation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Zero-Shot 3D Question Answering via Hierarchical View-to-Token Transportation
 
 **Conference**: ICML2026  
 **arXiv**: [2606.03100](https://arxiv.org/abs/2606.03100)  
 **Code**: TBD  
 **Area**: Multimodal VLM  
-**Keywords**: 3D QA, Zero-shot, Key view selection, Optimal Transport, Token compression
+**Keywords**: 3D QA, Zero-shot, Key view selection, Optimal Transport, Token compression  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/zero-shot_3d_question_answering_via_hierarchical_view-to-token_transportation/](https://en.papernotes.org/ICML2026/multimodal_vlm/zero-shot_3d_question_answering_via_hierarchical_view-to-token_transportation/)  
 
 ## TL;DR
 KeyVT decomposes the process of feeding multi-view images sampled from 3D point clouds into 2D VLMs for 3D QA into a two-level hierarchical workflow: "key view selection" followed by "key token selection." At the view level, it uses camera geometry to partition the scene into spatially continuous sub-scenes and allocates token budgets based on relevance. At the token level, it employs Optimal Transport (OT) to eliminate cross-view redundancy. This training-free method approaches or exceeds the performance of supervised models on ScanQA, SQA3D, and VSI-Bench.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 61195d08c8e0a5af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/recommender/mirroring_users_towards_building_preference-aligned_user_simulator_with_user_fee/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/recommender/mirroring_users_towards_building_preference-aligned_user_simulator_with_user_fee/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mirroring Users: Towards Building Preference-aligned User Simulator with User Feedback in Recommendation
 
 **Conference**: ACL 2026  
 **arXiv**: [2508.18142](https://arxiv.org/abs/2508.18142)  
 **Code**: https://github.com/Joinn99/UserMirrorer  
 **Area**: User Simulation / Recommendation Systems / RLHF / LLM Data Distillation  
-**Keywords**: User Simulator, Recommendation Systems, Uncertainty Decomposition, DPO Preference Alignment, Decision Process Distillation
+**Keywords**: User Simulator, Recommendation Systems, Uncertainty Decomposition, DPO Preference Alignment, Decision Process Distillation  
+**Web**: [https://en.papernotes.org/ACL2026/recommender/mirroring_users_towards_building_preference-aligned_user_simulator_with_user_fee/](https://en.papernotes.org/ACL2026/recommender/mirroring_users_towards_building_preference-aligned_user_simulator_with_user_fee/)  
 
 ## TL;DR
 The authors rewrite "user feedback logs" in recommendation systems into a unified simulation scenario of "User Memory + Exposure List" understandable by LLMs. They then generate explicit chain-of-thought decision processes as "clarifications" using the EKB consumer decision model. Through uncertainty decomposition and rejection sampling, 10K high-quality SFT/DPO data points are distilled, allowing a 3B Llama user simulator to outperform GPT-5 and Gemini-2.5-Flash in predicting real user behavior across 8 domains.

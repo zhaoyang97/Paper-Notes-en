@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 54a08f7eff99fd81
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/a_general_framework_for_black-box_attacks_under_cost_asymmetry/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/a_general_framework_for_black-box_attacks_under_cost_asymmetry/) for clean math rendering, diagrams, and cross-venue search.
+
 # A General Framework for Black-Box Attacks Under Cost Asymmetry
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=G1fFulgfd8](https://openreview.net/forum?id=G1fFulgfd8)  
 **Code**: https://github.com/mahdisalmani/Asymmetric-Attacks  
 **Area**: Safety  
-**Keywords**: Decision-based black-box attacks, cost asymmetry, boundary search, gradient estimation, importance sampling
+**Keywords**: Decision-based black-box attacks, cost asymmetry, boundary search, gradient estimation, importance sampling  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/a_general_framework_for_black-box_attacks_under_cost_asymmetry/](https://en.papernotes.org/ICLR2026/llm_safety/a_general_framework_for_black-box_attacks_under_cost_asymmetry/)  
 
 ## TL;DR
 Addressing real-world scenarios where "different queries incur different costs" (e.g., submitting violating images to an NSFW detector triggers account bans), this paper proposes a general framework for decision-based black-box attacks adaptable to **any cost ratio $c^\star$**. By replacing binary search with Asymmetric Search (AS) and standard Monte Carlo gradient estimation with Asymmetric Gradient Estimation (AGREST), the framework minimizes total query costs without discarding core attack components, reducing perturbation norms by up to 40%.

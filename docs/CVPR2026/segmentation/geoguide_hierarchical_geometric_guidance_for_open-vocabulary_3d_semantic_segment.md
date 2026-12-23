@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b5ae5eaf481a505a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/geoguide_hierarchical_geometric_guidance_for_open-vocabulary_3d_semantic_segment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/geoguide_hierarchical_geometric_guidance_for_open-vocabulary_3d_semantic_segment/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeoGuide: Hierarchical Geometric Guidance for Open-Vocabulary 3D Semantic Segmentation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.26260](https://arxiv.org/abs/2603.26260)  
 **Code**: None  
 **Area**: Segmentation  
-**Keywords**: Open-vocabulary 3D semantic segmentation, geometric priors, 2D-to-3D distillation, superpoint aggregation, instance-level consistency
+**Keywords**: Open-vocabulary 3D semantic segmentation, geometric priors, 2D-to-3D distillation, superpoint aggregation, instance-level consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/geoguide_hierarchical_geometric_guidance_for_open-vocabulary_3d_semantic_segment/](https://en.papernotes.org/CVPR2026/segmentation/geoguide_hierarchical_geometric_guidance_for_open-vocabulary_3d_semantic_segment/)  
 
 ## TL;DR
 

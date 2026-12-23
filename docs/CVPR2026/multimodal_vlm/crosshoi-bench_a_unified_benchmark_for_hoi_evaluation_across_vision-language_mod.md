@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ee499ec47c62c903
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/crosshoi-bench_a_unified_benchmark_for_hoi_evaluation_across_vision-language_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/crosshoi-bench_a_unified_benchmark_for_hoi_evaluation_across_vision-language_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # CrossHOI-Bench: A Unified Benchmark for HOI Evaluation across Vision-Language Models and HOI-Specific Methods
 
 **Conference**: CVPR 2026  
 **arXiv**: [2508.18753](https://arxiv.org/abs/2508.18753)  
 **Code**: [github.com/ChelsieLei/CrossHOI-Bench](https://github.com/ChelsieLei/CrossHOI-Bench)  
 **Area**: Multimodal VLM / Human-Object Interaction Detection  
-**Keywords**: HOI Detection, VLM Evaluation, Multiple Choice Benchmark, Cross-Paradigm Comparison
+**Keywords**: HOI Detection, VLM Evaluation, Multiple Choice Benchmark, Cross-Paradigm Comparison  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/crosshoi-bench_a_unified_benchmark_for_hoi_evaluation_across_vision-language_mod/](https://en.papernotes.org/CVPR2026/multimodal_vlm/crosshoi-bench_a_unified_benchmark_for_hoi_evaluation_across_vision-language_mod/)  
 
 ## TL;DR
 

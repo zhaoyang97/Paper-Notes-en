@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fd1f6b983a367657
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/proxyattn_guided_sparse_attention_via_representative_heads/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/proxyattn_guided_sparse_attention_via_representative_heads/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProxyAttn: Guided Sparse Attention via Representative Heads
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=m3HXHQYmZu](https://openreview.net/forum?id=m3HXHQYmZu)  
 **Code**: https://github.com/wyxstriker/ProxyAttn  
 **Area**: LLM Efficiency  
-**Keywords**: Sparse Attention, Long Context Prefilling, Attention Head Similarity, Block-level Importance Estimation, Training-free
+**Keywords**: Sparse Attention, Long Context Prefilling, Attention Head Similarity, Block-level Importance Estimation, Training-free  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/proxyattn_guided_sparse_attention_via_representative_heads/](https://en.papernotes.org/ICLR2026/llm_efficiency/proxyattn_guided_sparse_attention_via_representative_heads/)  
 
 ## TL;DR
 ProxyAttn observes that multiple attention heads in long contexts "focus on highly consistent tokens but differ in sparsity levels." It utilizes token-level scores from a few "proxy heads" to approximate block importance for all heads, while assigning independent budgets to each head for differentiated sparse masks. Without training, it preserves performance while achieving up to 10.3× attention speedup and 2.4× end-to-end prefilling acceleration.

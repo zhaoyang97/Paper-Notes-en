@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: fa7c82925abcbe4d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/context_and_diversity_matter_the_emergence_of_in-context_learning_in_world_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/context_and_diversity_matter_the_emergence_of_in-context_learning_in_world_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Context and Diversity Matter: The Emergence of In-Context Learning in World Models
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: fa7c82925abcbe4d
 **Code**: [https://github.com/airs-cuhk/airsoul/tree/main/projects/MazeWorld](https://github.com/airs-cuhk/airsoul/tree/main/projects/MazeWorld)  
 **Area**: Reinforcement Learning / World Models / In-Context Learning  
 **Keywords**: World Models, In-Context Learning, Environment Recognition (ER), Environment Learning (EL), Long Context, Linear Attention, Adaptability  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/context_and_diversity_matter_the_emergence_of_in-context_learning_in_world_model/](https://en.papernotes.org/ICLR2026/reinforcement_learning/context_and_diversity_matter_the_emergence_of_in-context_learning_in_world_model/)  
 
 ## TL;DR
 This paper reformulates the "adaptability of world models" as an In-Context Learning (ICL) problem, decomposing it into two mechanisms: "Environment Recognition (ER)" and "Environment Learning (EL)". By deriving error upper bounds for both, the authors demonstrate that only **sufficiently long contexts + sufficiently diverse environments** can catalyze genuine EL. They empirically validate this theory using L2World, a linear attention long-context world model, on cart-pole and indoor navigation tasks.

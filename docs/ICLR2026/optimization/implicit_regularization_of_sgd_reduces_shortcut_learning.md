@@ -17,12 +17,16 @@ date: 2026-05-08
 content_hash: a907a1f9da1306ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/implicit_regularization_of_sgd_reduces_shortcut_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/implicit_regularization_of_sgd_reduces_shortcut_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Implicit Regularization of SGD Reduces Shortcut Learning
 
 **Conference**: ICLR 2026  
 **Code**: [github.com/mirzanahal/sgd-implicit-regularization-shortcuts](https://github.com/mirzanahal/sgd-implicit-regularization-shortcuts)  
 **Area**: optimization / optimization theory  
 **Keywords**: Implicit regularization, SGD, shortcut learning, spurious correlation, batch size, learning rate, group robustness  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/implicit_regularization_of_sgd_reduces_shortcut_learning/](https://en.papernotes.org/ICLR2026/optimization/implicit_regularization_of_sgd_reduces_shortcut_learning/)  
 
 ## TL;DR
 This paper proves that the implicit regularization of SGD (with strength proportional to the learning rate divided by batch size $\epsilon/b$) systematically suppresses the model's reliance on spurious features, thereby improving group robustness without sacrificing accuracy—whereas full-batch GD not only lacks this benefit but may even exacerbate shortcut dependence.

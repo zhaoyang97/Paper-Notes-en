@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 407eef93bb0d6209
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/pretraintest_task_alignment_governs_generalization_in_in-context_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/pretraintest_task_alignment_governs_generalization_in_in-context_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pretrain–Test Task Alignment Governs Generalization in In-Context Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=KZLeg0MQ2r](https://openreview.net/forum?id=KZLeg0MQ2r)  
 **Code**: TBD  
 **Area**: Learning Theory / In-Context Learning  
-**Keywords**: In-Context Learning, Generalization Error, Task Alignment, Linear Attention, High-Dimensional Theory
+**Keywords**: In-Context Learning, Generalization Error, Task Alignment, Linear Attention, High-Dimensional Theory  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/pretraintest_task_alignment_governs_generalization_in_in-context_learning/](https://en.papernotes.org/ICLR2026/learning_theory/pretraintest_task_alignment_governs_generalization_in_in-context_learning/)  
 
 ## TL;DR
 This paper uses a solvable linear attention model for in-context linear regression to derive an exact high-dimensional formula for ICL generalization error under arbitrary mismatch between the pretraining task covariance $C_{\text{train}}$ and the test task covariance $C_{\text{test}}$. From this, a "task alignment metric" is extracted, which accurately predicts ICL performance not only in solvable models but also in nonlinear Transformers, revealing a specialization-generalization tradeoff where "increased pretraining task diversity is not always better."

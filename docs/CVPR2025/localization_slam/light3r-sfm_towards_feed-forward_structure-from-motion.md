@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 30d56b23cffce9ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/localization_slam/light3r-sfm_towards_feed-forward_structure-from-motion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/localization_slam/light3r-sfm_towards_feed-forward_structure-from-motion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Light3R-SfM: Towards Feed-forward Structure-from-Motion
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.14914](https://arxiv.org/abs/2501.14914)  
 **Code**: None  
 **Area**: Geometric Matching & Localization  
-**Keywords**: feed-forward SfM, global alignment, attention mechanism, shortest path tree, pointmap regression
+**Keywords**: feed-forward SfM, global alignment, attention mechanism, shortest path tree, pointmap regression  
+**Web**: [https://en.papernotes.org/CVPR2025/localization_slam/light3r-sfm_towards_feed-forward_structure-from-motion/](https://en.papernotes.org/CVPR2025/localization_slam/light3r-sfm_towards_feed-forward_structure-from-motion/)  
 
 ## TL;DR
 

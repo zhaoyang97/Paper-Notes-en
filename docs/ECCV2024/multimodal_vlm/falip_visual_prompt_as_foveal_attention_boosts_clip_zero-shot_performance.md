@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ec446ff0b91f0651
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/multimodal_vlm/falip_visual_prompt_as_foveal_attention_boosts_clip_zero-shot_performance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/multimodal_vlm/falip_visual_prompt_as_foveal_attention_boosts_clip_zero-shot_performance/) for clean math rendering, diagrams, and cross-venue search.
+
 # FALIP: Visual Prompt as Foveal Attention Boosts CLIP Zero-Shot Performance
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.05578](https://arxiv.org/abs/2407.05578)  
 **Code**: [https://pumpkin805.github.io/FALIP/](https://pumpkin805.github.io/FALIP/)  
 **Area**: Multimodal VLM  
-**Keywords**: CLIP, Zero-Shot Learning, Visual Prompt, Attention Mechanism, Point Cloud Recognition
+**Keywords**: CLIP, Zero-Shot Learning, Visual Prompt, Attention Mechanism, Point Cloud Recognition  
+**Web**: [https://en.papernotes.org/ECCV2024/multimodal_vlm/falip_visual_prompt_as_foveal_attention_boosts_clip_zero-shot_performance/](https://en.papernotes.org/ECCV2024/multimodal_vlm/falip_visual_prompt_as_foveal_attention_boosts_clip_zero-shot_performance/)  
 
 ## TL;DR
 

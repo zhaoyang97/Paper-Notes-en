@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cb5922d4dabc6440
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/scuba_salesforce_computer_use_benchmark/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/scuba_salesforce_computer_use_benchmark/) for clean math rendering, diagrams, and cross-venue search.
+
 # SCUBA: Salesforce Computer Use Benchmark
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bkjKnO9s7T](https://openreview.net/forum?id=bkjKnO9s7T)  
 **Code**: https://github.com/SalesforceAIResearch/SCUBA  
 **Area**: Agent / Computer-Use Agent / Benchmark  
-**Keywords**: Computer-use Agents, CRM Workflows, Enterprise Software, Process Rewards, Demonstration Augmentation
+**Keywords**: Computer-use Agents, CRM Workflows, Enterprise Software, Process Rewards, Demonstration Augmentation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/scuba_salesforce_computer_use_benchmark/](https://en.papernotes.org/ICLR2026/llm_agent/scuba_salesforce_computer_use_benchmark/)  
 
 ## TL;DR
 SCUBA is a benchmark for computer-use agents built on authentic Salesforce sandbox environments, containing $300$ CRM tasks derived from real-world user interviews. It features resettable environments, fine-grained milestone evaluations, and human demonstrations. The study reveals a significant performance gap between open-source and closed-source models, as well as between browser-based and desktop-based agents (open-source success rates are $<5\%$ in zero-shot settings, whereas closed-source models reach $39\%$; with demonstrations, success rates reach $50\%$ while reducing costs and improving speed).

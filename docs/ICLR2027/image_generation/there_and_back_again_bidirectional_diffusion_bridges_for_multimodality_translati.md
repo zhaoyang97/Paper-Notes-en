@@ -14,13 +14,17 @@ content_hash: b44f4489b8996df8
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/image_generation/there_and_back_again_bidirectional_diffusion_bridges_for_multimodality_translati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/image_generation/there_and_back_again_bidirectional_diffusion_bridges_for_multimodality_translati/) for clean math rendering, diagrams, and cross-venue search.
+
 # There and Back Again: Bidirectional Diffusion Bridges for Multimodality Translation
 
 **Conference**: ICLR 2027  
 **arXiv**: [2608.27885](https://arxiv.org/abs/2608.27885)  
 **Code**: [https://github.com/gabeguo/bit_diffusion](https://github.com/gabeguo/bit_diffusion)  
 **Area**: Image Generation  
-**Keywords**: diffusion bridge, bidirectional cross-modality translation, text-to-image, image-to-text, stochastic differential equations
+**Keywords**: diffusion bridge, bidirectional cross-modality translation, text-to-image, image-to-text, stochastic differential equations  
+**Web**: [https://en.papernotes.org/ICLR2027/image_generation/there_and_back_again_bidirectional_diffusion_bridges_for_multimodality_translati/](https://en.papernotes.org/ICLR2027/image_generation/there_and_back_again_bidirectional_diffusion_bridges_for_multimodality_translati/)  
 
 ## TL;DR
 This paper introduces BIT (Bidirectional Image-Text Diffusion Bridges), a unified stochastic differential equation (SDE) framework that interpolates directly between continuous text token embeddings and image VAE latents in both directions, enabling text-to-image generation, image-to-text captioning, semantic round-trip variations, and structure-preserving image editing on par with or ahead of noise-to-data diffusion baselines.

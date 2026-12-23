@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aca084de62297dd1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/graph_learning/graph-based_alternatives_to_llms_for_human_simulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/graph_learning/graph-based_alternatives_to_llms_for_human_simulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Graph-Based Alternatives to LLMs for Human Simulation
 
 **Conference**: ACL 2026  
 **arXiv**: [2511.02135](https://arxiv.org/abs/2511.02135)  
 **Code**: [GitHub](https://github.com/schang-lab/gems)  
 **Area**: Graph Learning / Human Behavior Simulation  
-**Keywords**: Graph Neural Networks, Human Simulation, Link Prediction, Heterogeneous Graphs, Questionnaire Prediction
+**Keywords**: Graph Neural Networks, Human Simulation, Link Prediction, Heterogeneous Graphs, Questionnaire Prediction  
+**Web**: [https://en.papernotes.org/ACL2026/graph_learning/graph-based_alternatives_to_llms_for_human_simulation/](https://en.papernotes.org/ACL2026/graph_learning/graph-based_alternatives_to_llms_for_human_simulation/)  
 
 ## TL;DR
 

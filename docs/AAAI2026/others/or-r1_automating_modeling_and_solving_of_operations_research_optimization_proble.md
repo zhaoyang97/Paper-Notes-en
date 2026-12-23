@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 7190b5b9aa89d26c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/or-r1_automating_modeling_and_solving_of_operations_research_optimization_proble/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/or-r1_automating_modeling_and_solving_of_operations_research_optimization_proble/) for clean math rendering, diagrams, and cross-venue search.
+
 # OR-R1: Automating Modeling and Solving of Operations Research Optimization Problems
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.09092](https://arxiv.org/abs/2511.09092)  
 **Code**: [GitHub](https://github.com/SCUTE-ZZ/OR-R1)  
 **Area**: Other  
-**Keywords**: Operations Research, LLM Fine-tuning, Reinforcement Learning, Test-Time Adaptation, Data Efficiency
+**Keywords**: Operations Research, LLM Fine-tuning, Reinforcement Learning, Test-Time Adaptation, Data Efficiency  
+**Web**: [https://en.papernotes.org/AAAI2026/others/or-r1_automating_modeling_and_solving_of_operations_research_optimization_proble/](https://en.papernotes.org/AAAI2026/others/or-r1_automating_modeling_and_solving_of_operations_research_optimization_proble/)  
 
 ## TL;DR
 

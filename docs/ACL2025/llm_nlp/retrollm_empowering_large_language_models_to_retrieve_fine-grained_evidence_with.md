@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 83057ab7d88f8c49
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/retrollm_empowering_large_language_models_to_retrieve_fine-grained_evidence_with/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/retrollm_empowering_large_language_models_to_retrieve_fine-grained_evidence_with/) for clean math rendering, diagrams, and cross-venue search.
+
 # RetroLLM: Empowering Large Language Models to Retrieve Fine-grained Evidence within Generation
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.11919](https://arxiv.org/abs/2412.11919)  
 **Code**: [github.com/sunnynexus/RetroLLM](https://github.com/sunnynexus/RetroLLM)  
 **Area**: LLM/NLP  
-**Keywords**: Retrieval-Augmented Generation, Generative Retrieval, FM-Index, Constrained Decoding, Open-domain QA
+**Keywords**: Retrieval-Augmented Generation, Generative Retrieval, FM-Index, Constrained Decoding, Open-domain QA  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/retrollm_empowering_large_language_models_to_retrieve_fine-grained_evidence_with/](https://en.papernotes.org/ACL2025/llm_nlp/retrollm_empowering_large_language_models_to_retrieve_fine-grained_evidence_with/)  
 
 ## TL;DR
 

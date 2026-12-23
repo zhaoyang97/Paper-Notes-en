@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a3f3a95ad3d57c3c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/purifying_generative_llms_from_backdoors_without_prior_knowledge_or_clean_refere/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/purifying_generative_llms_from_backdoors_without_prior_knowledge_or_clean_refere/) for clean math rendering, diagrams, and cross-venue search.
+
 # Purifying Generative LLMs from Backdoors without Prior Knowledge or Clean Reference
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.13461](https://arxiv.org/abs/2603.13461)  
 **Code**: [https://bd-vax.github.io/](https://bd-vax.github.io/)  
 **Area**: AI Security / Backdoor Defense  
-**Keywords**: LLM Backdoor, Backdoor Purification, Mechanistic Analysis, MLP Encoding, Immune-Analogous Signature Extraction
+**Keywords**: LLM Backdoor, Backdoor Purification, Mechanistic Analysis, MLP Encoding, Immune-Analogous Signature Extraction  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/purifying_generative_llms_from_backdoors_without_prior_knowledge_or_clean_refere/](https://en.papernotes.org/ICLR2026/llm_safety/purifying_generative_llms_from_backdoors_without_prior_knowledge_or_clean_refere/)  
 
 ## TL;DR
 This paper proposes a backdoor purification method for LLMs that requires no prior knowledge or clean reference models. By analyzing the mechanism, it is discovered that backdoor associations are redundantly distributed in MLP layers. Using an immune-analogous approach, "signatures" are extracted from multiple backdoor variants to locate and suppress suspicious neurons, followed by lightweight fine-tuning for recovery. The method reduces ASR by over 80% across 5 types of attacks and 3 tasks while maintaining utility.

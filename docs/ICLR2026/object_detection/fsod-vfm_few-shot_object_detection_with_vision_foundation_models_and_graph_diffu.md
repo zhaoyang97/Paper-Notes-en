@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3f80a54e2983382f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/object_detection/fsod-vfm_few-shot_object_detection_with_vision_foundation_models_and_graph_diffu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/object_detection/fsod-vfm_few-shot_object_detection_with_vision_foundation_models_and_graph_diffu/) for clean math rendering, diagrams, and cross-venue search.
+
 # FSOD-VFM: Few-Shot Object Detection with Vision Foundation Models and Graph Diffusion
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.03137](https://arxiv.org/abs/2602.03137)  
 **Code**: [https://intellindust-ai-lab.github.io/projects/FSOD-VFM](https://intellindust-ai-lab.github.io/projects/FSOD-VFM)  
 **Area**: Object Detection / Few-Shot Learning  
-**Keywords**: Few-Shot Object Detection, Vision Foundation Models, Graph Diffusion, Training-free, SAM2
+**Keywords**: Few-Shot Object Detection, Vision Foundation Models, Graph Diffusion, Training-free, SAM2  
+**Web**: [https://en.papernotes.org/ICLR2026/object_detection/fsod-vfm_few-shot_object_detection_with_vision_foundation_models_and_graph_diffu/](https://en.papernotes.org/ICLR2026/object_detection/fsod-vfm_few-shot_object_detection_with_vision_foundation_models_and_graph_diffu/)  
 
 ## TL;DR
 This paper proposes a training-free few-shot object detection framework that combines three foundation models—UPN, SAM2, and DINOv2—to generate proposals and matching features. A graph diffusion algorithm is introduced to refine confidence scores and suppress fragmented proposals, significantly outperforming SOTA on Pascal-5i and COCO-20i.

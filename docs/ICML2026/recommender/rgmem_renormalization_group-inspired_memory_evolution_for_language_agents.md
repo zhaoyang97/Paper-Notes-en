@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 486932d527f19f73
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/recommender/rgmem_renormalization_group-inspired_memory_evolution_for_language_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/recommender/rgmem_renormalization_group-inspired_memory_evolution_for_language_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # RGMem: Renormalization Group-Inspired Memory Evolution for Language Agents
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 486932d527f19f73
 **Code**: https://github.com/fenhg297/RGMem (Available)  
 **Area**: LLM Agent / Long-term Memory / Personalized Dialogue  
 **Keywords**: Renormalization Group, Multi-scale Memory, User Profile Evolution, Threshold Phase Transition, Stability-Plasticity  
+**Web**: [https://en.papernotes.org/ICML2026/recommender/rgmem_renormalization_group-inspired_memory_evolution_for_language_agents/](https://en.papernotes.org/ICML2026/recommender/rgmem_renormalization_group-inspired_memory_evolution_for_language_agents/)  
 
 ## TL;DR
 RGMem draws inspiration from the Renormalization Group (RG) in statistical physics to model the long-term dialogue memory of language agents as a multi-scale system ("Event Layer → Relation Layer → Concept Layer"). It employs threshold-triggered non-linear operators to coarse-grain fragmented dialogues into stable user profiles, thereby breaking the "stability vs. plasticity" trade-off.

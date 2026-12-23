@@ -11,6 +11,10 @@ tags:
   - Trace feedback
 content_hash: b1028ac70a7a2791
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/llm_agent/remas_cross-scenario_reusable_workflow_design_for_multi-agent_systems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/llm_agent/remas_cross-scenario_reusable_workflow_design_for_multi-agent_systems/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReMAS: Cross-Scenario Reusable Workflow Design for Multi-Agent Systems
 
 **Conference**: AAAI 2027 (acceptance reported by the authors; not independently verified)  
@@ -18,6 +22,7 @@ content_hash: b1028ac70a7a2791
 **Code**: [https://github.com/cheikh025/AAAI_ReMAS](https://github.com/cheikh025/AAAI_ReMAS)  
 **Area**: LLM Agent  
 **Keywords**: multi-agent systems, workflow topology, evolutionary search, trace feedback, cross-scenario reuse  
+**Web**: [https://en.papernotes.org/AAAI2027/llm_agent/remas_cross-scenario_reusable_workflow_design_for_multi-agent_systems/](https://en.papernotes.org/AAAI2027/llm_agent/remas_cross-scenario_reusable_workflow_design_for_multi-agent_systems/)  
 
 ## TL;DR
 

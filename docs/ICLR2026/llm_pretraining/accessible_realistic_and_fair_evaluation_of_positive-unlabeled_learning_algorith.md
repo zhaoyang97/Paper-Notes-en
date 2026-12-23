@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b4d39c2d0bc8143f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/accessible_realistic_and_fair_evaluation_of_positive-unlabeled_learning_algorith/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/accessible_realistic_and_fair_evaluation_of_positive-unlabeled_learning_algorith/) for clean math rendering, diagrams, and cross-venue search.
+
 # Accessible, Realistic, and Fair Evaluation of Positive-Unlabeled Learning Algorithms
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.24228](https://arxiv.org/abs/2509.24228)  
 **Code**: Yes (benchmark)  
 **Area**: Weakly Supervised Learning  
-**Keywords**: Positive-Unlabeled Learning, benchmark, model selection, label shift, fair evaluation
+**Keywords**: Positive-Unlabeled Learning, benchmark, model selection, label shift, fair evaluation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/accessible_realistic_and_fair_evaluation_of_positive-unlabeled_learning_algorith/](https://en.papernotes.org/ICLR2026/llm_pretraining/accessible_realistic_and_fair_evaluation_of_positive-unlabeled_learning_algorith/)  
 
 ## TL;DR
 This paper proposes the first unified benchmark for PU learning, systematically addressing two key issues: (1) implementing model selection without negative samples using Proxy Accuracy and Proxy AUC; (2) identifying and resolving the Internal Label Shift problem in the one-sample setting through a simple calibration method that merges positive samples into the unlabeled set, enabling fair comparison of two-sample algorithms over one-sample evaluations.

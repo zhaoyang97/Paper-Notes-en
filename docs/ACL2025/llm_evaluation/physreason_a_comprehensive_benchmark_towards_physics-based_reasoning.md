@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 216cb7e5c7691241
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/physreason_a_comprehensive_benchmark_towards_physics-based_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/physreason_a_comprehensive_benchmark_towards_physics-based_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # PhysReason: A Comprehensive Benchmark towards Physics-Based Reasoning
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.12054](https://arxiv.org/abs/2502.12054)  
 **Code**: [dxzxy12138/PhysReason](https://dxzxy12138.github.io/PhysReason/)  
 **Area**: LLM Evaluation  
-**Keywords**: Physics reasoning, benchmark, step-level evaluation, multimodal, large language models
+**Keywords**: Physics reasoning, benchmark, step-level evaluation, multimodal, large language models  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/physreason_a_comprehensive_benchmark_towards_physics-based_reasoning/](https://en.papernotes.org/ACL2025/llm_evaluation/physreason_a_comprehensive_benchmark_towards_physics-based_reasoning/)  
 
 ## TL;DR
 

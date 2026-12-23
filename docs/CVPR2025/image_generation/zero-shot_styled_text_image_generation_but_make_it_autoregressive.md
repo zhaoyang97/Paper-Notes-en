@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3764d6d0f27c9b63
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/zero-shot_styled_text_image_generation_but_make_it_autoregressive/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/zero-shot_styled_text_image_generation_but_make_it_autoregressive/) for clean math rendering, diagrams, and cross-venue search.
+
 # Emuru: Zero-Shot Styled Text Image Generation, but Make It Autoregressive
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.17074](https://arxiv.org/abs/2503.17074)  
 **Code**: [HuggingFace](https://huggingface.co/blowing-up-groundhogs/emuru)  
 **Area**: Image Generation  
-**Keywords**: Handwritten Text Generation, Autoregressive Model, Style Transfer, VAE, Zero-Shot Generalization
+**Keywords**: Handwritten Text Generation, Autoregressive Model, Style Transfer, VAE, Zero-Shot Generalization  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/zero-shot_styled_text_image_generation_but_make_it_autoregressive/](https://en.papernotes.org/CVPR2025/image_generation/zero-shot_styled_text_image_generation_but_make_it_autoregressive/)  
 
 ## TL;DR
 

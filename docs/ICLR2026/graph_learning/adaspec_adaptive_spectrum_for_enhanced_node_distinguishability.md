@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c1c84e0c8aea25f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/adaspec_adaptive_spectrum_for_enhanced_node_distinguishability/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/adaspec_adaptive_spectrum_for_enhanced_node_distinguishability/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdaSpec: Adaptive Spectrum for Enhanced Node Distinguishability
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: c1c84e0c8aea25f2
 **Code**: [https://github.com/Mia-321/AdaSpec](https://github.com/Mia-321/AdaSpec)  
 **Area**: Graph Learning / Spectral Graph Neural Networks  
 **Keywords**: Spectral GNNs, Node Distinguishability, Graph Matrix Generation, Feature Frequency, Permutation Equivariance  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/adaspec_adaptive_spectrum_for_enhanced_node_distinguishability/](https://en.papernotes.org/ICLR2026/graph_learning/adaspec_adaptive_spectrum_for_enhanced_node_distinguishability/)  
 
 ## TL;DR
 This paper characterizes the expressive power of spectral GNNs from the perspective of "node distinguishability." It proves that the lower bound of distinguishable nodes is jointly determined by the number of distinct eigenvalues of the graph matrix and the number of non-zero frequency components of node features. Based on this, the authors propose AdaSpec, a plug-and-play adaptive graph matrix generation module that significantly enhances the ability of spectral GNNs to distinguish nodes in heterophilic graphs without increasing the order of computational complexity or violating permutation equivariance.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2876d283ce190d32
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/conflict-aware_additive_guidance_for_flow_models_under_compositional_rewards/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/conflict-aware_additive_guidance_for_flow_models_under_compositional_rewards/) for clean math rendering, diagrams, and cross-venue search.
+
 # Conflict-Aware Additive Guidance for Flow Models under Compositional Rewards
 
 **Conference**: ICML2026  
 **arXiv**: [2605.20758](https://arxiv.org/abs/2605.20758)  
 **Code**: https://github.com/yuxuehui/CAR-guidance  
 **Area**: Image Generation  
-**Keywords**: Inference-time guidance, flow matching, compositional rewards, gradient conflict, off-manifold drift
+**Keywords**: Inference-time guidance, flow matching, compositional rewards, gradient conflict, off-manifold drift  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/conflict-aware_additive_guidance_for_flow_models_under_compositional_rewards/](https://en.papernotes.org/ICML2026/image_generation/conflict-aware_additive_guidance_for_flow_models_under_compositional_rewards/)  
 
 ## TL;DR
 

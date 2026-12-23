@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: a84e957355a8b55b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/navigating_rifts_in_human-llm_grounding_study_and_benchmark/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/navigating_rifts_in_human-llm_grounding_study_and_benchmark/) for clean math rendering, diagrams, and cross-venue search.
+
 # Navigating Rifts in Human-LLM Grounding: Study and Benchmark
 
 **Conference**: ACL2025  
 **arXiv**: [2503.13975](https://arxiv.org/abs/2503.13975)  
 **Code**: [GitHub](https://github.com/microsoft/rifts)  
 **Area**: LLM Evaluation  
-**Keywords**: Dialogue grounding, human-computer interaction, dialog act analysis, benchmark evaluation, clarification requests, instruction following
+**Keywords**: Dialogue grounding, human-computer interaction, dialog act analysis, benchmark evaluation, clarification requests, instruction following  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/navigating_rifts_in_human-llm_grounding_study_and_benchmark/](https://en.papernotes.org/ACL2025/llm_evaluation/navigating_rifts_in_human-llm_grounding_study_and_benchmark/)  
 
 ## TL;DR
 

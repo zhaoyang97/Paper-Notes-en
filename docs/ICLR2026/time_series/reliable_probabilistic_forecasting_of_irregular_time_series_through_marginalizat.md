@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b6e583de7c851c92
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/reliable_probabilistic_forecasting_of_irregular_time_series_through_marginalizat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/reliable_probabilistic_forecasting_of_irregular_time_series_through_marginalizat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reliable Probabilistic Forecasting of Irregular Time Series via Marginal Consistent Flows
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=awWi4hJI7O](https://openreview.net/forum?id=awWi4hJI7O)  
 **Code**: https://github.com/yalavarthivk/separable_flows  
 **Area**: Probabilistic Time Series Forecasting / Irregular Time Series / Normalizing Flows  
-**Keywords**: Marginal Consistency, Irregular Time Series, Normalizing Flows, Gaussian Processes, Mixture Models
+**Keywords**: Marginal Consistency, Irregular Time Series, Normalizing Flows, Gaussian Processes, Mixture Models  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/reliable_probabilistic_forecasting_of_irregular_time_series_through_marginalizat/](https://en.papernotes.org/ICLR2026/time_series/reliable_probabilistic_forecasting_of_irregular_time_series_through_marginalizat/)  
 
 ## TL;DR
 This paper proposes MOSES (Mixtures of Separable Flows), which uses a mixture of normalizing flows—combining a "multivariate Gaussian source distribution + variable-wise separable spline transformations"—to perform probabilistic forecasting for irregular time series. This approach ensures "marginal consistency," where predictions for subset queries are perfectly self-consistent with the margins integrated from the joint distribution. It significantly outperforms the previous SOTA ProFITi in marginal prediction while maintaining near-SOTA joint prediction performance.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5e6ceff505f75d60
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/geometry-guided_3d_visual_token_pruning_for_video-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/geometry-guided_3d_visual_token_pruning_for_video-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Geometry-Guided 3D Visual Token Pruning for Video-Language Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.18260](https://arxiv.org/abs/2604.18260)  
 **Code**: https://github.com/homothetic/Geo3DPruner (To be released)  
 **Area**: Multimodal VLM  
-**Keywords**: 3D scene understanding, visual token pruning, geometry-guided, multi-view consistency, VideoLM
+**Keywords**: 3D scene understanding, visual token pruning, geometry-guided, multi-view consistency, VideoLM  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/geometry-guided_3d_visual_token_pruning_for_video-language_models/](https://en.papernotes.org/CVPR2026/multimodal_vlm/geometry-guided_3d_visual_token_pruning_for_video-language_models/)  
 
 ## TL;DR
 When treating a 3D scene as a "multi-view spatial video" for input into a VideoLM, thousands of redundant visual tokens are generated. This paper proposes Geo3DPruner, which utilizes the cross-frame global attention of the VGGT geometry encoder to perform a two-stage pruning process: intra-voxel (to remove multi-view redundancy) and inter-voxel (to preserve spatial diversity). The method prunes 90% of tokens while retaining approximately 92% of the original performance, significantly outperforming general pruning methods like FastV and VisPruner.

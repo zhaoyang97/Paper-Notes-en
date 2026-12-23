@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: f908a38539210604
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/weak-to-strong_diffusion_with_reflection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/weak-to-strong_diffusion_with_reflection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Weak-to-Strong Diffusion with Reflection
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=tg19FVh3p1](https://openreview.net/forum?id=tg19FVh3p1)  
 **Area**: Diffusion Models  
 **Keywords**: Diffusion sampling, training-free augmentation, weak-to-strong gap, reflection operator, inference-time scaling  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/weak-to-strong_diffusion_with_reflection/](https://en.papernotes.org/ICLR2026/image_generation/weak-to-strong_diffusion_with_reflection/)  
 
 ## TL;DR
 W2SD proposes alternating "strong model denoising + weak model inversion" (reflection) during diffusion sampling. It uses the estimable "weak-to-strong gap" between a pair of off-the-shelf models to approximate the unobservable "strong-to-ideal gap," pulling the sampling trajectory toward the real data distribution without training. It significantly improves human preference and aesthetic quality across various settings (Image/Video, UNet/DiT/MoE), achieving up to a 90% HPSv2 win rate on Juggernaut-XL.

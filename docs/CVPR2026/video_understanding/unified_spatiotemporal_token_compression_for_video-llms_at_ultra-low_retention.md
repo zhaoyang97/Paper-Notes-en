@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 80ca86c1e865ebb0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/unified_spatiotemporal_token_compression_for_video-llms_at_ultra-low_retention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/unified_spatiotemporal_token_compression_for_video-llms_at_ultra-low_retention/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unified Spatiotemporal Token Compression for Video-LLMs at Ultra-Low Retention
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 80ca86c1e865ebb0
 **Code**: None  
 **Area**: Video Understanding / Multimodal VLM / LLM Efficiency  
 **Keywords**: Visual token compression, Video large language models, Unified spatiotemporal compression, Inference acceleration, Training-free  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/unified_spatiotemporal_token_compression_for_video-llms_at_ultra-low_retention/](https://en.papernotes.org/CVPR2026/video_understanding/unified_spatiotemporal_token_compression_for_video-llms_at_ultra-low_retention/)  
 
 ## TL;DR
 This paper proposes a unified spatiotemporal token compression method that jointly evaluates token contribution and semantic redundancy via a global retention pool. By introducing text-aware merging within the LLM, the method maintains 90.1% of baseline performance at an extreme 2% visual token retention rate, while reducing FLOPs to approximately 2.6%.

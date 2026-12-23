@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 41ca82a6b0c3c0c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/social_computing/sage_spatial-visual_adaptive_graph_exploration_for_efficient_visual_place_recogn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/social_computing/sage_spatial-visual_adaptive_graph_exploration_for_efficient_visual_place_recogn/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAGE: Spatial-visual Adaptive Graph Exploration for Efficient Visual Place Recognition
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.25723](https://arxiv.org/abs/2509.25723)  
 **Code**: [https://github.com/chenshunpeng/SAGE](https://github.com/chenshunpeng/SAGE)  
 **Area**: Social Computing  
-**Keywords**: Visual Place Recognition, DINOv2, Graph-based Sampling, Hard Sample Mining, parameter-efficient fine-tuning
+**Keywords**: Visual Place Recognition, DINOv2, Graph-based Sampling, Hard Sample Mining, parameter-efficient fine-tuning  
+**Web**: [https://en.papernotes.org/ICLR2026/social_computing/sage_spatial-visual_adaptive_graph_exploration_for_efficient_visual_place_recogn/](https://en.papernotes.org/ICLR2026/social_computing/sage_spatial-visual_adaptive_graph_exploration_for_efficient_visual_place_recogn/)  
 
 ## TL;DR
 

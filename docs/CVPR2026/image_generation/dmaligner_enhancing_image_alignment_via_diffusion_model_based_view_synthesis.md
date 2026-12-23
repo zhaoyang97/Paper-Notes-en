@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 824b0a7410217c3d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/dmaligner_enhancing_image_alignment_via_diffusion_model_based_view_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/dmaligner_enhancing_image_alignment_via_diffusion_model_based_view_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # DMAligner: Enhancing Image Alignment via Diffusion Model Based View Synthesis
 
 **Conference**: CVPR2026  
 **arXiv**: [2602.23022](https://arxiv.org/abs/2602.23022)  
 **Code**: [boomluo02/DMAligner](https://github.com/boomluo02/DMAligner)  
 **Area**: Image Generation  
-**Keywords**: image alignment, diffusion model, view synthesis, dynamic scenes, occlusion handling
+**Keywords**: image alignment, diffusion model, view synthesis, dynamic scenes, occlusion handling  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/dmaligner_enhancing_image_alignment_via_diffusion_model_based_view_synthesis/](https://en.papernotes.org/CVPR2026/image_generation/dmaligner_enhancing_image_alignment_via_diffusion_model_based_view_synthesis/)  
 
 ## TL;DR
 

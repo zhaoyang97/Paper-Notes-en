@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1ea9046bb5ce07e3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/remotely_detectable_robot_policy_watermarking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/remotely_detectable_robot_policy_watermarking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Remotely Detectable Robot Policy Watermarking
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=8s5jBVybhQ](https://openreview.net/forum?id=8s5jBVybhQ)  
 **Code**: [https://github.com/proroklab/RobotPolicyWatermarking](https://github.com/proroklab/RobotPolicyWatermarking)  
 **Area**: Robotics / Reinforcement Learning / AI Safety  
-**Keywords**: Policy Watermarking, Remote Detection, Frequency Domain Watermarking, Spectral Coherence, Intellectual Property Protection
+**Keywords**: Policy Watermarking, Remote Detection, Frequency Domain Watermarking, Spectral Coherence, Intellectual Property Protection  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/remotely_detectable_robot_policy_watermarking/](https://en.papernotes.org/ICLR2026/robotics/remotely_detectable_robot_policy_watermarking/)  
 
 ## TL;DR
 Addressing the realistic scenario where robot policy ownership can only be verified through remote observations (e.g., video, motion capture), this paper proposes CoNoCo. It replaces the white noise originally used for exploration in Reinforcement Learning (RL) with "colored noise" hidden in a secret frequency band. This watermark is then detected using spectral coherence, which is insensitive to system dynamics. The method achieves policy attribution on both simulated and real robots without compromising performance or requiring access to internal states.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 57f1dc8821e96890
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/instant_compressing_gradients_and_activations_for_resource-efficient_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/instant_compressing_gradients_and_activations_for_resource-efficient_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # INSTANT: Compressing Gradients and Activations for Resource-Efficient Training
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 57f1dc8821e96890
 **Code**: Open-sourced (INSTANT link provided in the paper)  
 **Area**: model_compression  
 **Keywords**: Efficient Training, Backpropagation Acceleration, Activation Compression, Gradient Compression, Low-rank Projection, Calibrated Subspace  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/instant_compressing_gradients_and_activations_for_resource-efficient_training/](https://en.papernotes.org/ICLR2026/model_compression/instant_compressing_gradients_and_activations_for_resource-efficient_training/)  
 
 ## TL;DR
 INSTANT simultaneously projects the activation $x$ and the output gradient $g_y$ during backpropagation into their respective calibrated low-rank subspaces. By replacing full-rank matrix multiplications with low-rank multiplications, it reduces the backpropagation computational cost by 15× and activation memory by 32× with negligible accuracy loss.

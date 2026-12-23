@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aa77bb1965a0dbef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/mapi-gnn_multi-activation_plane_interaction_graph_neural_network_for_multimodal_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/mapi-gnn_multi-activation_plane_interaction_graph_neural_network_for_multimodal_/) for clean math rendering, diagrams, and cross-venue search.
+
 # MAPI-GNN: Multi-Activation Plane Interaction Graph Neural Network for Multimodal Medical Diagnosis
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.20026](https://arxiv.org/abs/2512.20026)  
 **Code**: [GitHub](https://github.com/HecateBlair/MAPI-GNN)  
 **Area**: Medical Image Analysis / Multimodal Fusion
-**Keywords**: Graph Neural Networks, Multimodal Medical Diagnosis, Dynamic Graph Construction, Feature Discriminator, Hierarchical Fusion
+**Keywords**: Graph Neural Networks, Multimodal Medical Diagnosis, Dynamic Graph Construction, Feature Discriminator, Hierarchical Fusion  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/mapi-gnn_multi-activation_plane_interaction_graph_neural_network_for_multimodal_/](https://en.papernotes.org/AAAI2026/medical_imaging/mapi-gnn_multi-activation_plane_interaction_graph_neural_network_for_multimodal_/)  
 
 ## TL;DR
 This paper proposes MAPI-GNN, which dynamically constructs multiple activation planes in semantic subspaces via a multi-dimensional feature discriminator, then aggregates intra- and inter-sample relationships through a hierarchical fusion network. The method achieves significant improvements over existing SOTA on two multimodal diagnostic tasks—prostate cancer and coronary heart disease (ACC 0.9432, AUC 0.9838 on PI-CAI).

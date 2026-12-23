@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 85d309339c3c65d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/differential_privacy_for_euclidean_jordan_algebra_with_applications_to_private_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/differential_privacy_for_euclidean_jordan_algebra_with_applications_to_private_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # Differential Privacy for Euclidean Jordan Algebra with Applications to Private Symmetric Cone Programming
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.16915](https://arxiv.org/abs/2509.16915)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: differential privacy, Euclidean Jordan Algebra, Symmetric Cone Programming, Semidefinite Programming, Gaussian Mechanism
+**Keywords**: differential privacy, Euclidean Jordan Algebra, Symmetric Cone Programming, Semidefinite Programming, Gaussian Mechanism  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/differential_privacy_for_euclidean_jordan_algebra_with_applications_to_private_s/](https://en.papernotes.org/NeurIPS2025/llm_safety/differential_privacy_for_euclidean_jordan_algebra_with_applications_to_private_s/)  
 
 ## TL;DR
 

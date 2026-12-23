@@ -12,12 +12,16 @@ tags:
 content_hash: 2f8d4f35a7fc10eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/time_series/core_learning_to_retrieve_context-compatible_normal_references_for_multivariate_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/time_series/core_learning_to_retrieve_context-compatible_normal_references_for_multivariate_/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoRE: Learning to Retrieve Context-Compatible Normal References for Multivariate Time Series Anomaly Detection
 
 **Conference**: AAAI 2027 (acceptance reported by the authors; not independently verified)  
 **arXiv**: [2612.10399](https://arxiv.org/abs/2612.10399)  
 **Area**: Time Series  
 **Keywords**: multivariate time series, context-dependent anomalies, normal reference retrieval, compatibility learning  
+**Web**: [https://en.papernotes.org/AAAI2027/time_series/core_learning_to_retrieve_context-compatible_normal_references_for_multivariate_/](https://en.papernotes.org/AAAI2027/time_series/core_learning_to_retrieve_context-compatible_normal_references_for_multivariate_/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9f1875bd0d675d4d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/random_policy_valuation_is_enough_for_llm_reasoning_with_verifiable_rewards/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/random_policy_valuation_is_enough_for_llm_reasoning_with_verifiable_rewards/) for clean math rendering, diagrams, and cross-venue search.
+
 # Random Policy Valuation is Enough for LLM Reasoning with Verifiable Rewards
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ujLgLz6QQa](https://openreview.net/forum?id=ujLgLz6QQa)  
 **Code**: https://github.com/tinnerhrhe/ROVER  
 **Area**: LLM Reasoning / RLVR  
-**Keywords**: RLVR, Random Policy Valuation, Mean Operator, Reasoning Diversity, Mathematical Reasoning
+**Keywords**: RLVR, Random Policy Valuation, Mean Operator, Reasoning Diversity, Mathematical Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/random_policy_valuation_is_enough_for_llm_reasoning_with_verifiable_rewards/](https://en.papernotes.org/ICLR2026/llm_reasoning/random_policy_valuation_is_enough_for_llm_reasoning_with_verifiable_rewards/)  
 
 ## TL;DR
 The authors observe that RLVR for mathematical reasoning corresponds to a simplified MDP with "deterministic transitions + tree structure + binary terminal rewards." In this structure, evaluating the Q-values of a **fixed uniform random policy** followed by softmax sampling bypasses the "evaluation-improvement" cycles and heuristic tricks of PPO/GRPO, achieving a reasoning policy that is both high-quality (pass@1 +8.2, pass@256 +16.8) and highly diverse (+20.5%).

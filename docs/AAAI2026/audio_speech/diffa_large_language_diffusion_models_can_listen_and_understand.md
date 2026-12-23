@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8862d1ec7d78bfb1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/audio_speech/diffa_large_language_diffusion_models_can_listen_and_understand/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/audio_speech/diffa_large_language_diffusion_models_can_listen_and_understand/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiffA: Large Language Diffusion Models Can Listen and Understand
 
 **Conference**: AAAI 2026  
 **arXiv**: [2507.18452](https://arxiv.org/abs/2507.18452)  
 **Code**: [GitHub](https://github.com/NKU-HLT/DIFFA)  
 **Area**: Image Generation  
-**Keywords**: Diffusion Language Models, Audio Understanding, Large Audio-Language Models, LLaDA, Parameter-Efficient Adaptation
+**Keywords**: Diffusion Language Models, Audio Understanding, Large Audio-Language Models, LLaDA, Parameter-Efficient Adaptation  
+**Web**: [https://en.papernotes.org/AAAI2026/audio_speech/diffa_large_language_diffusion_models_can_listen_and_understand/](https://en.papernotes.org/AAAI2026/audio_speech/diffa_large_language_diffusion_models_can_listen_and_understand/)  
 
 ## TL;DR
 

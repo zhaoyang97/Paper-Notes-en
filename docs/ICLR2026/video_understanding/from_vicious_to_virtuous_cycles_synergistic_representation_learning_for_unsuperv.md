@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 32b6e0b032f9c694
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_understanding/from_vicious_to_virtuous_cycles_synergistic_representation_learning_for_unsuperv/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_understanding/from_vicious_to_virtuous_cycles_synergistic_representation_learning_for_unsuperv/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Vicious to Virtuous Cycles: Synergistic Representation Learning for Unsupervised Video Object-Centric Learning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.03390](https://arxiv.org/abs/2602.03390)  
 **Code**: [https://github.com/hynnsk/SRL](https://github.com/hynnsk/SRL)  
 **Area**: Video Understanding / Self-supervised Learning / Object Discovery  
-**Keywords**: Object-centric learning, slot attention, contrastive learning, encoder-decoder alignment, unsupervised segmentation
+**Keywords**: Object-centric learning, slot attention, contrastive learning, encoder-decoder alignment, unsupervised segmentation  
+**Web**: [https://en.papernotes.org/ICLR2026/video_understanding/from_vicious_to_virtuous_cycles_synergistic_representation_learning_for_unsuperv/](https://en.papernotes.org/ICLR2026/video_understanding/from_vicious_to_virtuous_cycles_synergistic_representation_learning_for_unsuperv/)  
 
 ## TL;DR
 This work identifies a vicious cycle in slot-based object-centric learning between the encoder (producing sharp but noisy attention maps) and the decoder (producing spatially consistent but blurry reconstruction masks). It proposes synergistic contrastive learning objectives and a slot regularization warmup strategy to transform this into a virtuous cycle, significantly improving object discovery performance on MOVi and YouTube-VIS.

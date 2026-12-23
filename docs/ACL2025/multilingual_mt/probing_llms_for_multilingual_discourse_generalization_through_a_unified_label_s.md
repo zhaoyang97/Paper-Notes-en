@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b6c72f525be3cf80
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/probing_llms_for_multilingual_discourse_generalization_through_a_unified_label_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/probing_llms_for_multilingual_discourse_generalization_through_a_unified_label_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # Probing LLMs for Multilingual Discourse Generalization Through a Unified Label Set
 
 **Conference**: ACL2025  
 **arXiv**: [2503.10515](https://arxiv.org/abs/2503.10515)  
 **Code**: [mainlp/discourse_probes](https://github.com/mainlp/discourse_probes)  
 **Area**: Multilingual Translation  
-**Keywords**: Discourse relation classification, Multilingual generalization, Unified label set, LLM probing, Attention representation
+**Keywords**: Discourse relation classification, Multilingual generalization, Unified label set, LLM probing, Attention representation  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/probing_llms_for_multilingual_discourse_generalization_through_a_unified_label_s/](https://en.papernotes.org/ACL2025/multilingual_mt/probing_llms_for_multilingual_discourse_generalization_through_a_unified_label_s/)  
 
 ## TL;DR
 

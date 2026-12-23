@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 02a1636bdf2aee1b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/cica_coupling_confidence-aware_pretraining_with_confidence-informed_attention_fo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/cica_coupling_confidence-aware_pretraining_with_confidence-informed_attention_fo/) for clean math rendering, diagrams, and cross-venue search.
+
 # CICA: Coupling Confidence-Aware Pretraining with Confidence-Informed Attention for Robust Multimodal Sentiment Analysis
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 02a1636bdf2aee1b
 **Code**: None (Not released)  
 **Area**: Multimodal VLM  
 **Keywords**: Multimodal Sentiment Analysis, Confidence-Aware, Reliability Modeling, Adaptive Fusion, Modality Conflict  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/cica_coupling_confidence-aware_pretraining_with_confidence-informed_attention_fo/](https://en.papernotes.org/CVPR2026/multimodal_vlm/cica_coupling_confidence-aware_pretraining_with_confidence-informed_attention_fo/)  
 
 ## TL;DR
 CICA enables each unimodal encoder to "self-evaluate" signal reliability (outputting confidence $s_m$ and uncertainty $u_m$) during pretraining. These signals are then used to modulate the output of a Confidence-Informed Attention mechanism. This allows the model to adaptively amplify reliable modalities and suppress noisy ones when text, visual, or audio signals conflict or are missing, setting a new SOTA across MOSI, MOSEI, CH-SIMS, and CH-SIMSv2.

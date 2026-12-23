@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4578bd1e36e7a942
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/color3d_controllable_and_consistent_3d_colorization_with_personalized_colorizer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/color3d_controllable_and_consistent_3d_colorization_with_personalized_colorizer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Color3D: Controllable and Consistent 3D Colorization with Personalized Colorizer
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.10152](https://arxiv.org/abs/2510.10152)  
 **Code**: [https://yecongwan.github.io/Color3D/](https://yecongwan.github.io/Color3D/) (Project Page)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Colorization, Gaussian Splatting, Personalized Fine-tuning, Lab Color Space, Visual Consistency
+**Keywords**: 3D Colorization, Gaussian Splatting, Personalized Fine-tuning, Lab Color Space, Visual Consistency  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/color3d_controllable_and_consistent_3d_colorization_with_personalized_colorizer/](https://en.papernotes.org/ICLR2026/3d_reconstruction/color3d_controllable_and_consistent_3d_colorization_with_personalized_colorizer/)  
 
 ## TL;DR
 Color3D proposes a paradigm of "colorize one key view → fine-tune personalized colorizer → propagate color to all views and timesteps." By converting the complex 3D colorization problem into a single-image colorization and color propagation task, it achieves a unification of rich colorization, cross-view consistency, and user controllability across both static and dynamic 3D scenes.

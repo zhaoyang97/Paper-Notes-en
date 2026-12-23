@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: 942d39aa3ae3026f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/multimodal_vlm/confidence_falls_short_asymmetric_certainty_gains_from_optimization_hinder_multi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/multimodal_vlm/confidence_falls_short_asymmetric_certainty_gains_from_optimization_hinder_multi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Confidence Falls Short: Asymmetric Certainty Gains from Optimization Hinder Multimodal Classification
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.28165](https://arxiv.org/abs/2609.28165)  
 **OpenReview**: [https://openreview.net/forum?id=8k3HVSKemN](https://openreview.net/forum?id=8k3HVSKemN)  
 **Area**: Multimodal VLM  
-**Keywords**: multimodal classification, modality imbalance, confidence calibration, predictive certainty, peak regularization
+**Keywords**: multimodal classification, modality imbalance, confidence calibration, predictive certainty, peak regularization  
+**Web**: [https://en.papernotes.org/ICLR2027/multimodal_vlm/confidence_falls_short_asymmetric_certainty_gains_from_optimization_hinder_multi/](https://en.papernotes.org/ICLR2027/multimodal_vlm/confidence_falls_short_asymmetric_certainty_gains_from_optimization_hinder_multi/)  
 
 ## TL;DR
 This paper traces modality imbalance in multimodal classification to an intrinsic unimodal optimization-certainty decoupling and proposes Max Confidence Regularization (MaxCR), which monitors modality confidence via nonlinear sparsity and applies asymmetric top-1 peak suppression and excitation to achieve state-of-the-art accuracy and calibration across six benchmarks.

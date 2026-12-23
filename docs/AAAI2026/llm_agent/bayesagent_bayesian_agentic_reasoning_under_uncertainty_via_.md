@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 0a74ad2c43587e3a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/bayesagent_bayesian_agentic_reasoning_under_uncertainty_via_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/bayesagent_bayesian_agentic_reasoning_under_uncertainty_via_/) for clean math rendering, diagrams, and cross-venue search.
+
 # BayesAgent: Bayesian Agentic Reasoning Under Uncertainty via Verbalized Probabilistic Graphical Modeling
 
 **Conference**: AAAI 2026
 **arXiv**: [2406.05516](https://arxiv.org/abs/2406.05516)  
 **Code**: [https://github.com/xingbpshen/agentic-reasoning-vpgm](https://github.com/xingbpshen/agentic-reasoning-vpgm)  
 **Area**: LLM Reasoning / Agent
-**Keywords**: Bayesian Inference, Probabilistic Graphical Models, LLM Agent, Uncertainty Calibration, Confidence Estimation
+**Keywords**: Bayesian Inference, Probabilistic Graphical Models, LLM Agent, Uncertainty Calibration, Confidence Estimation  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/bayesagent_bayesian_agentic_reasoning_under_uncertainty_via_/](https://en.papernotes.org/AAAI2026/llm_agent/bayesagent_bayesian_agentic_reasoning_under_uncertainty_via_/)  
 
 ## TL;DR
 This paper proposes the vPGM framework, which guides LLM agents via natural language to simulate Bayesian reasoning over probabilistic graphical models (PGMs)—discovering latent variables and inferring posterior distributions—and further applies numerical Bayesian calibration with a Dirichlet prior (BayesVPGM), achieving simultaneous improvements in accuracy and confidence calibration across multiple reasoning tasks.

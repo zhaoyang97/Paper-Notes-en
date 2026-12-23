@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 83392b7cb088ffb2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/reasoning_as_representation_rethinking_visual_reinforcement_learning_in_image_qu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/reasoning_as_representation_rethinking_visual_reinforcement_learning_in_image_qu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reasoning as Representation: Rethinking Visual Reinforcement Learning in Image Quality Assessment
 
 **Conference**: ICLR 2026 (Oral)  
 **arXiv**: [2510.11369](https://arxiv.org/abs/2510.11369)  
 **Code**: None  
 **Area**: Reinforcement Learning / Image Quality Assessment  
-**Keywords**: Image Quality Assessment, Reinforcement Learning, Reasoning as Representation, Contrastive Learning, Cross-domain Generalization
+**Keywords**: Image Quality Assessment, Reinforcement Learning, Reasoning as Representation, Contrastive Learning, Cross-domain Generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/reasoning_as_representation_rethinking_visual_reinforcement_learning_in_image_qu/](https://en.papernotes.org/ICLR2026/reinforcement_learning/reasoning_as_representation_rethinking_visual_reinforcement_learning_in_image_qu/)  
 
 ## TL;DR
 

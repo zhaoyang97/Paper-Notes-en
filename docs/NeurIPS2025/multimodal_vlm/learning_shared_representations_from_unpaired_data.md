@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 46ce996e4a19db35
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/learning_shared_representations_from_unpaired_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/learning_shared_representations_from_unpaired_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Shared Representations from Unpaired Data
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.21524](https://arxiv.org/abs/2505.21524)  
 **Code**: [https://shaham-lab.github.io/SUE_page](https://shaham-lab.github.io/SUE_page)  
 **Area**: Multimodal VLM / Cross-Modal Representation Learning / Weakly Paired Learning
-**Keywords**: spectral embedding, universal embedding, unpaired multimodal learning, MMD, CCA
+**Keywords**: spectral embedding, universal embedding, unpaired multimodal learning, MMD, CCA  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/learning_shared_representations_from_unpaired_data/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/learning_shared_representations_from_unpaired_data/)  
 
 ## TL;DR
 This paper proposes SUE (Spectral Universal Embedding), which is the first to demonstrate that cross-modal shared representations can be learned with almost entirely unpaired data. Independent spectral embeddings extract modality-invariant "universal" structure from random walks within each modality; a minimal number of paired samples (~100 pairs) then enables CCA-based linear alignment followed by MMD-based nonlinear fine-tuning. SUE outperforms contrastive learning using the same number of pairs by more than 250% on retrieval benchmarks.

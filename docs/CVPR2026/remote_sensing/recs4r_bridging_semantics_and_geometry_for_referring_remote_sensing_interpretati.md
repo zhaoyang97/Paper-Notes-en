@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 0729ccf4a027f285
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/recs4r_bridging_semantics_and_geometry_for_referring_remote_sensing_interpretati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/recs4r_bridging_semantics_and_geometry_for_referring_remote_sensing_interpretati/) for clean math rendering, diagrams, and cross-venue search.
+
 # RECS4R: Bridging Semantics and Geometry for Referring Remote Sensing Interpretation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chai_RECS4R_Bridging_Semantics_and_Geometry_for_Referring_Remote_Sensing_Interpretation_CVPR_2026_paper.html)  
 **Code**: https://github.com/IPIU-XDU/RSFM (To be released)  
 **Area**: Remote Sensing / Multimodal VLM  
-**Keywords**: Referring Expression Comprehension and Segmentation, Remote Sensing, Unified Contour Decoding, Coarse-to-Fine, Multi-scale Fusion
+**Keywords**: Referring Expression Comprehension and Segmentation, Remote Sensing, Unified Contour Decoding, Coarse-to-Fine, Multi-scale Fusion  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/recs4r_bridging_semantics_and_geometry_for_referring_remote_sensing_interpretati/](https://en.papernotes.org/CVPR2026/remote_sensing/recs4r_bridging_semantics_and_geometry_for_referring_remote_sensing_interpretati/)  
 
 ## TL;DR
 RECS4R unifies Referring Visual Grounding (VG) and Referring Image Segmentation (RIS) in remote sensing by "decoding a sequence of language-conditioned polygon contour vertices"—where the contour's bounding box serves as the box and the filled region as the mask. By integrating residual coarse-to-fine encoding, channel-separated multi-scale fusion, and gradient-domain boundary supervision, it achieves new state-of-the-art RECS scores across six datasets, including RefDIOR, RRSIS-D, and the RefCOCO series.

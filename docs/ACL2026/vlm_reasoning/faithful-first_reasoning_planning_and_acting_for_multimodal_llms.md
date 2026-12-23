@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b6045e28cd7751fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/vlm_reasoning/faithful-first_reasoning_planning_and_acting_for_multimodal_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/vlm_reasoning/faithful-first_reasoning_planning_and_acting_for_multimodal_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Faithful-First Reasoning, Planning, and Acting for Multimodal LLMs
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2511.08409](https://arxiv.org/abs/2511.08409)  
 **Code**: [GitHub](https://github.com/lijunxian111/Faithful-First-RPA)  
 **Area**: Multimodal VLM / Reasoning Faithfulness  
-**Keywords**: Perceptual Faithfulness, Reasoning Planning and Execution, Multimodal Hallucination, Visual Evidence Verification, Step-by-step Reasoning
+**Keywords**: Perceptual Faithfulness, Reasoning Planning and Execution, Multimodal Hallucination, Visual Evidence Verification, Step-by-step Reasoning  
+**Web**: [https://en.papernotes.org/ACL2026/vlm_reasoning/faithful-first_reasoning_planning_and_acting_for_multimodal_llms/](https://en.papernotes.org/ACL2026/vlm_reasoning/faithful-first_reasoning_planning_and_acting_for_multimodal_llms/)  
 
 ## TL;DR
 

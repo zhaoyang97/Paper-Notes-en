@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c3c93f2c536d4e3e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/decoupling_the_effect_of_chain-of-thought_reasoning_a_human_label_variation_pers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/decoupling_the_effect_of_chain-of-thought_reasoning_a_human_label_variation_pers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decoupling the Effect of Chain-of-Thought Reasoning: A Human Label Variation Perspective
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2601.03154](https://arxiv.org/abs/2601.03154)  
 **Code**: None  
 **Area**: LLM Reasoning  
-**Keywords**: Chain-of-Thought, Human Label Variation, Distribution Alignment, Reasoning Decoupling, Model Prior
+**Keywords**: Chain-of-Thought, Human Label Variation, Distribution Alignment, Reasoning Decoupling, Model Prior  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/decoupling_the_effect_of_chain-of-thought_reasoning_a_human_label_variation_pers/](https://en.papernotes.org/ACL2026/llm_reasoning/decoupling_the_effect_of_chain-of-thought_reasoning_a_human_label_variation_pers/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5cb9ca7ffc112a71
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/graph_learning/pathmind_a_retrieve-prioritize-reason_framework_for_knowledge_graph_reasoning_wi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/graph_learning/pathmind_a_retrieve-prioritize-reason_framework_for_knowledge_graph_reasoning_wi/) for clean math rendering, diagrams, and cross-venue search.
+
 # PathMind: A Retrieve-Prioritize-Reason Framework for Knowledge Graph Reasoning with Large Language Models
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.14256](https://arxiv.org/abs/2511.14256)  
 **Code**: [github.com/liuyudiy/PathMind](https://github.com/liuyudiy/PathMind)  
 **Area**: Graph Learning
-**Keywords**: Knowledge Graph Reasoning, LLM, Path Prioritization, Retrieval Augmentation, Preference Alignment
+**Keywords**: Knowledge Graph Reasoning, LLM, Path Prioritization, Retrieval Augmentation, Preference Alignment  
+**Web**: [https://en.papernotes.org/AAAI2026/graph_learning/pathmind_a_retrieve-prioritize-reason_framework_for_knowledge_graph_reasoning_wi/](https://en.papernotes.org/AAAI2026/graph_learning/pathmind_a_retrieve-prioritize-reason_framework_for_knowledge_graph_reasoning_wi/)  
 
 ## TL;DR
 

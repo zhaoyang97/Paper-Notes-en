@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 66ef736f71cecdc0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/learning_what_matters_now_dynamic_preference_inference_under_contextual_shifts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/learning_what_matters_now_dynamic_preference_inference_under_contextual_shifts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning What Matters Now: Dynamic Preference Inference under Contextual Shifts
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 66ef736f71cecdc0
 **Code**: [https://github.com/XianweiC/DPI](https://github.com/XianweiC/DPI)  
 **Area**: Multi-Objective Reinforcement Learning / Preference Inference / Cognition-Inspired Decision Making  
 **Keywords**: Multi-objective RL, dynamic preferences, variational inference, preference-conditioned policy, non-stationary environments, Envelope operator  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/learning_what_matters_now_dynamic_preference_inference_under_contextual_shifts/](https://en.papernotes.org/ICLR2026/reinforcement_learning/learning_what_matters_now_dynamic_preference_inference_under_contextual_shifts/)  
 
 ## TL;DR
 This work models preference weights in multi-objective RL (MORL)—traditionally treated as "known constants"—as **latent variables that drift with context**. It maintains a posterior belief of "what matters now" via online variational inference and jointly trains this with a preference-conditioned actor–critic, enabling agents to rapidly reprioritize goals following event-driven distribution shifts.

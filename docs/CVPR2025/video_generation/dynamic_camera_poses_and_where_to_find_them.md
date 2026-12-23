@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: abce1e616addc3de
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/dynamic_camera_poses_and_where_to_find_them/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/dynamic_camera_poses_and_where_to_find_them/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic Camera Poses and Where to Find Them
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.17788](https://arxiv.org/abs/2504.17788)  
 **Code**: [https://research.nvidia.com/labs/dir/dynpose-100k](https://research.nvidia.com/labs/dir/dynpose-100k)  
 **Area**: Video Generation  
-**Keywords**: Dynamic camera poses, large-scale dataset, video filtering, structure from motion, point tracking
+**Keywords**: Dynamic camera poses, large-scale dataset, video filtering, structure from motion, point tracking  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/dynamic_camera_poses_and_where_to_find_them/](https://en.papernotes.org/CVPR2025/video_generation/dynamic_camera_poses_and_where_to_find_them/)  
 
 ## TL;DR
 

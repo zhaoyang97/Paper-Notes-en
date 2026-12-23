@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: bf036119753eb158
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/refine_now_query_fast_a_decoupled_refinement_paradigm_for_implicit_neural_fields/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/refine_now_query_fast_a_decoupled_refinement_paradigm_for_implicit_neural_fields/) for clean math rendering, diagrams, and cross-venue search.
+
 # Refine Now, Query Fast: A Decoupled Refinement Paradigm for Implicit Neural Fields
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.15155](https://arxiv.org/abs/2602.15155)  
 **Code**: [GitHub](https://github.com/xtyinzz/DRR-INR)  
 **Area**: Neural Fields / Surrogate Modeling  
-**Keywords**: Implicit Neural Representation, Decoupled Refinement, Ensemble Surrogate, Variational Pairs, Feature Grid
+**Keywords**: Implicit Neural Representation, Decoupled Refinement, Ensemble Surrogate, Variational Pairs, Feature Grid  
+**Web**: [https://en.papernotes.org/ICLR2026/others/refine_now_query_fast_a_decoupled_refinement_paradigm_for_implicit_neural_fields/](https://en.papernotes.org/ICLR2026/others/refine_now_query_fast_a_decoupled_refinement_paradigm_for_implicit_neural_fields/)  
 
 ## TL;DR
 

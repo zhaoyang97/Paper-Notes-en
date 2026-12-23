@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2215c15cee89e905
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/spence_a_syntactic_probe_for_detecting_contamination_in_nl2sql_benchmarks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/spence_a_syntactic_probe_for_detecting_contamination_in_nl2sql_benchmarks/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPENCE: A Syntactic Probe for Detecting Contamination in NL2SQL Benchmarks
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.17771](https://arxiv.org/abs/2604.17771)  
 **Code**: None  
 **Area**: Interpretability  
-**Keywords**: Data contamination detection, NL2SQL, Syntactic probe, Benchmark leakage, Generalization evaluation
+**Keywords**: Data contamination detection, NL2SQL, Syntactic probe, Benchmark leakage, Generalization evaluation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/spence_a_syntactic_probe_for_detecting_contamination_in_nl2sql_benchmarks/](https://en.papernotes.org/ACL2026/llm_evaluation/spence_a_syntactic_probe_for_detecting_contamination_in_nl2sql_benchmarks/)  
 
 ## TL;DR
 

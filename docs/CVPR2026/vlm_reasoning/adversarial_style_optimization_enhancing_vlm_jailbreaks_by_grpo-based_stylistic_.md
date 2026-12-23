@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8d12968f3a1fddc3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/adversarial_style_optimization_enhancing_vlm_jailbreaks_by_grpo-based_stylistic_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/adversarial_style_optimization_enhancing_vlm_jailbreaks_by_grpo-based_stylistic_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adversarial Style Optimization: Enhancing VLM Jailbreaks by GRPO-based Stylistic Triggers Optimization
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Luo_Adversarial_Style_Optimization_Enhancing_VLM_Jailbreaks_by_GRPO_based_Stylistic_Triggers_CVPR_2026_paper.html)  
 **Code**: https://github.com/bingjunluo/ASO  
 **Area**: Multimodal VLM / Security Red Teaming  
-**Keywords**: VLM Jailbreak Attack, Stylistic Sensitivity, GRPO Reinforcement Learning, Tiered Rewards, Plug-and-play Red Teaming
+**Keywords**: VLM Jailbreak Attack, Stylistic Sensitivity, GRPO Reinforcement Learning, Tiered Rewards, Plug-and-play Red Teaming  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/adversarial_style_optimization_enhancing_vlm_jailbreaks_by_grpo-based_stylistic_/](https://en.papernotes.org/CVPR2026/vlm_reasoning/adversarial_style_optimization_enhancing_vlm_jailbreaks_by_grpo-based_stylistic_/)  
 
 ## TL;DR
 The authors identify a "stylistic inconsistency" vulnerability in VLMs—they can understand content in almost any artistic style, yet their safety alignment is easily bypassed by specific visual style triggers. Based on this, they propose ASO, which fine-tunes an image editing model using GRPO to overlay optimal styles onto existing adversarial images, consistently improving the Attack Success Rate (ASR) across four SOTA VLMs.

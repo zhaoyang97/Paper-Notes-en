@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: 47352b8ed00d87c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/multi-task_adversarial_attacks_against_black-box_model_with_few-shot_queries/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/multi-task_adversarial_attacks_against_black-box_model_with_few-shot_queries/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-task Adversarial Attacks against Black-box Model with Few-shot Queries
 
 **Conference**: ACL 2025  
 **Code**: -  
 **Area**: Safety  
 **Keywords**: adversarial attack, multi-task, black-box, text classification, transfer attack, few-shot queries  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/multi-task_adversarial_attacks_against_black-box_model_with_few-shot_queries/](https://en.papernotes.org/ACL2025/llm_safety/multi-task_adversarial_attacks_against_black-box_model_with_few-shot_queries/)  
 
 ## TL;DR
 

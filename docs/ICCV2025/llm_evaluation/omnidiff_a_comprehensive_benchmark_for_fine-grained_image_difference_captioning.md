@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7567f94b72c1aca7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_evaluation/omnidiff_a_comprehensive_benchmark_for_fine-grained_image_difference_captioning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_evaluation/omnidiff_a_comprehensive_benchmark_for_fine-grained_image_difference_captioning/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniDiff: A Comprehensive Benchmark for Fine-grained Image Difference Captioning
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.11093](https://arxiv.org/abs/2503.11093)  
 **Code**: [yuan-liu-omnidiff.github.io](https://yuan-liu-omnidiff.github.io)  
 **Area**: Vision-Language Understanding
-**Keywords**: image difference captioning, multimodal large language models, multi-scale differential perception, change detection, benchmark
+**Keywords**: image difference captioning, multimodal large language models, multi-scale differential perception, change detection, benchmark  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_evaluation/omnidiff_a_comprehensive_benchmark_for_fine-grained_image_difference_captioning/](https://en.papernotes.org/ICCV2025/llm_evaluation/omnidiff_a_comprehensive_benchmark_for_fine-grained_image_difference_captioning/)  
 
 ## TL;DR
 

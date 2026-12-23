@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: edfe8bb612a47f99
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/enhancing_visionlanguage_model_reliability_with_uncertaintyg/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/enhancing_visionlanguage_model_reliability_with_uncertaintyg/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Vision-Language Model Reliability with Uncertainty-Guided Dropout Decoding
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2412.06474](https://arxiv.org/abs/2412.06474)  
 **Code**: [https://github.com/kigb/DropoutDecoding](https://github.com/kigb/DropoutDecoding)  
 **Area**: Multimodal VLM
-**Keywords**: VLM hallucination, uncertainty quantification, visual token dropout, epistemic uncertainty, ensemble decoding
+**Keywords**: VLM hallucination, uncertainty quantification, visual token dropout, epistemic uncertainty, ensemble decoding  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/enhancing_visionlanguage_model_reliability_with_uncertaintyg/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/enhancing_visionlanguage_model_reliability_with_uncertaintyg/)  
 
 ## TL;DR
 This paper proposes Dropout Decoding — a training-free inference-time method that projects visual tokens into the text space to quantify their epistemic uncertainty, selectively masks high-uncertainty visual tokens, and aggregates multiple masked decoding results via majority voting to substantially reduce object hallucinations in LVLMs.

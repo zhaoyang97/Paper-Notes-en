@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6b13b67707f25de9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/avey-b/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/avey-b/) for clean math rendering, diagrams, and cross-venue search.
+
 # Avey-B: Refactoring Attention-Free Architectures into Bidirectional Encoders
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=kQ9j5RY8ff](https://openreview.net/forum?id=kQ9j5RY8ff)  
 **Code**: To be confirmed (the paper states all implementations and pre-trained checkpoints have been open-sourced)  
 **Area**: LLM Pre-training / Encoder Architecture / Attention-Free Architecture  
-**Keywords**: Bidirectional Encoder, Attention-Free, Retrieval-based Context, Dynamic Parameterization, Long Context
+**Keywords**: Bidirectional Encoder, Attention-Free, Retrieval-based Context, Dynamic Parameterization, Long Context  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/avey-b/](https://en.papernotes.org/ICLR2026/llm_pretraining/avey-b/)  
 
 ## TL;DR
 Avey-B transforms the originally autoregressive, attention-free Avey architecture into a BERT-style bidirectional encoder by removing causal masks, decoupling static weights and dynamic similarity into alternating layers, applying row normalization to dynamic layers, and integrating a neural compressor within the ranker. Consequently, it consistently outperforms BERT/RoBERTa/ModernBERT/NeoBERT in token classification and information retrieval, using approximately $11\times$ fewer pre-training tokens than ModernBERT while achieving $3.38\times$ faster throughput at a context length of 96K.

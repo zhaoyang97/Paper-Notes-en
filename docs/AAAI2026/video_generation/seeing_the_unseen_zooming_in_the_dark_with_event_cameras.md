@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b7f9b49d18676823
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/video_generation/seeing_the_unseen_zooming_in_the_dark_with_event_cameras/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/video_generation/seeing_the_unseen_zooming_in_the_dark_with_event_cameras/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seeing the Unseen: Zooming in the Dark with Event Cameras
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.02206](https://arxiv.org/abs/2601.02206)  
 **Code**: [RetinexEVSR](https://github.com/DachunKai/RetinexEVSR)  
 **Area**: Video Generation
-**Keywords**: Low-light video super-resolution, event camera, Retinex decomposition, cross-modal fusion, bidirectional enhancement
+**Keywords**: Low-light video super-resolution, event camera, Retinex decomposition, cross-modal fusion, bidirectional enhancement  
+**Web**: [https://en.papernotes.org/AAAI2026/video_generation/seeing_the_unseen_zooming_in_the_dark_with_event_cameras/](https://en.papernotes.org/AAAI2026/video_generation/seeing_the_unseen_zooming_in_the_dark_with_event_cameras/)  
 
 ## TL;DR
 

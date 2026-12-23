@@ -15,13 +15,17 @@ date: 2026-10-27
 content_hash: 4ea7f1fa48f67c08
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/physics/atommof_all-atom_flow_matching_for_mof-adsorbate_structure_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/physics/atommof_all-atom_flow_matching_for_mof-adsorbate_structure_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # AtomMOF: All-Atom Flow Matching for MOF-Adsorbate Structure Prediction
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2602.07351](https://arxiv.org/abs/2602.07351)  
 **Code**: [https://github.com/nayoung10/AtomMOF](https://github.com/nayoung10/AtomMOF)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Metal-Organic Frameworks (MOFs), All-Atom Flow Matching, Crystal Structure Prediction, Host-Guest Adsorption Complexes, Feynman-Kac Steering
+**Keywords**: Metal-Organic Frameworks (MOFs), All-Atom Flow Matching, Crystal Structure Prediction, Host-Guest Adsorption Complexes, Feynman-Kac Steering  
+**Web**: [https://en.papernotes.org/NeurIPS2026/physics/atommof_all-atom_flow_matching_for_mof-adsorbate_structure_prediction/](https://en.papernotes.org/NeurIPS2026/physics/atommof_all-atom_flow_matching_for_mof-adsorbate_structure_prediction/)  
 
 ## TL;DR
 This paper introduces AtomMOF, the first all-atom variational flow matching model for metal-organic frameworks (MOFs) and host-guest adsorption complexes, which maps 2D molecular graphs of building blocks and adsorbates directly to unconstrained 3D atomic coordinates and lattice parameters and incorporates Feynman-Kac steering guided by machine-learned interatomic potentials (MLIPs) to boost match rate by 35.00% and reduce RMSD by 32.68% on the BW benchmark while outperforming Grand Canonical Monte Carlo (GCMC) by orders of magnitude in sampling speed on ODAC25.

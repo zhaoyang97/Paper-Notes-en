@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e457bbe5bb753d63
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/large_language_models_miss_the_multi-agent_mark/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/large_language_models_miss_the_multi-agent_mark/) for clean math rendering, diagrams, and cross-venue search.
+
 # Large Language Models Miss the Multi-Agent Mark
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.21298](https://arxiv.org/abs/2505.21298)  
 **Code**: None  
 **Area**: LLM Agent  
-**Keywords**: Multi-agent systems, Position paper, Social intelligence, Asynchronous communication, Emergent behavior
+**Keywords**: Multi-agent systems, Position paper, Social intelligence, Asynchronous communication, Emergent behavior  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/large_language_models_miss_the_multi-agent_mark/](https://en.papernotes.org/NeurIPS2025/llm_agent/large_language_models_miss_the_multi-agent_mark/)  
 
 ## TL;DR
 

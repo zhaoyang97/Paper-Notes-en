@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dfa31000f680289e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/hallucination/mitigating_hallucination_through_theory-consistent_symmetric_multimodal_preferen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/hallucination/mitigating_hallucination_through_theory-consistent_symmetric_multimodal_preferen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mitigating Hallucination Through Theory-Consistent Symmetric Multimodal Preference Optimization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.11712](https://arxiv.org/abs/2506.11712)  
 **Code**: [https://github.com/Liuwq-bit/SymMPO](https://github.com/Liuwq-bit/SymMPO)  
 **Area**: Hallucination Detection
-**Keywords**: DPO, multimodal hallucination, preference optimization, visual understanding, symmetric preference learning
+**Keywords**: DPO, multimodal hallucination, preference optimization, visual understanding, symmetric preference learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/hallucination/mitigating_hallucination_through_theory-consistent_symmetric_multimodal_preferen/](https://en.papernotes.org/NeurIPS2025/hallucination/mitigating_hallucination_through_theory-consistent_symmetric_multimodal_preferen/)  
 
 ## TL;DR
 

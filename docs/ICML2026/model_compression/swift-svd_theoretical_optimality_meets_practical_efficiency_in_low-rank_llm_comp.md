@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ae33f88869dcd759
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/swift-svd_theoretical_optimality_meets_practical_efficiency_in_low-rank_llm_comp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/swift-svd_theoretical_optimality_meets_practical_efficiency_in_low-rank_llm_comp/) for clean math rendering, diagrams, and cross-venue search.
+
 # Swift-SVD: Theoretical Optimality Meets Practical Efficiency in Low-Rank LLM Compression
 
 **Conference**: ICML 2026  
 **arXiv**: [2604.01609](https://arxiv.org/abs/2604.01609)  
 **Code**: https://github.com/hiahei/Swift-SVD  
 **Area**: Model Compression / Low-Rank Compression / LLM Inference Acceleration  
-**Keywords**: SVD Compression, Activation-aware, Closed-form Spectral Solution, KV cache, Dynamic Rank Allocation
+**Keywords**: SVD Compression, Activation-aware, Closed-form Spectral Solution, KV cache, Dynamic Rank Allocation  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/swift-svd_theoretical_optimality_meets_practical_efficiency_in_low-rank_llm_comp/](https://en.papernotes.org/ICML2026/model_compression/swift-svd_theoretical_optimality_meets_practical_efficiency_in_low-rank_llm_comp/)  
 
 ## TL;DR
 Addressing the dilemma where existing SVD low-rank compression either yields suboptimal reconstruction errors or achieves optimality at the cost of slow and numerically unstable Cholesky + multiple SVD operations, this paper proves a closed-form spectral solution theorem—optimal activation-aware compression is achieved by a single eigen-decomposition of $Y=XW$. Combined with incremental covariance aggregation and dynamic rank allocation driven by the "negative correlation between layer importance and local compressibility," the proposed method achieves state-of-the-art compression accuracy across 6 LLMs and 8 datasets while accelerating end-to-end compression by 3–70×.

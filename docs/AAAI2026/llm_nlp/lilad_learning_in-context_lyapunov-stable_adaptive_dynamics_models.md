@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 927c9f3ab238ef0a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_nlp/lilad_learning_in-context_lyapunov-stable_adaptive_dynamics_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_nlp/lilad_learning_in-context_lyapunov-stable_adaptive_dynamics_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # LILAD: Learning In-context Lyapunov-stable Adaptive Dynamics Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.21846](https://arxiv.org/abs/2511.21846)  
 **Code**: [https://github.com/amitjena1992/LILAD](https://github.com/amitjena1992/LILAD)  
 **Area**: Other
-**Keywords**: Lyapunov stability, in-context learning, adaptive system identification, non-stationary dynamics, GPT-2
+**Keywords**: Lyapunov stability, in-context learning, adaptive system identification, non-stationary dynamics, GPT-2  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_nlp/lilad_learning_in-context_lyapunov-stable_adaptive_dynamics_models/](https://en.papernotes.org/AAAI2026/llm_nlp/lilad_learning_in-context_lyapunov-stable_adaptive_dynamics_models/)  
 
 ## TL;DR
 

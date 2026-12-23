@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 0d7ee7e4918b4625
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/beyond_logits_aligning_feature_dynamics_for_effective_knowledge_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/beyond_logits_aligning_feature_dynamics_for_effective_knowledge_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Logits: Aligning Feature Dynamics for Effective Knowledge Distillation
 
 **Conference**: ACL 2025  
 **Code**: None  
 **Area**: Model Compression  
-**Keywords**: Knowledge Distillation, Feature Dynamics Alignment, Logit Distillation, Intermediate Layer Distillation, NLP Model Compression
+**Keywords**: Knowledge Distillation, Feature Dynamics Alignment, Logit Distillation, Intermediate Layer Distillation, NLP Model Compression  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/beyond_logits_aligning_feature_dynamics_for_effective_knowledge_distillation/](https://en.papernotes.org/ACL2025/model_compression/beyond_logits_aligning_feature_dynamics_for_effective_knowledge_distillation/)  
 
 ## TL;DR
 This paper proposes a knowledge distillation method that goes beyond logit matching. By aligning the dynamics of feature changes (rather than static feature snapshots) of the teacher and student models during the training process, it achieves more effective knowledge transfer, significantly improving distillation performance on NLP tasks.

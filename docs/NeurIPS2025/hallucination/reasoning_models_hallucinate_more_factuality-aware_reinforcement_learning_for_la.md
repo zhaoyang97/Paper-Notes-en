@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 1860136e650bdb30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/hallucination/reasoning_models_hallucinate_more_factuality-aware_reinforcement_learning_for_la/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/hallucination/reasoning_models_hallucinate_more_factuality-aware_reinforcement_learning_for_la/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reasoning Models Hallucinate More: Factuality-Aware Reinforcement Learning for Large Reasoning Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.24630](https://arxiv.org/abs/2505.24630)  
 **Code**: [GitHub](https://github.com/nusnlp/FSPO)  
 **Area**: Hallucination Detection
-**Keywords**: Hallucination, Reasoning Models, Reinforcement Learning, Factuality Verification, GRPO, Step-level Reward
+**Keywords**: Hallucination, Reasoning Models, Reinforcement Learning, Factuality Verification, GRPO, Step-level Reward  
+**Web**: [https://en.papernotes.org/NeurIPS2025/hallucination/reasoning_models_hallucinate_more_factuality-aware_reinforcement_learning_for_la/](https://en.papernotes.org/NeurIPS2025/hallucination/reasoning_models_hallucinate_more_factuality-aware_reinforcement_learning_for_la/)  
 
 ## TL;DR
 This paper reveals that RL-trained reasoning models (e.g., DeepSeek-R1) hallucinate significantly more than non-reasoning models, theoretically identifies three root causes (high-variance gradients, entropy constraints, and spurious local optima), and proposes the FSPO algorithm, which adjusts token-level advantages via step-level factuality verification to reduce hallucination while maintaining or even improving reasoning capability.

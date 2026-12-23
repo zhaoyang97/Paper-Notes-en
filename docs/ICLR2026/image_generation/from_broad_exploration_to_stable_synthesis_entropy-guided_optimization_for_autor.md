@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8718fafa73fbc47c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/from_broad_exploration_to_stable_synthesis_entropy-guided_optimization_for_autor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/from_broad_exploration_to_stable_synthesis_entropy-guided_optimization_for_autor/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Broad Exploration to Stable Synthesis: Entropy-Guided Optimization for Autoregressive Image Generation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NCLjpR2MDq](https://openreview.net/forum?id=NCLjpR2MDq)  
 **Code**: https://github.com/minebetter/EG-GRPO  
 **Area**: Image Generation / Autoregressive T2I / RL Alignment  
-**Keywords**: Text-to-Image Generation, Autoregressive Generation, GRPO, Entropy, Chain-of-Thought
+**Keywords**: Text-to-Image Generation, Autoregressive Generation, GRPO, Entropy, Chain-of-Thought  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/from_broad_exploration_to_stable_synthesis_entropy-guided_optimization_for_autor/](https://en.papernotes.org/ICLR2026/image_generation/from_broad_exploration_to_stable_synthesis_entropy-guided_optimization_for_autor/)  
 
 ## TL;DR
 This paper quantifies the division of labor between CoT and RL in autoregressive T2I using "entropy"—CoT expands the exploration space while RL contracts it toward high-reward regions. Observing that reward is strongly negatively correlated with the mean and variance of image token entropy, the authors propose EG-GRPO: reallocating optimization budgets based on token entropy (low-entropy tokens follow KL for stability, while high-entropy tokens receive entropy rewards for structured exploration). It achieves SOTA on T2I-CompBench and WISE.

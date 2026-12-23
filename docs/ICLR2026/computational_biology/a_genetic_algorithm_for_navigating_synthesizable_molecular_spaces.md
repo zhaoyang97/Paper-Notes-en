@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 48fff0db4f109c81
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/a_genetic_algorithm_for_navigating_synthesizable_molecular_spaces/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/a_genetic_algorithm_for_navigating_synthesizable_molecular_spaces/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Genetic Algorithm for Navigating Synthesizable Molecular Spaces
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 48fff0db4f109c81
 **Code**: [https://github.com/alstonlo/synga](https://github.com/alstonlo/synga)  
 **Area**: Molecular Design / Optimization  
 **Keywords**: Genetic Algorithm, Synthesizable Molecular Design, Synthesis Route, Bayesian Optimization, Building Block Filtering  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/a_genetic_algorithm_for_navigating_synthesizable_molecular_spaces/](https://en.papernotes.org/ICLR2026/computational_biology/a_genetic_algorithm_for_navigating_synthesizable_molecular_spaces/)  
 
 ## TL;DR
 SynGA is proposed as a genetic algorithm that operates directly on synthesis routes (synthesis trees). By using customized crossover and mutation operators, it strictly constrains the search to the synthesizable molecular space. Combined with ML-driven building block filtering, it achieves SOTA performance in synthesizable analog search and property optimization.

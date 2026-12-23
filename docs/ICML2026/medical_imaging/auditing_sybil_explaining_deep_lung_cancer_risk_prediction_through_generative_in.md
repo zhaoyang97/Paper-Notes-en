@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 363aac9d75c5c1ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/medical_imaging/auditing_sybil_explaining_deep_lung_cancer_risk_prediction_through_generative_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/medical_imaging/auditing_sybil_explaining_deep_lung_cancer_risk_prediction_through_generative_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # Auditing Sybil: Explaining Deep Lung Cancer Risk Prediction Through Generative Interventional Attributions
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.02560](https://arxiv.org/abs/2602.02560)  
 **Code**: Not yet public  
 **Area**: Medical Imaging / Explainable AI / Causal Attribution  
-**Keywords**: Lung Cancer Screening, Sybil, Counterfactual Explanations, Diffusion Bridges, Shapley Interaction, Interventional Auditing
+**Keywords**: Lung Cancer Screening, Sybil, Counterfactual Explanations, Diffusion Bridges, Shapley Interaction, Interventional Auditing  
+**Web**: [https://en.papernotes.org/ICML2026/medical_imaging/auditing_sybil_explaining_deep_lung_cancer_risk_prediction_through_generative_in/](https://en.papernotes.org/ICML2026/medical_imaging/auditing_sybil_explaining_deep_lung_cancer_risk_prediction_through_generative_in/)  
 
 ## TL;DR
 This paper proposes S(H)NAP—a generative interventional framework based on 3D diffusion bridges for "removal + insertion." It decomposes the decisions of Sybil, a leading lung cancer risk prediction model, into a Linear + Second-order Interaction Model (LMPI) consisting of "nodule main effects + pairwise interactions + background." For the first time, it audits the model's dependence on in-hospital artifacts (e.g., ECG electrodes, metal buttons) and identifies a severe "radial insensitivity" failure mode for peripheral nodules through causal rather than correlative methods.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 63529d72aec6e2ce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/robotics/beyond_cvar_leveraging_static_spectral_risk_measures_for_enhanced_decision-makin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/robotics/beyond_cvar_leveraging_static_spectral_risk_measures_for_enhanced_decision-makin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond CVaR: Leveraging Static Spectral Risk Measures for Enhanced Decision-Making in Distributional Reinforcement Learning
 
 **Conference**: ICML 2025  
 **arXiv**: [2501.02087](https://arxiv.org/abs/2501.02087)  
 **Code**: None  
 **Area**: Human Understanding / Decision Making  
-**Keywords**: Distributional Reinforcement Learning, Risk Measures, Spectral Risk Measures, CVaR, Time Consistency
+**Keywords**: Distributional Reinforcement Learning, Risk Measures, Spectral Risk Measures, CVaR, Time Consistency  
+**Web**: [https://en.papernotes.org/ICML2025/robotics/beyond_cvar_leveraging_static_spectral_risk_measures_for_enhanced_decision-makin/](https://en.papernotes.org/ICML2025/robotics/beyond_cvar_leveraging_static_spectral_risk_measures_for_enhanced_decision-makin/)  
 
 ## TL;DR
 Proposes the first algorithm to optimize general static Spectral Risk Measures (SRM) within the distributional RL framework, moving beyond existing methods limited to simple CVaR. By leveraging reward distributions, it achieves closed-form outer optimization and temporal decomposition of auxiliary risk measures, outperforming existing risk-sensitive DRL models across diverse risk settings.

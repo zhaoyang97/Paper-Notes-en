@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f8ba3b2b40c1cbdb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/httm_head-wise_temporal_token_merging_for_faster_vggt/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/httm_head-wise_temporal_token_merging_for_faster_vggt/) for clean math rendering, diagrams, and cross-venue search.
+
 # HTTM: Head-wise Temporal Token Merging for Faster VGGT
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_HTTM_Head-wise_Temporal_Token_Merging_for_Faster_VGGT_CVPR_2026_paper.html)  
 **Code**: Not disclosed  
 **Area**: Model Compression / Efficient Attention / 3D Reconstruction Acceleration  
-**Keywords**: token merging, VGGT, 3D reconstruction, attention acceleration, training-free
+**Keywords**: token merging, VGGT, 3D reconstruction, attention acceleration, training-free  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/httm_head-wise_temporal_token_merging_for_faster_vggt/](https://en.papernotes.org/CVPR2026/vlm_efficiency/httm_head-wise_temporal_token_merging_for_faster_vggt/)  
 
 ## TL;DR
 HTTM is a training-free token merging method specifically tailored for VGGT global attention layers. By employing "head-wise independent merging + temporal reordered in-block merging + cross-head adaptive outlier filtering," it accelerates long-sequence 3D reconstruction inference by up to $7\times$ with negligible performance degradation.

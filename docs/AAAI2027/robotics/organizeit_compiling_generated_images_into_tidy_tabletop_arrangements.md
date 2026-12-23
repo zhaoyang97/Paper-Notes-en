@@ -12,12 +12,16 @@ tags:
 content_hash: add05f5956566a78
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/robotics/organizeit_compiling_generated_images_into_tidy_tabletop_arrangements/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/robotics/organizeit_compiling_generated_images_into_tidy_tabletop_arrangements/) for clean math rendering, diagrams, and cross-venue search.
+
 # OrganizeIt: Compiling Generated Images into Tidy Tabletop Arrangements
 
 **Conference**: AAAI2027 (acceptance self-reported by the authors; not independently verified)  
 **arXiv**: [2612.04581](https://arxiv.org/abs/2612.04581)  
 **Area**: Robotics  
 **Keywords**: tabletop organization, robotic rearrangement, spatial relations, metric registration, pick-and-place planning  
+**Web**: [https://en.papernotes.org/AAAI2027/robotics/organizeit_compiling_generated_images_into_tidy_tabletop_arrangements/](https://en.papernotes.org/AAAI2027/robotics/organizeit_compiling_generated_images_into_tidy_tabletop_arrangements/)  
 
 ## TL;DR
 

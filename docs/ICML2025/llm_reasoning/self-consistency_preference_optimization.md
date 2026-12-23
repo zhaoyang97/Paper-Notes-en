@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5d2c2a69f64d9380
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_reasoning/self-consistency_preference_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_reasoning/self-consistency_preference_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Consistency Preference Optimization
 
 **Conference**: ICML 2025  
 **arXiv**: [2411.04109](https://arxiv.org/abs/2411.04109)  
 **Code**: None  
 **Area**: LLM Alignment/RLHF  
-**Keywords**: Self-consistency, Preference Optimization, Self-training, Unsupervised Inference Alignment, DPO
+**Keywords**: Self-consistency, Preference Optimization, Self-training, Unsupervised Inference Alignment, DPO  
+**Web**: [https://en.papernotes.org/ICML2025/llm_reasoning/self-consistency_preference_optimization/](https://en.papernotes.org/ICML2025/llm_reasoning/self-consistency_preference_optimization/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a56c4a50481b73bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/object_detection/towards_multiple_missing_values-resistant_unsupervised_graph_anomaly_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/object_detection/towards_multiple_missing_values-resistant_unsupervised_graph_anomaly_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Multiple Missing Values-Resistant Unsupervised Graph Anomaly Detection
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.09917](https://arxiv.org/abs/2511.09917)  
 **Code**: N/A  
 **Area**: AI Security
-**Keywords**: Graph Anomaly Detection, Missing Values, Unsupervised Learning, Pseudo-Anomaly Generation, Sinkhorn Divergence
+**Keywords**: Graph Anomaly Detection, Missing Values, Unsupervised Learning, Pseudo-Anomaly Generation, Sinkhorn Divergence  
+**Web**: [https://en.papernotes.org/AAAI2026/object_detection/towards_multiple_missing_values-resistant_unsupervised_graph_anomaly_detection/](https://en.papernotes.org/AAAI2026/object_detection/towards_multiple_missing_values-resistant_unsupervised_graph_anomaly_detection/)  
 
 ## TL;DR
 

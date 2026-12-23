@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 15cbbd426968223a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/hoi_-_a_multimodal_dataset_for_force-grounded_cross-view_articulated_manipulatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/hoi_-_a_multimodal_dataset_for_force-grounded_cross-view_articulated_manipulatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hoi! - A Multimodal Dataset for Force-Grounded, Cross-View Articulated Manipulation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Engelbracht_Hoi_-_A_Multimodal_Dataset_for_Force-Grounded_Cross-View_Articulated_Manipulation_CVPR_2026_paper.html)  
 **Code**: Project page https://hoi-dataset.ethz.ch (gripper design is open-sourced)  
 **Area**: Robotics / Embodied Manipulation / Multimodal Dataset  
-**Keywords**: Articulated manipulation, force grounding, cross-view, multi-embodiment, tactile perception
+**Keywords**: Articulated manipulation, force grounding, cross-view, multi-embodiment, tactile perception  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/hoi_-_a_multimodal_dataset_for_force-grounded_cross-view_articulated_manipulatio/](https://en.papernotes.org/CVPR2026/robotics/hoi_-_a_multimodal_dataset_for_force-grounded_cross-view_articulated_manipulatio/)  
 
 ## TL;DR
 Hoi! is a real-world multimodal dataset for "force-grounded, cross-view, and cross-embodiment" articulated furniture manipulation. Using a self-developed handheld force-feedback gripper, the authors collected 3,048 sequences of humans manipulating 381 articulated parts (such as drawers, doors, and refrigerators) across 38 real indoor scenes using four embodiments (bare hand / bare hand + wrist camera / UMI gripper / Hoi! gripper). Each sequence is spatially and temporally aligned with RGB-D, force/torque, tactile, hand pose, and scene-level LiDAR point clouds. It comes with three benchmarks: articulation estimation, tactile force estimation, and visual force estimation.

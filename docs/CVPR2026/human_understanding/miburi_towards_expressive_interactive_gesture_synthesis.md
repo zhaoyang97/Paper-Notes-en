@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4d830a0965949c56
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/miburi_towards_expressive_interactive_gesture_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/miburi_towards_expressive_interactive_gesture_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Miburi: Towards Expressive Interactive Gesture Synthesis
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.03282](https://arxiv.org/abs/2603.03282)  
 **Code**: [Project Page](https://vcai.mpi-inf.mpg.de/projects/MIBURI)  
 **Area**: Human Understanding  
-**Keywords**: Co-speech gesture generation, embodied dialogue agents, causal autoregressive, real-time generation, residual vector quantization
+**Keywords**: Co-speech gesture generation, embodied dialogue agents, causal autoregressive, real-time generation, residual vector quantization  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/miburi_towards_expressive_interactive_gesture_synthesis/](https://en.papernotes.org/CVPR2026/human_understanding/miburi_towards_expressive_interactive_gesture_synthesis/)  
 
 ## TL;DR
 

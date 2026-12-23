@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: dc45c1404562116e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/training-free_open-vocabulary_camouflaged_object_segmentation_via_fine-grained_o/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/training-free_open-vocabulary_camouflaged_object_segmentation_via_fine-grained_o/) for clean math rendering, diagrams, and cross-venue search.
+
 # Training-Free Open-Vocabulary Camouflaged Object Segmentation via Fine-Grained Object Binding and Adaptive Hybrid Prompt
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ren_Training-Free_Open-Vocabulary_Camouflaged_Object_Segmentation_via_Fine-Grained_Object_Binding_and_CVPR_2026_paper.html)  
 **Area**: Semantic Segmentation / Open-Vocabulary / Camouflaged Object Segmentation  
-**Keywords**: Camouflaged Object Segmentation, Open-Vocabulary, Training-Free, Object Binding, CLIP+SAM
+**Keywords**: Camouflaged Object Segmentation, Open-Vocabulary, Training-Free, Object Binding, CLIP+SAM  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/training-free_open-vocabulary_camouflaged_object_segmentation_via_fine-grained_o/](https://en.papernotes.org/CVPR2026/segmentation/training-free_open-vocabulary_camouflaged_object_segmentation_via_fine-grained_o/)  
 
 ## TL;DR
 This paper proposes a **completely training-free** open-vocabulary camouflaged object segmentation (OVCOS) framework. It utilizes MLLMs to generate fine-grained "object descriptions + background descriptions" to supplement sparse text semantics. A Semantic Probe is then used to decouple object/background features and model category similarity between patches via Spearman rank consistency for precise "object binding." Combined with Entropy-Guided Text Embedding Adjustment (EGTEA) and Adaptive Hybrid Prompt Generation (AHPG) to drive SAM, the method significantly outperforms the previous strongest training-free method, ResCLIP, on OVCamo (average +16.8% across six metrics).

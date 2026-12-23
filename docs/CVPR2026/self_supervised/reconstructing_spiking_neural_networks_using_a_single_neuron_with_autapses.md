@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6faae29b3610cf51
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/reconstructing_spiking_neural_networks_using_a_single_neuron_with_autapses/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/reconstructing_spiking_neural_networks_using_a_single_neuron_with_autapses/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reconstructing Spiking Neural Networks Using a Single Neuron with Autapses
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cai_Reconstructing_Spiking_Neural_Networks_Using_a_Single_Neuron_with_Autapses_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Spiking Neural Networks  
-**Keywords**: Spiking Neural Networks, Autapses, Time-delay feedback, Single-neuron computing, Spatio-temporal multiplexing
+**Keywords**: Spiking Neural Networks, Autapses, Time-delay feedback, Single-neuron computing, Spatio-temporal multiplexing  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/reconstructing_spiking_neural_networks_using_a_single_neuron_with_autapses/](https://en.papernotes.org/CVPR2026/self_supervised/reconstructing_spiking_neural_networks_using_a_single_neuron_with_autapses/)  
 
 ## TL;DR
 Inspired by the autaptic self-feedback of cerebellar Purkinje cells, this paper introduces a set of "Time-Delay Autapses" to LIF neurons (TDA-LIF). By expanding a **single** spiking neuron in the temporal dimension and applying specific pruning/sharing strategies to the autapses, the authors equivalently reconstruct three SNN architectures: Reservoir Computing (RC), Multilayer Perceptron (MLP), and Convolution-like structures. This approach achieves accuracy comparable to standard SNNs of equivalent scale while reducing the number of neurons per layer to 1 and state VRAM from 8 KB to 4 Bytes, increasing single-neuron information density by orders of magnitude at the cost of temporal latency in extreme single-neuron settings.

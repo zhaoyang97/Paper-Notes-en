@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 9148aa73724e5bb4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/interpretability/near_optimal_decision_trees_in_a_split_second/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/interpretability/near_optimal_decision_trees_in_a_split_second/) for clean math rendering, diagrams, and cross-venue search.
+
 # Near-Optimal Decision Trees in a SPLIT Second
 
 **Conference**: ICML2025 Oral  
 **arXiv**: [2502.15988](https://arxiv.org/abs/2502.15988)  
 **Code**: TBD  
 **Area**: Decision Trees / Interpretable Machine Learning  
-**Keywords**: Decision Tree Optimization, Branch-and-bound, Dynamic Programming, Greedy Search, Rashomon Set, Interpretability, Sparsity
+**Keywords**: Decision Tree Optimization, Branch-and-bound, Dynamic Programming, Greedy Search, Rashomon Set, Interpretability, Sparsity  
+**Web**: [https://en.papernotes.org/ICML2025/interpretability/near_optimal_decision_trees_in_a_split_second/](https://en.papernotes.org/ICML2025/interpretability/near_optimal_decision_trees_in_a_split_second/)  
 
 ## TL;DR
 

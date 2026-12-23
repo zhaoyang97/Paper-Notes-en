@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1442323794d51b26
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/in-the-flow_agentic_system_optimization_for_effective_planning_and_tool_use/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/in-the-flow_agentic_system_optimization_for_effective_planning_and_tool_use/) for clean math rendering, diagrams, and cross-venue search.
+
 # In-the-Flow Agentic System Optimization for Effective Planning and Tool Use
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Mf5AleTUVK](https://openreview.net/forum?id=Mf5AleTUVK)  
 **Code**: https://agentflow.stanford.edu (Project page, including Code/Model/Demo)  
 **Area**: Agent  
-**Keywords**: Agentic Systems, Tool Use, Multi-turn Reinforcement Learning, Online Optimization, Credit Assignment
+**Keywords**: Agentic Systems, Tool Use, Multi-turn Reinforcement Learning, Online Optimization, Credit Assignment  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/in-the-flow_agentic_system_optimization_for_effective_planning_and_tool_use/](https://en.papernotes.org/ICLR2026/llm_agent/in-the-flow_agentic_system_optimization_for_effective_planning_and_tool_use/)  
 
 ## TL;DR
 This paper proposes AGENTFLOW—a trainable agentic system where four modules (planner, executor, verifier, and generator) collaborate via a shared memory. Using the accompanying Flow-GRPO algorithm, the planner is optimized online within a "live flow" of multi-turn interactions. A 7B backbone achieves a 4–15 point gain across 10 benchmarks, outperforming GPT-4o (~200B).

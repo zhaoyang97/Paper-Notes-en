@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 62180e0df3fb9113
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/beyond_sequential_tools_a_unified_vlm_agent_system_for_photographic_post-process/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/beyond_sequential_tools_a_unified_vlm_agent_system_for_photographic_post-process/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Sequential Tools: A Unified VLM Agent System for Photographic Post-Processing via Dynamic Multi-Expert Fusion
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 62180e0df3fb9113
 **Code**: None  
 **Area**: Multi-modal VLM / Agent / Image Restoration  
 **Keywords**: VLM Agent, Image Restoration, LoRA Fusion, DPO, Diffusion Models  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/beyond_sequential_tools_a_unified_vlm_agent_system_for_photographic_post-process/](https://en.papernotes.org/CVPR2026/multimodal_vlm/beyond_sequential_tools_a_unified_vlm_agent_system_for_photographic_post-process/)  
 
 ## TL;DR
 A VLM acts as the "brain" to diagnose multiple coupled degradations in an image and assign weights to corresponding expert LoRAs. These LoRAs are fused into a diffusion backbone once, enabling collaborative restoration (e.g., "deraining + dehazing + deblurring") in a **single forward pass**. This avoids the generalization issues of all-in-one models and the error accumulation inherent in sequential tool-calling agentic methods.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3332a89d0e99427d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/uni-hema_unified_model_for_digital_hematopathology/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/uni-hema_unified_model_for_digital_hematopathology/) for clean math rendering, diagrams, and cross-venue search.
+
 # Uni-Hema: Unified Model for Digital Hematopathology
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Rehman_Uni-Hema_Unified_Model_for_Digital_Hematopathology_CVPR_2026_paper.html)  
 **Code**: https://github.com/intelligentMachines-ITU/UniHema  
 **Area**: Medical Imaging  
-**Keywords**: Digital Hematopathology, Unified Multi-task Model, Vision-Language, Single-cell Analysis, Hema-Former
+**Keywords**: Digital Hematopathology, Unified Multi-task Model, Vision-Language, Single-cell Analysis, Hema-Former  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/uni-hema_unified_model_for_digital_hematopathology/](https://en.papernotes.org/CVPR2026/medical_imaging/uni-hema_unified_model_for_digital_hematopathology/)  
 
 ## TL;DR
 Uni-Hema utilizes a unified architecture (comprising a CNN+Transformer visual branch, a T5 text branch, and a multimodal fusion module named Hema-Former) trained in a single pass. It simultaneously performs six categories of tasks in hematopathology—detection, classification, segmentation, morphological prediction, visual question answering (VQA), and masked language modeling (MLM)—across six diseases including leukemia, malaria, anemia, and sickle cell disease. Its performance is comparable to or better than task-specific SOTA models trained on individual datasets.

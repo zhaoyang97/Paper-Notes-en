@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ba4702a335a901da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/3d-latte_latent_space_3d_editing_from_textual_instructions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/3d-latte_latent_space_3d_editing_from_textual_instructions/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3D-LATTE: Latent Space 3D Editing from Textual Instructions
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Parelli_3D-LATTE_Latent_Space_3D_Editing_from_Textual_Instructions_CVPR_2026_paper.html)  
 **Code**: Project Page https://mparelli.github.io/3d-latte (Open-source code not confirmed)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Instruct-based 3D Editing, 3D Diffusion Models, Attention Injection, 3D Gaussian Splatting, Latent Space Editing
+**Keywords**: Instruct-based 3D Editing, 3D Diffusion Models, Attention Injection, 3D Gaussian Splatting, Latent Space Editing  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/3d-latte_latent_space_3d_editing_from_textual_instructions/](https://en.papernotes.org/CVPR2026/3d_generation/3d-latte_latent_space_3d_editing_from_textual_instructions/)  
 
 ## TL;DR
 3D-LATTE directly performs instruction-based 3D editing inside the **latent space of a native 3D diffusion model (DiffSplat)**. By inverting the source object to obtain noise and then denoising with the editing prompt, it **injects the 3D self/cross-attention maps** of the source object to preserve geometry and structure. Combined with geometric regularization, frequency annealing, and iterative refinement, it achieves substantial and precise geometry and appearance edits while maintaining multi-view consistency, outperforming prior SOTA baselines in quantitative benchmarks, GPTEval3D, and user studies.

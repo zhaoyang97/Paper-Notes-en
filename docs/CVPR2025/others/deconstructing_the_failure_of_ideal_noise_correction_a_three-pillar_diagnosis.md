@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2be7b60be3885036
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/others/deconstructing_the_failure_of_ideal_noise_correction_a_three-pillar_diagnosis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/others/deconstructing_the_failure_of_ideal_noise_correction_a_three-pillar_diagnosis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deconstructing the Failure of Ideal Noise Correction: A Three-Pillar Diagnosis
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12997](https://arxiv.org/abs/2603.12997)  
 **Code**: To be confirmed  
 **Area**: Other / Learning with Noisy Labels / Robust Learning  
-**Keywords**: Learning with Noisy Labels, Noise Transition Matrix, Forward Correction, Statistical Consistency, Overfitting, Information Theory
+**Keywords**: Learning with Noisy Labels, Noise Transition Matrix, Forward Correction, Statistical Consistency, Overfitting, Information Theory  
+**Web**: [https://en.papernotes.org/CVPR2025/others/deconstructing_the_failure_of_ideal_noise_correction_a_three-pillar_diagnosis/](https://en.papernotes.org/CVPR2025/others/deconstructing_the_failure_of_ideal_noise_correction_a_three-pillar_diagnosis/)  
 
 ## TL;DR
 

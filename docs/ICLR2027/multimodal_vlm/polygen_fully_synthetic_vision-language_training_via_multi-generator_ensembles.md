@@ -14,13 +14,17 @@ content_hash: 2b39d20fec1d76e3
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/multimodal_vlm/polygen_fully_synthetic_vision-language_training_via_multi-generator_ensembles/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/multimodal_vlm/polygen_fully_synthetic_vision-language_training_via_multi-generator_ensembles/) for clean math rendering, diagrams, and cross-venue search.
+
 # PolyGen: Fully Synthetic Vision-Language Training via Multi-Generator Ensembles
 
 **Conference**: ICLR 2027  
 **arXiv**: [2602.01370](https://arxiv.org/abs/2602.01370)  
 **OpenReview**: [https://openreview.net/forum?id=XmV6XsPvQr](https://openreview.net/forum?id=XmV6XsPvQr)  
 **Area**: Multimodal VLM  
-**Keywords**: Synthetic Data, Vision-Language Models, Multi-Generator Ensemble, Contrastive Learning, Hard Negative Mining
+**Keywords**: Synthetic Data, Vision-Language Models, Multi-Generator Ensemble, Contrastive Learning, Hard Negative Mining  
+**Web**: [https://en.papernotes.org/ICLR2027/multimodal_vlm/polygen_fully_synthetic_vision-language_training_via_multi-generator_ensembles/](https://en.papernotes.org/ICLR2027/multimodal_vlm/polygen_fully_synthetic_vision-language_training_via_multi-generator_ensembles/)  
 
 ## TL;DR
 PolyGen trains vision-language models from scratch on fully synthetic data by combining a heterogeneous four-generator diffusion ensemble ("Diversity Experts" + "Recognizability Experts") with programmatic hard negatives and a linear curriculum scheduler, achieving a +19.0% aggregate multi-task gain ($\Delta_{MTL}$) over the single-source SynthCLIP baseline under an identical 500k image budget and up to +9.1% ($\Delta_{MTL}^{HN}$) on compositional benchmarks.

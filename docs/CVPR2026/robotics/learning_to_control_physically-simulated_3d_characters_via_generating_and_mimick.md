@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 68892a82f2591f73
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/learning_to_control_physically-simulated_3d_characters_via_generating_and_mimick/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/learning_to_control_physically-simulated_3d_characters_via_generating_and_mimick/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Control Physically-simulated 3D Characters via Generating and Mimicking 2D Motions
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Learning_to_Control_Physically-simulated_3D_Characters_via_Generating_and_Mimicking_CVPR_2026_paper.html)  
 **Code**: https://jiannli.github.io/mimic2dm/ (Project Page)  
 **Area**: Robotics / Physically-simulated Character Control  
-**Keywords**: Physically-simulated character control, Reinforcement Learning, 2D motion mimicking, View-invariant policy, Hierarchical control
+**Keywords**: Physically-simulated character control, Reinforcement Learning, 2D motion mimicking, View-invariant policy, Hierarchical control  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/learning_to_control_physically-simulated_3d_characters_via_generating_and_mimick/](https://en.papernotes.org/CVPR2026/robotics/learning_to_control_physically-simulated_3d_characters_via_generating_and_mimick/)  
 
 ## TL;DR
 Mimic2DM reformulates "learning physically controllable characters from video" as a pure 2D reprojection tracking problem. Using only 2D keypoints extracted from in-the-wild videos and leveraging physical simulation as a prior to filter infeasible poses, it trains a view-invariant tracking policy. This policy is extended to 3D tracking via multi-view feature aggregation in a zero-shot manner and integrated with an autoregressive 2D motion generator to form a hierarchical controller. It synthesizes physically plausible motions like dancing, soccer dribbling, and quadruped locomotion without ever touching explicit 3D motion data.

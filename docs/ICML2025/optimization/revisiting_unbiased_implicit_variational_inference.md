@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a34680ea0badb7f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/revisiting_unbiased_implicit_variational_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/revisiting_unbiased_implicit_variational_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting Unbiased Implicit Variational Inference
 
 **Conference**: ICML2025  
 **arXiv**: [2506.03839](https://arxiv.org/abs/2506.03839)  
 **Code**: To be confirmed  
 **Area**: Variational Inference / Optimization  
-**Keywords**: Semi-Implicit Variational Inference, Importance Sampling, Conditional Normalizing Flow, Path Gradient Estimator, Score Gradient
+**Keywords**: Semi-Implicit Variational Inference, Importance Sampling, Conditional Normalizing Flow, Path Gradient Estimator, Score Gradient  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/revisiting_unbiased_implicit_variational_inference/](https://en.papernotes.org/ICML2025/optimization/revisiting_unbiased_implicit_variational_inference/)  
 
 ## TL;DR
 

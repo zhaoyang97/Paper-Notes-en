@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: f7ea2ba4a323eda3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/expvid_a_benchmark_for_experiment_video_understanding_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/expvid_a_benchmark_for_experiment_video_understanding_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # ExpVid: A Benchmark for Experiment Video Understanding & Reasoning
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: f7ea2ba4a323eda3
 **Code**: [https://github.com/OpenGVLab/ExpVid](https://github.com/OpenGVLab/ExpVid)  
 **Area**: Multimodal Video Understanding / Scientific Experiment Benchmark  
 **Keywords**: MLLM, Experiment Video, Scientific Reasoning, wet-lab, Fine-grained Perception, Procedure Understanding  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/expvid_a_benchmark_for_experiment_video_understanding_reasoning/](https://en.papernotes.org/ICLR2026/vlm_reasoning/expvid_a_benchmark_for_experiment_video_understanding_reasoning/)  
 
 ## TL;DR
 ExpVid is the first benchmark to systematically evaluate the capability of Multimodal Large Language Models (MLLMs) in understanding **real-world wet-lab experiment videos**. Using a three-level task hierarchy of "Fine-grained Perception $\rightarrow$ Procedure Understanding $\rightarrow$ Scientific Reasoning," it reveals that current models excel at coarse-grained recognition but suffer significant performance drops in detail identification, state tracking, and "inferring scientific conclusions from operations."

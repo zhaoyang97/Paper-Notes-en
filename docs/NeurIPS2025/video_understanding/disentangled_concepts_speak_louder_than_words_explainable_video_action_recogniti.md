@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8814cc340953c993
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_understanding/disentangled_concepts_speak_louder_than_words_explainable_video_action_recogniti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_understanding/disentangled_concepts_speak_louder_than_words_explainable_video_action_recogniti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Disentangled Concepts Speak Louder Than Words: Explainable Video Action Recognition
 
 **Conference**: NeurIPS 2025 (Spotlight)  
 **arXiv**: [2511.03725](https://arxiv.org/abs/2511.03725)  
 **Code**: [Available](https://jong980812.github.io/DANCE/)  
 **Area**: Video Understanding / Explainable AI  
-**Keywords**: Explainable video action recognition, concept bottleneck model, motion disentanglement, pose sequences, concept discovery
+**Keywords**: Explainable video action recognition, concept bottleneck model, motion disentanglement, pose sequences, concept discovery  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_understanding/disentangled_concepts_speak_louder_than_words_explainable_video_action_recogniti/](https://en.papernotes.org/NeurIPS2025/video_understanding/disentangled_concepts_speak_louder_than_words_explainable_video_action_recogniti/)  
 
 ## TL;DR
 

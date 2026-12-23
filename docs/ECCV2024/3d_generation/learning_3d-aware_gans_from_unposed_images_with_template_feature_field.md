@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4317246a372f4ba3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_generation/learning_3d-aware_gans_from_unposed_images_with_template_feature_field/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_generation/learning_3d-aware_gans_from_unposed_images_with_template_feature_field/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning 3D-Aware GANs from Unposed Images with Template Feature Field
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.05705](https://arxiv.org/abs/2404.05705)  
 **Code**: [Yes](https://XDimlab.github.io/TeFF)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D-aware GAN, unposed images, template feature field, pose estimation, NeRF
+**Keywords**: 3D-aware GAN, unposed images, template feature field, pose estimation, NeRF  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_generation/learning_3d-aware_gans_from_unposed_images_with_template_feature_field/](https://en.papernotes.org/ECCV2024/3d_generation/learning_3d-aware_gans_from_unposed_images_with_template_feature_field/)  
 
 ## TL;DR
 

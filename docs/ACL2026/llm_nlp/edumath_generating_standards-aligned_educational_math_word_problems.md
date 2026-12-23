@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 87dc6ebc4ff5073b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/edumath_generating_standards-aligned_educational_math_word_problems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/edumath_generating_standards-aligned_educational_math_word_problems/) for clean math rendering, diagrams, and cross-venue search.
+
 # EDUMATH: Generating Standards-aligned Educational Math Word Problems
 
 **Conference**: ACL 2026  
 **arXiv**: [2510.06965](https://arxiv.org/abs/2510.06965)  
 **Code**: https://github.com/bryanchrist/EDUMATH  
 **Area**: LLM (Other)  
-**Keywords**: Math Word Problem Generation, Standards Alignment, Teacher Annotation, KTO, ModernBERT Filtering
+**Keywords**: Math Word Problem Generation, Standards Alignment, Teacher Annotation, KTO, ModernBERT Filtering  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/edumath_generating_standards-aligned_educational_math_word_problems/](https://en.papernotes.org/ACL2026/llm_nlp/edumath_generating_standards-aligned_educational_math_word_problems/)  
 
 ## TL;DR
 The authors systematize the task of "generating math word problems (MWP) aligned with K-12 math curriculum standards," collecting 11,000+ STEM MWP training data points annotated by real US teachers. Through an SFT + KTO + ModernBERT filtering pipeline, they trained two open-source SOTA generators, EDUMATH-12B/30B. They conducted the first RCT on actual 3rd-5th grade students, finding that while student accuracy was comparable between LLM-generated and human-written problems, students showed an **almost unanimous preference for customized LLM problems**.

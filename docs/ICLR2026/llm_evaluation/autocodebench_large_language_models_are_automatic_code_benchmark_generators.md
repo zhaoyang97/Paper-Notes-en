@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0607c5906a330032
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/autocodebench_large_language_models_are_automatic_code_benchmark_generators/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/autocodebench_large_language_models_are_automatic_code_benchmark_generators/) for clean math rendering, diagrams, and cross-venue search.
+
 # AutoCodeBench: Large Language Models are Automatic Code Benchmark Generators
 
 **Conference**: ICLR2026  
@@ -23,6 +26,7 @@ content_hash: 0607c5906a330032
 **Code**: Project page to be released  
 **Area**: LLM Evaluation / Code Generation Benchmark / Multilingual Code Evaluation  
 **Keywords**: Automatic Benchmark Generation, Code Generation Evaluation, Multilingual Code, LLM-Sandbox Interaction, AutoCodeBench  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/autocodebench_large_language_models_are_automatic_code_benchmark_generators/](https://en.papernotes.org/ICLR2026/llm_evaluation/autocodebench_large_language_models_are_automatic_code_benchmark_generators/)  
 
 ## TL;DR
 AutoCodeBench utilizes AutoCodeGen to automatically synthesize high-difficulty, multilingual, and execution-validated code generation problems. It chains LLM-generated test inputs, sandbox execution for test outputs, reverse prompt generation, and multi-stage filtering into a single pipeline. This process constructed a benchmark of 3,920 problems across 20 programming languages. Experiments show that even the strongest current models achieve an average Pass@1 of no more than 55.4%.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: c7da4698fe62cf0d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/code_intelligence/program_synthesis_via_test-time_transduction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/code_intelligence/program_synthesis_via_test-time_transduction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Program Synthesis via Test-Time Transduction
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.17393](https://arxiv.org/abs/2509.17393)  
 **Code**: [GitHub](https://github.com/klee972/SYNTRA)  
 **Area**: Program Synthesis / LLM Reasoning
-**Keywords**: program synthesis, transductive inference, active learning, hypothesis elimination, LLM, edge cases
+**Keywords**: program synthesis, transductive inference, active learning, hypothesis elimination, LLM, edge cases  
+**Web**: [https://en.papernotes.org/NeurIPS2025/code_intelligence/program_synthesis_via_test-time_transduction/](https://en.papernotes.org/NeurIPS2025/code_intelligence/program_synthesis_via_test-time_transduction/)  
 
 ## TL;DR
 This paper proposes SYNTRA, a framework that reframes program synthesis as transductive learning — at test time, it leverages visible test inputs and LLM judgment to iteratively eliminate inconsistent candidate program hypotheses. A greedy maximin algorithm minimizes the number of LLM queries, achieving accuracy improvements of up to 196% across 4 benchmarks.

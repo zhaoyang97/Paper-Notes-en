@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 96f8cb9ee0b9df80
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/learning_theory/transfer_learning_for_benign_overfitting_in_high-dimensional_linear_regression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/learning_theory/transfer_learning_for_benign_overfitting_in_high-dimensional_linear_regression/) for clean math rendering, diagrams, and cross-venue search.
+
 # Transfer Learning for Benign Overfitting in High-Dimensional Linear Regression
 
 **Conference**: NeurIPS 2025 Spotlight  
@@ -22,7 +25,8 @@ content_hash: 96f8cb9ee0b9df80
 **Authors**: Yeichan Kim (Yonsei University), Ilmun Kim (KAIST), Seyoung Park (Yonsei University)
 **Code**: Not released  
 **Area**: Others
-**Keywords**: transfer learning, benign overfitting, high-dimensional linear regression, minimum-norm interpolation, covariate shift, model shift
+**Keywords**: transfer learning, benign overfitting, high-dimensional linear regression, minimum-norm interpolation, covariate shift, model shift  
+**Web**: [https://en.papernotes.org/NeurIPS2025/learning_theory/transfer_learning_for_benign_overfitting_in_high-dimensional_linear_regression/](https://en.papernotes.org/NeurIPS2025/learning_theory/transfer_learning_for_benign_overfitting_in_high-dimensional_linear_regression/)  
 
 ## TL;DR
 

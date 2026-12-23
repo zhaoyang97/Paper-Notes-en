@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8f01c85e10bfd51e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/segmentation/empowering_dino_representations_for_underwater_instance_segmentation_via_aligner/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/segmentation/empowering_dino_representations_for_underwater_instance_segmentation_via_aligner/) for clean math rendering, diagrams, and cross-venue search.
+
 # Empowering DINO Representations for Underwater Instance Segmentation via Aligner and Prompter
 
 **Conference**: AAAI2026
 **arXiv**: [2511.08334](https://arxiv.org/abs/2511.08334)  
 **Code**: [ettof/Diveseg](https://github.com/ettof/Diveseg)  
 **Area**: Image Segmentation
-**Keywords**: underwater instance segmentation, DINOv2, domain adaptation, Fourier style transfer, foundation model fine-tuning
+**Keywords**: underwater instance segmentation, DINOv2, domain adaptation, Fourier style transfer, foundation model fine-tuning  
+**Web**: [https://en.papernotes.org/AAAI2026/segmentation/empowering_dino_representations_for_underwater_instance_segmentation_via_aligner/](https://en.papernotes.org/AAAI2026/segmentation/empowering_dino_representations_for_underwater_instance_segmentation_via_aligner/)  
 
 ## TL;DR
 

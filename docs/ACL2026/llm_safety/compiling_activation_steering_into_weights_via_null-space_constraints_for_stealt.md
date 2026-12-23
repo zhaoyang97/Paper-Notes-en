@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 2f003adba177b052
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/compiling_activation_steering_into_weights_via_null-space_constraints_for_stealt/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/compiling_activation_steering_into_weights_via_null-space_constraints_for_stealt/) for clean math rendering, diagrams, and cross-venue search.
+
 # Compiling Activation Steering into Weights via Null-Space Constraints for Stealthy Backdoors
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.12359](https://arxiv.org/abs/2604.12359)  
 **Code**: None  
 **Area**: AI Safety / Backdoor Attacks  
-**Keywords**: Backdoor attacks, activation steering, weight editing, null-space constraints, LLM safety
+**Keywords**: Backdoor attacks, activation steering, weight editing, null-space constraints, LLM safety  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/compiling_activation_steering_into_weights_via_null-space_constraints_for_stealt/](https://en.papernotes.org/ACL2026/llm_safety/compiling_activation_steering_into_weights_via_null-space_constraints_for_stealt/)  
 
 ## TL;DR
 

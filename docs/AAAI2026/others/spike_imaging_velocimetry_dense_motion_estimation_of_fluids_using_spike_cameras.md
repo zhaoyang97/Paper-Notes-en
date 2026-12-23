@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 47cbe8d0c02ad5dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/spike_imaging_velocimetry_dense_motion_estimation_of_fluids_using_spike_cameras/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/spike_imaging_velocimetry_dense_motion_estimation_of_fluids_using_spike_cameras/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spike Imaging Velocimetry: Dense Motion Estimation of Fluids Using Spike Cameras
 
 **Conference**: AAAI 2026
 **arXiv**: [2504.18864](https://arxiv.org/abs/2504.18864)  
 **Code**: N/A  
 **Area**: Computer Vision / Fluid Mechanics
-**Keywords**: Particle Image Velocimetry, Spike Camera, Fluid Motion Estimation, Graph Neural Network, Multi-Scale Optimization
+**Keywords**: Particle Image Velocimetry, Spike Camera, Fluid Motion Estimation, Graph Neural Network, Multi-Scale Optimization  
+**Web**: [https://en.papernotes.org/AAAI2026/others/spike_imaging_velocimetry_dense_motion_estimation_of_fluids_using_spike_cameras/](https://en.papernotes.org/AAAI2026/others/spike_imaging_velocimetry_dense_motion_estimation_of_fluids_using_spike_cameras/)  
 
 ## TL;DR
 

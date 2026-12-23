@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 28beb4f696dab1d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/human_understanding/kungfubot_physics-based_humanoid_whole-body_control_for_learning_highly-dynamic_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/human_understanding/kungfubot_physics-based_humanoid_whole-body_control_for_learning_highly-dynamic_/) for clean math rendering, diagrams, and cross-venue search.
+
 # KungfuBot: Physics-Based Humanoid Whole-Body Control for Learning Highly-Dynamic Skills
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.12851](https://arxiv.org/abs/2506.12851)  
 **Code**: [Project Page](https://kungfu-bot.github.io)  
 **Area**: Video Understanding
-**Keywords**: humanoid control, motion imitation, reinforcement-learning, adaptive tracking, sim-to-real
+**Keywords**: humanoid control, motion imitation, reinforcement-learning, adaptive tracking, sim-to-real  
+**Web**: [https://en.papernotes.org/NeurIPS2025/human_understanding/kungfubot_physics-based_humanoid_whole-body_control_for_learning_highly-dynamic_/](https://en.papernotes.org/NeurIPS2025/human_understanding/kungfubot_physics-based_humanoid_whole-body_control_for_learning_highly-dynamic_/)  
 
 ## TL;DR
 

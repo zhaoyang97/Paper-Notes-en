@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 035061313f9bc133
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/regulating_internal_alignment_flows_for_robust_learning_under_spurious_correlati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/regulating_internal_alignment_flows_for_robust_learning_under_spurious_correlati/) for clean math rendering, diagrams, and cross-venue search.
+
 # Regulating Internal Alignment Flows for Robust Learning Under Spurious Correlations
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=L2L1hi0FGj](https://openreview.net/forum?id=L2L1hi0FGj)  
 **Code**: To be confirmed  
 **Area**: Robust Learning / Debiasing / Fairness  
-**Keywords**: Spurious correlation, Worst-group accuracy, Neuron attribution, Label-free, Plug-and-play regularization
+**Keywords**: Spurious correlation, Worst-group accuracy, Neuron attribution, Label-free, Plug-and-play regularization  
+**Web**: [https://en.papernotes.org/ICLR2026/others/regulating_internal_alignment_flows_for_robust_learning_under_spurious_correlati/](https://en.papernotes.org/ICLR2026/others/regulating_internal_alignment_flows_for_robust_learning_under_spurious_correlati/)  
 
 ## TL;DR
 This paper proposes Alignment-Gated Suppression (AGS): it computes a "class-conditional, confidence-weighted" alignment energy for each neuron during training. By applying multiplicative decay to connections at the quantile tail—those contributing most strongly to the ground-truth class (likely shortcuts)—it simultaneously improves average and worst-group accuracy **without group labels and with < 5% additional overhead**.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0ef4e302149efb5b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/invisible_triggers_visible_threats_road-style_adversarial_creation_attack_for_vi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/invisible_triggers_visible_threats_road-style_adversarial_creation_attack_for_vi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Invisible Triggers, Visible Threats! Road-Style Adversarial Creation Attack for Visual 3D Detection in Autonomous Driving
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.08015](https://arxiv.org/abs/2511.08015)  
 **Code**: [https://github.com/WangJian981002/AdvRoad](https://github.com/WangJian981002/AdvRoad)  
 **Area**: Autonomous Driving Security / Adversarial Attacks
-**Keywords**: adversarial attack, 3D object detection, false positive attack, naturalistic adversarial examples, autonomous driving security
+**Keywords**: adversarial attack, 3D object detection, false positive attack, naturalistic adversarial examples, autonomous driving security  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/invisible_triggers_visible_threats_road-style_adversarial_creation_attack_for_vi/](https://en.papernotes.org/AAAI2026/llm_safety/invisible_triggers_visible_threats_road-style_adversarial_creation_attack_for_vi/)  
 
 ## TL;DR
 

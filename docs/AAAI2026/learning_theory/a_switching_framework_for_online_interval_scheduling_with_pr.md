@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 260fd98eeeea7444
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/learning_theory/a_switching_framework_for_online_interval_scheduling_with_pr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/learning_theory/a_switching_framework_for_online_interval_scheduling_with_pr/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Switching Framework for Online Interval Scheduling with Predictions
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.16194](https://arxiv.org/abs/2511.16194)  
 **Code**: None  
 **Area**: Online Algorithms / Learning-Augmented Algorithms / Scheduling Optimization
-**Keywords**: Online interval scheduling, learning-augmented algorithms, competitive ratio, consistency–robustness tradeoff, randomized algorithms
+**Keywords**: Online interval scheduling, learning-augmented algorithms, competitive ratio, consistency–robustness tradeoff, randomized algorithms  
+**Web**: [https://en.papernotes.org/AAAI2026/learning_theory/a_switching_framework_for_online_interval_scheduling_with_pr/](https://en.papernotes.org/AAAI2026/learning_theory/a_switching_framework_for_online_interval_scheduling_with_pr/)  
 
 ## TL;DR
 For the irrevocable online interval scheduling problem, this paper proposes the SemiTrust-and-Switch framework and the SmoothMerge randomized algorithm. By switching between or blending a prediction-trusting strategy and a classical greedy algorithm, the approach achieves near-optimal performance when predictions are accurate (consistency) and degrades gracefully when predictions are erroneous (robustness and smoothness). Tightness of the framework on specific instances is also established.

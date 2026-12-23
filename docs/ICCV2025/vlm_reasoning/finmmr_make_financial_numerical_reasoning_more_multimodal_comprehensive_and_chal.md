@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b4e6684d46f229fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/vlm_reasoning/finmmr_make_financial_numerical_reasoning_more_multimodal_comprehensive_and_chal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/vlm_reasoning/finmmr_make_financial_numerical_reasoning_more_multimodal_comprehensive_and_chal/) for clean math rendering, diagrams, and cross-venue search.
+
 # FinMMR: Make Financial Numerical Reasoning More Multimodal, Comprehensive, and Challenging
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.04625](https://arxiv.org/abs/2508.04625)  
 **Code**: None (online evaluation platform provided)  
 **Area**: Multimodal Vision-Language Models
-**Keywords**: financial numerical reasoning, multimodal benchmark, LLM evaluation, chain-of-thought reasoning, knowledge augmentation
+**Keywords**: financial numerical reasoning, multimodal benchmark, LLM evaluation, chain-of-thought reasoning, knowledge augmentation  
+**Web**: [https://en.papernotes.org/ICCV2025/vlm_reasoning/finmmr_make_financial_numerical_reasoning_more_multimodal_comprehensive_and_chal/](https://en.papernotes.org/ICCV2025/vlm_reasoning/finmmr_make_financial_numerical_reasoning_more_multimodal_comprehensive_and_chal/)  
 
 ## TL;DR
 

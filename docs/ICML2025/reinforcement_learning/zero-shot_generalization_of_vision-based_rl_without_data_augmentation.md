@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 08a3efc9860282cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/zero-shot_generalization_of_vision-based_rl_without_data_augmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/zero-shot_generalization_of_vision-based_rl_without_data_augmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Zero-Shot Generalization of Vision-Based RL Without Data Augmentation
 
 **Conference**: ICML2025  
 **arXiv**: [2410.07441](https://arxiv.org/abs/2410.07441)  
 **Code**: To be confirmed  
 **Area**: Reinforcement Learning  
-**Keywords**: Disentangled Representation Learning, Associative Memory, Hopfield Networks, Zero-Shot Generalization, Visual Reinforcement Learning, Data Augmentation
+**Keywords**: Disentangled Representation Learning, Associative Memory, Hopfield Networks, Zero-Shot Generalization, Visual Reinforcement Learning, Data Augmentation  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/zero-shot_generalization_of_vision-based_rl_without_data_augmentation/](https://en.papernotes.org/ICML2025/reinforcement_learning/zero-shot_generalization_of_vision-based_rl_without_data_augmentation/)  
 
 ## TL;DR
 

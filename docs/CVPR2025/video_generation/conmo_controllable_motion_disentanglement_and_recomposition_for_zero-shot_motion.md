@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0a63294c534fcd40
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/conmo_controllable_motion_disentanglement_and_recomposition_for_zero-shot_motion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/conmo_controllable_motion_disentanglement_and_recomposition_for_zero-shot_motion/) for clean math rendering, diagrams, and cross-venue search.
+
 # ConMo: Controllable Motion Disentanglement and Recomposition for Zero-Shot Motion Transfer
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.02451](https://arxiv.org/abs/2504.02451)  
 **Code**: [GitHub](https://github.com/Andyplus1/ConMo)  
 **Area**: Video Generation  
-**Keywords**: Motion Transfer, Video Diffusion Models, Motion Disentanglement, Zero-Shot Generation, Multi-Subject Motion
+**Keywords**: Motion Transfer, Video Diffusion Models, Motion Disentanglement, Zero-Shot Generation, Multi-Subject Motion  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/conmo_controllable_motion_disentanglement_and_recomposition_for_zero-shot_motion/](https://en.papernotes.org/CVPR2025/video_generation/conmo_controllable_motion_disentanglement_and_recomposition_for_zero-shot_motion/)  
 
 ## TL;DR
 ConMo proposes a zero-shot motion transfer framework. By disentangling the composite motion in a reference video into independent subject motions and background (camera) motion, and then controllably recomposing these motions during target video generation, it enables various applications such as multi-subject motion transfer, semantic/shape transformation, subject removal, and camera motion simulation. It significantly outperforms existing methods in motion fidelity and text alignment.

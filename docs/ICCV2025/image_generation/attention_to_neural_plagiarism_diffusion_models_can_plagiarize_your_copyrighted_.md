@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a9300a0f83830226
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/attention_to_neural_plagiarism_diffusion_models_can_plagiarize_your_copyrighted_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/attention_to_neural_plagiarism_diffusion_models_can_plagiarize_your_copyrighted_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Attention to Neural Plagiarism: Diffusion Models Can Plagiarize Your Copyrighted Images!
 
 **Conference**: ICCV 2025  
 **arXiv**: [2603.00150](https://arxiv.org/abs/2603.00150)  
 **Code**: [https://github.com/zzzucf/Neural-Plagiarism](https://github.com/zzzucf/Neural-Plagiarism)  
 **Area**: Image Generation  
-**Keywords**: Neural Plagiarism, Diffusion Models, Copyright Protection, Watermark Removal, Attention Perturbation
+**Keywords**: Neural Plagiarism, Diffusion Models, Copyright Protection, Watermark Removal, Attention Perturbation  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/attention_to_neural_plagiarism_diffusion_models_can_plagiarize_your_copyrighted_/](https://en.papernotes.org/ICCV2025/image_generation/attention_to_neural_plagiarism_diffusion_models_can_plagiarize_your_copyrighted_/)  
 
 ## TL;DR
 This paper exposes the threat of "neural plagiarism"—diffusion models can readily replicate copyright-protected images (including watermarked ones). It proposes a universal attack framework based on "anchors and shims," searching for perturbations in the cross-attention mechanism to achieve coarse-to-fine semantic modification, bypassing copyright protections ranging from visible trademarks to invisible watermarks.

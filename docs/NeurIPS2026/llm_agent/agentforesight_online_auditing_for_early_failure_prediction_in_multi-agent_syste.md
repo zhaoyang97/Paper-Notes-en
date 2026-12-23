@@ -13,13 +13,17 @@ date: 2026-11-30
 content_hash: 58e37d89f21422ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/agentforesight_online_auditing_for_early_failure_prediction_in_multi-agent_syste/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/agentforesight_online_auditing_for_early_failure_prediction_in_multi-agent_syste/) for clean math rendering, diagrams, and cross-venue search.
+
 # AgentForesight: Online Auditing for Early Failure Prediction in Multi-Agent Systems
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.08715](https://arxiv.org/abs/2605.08715)  
 **Project**: [https://zbox1005.github.io/agent-foresight/](https://zbox1005.github.io/agent-foresight/)  
 **Area**: LLM Agent  
-**Keywords**: Multi-Agent Systems, Online Auditing, Early Failure Prediction, Reinforcement Learning, Failure Attribution
+**Keywords**: Multi-Agent Systems, Online Auditing, Early Failure Prediction, Reinforcement Learning, Failure Attribution  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/agentforesight_online_auditing_for_early_failure_prediction_in_multi-agent_syste/](https://en.papernotes.org/NeurIPS2026/llm_agent/agentforesight_online_auditing_for_early_failure_prediction_in_multi-agent_syste/)  
 
 ## TL;DR
 AgentForesight reframes multi-agent failure analysis into an online auditing paradigm, curating the AFTraj-22K corpus and employing a coarse-to-fine reinforcement learning recipe to train a 7B auditor that detects decisive errors on unfolding prefixes, outperforming leading proprietary models like GPT-4.1.

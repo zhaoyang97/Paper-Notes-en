@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3e42ace39311574e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_understanding/click-gaussian_interactive_segmentation_to_any_3d_gaussians/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_understanding/click-gaussian_interactive_segmentation_to_any_3d_gaussians/) for clean math rendering, diagrams, and cross-venue search.
+
 # Click-Gaussian: Interactive Segmentation to Any 3D Gaussians
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.11793](https://arxiv.org/abs/2407.11793)  
 **Code**: [https://seokhunchoi.github.io/Click-Gaussian](https://seokhunchoi.github.io/Click-Gaussian) (Project Page)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Gaussian Splatting, Interactive Segmentation, Feature Fields, Contrastive Learning, View Consistency
+**Keywords**: 3D Gaussian Splatting, Interactive Segmentation, Feature Fields, Contrastive Learning, View Consistency  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_understanding/click-gaussian_interactive_segmentation_to_any_3d_gaussians/](https://en.papernotes.org/ECCV2024/3d_understanding/click-gaussian_interactive_segmentation_to_any_3d_gaussians/)  
 
 ## TL;DR
 

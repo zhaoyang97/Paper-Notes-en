@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9eef68d8905cbf19
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/unlocking_positive_transfer_in_incrementally_learning_surgical_instruments_a_sel/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/unlocking_positive_transfer_in_incrementally_learning_surgical_instruments_a_sel/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unlocking Positive Transfer in Incrementally Learning Surgical Instruments: A Self-reflection Hierarchical Prompt Framework
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.02877](https://arxiv.org/abs/2604.02877)  
 **Code**: No public code available  
 **Area**: Medical Imaging / Surgical Video Analysis  
-**Keywords**: Class-incremental Segmentation, Surgical Instruments, Hierarchical Prompts, Positive Transfer, Backward Transfer
+**Keywords**: Class-incremental Segmentation, Surgical Instruments, Hierarchical Prompts, Positive Transfer, Backward Transfer  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/unlocking_positive_transfer_in_incrementally_learning_surgical_instruments_a_sel/](https://en.papernotes.org/CVPR2026/medical_imaging/unlocking_positive_transfer_in_incrementally_learning_surgical_instruments_a_sel/)  
 
 ## TL;DR
 

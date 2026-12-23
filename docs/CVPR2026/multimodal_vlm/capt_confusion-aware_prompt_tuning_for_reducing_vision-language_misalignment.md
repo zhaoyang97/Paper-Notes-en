@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: b45723cc14831ff6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/capt_confusion-aware_prompt_tuning_for_reducing_vision-language_misalignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/capt_confusion-aware_prompt_tuning_for_reducing_vision-language_misalignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # CAPT: Confusion-Aware Prompt Tuning for Reducing Vision-Language Misalignment
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.02557](https://arxiv.org/abs/2603.02557)  
 **Code**: [github.com/greatest-gourmet/CAPT](https://github.com/greatest-gourmet/CAPT)  
 **Area**: Multimodal VLM  
-**Keywords**: prompt tuning, vision-language alignment, confusion-aware, CLIP, few-shot, fine-grained classification
+**Keywords**: prompt tuning, vision-language alignment, confusion-aware, CLIP, few-shot, fine-grained classification  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/capt_confusion-aware_prompt_tuning_for_reducing_vision-language_misalignment/](https://en.papernotes.org/CVPR2026/multimodal_vlm/capt_confusion-aware_prompt_tuning_for_reducing_vision-language_misalignment/)  
 
 ## TL;DR
 The CAPT (Confusion-Aware Prompt Tuning) framework is proposed to explicitly model systematic misalignment patterns in VLMs through a Semantic Confusion Miner (SEM) and a Sample Confusion Miner (SAM). By integrating different levels of confusion information via Multi-Granularity Difference Experts (MGDE), it achieves a state-of-the-art HM of 83.90% across 11 benchmarks.

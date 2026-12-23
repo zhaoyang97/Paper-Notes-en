@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e6a08d85aeb1ef7f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/dpflow_adaptive_optical_flow_estimation_with_a_dual-pyramid_framework/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/dpflow_adaptive_optical_flow_estimation_with_a_dual-pyramid_framework/) for clean math rendering, diagrams, and cross-venue search.
+
 # DPFlow: Adaptive Optical Flow Estimation with a Dual-Pyramid Framework
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.14880](https://arxiv.org/abs/2503.14880)  
 **Code**: [https://github.com/hmorimitsu/ptlflow/tree/main/ptlflow/models/dpflow](https://github.com/hmorimitsu/ptlflow/tree/main/ptlflow/models/dpflow)  
 **Area**: Video Understanding  
-**Keywords**: Optical Flow Estimation, High-Resolution Generalization, Dual-Pyramid Encoder, Recurrent Network, Cross-Gated Unit
+**Keywords**: Optical Flow Estimation, High-Resolution Generalization, Dual-Pyramid Encoder, Recurrent Network, Cross-Gated Unit  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/dpflow_adaptive_optical_flow_estimation_with_a_dual-pyramid_framework/](https://en.papernotes.org/CVPR2025/video_understanding/dpflow_adaptive_optical_flow_estimation_with_a_dual-pyramid_framework/)  
 
 ## TL;DR
 

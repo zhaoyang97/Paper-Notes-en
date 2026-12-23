@@ -16,13 +16,17 @@ tags:
 - Data Reconstruction
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_safety/a_unified_framework_for_adversary-aware_differential_privacy_bounds/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_safety/a_unified_framework_for_adversary-aware_differential_privacy_bounds/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Unified Framework for Adversary-Aware Differential Privacy Bounds
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2507.08158](https://arxiv.org/abs/2507.08158)  
 **Paper**: [arXiv PDF](https://arxiv.org/pdf/2507.08158)  
 **Area**: Safety  
-**Keywords**: Differential Privacy, Privacy Upper Bounds, Adversary-Aware, Membership Inference, Data Reconstruction
+**Keywords**: Differential Privacy, Privacy Upper Bounds, Adversary-Aware, Membership Inference, Data Reconstruction  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_safety/a_unified_framework_for_adversary-aware_differential_privacy_bounds/](https://en.papernotes.org/NeurIPS2026/llm_safety/a_unified_framework_for_adversary-aware_differential_privacy_bounds/)  
 
 ## TL;DR
 This paper introduces the first unified theoretical framework for adversary-aware differential privacy bounds that seamlessly handles multiple targets, non-uniform prior distributions, and approximate reconstruction metrics using only DP parameters and the attacker's baseline prior success rate.

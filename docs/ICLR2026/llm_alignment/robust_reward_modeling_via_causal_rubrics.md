@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ed8a6afb510c2f8c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/robust_reward_modeling_via_causal_rubrics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/robust_reward_modeling_via_causal_rubrics/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust Reward Modeling via Causal Rubrics
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=oP99JQiDYp](https://openreview.net/forum?id=oP99JQiDYp)  
 **Code**: None  
 **Area**: Alignment RLHF / Reward Modeling / Causal Inference  
-**Keywords**: Reward Model, Reward Hacking, Causal Attributes, Counterfactual Augmentation, RLHF
+**Keywords**: Reward Model, Reward Hacking, Causal Attributes, Counterfactual Augmentation, RLHF  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/robust_reward_modeling_via_causal_rubrics/](https://en.papernotes.org/ICLR2026/llm_alignment/robust_reward_modeling_via_causal_rubrics/)  
 
 ## TL;DR
 Addressing the issue where reward models (RM) exploit spurious features like length and format, CROME utilizes an Oracle LLM to list "causal rubrics" that determine true quality for each prompt. It then synthesizes two types of counterfactual data: "causal augmentation" (upgrading/degrading along a single causal attribute) and "neutral augmentation" (pairing answers with irrelevant questions). Combined with a composite loss, this makes the RM sensitive to causal attributes and invariant to unknown spurious ones, achieving an average improvement of 5.3% on RewardBench (+12.4% in Safety, +7.1% in Reasoning).

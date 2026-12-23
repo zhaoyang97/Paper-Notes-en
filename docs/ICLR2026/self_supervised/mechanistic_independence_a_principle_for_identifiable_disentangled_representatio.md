@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b700b815c01eaf74
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/mechanistic_independence_a_principle_for_identifiable_disentangled_representatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/mechanistic_independence_a_principle_for_identifiable_disentangled_representatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mechanistic Independence: A Principle for Identifiable Disentangled Representations
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: b700b815c01eaf74
 **Code**: To be confirmed  
 **Area**: Representation Learning / Disentangled Representations / Identifiability Theory  
 **Keywords**: Disentangled representations, identifiability, mechanistic independence, nonlinear ICA, subspace identifiability  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/mechanistic_independence_a_principle_for_identifiable_disentangled_representatio/](https://en.papernotes.org/ICLR2026/self_supervised/mechanistic_independence_a_principle_for_identifiable_disentangled_representatio/)  
 
 ## TL;DR
 This paper proposes "mechanistic independence" as a unifying principle for the identifiability of disentangled representations. It defines factors by how they **act on observations** through a generator (rather than how they are distributed), providing a family of subspace identifiability theorems that are invariant to latent density re-weighting and hold even under nonlinear, non-invertible mixing.

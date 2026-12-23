@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9126eeaaa7bb830c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/table_question_answering_in_the_era_of_large_language_models_a_comprehensive_sur/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/table_question_answering_in_the_era_of_large_language_models_a_comprehensive_sur/) for clean math rendering, diagrams, and cross-venue search.
+
 # Table Question Answering in the Era of Large Language Models: A Comprehensive Survey
 
 **Conference**: ACL 2026  
 **arXiv**: [2510.09671](https://arxiv.org/abs/2510.09671)  
 **Code**: None  
 **Area**: LLM (Other)  
-**Keywords**: Table Question Answering, LLM, Survey, Table Understanding, Complex Reasoning
+**Keywords**: Table Question Answering, LLM, Survey, Table Understanding, Complex Reasoning  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/table_question_answering_in_the_era_of_large_language_models_a_comprehensive_sur/](https://en.papernotes.org/ACL2026/llm_nlp/table_question_answering_in_the_era_of_large_language_models_a_comprehensive_sur/)  
 
 ## TL;DR
 This paper provides a comprehensive survey of Table Question Answering (TQA) research in the LLM era. It systematically categorizes task settings across five dimensions (table format, question complexity, answer format, modality, and domain) and organizes modeling approaches based on core challenges (table understanding, complex queries, large inputs, data heterogeneity, and knowledge integration). Covering 277 papers, it also provides forward-looking discussions on emerging directions such as reinforcement learning and interpretability.

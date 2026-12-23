@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c07deed79c7d311c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/pi-light_physics-inspired_diffusion_for_full-image_relighting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/pi-light_physics-inspired_diffusion_for_full-image_relighting/) for clean math rendering, diagrams, and cross-venue search.
+
 # PI-Light: Physics-Inspired Diffusion for Full-Image Relighting
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.22135](https://arxiv.org/abs/2601.22135)  
 **Code**: None  
 **Area**: Image Generation / Image Relighting  
-**Keywords**: Diffusion Models, Image Relighting, Inverse Rendering, Physics-Guided, Intrinsic Decomposition
+**Keywords**: Diffusion Models, Image Relighting, Inverse Rendering, Physics-Guided, Intrinsic Decomposition  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/pi-light_physics-inspired_diffusion_for_full-image_relighting/](https://en.papernotes.org/ICLR2026/image_generation/pi-light_physics-inspired_diffusion_for_full-image_relighting/)  
 
 ## TL;DR
 

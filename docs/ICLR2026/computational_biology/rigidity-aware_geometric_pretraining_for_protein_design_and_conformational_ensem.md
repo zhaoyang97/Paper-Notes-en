@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 47494fcd92c08a12
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/rigidity-aware_geometric_pretraining_for_protein_design_and_conformational_ensem/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/rigidity-aware_geometric_pretraining_for_protein_design_and_conformational_ensem/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rigidity-Aware Geometric Pretraining for Protein Design and Conformational Ensembles
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 47494fcd92c08a12
 **Code**: The paper states that the code is available in a public repository, but no specific link was provided in the cache.  
 **Area**: Computational Biology / Protein Structure Generation  
 **Keywords**: Protein Design, Geometric Pretraining, SE(3) Rigid Body Representation, Flow Matching, Conformational Ensemble  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/rigidity-aware_geometric_pretraining_for_protein_design_and_conformational_ensem/](https://en.papernotes.org/ICLR2026/computational_biology/rigidity-aware_geometric_pretraining_for_protein_design_and_conformational_ensem/)  
 
 ## TL;DR
 RigidSSL represents the protein backbone as a residue-level rigid body sequence. It first learns stable geometric priors under $SE(3)$ perturbations on static structures from AFDB, and then learns realistic conformational transitions using MD trajectories. This enhances the designability, diversity, and biophysical plausibility of protein backbone generation, motif scaffolding, and GPCR conformational ensemble generation.

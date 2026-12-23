@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 3a92367add2fc588
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/guidelines_for_fine-grained_sentence-level_arabic_readability_annotation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/guidelines_for_fine-grained_sentence-level_arabic_readability_annotation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Guidelines for Fine-grained Sentence-level Arabic Readability Annotation
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.08674](https://arxiv.org/abs/2410.08674)  
 **Code**: Yes (public dataset and annotation guidelines)  
 **Area**: Others  
-**Keywords**: Arabic Readability, Sentence-level Annotation, Fine-grained Leveling, Corpus Construction, Text Complexity
+**Keywords**: Arabic Readability, Sentence-level Annotation, Fine-grained Leveling, Corpus Construction, Text Complexity  
+**Web**: [https://en.papernotes.org/ACL2025/others/guidelines_for_fine-grained_sentence-level_arabic_readability_annotation/](https://en.papernotes.org/ACL2025/others/guidelines_for_fine-grained_sentence-level_arabic_readability_annotation/)  
 
 ## TL;DR
 

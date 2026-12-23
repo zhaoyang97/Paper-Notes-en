@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 72f7eea5f7466c83
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/bopo_neural_combinatorial_optimization_via_best-anchored_and_objective-guided_pr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/bopo_neural_combinatorial_optimization_via_best-anchored_and_objective-guided_pr/) for clean math rendering, diagrams, and cross-venue search.
+
 # BOPO: Neural Combinatorial Optimization via Best-anchored and Objective-guided Preference Optimization
 
 **Conference**: ICML 2025  
 **arXiv**: [2503.07580](https://arxiv.org/abs/2503.07580)  
 **Code**: [https://github.com/L-Z-7/BOPO](https://github.com/L-Z-7/BOPO)  
 **Area**: Alignment RLHF  
-**Keywords**: preference optimization, neural combinatorial optimization, job-shop scheduling, TSP, DPO, SimPO, sample efficiency
+**Keywords**: preference optimization, neural combinatorial optimization, job-shop scheduling, TSP, DPO, SimPO, sample efficiency  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/bopo_neural_combinatorial_optimization_via_best-anchored_and_objective-guided_pr/](https://en.papernotes.org/ICML2025/optimization/bopo_neural_combinatorial_optimization_via_best-anchored_and_objective-guided_pr/)  
 
 ## TL;DR
 

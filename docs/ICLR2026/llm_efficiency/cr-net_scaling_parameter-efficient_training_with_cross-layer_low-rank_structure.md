@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b4c4b2a4ab1f563b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/cr-net_scaling_parameter-efficient_training_with_cross-layer_low-rank_structure/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/cr-net_scaling_parameter-efficient_training_with_cross-layer_low-rank_structure/) for clean math rendering, diagrams, and cross-venue search.
+
 # CR-Net: Scaling Parameter-Efficient Training with Cross-Layer Low-Rank Structure
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=VVruwk9404](https://openreview.net/forum?id=VVruwk9404)  
 **Code**: https://github.com/KongBoao/CR-Net  
 **Area**: LLM Efficiency / Parameter-Efficient Training  
-**Keywords**: Low-rank structure, Cross-layer residual, Efficient pre-training, Activation recomputation, Memory optimization
+**Keywords**: Low-rank structure, Cross-layer residual, Efficient pre-training, Activation recomputation, Memory optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/cr-net_scaling_parameter-efficient_training_with_cross-layer_low-rank_structure/](https://en.papernotes.org/ICLR2026/llm_efficiency/cr-net_scaling_parameter-efficient_training_with_cross-layer_low-rank_structure/)  
 
 ## TL;DR
 CR-Net discovers that the "difference between adjacent layer activations" possesses a strong low-rank structure. Consequently, it reformulates every linear mapping as "previous layer activation × learnable scaling + low-rank increment." This design reduces parameters by half without losing high-rank information. When combined with an activation recomputation strategy specifically designed for this cross-layer dependency, it scales pre-training from 60M to 13B, consistently outperforming existing low-rank methods while consuming less VRAM and computation.

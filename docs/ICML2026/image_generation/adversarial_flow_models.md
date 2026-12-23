@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0130d8fa1d700c23
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/adversarial_flow_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/adversarial_flow_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adversarial Flow Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2511.22475](https://arxiv.org/abs/2511.22475)  
 **Code**: The paper mentions "The code is available at this repository" (Yes)  
 **Area**: Image Generation / Diffusion & Flow Matching / GAN  
-**Keywords**: Adversarial Training, Flow Matching, One-step Generation, Optimal Transport, DiT
+**Keywords**: Adversarial Training, Flow Matching, One-step Generation, Optimal Transport, DiT  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/adversarial_flow_models/](https://en.papernotes.org/ICML2026/image_generation/adversarial_flow_models/)  
 
 ## TL;DR
 The authors add an optimal transport regularization term $\|G(z)-z\|^2$ to the GAN training objective, constraining the GAN's "arbitrary transport map" to a unique Wasserstein-2 optimal transport map. This allows adversarial training on pure Transformers to stabilize for the first time and perform end-to-end single-step generation. On ImageNet-256, the 1NFE FID reaches **2.38** (XL/2) and **1.94** (112-layer recursive model).

@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: bd9bcf6225421ab8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/robotics/geometric_contact_flows_contactomorphisms_for_dynamics_and_control/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/robotics/geometric_contact_flows_contactomorphisms_for_dynamics_and_control/) for clean math rendering, diagrams, and cross-venue search.
+
 # Geometric Contact Flows: Contactomorphisms for Dynamics and Control
 
 **Conference**: ICML2025  
 **arXiv**: [2506.17868](https://arxiv.org/abs/2506.17868)  
 **Code**: [Project Page](https://sites.google.com/view/geometric-contact-flows)  
 **Area**: Robotics/Contact Dynamics  
-**Keywords**: Contact Geometry, Contact Hamiltonian, Diffeomorphisms, Dynamical Systems Learning, Uncertainty Quantification, Riemannian Geodesics, Robotic Interaction Control
+**Keywords**: Contact Geometry, Contact Hamiltonian, Diffeomorphisms, Dynamical Systems Learning, Uncertainty Quantification, Riemannian Geodesics, Robotic Interaction Control  
+**Web**: [https://en.papernotes.org/ICML2025/robotics/geometric_contact_flows_contactomorphisms_for_dynamics_and_control/](https://en.papernotes.org/ICML2025/robotics/geometric_contact_flows_contactomorphisms_for_dynamics_and_control/)  
 
 ## TL;DR
 Proposes Geometric Contact Flows (GCF), which leverage Riemannian and contact geometry as inductive biases. Using contactomorphisms, GCF maps latent contact Hamiltonian dynamics with desired properties (such as stability and energy conservation) to the target dynamics, while utilizing ensemble uncertainty to drive geodesics for robust generalization and obstacle avoidance.

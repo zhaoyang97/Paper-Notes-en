@@ -13,12 +13,16 @@ date: 2026-11-10
 content_hash: 8942a3afeff5d544
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/bear_budgeted_evidence_allocation_for_multi-document_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/bear_budgeted_evidence_allocation_for_multi-document_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # BEAR: Budgeted Evidence Allocation for Multi-Document Reasoning
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1348/)  
 **Area**: LLM Reasoning  
-**Keywords**: Evidence Allocation, Hierarchical Indexing, Budget-Aware Reasoning, Multi-Document Reasoning, Exploration and Recovery
+**Keywords**: Evidence Allocation, Hierarchical Indexing, Budget-Aware Reasoning, Multi-Document Reasoning, Exploration and Recovery  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/bear_budgeted_evidence_allocation_for_multi-document_reasoning/](https://en.papernotes.org/EMNLP2026/llm_reasoning/bear_budgeted_evidence_allocation_for_multi-document_reasoning/)  
 
 ## TL;DR
 Addressing the core tension between prohibitive compute costs in long-context LLMs and fragmented contextual isolation in flat retrieval, BEAR organizes multi-document collections into hierarchical semantic forests offline and dynamically balances high-level LLM exploration with structural TreeExpansion recovery under a strict token budget, outperforming prior retrieval baselines across nine benchmarks with an approximately 4K-token evidence context.

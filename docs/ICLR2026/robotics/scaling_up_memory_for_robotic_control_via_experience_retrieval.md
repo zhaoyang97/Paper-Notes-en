@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0dfcac54e54dfe2e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/scaling_up_memory_for_robotic_control_via_experience_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/scaling_up_memory_for_robotic_control_via_experience_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling up Memory for Robotic Control via Experience Retrieval
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 0dfcac54e54dfe2e
 **Code**: See project page  
 **Area**: Robotic Control / Memory Retrieval  
 **Keywords**: Long-horizon robot manipulation, visual memory, keyframe retrieval, hierarchical policy, VLA  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/scaling_up_memory_for_robotic_control_via_experience_retrieval/](https://en.papernotes.org/ICLR2026/robotics/scaling_up_memory_for_robotic_control_via_experience_retrieval/)  
 
 ## TL;DR
 MemER decouples the task of "remembering the past" in long-horizon robotic tasks to a high-level VLM. It nominates task-relevant keyframes from recent observations, compresses them into stable visual memory via lightweight temporal clustering, and assigns current sub-tasks to a low-level VLA for execution, achieving performance close to human high-level strategies across three types of real-world long-horizon manipulation tasks.

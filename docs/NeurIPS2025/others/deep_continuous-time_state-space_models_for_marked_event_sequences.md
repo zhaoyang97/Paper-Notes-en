@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 8d769e2e2e0b4876
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/deep_continuous-time_state-space_models_for_marked_event_sequences/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/deep_continuous-time_state-space_models_for_marked_event_sequences/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deep Continuous-Time State-Space Models for Marked Event Sequences
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2412.19634](https://arxiv.org/abs/2412.19634)  
 **Code**: Integrated into [EasyTPP](https://github.com/ant-research/EasyTPP)  
 **Area**: Others (Temporal Point Processes / State Space Models)
-**Keywords**: Marked Temporal Point Processes, State Space Models, Hawkes Process, Parallel Scan, Continuous-Time Modeling
+**Keywords**: Marked Temporal Point Processes, State Space Models, Hawkes Process, Parallel Scan, Continuous-Time Modeling  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/deep_continuous-time_state-space_models_for_marked_event_sequences/](https://en.papernotes.org/NeurIPS2025/others/deep_continuous-time_state-space_models_for_marked_event_sequences/)  
 
 ## TL;DR
 S2P2 unifies linear Hawkes processes with deep state space models by stacking multiple implicit Linear Hawkes (LLH) layers with nonlinear activations, yielding a highly expressive continuous-time MTPP model. It leverages parallel scanning to achieve linear complexity and sub-linear runtime, improving predictive likelihood by an average of 33% across 8 real-world datasets.

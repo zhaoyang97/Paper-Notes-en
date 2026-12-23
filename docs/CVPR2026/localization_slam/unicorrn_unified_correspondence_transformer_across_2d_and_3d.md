@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4c814e42c2ad4175
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/unicorrn_unified_correspondence_transformer_across_2d_and_3d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/unicorrn_unified_correspondence_transformer_across_2d_and_3d/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniCorrn: Unified Correspondence Transformer Across 2D and 3D
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.04044](https://arxiv.org/abs/2605.04044)  
 **Code**: https://neu-vi.github.io/UniCorrn/ (Project Page)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Geometric correspondence, cross-modal matching, dual-stream attention, point cloud registration, unified model
+**Keywords**: Geometric correspondence, cross-modal matching, dual-stream attention, point cloud registration, unified model  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/unicorrn_unified_correspondence_transformer_across_2d_and_3d/](https://en.papernotes.org/CVPR2026/localization_slam/unicorrn_unified_correspondence_transformer_across_2d_and_3d/)  
 
 ## TL;DR
 UniCorrn unifies three types of geometric correspondence—image-image (2D-2D), image-point cloud (2D-3D), and point cloud-point cloud (3D-3D)—into a single "query keypoint $\rightarrow$ regress correspondence coordinate" task using a **weight-sharing** Transformer. It achieves stackable end-to-end matching via a **dual-stream attention decoder** (where appearance and position streams share the same attention matrix). It matches SOTA performance on 2D-2D tasks and outperforms previous best methods by 8% and 10% in registration recall on 7Scenes (2D-3D) and 3DLoMatch (3D-3D), respectively.

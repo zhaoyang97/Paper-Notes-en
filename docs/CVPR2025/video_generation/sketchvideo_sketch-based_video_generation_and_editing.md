@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 4e7305af76b144bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/sketchvideo_sketch-based_video_generation_and_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/sketchvideo_sketch-based_video_generation_and_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # SketchVideo: Sketch-Based Video Generation and Editing
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.23284](https://arxiv.org/abs/2503.23284)  
 **Code**: [http://geometrylearning.com/SketchVideo/](http://geometrylearning.com/SketchVideo/)  
 **Area**: Video Generation  
-**Keywords**: Sketch control, Video generation, Video editing, DiT architecture, Inter-frame attention
+**Keywords**: Sketch control, Video generation, Video editing, DiT architecture, Inter-frame attention  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/sketchvideo_sketch-based_video_generation_and_editing/](https://en.papernotes.org/CVPR2025/video_generation/sketchvideo_sketch-based_video_generation_and_editing/)  
 
 ## TL;DR
 

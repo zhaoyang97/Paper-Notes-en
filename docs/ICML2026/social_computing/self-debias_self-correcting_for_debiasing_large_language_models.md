@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a26c63e6af93fba0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/social_computing/self-debias_self-correcting_for_debiasing_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/social_computing/self-debias_self-correcting_for_debiasing_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Debias: Self-correcting for Debiasing Large Language Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2604.08243](https://arxiv.org/abs/2604.08243)  
 **Code**: None  
 **Area**: Alignment RLHF / LLM Reasoning  
-**Keywords**: Social Bias Mitigation, Chain of Thought, Trajectory-level DPO, Jain Fairness Index, Online Self-improvement
+**Keywords**: Social Bias Mitigation, Chain of Thought, Trajectory-level DPO, Jain Fairness Index, Online Self-improvement  
+**Web**: [https://en.papernotes.org/ICML2026/social_computing/self-debias_self-correcting_for_debiasing_large_language_models/](https://en.papernotes.org/ICML2026/social_computing/self-debias_self-correcting_for_debiasing_large_language_models/)  
 
 ## TL;DR
 Self-Debias reframes the LLM debiasing problem as "fair resource allocation of probability mass over autoregressive reasoning chains." Using trajectory-level suffix margins as resource units and the Jain Fairness Index to prevent budget collapse on easy samples, combined with cold-start SFT and consistency-filtered online self-training, the method improves Qwen3-8B's average score across 8 fairness/utility benchmarks from 77.5 to 81.7 using only 20k labeled seeds. It flips the base model's tendency to "correct toward bias" (collapse) into a stable +0.4 gain.

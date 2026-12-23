@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6005c7aa728ffcfd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/locateandfocus_enhancing_terminology_translation_in_speech/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/locateandfocus_enhancing_terminology_translation_in_speech/) for clean math rendering, diagrams, and cross-venue search.
+
 # Locate-and-Focus: Enhancing Terminology Translation in Speech Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2507.18263](https://arxiv.org/abs/2507.18263)  
 **Code**: [https://github.com/DeepLearnXMU/Locate_and_Focus_ST](https://github.com/DeepLearnXMU/Locate_and_Focus_ST)  
 **Area**: LLM/NLP  
-**Keywords**: speech translation, terminology translation, speech LLM, sliding retrieval, multi-modal knowledge
+**Keywords**: speech translation, terminology translation, speech LLM, sliding retrieval, multi-modal knowledge  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/locateandfocus_enhancing_terminology_translation_in_speech/](https://en.papernotes.org/ACL2025/llm_nlp/locateandfocus_enhancing_terminology_translation_in_speech/)  
 
 ## TL;DR
 

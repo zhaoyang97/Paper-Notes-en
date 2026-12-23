@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 999cddff004f43ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/if-prune_information-flow_guided_token_pruning_for_efficient_vision-language_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/if-prune_information-flow_guided_token_pruning_for_efficient_vision-language_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # IF-Prune: Information-Flow Guided Token Pruning for Efficient Vision-Language Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_IF-Prune_Information-Flow_Guided_Token_Pruning_for_Efficient_Vision-Language_Models_CVPR_2026_paper.html)  
 **Code**: https://github.com/snap-research/EVLM  
 **Area**: Model Compression  
-**Keywords**: Visual token pruning, VLM inference acceleration, Variational Information Bottleneck, Posterior guidance, Information flow
+**Keywords**: Visual token pruning, VLM inference acceleration, Variational Information Bottleneck, Posterior guidance, Information flow  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/if-prune_information-flow_guided_token_pruning_for_efficient_vision-language_mod/](https://en.papernotes.org/CVPR2026/vlm_efficiency/if-prune_information-flow_guided_token_pruning_for_efficient_vision-language_mod/)  
 
 ## TL;DR
 This paper proposes IF-Prune, which models visual token importance estimation as an amortized variational inference problem. Using a small VLM equipped with a token-level Variational Information Bottleneck (VIB), the KL divergence between the posterior and prior of each visual token latent variable is used as the importance score to prune the large VLM. Guidance is provided in a single forward pass. Even when retaining only 5% of visual tokens, the large model maintains 95% of its original performance, outperforming the previous SOTA by approximately 8%.

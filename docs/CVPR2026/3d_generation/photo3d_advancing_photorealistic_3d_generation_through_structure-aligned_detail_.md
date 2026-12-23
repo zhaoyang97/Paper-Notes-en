@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: adfa8612dd7b567b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/photo3d_advancing_photorealistic_3d_generation_through_structure-aligned_detail_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/photo3d_advancing_photorealistic_3d_generation_through_structure-aligned_detail_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Photo3D: Advancing Photorealistic 3D Generation through Structure-Aligned Detail Enhancement
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liang_Photo3D_Advancing_Photorealistic_3D_Generation_through_Structure_Aligned_Detail_Enhancement_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://liangsanzhu.github.io/photo3d-page/)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D Generation, Photorealism, Multi-view Dataset, Detail Enhancement, Structural Alignment
+**Keywords**: 3D Generation, Photorealism, Multi-view Dataset, Detail Enhancement, Structural Alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/photo3d_advancing_photorealistic_3d_generation_through_structure-aligned_detail_/](https://en.papernotes.org/CVPR2026/3d_generation/photo3d_advancing_photorealistic_3d_generation_through_structure-aligned_detail_/)  
 
 ## TL;DR
 Photo3D utilizes GPT-4o-Image to enhance 3D renderings into "structure-aligned, photorealistic" multi-views, constructing the Photo3D-MV dataset paired with 3D geometry. By employing a "relaxed detail enhancement loss" that combines CLIP-aware perceptual adaptation with DINOv3 semantic structure matching, it injects photorealistic appearance into three mainstream 3D-native generation paradigms without compromising geometric integrity, achieving SOTA photorealism.

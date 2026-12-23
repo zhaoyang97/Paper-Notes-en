@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 1fc4e442f43ce74d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/trove_a_challenge_for_finegrained_text/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/trove_a_challenge_for_finegrained_text/) for clean math rendering, diagrams, and cross-venue search.
+
 # TROVE: A Challenge for Fine-Grained Text Provenance via Source Sentence Tracing and Relationship Classification
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.15289](https://arxiv.org/abs/2503.15289)  
 **Code**: [GitHub](https://github.com/ZNLP/ZNLP-Dataset)  
 **Area**: Others  
-**Keywords**: Text Provenance, Sentence Tracing, Relation Classification, Long Document, Multi-Document
+**Keywords**: Text Provenance, Sentence Tracing, Relation Classification, Long Document, Multi-Document  
+**Web**: [https://en.papernotes.org/ACL2025/others/trove_a_challenge_for_finegrained_text/](https://en.papernotes.org/ACL2025/others/trove_a_challenge_for_finegrained_text/)  
 
 ## TL;DR
 

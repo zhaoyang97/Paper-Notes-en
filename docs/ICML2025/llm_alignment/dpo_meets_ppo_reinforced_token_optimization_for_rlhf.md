@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f96f8071ab179dd7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_alignment/dpo_meets_ppo_reinforced_token_optimization_for_rlhf/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_alignment/dpo_meets_ppo_reinforced_token_optimization_for_rlhf/) for clean math rendering, diagrams, and cross-venue search.
+
 # DPO Meets PPO: Reinforced Token Optimization for RLHF
 
 **Conference**: ICML 2025  
 **arXiv**: [2404.18922](https://arxiv.org/abs/2404.18922)  
 **Code**: [https://github.com/zkshan2002/RTO](https://github.com/zkshan2002/RTO)  
 **Area**: LLM Alignment/RLHF  
-**Keywords**: RLHF, DPO, PPO, token-level reward, MDP modeling
+**Keywords**: RLHF, DPO, PPO, token-level reward, MDP modeling  
+**Web**: [https://en.papernotes.org/ICML2025/llm_alignment/dpo_meets_ppo_reinforced_token_optimization_for_rlhf/](https://en.papernotes.org/ICML2025/llm_alignment/dpo_meets_ppo_reinforced_token_optimization_for_rlhf/)  
 
 ## TL;DR
 This paper proposes Reinforced Token Optimization (RTO), which models RLHF as a token-level MDP (rather than a sentence-level bandit). It leverages DPO to implicitly extract token-wise reward signals and then performs policy optimization using PPO. RTO outperforms PPO by 7.5 points on AlpacaEval 2 and by 4.1 points on Arena-Hard, achieving PPO-level performance with only 1/8 of the data.

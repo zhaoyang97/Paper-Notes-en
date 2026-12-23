@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 33debd80da35c689
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/ustbench_benchmarking_and_dissecting_spatiotemporal_reasoning_capabilities_of_ll/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/ustbench_benchmarking_and_dissecting_spatiotemporal_reasoning_capabilities_of_ll/) for clean math rendering, diagrams, and cross-venue search.
+
 # USTBench: Benchmarking and Dissecting Spatiotemporal Reasoning Capabilities of LLMs as Urban Agents
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ETzBStUFJy](https://openreview.net/forum?id=ETzBStUFJy)  
 **Code**: https://github.com/usail-hkust/UAgentEnv  
 **Area**: LLM Reasoning  
-**Keywords**: Spatiotemporal Reasoning, Urban Agents, Process-level Evaluation, Reflective Reasoning, Benchmark
+**Keywords**: Spatiotemporal Reasoning, Urban Agents, Process-level Evaluation, Reflective Reasoning, Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/ustbench_benchmarking_and_dissecting_spatiotemporal_reasoning_capabilities_of_ll/](https://en.papernotes.org/ICLR2026/llm_reasoning/ustbench_benchmarking_and_dissecting_spatiotemporal_reasoning_capabilities_of_ll/)  
 
 ## TL;DR
 USTBench decomposes the spatiotemporal reasoning capabilities of LLMs acting as urban agents into four process dimensions: **Understanding—Prediction—Planning—Reflection**. Within the interactive urban environment UAgentEnv, the authors construct 62,466 structured QAs and 9 real-world urban downstream tasks. Evaluating 14 mainstream LLMs reveals that while they perform well in understanding and prediction, they generally struggle with long-range planning and reflection. Furthermore, models specifically trained for reasoning (e.g., DeepSeek-R1) do not consistently outperform standard models in urban tasks.

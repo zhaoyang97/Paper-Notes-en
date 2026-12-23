@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: cb034551fb4cbb78
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/abgen_evaluating_large_language_models_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/abgen_evaluating_large_language_models_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # AbGen: Evaluating Large Language Models in Ablation Study Design and Evaluation for Scientific Research
 
 **Conference**: ACL 2025  
 **arXiv**: [2507.13300](https://arxiv.org/abs/2507.13300)  
 **Code**: [https://github.com/yale-nlp/AbGen](https://github.com/yale-nlp/AbGen)  
 **Area**: LLM Evaluation  
-**Keywords**: ablation study design, scientific research, LLM evaluation, experiment design, meta-evaluation
+**Keywords**: ablation study design, scientific research, LLM evaluation, experiment design, meta-evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/abgen_evaluating_large_language_models_in/](https://en.papernotes.org/ACL2025/llm_evaluation/abgen_evaluating_large_language_models_in/)  
 
 ## TL;DR
 Proposes AbGen—the first benchmark to evaluate the ability of LLMs to design ablation studies (1,500 expert-annotated data points from 807 NLP papers). It reveals that the strongest LLM (DeepSeek-R1) falls behind human experts by 14.4%, and LLM-as-Judge scores are highly inconsistent with human evaluations.

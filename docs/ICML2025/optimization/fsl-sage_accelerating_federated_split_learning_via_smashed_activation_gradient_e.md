@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b7b14d2fb03d6602
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/fsl-sage_accelerating_federated_split_learning_via_smashed_activation_gradient_e/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/fsl-sage_accelerating_federated_split_learning_via_smashed_activation_gradient_e/) for clean math rendering, diagrams, and cross-venue search.
+
 # FSL-SAGE: Accelerating Federated Split Learning via Smashed Activation Gradient Estimation
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.23182](https://arxiv.org/abs/2505.23182)  
 **Code**: None  
 **Area**: Optimization  
-**Keywords**: federated learning, split learning, gradient estimation, auxiliary model, communication efficiency
+**Keywords**: federated learning, split learning, gradient estimation, auxiliary model, communication efficiency  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/fsl-sage_accelerating_federated_split_learning_via_smashed_activation_gradient_e/](https://en.papernotes.org/ICML2025/optimization/fsl-sage_accelerating_federated_split_learning_via_smashed_activation_gradient_e/)  
 
 ## TL;DR
 This paper proposes FSL-SAGE, a federated split learning algorithm that estimates server-side gradient feedback via an auxiliary model. It significantly reduces communication overhead and client-side memory footprint while maintaining an $O(1/\sqrt{T})$ convergence rate comparable to FedAvg.

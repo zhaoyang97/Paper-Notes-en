@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 1eee0ecb8b2efbec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/when_data-free_knowledge_distillation_meets_non-transferable_teacher_escaping_ou/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/when_data-free_knowledge_distillation_meets_non-transferable_teacher_escaping_ou/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Data-Free Knowledge Distillation Meets Non-Transferable Teacher: Escaping Out-of-Distribution
 
 **Conference**: ICML 2025  
 **arXiv**: [2507.04119](https://arxiv.org/abs/2507.04119)  
 **Code**: None  
 **Area**: Model Compression/Knowledge Distillation  
-**Keywords**: Data-Free Knowledge Distillation, Non-Transferable Teacher, Out-of-Distribution, Data Privacy, Model Compression
+**Keywords**: Data-Free Knowledge Distillation, Non-Transferable Teacher, Out-of-Distribution, Data Privacy, Model Compression  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/when_data-free_knowledge_distillation_meets_non-transferable_teacher_escaping_ou/](https://en.papernotes.org/ICML2025/model_compression/when_data-free_knowledge_distillation_meets_non-transferable_teacher_escaping_ou/)  
 
 ## TL;DR
 This paper investigates the challenges faced by Data-Free Knowledge Distillation (DFKD) when the teacher model is designed to be "non-transferable." Since synthetic samples tend to fall into out-of-distribution (OOD) regions which leads to distillation failure, this work proposes an "escaping OOD" approach to achieve effective distillation.

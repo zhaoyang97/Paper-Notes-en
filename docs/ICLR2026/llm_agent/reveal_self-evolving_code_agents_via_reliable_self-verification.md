@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4baa6358d6ba5e55
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/reveal_self-evolving_code_agents_via_reliable_self-verification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/reveal_self-evolving_code_agents_via_reliable_self-verification/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReVeal: Self-Evolving Code Agents via Reliable Self-Verification
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=q56ZI1Co43](https://openreview.net/forum?id=q56ZI1Co43)  
 **Code**: https://ReVeal.github.io/  
 **Area**: Agent / LLM Reasoning / Reinforcement Learning  
-**Keywords**: Code Generation, Self-Verification, Multi-turn RL, Test-time Scaling, Credit Assignment
+**Keywords**: Code Generation, Self-Verification, Multi-turn RL, Test-time Scaling, Credit Assignment  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/reveal_self-evolving_code_agents_via_reliable_self-verification/](https://en.papernotes.org/ICLR2026/llm_agent/reveal_self-evolving_code_agents_via_reliable_self-verification/)  
 
 ## TL;DR
 ReVeal organizes code generation into an alternating "generation-verification" multi-turn loop and explicitly optimizes self-verification capabilities using a turn-level reinforcement learning algorithm (TAPO). This allows a 32B model, trained for only 3 turns, to continuously self-correct for over 20 turns during inference, driving the Pass@1 on LiveCodeBench V6 from 34.8% up to 38.7%.

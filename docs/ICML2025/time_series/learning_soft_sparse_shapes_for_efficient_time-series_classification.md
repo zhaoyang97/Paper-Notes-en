@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 79af9fb8075de233
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/time_series/learning_soft_sparse_shapes_for_efficient_time-series_classification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/time_series/learning_soft_sparse_shapes_for_efficient_time-series_classification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Soft Sparse Shapes for Efficient Time-Series Classification
 
 **Conference**: ICML2025  
 **arXiv**: [2505.06892](https://arxiv.org/abs/2505.06892)  
 **Code**: [GitHub](https://github.com/qianlima-lab/SoftShape)  
 **Area**: Time Series  
-**Keywords**: shapelet, time-series classification, soft sparsification, Mixture-of-Experts, interpretability
+**Keywords**: shapelet, time-series classification, soft sparsification, Mixture-of-Experts, interpretability  
+**Web**: [https://en.papernotes.org/ICML2025/time_series/learning_soft_sparse_shapes_for_efficient_time-series_classification/](https://en.papernotes.org/ICML2025/time_series/learning_soft_sparse_shapes_for_efficient_time-series_classification/)  
 
 ## TL;DR
 The SoftShape model is proposed to replace the traditional hard filtering of shapelets with soft sparsification based on contribution scores. Combining MoE-driven intra-shape and shared-expert-driven inter-shape dual-mode temporal pattern learning, it achieves SOTA classification accuracy on 128 UCR datasets.

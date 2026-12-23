@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 92352b4c6154851b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/decision_boundary-aware_generation_for_long-tailed_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/decision_boundary-aware_generation_for_long-tailed_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decision Boundary-aware Generation for Long-tailed Learning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.01468](https://arxiv.org/abs/2605.01468)  
 **Code**: https://github.com/keepdigitalabc-svg/DBG (Available)  
 **Area**: Long-tailed Learning / Generative Data Augmentation / Diffusion Models  
-**Keywords**: Long-tailed Recognition, Decision Boundary, Diffusion Generative Augmentation, Adversarial Examples, Data Cleaning
+**Keywords**: Long-tailed Recognition, Decision Boundary, Diffusion Generative Augmentation, Adversarial Examples, Data Cleaning  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/decision_boundary-aware_generation_for_long-tailed_learning/](https://en.papernotes.org/CVPR2026/self_supervised/decision_boundary-aware_generation_for_long-tailed_learning/)  
 
 ## TL;DR
 Aiming at the problem where using "diffusion models + head-to-tail feature transfer" to supplement long-tail data implicitly leaks head-class features into tail-classes and blurs decision boundaries, this paper first quantifies "boundary ambiguity" using three metrics. It then proposes DBG: using adversarial de-classification noise to push samples near the decision boundary and relabeling them with the $k$ most confusable classes, followed by a classifier-driven dual-path cleaning to discard harmful samples. On CIFAR-LT, DBG consistently reduces inter-class overlap and improves tail-class and overall accuracy for all generative baselines.

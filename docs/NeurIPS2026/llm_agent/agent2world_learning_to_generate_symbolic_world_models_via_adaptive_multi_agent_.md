@@ -16,6 +16,9 @@ tags:
 - Rejection Sampling Fine-Tuning
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/agent2world_learning_to_generate_symbolic_world_models_via_adaptive_multi_agent_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/agent2world_learning_to_generate_symbolic_world_models_via_adaptive_multi_agent_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Agent2World: Learning to Generate Symbolic World Models via Adaptive Multi-Agent Feedback
 
 **Conference**: NeurIPS 2026  
@@ -23,7 +26,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=5YAV5SEvXG](https://openreview.net/forum?id=5YAV5SEvXG)  
 **Code**: [https://agent2world.github.io](https://agent2world.github.io)  
 **Area**: LLM Agent  
-**Keywords**: Symbolic World Models, Multi-Agent Collaboration, Interactive Code Generation, Adaptive Unit Testing, Rejection Sampling Fine-Tuning
+**Keywords**: Symbolic World Models, Multi-Agent Collaboration, Interactive Code Generation, Adaptive Unit Testing, Rejection Sampling Fine-Tuning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/agent2world_learning_to_generate_symbolic_world_models_via_adaptive_multi_agent_/](https://en.papernotes.org/NeurIPS2026/llm_agent/agent2world_learning_to_generate_symbolic_world_models_via_adaptive_multi_agent_/)  
 
 ## TL;DR
 Agent2World proposes an automated tool-augmented multi-agent framework that synthesizes symbolic world models through deep web research, sandboxed code implementation, and adaptive testing (unit tests and ReAct simulation), while transforming verified multi-turn interaction traces via rejection sampling into an effective SFT data engine.

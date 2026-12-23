@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c6f561a84340f3af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_generation/vertexregen_mesh_generation_with_continuous_level_of_detail/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_generation/vertexregen_mesh_generation_with_continuous_level_of_detail/) for clean math rendering, diagrams, and cross-venue search.
+
 # VertexRegen: Mesh Generation with Continuous Level of Detail
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.09062](https://arxiv.org/abs/2508.09062)  
 **Code**: [Project Page](https://vertexregen.github.io)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Mesh Generation, Progressive Meshes, Continuous Level of Detail, Autoregressive, Vertex Split
+**Keywords**: Mesh Generation, Progressive Meshes, Continuous Level of Detail, Autoregressive, Vertex Split  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_generation/vertexregen_mesh_generation_with_continuous_level_of_detail/](https://en.papernotes.org/ICCV2025/3d_generation/vertexregen_mesh_generation_with_continuous_level_of_detail/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8544e87b16278160
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/cross-domain_demo-to-code_via_neurosymbolic_counterfactual_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/cross-domain_demo-to-code_via_neurosymbolic_counterfactual_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 <!-- Generated automatically by src/gen_stubs.py -->
 # Cross-Domain Demo-to-Code via Neurosymbolic Counterfactual Reasoning
 
@@ -22,7 +25,8 @@ content_hash: 8544e87b16278160
 **arXiv**: [2603.18495](https://arxiv.org/abs/2603.18495)  
 **Code**: To be confirmed  
 **Area**: Robotics  
-**Keywords**: video-instructed robotic programming, cross-domain adaptation, neurosymbolic reasoning, counterfactual reasoning, code-as-policies
+**Keywords**: video-instructed robotic programming, cross-domain adaptation, neurosymbolic reasoning, counterfactual reasoning, code-as-policies  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/cross-domain_demo-to-code_via_neurosymbolic_counterfactual_reasoning/](https://en.papernotes.org/CVPR2026/robotics/cross-domain_demo-to-code_via_neurosymbolic_counterfactual_reasoning/)  
 
 ## TL;DR
 

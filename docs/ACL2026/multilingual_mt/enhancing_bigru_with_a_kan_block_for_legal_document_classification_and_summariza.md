@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1842dd5d28b94332
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/enhancing_bigru_with_a_kan_block_for_legal_document_classification_and_summariza/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/enhancing_bigru_with_a_kan_block_for_legal_document_classification_and_summariza/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing BiGRU with a KAN Block for Legal Document Classification and Summarization
 
 **Conference**: ACL2026  
 **arXiv**: [2606.00116](https://arxiv.org/abs/2606.00116)  
 **Code**: None  
 **Area**: Legal NLP / Multilingual Text Classification and Summarization  
-**Keywords**: BiGRU, Kolmogorov-Arnold Network, legal NLP, document classification, legal summarization
+**Keywords**: BiGRU, Kolmogorov-Arnold Network, legal NLP, document classification, legal summarization  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/enhancing_bigru_with_a_kan_block_for_legal_document_classification_and_summariza/](https://en.papernotes.org/ACL2026/multilingual_mt/enhancing_bigru_with_a_kan_block_for_legal_document_classification_and_summariza/)  
 
 ## TL;DR
 This paper integrates a KAN block into a BiGRU classifier and an attention-based GRU summarization model for low-resource multilingual Bengali legal documents. The approach achieves a classification accuracy of 67.96% and ROUGE-1/2/L scores of 0.38/0.23/0.31, improving the BiGRU accuracy from 57.34% to 67.96% in ablation studies.

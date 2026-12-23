@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: bd98abdc932ff7c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/scalable_vision_language_model_training_via_high_quality_data_curation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/scalable_vision_language_model_training_via_high_quality_data_curation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scalable Vision Language Model Training via High Quality Data Curation
 
 **Conference**: ACL 2025  
@@ -24,6 +27,7 @@ content_hash: bd98abdc932ff7c0
 **Code**: [HuggingFace](https://huggingface.co/BytedanceDouyinContent)  
 **Area**: Multimodal VLM  
 **Keywords**: Vision-Language Model, Data Quality, Data Scaling Law, Curriculum Learning, Pre-training Scaling, Instruction Tuning  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/scalable_vision_language_model_training_via_high_quality_data_curation/](https://en.papernotes.org/ACL2025/multimodal_vlm/scalable_vision_language_model_training_via_high_quality_data_curation/)  
 
 ## TL;DR
 

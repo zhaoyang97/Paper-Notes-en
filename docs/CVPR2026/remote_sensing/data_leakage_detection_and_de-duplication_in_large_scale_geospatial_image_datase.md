@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5828a0d80e88aa1f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/data_leakage_detection_and_de-duplication_in_large_scale_geospatial_image_datase/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/data_leakage_detection_and_de-duplication_in_large_scale_geospatial_image_datase/) for clean math rendering, diagrams, and cross-venue search.
+
 # Data Leakage Detection and De-duplication in Large Scale Geospatial Image Datasets
 
 **Conference**: CVPR2026  
 **arXiv**: [2304.02296](https://arxiv.org/abs/2304.02296)  
 **Code**: https://github.com/yeshwanth95/Hash_and_search  
 **Area**: Remote Sensing / Dataset Quality Auditing  
-**Keywords**: Perceptual Hashing, Data Leakage, De-duplication, Building Footprint Extraction, Dataset Auditing
+**Keywords**: Perceptual Hashing, Data Leakage, De-duplication, Building Footprint Extraction, Dataset Auditing  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/data_leakage_detection_and_de-duplication_in_large_scale_geospatial_image_datase/](https://en.papernotes.org/CVPR2026/remote_sensing/data_leakage_detection_and_de-duplication_in_large_scale_geospatial_image_datase/)  
 
 ## TL;DR
 This paper performs a quality audit on three commonly used remote sensing datasets for building footprint extraction using perceptual hashing. It discovers that the AICrowd Mapping Challenge dataset suffers from severe duplication (approx. 89% of training images are exact/augmented duplicates) and cross-split leakage (approx. 93% of validation images appear in the training set). The authors provide a lightweight, reusable de-duplication and leakage detection pipeline, revealing that many "SOTA" methods are actually overfitted to leaked data.

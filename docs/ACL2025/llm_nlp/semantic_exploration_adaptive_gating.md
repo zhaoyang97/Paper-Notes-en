@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 191437cdac5d9f65
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/semantic_exploration_adaptive_gating/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/semantic_exploration_adaptive_gating/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semantic Exploration with Adaptive Gating for Efficient Problem Solving with Language Models
 
 **Conference**: ACL 2025 (Long Paper)  
 **arXiv**: [2501.05752](https://arxiv.org/abs/2501.05752)  
 **Code**: [https://github.com/ml-postech/SEAG-semantic-exploration-with-adaptive-gating](https://github.com/ml-postech/SEAG-semantic-exploration-with-adaptive-gating)  
 **Area**: LLM/NLP  
-**Keywords**: tree search, MCTS, semantic clustering, adaptive gating, reasoning efficiency
+**Keywords**: tree search, MCTS, semantic clustering, adaptive gating, reasoning efficiency  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/semantic_exploration_adaptive_gating/](https://en.papernotes.org/ACL2025/llm_nlp/semantic_exploration_adaptive_gating/)  
 
 ## TL;DR
 To address two major sources of waste in LLM tree-search reasoning—"performing complex searches for simple problems" and "repeatedly expanding semantically identical paths"—this paper proposes the SEAG framework. It first uses an entropy-based gating mechanism to decide whether to activate tree search, and then merges equivalent reasoning steps via semantic clustering. Ultimately, SEAG achieves an average accuracy improvement of 4.3% while requiring only 31% of the inference overhead of RAP.

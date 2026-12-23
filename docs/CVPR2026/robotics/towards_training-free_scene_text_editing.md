@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e2b1925e4c9dc447
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/towards_training-free_scene_text_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/towards_training-free_scene_text_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Training-Free Scene Text Editing
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.24571](https://arxiv.org/abs/2603.24571)  
 **Code**: [https://github.com/lyb18758/TextFlow](https://github.com/lyb18758/TextFlow)  
 **Area**: Robotics  
-**Keywords**: Scene Text Editing, Training-Free, Diffusion Models, Attention Enhancement, Flow Matching
+**Keywords**: Scene Text Editing, Training-Free, Diffusion Models, Attention Enhancement, Flow Matching  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/towards_training-free_scene_text_editing/](https://en.papernotes.org/CVPR2026/robotics/towards_training-free_scene_text_editing/)  
 
 ## TL;DR
 

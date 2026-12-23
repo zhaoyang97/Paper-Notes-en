@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 944d30b3d59a7084
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/personalized_image_descriptions_from_attention_sequences/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/personalized_image_descriptions_from_attention_sequences/) for clean math rendering, diagrams, and cross-venue search.
+
 # Personalized Image Descriptions from Attention Sequences
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xue_Personalized_Image_Descriptions_from_Attention_Sequences_CVPR_2026_paper.html)  
 **Code**: https://github.com/cvlab-stonybrook/Personalized-Image-Description  
 **Area**: Multimodal VLM  
-**Keywords**: Personalized Image Captioning, Human Attention Trajectories, Subject Embedding, Few-shot Personalization, Frozen VLM
+**Keywords**: Personalized Image Captioning, Human Attention Trajectories, Subject Embedding, Few-shot Personalization, Frozen VLM  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/personalized_image_descriptions_from_attention_sequences/](https://en.papernotes.org/CVPR2026/multimodal_vlm/personalized_image_descriptions_from_attention_sequences/)  
 
 ## TL;DR
 DEPER is the first to treat "how an individual views an image" (attention scanpath trajectories) as a personalization signal. It distills a cross-image stable subject embedding and injects it into a frozen Qwen2-VL via a lightweight adapter. This allows the model to generate personalized descriptions without requiring gaze data at test time or per-person fine-tuning, achieving an average improvement of approximately 24% across four datasets.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 14c94752ed9df990
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/a_relative_error-based_evaluation_framework_of_heterogeneous_treatment_effect_es/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/a_relative_error-based_evaluation_framework_of_heterogeneous_treatment_effect_es/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Relative Error-Based Evaluation Framework of Heterogeneous Treatment Effect Estimators
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 14c94752ed9df990
 **Code**: To be confirmed  
 **Area**: Causal Inference / Heterogeneous Treatment Effect Evaluation  
 **Keywords**: HTE, Relative Error, Semiparametric Efficiency, Propensity Score, Doubly Robust, Dragonnet  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/a_relative_error-based_evaluation_framework_of_heterogeneous_treatment_effect_es/](https://en.papernotes.org/ICLR2026/causal_inference/a_relative_error-based_evaluation_framework_of_heterogeneous_treatment_effect_es/)  
 
 ## TL;DR
 This paper proposes an HTE estimator evaluation framework based on **relative error**. Through a carefully designed weighted least squares loss + balancing regularization + Dragonnet-style neural network, the relative error estimation remains $\sqrt{n}$-consistent, asymptotically normal, and provides valid confidence intervals even when the **outcome regression model is misspecified** (provided the propensity score model is correct). This allows for reliable comparison of different HTE estimators and yields an aggregated HTE learning algorithm.

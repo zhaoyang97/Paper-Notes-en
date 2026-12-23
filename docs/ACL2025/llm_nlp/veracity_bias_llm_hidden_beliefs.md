@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d6d56ab7eb78b2e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/veracity_bias_llm_hidden_beliefs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/veracity_bias_llm_hidden_beliefs/) for clean math rendering, diagrams, and cross-venue search.
+
 # Veracity Bias and Beyond: Uncovering LLMs' Hidden Beliefs in Problem-Solving Reasoning
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: d6d56ab7eb78b2e5
 **Code**: None  
 **Area**: LLM/NLP  
 **Keywords**: Veracity Bias, Demographic Bias, Fairness in Reasoning, LLM Evaluation Bias, Attribution Bias  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/veracity_bias_llm_hidden_beliefs/](https://en.papernotes.org/ACL2025/llm_nlp/veracity_bias_llm_hidden_beliefs/)  
 
 ## TL;DR
 This paper reveals that LLMs exhibit a "Veracity Bias" in reasoning tasks. Despite explicit alignment against stereotypes, LLMs systematically attribute correct answers to specific ethnic groups (attribution bias) and evaluate the same solution differently depending on the "author's" race (evaluation bias). This bias is prevalent across mathematics, coding, commonsense reasoning, and writing tasks.

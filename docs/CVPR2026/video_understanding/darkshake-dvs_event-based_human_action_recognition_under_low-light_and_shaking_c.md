@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e3d3e9065cf57d5b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/darkshake-dvs_event-based_human_action_recognition_under_low-light_and_shaking_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/darkshake-dvs_event-based_human_action_recognition_under_low-light_and_shaking_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # DarkShake-DVS: Event-based Human Action Recognition under Low-light and Shaking Camera Conditions
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: e3d3e9065cf57d5b
 **Code**: Open source promised (Paper tagged [Code], repository URL pending)  
 **Area**: Video Understanding  
 **Keywords**: Event-based camera, action recognition, IMU motion compensation, keyframe sampling, Swin Transformer  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/darkshake-dvs_event-based_human_action_recognition_under_low-light_and_shaking_c/](https://en.papernotes.org/CVPR2026/video_understanding/darkshake-dvs_event-based_human_action_recognition_under_low-light_and_shaking_c/)  
 
 ## TL;DR
 Aiming at the realistic but long-neglected action recognition scenario of "low-light + handheld 6-DoF shaking," this paper first utilizes an Adaptive IMU Motion Compensation (AIMC) driven by angular velocity to correct event stream distortions caused by shaking. Subsequently, Iterative Greedy Sampling (IGS) is employed to select the most informative keyframes, followed by a four-stage Hybrid Spatio-Temporal Swin Transformer (HSTS) for recognition. The authors also release DarkShake-DVS (18,041 segments, 62 classes), the first event-based action dataset featuring low-light, intense shaking, and synchronized IMU data, outperforming SOTA on three benchmarks.

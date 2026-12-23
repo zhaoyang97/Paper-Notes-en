@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 677fe42ca6fff369
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/mapping_post-training_forgetting_in_language_models_at_scale/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/mapping_post-training_forgetting_in_language_models_at_scale/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mapping Post-Training Forgetting in Language Models at Scale
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 677fe42ca6fff369
 **Code**: [https://post-forget.github.io/](https://post-forget.github.io/)  
 **Area**: LLM Evaluation, Continual Learning, Post-training Analysis  
 **Keywords**: post-training, catastrophic forgetting, backward transfer, sample-wise metrics, chance adjustment  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/mapping_post-training_forgetting_in_language_models_at_scale/](https://en.papernotes.org/ICLR2026/llm_evaluation/mapping_post-training_forgetting_in_language_models_at_scale/)  
 
 ## TL;DR
 The authors propose a **sample-wise + chance-adjusted** forgetting and backward transfer measurement framework. Large-scale empirical testing on nearly 30 base→post-trained model pairs across approximately 100 sub-benchmarks reveals that real-world post-training forgetting is significantly milder than predicted by continual learning literature, while backward transfer in mathematics and logic is prevalent.

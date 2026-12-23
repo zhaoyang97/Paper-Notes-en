@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 94d850c6e9262bad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/incomplete_multi-view_multi-label_classification_via_shared_codebook_and_fused-t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/incomplete_multi-view_multi-label_classification_via_shared_codebook_and_fused-t/) for clean math rendering, diagrams, and cross-venue search.
+
 # Incomplete Multi-View Multi-Label Classification via Shared Codebook and Fused-Teacher Self-Distillation
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 94d850c6e9262bad
 **Code**: [https://github.com/xuy11/SCSD](https://github.com/xuy11/SCSD)  
 **Area**: Multi-View Multi-Label Learning / Representation Learning  
 **Keywords**: Incomplete Multi-View, Multi-Label Classification, Vector Quantization, Shared Codebook, Self-Distillation, Label Correlation  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/incomplete_multi-view_multi-label_classification_via_shared_codebook_and_fused-t/](https://en.papernotes.org/ICLR2026/self_supervised/incomplete_multi-view_multi-label_classification_via_shared_codebook_and_fused-t/)  
 
 ## TL;DR
 Addressing the "dual-missing" scenario where both views and labels are absent, SCSD utilizes a cross-view shared discrete codebook to quantize and align various views into a consistent representation. It further achieves robust multi-view multi-label classification through weighted fusion based on label correlation and self-distillation using "fused predictions as teachers."

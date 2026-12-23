@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 12ca84d6bff9a3a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_generation/aednet_adaptive_embedding_and_multiview-aware_disentanglement_for_point_cloud_co/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_generation/aednet_adaptive_embedding_and_multiview-aware_disentanglement_for_point_cloud_co/) for clean math rendering, diagrams, and cross-venue search.
+
 # AEDNet: Adaptive Embedding and Multiview-Aware Disentanglement for Point Cloud Completion
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: 3D Generation & Editing  
-**Keywords**: Point Cloud Completion, Slot Attention, Multiview Disentanglement, Global Embedding, Geometric Understanding
+**Keywords**: Point Cloud Completion, Slot Attention, Multiview Disentanglement, Global Embedding, Geometric Understanding  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_generation/aednet_adaptive_embedding_and_multiview-aware_disentanglement_for_point_cloud_co/](https://en.papernotes.org/ECCV2024/3d_generation/aednet_adaptive_embedding_and_multiview-aware_disentanglement_for_point_cloud_co/)  
 
 ## TL;DR
 

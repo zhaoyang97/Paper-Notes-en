@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a72f5526fd2e430a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/griffin_aerial-ground_cooperative_detection_and_tracking_dataset_and_benchmark/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/griffin_aerial-ground_cooperative_detection_and_tracking_dataset_and_benchmark/) for clean math rendering, diagrams, and cross-venue search.
+
 # Griffin: Aerial-Ground Cooperative Detection and Tracking Dataset and Benchmark
 
 **Conference**: AAAI 2026  
 **arXiv**: [2503.06983](https://arxiv.org/abs/2503.06983)  
 **Code**: [https://github.com/wang-jh18-SVM/Griffin](https://github.com/wang-jh18-SVM/Griffin)  
 **Area**: Autonomous Driving  
-**Keywords**: Aerial-Ground Cooperative Perception, UAV-Vehicle Collaboration, 3D Object Detection, Multi-Object Tracking, Collaborative Perception Dataset
+**Keywords**: Aerial-Ground Cooperative Perception, UAV-Vehicle Collaboration, 3D Object Detection, Multi-Object Tracking, Collaborative Perception Dataset  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/griffin_aerial-ground_cooperative_detection_and_tracking_dataset_and_benchmark/](https://en.papernotes.org/AAAI2026/autonomous_driving/griffin_aerial-ground_cooperative_detection_and_tracking_dataset_and_benchmark/)  
 
 ## TL;DR
 

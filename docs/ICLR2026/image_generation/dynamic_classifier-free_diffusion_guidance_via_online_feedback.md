@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e43620a59aa9c3d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/dynamic_classifier-free_diffusion_guidance_via_online_feedback/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/dynamic_classifier-free_diffusion_guidance_via_online_feedback/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic Classifier-Free Diffusion Guidance via Online Feedback
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: e43620a59aa9c3d4
 **Code**: Not yet public  
 **Area**: Image Generation / Diffusion Models  
 **Keywords**: Dynamic CFG, online feedback, latent space evaluator, T2I sampling, Imagen 3  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/dynamic_classifier-free_diffusion_guidance_via_online_feedback/](https://en.papernotes.org/ICLR2026/image_generation/dynamic_classifier-free_diffusion_guidance_via_online_feedback/)  
 
 ## TL;DR
 

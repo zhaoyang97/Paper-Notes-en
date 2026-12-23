@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 12a9c50a8a3b2dc9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/point_cloud_as_a_foreign_language_for_multi-modal_large_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/point_cloud_as_a_foreign_language_for_multi-modal_large_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Point Cloud as a Foreign Language for Multi-modal Large Language Model
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Paul_Point_Cloud_as_a_Foreign_Language_for_Multi-modal_Large_Language_CVPR_2026_paper.html)  
 **Code**: https://github.com/snehaputul/SAGE3D  
 **Area**: Multimodal VLM / 3D Vision  
-**Keywords**: 3D MLLM, encoder-free, point cloud tokenizer, vector quantization, GRPO preference optimization
+**Keywords**: 3D MLLM, encoder-free, point cloud tokenizer, vector quantization, GRPO preference optimization  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/point_cloud_as_a_foreign_language_for_multi-modal_large_language_model/](https://en.papernotes.org/CVPR2026/multimodal_vlm/point_cloud_as_a_foreign_language_for_multi-modal_large_language_model/)  
 
 ## TL;DR
 SAGE is the first end-to-end 3D multimodal large language model that **does not require a pre-trained 3D encoder**. It utilizes a lightweight "3D tokenizer" to discretize raw point clouds into tokens through geometric sampling and vector quantization. This allows the 3D tokens to be expanded directly into the LLM vocabulary like a "foreign language." Combined with a GRPO preference optimization framework driven by semantic alignment rewards, SAGE outperforms encoder-dependent models like PointLLM and ShapeLLM in 3D captioning, classification, and question-answering, while achieving 2.3x faster inference and exhibiting robust adaptability to point cloud resolution variations.

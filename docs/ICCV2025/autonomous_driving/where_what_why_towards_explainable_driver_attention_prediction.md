@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2ffc442eced649f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/where_what_why_towards_explainable_driver_attention_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/where_what_why_towards_explainable_driver_attention_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Where, What, Why: Towards Explainable Driver Attention Prediction
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.23088](https://arxiv.org/abs/2506.23088)  
 **Code**: [github.com/yuchen2199/Explainable-Driver-Attention-Prediction](https://github.com/yuchen2199/Explainable-Driver-Attention-Prediction)  
 **Area**: Autonomous Driving / Attention Modeling
-**Keywords**: driver attention prediction, explainability, multimodal large language models, cognitive reasoning, gaze prediction
+**Keywords**: driver attention prediction, explainability, multimodal large language models, cognitive reasoning, gaze prediction  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/where_what_why_towards_explainable_driver_attention_prediction/](https://en.papernotes.org/ICCV2025/autonomous_driving/where_what_why_towards_explainable_driver_attention_prediction/)  
 
 ## TL;DR
 

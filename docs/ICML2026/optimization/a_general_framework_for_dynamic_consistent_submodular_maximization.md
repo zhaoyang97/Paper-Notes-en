@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 345ec3fac05fd1cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/a_general_framework_for_dynamic_consistent_submodular_maximization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/a_general_framework_for_dynamic_consistent_submodular_maximization/) for clean math rendering, diagrams, and cross-venue search.
+
 # A General Framework for Dynamic Consistent Submodular Maximization
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 345ec3fac05fd1cf
 **Code**: No code provided  
 **Area**: Optimization / Submodular Maximization / Dynamic Algorithms  
 **Keywords**: Submodular maximization, dynamic algorithms, consistency, deletion-robust, Matroid constraint  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/a_general_framework_for_dynamic_consistent_submodular_maximization/](https://en.papernotes.org/ICML2026/optimization/a_general_framework_for_dynamic_consistent_submodular_maximization/)  
 
 ## TL;DR
 This paper presents a general consistency framework for fully dynamic submodular maximization. In streaming environments with insertions and deletions, it provides the first constant approximation guarantees with sublinear worst-case per-step solution changes (recourse) for both cardinality and matroid constraints.

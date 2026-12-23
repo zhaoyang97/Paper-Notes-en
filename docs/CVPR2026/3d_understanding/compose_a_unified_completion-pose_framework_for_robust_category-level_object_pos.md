@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 670a0de73454a260
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/compose_a_unified_completion-pose_framework_for_robust_category-level_object_pos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/compose_a_unified_completion-pose_framework_for_robust_category-level_object_pos/) for clean math rendering, diagrams, and cross-venue search.
+
 # ComPose: A Unified Completion-Pose Framework for Robust Category-Level Object Pose Estimation
 
 **Conference**: CVPR2026  
 **arXiv**: [2605.25553](https://arxiv.org/abs/2605.25553)  
 **Code**: https://renhuan1999.github.io/ComPose (Project Page)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Category-level pose estimation, point cloud completion, keypoints, NOCS, geometric relation consistency
+**Keywords**: Category-level pose estimation, point cloud completion, keypoints, NOCS, geometric relation consistency  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/compose_a_unified_completion-pose_framework_for_robust_category-level_object_pos/](https://en.papernotes.org/CVPR2026/3d_understanding/compose_a_unified_completion-pose_framework_for_robust_category-level_object_pos/)  
 
 ## TL;DR
 ComPose incorporates "point cloud completion" as a task-driven internal module into a category-level 6D pose estimation network. By utilizing keypoint-based progressive completion, it restores the complete object geometry directly in the observation space. Combined with geometric relation encoding and a geometric relation consistency loss, it improves the $10°2\text{cm}$ accuracy for REAL275 depth-only from 68.5% to 77.8% without relying on category shape priors, while achieving a faster inference speed (38.4 FPS).

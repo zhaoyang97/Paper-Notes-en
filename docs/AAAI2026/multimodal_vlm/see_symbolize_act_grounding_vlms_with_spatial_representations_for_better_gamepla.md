@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fe1f3a33713794fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/see_symbolize_act_grounding_vlms_with_spatial_representations_for_better_gamepla/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/see_symbolize_act_grounding_vlms_with_spatial_representations_for_better_gamepla/) for clean math rendering, diagrams, and cross-venue search.
+
 # See, Symbolize, Act: Grounding VLMs with Spatial Representations for Better Gameplay
 
 **Conference**: AAAI 2026
 **arXiv**: [2603.11601](https://arxiv.org/abs/2603.11601)  
 **Code**: None  
 **Area**: Multimodal VLM
-**Keywords**: Symbolic grounding, VLM game agents, spatial reasoning, object detection, Atari
+**Keywords**: Symbolic grounding, VLM game agents, spatial reasoning, object detection, Atari  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/see_symbolize_act_grounding_vlms_with_spatial_representations_for_better_gamepla/](https://en.papernotes.org/AAAI2026/multimodal_vlm/see_symbolize_act_grounding_vlms_with_spatial_representations_for_better_gamepla/)  
 
 ## TL;DR
 This paper systematically evaluates the effect of symbolic spatial representations (object coordinates) on VLM gameplay, finding that symbolic information is beneficial only when detection is accurate; when VLMs self-extract symbols, effectiveness depends on model capability and scene complexity, while visual frames remain indispensable throughout.

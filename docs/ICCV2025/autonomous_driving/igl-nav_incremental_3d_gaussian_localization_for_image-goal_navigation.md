@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 244f2b4bf677d1e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/igl-nav_incremental_3d_gaussian_localization_for_image-goal_navigation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/igl-nav_incremental_3d_gaussian_localization_for_image-goal_navigation/) for clean math rendering, diagrams, and cross-venue search.
+
 # IGL-Nav: Incremental 3D Gaussian Localization for Image-goal Navigation
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.00823](https://arxiv.org/abs/2508.00823)  
 **Code**: [Project Page](https://gwxuan.github.io/IGL-Nav/)  
 **Area**: Autonomous Driving
-**Keywords**: image-goal navigation, 3D Gaussian Splatting, visual navigation, coarse-to-fine localization, embodied AI
+**Keywords**: image-goal navigation, 3D Gaussian Splatting, visual navigation, coarse-to-fine localization, embodied AI  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/igl-nav_incremental_3d_gaussian_localization_for_image-goal_navigation/](https://en.papernotes.org/ICCV2025/autonomous_driving/igl-nav_incremental_3d_gaussian_localization_for_image-goal_navigation/)  
 
 ## TL;DR
 

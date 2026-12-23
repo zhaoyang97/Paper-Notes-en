@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: d5d798116a0abd12
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/graphplanner_graph_memory-augmented_agentic_routing_for_multi-agent_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/graphplanner_graph_memory-augmented_agentic_routing_for_multi-agent_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # GraphPlanner: Graph Memory-Augmented Agentic Routing for Multi-Agent LLMs
 
 **Conference**: ICLR 2026  
 **Code**: [https://github.com/ulab-uiuc/GraphPlanner](https://github.com/ulab-uiuc/GraphPlanner)  
 **Area**: LLM Agent  
 **Keywords**: LLM Routing, Multi-Agent Collaboration, Heterogeneous Graph Memory, Reinforcement Learning, Workflow Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/graphplanner_graph_memory-augmented_agentic_routing_for_multi-agent_llms/](https://en.papernotes.org/ICLR2026/llm_agent/graphplanner_graph_memory-augmented_agentic_routing_for_multi-agent_llms/)  
 
 ## TL;DR
 GraphPlanner upgrades multi-model LLM routing from "selecting a single model" to "generating a multi-agent workflow." It utilizes a heterogeneous graph memory network, GARNet, to simultaneously encode the current workflow and historical interactions, while jointly optimizing task performance and computational overhead using PPO. It achieves up to a 9.3% accuracy improvement across 14 tasks while reducing GPU training overhead from $186 \text{ GiB}$ to $1 \text{ GiB}$.

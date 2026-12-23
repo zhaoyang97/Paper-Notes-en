@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9e8c5de73944d103
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/grounding_and_enhancing_informativeness_and_utility_in_dataset_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/grounding_and_enhancing_informativeness_and_utility_in_dataset_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Grounding and Enhancing Informativeness and Utility in Dataset Distillation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.21296](https://arxiv.org/abs/2601.21296)  
 **Code**: None  
 **Area**: Dataset Distillation  
-**Keywords**: Dataset Distillation, Shapley Value, Gradient Norm, Informativeness, Utility
+**Keywords**: Dataset Distillation, Shapley Value, Gradient Norm, Informativeness, Utility  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/grounding_and_enhancing_informativeness_and_utility_in_dataset_distillation/](https://en.papernotes.org/ICLR2026/model_compression/grounding_and_enhancing_informativeness_and_utility_in_dataset_distillation/)  
 
 ## TL;DR
 The InfoUtil framework is proposed to maximize sample informativeness (identifying the most critical patches) using game-theoretic Shapley Values and maximize sample utility (selecting the most valuable samples for training) via gradient norms. It achieves a 6.1% improvement over the previous SOTA on ImageNet-1K.

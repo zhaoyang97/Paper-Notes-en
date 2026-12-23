@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 50c16d6eced08e91
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/remote_sensing/cloud4d_estimating_cloud_properties_at_a_high_spatial_and_temporal_resolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/remote_sensing/cloud4d_estimating_cloud_properties_at_a_high_spatial_and_temporal_resolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cloud4D: Estimating Cloud Properties at a High Spatial and Temporal Resolution
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2511.19431](https://arxiv.org/abs/2511.19431)  
 **Code**: [Project Page](https://cloud4d.jacob-lin.com/)  
 **Area**: Video Understanding
-**Keywords**: cloud physical property estimation, multi-view 3D reconstruction, homography-guided Transformer, liquid water content, meteorological observation
+**Keywords**: cloud physical property estimation, multi-view 3D reconstruction, homography-guided Transformer, liquid water content, meteorological observation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/remote_sensing/cloud4d_estimating_cloud_properties_at_a_high_spatial_and_temporal_resolution/](https://en.papernotes.org/NeurIPS2025/remote_sensing/cloud4d_estimating_cloud_properties_at_a_high_spatial_and_temporal_resolution/)  
 
 ## TL;DR
 

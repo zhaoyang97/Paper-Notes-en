@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: cd94ea80712f11e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/unpacking_human_preference_for_llms_demographically_aware_evaluation_of_long-fo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/unpacking_human_preference_for_llms_demographically_aware_evaluation_of_long-fo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unpacking Human Preference for LLMs: Demographically Aware Evaluation with the HUMAINE Framework
 
 **Conference**: ICLR2026  
 **arXiv**: [2603.04409](https://arxiv.org/abs/2603.04409)  
 **Code**: [Leaderboard](https://huggingface.co/spaces/ProlificAI/humaine-leaderboard) / [Dataset](https://huggingface.co/datasets/ProlificAI/humaine-evaluation-dataset)  
 **Area**: LLM Evaluation  
-**Keywords**: human evaluation, preference heterogeneity, demographic bias, Bradley-Terry-Davidson, LLM leaderboard, psychometrics
+**Keywords**: human evaluation, preference heterogeneity, demographic bias, Bradley-Terry-Davidson, LLM leaderboard, psychometrics  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/unpacking_human_preference_for_llms_demographically_aware_evaluation_of_long-fo/](https://en.papernotes.org/ICLR2026/llm_evaluation/unpacking_human_preference_for_llms_demographically_aware_evaluation_of_long-fo/)  
 
 ## TL;DR
 The HUMAINE framework is proposed to evaluate human preference across 28 SOTA models via 23,404 demographically stratified participants. Using a multi-dimensional (5-dimensional), multi-turn conversation approach and a hierarchical Bayesian BTD model, the study reveals that age is the strongest driver of preference heterogeneity (average rank shift of $\pm 2.8$), proving that single aggregated leaderboards fail to reflect diverse population preferences.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6576ab508a363352
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_generation/not_all_frame_features_are_equal_video-to-4d_generation_via_decoupling_dynamic-s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_generation/not_all_frame_features_are_equal_video-to-4d_generation_via_decoupling_dynamic-s/) for clean math rendering, diagrams, and cross-venue search.
+
 # Not All Frame Features Are Equal: Video-to-4D Generation via Decoupling Dynamic-Static Features
 
 **Conference**: ICCV 2025
 **arXiv**: [2502.08377](https://arxiv.org/abs/2502.08377)  
 **Code**: Coming soon  
 **Area**: 3D Generation & Editing  
-**Keywords**: 4D generation, dynamic 3D Gaussians, dynamic-static feature decoupling, video-to-4D, spatiotemporal similarity fusion
+**Keywords**: 4D generation, dynamic 3D Gaussians, dynamic-static feature decoupling, video-to-4D, spatiotemporal similarity fusion  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_generation/not_all_frame_features_are_equal_video-to-4d_generation_via_decoupling_dynamic-s/](https://en.papernotes.org/ICCV2025/3d_generation/not_all_frame_features_are_equal_video-to-4d_generation_via_decoupling_dynamic-s/)  
 
 ## TL;DR
 

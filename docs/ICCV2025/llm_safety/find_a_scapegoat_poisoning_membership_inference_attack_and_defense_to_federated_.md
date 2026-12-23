@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 36252918cdfe31eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_safety/find_a_scapegoat_poisoning_membership_inference_attack_and_defense_to_federated_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_safety/find_a_scapegoat_poisoning_membership_inference_attack_and_defense_to_federated_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Find a Scapegoat: Poisoning Membership Inference Attack and Defense to Federated Learning
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.00423](https://arxiv.org/abs/2507.00423)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Federated Learning, Membership Inference Attack, Poisoning Attack, Byzantine-Robust Aggregation, Privacy Preservation
+**Keywords**: Federated Learning, Membership Inference Attack, Poisoning Attack, Byzantine-Robust Aggregation, Privacy Preservation  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_safety/find_a_scapegoat_poisoning_membership_inference_attack_and_defense_to_federated_/](https://en.papernotes.org/ICCV2025/llm_safety/find_a_scapegoat_poisoning_membership_inference_attack_and_defense_to_federated_/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6c10f6c216c3690f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/innoads-composer_efficient_condition_composition_for_e-commerce_poster_generatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/innoads-composer_efficient_condition_composition_for_e-commerce_poster_generatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # InnoAds-Composer: Efficient Condition Composition for E-Commerce Poster Generation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.05898](https://arxiv.org/abs/2603.05898)  
 **Code**: None  
 **Area**: Image Generation / Controllable Generation  
-**Keywords**: E-commerce Poster Generation, Multi-condition Composition, MM-DiT, Text Rendering, Condition Importance Analysis
+**Keywords**: E-commerce Poster Generation, Multi-condition Composition, MM-DiT, Text Rendering, Condition Importance Analysis  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/innoads-composer_efficient_condition_composition_for_e-commerce_poster_generatio/](https://en.papernotes.org/CVPR2026/image_generation/innoads-composer_efficient_condition_composition_for_e-commerce_poster_generatio/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9023a962a482ae76
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/embedding-perturbed_exploration_preference_optimization_for_flow_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/embedding-perturbed_exploration_preference_optimization_for_flow_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # E²PO: Embedding-perturbed Exploration Preference Optimization for Flow Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.15803](https://arxiv.org/abs/2605.15803)  
 **Code**: TBD  
 **Area**: Image Generation / Flow Matching / RL Alignment  
-**Keywords**: GRPO, Flow Matching, Text Embedding Perturbation, Reward Hacking, Intra-group Variance
+**Keywords**: GRPO, Flow Matching, Text Embedding Perturbation, Reward Hacking, Intra-group Variance  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/embedding-perturbed_exploration_preference_optimization_for_flow_models/](https://en.papernotes.org/ICML2026/image_generation/embedding-perturbed_exploration_preference_optimization_for_flow_models/)  
 
 ## TL;DR
 Addressing the collapse of intra-group variance and the disappearance of training signals in group-based RL alignment (e.g., GRPO, DiffusionNFT) for flow models, E²PO injects a set of learned structured perturbations into the text embedding space to maintain discriminative variance. Combined with a noise-aware schedule and a reference-anchored batch strategy, it improves GenEval from 0.917 to 0.932 on SD3.5-M while significantly enhancing diversity.

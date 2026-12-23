@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9b8312d90f18df59
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_restoration/content-aware_mamba_for_learned_image_compression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_restoration/content-aware_mamba_for_learned_image_compression/) for clean math rendering, diagrams, and cross-venue search.
+
 # Content-Aware Mamba for Learned Image Compression
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=WwDNiisZQm](https://openreview.net/forum?id=WwDNiisZQm)  
 **Code**: https://github.com/UnoC-727/CMIC  
 **Area**: Image Compression / Low-level Vision  
-**Keywords**: Learned Image Compression, State Space Models, Mamba, Content-Adaptive Scanning, Global Prior
+**Keywords**: Learned Image Compression, State Space Models, Mamba, Content-Adaptive Scanning, Global Prior  
+**Web**: [https://en.papernotes.org/ICLR2026/image_restoration/content-aware_mamba_for_learned_image_compression/](https://en.papernotes.org/ICLR2026/image_restoration/content-aware_mamba_for_learned_image_compression/)  
 
 ## TL;DR
 Addressing the two major flaws of Mamba in learned image compression—"fixed raster scanning" and "strict causality"—this paper proposes Content-Aware Mamba (CAM). It uses token rearrangement based on codebook clustering to group similar tokens for scanning and injects global priors into SSM output projections via a redundancy-aware prompt dictionary to break causality. Consequently, the CMIC model outperforms VTM-21.0 across Kodak/Tecnick/CLIC with BD-rates of −15.91%/−21.34%/−17.58%, while maintaining nearly 80% lower GPU memory usage than similar Mamba-based methods.

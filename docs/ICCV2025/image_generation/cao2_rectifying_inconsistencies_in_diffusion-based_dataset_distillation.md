@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 128006fd035b5111
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/cao2_rectifying_inconsistencies_in_diffusion-based_dataset_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/cao2_rectifying_inconsistencies_in_diffusion-based_dataset_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # CaO2: Rectifying Inconsistencies in Diffusion-Based Dataset Distillation
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.22637](https://arxiv.org/abs/2506.22637)  
 **Code**: [GitHub](https://github.com/hatchetProject/CaO2)  
 **Area**: Image Generation / Dataset Distillation
-**Keywords**: Dataset Distillation, Diffusion Models, Condition Consistency, Objective Consistency, Latent Space Optimization
+**Keywords**: Dataset Distillation, Diffusion Models, Condition Consistency, Objective Consistency, Latent Space Optimization  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/cao2_rectifying_inconsistencies_in_diffusion-based_dataset_distillation/](https://en.papernotes.org/ICCV2025/image_generation/cao2_rectifying_inconsistencies_in_diffusion-based_dataset_distillation/)  
 
 ## TL;DR
 

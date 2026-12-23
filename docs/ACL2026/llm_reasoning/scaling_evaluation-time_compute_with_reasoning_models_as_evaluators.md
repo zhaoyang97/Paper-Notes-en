@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5e2272fa8f60f71b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/scaling_evaluation-time_compute_with_reasoning_models_as_evaluators/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/scaling_evaluation-time_compute_with_reasoning_models_as_evaluators/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Evaluation-Time Compute with Reasoning Models as Evaluators
 
 **Conference**: ACL2026 Findings  
 **arXiv**: [2503.19877](https://arxiv.org/abs/2503.19877)  
 **Code**: None (cache not provided)  
 **Area**: LLM Reasoning / LLM Evaluation / Test-time Scaling  
-**Keywords**: evaluation-time compute, reasoning evaluator, process evaluation, outcome evaluation, Best-of-N
+**Keywords**: evaluation-time compute, reasoning evaluator, process evaluation, outcome evaluation, Best-of-N  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/scaling_evaluation-time_compute_with_reasoning_models_as_evaluators/](https://en.papernotes.org/ACL2026/llm_reasoning/scaling_evaluation-time_compute_with_reasoning_models_as_evaluators/)  
 
 ## TL;DR
 This paper extends test-time scaling from "answer generation" to "answer evaluation," finding that allowing reasoning models to generate more reasoning tokens, perform step-by-step process checks, and combine outcome/process scores during evaluation allows them to outperform trained PRMs/ORMs in ProcessBench and Best-of-N reranking.

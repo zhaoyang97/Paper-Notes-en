@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 3af306753f7451ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/seeing_together_multi-robot_cooperative_egocentric_spatial_reasoning_with_multim/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/seeing_together_multi-robot_cooperative_egocentric_spatial_reasoning_with_multim/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seeing Together: Multi-Robot Cooperative Egocentric Spatial Reasoning with Multimodal Large Language Models
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 3af306753f7451ed
 **OpenReview**: [https://openreview.net/forum?id=9LAZdtxn3n](https://openreview.net/forum?id=9LAZdtxn3n)  
 **Code**: [https://github.com/KPeng9510/seeing-together.git](https://github.com/KPeng9510/seeing-together.git)  
 **Area**: Multimodal VLM  
-**Keywords**: multi-robot cooperation, egocentric video understanding, multimodal large language models, spatial reasoning, privileged pose distillation
+**Keywords**: multi-robot cooperation, egocentric video understanding, multimodal large language models, spatial reasoning, privileged pose distillation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/vlm_reasoning/seeing_together_multi-robot_cooperative_egocentric_spatial_reasoning_with_multim/](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/seeing_together_multi-robot_cooperative_egocentric_spatial_reasoning_with_multim/)  
 
 ## TL;DR
 Addressing the bottleneck of cooperative spatial reasoning across multi-robot first-person video streams, this paper introduces CoopSR (a benchmark of 114K QA pairs) and SG-CoR, an architecture combining temporal frequency energy frame sampling, uncertainty-aware multi-view fusion, and privileged pose prompt distillation to substantially boost multi-robot reasoning without test-time pose access.

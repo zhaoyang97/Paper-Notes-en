@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f6936086732d9cfe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/computational_biology/efficient_molecular_conformer_generation_with_so3-averaged_flow_matching_and_ref/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/computational_biology/efficient_molecular_conformer_generation_with_so3-averaged_flow_matching_and_ref/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Molecular Conformer Generation with SO(3)-Averaged Flow Matching and Reflow
 
 **Conference**: ICML2025  
 **arXiv**: [2507.09785](https://arxiv.org/abs/2507.09785)  
 **Code**: Not open-sourced  
 **Area**: Molecular Conformer Generation / Computational Chemistry  
-**Keywords**: Molecular Conformer Generation, Flow Matching, SO(3) Symmetry, Reflow, Distillation, Drug Discovery
+**Keywords**: Molecular Conformer Generation, Flow Matching, SO(3) Symmetry, Reflow, Distillation, Drug Discovery  
+**Web**: [https://en.papernotes.org/ICML2025/computational_biology/efficient_molecular_conformer_generation_with_so3-averaged_flow_matching_and_ref/](https://en.papernotes.org/ICML2025/computational_biology/efficient_molecular_conformer_generation_with_so3-averaged_flow_matching_and_ref/)  
 
 ## TL;DR
 

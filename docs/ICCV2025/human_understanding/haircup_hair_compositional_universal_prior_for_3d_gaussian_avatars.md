@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fd745a299ff7d6b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/haircup_hair_compositional_universal_prior_for_3d_gaussian_avatars/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/haircup_hair_compositional_universal_prior_for_3d_gaussian_avatars/) for clean math rendering, diagrams, and cross-venue search.
+
 # HairCUP: Hair Compositional Universal Prior for 3D Gaussian Avatars
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.19481](https://arxiv.org/abs/2507.19481)  
 **Code**: N/A (project page available)  
 **Area**: Human Understanding  
-**Keywords**: 3D head modeling, hair disentanglement, compositional prior, 3D Gaussian, avatar head
+**Keywords**: 3D head modeling, hair disentanglement, compositional prior, 3D Gaussian, avatar head  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/haircup_hair_compositional_universal_prior_for_3d_gaussian_avatars/](https://en.papernotes.org/ICCV2025/human_understanding/haircup_hair_compositional_universal_prior_for_3d_gaussian_avatars/)  
 
 ## TL;DR
 

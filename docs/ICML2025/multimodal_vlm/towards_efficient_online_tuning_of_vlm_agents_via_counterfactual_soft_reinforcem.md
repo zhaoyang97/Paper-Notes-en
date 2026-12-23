@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 24720d919d6b5366
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/multimodal_vlm/towards_efficient_online_tuning_of_vlm_agents_via_counterfactual_soft_reinforcem/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/multimodal_vlm/towards_efficient_online_tuning_of_vlm_agents_via_counterfactual_soft_reinforcem/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Efficient Online Tuning of VLM Agents via Counterfactual Soft Reinforcement Learning
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.03792](https://arxiv.org/abs/2505.03792)  
 **Code**: [github.com/langfengQ/CoSo](https://github.com/langfengQ/CoSo)  
 **Area**: Multimodal VLM  
-**Keywords**: VLM Agent, Counterfactual Reasoning, Soft RL, Exploration Efficiency, causal inference
+**Keywords**: VLM Agent, Counterfactual Reasoning, Soft RL, Exploration Efficiency, causal inference  
+**Web**: [https://en.papernotes.org/ICML2025/multimodal_vlm/towards_efficient_online_tuning_of_vlm_agents_via_counterfactual_soft_reinforcem/](https://en.papernotes.org/ICML2025/multimodal_vlm/towards_efficient_online_tuning_of_vlm_agents_via_counterfactual_soft_reinforcem/)  
 
 ## TL;DR
 

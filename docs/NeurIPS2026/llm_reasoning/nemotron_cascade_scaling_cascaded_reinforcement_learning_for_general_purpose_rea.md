@@ -19,13 +19,17 @@ date: 2026-12-19
 content_hash: 3583992619eb5837
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_reasoning/nemotron_cascade_scaling_cascaded_reinforcement_learning_for_general_purpose_rea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_reasoning/nemotron_cascade_scaling_cascaded_reinforcement_learning_for_general_purpose_rea/) for clean math rendering, diagrams, and cross-venue search.
+
 # Nemotron-Cascade: Scaling Cascaded Reinforcement Learning for General-Purpose Reasoning Models
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2512.13607](https://arxiv.org/abs/2512.13607)  
 **Code**: [https://huggingface.co/collections/nvidia/nemotron-cascade](https://huggingface.co/collections/nvidia/nemotron-cascade)  
 **Area**: LLM Reasoning  
-**Keywords**: Cascaded Reinforcement Learning, General-Purpose Reasoning Models, Thinking Mode Switching, Software Engineering Repair, Competitive Programming
+**Keywords**: Cascaded Reinforcement Learning, General-Purpose Reasoning Models, Thinking Mode Switching, Software Engineering Repair, Competitive Programming  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_reasoning/nemotron_cascade_scaling_cascaded_reinforcement_learning_for_general_purpose_rea/](https://en.papernotes.org/NeurIPS2026/llm_reasoning/nemotron_cascade_scaling_cascaded_reinforcement_learning_for_general_purpose_rea/)  
 
 ## TL;DR
 Nemotron-Cascade trains an 8B model with switchable thinking modes and a dedicated 14B thinking model by sequencing reinforcement learning across preference alignment, instruction following, math, competitive programming, and software engineering. The 14B model outperforms its supervised fine-tuning teacher, DeepSeek-R1-0528, on LiveCodeBench v5, v6, and Pro.

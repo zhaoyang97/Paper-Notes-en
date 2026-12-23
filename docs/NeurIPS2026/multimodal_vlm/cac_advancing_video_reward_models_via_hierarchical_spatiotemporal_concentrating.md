@@ -13,12 +13,16 @@ tags:
   - "GRPO"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/cac_advancing_video_reward_models_via_hierarchical_spatiotemporal_concentrating/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/cac_advancing_video_reward_models_via_hierarchical_spatiotemporal_concentrating/) for clean math rendering, diagrams, and cross-venue search.
+
 # CAC: Advancing Video Reward Models via Hierarchical Spatiotemporal Concentrating
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.11723](https://arxiv.org/abs/2605.11723)  
 **Area**: Multimodal VLM  
-**Keywords**: Video Reward Model, Sparse Spatiotemporal Anomaly, Hierarchical Two-Turn Concentrating, Reinforcement Learning, GRPO
+**Keywords**: Video Reward Model, Sparse Spatiotemporal Anomaly, Hierarchical Two-Turn Concentrating, Reinforcement Learning, GRPO  
+**Web**: [https://en.papernotes.org/NeurIPS2026/multimodal_vlm/cac_advancing_video_reward_models_via_hierarchical_spatiotemporal_concentrating/](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/cac_advancing_video_reward_models_via_hierarchical_spatiotemporal_concentrating/)  
 
 ## TL;DR
 Addressing subtle, spatiotemporally sparse structural, physical, and motion anomalies in generated videos, CaC introduces a coarse-to-fine two-turn concentrating reward model optimized with three-stage progressive training and verifiable spatiotemporal IoU rewards, reducing video anomalies by 11.7% in downstream generation alignment.

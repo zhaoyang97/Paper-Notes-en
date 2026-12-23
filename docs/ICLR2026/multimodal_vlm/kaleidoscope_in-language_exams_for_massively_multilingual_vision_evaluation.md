@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 7185881c0effde9f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/kaleidoscope_in-language_exams_for_massively_multilingual_vision_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/kaleidoscope_in-language_exams_for_massively_multilingual_vision_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Kaleidoscope: In-language Exams for Massively Multilingual Vision Evaluation
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 7185881c0effde9f
 **Code/Data**: TBD  
 **Area**: Multimodal / Vision-Language Model Evaluation  
 **Keywords**: Multilingual, Multimodal, VLM Evaluation, In-language Exams, Cultural Inclusivity, MCQA  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/kaleidoscope_in-language_exams_for_massively_multilingual_vision_evaluation/](https://en.papernotes.org/ICLR2026/multimodal_vlm/kaleidoscope_in-language_exams_for_massively_multilingual_vision_evaluation/)  
 
 ## TL;DR
 KALEIDOSCOPE, built through global open-science collaboration, manually collects 20,911 real-world multiple-choice exam questions across 18 languages and 14 subjects (55% requiring visual context). It establishes the largest "in-language" multilingual multimodal VLM benchmark to date, revealing systematic deficiencies in current VLMs regarding low-resource languages, multimodal reasoning, and STEM subjects.

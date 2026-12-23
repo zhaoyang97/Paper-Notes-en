@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6e86d24e4bb70a3e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/megasynth_scaling_up_3d_scene_reconstruction_with_synthesized_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/megasynth_scaling_up_3d_scene_reconstruction_with_synthesized_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # MegaSynth: Scaling Up 3D Scene Reconstruction with Synthesized Data
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.14166](https://arxiv.org/abs/2412.14166)  
 **Code**: [https://hwjiang1510.github.io/MegaSynth/](https://hwjiang1510.github.io/MegaSynth/) (Project Page + Code)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Synthetic Data, Large Reconstruction Models, Procedural Generation, Non-semantic Data, 3D Gaussians
+**Keywords**: Synthetic Data, Large Reconstruction Models, Procedural Generation, Non-semantic Data, 3D Gaussians  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/megasynth_scaling_up_3d_scene_reconstruction_with_synthesized_data/](https://en.papernotes.org/CVPR2025/3d_reconstruction/megasynth_scaling_up_3d_scene_reconstruction_with_synthesized_data/)  
 
 ## TL;DR
 MegaSynth proposes to achieve scalable 3D scene data synthesis by removing the reliance on semantic information, generating a dataset of 700k scenes (50 times larger than the real-world dataset DL3DV). It is used to train Large Reconstruction Models (LRMs), bringing a significant improvement of 1.2-1.8dB in PSNR across multiple benchmarks.

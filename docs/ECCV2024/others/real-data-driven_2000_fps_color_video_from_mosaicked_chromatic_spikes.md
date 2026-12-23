@@ -14,12 +14,16 @@ date: 2026-05-08
 content_hash: 0173a620a9c2008d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/others/real-data-driven_2000_fps_color_video_from_mosaicked_chromatic_spikes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/others/real-data-driven_2000_fps_color_video_from_mosaicked_chromatic_spikes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Real-Data-Driven 2000 FPS Color Video from Mosaicked Chromatic Spikes
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Spike Camera, High-Speed Color Video Reconstruction, Self-Supervised Denoising, Progressive Warping, Bayer Pattern
+**Keywords**: Spike Camera, High-Speed Color Video Reconstruction, Self-Supervised Denoising, Progressive Warping, Bayer Pattern  
+**Web**: [https://en.papernotes.org/ECCV2024/others/real-data-driven_2000_fps_color_video_from_mosaicked_chromatic_spikes/](https://en.papernotes.org/ECCV2024/others/real-data-driven_2000_fps_color_video_from_mosaicked_chromatic_spikes/)  
 
 ## TL;DR
 

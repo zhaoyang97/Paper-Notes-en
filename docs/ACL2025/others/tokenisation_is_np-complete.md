@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: eb0cc36609e6d5fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/tokenisation_is_np-complete/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/tokenisation_is_np-complete/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tokenisation is NP-Complete
 
 - **Conference**: ACL 2025
@@ -16,6 +19,7 @@ content_hash: eb0cc36609e6d5fc
 - **Code**: Not provided
 - **Area**: Other
 - **Keywords**: Tokenisation, NP-Completeness, BPE, Compression, Max-2-SAT Reduction
+- **Web**: [https://en.papernotes.org/ACL2025/others/tokenisation_is_np-complete/](https://en.papernotes.org/ACL2025/others/tokenisation_is_np-complete/)
 
 ## TL;DR
 

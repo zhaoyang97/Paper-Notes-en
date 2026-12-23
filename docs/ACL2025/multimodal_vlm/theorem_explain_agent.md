@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d44be31be49de70e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/theorem_explain_agent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/theorem_explain_agent/) for clean math rendering, diagrams, and cross-venue search.
+
 # TheoremExplainAgent: Towards Video-based Multimodal Explanations for LLM Theorem Understanding
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.19400](https://arxiv.org/abs/2502.19400)  
 **Code**: [GitHub](https://tiger-ai-lab.github.io/TheoremExplainAgent/)  
 **Area**: Multimodal VLM  
-**Keywords**: theorem explanation, video generation, Manim animation, LLM agent, STEM education
+**Keywords**: theorem explanation, video generation, Manim animation, LLM agent, STEM education  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/theorem_explain_agent/](https://en.papernotes.org/ACL2025/multimodal_vlm/theorem_explain_agent/)  
 
 ## TL;DR
 

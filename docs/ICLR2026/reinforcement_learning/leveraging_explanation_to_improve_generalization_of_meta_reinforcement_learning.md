@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: da4e9ab9483fe843
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/leveraging_explanation_to_improve_generalization_of_meta_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/leveraging_explanation_to_improve_generalization_of_meta_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Leveraging Explanation to Improve Generalization of Meta Reinforcement Learning
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: da4e9ab9483fe843
 **Code**: TBD  
 **Area**: reinforcement learning / meta-RL  
 **Keywords**: meta reinforcement learning, generalization, explainability, example-based explanation, conditional mutual information, mixup data augmentation, bilevel optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/leveraging_explanation_to_improve_generalization_of_meta_reinforcement_learning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/leveraging_explanation_to_improve_generalization_of_meta_reinforcement_learning/)  
 
 ## TL;DR
 Adopts a strategy analogous to "humans reviewing the most relevant previous problems after making mistakes": first use example-based explanations to identify "critical training tasks" most relevant to poorly adapted tasks, then use conditional mutual information (CMI) to guide the meta-strategy to "pay more attention" to these tasks. By learning an optimal mixup augmentation distribution to encode more critical task information into meta-parameters, the model post-hoc rectifies the unbalanced generalization in meta-reinforcement learning.

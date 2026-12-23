@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b75eeea2c6e3894e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/physics/freegave_3d_physics_learning_from_dynamic_videos_by_gaussian_velocity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/physics/freegave_3d_physics_learning_from_dynamic_videos_by_gaussian_velocity/) for clean math rendering, diagrams, and cross-venue search.
+
 # FreeGave: 3D Physics Learning from Dynamic Videos by Gaussian Velocity
 
 **Conference**: CVPR 2025  
 **arXiv**: [2506.07865](https://arxiv.org/abs/2506.07865)  
 **Code**: [https://github.com/vLAR-group/FreeGave](https://github.com/vLAR-group/FreeGave)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: 3D Physics Learning, Gaussian Velocity Field, Divergence-free Velocity Field, Dynamic 3DGS, Future Frame Prediction
+**Keywords**: 3D Physics Learning, Gaussian Velocity Field, Divergence-free Velocity Field, Dynamic 3DGS, Future Frame Prediction  
+**Web**: [https://en.papernotes.org/CVPR2025/physics/freegave_3d_physics_learning_from_dynamic_videos_by_gaussian_velocity/](https://en.papernotes.org/CVPR2025/physics/freegave_3d_physics_learning_from_dynamic_videos_by_gaussian_velocity/)  
 
 ## TL;DR
 Ours proposes FreeGave, a general framework for learning 3D scene geometry, appearance, and physical velocity from multi-view dynamic videos. By introducing a learnable physics code for each 3D Gaussian kernel and designing a divergence-free velocity field parameterization, FreeGave achieves accurate future frame extrapolation without relying on PINN losses or target priors.

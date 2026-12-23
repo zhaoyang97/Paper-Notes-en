@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a08e07c4a82599ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/beyond_explicit_language_plug-and-play_visual-to-linguistic_modeling_toward_gene/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/beyond_explicit_language_plug-and-play_visual-to-linguistic_modeling_toward_gene/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Explicit Language: Plug-and-Play Visual-to-Linguistic Modeling Toward General Object Tracking
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lan_Beyond_Explicit_Language_Plug-and-Play_Visual-to-Linguistic_Modeling_Toward_General_Object_Tracking_CVPR_2026_paper.html)  
 **Code**: None (Original text states "Code will be made publicly available", pending open source)  
 **Area**: Video Understanding / Visual Object Tracking  
-**Keywords**: Visual Object Tracking, Textual Inversion, Vision-Language, Plug-and-Play, CLIP Semantic Injection
+**Keywords**: Visual Object Tracking, Textual Inversion, Vision-Language, Plug-and-Play, CLIP Semantic Injection  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/beyond_explicit_language_plug-and-play_visual-to-linguistic_modeling_toward_gene/](https://en.papernotes.org/CVPR2026/video_understanding/beyond_explicit_language_plug-and-play_visual-to-linguistic_modeling_toward_gene/)  
 
 ## TL;DR
 Addressing the issues where vision-language tracking relies on static text and fails when text is missing, this paper proposes TIMI, a plug-and-play module. Using a "Textual Inversion Module," visual patches from templates and search regions are inversely mapped into "pseudo-descriptions" within the CLIP text embedding space. These implicit linguistic cues are then injected back into the visual backbone layer-by-layer via a "Multi-layer Semantic Injection mechanism." This provides dynamic, adaptive semantic guidance without any explicit text input, achieving stable performance gains across multiple trackers like MCITrack, DUTrack, and SeqTrack with minimal overhead.

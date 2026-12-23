@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b69c0282f7cba188
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/drivemoe_mixture-of-experts_for_vision-language-action_model_in_end-to-end_auton/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/drivemoe_mixture-of-experts_for_vision-language-action_model_in_end-to-end_auton/) for clean math rendering, diagrams, and cross-venue search.
+
 # DriveMoE: Mixture-of-Experts for Vision-Language-Action Model in End-to-End Autonomous Driving
 
 **Conference**: CVPR 2026  
 **arXiv**: [2505.16278](https://arxiv.org/abs/2505.16278)  
 **Code**: https://thinklab-sjtu.github.io/DriveMoE/ (Project Page)  
 **Area**: Autonomous Driving / End-to-End Planning / VLA / Mixture-of-Experts  
-**Keywords**: End-to-End Autonomous Driving, Mixture-of-Experts, Vision-Language-Action, Multi-view Perception, Closed-loop Evaluation
+**Keywords**: End-to-End Autonomous Driving, Mixture-of-Experts, Vision-Language-Action, Multi-view Perception, Closed-loop Evaluation  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/drivemoe_mixture-of-experts_for_vision-language-action_model_in_end-to-end_auton/](https://en.papernotes.org/CVPR2026/autonomous_driving/drivemoe_mixture-of-experts_for_vision-language-action_model_in_end-to-end_auton/)  
 
 ## TL;DR
 DriveMoE integrates Mixture-of-Experts (MoE) into both the perception and decision-making components of a VLA autonomous driving model. The perception side utilizes a Vision MoE to dynamically select critical camera views to save tokens, while the decision-making side employs an Action MoE to allocate dedicated experts for different driving skills. On the Bench2Drive closed-loop benchmark, it improves the Driving Score (DS) from 55.85 to 74.22 and the Success Rate (SR) from 30% to 48.64%.

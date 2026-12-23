@@ -14,13 +14,17 @@ content_hash: ed3061e4db28fc94
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_agent/the_red_queen_gödel_machine_co-evolving_agents_and_their_evaluators/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_agent/the_red_queen_gödel_machine_co-evolving_agents_and_their_evaluators/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Red Queen Gödel Machine: Co-Evolving Agents and Their Evaluators
 
 **Conference**: ICLR 2027  
 **arXiv**: [2606.26294](https://arxiv.org/abs/2606.26294)  
 **OpenReview**: [https://openreview.net/forum?id=o3txFJw4JR](https://openreview.net/forum?id=o3txFJw4JR)  
 **Area**: LLM Agent  
-**Keywords**: Self-Improving Agents, Co-Evolution, Learned Evaluators, Gödel Machine, Adversarial Regularization
+**Keywords**: Self-Improving Agents, Co-Evolution, Learned Evaluators, Gödel Machine, Adversarial Regularization  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_agent/the_red_queen_gödel_machine_co-evolving_agents_and_their_evaluators/](https://en.papernotes.org/ICLR2027/llm_agent/the_red_queen_gödel_machine_co-evolving_agents_and_their_evaluators/)  
 
 ## TL;DR
 The Red Queen Gödel Machine (RQGM) brings learned evaluators inside recursive agentic code search via anchor-gated epoch replacement and selective record erasure, outperforming fixed-evaluator HGM-H across DeepSWE, Polyglot, paper writing/review, IMO proof writing/grading, and quadruped reward design.

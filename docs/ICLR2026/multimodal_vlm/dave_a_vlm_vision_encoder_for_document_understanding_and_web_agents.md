@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6ae9a3a6b8ba45dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/dave_a_vlm_vision_encoder_for_document_understanding_and_web_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/dave_a_vlm_vision_encoder_for_document_understanding_and_web_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # DAVE: A VLM Vision Encoder for Document Understanding and Web Agents
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=kgk0NqjsoW](https://openreview.net/forum?id=kgk0NqjsoW)  
 **Code**: https://github.com/Brandon3964/DAVE  
 **Area**: Multi-modal VLM  
-**Keywords**: Vision encoder, Document understanding, Web Agent, Self-supervised pre-training, Model merging
+**Keywords**: Vision encoder, Document understanding, Web Agent, Self-supervised pre-training, Model merging  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/dave_a_vlm_vision_encoder_for_document_understanding_and_web_agents/](https://en.papernotes.org/ICLR2026/multimodal_vlm/dave_a_vlm_vision_encoder_for_document_understanding_and_web_agents/)  
 
 ## TL;DR
 DAVE trains a specialized VLM vision encoder for document and web images. It employs modified pixel-level MAE for self-supervised learning on 20 million unlabeled document/web images, followed by autoregressive supervised pre-training on a small amount of high-quality data. By utilizing "multi-decoder weight merging + ensemble with SigLIP2," the encoder captures both structural-spatial information and general semantics, outperforming SigLIP2 by approximately 10.5% / 5% on document recognition, web localization, and Mind2Web Agent tasks.

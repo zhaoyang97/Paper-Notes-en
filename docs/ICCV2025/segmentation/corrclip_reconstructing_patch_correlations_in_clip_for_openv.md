@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 9b716a9ebfe2ed0e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/corrclip_reconstructing_patch_correlations_in_clip_for_openv/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/corrclip_reconstructing_patch_correlations_in_clip_for_openv/) for clean math rendering, diagrams, and cross-venue search.
+
 # CorrCLIP: Reconstructing Patch Correlations in CLIP for Open-Vocabulary Semantic Segmentation
 
 **Conference**: ICCV 2025 (Oral)
 **arXiv**: [2411.10086](https://arxiv.org/abs/2411.10086)  
 **Code**: [https://github.com/zdk258/CorrCLIP](https://github.com/zdk258/CorrCLIP)  
 **Area**: Semantic Segmentation / Open-Vocabulary
-**Keywords**: open-vocabulary segmentation, CLIP, patch correlation, SAM, training-free, inter-class correlation
+**Keywords**: open-vocabulary segmentation, CLIP, patch correlation, SAM, training-free, inter-class correlation  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/corrclip_reconstructing_patch_correlations_in_clip_for_openv/](https://en.papernotes.org/ICCV2025/segmentation/corrclip_reconstructing_patch_correlations_in_clip_for_openv/)  
 
 ## TL;DR
 This paper identifies inter-class patch correlations in CLIP as the fundamental bottleneck for segmentation performance, and proposes CorrCLIP, which addresses this via SAM-constrained patch interaction scope (scope reconstruction), DINO-based similarity value reconstruction (value reconstruction), spatial/semantic feature refinement, and SAM mask post-processing. The method achieves an average mIoU improvement from 48.6% to 53.6% across 8 benchmarks under the training-free setting.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 50566d3edb1e26c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/aigc_detection/llm_vs_human_formal_syntax/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/aigc_detection/llm_vs_human_formal_syntax/) for clean math rendering, diagrams, and cross-venue search.
+
 # Comparing LLM-generated and human-authored news text using formal syntactic theory
 
 **Conference**: ACL 2025  
@@ -23,7 +26,8 @@ content_hash: 50566d3edb1e26c6
 **Authors**: Olga Zamaraeva, Dan Flickinger, Francis Bond, Carlos Gómez-Rodríguez  
 **Affiliations**: Universidade da Coruña, Independent Researcher, Palacký University at Olomouc  
 **Area**: AIGC Detection  
-**Keywords**: HPSG, English Resource Grammar, LLM text analysis, syntactic diversity, authorship analysis
+**Keywords**: HPSG, English Resource Grammar, LLM text analysis, syntactic diversity, authorship analysis  
+**Web**: [https://en.papernotes.org/ACL2025/aigc_detection/llm_vs_human_formal_syntax/](https://en.papernotes.org/ACL2025/aigc_detection/llm_vs_human_formal_syntax/)  
 
 ## TL;DR
 

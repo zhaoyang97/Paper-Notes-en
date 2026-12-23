@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f551414b02006e19
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/abbie_autoregressive_block-based_iterative_encoder_for_efficient_sequence_modeli/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/abbie_autoregressive_block-based_iterative_encoder_for_efficient_sequence_modeli/) for clean math rendering, diagrams, and cross-venue search.
+
 # AbbIE: Autoregressive Block-Based Iterative Encoder for Efficient Sequence Modeling
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.08567](https://arxiv.org/abs/2507.08567)  
 **Code**: None  
 **Area**: LLM Inference
-**Keywords**: recurrent Transformer, iterative encoder, test-time scaling, fixed point, upward generalization
+**Keywords**: recurrent Transformer, iterative encoder, test-time scaling, fixed point, upward generalization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/abbie_autoregressive_block-based_iterative_encoder_for_efficient_sequence_modeli/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/abbie_autoregressive_block-based_iterative_encoder_for_efficient_sequence_modeli/)  
 
 ## TL;DR
 This paper proposes AbbIE, an architecture that recursively iterates the intermediate layers (Body) of a decoder-only Transformer. Trained with only 2 iterations, AbbIE achieves upward generalization at inference time by increasing the number of iterations, surpassing standard Transformers on both language modeling perplexity and zero-shot ICL benchmarks, while serving as a drop-in replacement for standard Transformers.

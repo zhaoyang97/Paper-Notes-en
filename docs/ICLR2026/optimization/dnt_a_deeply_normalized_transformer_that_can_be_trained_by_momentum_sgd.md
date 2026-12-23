@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 5d759cc45488ad98
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/dnt_a_deeply_normalized_transformer_that_can_be_trained_by_momentum_sgd/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/dnt_a_deeply_normalized_transformer_that_can_be_trained_by_momentum_sgd/) for clean math rendering, diagrams, and cross-venue search.
+
 # DNT: a Deeply Normalized Transformer that can be trained by Momentum SGD
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 5d759cc45488ad98
 **Code**: TBD  
 **Area**: optimization  
 **Keywords**: Transformer Optimization, Momentum SGD, Normalization, Heavy-tailed Gradients, Jacobian Analysis  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/dnt_a_deeply_normalized_transformer_that_can_be_trained_by_momentum_sgd/](https://en.papernotes.org/ICLR2026/optimization/dnt_a_deeply_normalized_transformer_that_can_be_trained_by_momentum_sgd/)  
 
 ## TL;DR
 Starting from the analysis of the Jacobian matrix, this paper clarifies the source of "heavy-tailed gradients" during Transformer training. By redesigning the DNT architecture with normalization operators at appropriate positions (InputNorm + PreNorm + QKNorm + MidNorm), the authors enable training with vanilla momentum SGDW. The performance matches AdamW (ImageNet 81.5% vs 82.1%, OpenWebText val loss 2.849 vs 2.863) while saving half of the optimizer's memory.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 85c0fa476e4fa79e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_nlp/loopllm_transferable_energy-latency_attacks_in_llms_via_repetitive_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_nlp/loopllm_transferable_energy-latency_attacks_in_llms_via_repetitive_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # LoopLLM: Transferable Energy-Latency Attacks in LLMs via Repetitive Generation
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.07876](https://arxiv.org/abs/2511.07876)  
 **Code**: [https://github.com/neuron-insight-lab/LoopLLM](https://github.com/neuron-insight-lab/LoopLLM)  
 **Area**: LLM/NLP
-**Keywords**: energy-latency attack, repetitive generation, adversarial suffix, low-entropy loop, cross-model transferability
+**Keywords**: energy-latency attack, repetitive generation, adversarial suffix, low-entropy loop, cross-model transferability  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_nlp/loopllm_transferable_energy-latency_attacks_in_llms_via_repetitive_generation/](https://en.papernotes.org/AAAI2026/llm_nlp/loopllm_transferable_energy-latency_attacks_in_llms_via_repetitive_generation/)  
 
 ## TL;DR
 

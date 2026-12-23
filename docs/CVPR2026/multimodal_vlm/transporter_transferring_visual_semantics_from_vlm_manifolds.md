@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: edb3df3dd9510bc7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/transporter_transferring_visual_semantics_from_vlm_manifolds/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/transporter_transferring_visual_semantics_from_vlm_manifolds/) for clean math rendering, diagrams, and cross-venue search.
+
 # TRANSPORTER: Transferring Visual Semantics from VLM Manifolds
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Stergiou_TRANSPORTER_Transferring_Visual_Semantics_from_VLM_Manifolds_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://alexandrosstergiou.github.io/TRANSPORTER)  
 **Area**: Model Interpretability / Video VLM / Generative Explanations  
-**Keywords**: VLM Interpretability, logits-to-video, Optimal Transport, concept vectors, text-to-video
+**Keywords**: VLM Interpretability, logits-to-video, Optimal Transport, concept vectors, text-to-video  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/transporter_transferring_visual_semantics_from_vlm_manifolds/](https://en.papernotes.org/CVPR2026/multimodal_vlm/transporter_transferring_visual_semantics_from_vlm_manifolds/)  
 
 ## TL;DR
 This paper proposes a new interpretability task called logits-to-video (L2V) and designs the VLM-agnostic TRANSPORTER. By using optimal transport to couple the visual latent space of a text-to-video generator with the semantic embedding space of a VLM, and utilizing a set of learnable "concept vectors", it translates the logit divergence between two contrasting tokens in the VLM (e.g., happy $\leftrightarrow$ sad) into fine-grained attribute changes in the video. This directly and visually explains what the VLM is looking at using "generated videos".

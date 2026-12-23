@@ -10,12 +10,16 @@ date: 2026-05-08
 content_hash: b9998be8c9935597
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/sci-lora_mixture_of_scientific_loras_for_cross-domain_lay_paraphrasing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/sci-lora_mixture_of_scientific_loras_for_cross-domain_lay_paraphrasing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sci-LoRA: Mixture of Scientific LoRAs for Cross-Domain Lay Paraphrasing
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.18867](https://arxiv.org/abs/2505.18867)  
 **Code**: None  
 **Area**: Model Compression  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/sci-lora_mixture_of_scientific_loras_for_cross-domain_lay_paraphrasing/](https://en.papernotes.org/ACL2025/model_compression/sci-lora_mixture_of_scientific_loras_for_cross-domain_lay_paraphrasing/)  
 
 ## TL;DR
 

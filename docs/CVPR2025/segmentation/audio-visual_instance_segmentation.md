@@ -9,7 +9,13 @@ tags:
 date: 2023-10-27
 content_hash: bd2c9f4f09139cd7
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/audio-visual_instance_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/audio-visual_instance_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Audio-Visual Instance Segmentation
+
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/audio-visual_instance_segmentation/](https://en.papernotes.org/CVPR2025/segmentation/audio-visual_instance_segmentation/)  
 
 ## TL;DR
 

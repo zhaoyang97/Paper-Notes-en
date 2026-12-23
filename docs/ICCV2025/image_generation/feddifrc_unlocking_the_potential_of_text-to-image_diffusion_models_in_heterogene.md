@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a06eff1b7ae4f8fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/feddifrc_unlocking_the_potential_of_text-to-image_diffusion_models_in_heterogene/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/feddifrc_unlocking_the_potential_of_text-to-image_diffusion_models_in_heterogene/) for clean math rendering, diagrams, and cross-venue search.
+
 # FedDifRC: Unlocking the Potential of Text-to-Image Diffusion Models in Heterogeneous Federated Learning
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.06482](https://arxiv.org/abs/2507.06482)  
 **Code**: [https://github.com/hwang52/FedDifRC](https://github.com/hwang52/FedDifRC)  
 **Area**: Image Generation
-**Keywords**: Federated Learning, Data Heterogeneity, Diffusion Model Representations, Contrastive Learning, Consistency Regularization
+**Keywords**: Federated Learning, Data Heterogeneity, Diffusion Model Representations, Contrastive Learning, Consistency Regularization  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/feddifrc_unlocking_the_potential_of_text-to-image_diffusion_models_in_heterogene/](https://en.papernotes.org/ICCV2025/image_generation/feddifrc_unlocking_the_potential_of_text-to-image_diffusion_models_in_heterogene/)  
 
 ## TL;DR
 

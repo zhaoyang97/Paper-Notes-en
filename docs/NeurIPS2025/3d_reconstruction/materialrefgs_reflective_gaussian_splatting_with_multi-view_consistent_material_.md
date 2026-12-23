@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aff6ba59ade46bbe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/materialrefgs_reflective_gaussian_splatting_with_multi-view_consistent_material_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/materialrefgs_reflective_gaussian_splatting_with_multi-view_consistent_material_/) for clean math rendering, diagrams, and cross-venue search.
+
 # MaterialRefGS: Reflective Gaussian Splatting with Multi-view Consistent Material Inference
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.11387](https://arxiv.org/abs/2510.11387)  
 **Code**: [Project Page](https://wen-yuan-zhang.github.io/MaterialRefGS)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Gaussian splatting, reflection modeling, multi-view consistency, PBR, illumination decomposition
+**Keywords**: Gaussian splatting, reflection modeling, multi-view consistency, PBR, illumination decomposition  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_reconstruction/materialrefgs_reflective_gaussian_splatting_with_multi-view_consistent_material_/](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/materialrefgs_reflective_gaussian_splatting_with_multi-view_consistent_material_/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: c9d8a5dab7e0e6c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/conformal_prediction_for_causal_effects_of_continuous_treatments/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/conformal_prediction_for_causal_effects_of_continuous_treatments/) for clean math rendering, diagrams, and cross-venue search.
+
 # Conformal Prediction for Causal Effects of Continuous Treatments
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2407.03094](https://arxiv.org/abs/2407.03094)  
 **Code**: [GitHub](https://github.com/m-schroder/ContinuousCausalCP)  
 **Area**: Causal Inference / Conformal Prediction
-**Keywords**: conformal prediction, Continuous Treatment, Causal Inference, Propensity Score, Uncertainty Quantification, Potential Outcomes
+**Keywords**: conformal prediction, Continuous Treatment, Causal Inference, Propensity Score, Uncertainty Quantification, Potential Outcomes  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/conformal_prediction_for_causal_effects_of_continuous_treatments/](https://en.papernotes.org/NeurIPS2025/optimization/conformal_prediction_for_causal_effects_of_continuous_treatments/)  
 
 ## TL;DR
 

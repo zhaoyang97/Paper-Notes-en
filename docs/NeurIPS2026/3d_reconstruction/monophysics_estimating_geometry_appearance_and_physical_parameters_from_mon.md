@@ -13,13 +13,17 @@ tags:
 content_hash: 6ba70058cb260d02
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/3d_reconstruction/monophysics_estimating_geometry_appearance_and_physical_parameters_from_mon/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/3d_reconstruction/monophysics_estimating_geometry_appearance_and_physical_parameters_from_mon/) for clean math rendering, diagrams, and cross-venue search.
+
 # MonoPhysics: Estimating Geometry, Appearance, and Physical Parameters from Monocular Videos
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.30320](https://arxiv.org/abs/2605.30320)  
 **Code**: [https://daniel03c1.github.io/MonoPhysics/](https://daniel03c1.github.io/MonoPhysics/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: monocular inverse physics, differentiable MPM simulation, 3D Gaussian Splatting, scale reparameterization, differentiable position map
+**Keywords**: monocular inverse physics, differentiable MPM simulation, 3D Gaussian Splatting, scale reparameterization, differentiable position map  
+**Web**: [https://en.papernotes.org/NeurIPS2026/3d_reconstruction/monophysics_estimating_geometry_appearance_and_physical_parameters_from_mon/](https://en.papernotes.org/NeurIPS2026/3d_reconstruction/monophysics_estimating_geometry_appearance_and_physical_parameters_from_mon/)  
 
 ## TL;DR
 

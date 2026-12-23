@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 962429b1a54bddc8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/versecrafter_dynamic_realistic_video_world_model_with_4d_geometric_control/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/versecrafter_dynamic_realistic_video_world_model_with_4d_geometric_control/) for clean math rendering, diagrams, and cross-venue search.
+
 # VerseCrafter: Dynamic Realistic Video World Model with 4D Geometric Control
 
 **Conference**: CVPR 2026  
 **arXiv**: [2601.05138](https://arxiv.org/abs/2601.05138)  
 **Code**: [https://sixiaozheng.github.io/VerseCrafter_page/](https://sixiaozheng.github.io/VerseCrafter_page/)  
 **Area**: Video Generation
-**Keywords**: Video World Model, 4D Geometric Control, 3D Gaussian Trajectory, Camera and Object Motion, Video Diffusion Model
+**Keywords**: Video World Model, 4D Geometric Control, 3D Gaussian Trajectory, Camera and Object Motion, Video Diffusion Model  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/versecrafter_dynamic_realistic_video_world_model_with_4d_geometric_control/](https://en.papernotes.org/CVPR2026/video_generation/versecrafter_dynamic_realistic_video_world_model_with_4d_geometric_control/)  
 
 ## TL;DR
 This paper proposes VerseCrafter, a video world model based on a 4D geometric control representation (static background point cloud + per-object 3D Gaussian trajectories). By injecting 4D control signals into a frozen Wan2.1-14B video diffusion model via a lightweight GeoAdapter, it achieves precise and decoupled control over camera and multi-object motions. Additionally, a large-scale real-world dataset, VerseControl4D, containing 35K samples, is constructed.

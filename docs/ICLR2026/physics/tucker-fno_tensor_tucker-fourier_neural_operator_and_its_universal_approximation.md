@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ddaac2aca1d8b3b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/tucker-fno_tensor_tucker-fourier_neural_operator_and_its_universal_approximation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/tucker-fno_tensor_tucker-fourier_neural_operator_and_its_universal_approximation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tucker-FNO: Tensor Tucker-Fourier Neural Operator and its Universal Approximation Theory
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UJvkXnuozY](https://openreview.net/forum?id=UJvkXnuozY)  
 **Code**: https://github.com/GuanchengZhou/Tucker-FNO  
 **Area**: Neural Operators / Scientific Computing / PDE Solving / Tensor Decomposition  
-**Keywords**: Fourier Neural Operator, Tucker Decomposition, Universal Approximation Theorem, High-dimensional PDEs, Implicit Neural Representation
+**Keywords**: Fourier Neural Operator, Tucker Decomposition, Universal Approximation Theorem, High-dimensional PDEs, Implicit Neural Representation  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/tucker-fno_tensor_tucker-fourier_neural_operator_and_its_universal_approximation/](https://en.papernotes.org/ICLR2026/physics/tucker-fno_tensor_tucker-fourier_neural_operator_and_its_universal_approximation/)  
 
 ## TL;DR
 This paper employs Tucker tensor decomposition to decompose high-dimensional Fourier Neural Operators (FNO) into a set of 1D FNOs, replacing $d$-dimensional FFTs with $d$ one-dimensional FFTs. This reduces the FFT complexity for 3D PDEs from $O(d_v n^3 \log n^3)$ to $O(3 d_v n \log n)$. This work provides the first proof that such tensor-decomposed FNOs still satisfy the Universal Approximation Theorem and achieves both faster and more accurate results in high-dimensional PDEs (Navier-Stokes / Plasticity / Burgers) and image/video signal recovery.

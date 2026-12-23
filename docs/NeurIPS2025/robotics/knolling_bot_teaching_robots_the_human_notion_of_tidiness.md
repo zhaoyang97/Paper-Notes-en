@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 8aaeeb9445c6c3c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/knolling_bot_teaching_robots_the_human_notion_of_tidiness/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/knolling_bot_teaching_robots_the_human_notion_of_tidiness/) for clean math rendering, diagrams, and cross-venue search.
+
 # Knolling Bot: Teaching Robots the Human Notion of Tidiness
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2310.04566](https://arxiv.org/abs/2310.04566)  
 **Code**: [https://github.com/yuhanghu/knolling](https://github.com/yuhanghu/knolling) (available, includes dataset and benchmark)  
 **Area**: Robotics
-**Keywords**: knolling, object arrangement, Transformer, GMM, self-supervised learning, autoregressive generation
+**Keywords**: knolling, object arrangement, Transformer, GMM, self-supervised learning, autoregressive generation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/knolling_bot_teaching_robots_the_human_notion_of_tidiness/](https://en.papernotes.org/NeurIPS2025/robotics/knolling_bot_teaching_robots_the_human_notion_of_tidiness/)  
 
 ## TL;DR
 

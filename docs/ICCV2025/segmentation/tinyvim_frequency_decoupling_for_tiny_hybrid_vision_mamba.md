@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dec64393e4162f51
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/tinyvim_frequency_decoupling_for_tiny_hybrid_vision_mamba/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/tinyvim_frequency_decoupling_for_tiny_hybrid_vision_mamba/) for clean math rendering, diagrams, and cross-venue search.
+
 # TinyViM: Frequency Decoupling for Tiny Hybrid Vision Mamba
 
 **Conference**: ICCV 2025
 **arXiv**: [2411.17473](https://arxiv.org/abs/2411.17473)  
 **Code**: [GitHub](https://github.com/xwmaxwma/TinyViM)  
 **Area**: Image Segmentation
-**Keywords**: Lightweight visual backbone, Mamba, frequency decoupling, Laplacian pyramid, high-low frequency separation
+**Keywords**: Lightweight visual backbone, Mamba, frequency decoupling, Laplacian pyramid, high-low frequency separation  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/tinyvim_frequency_decoupling_for_tiny_hybrid_vision_mamba/](https://en.papernotes.org/ICCV2025/segmentation/tinyvim_frequency_decoupling_for_tiny_hybrid_vision_mamba/)  
 
 ## TL;DR
 

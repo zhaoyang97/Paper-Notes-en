@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9e9753cc5bb472d3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/r4_nested_reasoning-retrieval_for_reward_modeling_in_role-playing_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/r4_nested_reasoning-retrieval_for_reward_modeling_in_role-playing_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # R4: Nested Reasoning-Retrieval for Reward Modeling in Role-Playing Agents
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=sWQSbVsPEz](https://openreview.net/forum?id=sWQSbVsPEz)  
 **Code**: TBD  
 **Area**: Alignment RLHF / Role-playing Dialogue / Reinforcement Learning  
-**Keywords**: Reward Modeling, Role-playing, Reasoning-Retrieval, GRPO, Preference Optimization
+**Keywords**: Reward Modeling, Role-playing, Reasoning-Retrieval, GRPO, Preference Optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/r4_nested_reasoning-retrieval_for_reward_modeling_in_role-playing_agents/](https://en.papernotes.org/ICLR2026/reinforcement_learning/r4_nested_reasoning-retrieval_for_reward_modeling_in_role-playing_agents/)  
 
 ## TL;DR
 R4 enables both the "Reward Model" and the "Role-playing Agent" to possess simultaneous **reasoning + retrieval** capabilities. The reward model rewrites the evaluation process into a structured reasoning chain with retrieval. Utilizing preference signals from this model, the dialogue agent is trained via GRPO, improving the character consistency of the 32B model on CharacterEval from 55.28 to 64.64, ranking first with a 68.2% win rate in human blind tests.

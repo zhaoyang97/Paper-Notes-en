@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 860ee8da950e3b9e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/mina_a_multilingual_llm-powered_legal_assistant_agent_for_bangladesh_for_empower/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/mina_a_multilingual_llm-powered_legal_assistant_agent_for_bangladesh_for_empower/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mina: A Multilingual LLM-Powered Legal Assistant Agent for Bangladesh
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2511.08605](https://arxiv.org/abs/2511.08605)  
 **Code**: [GitHub](https://github.com/)  
 **Area**: LLM Agent / Legal NLP  
-**Keywords**: Legal Assistant, Multilingual Agent, RAG, Bangladesh Law, Low-resource Languages
+**Keywords**: Legal Assistant, Multilingual Agent, RAG, Bangladesh Law, Low-resource Languages  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/mina_a_multilingual_llm-powered_legal_assistant_agent_for_bangladesh_for_empower/](https://en.papernotes.org/ACL2026/llm_agent/mina_a_multilingual_llm-powered_legal_assistant_agent_for_bangladesh_for_empower/)  
 
 ## TL;DR
 Mina is developed as a multilingual LLM legal assistant specifically for Bangladesh's legal landscape. By utilizing a two-stage RAG pipeline to accurately retrieve acts and sections, combined with a toolchain and multilingual embeddings, it achieved a $75\text{--}80\%$ passing rate in the Bangladesh Bar Council MCQ exams. The operational cost of legal consultation is reduced to only $0.12\text{--}0.61\%$ of traditional methods.

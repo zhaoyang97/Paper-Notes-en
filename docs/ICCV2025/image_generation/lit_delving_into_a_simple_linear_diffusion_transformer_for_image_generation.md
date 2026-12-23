@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: 4323cd3ccc3ef301
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/lit_delving_into_a_simple_linear_diffusion_transformer_for_image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/lit_delving_into_a_simple_linear_diffusion_transformer_for_image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # LiT: Delving into a Simple Linear Diffusion Transformer for Image Generation
+
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/lit_delving_into_a_simple_linear_diffusion_transformer_for_image_generation/](https://en.papernotes.org/ICCV2025/image_generation/lit_delving_into_a_simple_linear_diffusion_transformer_for_image_generation/)  
 
 | Info | Content |
 |------|------|

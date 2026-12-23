@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d5749f94f69354a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_reasoning/mathsmith_towards_extremely_hard_mathematical_reasoning_by_forging_synthetic_pro/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_reasoning/mathsmith_towards_extremely_hard_mathematical_reasoning_by_forging_synthetic_pro/) for clean math rendering, diagrams, and cross-venue search.
+
 # MathSmith: Towards Extremely Hard Mathematical Reasoning by Forging Synthetic Problems with a Reinforced Policy
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.05592](https://arxiv.org/abs/2508.05592)  
 **Code**: [https://github.com/Jasaxion/MathSmith](https://github.com/Jasaxion/MathSmith)  
 **Area**: Reinforcement Learning
-**Keywords**: Mathematical Reasoning, Synthetic Data, Reinforcement Learning, Large Language Models, Difficulty Control
+**Keywords**: Mathematical Reasoning, Synthetic Data, Reinforcement Learning, Large Language Models, Difficulty Control  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_reasoning/mathsmith_towards_extremely_hard_mathematical_reasoning_by_forging_synthetic_pro/](https://en.papernotes.org/AAAI2026/llm_reasoning/mathsmith_towards_extremely_hard_mathematical_reasoning_by_forging_synthetic_pro/)  
 
 ## TL;DR
 

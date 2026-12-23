@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7517f613acf1145e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/deformable_gaussian_occupancy_decoupling_rigid_and_nonrigid_motion_with_factoriz/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/deformable_gaussian_occupancy_decoupling_rigid_and_nonrigid_motion_with_factoriz/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deformable Gaussian Occupancy: Decoupling Rigid and Nonrigid Motion with Factorized Distillation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 7517f613acf1145e
 **Code**: https://github.com/vita-epfl/DeGO (Yes)  
 **Area**: Autonomous Driving / 3D Occupancy Prediction / Gaussian Splatting  
 **Keywords**: Weakly-supervised occupancy prediction, Deformable Gaussians, Rigid/Non-rigid decoupling, 4D foundation model distillation, VGGT  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/deformable_gaussian_occupancy_decoupling_rigid_and_nonrigid_motion_with_factoriz/](https://en.papernotes.org/CVPR2026/autonomous_driving/deformable_gaussian_occupancy_decoupling_rigid_and_nonrigid_motion_with_factoriz/)  
 
 ## TL;DR
 DeGO introduces a "soft-rigid mask" for every 3D Gaussian in weakly-supervised camera-based occupancy prediction, allowing adaptive selection between "rigid displacement" and "non-rigid deformation." By distilling factorized cross-camera and cross-frame features from the VGGT 4D foundation model, it achieves a 10.9% improvement in overall mIoU and a 13.5% increase in human-centric metrics on Occ3D-NuScenes.

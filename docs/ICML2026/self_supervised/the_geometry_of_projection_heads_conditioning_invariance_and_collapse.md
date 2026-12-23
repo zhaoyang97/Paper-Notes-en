@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 15feb64d8ebc23c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/self_supervised/the_geometry_of_projection_heads_conditioning_invariance_and_collapse/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/self_supervised/the_geometry_of_projection_heads_conditioning_invariance_and_collapse/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Geometry of Projection Heads: Conditioning, Invariance and Collapse
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.17180](https://arxiv.org/abs/2605.17180)  
 **Code**: TBD  
 **Area**: Self-Supervised Learning / Representation Learning Theory  
-**Keywords**: Projection Head, Self-Supervised Learning, Riemannian Geometry, Representation Collapse, Invariance
+**Keywords**: Projection Head, Self-Supervised Learning, Riemannian Geometry, Representation Collapse, Invariance  
+**Web**: [https://en.papernotes.org/ICML2026/self_supervised/the_geometry_of_projection_heads_conditioning_invariance_and_collapse/](https://en.papernotes.org/ICML2026/self_supervised/the_geometry_of_projection_heads_conditioning_invariance_and_collapse/)  
 
 ## TL;DR
 This paper analyzes projection heads in self-supervised learning as trainable metric tensors from a Riemannian geometry perspective. It demonstrates that their role is to dynamically whiten the optimization landscape, escape collapse saddle points via negative curvature from smooth activations, and induce metric singularities along data augmentation directions—collectively explaining the long-standing mystery of why these heads are "required during training but discarded for inference."

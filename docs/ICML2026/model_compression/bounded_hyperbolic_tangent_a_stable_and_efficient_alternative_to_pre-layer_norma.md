@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0451775add2794d4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/bounded_hyperbolic_tangent_a_stable_and_efficient_alternative_to_pre-layer_norma/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/bounded_hyperbolic_tangent_a_stable_and_efficient_alternative_to_pre-layer_norma/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bounded Hyperbolic Tangent: A Stable and Efficient Alternative to Pre-Layer Normalization in Large Language Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.09719](https://arxiv.org/abs/2601.09719)  
 **Code**: https://github.com/MLAI-Yonsei/BHyT  
 **Area**: LLM Efficiency  
-**Keywords**: Normalization alternative, Transformer stability, Training efficiency, Variance propagation, Depth scaling
+**Keywords**: Normalization alternative, Transformer stability, Training efficiency, Variance propagation, Depth scaling  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/bounded_hyperbolic_tangent_a_stable_and_efficient_alternative_to_pre-layer_norma/](https://en.papernotes.org/ICML2026/model_compression/bounded_hyperbolic_tangent_a_stable_and_efficient_alternative_to_pre-layer_norma/)  
 
 ## TL;DR
 

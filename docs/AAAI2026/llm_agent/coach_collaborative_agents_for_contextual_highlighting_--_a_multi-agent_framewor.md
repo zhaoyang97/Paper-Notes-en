@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 242e303cbf7c9246
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_agent/coach_collaborative_agents_for_contextual_highlighting_--_a_multi-agent_framewor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_agent/coach_collaborative_agents_for_contextual_highlighting_--_a_multi-agent_framewor/) for clean math rendering, diagrams, and cross-venue search.
+
 # COACH: Collaborative Agents for Contextual Highlighting -- A Multi-Agent Framework for Sports Video Analysis
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.01853](https://arxiv.org/abs/2512.01853)  
 **Code**: [Project Page](https://aiden1020.github.io/COACH-project-page/)  
 **Area**: LLM Agent  
-**Keywords**: Multi-Agent Systems, Video QA, Video Summarization, Structured Chain-of-Thought, Role Specialization
+**Keywords**: Multi-Agent Systems, Video QA, Video Summarization, Structured Chain-of-Thought, Role Specialization  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_agent/coach_collaborative_agents_for_contextual_highlighting_--_a_multi-agent_framewor/](https://en.papernotes.org/AAAI2026/llm_agent/coach_collaborative_agents_for_contextual_highlighting_--_a_multi-agent_framewor/)  
 
 ## TL;DR
 

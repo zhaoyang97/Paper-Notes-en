@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bd08e1b5b1e72b00
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/proxyfl_a_proxy-guided_framework_for_federated_semi-supervised_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/proxyfl_a_proxy-guided_framework_for_federated_semi-supervised_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # ProxyFL: A Proxy-Guided Framework for Federated Semi-Supervised Learning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.21078](https://arxiv.org/abs/2602.21078)  
 **Code**: [DuowenC/FSSLlib](https://github.com/DuowenC/FSSLlib)  
 **Area**: Safety  
-**Keywords**: Federated Learning, Semi-Supervised Learning, Data Heterogeneity, Proxy Learning, Pseudo-labeling
+**Keywords**: Federated Learning, Semi-Supervised Learning, Data Heterogeneity, Proxy Learning, Pseudo-labeling  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/proxyfl_a_proxy-guided_framework_for_federated_semi-supervised_learning/](https://en.papernotes.org/CVPR2026/llm_safety/proxyfl_a_proxy-guided_framework_for_federated_semi-supervised_learning/)  
 
 ## TL;DR
 

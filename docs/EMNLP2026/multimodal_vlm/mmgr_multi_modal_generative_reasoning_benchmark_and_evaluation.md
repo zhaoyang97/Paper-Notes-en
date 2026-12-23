@@ -15,13 +15,17 @@ date: 2026-11-10
 content_hash: e755be8ad2986b9a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/multimodal_vlm/mmgr_multi_modal_generative_reasoning_benchmark_and_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/multimodal_vlm/mmgr_multi_modal_generative_reasoning_benchmark_and_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # MMGR: Multi-Modal Generative Reasoning Benchmark and Evaluation
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1166/)  
 **Code**: [https://github.com/Zefan-Cai/MMGR](https://github.com/Zefan-Cai/MMGR)  
 **Area**: Multimodal VLMs  
-**Keywords**: Multimodal Generative Reasoning, Video Generation Evaluation, Embodied Navigation Generation, Process-Aware Verification, Gated Evaluation Protocol
+**Keywords**: Multimodal Generative Reasoning, Video Generation Evaluation, Embodied Navigation Generation, Process-Aware Verification, Gated Evaluation Protocol  
+**Web**: [https://en.papernotes.org/EMNLP2026/multimodal_vlm/mmgr_multi_modal_generative_reasoning_benchmark_and_evaluation/](https://en.papernotes.org/EMNLP2026/multimodal_vlm/mmgr_multi_modal_generative_reasoning_benchmark_and_evaluation/)  
 
 ## TL;DR
 MMGR is the first unified cross-modal benchmark assessing the grounded reasoning capabilities of video, image, and language generative models across 10 tasks in Abstract Reasoning, Embodied Navigation, and Physical Commonsense (1,853 instances), employing process-aware chain-of-frame criteria and deterministic gated checks to demonstrate that visual fluency does not entail genuine reasoning.

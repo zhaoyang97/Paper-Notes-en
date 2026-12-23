@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3861a961d7e566cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/graph_learning/relieving_the_over-aggregating_effect_in_graph_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/graph_learning/relieving_the_over-aggregating_effect_in_graph_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Relieving the Over-Aggregating Effect in Graph Transformers
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.21267](https://arxiv.org/abs/2510.21267)  
 **Code**: [https://github.com/sunjss/over-aggregating](https://github.com/sunjss/over-aggregating)  
 **Area**: Graph Learning / Graph Transformer
-**Keywords**: Over-Aggregating, Graph Transformer, Attention Entropy, Wideformer, Linear Attention
+**Keywords**: Over-Aggregating, Graph Transformer, Attention Entropy, Wideformer, Linear Attention  
+**Web**: [https://en.papernotes.org/NeurIPS2025/graph_learning/relieving_the_over-aggregating_effect_in_graph_transformers/](https://en.papernotes.org/NeurIPS2025/graph_learning/relieving_the_over-aggregating_effect_in_graph_transformers/)  
 
 ## TL;DR
 This paper identifies the *over-aggregating* phenomenon in Graph Transformers—wherein a large number of nodes are aggregated with near-uniform attention scores, diluting critical information—and proposes Wideformer, which alleviates this issue via divided aggregation and guided attention. As a plug-and-play module, Wideformer consistently improves backbone model performance across 13 datasets.

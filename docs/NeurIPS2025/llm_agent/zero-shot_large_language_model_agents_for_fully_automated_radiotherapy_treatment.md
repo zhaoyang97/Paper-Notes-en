@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 4ca1e301c8f539cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_agent/zero-shot_large_language_model_agents_for_fully_automated_radiotherapy_treatment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_agent/zero-shot_large_language_model_agents_for_fully_automated_radiotherapy_treatment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Zero-Shot Large Language Model Agents for Fully Automated Radiotherapy Treatment Planning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.11754](https://arxiv.org/abs/2510.11754)  
 **Code**: None  
 **Area**: LLM Agent / Medical AI
-**Keywords**: LLM Agent, radiotherapy treatment planning, zero-shot reasoning, IMRT, inverse optimization
+**Keywords**: LLM Agent, radiotherapy treatment planning, zero-shot reasoning, IMRT, inverse optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_agent/zero-shot_large_language_model_agents_for_fully_automated_radiotherapy_treatment/](https://en.papernotes.org/NeurIPS2025/llm_agent/zero-shot_large_language_model_agents_for_fully_automated_radiotherapy_treatment/)  
 
 ## TL;DR
 

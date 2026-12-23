@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f365a012bf9f2bc8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/recommender/behavior_tokens_speak_louder_disentangled_explainable_recommendation_with_behavi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/recommender/behavior_tokens_speak_louder_disentangled_explainable_recommendation_with_behavi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Behavior Tokens Speak Louder: Disentangled Explainable Recommendation with Behavior Vocabulary
 
 **Conference**: AAAI2026  
@@ -22,6 +25,7 @@ content_hash: f365a012bf9f2bc8
 **Code**: [fxsxjtu/BEAT](https://github.com/fxsxjtu/BEAT)  
 **Area**: Recommender Systems  
 **Keywords**: Explainable Recommendation, Behavior Tokenization, VQ-VAE, LLM, Disentangled Representation  
+**Web**: [https://en.papernotes.org/AAAI2026/recommender/behavior_tokens_speak_louder_disentangled_explainable_recommendation_with_behavi/](https://en.papernotes.org/AAAI2026/recommender/behavior_tokens_speak_louder_disentangled_explainable_recommendation_with_behavi/)  
 
 ## TL;DR
 This paper proposes BEAT, a framework that discretizes user/item behavior representations into interpretable behavior tokens via vector-quantized autoencoders, and aligns collaborative filtering signals to the semantic space of a frozen LLM through multi-level semantic supervision, enabling zero-shot explainable recommendation.

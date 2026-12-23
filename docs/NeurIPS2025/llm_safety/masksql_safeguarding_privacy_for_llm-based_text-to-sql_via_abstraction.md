@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5ae1155160c4ed09
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/masksql_safeguarding_privacy_for_llm-based_text-to-sql_via_abstraction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/masksql_safeguarding_privacy_for_llm-based_text-to-sql_via_abstraction/) for clean math rendering, diagrams, and cross-venue search.
+
 # MaskSQL: Safeguarding Privacy for LLM-Based Text-to-SQL via Abstraction
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2509.23459](https://arxiv.org/abs/2509.23459)  
 **Code**: [https://github.com/sepideh-abedini/MaskSQL](https://github.com/sepideh-abedini/MaskSQL)  
 **Area**: AI Security / Privacy Protection  
-**Keywords**: Text-to-SQL, Privacy Protection, Prompt Abstraction, LLM-SLM Hybrid, Database Security
+**Keywords**: Text-to-SQL, Privacy Protection, Prompt Abstraction, LLM-SLM Hybrid, Database Security  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/masksql_safeguarding_privacy_for_llm-based_text-to-sql_via_abstraction/](https://en.papernotes.org/NeurIPS2025/llm_safety/masksql_safeguarding_privacy_for_llm-based_text-to-sql_via_abstraction/)  
 
 ## TL;DR
 

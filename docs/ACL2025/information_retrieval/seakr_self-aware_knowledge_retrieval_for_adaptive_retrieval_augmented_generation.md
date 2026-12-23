@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1dbd879b1d32fc4e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/seakr_self-aware_knowledge_retrieval_for_adaptive_retrieval_augmented_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/seakr_self-aware_knowledge_retrieval_for_adaptive_retrieval_augmented_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SeaKR: Self-aware Knowledge Retrieval for Adaptive Retrieval Augmented Generation
 
 **Conference**: ACL 2025  
 **arXiv**: [2406.19215](https://arxiv.org/abs/2406.19215)  
 **Code**: Open-sourced (GitHub)  
 **Area**: RAG / Retrieval-Augmented Generation  
-**Keywords**: Adaptive Retrieval, Self-aware Uncertainty, Internal States, Knowledge Re-ranking, Iterative Reasoning
+**Keywords**: Adaptive Retrieval, Self-aware Uncertainty, Internal States, Knowledge Re-ranking, Iterative Reasoning  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/seakr_self-aware_knowledge_retrieval_for_adaptive_retrieval_augmented_generation/](https://en.papernotes.org/ACL2025/information_retrieval/seakr_self-aware_knowledge_retrieval_for_adaptive_retrieval_augmented_generation/)  
 
 ## TL;DR
 

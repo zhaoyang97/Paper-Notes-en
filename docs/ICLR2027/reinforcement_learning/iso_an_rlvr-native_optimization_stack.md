@@ -14,13 +14,17 @@ content_hash: a059be5f584dcbad
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/reinforcement_learning/iso_an_rlvr-native_optimization_stack/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/reinforcement_learning/iso_an_rlvr-native_optimization_stack/) for clean math rendering, diagrams, and cross-venue search.
+
 # ISO: An RLVR-Native Optimization Stack
 
 **Conference**: ICLR 2027  
 **arXiv**: [2607.19331](https://arxiv.org/abs/2607.19331)  
 **OpenReview**: [https://openreview.net/forum?id=7TlYUWak6o](https://openreview.net/forum?id=7TlYUWak6o)  
 **Area**: Reinforcement Learning  
-**Keywords**: RLVR, Isospectral Optimization, Stiefel Manifold, Model Merging, Optimizer Design
+**Keywords**: RLVR, Isospectral Optimization, Stiefel Manifold, Model Merging, Optimizer Design  
+**Web**: [https://en.papernotes.org/ICLR2027/reinforcement_learning/iso_an_rlvr-native_optimization_stack/](https://en.papernotes.org/ICLR2027/reinforcement_learning/iso_an_rlvr-native_optimization_stack/)  
 
 ## TL;DR
 This paper functionally validates spectral inheritance in RLVR—showing that base weight singular spectra can be reused while new capabilities are acquired by adapting both singular frames—and operationalizes it as Isospectral Optimization (ISO), a unified stack comprising a data-free specialist merger (ISO-Merger) and an online fixed-spectrum optimizer (ISO-Optimizer) that improves math, coding, and merging benchmarks while reaching AdamW's 400-update accuracy on Qwen3-4B-Base in 1.5x fewer updates and 34% less wall-clock time.

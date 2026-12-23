@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 8d99c53f84c82d2e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/dark3r_learning_structure_from_motion_in_the_dark/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/dark3r_learning_structure_from_motion_in_the_dark/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dark3R: Learning Structure from Motion in the Dark
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.05330](https://arxiv.org/abs/2603.05330)  
 **Code**: [Project Page](https://andrewguo.com/pub/dark3r)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Low-light 3D reconstruction, Structure from Motion, Knowledge Distillation, Feature Matching, Novel View Synthesis, NeRF
+**Keywords**: Low-light 3D reconstruction, Structure from Motion, Knowledge Distillation, Feature Matching, Novel View Synthesis, NeRF  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/dark3r_learning_structure_from_motion_in_the_dark/](https://en.papernotes.org/CVPR2026/localization_slam/dark3r_learning_structure_from_motion_in_the_dark/)  
 
 ## TL;DR
 

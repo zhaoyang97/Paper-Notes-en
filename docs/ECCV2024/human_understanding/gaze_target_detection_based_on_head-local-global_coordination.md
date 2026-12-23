@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: d2e1381a4cd706d6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/gaze_target_detection_based_on_head-local-global_coordination/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/gaze_target_detection_based_on_head-local-global_coordination/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gaze Target Detection Based on Head-Local-Global Coordination
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Gaze Target Detection, Head-Local-Global Coordination, Field of View, Multi-view Fusion, Gaze Prediction
+**Keywords**: Gaze Target Detection, Head-Local-Global Coordination, Field of View, Multi-view Fusion, Gaze Prediction  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/gaze_target_detection_based_on_head-local-global_coordination/](https://en.papernotes.org/ECCV2024/human_understanding/gaze_target_detection_based_on_head-local-global_coordination/)  
 
 ## TL;DR
 

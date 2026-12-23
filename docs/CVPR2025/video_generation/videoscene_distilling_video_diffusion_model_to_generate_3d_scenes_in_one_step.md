@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 082c58b9b5780b1e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/videoscene_distilling_video_diffusion_model_to_generate_3d_scenes_in_one_step/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/videoscene_distilling_video_diffusion_model_to_generate_3d_scenes_in_one_step/) for clean math rendering, diagrams, and cross-venue search.
+
 # VideoScene: Distilling Video Diffusion Model to Generate 3D Scenes in One Step
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.01956](https://arxiv.org/abs/2504.01956)  
 **Code**: [https://hanyang-21.github.io/VideoScene](https://hanyang-21.github.io/VideoScene)  
 **Area**: 3D Vision / Video Generation  
-**Keywords**: Video Diffusion Model Distillation, 3D Scene Generation, Consistency Distillation, Sparse View Reconstruction, Gaussian Splatting
+**Keywords**: Video Diffusion Model Distillation, 3D Scene Generation, Consistency Distillation, Sparse View Reconstruction, Gaussian Splatting  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/videoscene_distilling_video_diffusion_model_to_generate_3d_scenes_in_one_step/](https://en.papernotes.org/CVPR2025/video_generation/videoscene_distilling_video_diffusion_model_to_generate_3d_scenes_in_one_step/)  
 
 ## TL;DR
 

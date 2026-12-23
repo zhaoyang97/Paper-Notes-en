@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: e0174b78d13da650
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/milr_improving_multimodal_image_generation_via_test-time_latent_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/milr_improving_multimodal_image_generation_via_test-time_latent_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # MILR: Improving Multimodal Image Generation via Test-Time Latent Reasoning
 
 **Conference**: ICLR 2026  
 **Code**: [https://github.com/spatigen/milr](https://github.com/spatigen/milr)  
 **Area**: Image Generation / Multimodal Reasoning  
 **Keywords**: Multimodal Image Generation, Test-Time Reasoning, Latent Space Reasoning, Policy Gradient, Unified Understanding and Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/milr_improving_multimodal_image_generation_via_test-time_latent_reasoning/](https://en.papernotes.org/ICLR2026/image_generation/milr_improving_multimodal_image_generation_via_test-time_latent_reasoning/)  
 
 ## TL;DR
 MILR migrates "reasoning-enhanced image generation" into a **unified latent vector space** shared by text and images. At test-time, it utilizes policy gradient (REINFORCE) in conjunction with image quality critics to jointly optimize intermediate representations of text/image tokens. Without modifying any model parameters, the method achieves SOTA performance across GenEval/T2I-CompBench/WISE, notably improving the base model by 80% on the knowledge-intensive WISE benchmark.

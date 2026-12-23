@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 437daf9923266ccb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_alignment/biasjailbreakanalyzing_ethical_biases_and_jailbreak_vulnerabilities_in_large_lan/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_alignment/biasjailbreakanalyzing_ethical_biases_and_jailbreak_vulnerabilities_in_large_lan/) for clean math rendering, diagrams, and cross-venue search.
+
 # BiasJailbreak: Analyzing Ethical Biases and Jailbreak Vulnerabilities in Large Language Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2410.13334](https://arxiv.org/abs/2410.13334)  
 **Code**: [GitHub](https://github.com/Isaac-theori/BiasJailbreak)  
 **Area**: LLM Alignment / AI Safety
-**Keywords**: Jailbreak Attack, Ethical Bias, Safety Alignment, Bias Exploitation, Defense Mechanism
+**Keywords**: Jailbreak Attack, Ethical Bias, Safety Alignment, Bias Exploitation, Defense Mechanism  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_alignment/biasjailbreakanalyzing_ethical_biases_and_jailbreak_vulnerabilities_in_large_lan/](https://en.papernotes.org/AAAI2026/llm_alignment/biasjailbreakanalyzing_ethical_biases_and_jailbreak_vulnerabilities_in_large_lan/)  
 
 ## TL;DR
 

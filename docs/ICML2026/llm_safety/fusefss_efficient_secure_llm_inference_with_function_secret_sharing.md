@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8799e779ae7e4016
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/fusefss_efficient_secure_llm_inference_with_function_secret_sharing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/fusefss_efficient_secure_llm_inference_with_function_secret_sharing/) for clean math rendering, diagrams, and cross-venue search.
+
 # FuseFSS: Efficient Secure LLM Inference with Function Secret Sharing
 
 **Conference**: ICML2026  
 **arXiv**: [2606.09551](https://arxiv.org/abs/2606.09551)  
 **Code**: To be confirmed  
 **Area**: Safety  
-**Keywords**: Secure Inference, Function Secret Sharing, Fixed-point Non-linear Operators, Compiler, Two-party Computation
+**Keywords**: Secure Inference, Function Secret Sharing, Fixed-point Non-linear Operators, Compiler, Two-party Computation  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/fusefss_efficient_secure_llm_inference_with_function_secret_sharing/](https://en.papernotes.org/ICML2026/llm_safety/fusefss_efficient_secure_llm_inference_with_function_secret_sharing/)  
 
 ## TL;DR
 FuseFSS replaces the paradigm of "handcrafting a dedicated secure protocol for every fixed-point non-linear operator" with a unified compiler. By defining a compact specification for each scalar operator (interval partitioning + low-degree polynomials + predicate bits), the compiler automatically generates two FSS calls: "one packed comparison + one vector interval lookup." Compared to the state-of-the-art FSS baseline Sigma, it achieves end-to-end speedups of 1.24×–1.50× on BERT/GPT, reduces online communication by 9%–16%, and produces smaller, faster keys.

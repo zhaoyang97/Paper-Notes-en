@@ -15,13 +15,17 @@ tags:
 content_hash: 527c6fd2e684b810
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_safety/skillharm_lifecycle_aware_skill_based_attacks_via_automated_construction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_safety/skillharm_lifecycle_aware_skill_based_attacks_via_automated_construction/) for clean math rendering, diagrams, and cross-venue search.
+
 # SkillHarm: Lifecycle-Aware Skill-Based Attacks via Automated Construction
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.948/)  
 **Code**: [https://github.com/OSU-NLP-Group/SkillHarm](https://github.com/OSU-NLP-Group/SkillHarm)  
 **Area**: Safety  
-**Keywords**: Agent Skills, Prompt Injection, Lifecycle Attacks, Automated Red-Teaming, Security Benchmark
+**Keywords**: Agent Skills, Prompt Injection, Lifecycle Attacks, Automated Red-Teaming, Security Benchmark  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_safety/skillharm_lifecycle_aware_skill_based_attacks_via_automated_construction/](https://en.papernotes.org/EMNLP2026/llm_safety/skillharm_lifecycle_aware_skill_based_attacks_via_automated_construction/)  
 
 ## TL;DR
 Addressing the blind spot that agent skills hold privileged execution access while lacking lifecycle security evaluations, this paper introduces SKILLHARM—the first benchmark covering both single-session fixed-payload poisoning and cross-session self-mutating attacks—using coding agents guided by natural-language harnesses to generate 879 high-quality attack samples with deterministic evaluators.

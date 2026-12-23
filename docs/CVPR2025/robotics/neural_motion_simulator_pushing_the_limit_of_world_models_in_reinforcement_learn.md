@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1b7c11288d76d92e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/robotics/neural_motion_simulator_pushing_the_limit_of_world_models_in_reinforcement_learn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/robotics/neural_motion_simulator_pushing_the_limit_of_world_models_in_reinforcement_learn/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Motion Simulator: Pushing the Limit of World Models in Reinforcement Learning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.07095](https://arxiv.org/abs/2504.07095)  
 **Code**: [https://oamics.github.io/mosim_page/](https://oamics.github.io/mosim_page/)  
 **Area**: Reinforcement Learning / World Models  
-**Keywords**: World Models, Neural Motion Simulator, Neural ODE, Rigid-Body Dynamics, Zero-Shot Reinforcement Learning
+**Keywords**: World Models, Neural Motion Simulator, Neural ODE, Rigid-Body Dynamics, Zero-Shot Reinforcement Learning  
+**Web**: [https://en.papernotes.org/CVPR2025/robotics/neural_motion_simulator_pushing_the_limit_of_world_models_in_reinforcement_learn/](https://en.papernotes.org/CVPR2025/robotics/neural_motion_simulator_pushing_the_limit_of_world_models_in_reinforcement_learn/)  
 
 ## TL;DR
 

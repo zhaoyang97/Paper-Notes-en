@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7877521de111cdd2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/learning_to_segment_for_vehicle_routing_problems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/learning_to_segment_for_vehicle_routing_problems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Segment for Vehicle Routing Problems
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 7877521de111cdd2
 **Code**: To be confirmed  
 **Area**: optimization  
 **Keywords**: Vehicle Routing Problem, Neural Combinatorial Optimization, Iterative Search Acceleration, Problem Decomposition, Autoregressive/Non-Autoregressive Models  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/learning_to_segment_for_vehicle_routing_problems/](https://en.papernotes.org/ICLR2026/optimization/learning_to_segment_for_vehicle_routing_problems/)  
 
 ## TL;DR
 The authors observe that during the search process of iterative VRP solvers, a large number of edges become "stable and unchanged" early on, and repeatedly optimizing them wastes computational resources. They propose the First-Segment-Then-Aggregate (FSTA) decomposition framework to aggregate stable segments into supernodes, allowing the solver to focus only on unstable parts. A neural network called L2Seg (with three variants: autoregressive, non-autoregressive, and synergistic) is trained to identify which segments to aggregate, accelerating SOTA solvers such as LKH-3, LNS, and L2D by 2~7 times.

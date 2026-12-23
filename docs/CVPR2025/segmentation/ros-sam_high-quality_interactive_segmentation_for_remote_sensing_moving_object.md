@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fe5e0bd5ac3c2c09
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/ros-sam_high-quality_interactive_segmentation_for_remote_sensing_moving_object/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/ros-sam_high-quality_interactive_segmentation_for_remote_sensing_moving_object/) for clean math rendering, diagrams, and cross-venue search.
+
 # ROS-SAM: High-Quality Interactive Segmentation for Remote Sensing Moving Object
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.12006](https://arxiv.org/abs/2503.12006)  
 **Code**: [github.com/ShanZard/ROS-SAM](https://github.com/ShanZard/ROS-SAM)  
 **Area**: Image Segmentation  
-**Keywords**: Remote sensing video, interactive segmentation, SAM fine-tuning, high-quality segmentation, domain adaptation
+**Keywords**: Remote sensing video, interactive segmentation, SAM fine-tuning, high-quality segmentation, domain adaptation  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/ros-sam_high-quality_interactive_segmentation_for_remote_sensing_moving_object/](https://en.papernotes.org/CVPR2025/segmentation/ros-sam_high-quality_interactive_segmentation_for_remote_sensing_moving_object/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ee10f2f1ef45e68c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/withanyone_toward_controllable_and_id_consistent_image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/withanyone_toward_controllable_and_id_consistent_image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # WithAnyone: Toward Controllable and ID Consistent Image Generation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=xFo13SaHQm](https://openreview.net/forum?id=xFo13SaHQm)  
 **Code**: https://doby-xu.github.io/WithAnyone/ (Available)  
 **Area**: Diffusion Models / Identity-Consistent Generation  
-**Keywords**: Identity Customization, Copy-paste Artifacts, Paired Dataset, Contrastive Learning, FLUX
+**Keywords**: Identity Customization, Copy-paste Artifacts, Paired Dataset, Contrastive Learning, FLUX  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/withanyone_toward_controllable_and_id_consistent_image_generation/](https://en.papernotes.org/ICLR2026/image_generation/withanyone_toward_controllable_and_id_consistent_image_generation/)  
 
 ## TL;DR
 To address the "copy-paste" artifact where models directly overlay reference faces onto outputs in identity-customized generation, this paper constructs MultiID-2M, a paired multi-person dataset of 500,000 images, and proposes MultiID-Bench, a benchmark capable of quantifying copy-paste. By utilizing paired training and an ID contrastive loss with extended negative samples, the authors develop WithAnyone (based on FLUX). It achieves the lowest copy-paste score in its class while maintaining the highest SimGT, effectively breaking the "more accurate similarity leads to more severe copying" trade-off.

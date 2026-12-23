@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 860c99d104c5196d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/adaem_an_adaptively_and_automated_extensible_measurement_of_llms_value_differenc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/adaem_an_adaptively_and_automated_extensible_measurement_of_llms_value_differenc/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdAEM: An Adaptively and Automated Extensible Measurement of LLMs' Value Difference
 
 **Conference**: ICLR 2026 (Oral)  
 **arXiv**: [2505.13531](https://arxiv.org/abs/2505.13531)  
 **Code**: [https://github.com/ValueCompass/AdAEM](https://github.com/ValueCompass/AdAEM)  
 **Area**: Interpretability  
-**Keywords**: LLM value evaluation, dynamic benchmarks, information theory optimization, Schwartz Value Theory, cultural differences
+**Keywords**: LLM value evaluation, dynamic benchmarks, information theory optimization, Schwartz Value Theory, cultural differences  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/adaem_an_adaptively_and_automated_extensible_measurement_of_llms_value_differenc/](https://en.papernotes.org/ICLR2026/interpretability/adaem_an_adaptively_and_automated_extensible_measurement_of_llms_value_differenc/)  
 
 ## TL;DR
 The authors propose AdAEM, an adaptive and self-extending LLM value assessment framework. It uses information theory optimization to automatically generate test questions that maximize the revelation of value differences between different LLMs, addressing the "information deficiency" problem of existing static benchmarks that fail to distinguish model value orientations.

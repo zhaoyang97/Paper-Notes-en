@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6d98fb4c041444f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/aigc_detection/ppm-clip_probabilistic_prompt_modeling_for_generalizable_ai-generated_image_dete/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/aigc_detection/ppm-clip_probabilistic_prompt_modeling_for_generalizable_ai-generated_image_dete/) for clean math rendering, diagrams, and cross-venue search.
+
 # PPM-CLIP: Probabilistic Prompt Modeling for Generalizable AI-Generated Image Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_PPM-CLIP_Probabilistic_Prompt_Modeling_for_Generalizable_AI-Generated_Image_Detection_CVPR_2026_paper.html)  
 **Code**: https://github.com/bandaidssssss/PPM_CLIP  
 **Area**: AIGC Detection / Multimodal VLM  
-**Keywords**: AI-Generated Image Detection, CLIP, Probabilistic Prompt, Normalizing Flow, Frequency-Domain Contrastive Learning
+**Keywords**: AI-Generated Image Detection, CLIP, Probabilistic Prompt, Normalizing Flow, Frequency-Domain Contrastive Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/aigc_detection/ppm-clip_probabilistic_prompt_modeling_for_generalizable_ai-generated_image_dete/](https://en.papernotes.org/CVPR2026/aigc_detection/ppm-clip_probabilistic_prompt_modeling_for_generalizable_ai-generated_image_dete/)  
 
 ## TL;DR
 PPM-CLIP replaces the "discriminative static boundary" paradigm with "generative probabilistic inference." It utilizes normalizing flows to generate a family of adaptive prompts (multiple hypotheses) for each image and determines the results by averaging cosine similarities to marginalize noise. Combined with frequency-guided patch-wise contrastive learning, it forces the CLIP encoder to capture high-frequency forgery traces, significantly outperforming SOTA in cross-generator generalization on Ojha, GenImage, and DRCT.

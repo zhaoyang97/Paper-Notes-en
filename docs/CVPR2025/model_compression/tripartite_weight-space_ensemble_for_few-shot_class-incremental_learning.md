@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7289e161748f2408
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/model_compression/tripartite_weight-space_ensemble_for_few-shot_class-incremental_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/model_compression/tripartite_weight-space_ensemble_for_few-shot_class-incremental_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tripartite Weight-Space Ensemble for Few-Shot Class-Incremental Learning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2506.15720](https://arxiv.org/abs/2506.15720)  
 **Code**: None  
 **Area**: Continual Learning / Few-Shot Class-Incremental Learning  
-**Keywords**: Few-Shot Class-Incremental Learning, Weight-Space Ensemble, Knowledge Distillation, Catastrophic Forgetting, Data Augmentation
+**Keywords**: Few-Shot Class-Incremental Learning, Weight-Space Ensemble, Knowledge Distillation, Catastrophic Forgetting, Data Augmentation  
+**Web**: [https://en.papernotes.org/CVPR2025/model_compression/tripartite_weight-space_ensemble_for_few-shot_class-incremental_learning/](https://en.papernotes.org/CVPR2025/model_compression/tripartite_weight-space_ensemble_for_few-shot_class-incremental_learning/)  
 
 ## TL;DR
 

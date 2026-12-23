@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0d20910cb4e10974
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/dfki-mlt_at_semeval-2026_task_7_steering_multilingual_models_towards_cultural_kn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/dfki-mlt_at_semeval-2026_task_7_steering_multilingual_models_towards_cultural_kn/) for clean math rendering, diagrams, and cross-venue search.
+
 # DFKI-MLT at SemEval-2026 TASK 7: Steering Multilingual Models Towards Cultural Knowledge
 
 **Conference**: ACL2026  
 **arXiv**: [2605.23069](https://arxiv.org/abs/2605.23069)  
 **Code**: https://github.com/Yusser96/SemEval-2026-Track7  
 **Area**: Multilingual Models / Cultural Knowledge Evaluation  
-**Keywords**: activation steering, cultural awareness, FLORES, BLEnD, SemEval
+**Keywords**: activation steering, cultural awareness, FLORES, BLEnD, SemEval  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/dfki-mlt_at_semeval-2026_task_7_steering_multilingual_models_towards_cultural_kn/](https://en.papernotes.org/ACL2026/multilingual_mt/dfki-mlt_at_semeval-2026_task_7_steering_multilingual_models_towards_cultural_kn/)  
 
 ## TL;DR
 This SemEval system paper utilizes the FLORES parallel corpus to extract language directions and injects language steering vectors into the residual stream of multilingual LLMs during inference. The system achieved an official MCQ accuracy of 86.96% (7th out of 17 teams), though post-hoc analysis indicates that gains are highly sensitive to layers, prompts, models, and locales.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 53a838bd8cc8bb4d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/causal-steer_disentangled_continuous_style_control_without_parallel_corpora/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/causal-steer_disentangled_continuous_style_control_without_parallel_corpora/) for clean math rendering, diagrams, and cross-venue search.
+
 # Causal-Steer: Disentangled Continuous Style Control without Parallel Corpora
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 53a838bd8cc8bb4d
 **Code**: [https://github.com/APTX574/Causal-Steer](https://github.com/APTX574/Causal-Steer)  
 **Area**: LLM (Other)  
 **Keywords**: activation steering, style control, LoRA, causal intervention, contrastive learning, PCA denoising  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/causal-steer_disentangled_continuous_style_control_without_parallel_corpora/](https://en.papernotes.org/ICLR2026/llm_nlp/causal-steer_disentangled_continuous_style_control_without_parallel_corpora/)  
 
 ## TL;DR
 This paper proposes Causal-Steer: by treating LoRA as a "causal intervention," it computes the difference in activations with and without LoRA perturbations on the **same input**. This approach eliminates the need for parallel corpora and extracts a clean style vector. After PCA denoising and robust aggregation via geometric median, it achieves continuous, bidirectional, and linearly interpolatable style control for LLMs using a single scalar $\alpha$ during inference.

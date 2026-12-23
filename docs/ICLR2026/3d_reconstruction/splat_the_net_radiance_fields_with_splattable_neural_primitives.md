@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 842fe4b169046aba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/splat_the_net_radiance_fields_with_splattable_neural_primitives/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/splat_the_net_radiance_fields_with_splattable_neural_primitives/) for clean math rendering, diagrams, and cross-venue search.
+
 # Splat the Net: Radiance Fields with Splattable Neural Primitives
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 842fe4b169046aba
 **Paper**: [Project Page](https://vcai.mpi-inf.mpg.de/projects/SplatNet/)  
 **Code**: None (Project page only)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Radiance fields, neural primitives, splatting, closed-form integration, novel view synthesis
+**Keywords**: Radiance fields, neural primitives, splatting, closed-form integration, novel view synthesis  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/splat_the_net_radiance_fields_with_splattable_neural_primitives/](https://en.papernotes.org/ICLR2026/3d_reconstruction/splat_the_net_radiance_fields_with_splattable_neural_primitives/)  
 
 ## TL;DR
 This paper proposes "splattable neural primitives," where the density field of each primitive is represented by a shallow neural network (SIREN) bounded spatially by an ellipsoid. By deriving a **closed-form solution** for the density integral along view rays, the method maintains the high expressivity of neural representations while achieving the efficient splatting of 3DGS. It achieves quality and speed comparable to 3DGS using 10× fewer primitives and 6× fewer parameters for novel view synthesis.

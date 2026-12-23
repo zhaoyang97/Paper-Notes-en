@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 185cfbdd464b2c21
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/dont_throw_away_your_beams_improving_consistency-based_uncertainties_in_llms_via/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/dont_throw_away_your_beams_improving_consistency-based_uncertainties_in_llms_via/) for clean math rendering, diagrams, and cross-venue search.
+
 # Don't Throw Away Your Beams: Improving Consistency-based Uncertainties in LLMs via Beam Search
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 185cfbdd464b2c21
 **Code**: https://github.com/IINemo/lm-polygraph/tree/beam-uncertainty  
 **Area**: LLM Evaluation / Uncertainty Estimation  
 **Keywords**: LLM Uncertainty Estimation, Consistency Assessment, Beam Search, Short-answer QA, Prediction-Rejection  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/dont_throw_away_your_beams_improving_consistency-based_uncertainties_in_llms_via/](https://en.papernotes.org/ICLR2026/llm_evaluation/dont_throw_away_your_beams_improving_consistency-based_uncertainties_in_llms_via/)  
 
 ## TL;DR
 This paper points out that multinomial sampling in short-answer QA frequently repeats high-probability answers, leading to high variance in consistency-based uncertainty estimation. By replacing sampling candidates with probability-weighted beam search candidates, the authors demonstrate stable improvements in PRR, ROC-AUC, and PR-AUC across six QA datasets and six models.

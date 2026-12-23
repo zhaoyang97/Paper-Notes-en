@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7bf90af031b527ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/comparing_uniform_price_and_discriminatory_multi-unit_auctions_through_regret_mi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/comparing_uniform_price_and_discriminatory_multi-unit_auctions_through_regret_mi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Comparing Uniform Price and Discriminatory Multi-Unit Auctions through Regret Minimization
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.19591](https://arxiv.org/abs/2510.19591)  
 **Code**: None  
 **Area**: Reinforcement Learning
-**Keywords**: multi-unit auctions, online learning, regret minimization, uniform-price auction, discriminatory auction
+**Keywords**: multi-unit auctions, online learning, regret minimization, uniform-price auction, discriminatory auction  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/comparing_uniform_price_and_discriminatory_multi-unit_auctions_through_regret_mi/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/comparing_uniform_price_and_discriminatory_multi-unit_auctions_through_regret_mi/)  
 
 ## TL;DR
 

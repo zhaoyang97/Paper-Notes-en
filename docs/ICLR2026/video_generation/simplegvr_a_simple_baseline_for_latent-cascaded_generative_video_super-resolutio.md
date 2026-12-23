@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 92187c508b46a223
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/simplegvr_a_simple_baseline_for_latent-cascaded_generative_video_super-resolutio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/simplegvr_a_simple_baseline_for_latent-cascaded_generative_video_super-resolutio/) for clean math rendering, diagrams, and cross-venue search.
+
 # SimpleGVR: A Simple Baseline for Latent-Cascaded Generative Video Super-Resolution
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZnwBhBZhFb](https://openreview.net/forum?id=ZnwBhBZhFb)  
 **Code**: None (Project page provides visual comparisons)  
 **Area**: Video Generation / Video Super-Resolution / Diffusion Models  
-**Keywords**: Cascaded Video Generation, Latent Super-Resolution, Degradation Modeling, Rectified Flow, Long Video
+**Keywords**: Cascaded Video Generation, Latent Super-Resolution, Degradation Modeling, Rectified Flow, Long Video  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/simplegvr_a_simple_baseline_for_latent-cascaded_generative_video_super-resolutio/](https://en.papernotes.org/ICLR2026/video_generation/simplegvr_a_simple_baseline_for_latent-cascaded_generative_video_super-resolutio/)  
 
 ## TL;DR
 SimpleGVR moves the super-resolution (VSR) stage of cascaded text-to-video generation entirely into the latent space. By using a "latent upsampler" to eliminate redundant decoding/re-encoding and employing two AIGC-aligned degradation strategies along with three training optimizations, this lightweight diffusion VSR outperforms existing methods on AIGC100. Furthermore, the "512p + SR" cascaded scheme surpasses end-to-end 1080p generation in both quality and speed.

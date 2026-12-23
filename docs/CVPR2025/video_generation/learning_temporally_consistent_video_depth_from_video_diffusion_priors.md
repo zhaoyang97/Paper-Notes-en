@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b93e56232fca8902
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/learning_temporally_consistent_video_depth_from_video_diffusion_priors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/learning_temporally_consistent_video_depth_from_video_diffusion_priors/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Temporally Consistent Video Depth from Video Diffusion Priors
 
 **Conference**: CVPR 2025  
 **arXiv**: [2406.01493](https://arxiv.org/abs/2406.01493)  
 **Code**: [https://xdimlab.github.io/ChronoDepth](https://xdimlab.github.io/ChronoDepth)  
 **Area**: Video Generation  
-**Keywords**: Video Depth Estimation, Temporal Consistency, Video Diffusion Models, Context-Aware Inference, SVD Fine-Tuning
+**Keywords**: Video Depth Estimation, Temporal Consistency, Video Diffusion Models, Context-Aware Inference, SVD Fine-Tuning  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/learning_temporally_consistent_video_depth_from_video_diffusion_priors/](https://en.papernotes.org/CVPR2025/video_generation/learning_temporally_consistent_video_depth_from_video_diffusion_priors/)  
 
 ## TL;DR
 This work proposes ChronoDepth, a video depth estimation method based on Stable Video Diffusion (SVD). By independently sampling noise levels per frame during training and using noise-free preceding frames as context during inference (Consistent Context-Aware Strategy), the method achieves state-of-the-art (SOTA) temporal consistency while maintaining spatial accuracy, ranking first on average for the MFC metric.

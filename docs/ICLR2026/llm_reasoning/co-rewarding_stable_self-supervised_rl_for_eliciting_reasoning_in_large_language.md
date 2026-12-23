@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 72525b3cb7eabed3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/co-rewarding_stable_self-supervised_rl_for_eliciting_reasoning_in_large_language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/co-rewarding_stable_self-supervised_rl_for_eliciting_reasoning_in_large_language/) for clean math rendering, diagrams, and cross-venue search.
+
 # Co-rewarding: Stable Self-supervised RL for Eliciting Reasoning in Large Language Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2508.00410](https://arxiv.org/abs/2508.00410)  
 **Code**: [https://github.com/tmlr-group/Co-rewarding](https://github.com/tmlr-group/Co-rewarding)  
 **Area**: Reinforcement Learning  
-**Keywords**: Self-supervised RL, Label-free reasoning, Training collapse, GRPO, Contrastive learning
+**Keywords**: Self-supervised RL, Label-free reasoning, Training collapse, GRPO, Contrastive learning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/co-rewarding_stable_self-supervised_rl_for_eliciting_reasoning_in_large_language/](https://en.papernotes.org/ICLR2026/llm_reasoning/co-rewarding_stable_self-supervised_rl_for_eliciting_reasoning_in_large_language/)  
 
 ## TL;DR
 Co-rewarding proposes a self-supervised RL framework that addresses training collapse in self-rewarding RL through two complementary supervision mechanisms: data-side (cross-view consistency of paraphrased problems) and model-side (pseudo-labels from an EMA teacher model). Without human labels, it achieves or exceeds the performance of RLVR (with labels) on multiple mathematical reasoning benchmarks.

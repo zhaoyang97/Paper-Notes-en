@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1038f4f896f149ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/closing_the_safety_gap_surgical_concept_erasure_in_visual_autoregressive_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/closing_the_safety_gap_surgical_concept_erasure_in_visual_autoregressive_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Closing the Safety Gap: Surgical Concept Erasure in Visual Autoregressive Models
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 1038f4f896f149ac
 **Code**: https://github.com/ndhg1213/S-VARE  
 **Area**: Safety  
 **Keywords**: Concept Erasure, Visual Autoregressive Model, Text-to-Image Safety, NSFW Protection, Model Editing  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/closing_the_safety_gap_surgical_concept_erasure_in_visual_autoregressive_models/](https://en.papernotes.org/ICLR2026/llm_safety/closing_the_safety_gap_surgical_concept_erasure_in_visual_autoregressive_models/)  
 
 ## TL;DR
 This paper addresses the lack of safety concept erasure mechanisms in visual autoregressive (VAR) text-to-image models. It proposes VARE and S-VARE, utilizing auxiliary visual tokens to stabilize erasure training and employing filtered cross-entropy alongside preservation losses to achieve "surgical" concept erasure—removing target concepts while minimizing collateral damage to generation capabilities.

@@ -13,6 +13,9 @@ date: 2026-12-19
 content_hash: 149c573e564874b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_agent/divopd_spread_wide_look_close_for_asynchronous_on-policy_distillation_of_multi-t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_agent/divopd_spread_wide_look_close_for_asynchronous_on-policy_distillation_of_multi-t/) for clean math rendering, diagrams, and cross-venue search.
+
 # DivOPD: Spread Wide, Look Close for Asynchronous On-Policy Distillation of Multi-turn Agents
 
 **Conference**: ICLR 2027  
@@ -20,7 +23,8 @@ content_hash: 149c573e564874b2
 **OpenReview**: [https://openreview.net/forum?id=UVPZsieErl](https://openreview.net/forum?id=UVPZsieErl)  
 **Code**: [https://github.com/HanyangWang0418-oss/DivOPD](https://github.com/HanyangWang0418-oss/DivOPD)  
 **Area**: LLM Agent  
-**Keywords**: on-policy distillation, asynchronous multi-turn agents, batch composition, rollout coverage, bounded teacher recovery
+**Keywords**: on-policy distillation, asynchronous multi-turn agents, batch composition, rollout coverage, bounded teacher recovery  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_agent/divopd_spread_wide_look_close_for_asynchronous_on-policy_distillation_of_multi-t/](https://en.papernotes.org/ICLR2027/llm_agent/divopd_spread_wide_look_close_for_asynchronous_on-policy_distillation_of_multi-t/)  
 
 ## TL;DR
 To stop arrival-order batching in asynchronous multi-turn on-policy distillation from letting a few long rollouts monopolize updates while valid trajectories expire unused, DivOPD introduces a learner-side batch composer that filters dead rows, caps per-rollout first-pass slots, and prioritizes high-disagreement turns without altering the loss or optimizer, raising mean peak success rate across six settings from 77.4% to 84.4% with 1.84x trained-token and 1.87x trainer-GPU speedups (and 82.4% final-five SR with optional teacher recovery).

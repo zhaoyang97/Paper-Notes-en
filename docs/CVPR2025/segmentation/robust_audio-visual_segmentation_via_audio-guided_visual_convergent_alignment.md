@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 458245ce17f1561f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/robust_audio-visual_segmentation_via_audio-guided_visual_convergent_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/robust_audio-visual_segmentation_via_audio-guided_visual_convergent_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust Audio-Visual Segmentation via Audio-Guided Visual Convergent Alignment
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.12847](https://arxiv.org/abs/2503.12847)  
 **Code**: None  
 **Area**: Image Segmentation  
-**Keywords**: Audio-Visual Segmentation, Modality Alignment, Uncertainty Estimation, Contrastive Learning, Semantic Grouping
+**Keywords**: Audio-Visual Segmentation, Modality Alignment, Uncertainty Estimation, Contrastive Learning, Semantic Grouping  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/robust_audio-visual_segmentation_via_audio-guided_visual_convergent_alignment/](https://en.papernotes.org/CVPR2025/segmentation/robust_audio-visual_segmentation_via_audio-guided_visual_convergent_alignment/)  
 
 ## TL;DR
 

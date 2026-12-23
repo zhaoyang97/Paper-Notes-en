@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f69c1a76a1e1e4e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/compositional_generalization_from_learned_skills_via_cot_training_a_theoretical_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/compositional_generalization_from_learned_skills_via_cot_training_a_theoretical_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Compositional Generalization from Learned Skills via CoT Training: A Theoretical and Structural Analysis for Reasoning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2502.04667](https://arxiv.org/abs/2502.04667)  
 **Code**: [https://github.com/chen123CtrlS/T-CotMechanism](https://github.com/chen123CtrlS/T-CotMechanism)  
 **Area**: AI Safety / LLM Reasoning  
-**Keywords**: Compositional Generalization, Chain-of-Thought Training, Information-theoretic Generalization Bound, Reasoning Circuit, OOD Generalization
+**Keywords**: Compositional Generalization, Chain-of-Thought Training, Information-theoretic Generalization Bound, Reasoning Circuit, OOD Generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/compositional_generalization_from_learned_skills_via_cot_training_a_theoretical_/](https://en.papernotes.org/ICLR2026/llm_reasoning/compositional_generalization_from_learned_skills_via_cot_training_a_theoretical_/)  
 
 ## TL;DR
 This paper demonstrates through information-theoretic generalization bounds and interpretability analysis that the core mechanism of CoT training is **compositional generalization**: models learn to systematically combine simple learned skills to solve novel complex problems. This is internalized as a two-stage compositional reasoning circuit that extracts intermediate results at shallower layers, freeing deeper layers to focus on subsequent reasoning steps.

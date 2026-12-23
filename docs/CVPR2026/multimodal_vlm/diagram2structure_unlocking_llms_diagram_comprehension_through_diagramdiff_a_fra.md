@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3ffcb99bf08ab1c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/diagram2structure_unlocking_llms_diagram_comprehension_through_diagramdiff_a_fra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/diagram2structure_unlocking_llms_diagram_comprehension_through_diagramdiff_a_fra/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diagram2Structure: Unlocking LLMs' Diagram Comprehension through DiagramDiff, a Framework for Structuring Offline Diagrams
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hu_Diagram2Structure_Unlocking_LLMs_Diagram_Comprehension_through_DiagramDiff_a_Framework_for_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM / Document & Diagram Understanding  
-**Keywords**: Offline Diagram Understanding, Stroke Reconstruction, Instance-level Recognition, Diffusion-Enhanced GTN, LLM Diagram Q&A and Editing
+**Keywords**: Offline Diagram Understanding, Stroke Reconstruction, Instance-level Recognition, Diffusion-Enhanced GTN, LLM Diagram Q&A and Editing  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/diagram2structure_unlocking_llms_diagram_comprehension_through_diagramdiff_a_fra/](https://en.papernotes.org/CVPR2026/multimodal_vlm/diagram2structure_unlocking_llms_diagram_comprehension_through_diagramdiff_a_fra/)  
 
 ## TL;DR
 Addressing the pain point that LLMs fail to understand "offline diagrams in image formats (flowcharts/mind maps/state machines)", this paper proposes DiagramDiff. First, a high-precision **stroke reconstruction model** restores offline images to online stroke sequences. Then, a **diffusion-enhanced Graph Transformer Network (GTN) recognition model** performs instance-level stroke recognition. Finally, diagrams are converted into a standardized "node + edge" data structure and fed to the LLM, upgrading LLMs from simple Q&A engines to intelligent assistants capable of semantic reasoning, logical validation, and diagram editing, achieving SOTA results on reconstruction and recognition tasks.

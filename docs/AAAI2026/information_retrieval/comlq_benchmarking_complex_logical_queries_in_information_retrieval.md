@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6907e7d89e2d0a42
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/information_retrieval/comlq_benchmarking_complex_logical_queries_in_information_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/information_retrieval/comlq_benchmarking_complex_logical_queries_in_information_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # ComLQ: Benchmarking Complex Logical Queries in Information Retrieval
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.12004](https://arxiv.org/abs/2511.12004)  
 **Code**: [https://github.com/xgl-git/ComLQR-main](https://github.com/xgl-git/ComLQR-main)  
 **Area**: Information Retrieval / Benchmarking  
-**Keywords**: Complex logical queries, negation handling, subgraph-guided prompting, IR benchmark, first-order logic
+**Keywords**: Complex logical queries, negation handling, subgraph-guided prompting, IR benchmark, first-order logic  
+**Web**: [https://en.papernotes.org/AAAI2026/information_retrieval/comlq_benchmarking_complex_logical_queries_in_information_retrieval/](https://en.papernotes.org/AAAI2026/information_retrieval/comlq_benchmarking_complex_logical_queries_in_information_retrieval/)  
 
 ## TL;DR
 This paper introduces ComLQ, the first IR benchmark targeting complex logical queries spanning 14 query types (conjunction, disjunction, negation, and their combinations). It proposes a subgraph-guided LLM data synthesis pipeline and a negation consistency metric LSNC, revealing that existing retrievers suffer severely in logical reasoning—particularly in negation modeling.

@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 0b266ea00f30fbbd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/fhe-coder_benchmarking_secure_agentic_code_generation_for_fully_homomorphic_encr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/fhe-coder_benchmarking_secure_agentic_code_generation_for_fully_homomorphic_encr/) for clean math rendering, diagrams, and cross-venue search.
+
 # FHE-Coder: Benchmarking Secure Agentic Code Generation for Fully Homomorphic Encryption
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 0b266ea00f30fbbd
 **Code/Homepage**: [https://fhe-coder.github.io](https://fhe-coder.github.io)  
 **Area**: AI Agents for Code Generation / Privacy-Preserving Computing / Fully Homomorphic Encryption  
 **Keywords**: FHE, TFHE, CKKS, LLM Agent, RAG, Security Verification, Lattice Estimator  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/fhe-coder_benchmarking_secure_agentic_code_generation_for_fully_homomorphic_encr/](https://en.papernotes.org/ICLR2026/code_intelligence/fhe-coder_benchmarking_secure_agentic_code_generation_for_fully_homomorphic_encr/)  
 
 ## TL;DR
 To address the fatal blind spot where "LLM-generated FHE code is functional but cryptographically insecure," research introduces FHE-Coder, a three-stage agentic framework (Prompt Formalizer + Expert-Augmented RAG + Security Verifier). Accompanied by a new metric $Pass@1(func \ sec)$ and a 10-task benchmark, it enables various LLMs to consistently produce compilable, functionally correct, and verifiably secure homomorphic encryption code for TFHE/CKKS.

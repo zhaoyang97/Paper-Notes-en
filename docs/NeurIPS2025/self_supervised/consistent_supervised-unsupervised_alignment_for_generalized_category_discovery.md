@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9fa0f37d9d9632ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/self_supervised/consistent_supervised-unsupervised_alignment_for_generalized_category_discovery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/self_supervised/consistent_supervised-unsupervised_alignment_for_generalized_category_discovery/) for clean math rendering, diagrams, and cross-venue search.
+
 # Consistent Supervised-Unsupervised Alignment for Generalized Category Discovery
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2507.04725](https://arxiv.org/abs/2507.04725)  
 **Code**: None  
 **Area**: LLM Evaluation  
-**Keywords**: Generalized Category Discovery, Neural Collapse, ETF Prototype, Clustering Alignment, Pseudo-label Consistency
+**Keywords**: Generalized Category Discovery, Neural Collapse, ETF Prototype, Clustering Alignment, Pseudo-label Consistency  
+**Web**: [https://en.papernotes.org/NeurIPS2025/self_supervised/consistent_supervised-unsupervised_alignment_for_generalized_category_discovery/](https://en.papernotes.org/NeurIPS2025/self_supervised/consistent_supervised-unsupervised_alignment_for_generalized_category_discovery/)  
 
 ## TL;DR
 Proposes the NC-GCD framework, which establishes a unified optimization objective for both known and novel classes by pre-allocating fixed Equiangular Tight Frame (ETF) prototypes, and stabilizes pseudo-label assignment across iterations using a Semantic Consistency Matcher (SCM), significantly improving novel class discovery accuracy on 6 GCD benchmarks.

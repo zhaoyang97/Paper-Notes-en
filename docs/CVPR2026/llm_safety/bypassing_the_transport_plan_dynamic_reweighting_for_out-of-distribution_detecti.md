@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 75a4b39738ef78b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/bypassing_the_transport_plan_dynamic_reweighting_for_out-of-distribution_detecti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/bypassing_the_transport_plan_dynamic_reweighting_for_out-of-distribution_detecti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bypassing the Transport Plan: Dynamic Reweighting for Out-of-Distribution Detection with Optimal Transport
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 75a4b39738ef78b9
 **Code**: Not disclosed  
 **Area**: Safety  
 **Keywords**: OOD Detection, Optimal Transport, Semi-supervised Learning, Open-set SSL, Dynamic Reweighting  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/bypassing_the_transport_plan_dynamic_reweighting_for_out-of-distribution_detecti/](https://en.papernotes.org/CVPR2026/llm_safety/bypassing_the_transport_plan_dynamic_reweighting_for_out-of-distribution_detecti/)  
 
 ## TL;DR
 To address the lack of OOD labels in open-set semi-supervised learning, this paper proposes DREW: modeling batch-level OOD detection as Semi-Unbalanced Optimal Transport (SemiUOT). Through "dynamic reweighting," it is equivalently transformed into classical OT, allowing pseudo OOD scores to be directly read from the source distribution weights—bypassing the computation of the full transport plan $\pi$. This yields more accurate, faster pseudo-labels with theoretical error bounds to supervise the OOD detection head.

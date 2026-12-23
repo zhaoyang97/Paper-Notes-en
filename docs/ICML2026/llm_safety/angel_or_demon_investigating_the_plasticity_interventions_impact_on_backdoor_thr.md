@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 10c2d54f7fa9e065
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/angel_or_demon_investigating_the_plasticity_interventions_impact_on_backdoor_thr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/angel_or_demon_investigating_the_plasticity_interventions_impact_on_backdoor_thr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Angel or Demon: Investigating the Plasticity Interventions' Impact on Backdoor Threats in Deep Reinforcement Learning
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.14587](https://arxiv.org/abs/2605.14587)  
 **Code**: <https://github.com/maoubo/Plasticity>  
 **Area**: Safety  
-**Keywords**: DRL backdoor, plasticity intervention, SAM, loss landscape sharpness, robust backdoor injection
+**Keywords**: DRL backdoor, plasticity intervention, SAM, loss landscape sharpness, robust backdoor injection  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/angel_or_demon_investigating_the_plasticity_interventions_impact_on_backdoor_thr/](https://en.papernotes.org/ICML2026/llm_safety/angel_or_demon_investigating_the_plasticity_interventions_impact_on_backdoor_thr/)  
 
 ## TL;DR
 The authors provide the first systematic evaluation of the impact of 7 mainstream plasticity interventions (SAM, Shrink & Perturb, Weight Clip, SN, WD, LN, ReDo) on deep reinforcement learning (DRL) backdoor attacks through 14,664 experiments. It is discovered that only SAM acts as a "demon"—significantly intensifying backdoor threats. Consequently, the "Sweeper-Converter-Connector" robust backdoor injection framework is proposed, alongside a detection signal based on the sharpness of the loss landscape.

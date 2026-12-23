@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f69e51280c104556
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/dont_ignore_the_tail_decoupling_top-k_probabilities_for_efficient_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/dont_ignore_the_tail_decoupling_top-k_probabilities_for_efficient_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Don't Ignore the Tail: Decoupling top-K Probabilities for Efficient Language Model Distillation
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.20816](https://arxiv.org/abs/2602.20816)  
 **Code**: None  
 **Area**: Model Compression / LLM Distillation  
-**Keywords**: Knowledge Distillation, KL Divergence, Tail Probabilities, Pre-training Distillation, Causal Language Models
+**Keywords**: Knowledge Distillation, KL Divergence, Tail Probabilities, Pre-training Distillation, Causal Language Models  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/dont_ignore_the_tail_decoupling_top-k_probabilities_for_efficient_language_model/](https://en.papernotes.org/ICML2026/model_compression/dont_ignore_the_tail_decoupling_top-k_probabilities_for_efficient_language_model/)  
 
 ## TL;DR
 Ours proposes TAD (Tail-Aware Distillation): It explicitly decouples teacher top-$K$ probabilities from "tail" probabilities within the standard KD KL divergence and amplifies the tail contribution. This allows LLM pre-training distillation to be completed within academic-scale compute (single H100 + 1 week), outperforming data-centric methods like MiniPLM.

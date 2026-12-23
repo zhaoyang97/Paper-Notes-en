@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 203eac9680e6b938
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/graph_learning/multimodal_transformers_are_hierarchical_modal-wise_heterogeneous_graphs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/graph_learning/multimodal_transformers_are_hierarchical_modal-wise_heterogeneous_graphs/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multimodal Transformers are Hierarchical Modal-wise Heterogeneous Graphs
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 203eac9680e6b938
 **Code**: [https://github.com/thuiar/MMSA](https://github.com/thuiar/MMSA)  
 **Area**: Graph Learning  
 **Keywords**: Multimodal Sentiment Analysis, Graph Structures, Transformer, Weight Sharing, Attention Mask  
+**Web**: [https://en.papernotes.org/ACL2025/graph_learning/multimodal_transformers_are_hierarchical_modal-wise_heterogeneous_graphs/](https://en.papernotes.org/ACL2025/graph_learning/multimodal_transformers_are_hierarchical_modal-wise_heterogeneous_graphs/)  
 
 
 ## TL;DR

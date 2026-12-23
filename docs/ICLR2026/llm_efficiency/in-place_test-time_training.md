@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cb742a0e049f62bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/in-place_test-time_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/in-place_test-time_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # In-Place Test-Time Training
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dTWfCLSoyl](https://openreview.net/forum?id=dTWfCLSoyl)  
 **Code**: None  
 **Area**: LLM Efficiency / Long Context / Test-Time Training  
-**Keywords**: Test-Time Training, Fast Weights, Long Context, MLP Reuse, Next-Token Alignment Objective
+**Keywords**: Test-Time Training, Fast Weights, Long Context, MLP Reuse, Next-Token Alignment Objective  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/in-place_test-time_training/](https://en.papernotes.org/ICLR2026/llm_efficiency/in-place_test-time_training/)  
 
 ## TL;DR
 This paper treats the down-projection matrix $W_{down}$ of the MLP block in Transformers as "fast weights" that can be updated during inference. By combining an alignment objective for Next-Token Prediction with a chunk-based update mechanism, existing pre-trained LLMs can achieve "plug-and-play" Test-Time Training (TTT) capabilities without changing the architecture or training from scratch. This approach consistently outperforms the original models and competitors like GLA / DeltaNet / LaCT on long contexts ranging from 128k to 256k.

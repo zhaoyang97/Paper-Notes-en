@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: cd4d782e0c44d33a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/neyman-pearson_classification_under_both_null_and_alternative_distributions_shif/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/neyman-pearson_classification_under_both_null_and_alternative_distributions_shif/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neyman-Pearson Classification under Both Null and Alternative Distributions Shift
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: cd4d782e0c44d33a
 **Code**: Not disclosed  
 **Area**: Learning Theory / Transfer Learning / Neyman-Pearson Classification  
 **Keywords**: Neyman-Pearson classification, Transfer learning, Distribution shift, Type-I/Type-II error, Adaptation, Avoiding negative transfer, Convex programming  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/neyman-pearson_classification_under_both_null_and_alternative_distributions_shif/](https://en.papernotes.org/ICLR2026/learning_theory/neyman-pearson_classification_under_both_null_and_alternative_distributions_shif/)  
 
 ## TL;DR
 This paper proposes the first Neyman-Pearson (NP) transfer learning process for scenarios where **both class-conditional distributions $\mu_0, \mu_1$ shift between source and target domains**. This method ensures improved Type-I/Type-II errors when the source is useful, avoids negative transfer by falling back to target-only data when it is not, and provides polynomial-time computational guarantees by reducing the problem to a sequence of convex programs.

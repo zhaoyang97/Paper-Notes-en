@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bb7c9b37cf67e91a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/moba_a_material-oriented_backdoor_attack_against_lidar-based_3d_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/moba_a_material-oriented_backdoor_attack_against_lidar-based_3d_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # MOBA: A Material-Oriented Backdoor Attack against LiDAR-based 3D Object Detection
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.09999](https://arxiv.org/abs/2511.09999)  
 **Code**: None  
 **Area**: Autonomous Driving
-**Keywords**: backdoor attack, LiDAR 3D object detection, physically realizable attack, BRDF reflectance model, material modeling
+**Keywords**: backdoor attack, LiDAR 3D object detection, physically realizable attack, BRDF reflectance model, material modeling  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/moba_a_material-oriented_backdoor_attack_against_lidar-based_3d_object_detection/](https://en.papernotes.org/AAAI2026/autonomous_driving/moba_a_material-oriented_backdoor_attack_against_lidar-based_3d_object_detection/)  
 
 ## TL;DR
 

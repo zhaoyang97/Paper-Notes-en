@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4bb9d07994eb923e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/causal_inference/learning_invariant_modality_representation_for_robust_multimodal_learning_from_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/causal_inference/learning_invariant_modality_representation_for_robust_multimodal_learning_from_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Invariant Modality Representation for Robust Multimodal Learning from a Causal Inference Perspective
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.18460](https://arxiv.org/abs/2604.18460)  
 **Code**: [GitHub](https://github.com/TmacMai/CmIR)  
 **Area**: Audio Speech  
-**Keywords**: Causal Invariant Representation, Multimodal Sentiment Analysis, Out-of-Distribution Generalization, Feature Disentanglement, Virtual Environments
+**Keywords**: Causal Invariant Representation, Multimodal Sentiment Analysis, Out-of-Distribution Generalization, Feature Disentanglement, Virtual Environments  
+**Web**: [https://en.papernotes.org/ACL2026/causal_inference/learning_invariant_modality_representation_for_robust_multimodal_learning_from_a/](https://en.papernotes.org/ACL2026/causal_inference/learning_invariant_modality_representation_for_robust_multimodal_learning_from_a/)  
 
 ## TL;DR
 

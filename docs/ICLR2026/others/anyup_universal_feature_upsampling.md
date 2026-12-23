@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: aefad73ab57c023c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/anyup_universal_feature_upsampling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/anyup_universal_feature_upsampling/) for clean math rendering, diagrams, and cross-venue search.
+
 # AnyUp: Universal Feature Upsampling
 
 - **Conference**: ICLR2026
@@ -16,6 +19,7 @@ content_hash: aefad73ab57c023c
 - **Code**: [GitHub](https://github.com/wimmerth/anyup)
 - **Area**: Computer Vision / Feature Upsampling
 - **Keywords**: feature upsampling, encoder-agnostic, DINO, CLIP, attention, universal
+- **Web**: [https://en.papernotes.org/ICLR2026/others/anyup_universal_feature_upsampling/](https://en.papernotes.org/ICLR2026/others/anyup_universal_feature_upsampling/)
 
 ## TL;DR
 

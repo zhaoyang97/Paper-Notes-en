@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2f11b0b914561df3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/mtadiffusion_mask_text_alignment_diffusion_model_for_object_inpainting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/mtadiffusion_mask_text_alignment_diffusion_model_for_object_inpainting/) for clean math rendering, diagrams, and cross-venue search.
+
 # MTADiffusion: Mask Text Alignment Diffusion Model for Object Inpainting
 
 **Conference**: CVPR 2025  
 **arXiv**: [2506.23482](https://arxiv.org/abs/2506.23482)  
 **Code**: None  
 **Area**: Diffusion Models / Image Inpainting  
-**Keywords**: Image Inpainting, Mask-Text Alignment, Style Consistency, Edge Prediction, Diffusion Models
+**Keywords**: Image Inpainting, Mask-Text Alignment, Style Consistency, Edge Prediction, Diffusion Models  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/mtadiffusion_mask_text_alignment_diffusion_model_for_object_inpainting/](https://en.papernotes.org/CVPR2025/image_generation/mtadiffusion_mask_text_alignment_diffusion_model_for_object_inpainting/)  
 
 ## TL;DR
 MTADiffusion addresses three key challenges in object inpainting simultaneously—semantic misalignment, structural distortion, and style inconsistency—by constructing a mask-text aligned dataset with 5 million images, jointly training the inpainting and edge prediction tasks, and employing a VGG Gram matrix-based style consistency loss. It achieves SOTA performance on BrushBench and EditBench.

@@ -14,6 +14,9 @@ tags:
 content_hash: ae4767a06db34a4b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/code_intelligence/execution_guided_line-by-line_code_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/code_intelligence/execution_guided_line-by-line_code_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Execution Guided Line-by-Line Code Generation
 
 **Conference**: NeurIPS2026 (task-list filing; the cached paper does not establish acceptance at this conference)  
@@ -21,6 +24,7 @@ content_hash: ae4767a06db34a4b
 **Code**: [https://github.com/boazlavon/eg_cfg](https://github.com/boazlavon/eg_cfg)  
 **Area**: Code Intelligence  
 **Keywords**: execution feedback, line-by-line code generation, classifier-free guidance, execution traces, inference-time search  
+**Web**: [https://en.papernotes.org/NeurIPS2026/code_intelligence/execution_guided_line-by-line_code_generation/](https://en.papernotes.org/NeurIPS2026/code_intelligence/execution_guided_line-by-line_code_generation/)  
 
 The reading version is arXiv v2, dated 2025-10-23. All results and methodological boundaries below refer to that version, not to confirmation of NeurIPS2026 acceptance.
 

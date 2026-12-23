@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0efcd7870c46ef51
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/medical_nlp/radar_radiology_report_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/medical_nlp/radar_radiology_report_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Radar: Enhancing Radiology Report Generation with Supplementary Knowledge Injection
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 0efcd7870c46ef51
 **Code**: [https://github.com/wjhou/Radar](https://github.com/wjhou/Radar)  
 **Area**: Medical NLP  
 **Keywords**: radiology report generation, knowledge injection, supplementary knowledge, LLM, chest X-ray  
+**Web**: [https://en.papernotes.org/ACL2025/medical_nlp/radar_radiology_report_gen/](https://en.papernotes.org/ACL2025/medical_nlp/radar_radiology_report_gen/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 93d63754262bce67
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/pvp_data-efficient_humanoid_robot_learning_with_proprioceptive-privileged_contra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/pvp_data-efficient_humanoid_robot_learning_with_proprioceptive-privileged_contra/) for clean math rendering, diagrams, and cross-venue search.
+
 # PvP: Data-Efficient Humanoid Robot Learning with Proprioceptive-Privileged Contrastive Representations
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yuan_PvP_Data-Efficient_Humanoid_Robot_Learning_with_Proprioceptive-Privileged_Contrastive_Representations_CVPR_2026_paper.html)  
 **Code**: https://github.com/myismyname/SRL4Humanoid  
 **Area**: Robotics / Embodied AI  
-**Keywords**: Humanoid Robot, Whole-Body Control, State Representation Learning, Contrastive Learning, Reinforcement Learning
+**Keywords**: Humanoid Robot, Whole-Body Control, State Representation Learning, Contrastive Learning, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/pvp_data-efficient_humanoid_robot_learning_with_proprioceptive-privileged_contra/](https://en.papernotes.org/CVPR2026/robotics/pvp_data-efficient_humanoid_robot_learning_with_proprioceptive-privileged_contra/)  
 
 ## TL;DR
 PvP treats the "privileged state" available only during humanoid robot training as a "natural data augmentation" for proprioceptive observations. By pulling the two representations closer using SimSiam-style contrastive learning, it allows the policy encoder to learn compact and task-relevant representations **without requiring any manual augmentation**, thereby significantly improving the sample efficiency and final performance of Reinforcement Learning (PPO) in whole-body control tasks.

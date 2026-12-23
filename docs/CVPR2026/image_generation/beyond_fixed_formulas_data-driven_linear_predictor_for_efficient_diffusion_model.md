@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d3e88f97c6592ae6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/beyond_fixed_formulas_data-driven_linear_predictor_for_efficient_diffusion_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/beyond_fixed_formulas_data-driven_linear_predictor_for_efficient_diffusion_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Fixed Formulas: Data-Driven Linear Predictor for Efficient Diffusion Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.26365](https://arxiv.org/abs/2604.26365)  
 **Code**: https://github.com/Aredstone/L2P-Cache (Available)  
 **Area**: Diffusion Models / Image Generation / Inference Acceleration  
-**Keywords**: Feature Caching, Diffusion Transformer, Learnable Linear Prediction, Training-free Acceleration, Feature Prediction
+**Keywords**: Feature Caching, Diffusion Transformer, Learnable Linear Prediction, Training-free Acceleration, Feature Prediction  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/beyond_fixed_formulas_data-driven_linear_predictor_for_efficient_diffusion_model/](https://en.papernotes.org/CVPR2026/image_generation/beyond_fixed_formulas_data-driven_linear_predictor_for_efficient_diffusion_model/)  
 
 ## TL;DR
 This paper proves that "predictive feature caching" methods such as TaylorSeer and FoCa mathematically degenerate into **fixed-coefficient linear combinations** of historical features. Demonstrating that DiT feature trajectories are inherently highly linearly reconstructible, the authors propose $L^2P$—replacing hand-derived fixed coefficients with a set of **learnable linear weights for each timestep**. Using only 50 images and 20 seconds of training on a single GPU, it accelerates diffusion sampling by 4.5–7.2× on FLUX/Qwen-Image while maintaining significantly higher PSNR than existing methods.

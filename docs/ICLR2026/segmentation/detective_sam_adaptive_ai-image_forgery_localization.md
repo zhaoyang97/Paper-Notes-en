@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: f06a93058f40c968
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/segmentation/detective_sam_adaptive_ai-image_forgery_localization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/segmentation/detective_sam_adaptive_ai-image_forgery_localization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Detective SAM: Adaptive AI-Image Forgery Localization
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: f06a93058f40c968
 **Code**: Open-source (GitHub, includes pretrained weights + AutoEditForge + evaluation scripts)  
 **Area**: Image Forgery Localization / AIGC Tampering Detection / Segmentation  
 **Keywords**: Image Forgery Localization, SAM2, Diffusion Edit, Adapter, Continual Fine-tuning, Data Generation  
+**Web**: [https://en.papernotes.org/ICLR2026/segmentation/detective_sam_adaptive_ai-image_forgery_localization/](https://en.papernotes.org/ICLR2026/segmentation/detective_sam_adaptive_ai-image_forgery_localization/)  
 
 ## TL;DR
 A set of lightweight adapters is attached to SAM2 to automatically convert "post-perturbation feature distribution shift" forensics cues into heatmap prompts for segmenting tampered areas in diffusion edits. Combined with an AutoEditForge pipeline for automatic data generation, the locator can continually adapt to evolving image editing models.

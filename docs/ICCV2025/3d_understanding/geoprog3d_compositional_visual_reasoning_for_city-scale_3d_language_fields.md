@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 455983a3c6424f1e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_understanding/geoprog3d_compositional_visual_reasoning_for_city-scale_3d_language_fields/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_understanding/geoprog3d_compositional_visual_reasoning_for_city-scale_3d_language_fields/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeoProg3D: Compositional Visual Reasoning for City-Scale 3D Language Fields
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.23352](https://arxiv.org/abs/2506.23352)  
 **Code**: [snskysk/GeoProg3D](https://snskysk.github.io/GeoProg3D/)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D language fields, city-scale scenes, visual programming, compositional reasoning, geographic information
+**Keywords**: 3D language fields, city-scale scenes, visual programming, compositional reasoning, geographic information  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_understanding/geoprog3d_compositional_visual_reasoning_for_city-scale_3d_language_fields/](https://en.papernotes.org/ICCV2025/3d_understanding/geoprog3d_compositional_visual_reasoning_for_city-scale_3d_language_fields/)  
 
 ## TL;DR
 

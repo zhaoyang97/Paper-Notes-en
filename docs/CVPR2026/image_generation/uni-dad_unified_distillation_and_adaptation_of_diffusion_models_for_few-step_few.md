@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2b099b8f0ee72485
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/uni-dad_unified_distillation_and_adaptation_of_diffusion_models_for_few-step_few/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/uni-dad_unified_distillation_and_adaptation_of_diffusion_models_for_few-step_few/) for clean math rendering, diagrams, and cross-venue search.
+
 # Uni-DAD: Unified Distillation and Adaptation of Diffusion Models for Few-step Few-shot Image Generation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 2b099b8f0ee72485
 **Code**: [GitHub](https://github.com/yaramohamadi/uni-DAD)  
 **Area**: Image Generation  
 **Keywords**: Diffusion Model Distillation, Few-shot Image Generation, Domain Adaptation, GAN, Distribution Matching Distillation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/uni-dad_unified_distillation_and_adaptation_of_diffusion_models_for_few-step_few/](https://en.papernotes.org/CVPR2026/image_generation/uni-dad_unified_distillation_and_adaptation_of_diffusion_models_for_few-step_few/)  
 
 ## TL;DR
 

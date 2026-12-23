@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1b50e50decf871b4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/audio_speech/speech-hands_a_self-reflection_voice_agentic_approach_to_speech_recognition_and_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/audio_speech/speech-hands_a_self-reflection_voice_agentic_approach_to_speech_recognition_and_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Speech-Hands: A Self-Reflection Voice Agentic Approach to Speech Recognition and Audio Reasoning with Omni Perception
 
 **Conference**: ACL2026 Oral  
 **arXiv**: [2601.09413](https://arxiv.org/abs/2601.09413)  
 **Code**: [GitHub](https://YukinoWan.github.io/Speech-Hands/)  
 **Area**: Audio Speech  
-**Keywords**: Speech Recognition, Audio Reasoning, Multi-modal Agent, Self-reflection, Generative Error Correction
+**Keywords**: Speech Recognition, Audio Reasoning, Multi-modal Agent, Self-reflection, Generative Error Correction  
+**Web**: [https://en.papernotes.org/ACL2026/audio_speech/speech-hands_a_self-reflection_voice_agentic_approach_to_speech_recognition_and_/](https://en.papernotes.org/ACL2026/audio_speech/speech-hands_a_self-reflection_voice_agentic_approach_to_speech_recognition_and_/)  
 
 ## TL;DR
 

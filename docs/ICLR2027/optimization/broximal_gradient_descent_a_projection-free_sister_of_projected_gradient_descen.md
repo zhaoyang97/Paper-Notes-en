@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: ae3d99bb1fe52161
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/optimization/broximal_gradient_descent_a_projection-free_sister_of_projected_gradient_descen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/optimization/broximal_gradient_descent_a_projection-free_sister_of_projected_gradient_descen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Broximal Gradient Descent: A Projection-Free Sister of Projected Gradient Descent
 
 **Conference**: ICLR 2027  
 **arXiv**: [2605.08850](https://arxiv.org/abs/2605.08850)  
 **OpenReview**: [https://openreview.net/forum?id=qcR1vctbGZ](https://openreview.net/forum?id=qcR1vctbGZ)  
 **Area**: Optimization & Theory  
-**Keywords**: Constrained Optimization, Projection-Free Optimization, Broximal Operator, Local Linear Minimization, Convergence Analysis
+**Keywords**: Constrained Optimization, Projection-Free Optimization, Broximal Operator, Local Linear Minimization, Convergence Analysis  
+**Web**: [https://en.papernotes.org/ICLR2027/optimization/broximal_gradient_descent_a_projection-free_sister_of_projected_gradient_descen/](https://en.papernotes.org/ICLR2027/optimization/broximal_gradient_descent_a_projection-free_sister_of_projected_gradient_descen/)  
 
 ## TL;DR
 This paper introduces Broximal Gradient Descent (BroxGD), a forward-backward constrained optimization method that replaces the quadratic proximity penalty of Projected Gradient Descent with a hard local ball constraint, achieving ProjGD-style diameter-free convergence rates via local linear minimization without projections.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 272d3d31da055665
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/dictionary_aligned_concept_control_for_safeguarding_multimodal_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/dictionary_aligned_concept_control_for_safeguarding_multimodal_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dictionary-Aligned Concept Control for Safeguarding Multimodal LLMs
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.08846](https://arxiv.org/abs/2604.08846)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal safety, Activation steering, Sparse Autoencoders (SAE), Concept dictionary, Jailbreak defense
+**Keywords**: Multimodal safety, Activation steering, Sparse Autoencoders (SAE), Concept dictionary, Jailbreak defense  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/dictionary_aligned_concept_control_for_safeguarding_multimodal_llms/](https://en.papernotes.org/CVPR2026/multimodal_vlm/dictionary_aligned_concept_control_for_safeguarding_multimodal_llms/)  
 
 ## TL;DR
 Ours proposes the DACO framework, which constructs a dictionary of 15,000 multimodal concepts from WordNet and CC-3M. Combined with Sparse Autoencoders (SAE), it achieves fine-grained concept control over the activation space of frozen MLLMs, significantly enhancing safety across multiple benchmarks while maintaining general capabilities.

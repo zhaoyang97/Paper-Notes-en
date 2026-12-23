@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8140b4bc617399f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/dataset_distillation_as_pushforward_optimal_quantization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/dataset_distillation_as_pushforward_optimal_quantization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dataset Distillation as Pushforward Optimal Quantization
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 8140b4bc617399f9
 **Code**: None  
 **Area**: Model Compression  
 **Keywords**: Dataset Distillation, Optimal Quantization, Wasserstein distance, Diffusion models, Latent space clustering  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/dataset_distillation_as_pushforward_optimal_quantization/](https://en.papernotes.org/ICLR2026/model_compression/dataset_distillation_as_pushforward_optimal_quantization/)  
 
 ## TL;DR
 Reformulates decoupled dataset distillation as an optimal quantization problem. It proves that latent space clustering using weights, combined with a diffusion prior, convergently approximates the true data distribution. The proposed DDOQ algorithm outperforms baselines like D4M on ImageNet-1K with minimal additional computational overhead.

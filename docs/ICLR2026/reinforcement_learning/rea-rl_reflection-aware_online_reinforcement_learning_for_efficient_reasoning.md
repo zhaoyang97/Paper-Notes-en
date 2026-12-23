@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a6fb78bd06baec2b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/rea-rl_reflection-aware_online_reinforcement_learning_for_efficient_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/rea-rl_reflection-aware_online_reinforcement_learning_for_efficient_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # REA-RL: Reflection-Aware Online Reinforcement Learning for Efficient Reasoning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.19862](https://arxiv.org/abs/2505.19862)  
 **Code**: [GitHub](https://github.com/hexuandeng/REA-RL)  
 **Area**: Reinforcement Learning  
-**Keywords**: Inference Overthinking, Reflection-Aware, Online RL, GRPO, Inference Efficiency
+**Keywords**: Inference Overthinking, Reflection-Aware, Online RL, GRPO, Inference Efficiency  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/rea-rl_reflection-aware_online_reinforcement_learning_for_efficient_reasoning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/rea-rl_reflection-aware_online_reinforcement_learning_for_efficient_reasoning/)  
 
 ## TL;DR
 

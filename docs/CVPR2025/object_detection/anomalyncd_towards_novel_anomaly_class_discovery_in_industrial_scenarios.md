@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 414d14c7ef0d2982
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/object_detection/anomalyncd_towards_novel_anomaly_class_discovery_in_industrial_scenarios/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/object_detection/anomalyncd_towards_novel_anomaly_class_discovery_in_industrial_scenarios/) for clean math rendering, diagrams, and cross-venue search.
+
 # AnomalyNCD: Towards Novel Anomaly Class Discovery in Industrial Scenarios
 
 **Conference**: CVPR 2025  
 **arXiv**: [2410.14379](https://arxiv.org/abs/2410.14379)  
 **Code**: [GitHub](https://github.com/HUST-SLOW/AnomalyNCD)  
 **Area**: Others  
-**Keywords**: novel class discovery, anomaly classification, MEBin, mask-guided attention, industrial inspection
+**Keywords**: novel class discovery, anomaly classification, MEBin, mask-guided attention, industrial inspection  
+**Web**: [https://en.papernotes.org/CVPR2025/object_detection/anomalyncd_towards_novel_anomaly_class_discovery_in_industrial_scenarios/](https://en.papernotes.org/CVPR2025/object_detection/anomalyncd_towards_novel_anomaly_class_discovery_in_industrial_scenarios/)  
 
 ## TL;DR
 Proposes AnomalyNCD, the first self-supervised multi-class anomaly classification method for industrial scenarios: MEBin extracts major anomaly regions $\rightarrow$ mask-guided ViT focuses on weak-semantic anomalies $\rightarrow$ region fusion strategy achieves flexible region/image-level classification, improving F1 by 10.8% and NMI by 8.8% on MVTec AD.

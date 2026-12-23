@@ -12,6 +12,9 @@ tags:
 content_hash: 117f4764eca7100e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/information_retrieval/reranking_misses_the_bridge_diagnosing_multi-hop_rag_failures_with_grounded-brid/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/information_retrieval/reranking_misses_the_bridge_diagnosing_multi-hop_rag_failures_with_grounded-brid/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reranking Misses the Bridge: Diagnosing Multi-Hop RAG Failures with Grounded-Bridge Reranking
 
 **Conference**: AAAI 2027 (acceptance reported by the authors, not independently verified)  
@@ -19,6 +22,7 @@ content_hash: 117f4764eca7100e
 **Code**: [https://github.com/jeewooyoon-raondata/GBR-AAAI27](https://github.com/jeewooyoon-raondata/GBR-AAAI27)  
 **Area**: Information Retrieval & RAG  
 **Keywords**: multi-hop QA, reranking, bridge entities, named entity recognition  
+**Web**: [https://en.papernotes.org/AAAI2027/information_retrieval/reranking_misses_the_bridge_diagnosing_multi-hop_rag_failures_with_grounded-brid/](https://en.papernotes.org/AAAI2027/information_retrieval/reranking_misses_the_bridge_diagnosing_multi-hop_rag_failures_with_grounded-brid/)  
 
 ## TL;DR
 

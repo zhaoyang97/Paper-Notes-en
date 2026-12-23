@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fa12cf37c6b32dcc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/idesplat_iterative_depth_probability_estimation_for_generalizable_3d_gaussian_sp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/idesplat_iterative_depth_probability_estimation_for_generalizable_3d_gaussian_sp/) for clean math rendering, diagrams, and cross-venue search.
+
 # IDESplat: Iterative Depth Probability Estimation for Generalizable 3D Gaussian Splatting
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Long_IDESplat_Iterative_Depth_Probability_Estimation_for_Generalizable_3D_Gaussian_Splatting_CVPR_2026_paper.html)  
 **Code**: https://github.com/CVL-UESTC/IDESplat  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Generalizable 3DGS, Feed-forward Gaussian Reconstruction, Depth Probability Estimation, Iterative Warp, Sparse Attention
+**Keywords**: Generalizable 3DGS, Feed-forward Gaussian Reconstruction, Depth Probability Estimation, Iterative Warp, Sparse Attention  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/idesplat_iterative_depth_probability_estimation_for_generalizable_3d_gaussian_sp/](https://en.papernotes.org/CVPR2026/3d_reconstruction/idesplat_iterative_depth_probability_estimation_for_generalizable_3d_gaussian_sp/)  
 
 ## TL;DR
 IDESplat replaces "single-warp depth estimation" with "multi-cascade warp iterative depth probability boosting." This improves the accuracy of Gaussian center (depth) prediction for feed-forward generalizable 3DGS. On the RE10K dataset, it surpasses DepthSplat by 0.33 dB PSNR with only ~1/10 of the parameters and achieves a significant 2.95 dB gain on the cross-dataset DTU benchmark.

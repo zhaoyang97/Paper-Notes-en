@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 33b0a3049ad86c9f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_pretraining/scaling_depth_capacity_via_zeroone-layer_model_expansion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_pretraining/scaling_depth_capacity_via_zeroone-layer_model_expansion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Depth Capacity via Zero/One-Layer Model Expansion
 
 **Conference**: ICML 2026  
 **arXiv**: [2511.04981](https://arxiv.org/abs/2511.04981)  
 **Code**: None  
 **Area**: LLM Pre-training / Efficient Training / Model Expansion  
-**Keywords**: progressive training, depth expansion, zero/one-layer, WSD schedule, muP
+**Keywords**: progressive training, depth expansion, zero/one-layer, WSD schedule, muP  
+**Web**: [https://en.papernotes.org/ICML2026/llm_pretraining/scaling_depth_capacity_via_zeroone-layer_model_expansion/](https://en.papernotes.org/ICML2026/llm_pretraining/scaling_depth_capacity_via_zeroone-layer_model_expansion/)  
 
 ## TL;DR
 This paper proposes "Zero/One-Layer Progressive Training"—first training an extremely shallow model with almost no Transformer layers, then expanding the depth to the target number of layers at a late stage of training ($\approx 80\%$ iterations). Combined with a Warmup-Stable-Decay (WSD) learning rate schedule and muP hyperparameter transfer, this approach saves approximately $80\%$ of computation ($\approx 5\times$ speedup) across GPT-2, Llama-3, and DeepSeek-V3 while maintaining terminal loss parity.

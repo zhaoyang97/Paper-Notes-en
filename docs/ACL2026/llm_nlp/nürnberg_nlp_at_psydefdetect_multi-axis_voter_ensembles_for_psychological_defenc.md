@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1cf5d769363d3639
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/nürnberg_nlp_at_psydefdetect_multi-axis_voter_ensembles_for_psychological_defenc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/nürnberg_nlp_at_psydefdetect_multi-axis_voter_ensembles_for_psychological_defenc/) for clean math rendering, diagrams, and cross-venue search.
+
 # Nürnberg NLP at PsyDefDetect: Multi-Axis Voter Ensembles for Psychological Defence Mechanism Classification
 
 **Conference**: ACL2026  
 **arXiv**: [2605.07606](https://arxiv.org/abs/2605.07606)  
 **Code**: https://github.com/th-nuernberg/nuernberg-nlp-psydefdetect  
 **Area**: NLP Understanding / Mental Health NLP  
-**Keywords**: Defense Mechanism Identification, Mental Health Dialogue, Model Ensemble, Class Imbalance, Shared Task System
+**Keywords**: Defense Mechanism Identification, Mental Health Dialogue, Model Ensemble, Class Imbalance, Shared Task System  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/nürnberg_nlp_at_psydefdetect_multi-axis_voter_ensembles_for_psychological_defenc/](https://en.papernotes.org/ACL2026/llm_nlp/nürnberg_nlp_at_psydefdetect_multi-axis_voter_ensembles_for_psychological_defenc/)  
 
 ## TL;DR
 This BioNLP 2026 PsyDefDetect shared task system paper treats psychological defense mechanism classification as a problem with fuzzy boundaries and limited annotation consistency. It utilizes an ensemble of 9 voters across different granularities, training paradigms, and base models, achieving an F1=.420 on the hidden test set and ranking 1st among 21 registered teams.

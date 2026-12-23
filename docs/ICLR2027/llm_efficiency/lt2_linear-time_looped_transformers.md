@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: d1ee3bc55b3a64be
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_efficiency/lt2_linear-time_looped_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_efficiency/lt2_linear-time_looped_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # LT2: Linear-Time Looped Transformers
 
 **Conference**: ICLR 2027  
 **arXiv**: [2605.20670](https://arxiv.org/abs/2605.20670)  
 **Code**: [https://github.com/chili-lab/LT2](https://github.com/chili-lab/LT2)  
 **Area**: LLM Efficiency  
-**Keywords**: Looped Transformer, Linear Attention, Sparse Attention, Hybrid Architecture, Long-Context Inference
+**Keywords**: Looped Transformer, Linear Attention, Sparse Attention, Hybrid Architecture, Long-Context Inference  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_efficiency/lt2_linear-time_looped_transformers/](https://en.papernotes.org/ICLR2027/llm_efficiency/lt2_linear-time_looped_transformers/)  
 
 ## TL;DR
 LT2 replaces quadratic softmax attention in Looped Transformers with linear, sparse, and depth-interleaved hybrid subquadratic mixers paired with per-loop residual gating, SDPA output gating, and a three-stage post-hoc distillation recipe, matching or surpassing full-attention Looped Transformers at 1.3B scale while delivering 3x-5.7x higher long-context decode throughput.

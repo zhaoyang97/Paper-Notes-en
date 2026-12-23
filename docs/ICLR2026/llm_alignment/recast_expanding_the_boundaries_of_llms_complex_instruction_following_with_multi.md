@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 564ae896bf246b8b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/recast_expanding_the_boundaries_of_llms_complex_instruction_following_with_multi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/recast_expanding_the_boundaries_of_llms_complex_instruction_following_with_multi/) for clean math rendering, diagrams, and cross-venue search.
+
 # RECAST: Expanding the Boundaries of LLMs' Complex Instruction Following with Multi-Constraint Data
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=90tCp2KszA](https://openreview.net/forum?id=90tCp2KszA)  
 **Code**: https://github.com/Thekey756/RECAST  
 **Area**: Alignment RLHF / Instruction Following  
-**Keywords**: Complex Instruction Following, Multi-Constraint, Data Synthesis, Verifiable Reward, Reinforcement Learning
+**Keywords**: Complex Instruction Following, Multi-Constraint, Data Synthesis, Verifiable Reward, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/recast_expanding_the_boundaries_of_llms_complex_instruction_following_with_multi/](https://en.papernotes.org/ICLR2026/llm_alignment/recast_expanding_the_boundaries_of_llms_complex_instruction_following_with_multi/)  
 
 ## TL;DR
 RECAST performs reverse mining of verifiable constraints from real "instruction-response" pairs and reassembles them into high-complexity training data (RECAST-30K, 30K samples / 19 constraint types), with more than ten constraints per instruction, supported by a dual-track rule and model-based verifier. SFT using this data enables small models to surpass much larger ones in complex instruction following; further applying Reinforcement Learning with Verifiable Constraints (RLVC) using "constraint satisfaction rate" as a reward provides additional gains without damaging general capabilities.

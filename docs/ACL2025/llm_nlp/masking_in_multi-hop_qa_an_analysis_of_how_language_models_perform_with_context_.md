@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 5da1bd42921d3b13
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/masking_in_multi-hop_qa_an_analysis_of_how_language_models_perform_with_context_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/masking_in_multi-hop_qa_an_analysis_of_how_language_models_perform_with_context_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Masking in Multi-hop QA: How LMs Perform with Context Permutation
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.11754](https://arxiv.org/abs/2505.11754)  
 **Code**: [https://github.com/hwy9855/MultiHopQA-Reasoning](https://github.com/hwy9855/MultiHopQA-Reasoning)  
 **Area**: LLM/NLP  
-**Keywords**: multi-hop QA, causal mask, attention analysis, document permutation, encoder-decoder, prefix mask
+**Keywords**: multi-hop QA, causal mask, attention analysis, document permutation, encoder-decoder, prefix mask  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/masking_in_multi-hop_qa_an_analysis_of_how_language_models_perform_with_context_/](https://en.papernotes.org/ACL2025/llm_nlp/masking_in_multi-hop_qa_an_analysis_of_how_language_models_perform_with_context_/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 940c305ce6dd7d0b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/hierarchical_bracketing_dep_parsing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/hierarchical_bracketing_dep_parsing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchical Bracketing Encodings for Dependency Parsing as Tagging
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.11693](https://arxiv.org/abs/2505.11693)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Dependency Parsing, Sequence Tagging, Bracketing Encodings, Projective Trees, Non-projectivity
+**Keywords**: Dependency Parsing, Sequence Tagging, Bracketing Encodings, Projective Trees, Non-projectivity  
+**Web**: [https://en.papernotes.org/ACL2025/others/hierarchical_bracketing_dep_parsing/](https://en.papernotes.org/ACL2025/others/hierarchical_bracketing_dep_parsing/)  
 
 ## TL;DR
 

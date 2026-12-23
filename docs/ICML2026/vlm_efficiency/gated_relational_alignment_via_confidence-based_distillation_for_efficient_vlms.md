@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cce5e76525a7ef14
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/vlm_efficiency/gated_relational_alignment_via_confidence-based_distillation_for_efficient_vlms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/vlm_efficiency/gated_relational_alignment_via_confidence-based_distillation_for_efficient_vlms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gated Relational Alignment via Confidence-based Distillation for Efficient VLMs
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.22709](https://arxiv.org/abs/2601.22709)  
 **Code**: None  
 **Area**: Multimodal VLM / Model Compression / Quantization-Aware Training  
-**Keywords**: VLM Quantization, Knowledge Distillation, Information Bottleneck, CKA Relational Alignment, Confidence Gating
+**Keywords**: VLM Quantization, Knowledge Distillation, Information Bottleneck, CKA Relational Alignment, Confidence Gating  
+**Web**: [https://en.papernotes.org/ICML2026/vlm_efficiency/gated_relational_alignment_via_confidence-based_distillation_for_efficient_vlms/](https://en.papernotes.org/ICML2026/vlm_efficiency/gated_relational_alignment_via_confidence-based_distillation_for_efficient_vlms/)  
 
 ## TL;DR
 This paper unifies Quantization-Aware Training (QAT) and Knowledge Distillation (KD) from an Information Bottleneck (IB) perspective, proposing the GRACE framework (Gated Decoupled Distillation + Relational Centered Kernel Alignment + Adaptive IB Controller). This enables INT4-quantized LLaVA / Qwen-VL to not only avoid performance degradation but outperform BF16 baselines across multiple benchmarks, while achieving 3× throughput and 54% memory savings.

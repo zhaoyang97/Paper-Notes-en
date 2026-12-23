@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cba55871071db80f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/worldstereo_bridging_camera-guided_video_generation_and_scene_reconstruction_via/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/worldstereo_bridging_camera-guided_video_generation_and_scene_reconstruction_via/) for clean math rendering, diagrams, and cross-venue search.
+
 # WorldStereo: Bridging Camera-Guided Video Generation and Scene Reconstruction via 3D Geometric Memories
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_WorldStereo_Bridging_Camera-Guided_Video_Generation_and_Scene_Reconstruction_via_3D_CVPR_2026_paper.html)  
 **Code**: https://github.com/FuchengSu/WorldStereo (To be open-sourced)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Camera-Guided Video Generation, 3D Scene Reconstruction, World Model, Geometric Memory, Video Diffusion Model
+**Keywords**: Camera-Guided Video Generation, 3D Scene Reconstruction, World Model, Geometric Memory, Video Diffusion Model  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/worldstereo_bridging_camera-guided_video_generation_and_scene_reconstruction_via/](https://en.papernotes.org/CVPR2026/3d_reconstruction/worldstereo_bridging_camera-guided_video_generation_and_scene_reconstruction_via/)  
 
 ## TL;DR
 WorldStereo grafts two complementary "geometric memory" ControlNet branches—Global Geometric Memory (GGM) to preserve structure and camera precision via incrementally updated point clouds, and Spatial Stereo Memory (SSM) to preserve details via retrieved reference frames and pointmap-constrained attention—onto off-the-shelf video diffusion models (VDM). This generates mutually consistent videos along multiple camera trajectories, which yields high-fidelity point clouds when fed into feed-forward 3D reconstruction. Furthermore, distribution matching distillation (DMD) is utilized to compress inference to 4 steps, achieving a 20× speedup.

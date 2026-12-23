@@ -13,6 +13,9 @@ date: 2026-10-30
 content_hash: 4318d30199452d87
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_safety/learning_to_inject_automated_prompt_injection_via_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_safety/learning_to_inject_automated_prompt_injection_via_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Inject: Automated Prompt Injection via Reinforcement Learning
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: 4318d30199452d87
 **OpenReview**: [https://openreview.net/forum?id=TmeVCourtc](https://openreview.net/forum?id=TmeVCourtc)  
 **Code**: [https://github.com/RPC2/AutoInject](https://github.com/RPC2/AutoInject)  
 **Area**: Safety  
-**Keywords**: prompt injection, reinforcement learning, GRPO, dense reward, LLM agent security
+**Keywords**: prompt injection, reinforcement learning, GRPO, dense reward, LLM agent security  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_safety/learning_to_inject_automated_prompt_injection_via_reinforcement_learning/](https://en.papernotes.org/NeurIPS2026/llm_safety/learning_to_inject_automated_prompt_injection_via_reinforcement_learning/)  
 
 ## TL;DR
 AutoInject formulates black-box prompt injection against LLM agents as an RL problem, turning binary success signals into a dense reward via learned comparison-based feedback to train a policy with GRPO that achieves high attack success rates while preserving benign task utility.

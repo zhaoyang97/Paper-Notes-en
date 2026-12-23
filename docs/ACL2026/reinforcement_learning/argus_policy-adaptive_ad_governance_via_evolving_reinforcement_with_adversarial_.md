@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 33871a5d6769b389
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/reinforcement_learning/argus_policy-adaptive_ad_governance_via_evolving_reinforcement_with_adversarial_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/reinforcement_learning/argus_policy-adaptive_ad_governance_via_evolving_reinforcement_with_adversarial_/) for clean math rendering, diagrams, and cross-venue search.
+
 # ARGUS: Policy-Adaptive Ad Governance via Evolving Reinforcement with Adversarial Umpiring
 
 **Conference**: ACL 2026  
 **arXiv**: [2605.02200](https://arxiv.org/abs/2605.02200)  
 **Code**: None  
 **Area**: Reinforcement Learning / Ad Governance / Multimodal  
-**Keywords**: Policy Adaptation, Multi-Agent Debate, GRPO, Label Updating, Industrial Deployment
+**Keywords**: Policy Adaptation, Multi-Agent Debate, GRPO, Label Updating, Industrial Deployment  
+**Web**: [https://en.papernotes.org/ACL2026/reinforcement_learning/argus_policy-adaptive_ad_governance_via_evolving_reinforcement_with_adversarial_/](https://en.papernotes.org/ACL2026/reinforcement_learning/argus_policy-adaptive_ad_governance_via_evolving_reinforcement_with_adversarial_/)  
 
 ## TL;DR
 ARGUS utilizes a Prosecutor–Defender–Umpire three-agent debate combined with GRPO reinforcement learning. This enables the ad-review VLM to correct historical "outdated labels" and uncover latent violations in gray zones when policies are updated. Industrial A/B testing shows a relative 35.2% reduction in the Violation Leakage Rate (VLR).

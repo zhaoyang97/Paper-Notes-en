@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 7a4ceccf83f22f07
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/audio_speech/characterizing_ai_manipulation_risks_in_brazilian_youtube_climate_discourse/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/audio_speech/characterizing_ai_manipulation_risks_in_brazilian_youtube_climate_discourse/) for clean math rendering, diagrams, and cross-venue search.
+
 # Characterizing AI Manipulation Risks in Brazilian YouTube Climate Discourse
 
 **Conference**: AAAI2026  
@@ -23,6 +26,7 @@ content_hash: 7a4ceccf83f22f07
 **Code**: To be confirmed  
 **Area**: Audio & Speech  
 **Keywords**: Climate Discourse, Persuasion, Theory of Mind, YouTube, LLM-generated Manipulation, Social Media Analysis  
+**Web**: [https://en.papernotes.org/AAAI2026/audio_speech/characterizing_ai_manipulation_risks_in_brazilian_youtube_climate_discourse/](https://en.papernotes.org/AAAI2026/audio_speech/characterizing_ai_manipulation_risks_in_brazilian_youtube_climate_discourse/)  
 
 ## TL;DR
 

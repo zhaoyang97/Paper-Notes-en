@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 74979592c32dee9b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/self_supervised/adv-ssl_adversarial_self-supervised_representation_learning_with_theoretical_gua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/self_supervised/adv-ssl_adversarial_self-supervised_representation_learning_with_theoretical_gua/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adv-SSL: Adversarial Self-Supervised Representation Learning with Theoretical Guarantees
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2408.08533](https://arxiv.org/abs/2408.08533)  
 **Code**: [GitHub](https://github.com/vincen-github/Adv-SSL)  
 **Area**: Self-Supervised Learning
-**Keywords**: self-supervised learning, adversarial learning, unbiased estimation, transfer learning, theoretical guarantees, few-shot learning
+**Keywords**: self-supervised learning, adversarial learning, unbiased estimation, transfer learning, theoretical guarantees, few-shot learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/self_supervised/adv-ssl_adversarial_self-supervised_representation_learning_with_theoretical_gua/](https://en.papernotes.org/NeurIPS2025/self_supervised/adv-ssl_adversarial_self-supervised_representation_learning_with_theoretical_gua/)  
 
 ## TL;DR
 

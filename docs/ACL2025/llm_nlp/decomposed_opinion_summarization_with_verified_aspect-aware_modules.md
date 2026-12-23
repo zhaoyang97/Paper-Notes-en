@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2f4566cb2d2f8066
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/decomposed_opinion_summarization_with_verified_aspect-aware_modules/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/decomposed_opinion_summarization_with_verified_aspect-aware_modules/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decomposed Opinion Summarization with Verified Aspect-Aware Modules
 
 **Conference**: ACL 2025  
 **arXiv**: [2501.17191](https://arxiv.org/abs/2501.17191)  
 **Code**: None  
 **Area**: LLM (Other)  
-**Keywords**: Opinion Summarization, Aspect-aware, Modular Decomposition, LLM Prompting, Meta-review Generation
+**Keywords**: Opinion Summarization, Aspect-aware, Modular Decomposition, LLM Prompting, Meta-review Generation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/decomposed_opinion_summarization_with_verified_aspect-aware_modules/](https://en.papernotes.org/ACL2025/llm_nlp/decomposed_opinion_summarization_with_verified_aspect-aware_modules/)  
 
 ## TL;DR
 

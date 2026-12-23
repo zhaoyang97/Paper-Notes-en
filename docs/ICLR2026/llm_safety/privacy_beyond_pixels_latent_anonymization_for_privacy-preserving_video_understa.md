@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 39875adbf886d6db
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/privacy_beyond_pixels_latent_anonymization_for_privacy-preserving_video_understa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/privacy_beyond_pixels_latent_anonymization_for_privacy-preserving_video_understa/) for clean math rendering, diagrams, and cross-venue search.
+
 # Privacy Beyond Pixels: Latent Anonymization for Privacy-Preserving Video Understanding
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ncA3UUL0Ri](https://openreview.net/forum?id=ncA3UUL0Ri)  
 **Code**: To be confirmed  
 **Area**: Safety  
-**Keywords**: Latent Anonymization, Privacy Protection, Video Foundation Models, Self-supervised, Gender Bias
+**Keywords**: Latent Anonymization, Privacy Protection, Video Foundation Models, Self-supervised, Gender Bias  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/privacy_beyond_pixels_latent_anonymization_for_privacy-preserving_video_understa/](https://en.papernotes.org/ICLR2026/llm_safety/privacy_beyond_pixels_latent_anonymization_for_privacy-preserving_video_understa/)  
 
 ## TL;DR
 By attaching a lightweight "anonymization adapter" to a frozen video foundation model and employing self-supervised adversarial training directly in the latent feature space, private information such as skin tone, gender, and clothing is erased. This allows a single set of anonymized features to be generic across various downstream tasks—including action recognition, temporal localization, and anomaly detection—reducing privacy leakage by 35% while downstream performance only drops by 1-2%.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 85812c42cab1ae4a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/particulate_feed-forward_3d_object_articulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/particulate_feed-forward_3d_object_articulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Particulate: Feed-Forward 3D Object Articulation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.11798](https://arxiv.org/abs/2512.11798)  
 **Code**: [https://ruiningli.com/particulate](https://ruiningli.com/particulate)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Articulated objects, 3D part segmentation, motion constraint prediction, feed-forward inference, Transformer
+**Keywords**: Articulated objects, 3D part segmentation, motion constraint prediction, feed-forward inference, Transformer  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/particulate_feed-forward_3d_object_articulation/](https://en.papernotes.org/CVPR2026/3d_understanding/particulate_feed-forward_3d_object_articulation/)  
 
 ## TL;DR
 Particulate proposes a feed-forward model that infers a complete articulated structure (part segmentation, kinematic tree, and motion constraints) from a static 3D mesh within seconds. Trained end-to-end on public datasets using a Part Articulation Transformer, it significantly outperforms existing methods that require per-object optimization and can be integrated with 3D generative models to enable articulation generation from single images.

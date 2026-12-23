@@ -12,12 +12,16 @@ tags:
 content_hash: a6923171557ffd50
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/llm_safety/the_curse_of_helpfulness_inverse_scaling_law_in_robustness_to_distractor_instruc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/llm_safety/the_curse_of_helpfulness_inverse_scaling_law_in_robustness_to_distractor_instruc/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Curse of Helpfulness: Inverse Scaling Law in Robustness to Distractor Instructions via DistractionIF
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors; not independently verified)  
 **arXiv**: [2605.29491](https://arxiv.org/abs/2605.29491)  
 **Area**: Safety  
 **Keywords**: instruction robustness, data–instruction separation, inverse scaling, perplexity, reinforcement learning  
+**Web**: [https://en.papernotes.org/AAAI2027/llm_safety/the_curse_of_helpfulness_inverse_scaling_law_in_robustness_to_distractor_instruc/](https://en.papernotes.org/AAAI2027/llm_safety/the_curse_of_helpfulness_inverse_scaling_law_in_robustness_to_distractor_instruc/)  
 
 ## TL;DR
 

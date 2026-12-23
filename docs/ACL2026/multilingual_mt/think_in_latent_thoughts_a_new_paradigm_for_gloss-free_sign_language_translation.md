@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bae05555ca49711d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/think_in_latent_thoughts_a_new_paradigm_for_gloss-free_sign_language_translation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/think_in_latent_thoughts_a_new_paradigm_for_gloss-free_sign_language_translation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Think in Latent Thoughts: A New Paradigm for Gloss-Free Sign Language Translation
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.15301](https://arxiv.org/abs/2604.15301)  
 **Code**: [GitHub](https://github.com/fletcherjiang/SignThought)  
 **Area**: LLM Evaluation  
-**Keywords**: Sign Language Translation, Gloss-free Translation, Latent Chain-of-Thought, Cross-modal Reasoning, Dual-stream Decoder
+**Keywords**: Sign Language Translation, Gloss-free Translation, Latent Chain-of-Thought, Cross-modal Reasoning, Dual-stream Decoder  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/think_in_latent_thoughts_a_new_paradigm_for_gloss-free_sign_language_translation/](https://en.papernotes.org/ACL2026/multilingual_mt/think_in_latent_thoughts_a_new_paradigm_for_gloss-free_sign_language_translation/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 923e5edf95e63548
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/small_drafts_big_verdict_information-intensive_visual_reasoning_via_speculation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/small_drafts_big_verdict_information-intensive_visual_reasoning_via_speculation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Small Drafts, Big Verdict: Information-Intensive Visual Reasoning via Speculation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.20812](https://arxiv.org/abs/2510.20812)  
 **Code**: [https://github.com/Tinaliu0123/speculative-verdict](https://github.com/Tinaliu0123/speculative-verdict)  
 **Area**: Multimodal VLM  
-**Keywords**: speculative decoding, visual reasoning, information-intensive VQA, draft-verdict framework, consensus expert selection
+**Keywords**: speculative decoding, visual reasoning, information-intensive VQA, draft-verdict framework, consensus expert selection  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/small_drafts_big_verdict_information-intensive_visual_reasoning_via_speculation/](https://en.papernotes.org/ICLR2026/vlm_reasoning/small_drafts_big_verdict_information-intensive_visual_reasoning_via_speculation/)  
 
 ## TL;DR
 Inspired by the "draft-then-verify" paradigm of Speculative Decoding, this paper proposes Speculative Verdict (SV). It utilizes multiple lightweight VLMs to generate diverse reasoning paths as drafts, while a large model serves as the verdict to synthesize, verify, and correct errors. SV outperforms GPT-4o by 11.9% on information-intensive VQA without training and can rectify 47-53% of minority-correct cases.

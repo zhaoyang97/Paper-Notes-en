@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 38ce80451b5d59a6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/mobo-osd_batch_multi-objective_bayesian_optimization_via_orthogonal_search_direc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/mobo-osd_batch_multi-objective_bayesian_optimization_via_orthogonal_search_direc/) for clean math rendering, diagrams, and cross-venue search.
+
 # MOBO-OSD: Batch Multi-Objective Bayesian Optimization via Orthogonal Search Directions
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.20872](https://arxiv.org/abs/2510.20872)  
 **Code**: [GitHub](https://github.com/LamNgo1/mobo-osd)  
 **Area**: Optimization
-**Keywords**: Multi-objective Bayesian optimization, Pareto front, orthogonal search directions, hypervolume improvement, batch optimization
+**Keywords**: Multi-objective Bayesian optimization, Pareto front, orthogonal search directions, hypervolume improvement, batch optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/mobo-osd_batch_multi-objective_bayesian_optimization_via_orthogonal_search_direc/](https://en.papernotes.org/NeurIPS2025/optimization/mobo-osd_batch_multi-objective_bayesian_optimization_via_orthogonal_search_direc/)  
 
 ## TL;DR
 

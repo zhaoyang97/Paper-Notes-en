@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 395111fbddb186e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/interpretability/rethinking_concept_bottleneck_models_from_pitfalls_to_solutions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/interpretability/rethinking_concept_bottleneck_models_from_pitfalls_to_solutions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Concept Bottleneck Models: From Pitfalls to Solutions
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.05629](https://arxiv.org/abs/2603.05629)  
 **Authors**: Merve Tapli, Quentin Bouniot, Wolfgang Stammer, Zeynep Akata, Emre Akbas  
 **Area**: Interpretability  
-**Keywords**: Concept Bottleneck Models, Interpretability, Concept Relevance, Distillation, Vision-Language Models
+**Keywords**: Concept Bottleneck Models, Interpretability, Concept Relevance, Distillation, Vision-Language Models  
+**Web**: [https://en.papernotes.org/CVPR2026/interpretability/rethinking_concept_bottleneck_models_from_pitfalls_to_solutions/](https://en.papernotes.org/CVPR2026/interpretability/rethinking_concept_bottleneck_models_from_pitfalls_to_solutions/)  
 
 ## TL;DR
 

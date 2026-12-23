@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 92de42e75fd2cc46
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/reading_images_like_texts_sequential_image_understanding_in_vision-language_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/reading_images_like_texts_sequential_image_understanding_in_vision-language_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reading Images Like Texts: Sequential Image Understanding in Vision-Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qYcZVezPW7](https://openreview.net/forum?id=qYcZVezPW7)  
 **Code**: https://github.com/Siriuslala/vlm_interp  
 **Area**: Multimodal VLM / Interpretability  
-**Keywords**: VLM Interpretability, logit lens, 2D RoPE, spatial awareness, token compression
+**Keywords**: VLM Interpretability, logit lens, 2D RoPE, spatial awareness, token compression  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/reading_images_like_texts_sequential_image_understanding_in_vision-language_mode/](https://en.papernotes.org/ICLR2026/multimodal_vlm/reading_images_like_texts_sequential_image_understanding_in_vision-language_mode/)  
 
 ## TL;DR
 Drawing inspiration from the "dual-stream hypothesis" of human vision, this paper dissects VLM visual processing into "what" (object identification) and "where" (localization) pathways. By using logit lens to translate image patches into text tokens, the authors discover that the vision encoder follows a two-stage Gestalt-like process: "attribute recognition followed by object disambiguation." Furthermore, after theoretically deriving the geometric structure of spatial relations in 2D RoPE, they propose an instruction-agnostic token compression algorithm to increase speed and a RoPE scaling technique to enhance spatial reasoning.

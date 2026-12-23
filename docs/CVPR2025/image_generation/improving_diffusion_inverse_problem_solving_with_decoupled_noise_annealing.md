@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: df8dc2ce0d99e763
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/improving_diffusion_inverse_problem_solving_with_decoupled_noise_annealing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/improving_diffusion_inverse_problem_solving_with_decoupled_noise_annealing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Diffusion Inverse Problem Solving with Decoupled Noise Annealing
 
 **Conference**: CVPR 2025  
 **arXiv**: [2407.01521](https://arxiv.org/abs/2407.01521)  
 **Code**: [https://github.com/zhangbingliang2019/DAPS](https://github.com/zhangbingliang2019/DAPS)  
 **Area**: Diffusion Models  
-**Keywords**: Inverse Problem Solving, Posterior Sampling, Noise Annealing, Diffusion Models, Image Restoration
+**Keywords**: Inverse Problem Solving, Posterior Sampling, Noise Annealing, Diffusion Models, Image Restoration  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/improving_diffusion_inverse_problem_solving_with_decoupled_noise_annealing/](https://en.papernotes.org/CVPR2025/image_generation/improving_diffusion_inverse_problem_solving_with_decoupled_noise_annealing/)  
 
 ## TL;DR
 

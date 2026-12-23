@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 97ecb5e23899c2a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/time_series/meta-learning_structure-preserving_dynamics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/time_series/meta-learning_structure-preserving_dynamics/) for clean math rendering, diagrams, and cross-venue search.
+
 # Meta-learning Structure-Preserving Dynamics
 
 **Conference**: ICML 2026  
 **arXiv**: [2508.11205](https://arxiv.org/abs/2508.11205)  
 **Code**: None  
 **Area**: Time Series  
-**Keywords**: Hamiltonian NN, GENERIC, modulated meta-learning, low-rank adaptation, SVD modulation
+**Keywords**: Hamiltonian NN, GENERIC, modulated meta-learning, low-rank adaptation, SVD modulation  
+**Web**: [https://en.papernotes.org/ICML2026/time_series/meta-learning_structure-preserving_dynamics/](https://en.papernotes.org/ICML2026/time_series/meta-learning_structure-preserving_dynamics/)  
 
 ## TL;DR
 This paper systematically introduces modulation-based meta-learning (where a hyper-network maps latent codes $\bm{z}^{(k)}$ to hierarchical modulation parameters) into Hamiltonian and GENERIC neural networks. It proposes two novel modulation schemes—latent multi-rank (MR) and latent SVD-like modulation—enabling a shared network to adapt to entire families of new parameter instances $\bm{\mu}$ with few shots, while strictly maintaining energy conservation or dissipation structures.

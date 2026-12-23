@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 93c6a99414f3a678
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/time-to-move_training-free_motion-controlled_video_generation_via_dual-clock_den/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/time-to-move_training-free_motion-controlled_video_generation_via_dual-clock_den/) for clean math rendering, diagrams, and cross-venue search.
+
 # Time-to-Move: Training-Free Motion-Controlled Video Generation via Dual-Clock Denoising
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=OxO9OSYVw5](https://openreview.net/forum?id=OxO9OSYVw5)  
 **Code**: TBD  
 **Area**: Video Generation  
-**Keywords**: Motion-Controlled Video Generation, Image-to-Video Diffusion, Training-Free Control, Dual-Clock Denoising, Appearance Control
+**Keywords**: Motion-Controlled Video Generation, Image-to-Video Diffusion, Training-Free Control, Dual-Clock Denoising, Appearance Control  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/time-to-move_training-free_motion-controlled_video_generation_via_dual-clock_den/](https://en.papernotes.org/ICLR2026/video_generation/time-to-move_training-free_motion-controlled_video_generation_via_dual-clock_den/)  
 
 ## TL;DR
 Time-to-Move treats rough animations obtained via dragging or depth re-projection as motion sketches. By anchoring appearance using the first frame and employing different noise clocks for controlled and uncontrolled regions during sampling, it achieves precise motion and pixel-level appearance control without training or modifying the backbone.

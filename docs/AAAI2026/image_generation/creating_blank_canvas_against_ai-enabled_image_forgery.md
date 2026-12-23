@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 355a4a069694a780
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/creating_blank_canvas_against_ai-enabled_image_forgery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/creating_blank_canvas_against_ai-enabled_image_forgery/) for clean math rendering, diagrams, and cross-venue search.
+
 # Creating Blank Canvas Against AI-Enabled Image Forgery
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.22237](https://arxiv.org/abs/2511.22237)  
 **Code**: [GitHub](https://github.com/qsong2001/blank_canvas)  
 **Area**: Image Generation
-**Keywords**: Image Tampering Localization, Adversarial Perturbation, SAM, Frequency-Aware Optimization, Proactive Protection
+**Keywords**: Image Tampering Localization, Adversarial Perturbation, SAM, Frequency-Aware Optimization, Proactive Protection  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/creating_blank_canvas_against_ai-enabled_image_forgery/](https://en.papernotes.org/AAAI2026/image_generation/creating_blank_canvas_against_ai-enabled_image_forgery/)  
 
 ## TL;DR
 

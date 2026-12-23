@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b1c57926cc988ed2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/self_supervised/what_has_a_foundation_model_found_using_inductive_bias_to_probe_for_world_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/self_supervised/what_has_a_foundation_model_found_using_inductive_bias_to_probe_for_world_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # What Has a Foundation Model Found? Using Inductive Bias to Probe for World Models
 
 **Conference**: ICML 2025  
 **arXiv**: [2507.06952](https://arxiv.org/abs/2507.06952)  
 **Code**: [https://github.com/keyonvafa/inductive-bias-probes](https://github.com/keyonvafa/inductive-bias-probes)  
 **Area**: Self-Supervised Learning  
-**Keywords**: world model, foundation model, inductive bias, sequence prediction, Newtonian mechanics
+**Keywords**: world model, foundation model, inductive bias, sequence prediction, Newtonian mechanics  
+**Web**: [https://en.papernotes.org/ICML2025/self_supervised/what_has_a_foundation_model_found_using_inductive_bias_to_probe_for_world_models/](https://en.papernotes.org/ICML2025/self_supervised/what_has_a_foundation_model_found_using_inductive_bias_to_probe_for_world_models/)  
 
 ## TL;DR
 

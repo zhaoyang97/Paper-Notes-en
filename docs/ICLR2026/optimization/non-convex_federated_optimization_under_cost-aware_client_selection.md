@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: c8dffde7958783b4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/non-convex_federated_optimization_under_cost-aware_client_selection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/non-convex_federated_optimization_under_cost-aware_client_selection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Non-Convex Federated Optimization under Cost-Aware Client Selection
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: c8dffde7958783b4
 **Code**: To be confirmed  
 **Area**: optimization / federated-learning  
 **Keywords**: Federated Optimization, Client Selection, Communication Complexity, Variance Reduction, SAGA, Non-convex Optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/non-convex_federated_optimization_under_cost-aware_client_selection/](https://en.papernotes.org/ICLR2026/optimization/non-convex_federated_optimization_under_cost-aware_client_selection/)  
 
 ## TL;DR
 This paper proposes a cost-aware framework for federated optimization that explicitly models different communication costs associated with various client selection strategies. By combining the Inexact Composite Gradient Method (I-CGM) with a new RG-SAGA gradient estimator, the authors achieve optimal communication and local computation complexities for non-convex optimization within this model.

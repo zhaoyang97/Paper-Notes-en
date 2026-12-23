@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 21f502c9e4f0fe0e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/information_retrieval/towards_smart_point-and-shoot_photography/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/information_retrieval/towards_smart_point-and-shoot_photography/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Smart Point-and-Shoot Photography
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.03638](https://arxiv.org/abs/2505.03638)  
 **Code**: To be released (including dataset)  
 **Area**: Information Retrieval  
-**Keywords**: Smart Composition, Camera Pose Adjustment, Composition Quality Assessment, CLIP, Mixture of Experts
+**Keywords**: Smart Composition, Camera Pose Adjustment, Composition Quality Assessment, CLIP, Mixture of Experts  
+**Web**: [https://en.papernotes.org/CVPR2025/information_retrieval/towards_smart_point-and-shoot_photography/](https://en.papernotes.org/CVPR2025/information_retrieval/towards_smart_point-and-shoot_photography/)  
 
 ## TL;DR
 

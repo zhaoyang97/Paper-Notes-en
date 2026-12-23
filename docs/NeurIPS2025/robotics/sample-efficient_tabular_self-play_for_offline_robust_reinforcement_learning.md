@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f1f1a0ee8eecc05c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/sample-efficient_tabular_self-play_for_offline_robust_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/sample-efficient_tabular_self-play_for_offline_robust_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sample-Efficient Tabular Self-Play for Offline Robust Reinforcement Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.00352](https://arxiv.org/abs/2512.00352)  
 **Code**: None  
 **Area**: Robust Reinforcement Learning / Offline RL
-**Keywords**: offline RL, robust MDP, zero-sum Markov game, sample complexity, pessimism
+**Keywords**: offline RL, robust MDP, zero-sum Markov game, sample complexity, pessimism  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/sample-efficient_tabular_self-play_for_offline_robust_reinforcement_learning/](https://en.papernotes.org/NeurIPS2025/robotics/sample-efficient_tabular_self-play_for_offline_robust_reinforcement_learning/)  
 
 ## TL;DR
 This paper proposes the RTZ-VI-LCB algorithm for offline robust two-player zero-sum Markov games (RTZM G). By combining pessimistic robust value iteration with Bernstein-style penalties, it achieves a near-optimal sample complexity of $O(C_r^* \cdot H^4 \cdot S \cdot (A+B) / \varepsilon^2)$, significantly improving upon the prior best result of $O(H^5 \cdot S^2 \cdot AB / \varepsilon^2)$ in terms of dependence on both the state space and the action space.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e509b4ebf93c5c23
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/learning_locally_revising_globally_global_reviser_for_federated_learning_with_no/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/learning_locally_revising_globally_global_reviser_for_federated_learning_with_no/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Locally, Revising Globally: Global Reviser for Federated Learning with Noisy Labels
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: e509b4ebf93c5c23
 **Code**: https://github.com/cs-yuxintian/FedGR-ICML26 (Available)  
 **Area**: Federated Learning / Learning with Noisy Labels / Optimization  
 **Keywords**: Federated Learning, Label Noise, EMA Distillation, GMM Sample Sieving, Privacy Protection  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/learning_locally_revising_globally_global_reviser_for_federated_learning_with_no/](https://en.papernotes.org/ICML2026/optimization/learning_locally_revising_globally_global_reviser_for_federated_learning_with_no/)  
 
 ## TL;DR
 This paper observes a "delayed memory" phenomenon in the global model of FL regarding noisy labels (memory rate $\le 30\%$ on CIFAR-10, significantly lower than centralized training). Based on this, FedGR is proposed: using server-side GMM to jointly sieve samples and estimate per-client noise ratios based on aggregated loss proxies, periodically "revising" local EMA teachers with global parameters for distillation, and adding global-local representation consistency regularization. These three modules work synergistically to achieve significant gains over 8 SOTA baselines on CIFAR-10/100 and Clothing1M under dual heterogeneity (label noise $\times$ non-IID).

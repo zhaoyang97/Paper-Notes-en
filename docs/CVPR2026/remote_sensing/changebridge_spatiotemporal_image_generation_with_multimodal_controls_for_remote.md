@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ac79f2c271298e94
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/changebridge_spatiotemporal_image_generation_with_multimodal_controls_for_remote/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/changebridge_spatiotemporal_image_generation_with_multimodal_controls_for_remote/) for clean math rendering, diagrams, and cross-venue search.
+
 # ChangeBridge: Spatiotemporal Image Generation with Multimodal Controls for Remote Sensing
 
 **Conference**: CVPR 2026  
 **arXiv**: [2507.04678](https://arxiv.org/abs/2507.04678)  
 **Code**: [https://github.com/zhenghuizhao/ChangeBridge](https://github.com/zhenghuizhao/ChangeBridge)  
 **Area**: Remote Sensing / Image Generation  
-**Keywords**: Spatiotemporal Image Generation, Diffusion Bridge, Asynchronous Drift, Change Detection, Remote Sensing
+**Keywords**: Spatiotemporal Image Generation, Diffusion Bridge, Asynchronous Drift, Change Detection, Remote Sensing  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/changebridge_spatiotemporal_image_generation_with_multimodal_controls_for_remote/](https://en.papernotes.org/CVPR2026/remote_sensing/changebridge_spatiotemporal_image_generation_with_multimodal_controls_for_remote/)  
 
 ## TL;DR
 Ours proposes ChangeBridge, the first conditional spatiotemporal image generation model for remote sensing. Based on asymmetrically drifting diffusion bridges, it generates post-event images from pre-event images and multimodal conditions (coordinate-text/semantic masks/instance layouts), simultaneously modeling foreground event-driven changes and background temporal evolution, while serving as a data engine for downstream change detection tasks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a64798d364e2e554
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/from_abstraction_to_instantiation_learning_behavioral_representation_for_vision-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/from_abstraction_to_instantiation_learning_behavioral_representation_for_vision-/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Abstraction to Instantiation: Learning Behavioral Representation for Vision-Language-Action Model
 
 **Conference**: ICML 2026 Oral  
 **arXiv**: [2605.22671](https://arxiv.org/abs/2605.22671)  
 **Code**: [BehaviorVLA.github.io](https://BehaviorVLA.github.io)  
 **Area**: Robotics / Embodied AI / VLA  
-**Keywords**: VLA, Behavioral Representation, Mamba, Flow Matching, Sim-to-Real
+**Keywords**: VLA, Behavioral Representation, Mamba, Flow Matching, Sim-to-Real  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/from_abstraction_to_instantiation_learning_behavioral_representation_for_vision-/](https://en.papernotes.org/ICML2026/robotics/from_abstraction_to_instantiation_learning_behavioral_representation_for_vision-/)  
 
 ## TL;DR
 BehaviorVLA utilizes a causal triple-stream Mamba encoder (VBE) to compress long-horizon demonstrations into a time-invariant "behavioral prototype $z_{\text{proto}}$" and a time-variant "phase state $z_{\text{phase}}$". A phase-conditioned behavior decoder (PBD) then expands the behavioral skeleton into phase-aligned Gaussian priors via a Predictor-Corrector mechanism to guide the flow matching strategy. It sets new SOTA benchmarks on LIBERO, RoboTwin 2.0, and CALVIN, matching OpenVLA-OFT performance using only 50% of real-world data.

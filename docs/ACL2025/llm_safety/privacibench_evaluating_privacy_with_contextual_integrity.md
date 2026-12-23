@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c274a165d4e2d930
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_safety/privacibench_evaluating_privacy_with_contextual_integrity/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_safety/privacibench_evaluating_privacy_with_contextual_integrity/) for clean math rendering, diagrams, and cross-venue search.
+
 # PrivaCI-Bench: Evaluating Privacy with Contextual Integrity and Legal Compliance
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.17041](https://arxiv.org/abs/2502.17041)  
 **Code**: [https://github.com/HKUST-KnowComp/PrivaCI-Bench](https://github.com/HKUST-KnowComp/PrivaCI-Bench)  
 **Area**: Safety  
-**Keywords**: contextual integrity, privacy evaluation, legal compliance, GDPR, AI Act
+**Keywords**: contextual integrity, privacy evaluation, legal compliance, GDPR, AI Act  
+**Web**: [https://en.papernotes.org/ACL2025/llm_safety/privacibench_evaluating_privacy_with_contextual_integrity/](https://en.papernotes.org/ACL2025/llm_safety/privacibench_evaluating_privacy_with_contextual_integrity/)  
 
 ## TL;DR
 Proposes PrivaCI-Bench, the largest contextual privacy evaluation benchmark to date (154K instances) built upon Contextual Integrity theory. It covers real court cases, privacy policies, and synthetic data from EU AI Act compliance checkers to evaluate the legal compliance capabilities of LLMs under HIPAA, GDPR, and the AI Act.

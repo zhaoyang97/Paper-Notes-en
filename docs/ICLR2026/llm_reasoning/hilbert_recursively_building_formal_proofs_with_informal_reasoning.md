@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 246866684017bdfb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/hilbert_recursively_building_formal_proofs_with_informal_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/hilbert_recursively_building_formal_proofs_with_informal_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hilbert: Recursively Building Formal Proofs with Informal Reasoning
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 246866684017bdfb
 **Code**: [https://github.com/Rose-STL-Lab/ml-hilbert](https://github.com/Rose-STL-Lab/ml-hilbert)  
 **Area**: LLM Reasoning / Formal Theorem Proving / Agent Framework  
 **Keywords**: Formal Theorem Proving, Lean 4, Recursive Decomposition, Retrieval-Augmented Generation, Agents, miniF2F, PutnamBench  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/hilbert_recursively_building_formal_proofs_with_informal_reasoning/](https://en.papernotes.org/ICLR2026/llm_reasoning/hilbert_recursively_building_formal_proofs_with_informal_reasoning/)  
 
 ## TL;DR
 HILBERT constructs an agent using a quartet of "General Reasoning LLM + Specialized Proving LLM + Verifier + Theorem Retriever." By recursively decomposing difficult problems into subgoals, proving them layer-by-layer, and reassembling them, it increases the success rate of formal proof from the teens to 70% on PutnamBench and 99.2% on miniF2F, allowing open-source models to approach informal reasoning levels for the first time.

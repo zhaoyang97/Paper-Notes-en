@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: da195234fa4ef75f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/part2gs_part-aware_modeling_of_articulated_objects_using_3d_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/part2gs_part-aware_modeling_of_articulated_objects_using_3d_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Part$^{2}$GS: Part-aware Modeling of Articulated Objects using 3D Gaussian Splatting
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: da195234fa4ef75f
 **Code**: https://plan-lab.github.io/part2gs (Project Page)  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: 3D Gaussian Splatting, Articulated Objects, Digital Twins, Part Decomposition, Physical Constraints  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/part2gs_part-aware_modeling_of_articulated_objects_using_3d_gaussian_splatting/](https://en.papernotes.org/CVPR2026/3d_reconstruction/part2gs_part-aware_modeling_of_articulated_objects_using_3d_gaussian_splatting/)  
 
 ## TL;DR
 Part$^{2}$GS assigns a learnable "part identity embedding" to each 3D Gaussian. Combined with motion-aware canonicalization, repulsive points, and physical constraints, it simultaneously reconstructs high-fidelity geometry and physically consistent motion of articulated objects from multi-view images. It reduces Chamfer Distance by up to 10× for movable parts compared to Prev. SOTA.

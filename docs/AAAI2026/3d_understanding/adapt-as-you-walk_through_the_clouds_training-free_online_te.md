@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 9843f9f55574232b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/3d_understanding/adapt-as-you-walk_through_the_clouds_training-free_online_te/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/3d_understanding/adapt-as-you-walk_through_the_clouds_training-free_online_te/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adapt-As-You-Walk Through the Clouds: Training-Free Online Test-Time Adaptation of 3D Vision-Language Foundation Models
 
 **Conference**: AAAI 2026  
@@ -24,6 +27,7 @@ content_hash: 9843f9f55574232b
 **Code**: [Yes](https://github.com/Mehran-TAM/Uni-Adapter)  
 **Area**: 3D Representation & Scene Understanding  
 **Keywords**: Test-Time Adaptation, 3D Point Clouds, Vision-Language Foundation Models, Dynamic Prototype Learning, Training-Free Adaptation, Online Clustering, Graph Regularization  
+**Web**: [https://en.papernotes.org/AAAI2026/3d_understanding/adapt-as-you-walk_through_the_clouds_training-free_online_te/](https://en.papernotes.org/AAAI2026/3d_understanding/adapt-as-you-walk_through_the_clouds_training-free_online_te/)  
 
 ## TL;DR
 

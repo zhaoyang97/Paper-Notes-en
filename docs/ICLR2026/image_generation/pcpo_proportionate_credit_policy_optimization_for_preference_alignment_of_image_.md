@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b515ddb60ed401f0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/pcpo_proportionate_credit_policy_optimization_for_preference_alignment_of_image_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/pcpo_proportionate_credit_policy_optimization_for_preference_alignment_of_image_/) for clean math rendering, diagrams, and cross-venue search.
+
 # PCPO: Proportionate Credit Policy Optimization for Preference Alignment of Image Generation Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=alY08iknli](https://openreview.net/forum?id=alY08iknli)  
 **Code**: https://github.com/jaylee2000/pcpo/  
 **Area**: Diffusion Models / Alignment RLHF  
-**Keywords**: Text-to-Image Alignment, Policy Gradient, GRPO, Credit Assignment, Model Collapse
+**Keywords**: Text-to-Image Alignment, Policy Gradient, GRPO, Credit Assignment, Model Collapse  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/pcpo_proportionate_credit_policy_optimization_for_preference_alignment_of_image_/](https://en.papernotes.org/ICLR2026/image_generation/pcpo_proportionate_credit_policy_optimization_for_preference_alignment_of_image_/)  
 
 ## TL;DR
 This paper identifies that applying policy gradients (PPO/GRPO) to diffusion/flow model alignment results in the sampler's mathematical structure assigning **severely disproportionate credit weights** $w(t)$ across denoising timesteps, which is the root cause of training instability and model collapse. PCPO rectifies this through a "numerically stable log-hinge objective reconstruction + principled reweighting to uniformize timestep weights," significantly accelerating convergence, mitigating collapse, and outperforming SOTA baselines like DanceGRPO.

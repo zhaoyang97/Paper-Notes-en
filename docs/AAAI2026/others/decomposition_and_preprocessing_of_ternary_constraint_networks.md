@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 46fb5f320905fe53
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/decomposition_and_preprocessing_of_ternary_constraint_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/decomposition_and_preprocessing_of_ternary_constraint_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decomposition and Preprocessing of Ternary Constraint Networks
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.11872](https://arxiv.org/abs/2511.11872)  
 **Code**: [Turbo solver](https://github.com/ptal/turbo)  
 **Area**: Other
-**Keywords**: Constraint Programming, Ternary Constraint Networks, GPU Solving, Preprocessing, MiniZinc
+**Keywords**: Constraint Programming, Ternary Constraint Networks, GPU Solving, Preprocessing, MiniZinc  
+**Web**: [https://en.papernotes.org/AAAI2026/others/decomposition_and_preprocessing_of_ternary_constraint_networks/](https://en.papernotes.org/AAAI2026/others/decomposition_and_preprocessing_of_ternary_constraint_networks/)  
 
 ## TL;DR
 This paper proposes a complete theoretical framework for formally decomposing arbitrary discrete constraint networks into ternary constraint networks (TCNs), and reduces the variable/constraint blowup introduced by decomposition from a median of 8x/6x to 4.8x/4.3x via seven preprocessing techniques (propagation, algebraic simplification, common subexpression elimination, etc.), providing a regularized data layout for efficient constraint solving on GPU hardware.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 0c61f5139a85bb43
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/causally_robust_reward_learning_from_reason-augmented_preference_feedback/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/causally_robust_reward_learning_from_reason-augmented_preference_feedback/) for clean math rendering, diagrams, and cross-venue search.
+
 # Causally Robust Reward Learning from Reason-Augmented Preference Feedback
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=wviOOX5JVn](https://openreview.net/forum?id=wviOOX5JVn)  
 **Code**: [https://github.com/mj-hwang/ReCouPLe](https://github.com/mj-hwang/ReCouPLe)  
 **Area**: reinforcement_learning  
-**Keywords**: preference learning, reward modeling, causal confusion, natural language reasons, orthogonal projection, task transfer
+**Keywords**: preference learning, reward modeling, causal confusion, natural language reasons, orthogonal projection, task transfer  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/causally_robust_reward_learning_from_reason-augmented_preference_feedback/](https://en.papernotes.org/ICLR2026/reinforcement_learning/causally_robust_reward_learning_from_reason-augmented_preference_feedback/)  
 
 ## TL;DR
 ReCouPLe treats a short natural language reason (e.g., "because it avoids a collision") as a projection axis in the embedding space. It decomposes trajectory representations into "reason-aligned" and "reason-orthogonal" components, ensuring preferences are explained only by the aligned component. This strips away spurious features and significantly outperforms binary preference baselines in distribution shifts and zero-shot task transfer.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9c6f198e1e243e1c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/3d_prior_is_all_you_need_cross-task_few-shot_2d_gaze_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/3d_prior_is_all_you_need_cross-task_few-shot_2d_gaze_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3D Prior is All You Need: Cross-Task Few-shot 2D Gaze Estimation
 
 **Conference**: CVPR 2025  
@@ -22,6 +25,7 @@ content_hash: 9c6f198e1e243e1c
 **Code**: www.yihua.zone/work/gaze322  
 **Area**: LLM Pre-training  
 **Keywords**: Gaze Estimation, Cross-Task, Few-shot, Differentiable Projection, 3D-to-2D  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/3d_prior_is_all_you_need_cross-task_few-shot_2d_gaze_estimation/](https://en.papernotes.org/CVPR2025/human_understanding/3d_prior_is_all_you_need_cross-task_few-shot_2d_gaze_estimation/)  
 
 ## TL;DR
 This work proposes cross-task few-shot 2D gaze estimation, which leverages a pre-trained 3D gaze model as a prior. Through a **physics-based differentiable projection module** (with 6 learnable screen parameters), the 3D gaze direction is projected onto 2D screen coordinates. With only 10 annotated images, this approach adapts 2D gaze estimation to unseen devices, achieving over 25% improvement on MPIIGaze/EVE/GazeCapture compared to EFE and IVGaze.

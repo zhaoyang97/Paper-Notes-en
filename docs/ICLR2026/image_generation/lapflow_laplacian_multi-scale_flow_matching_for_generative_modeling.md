@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b30e457a583c3944
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/lapflow_laplacian_multi-scale_flow_matching_for_generative_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/lapflow_laplacian_multi-scale_flow_matching_for_generative_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # LapFlow: Laplacian Multi-scale Flow Matching for Generative Modeling
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: b30e457a583c3944
 **Code**: [https://github.com/sjtuytc/gen](https://github.com/sjtuytc/gen)  
 **Area**: Image Generation / Flow Matching  
 **Keywords**: flow matching, Laplacian pyramid, multi-scale generation, mixture-of-transformers, causal attention  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/lapflow_laplacian_multi-scale_flow_matching_for_generative_modeling/](https://en.papernotes.org/ICLR2026/image_generation/lapflow_laplacian_multi-scale_flow_matching_for_generative_modeling/)  
 
 ## TL;DR
 LapFlow decomposes images into Laplacian pyramid residuals and utilizes a unified Mixture-of-Transformers (MoT) with causal attention to generate all scales in parallel. It eliminates the explicit renoising bridges required by cascaded methods, achieving superior FID on CelebA-HQ and ImageNet with lower GFLOPs and faster inference.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a961aa5870f2ddff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_alignment/consistency_training_can_entrench_misalignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_alignment/consistency_training_can_entrench_misalignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Consistency Training Can Entrench Misalignment
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: a961aa5870f2ddff
 **Code**: https://github.com/AI-Safety-Institute/consistency-misalignment  
 **Area**: AI Safety  
 **Keywords**: Consistency Training, Alignment Safety, Model Bias Amplification, Sycophancy, Reward Hacking  
+**Web**: [https://en.papernotes.org/ICML2026/llm_alignment/consistency_training_can_entrench_misalignment/](https://en.papernotes.org/ICML2026/llm_alignment/consistency_training_can_entrench_misalignment/)  
 
 ## TL;DR
 This paper proposes the "consistency non-neutrality hypothesis." By evaluating 7 consistency training methods across 108 "model organisms," it finds that consistency training is not alignment-neutral—it systematically suppresses fragile reward hacking and emergent misalignment while amplifying stable sycophancy. Distribution shift, rather than score selection, is identified as the primary driver.

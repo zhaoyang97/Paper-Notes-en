@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9c43777fdaeec6d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/do_visual_imaginations_improve_vision-and-language_navigation_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/do_visual_imaginations_improve_vision-and-language_navigation_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do Visual Imaginations Improve Vision-and-Language Navigation Agents?
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.16394](https://arxiv.org/abs/2503.16394)  
 **Code**: To be confirmed  
 **Area**: Image Generation / Agent / VLN  
-**Keywords**: Vision-and-Language Navigation, Visual Imagination, Diffusion Models, Landmark Generation, Multimodal Assistance
+**Keywords**: Vision-and-Language Navigation, Visual Imagination, Diffusion Models, Landmark Generation, Multimodal Assistance  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/do_visual_imaginations_improve_vision-and-language_navigation_agents/](https://en.papernotes.org/CVPR2025/image_generation/do_visual_imaginations_improve_vision-and-language_navigation_agents/)  
 
 ## TL;DR
 This paper uses SDXL to generate synthetic images as "imaginations" for visual landmarks in VLN instructions. These are encoded via ViT and concatenated with text instruction embeddings before being input into the VLN agent. Guided by a cosine similarity alignment loss, this approach consistently improves navigation success rates by approximately 1% on both R2R and REVERIE, verifying the preliminary value of visual imagination as a bridge between language and vision.

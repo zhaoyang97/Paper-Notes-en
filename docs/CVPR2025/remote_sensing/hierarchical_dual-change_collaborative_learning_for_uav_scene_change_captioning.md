@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 223c5c03b2de9103
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/remote_sensing/hierarchical_dual-change_collaborative_learning_for_uav_scene_change_captioning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/remote_sensing/hierarchical_dual-change_collaborative_learning_for_uav_scene_change_captioning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchical Dual-Change Collaborative Learning for UAV Scene Change Captioning
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.12832](https://arxiv.org/abs/2603.12832)  
 **Code**: None  
 **Area**: Remote Sensing  
-**Keywords**: UAV, Change Captioning, View Change, Transformer, Cross-Modal Alignment
+**Keywords**: UAV, Change Captioning, View Change, Transformer, Cross-Modal Alignment  
+**Web**: [https://en.papernotes.org/CVPR2025/remote_sensing/hierarchical_dual-change_collaborative_learning_for_uav_scene_change_captioning/](https://en.papernotes.org/CVPR2025/remote_sensing/hierarchical_dual-change_collaborative_learning_for_uav_scene_change_captioning/)  
 
 ## TL;DR
 

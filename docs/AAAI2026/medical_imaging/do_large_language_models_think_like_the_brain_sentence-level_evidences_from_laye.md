@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0adedba724b9e399
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/do_large_language_models_think_like_the_brain_sentence-level_evidences_from_laye/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/do_large_language_models_think_like_the_brain_sentence-level_evidences_from_laye/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do Large Language Models Think Like the Brain? Sentence-Level Evidences from Layer-Wise Embeddings and fMRI
 
 **Conference**: AAAI 2026
 **arXiv**: [2505.22563](https://arxiv.org/abs/2505.22563)  
 **Code**: [https://github.com/Lucasuuu02/LLM4Brain](https://github.com/Lucasuuu02/LLM4Brain)  
 **Area**: Cognitive Neuroscience / NLP
-**Keywords**: LLM-brain alignment, fMRI, sentence-level semantic understanding, layer-wise representations, hemispheric lateralization
+**Keywords**: LLM-brain alignment, fMRI, sentence-level semantic understanding, layer-wise representations, hemispheric lateralization  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/do_large_language_models_think_like_the_brain_sentence-level_evidences_from_laye/](https://en.papernotes.org/AAAI2026/medical_imaging/do_large_language_models_think_like_the_brain_sentence-level_evidences_from_laye/)  
 
 ## TL;DR
 This paper systematically investigates sentence-level alignment between 14 open-source LLMs and human brain language processing by comparing layer-wise LLM representations with fMRI data recorded while participants listened to a natural narrative. Key findings include: middle layers yield the highest brain alignment, instruction tuning substantially enhances alignment, and hemispheric lateralization patterns consistent with classical neurolinguistic theories are observed.

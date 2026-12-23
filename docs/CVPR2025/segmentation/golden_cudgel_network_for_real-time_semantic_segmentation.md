@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8831c4b943298755
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/golden_cudgel_network_for_real-time_semantic_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/golden_cudgel_network_for_real-time_semantic_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Golden Cudgel Network for Real-Time Semantic Segmentation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.03325](https://arxiv.org/abs/2503.03325)  
 **Code**: [GitHub](https://github.com/gyyang23/GCNet)  
 **Area**: Image Segmentation  
-**Keywords**: real-time semantic segmentation, reparameterization, GCBlock, dual-branch, Cityscapes
+**Keywords**: real-time semantic segmentation, reparameterization, GCBlock, dual-branch, Cityscapes  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/golden_cudgel_network_for_real-time_semantic_segmentation/](https://en.papernotes.org/CVPR2025/segmentation/golden_cudgel_network_for_real-time_semantic_segmentation/)  
 
 ## TL;DR
 

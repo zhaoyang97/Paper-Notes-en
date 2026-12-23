@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8607712c7744d864
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/flow_autoencoders_are_effective_protein_tokenizers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/flow_autoencoders_are_effective_protein_tokenizers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flow Autoencoders are Effective Protein Tokenizers
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 8607712c7744d864
 **Code**: Open-source package (independent repository provided in the paper)  
 **Area**: Computational Biology / Protein Structure Generation  
 **Keywords**: Protein structure tokenizer, Flow matching, Autoencoder, FSQ quantization, Autoregressive generation  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/flow_autoencoders_are_effective_protein_tokenizers/](https://en.papernotes.org/ICLR2026/computational_biology/flow_autoencoders_are_effective_protein_tokenizers/)  
 
 ## TL;DR
 This paper proposes Kanzi—a non-equivariant protein structure tokenizer trained with a flow matching loss. By using a diffusion decoder and an FSQ quantization bottleneck to replace the traditional SE(3)-invariant modules and complex loss functions, it achieves SOTA reconstruction with 1/20th the parameters and 1/400th the training data.

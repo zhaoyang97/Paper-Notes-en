@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5930dd0978e61b52
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/remote_sensing/ecocast_a_spatio-temporal_model_for_continual_biodiversity_and_climate_risk_fore/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/remote_sensing/ecocast_a_spatio-temporal_model_for_continual_biodiversity_and_climate_risk_fore/) for clean math rendering, diagrams, and cross-venue search.
+
 # EcoCast: A Spatio-Temporal Model for Continual Biodiversity and Climate Risk Forecasting
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.02260](https://arxiv.org/abs/2512.02260)  
 **Code**: None  
 **Area**: Time Series / Remote Sensing / Ecological Conservation
-**Keywords**: Biodiversity Forecasting, Species Distribution Modeling, Transformer, Continual Learning, EWC
+**Keywords**: Biodiversity Forecasting, Species Distribution Modeling, Transformer, Continual Learning, EWC  
+**Web**: [https://en.papernotes.org/NeurIPS2025/remote_sensing/ecocast_a_spatio-temporal_model_for_continual_biodiversity_and_climate_risk_fore/](https://en.papernotes.org/NeurIPS2025/remote_sensing/ecocast_a_spatio-temporal_model_for_continual_biodiversity_and_climate_risk_fore/)  
 
 ## TL;DR
 

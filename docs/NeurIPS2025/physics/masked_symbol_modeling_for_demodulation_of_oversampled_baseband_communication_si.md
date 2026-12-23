@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2548e94bd00635cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/masked_symbol_modeling_for_demodulation_of_oversampled_baseband_communication_si/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/masked_symbol_modeling_for_demodulation_of_oversampled_baseband_communication_si/) for clean math rendering, diagrams, and cross-venue search.
+
 # Masked Symbol Modeling for Demodulation of Oversampled Baseband Communication Signals
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.01428](https://arxiv.org/abs/2512.01428)  
 **Code**: [https://github.com/OguzBedir/Masked_Symbol_Modeling](https://github.com/OguzBedir/Masked_Symbol_Modeling)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Masked Symbol Modeling, Communication Physical Layer, Transformer, Pulse Shaping, Impulsive Noise
+**Keywords**: Masked Symbol Modeling, Communication Physical Layer, Transformer, Pulse Shaping, Impulsive Noise  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/masked_symbol_modeling_for_demodulation_of_oversampled_baseband_communication_si/](https://en.papernotes.org/NeurIPS2025/physics/masked_symbol_modeling_for_demodulation_of_oversampled_baseband_communication_si/)  
 
 ## TL;DR
 

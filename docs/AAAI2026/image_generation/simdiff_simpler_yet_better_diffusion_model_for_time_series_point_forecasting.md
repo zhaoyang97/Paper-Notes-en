@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f139bfb0a0a28765
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/simdiff_simpler_yet_better_diffusion_model_for_time_series_point_forecasting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/simdiff_simpler_yet_better_diffusion_model_for_time_series_point_forecasting/) for clean math rendering, diagrams, and cross-venue search.
+
 # SimDiff: Simpler Yet Better Diffusion Model for Time Series Point Forecasting
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.19256](https://arxiv.org/abs/2511.19256)  
 **Code**: [Available](https://github.com/Dear-Sloth/SimDiff)  
 **Area**: Diffusion Models / Time Series Forecasting / Point Forecasting
-**Keywords**: Time Series Forecasting, Diffusion Models, Transformer, Normalization Independence, Median-of-Means, End-to-End
+**Keywords**: Time Series Forecasting, Diffusion Models, Transformer, Normalization Independence, Median-of-Means, End-to-End  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/simdiff_simpler_yet_better_diffusion_model_for_time_series_point_forecasting/](https://en.papernotes.org/AAAI2026/image_generation/simdiff_simpler_yet_better_diffusion_model_for_time_series_point_forecasting/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: a84e0f926459b4b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/remem_reasoning_with_episodic_memory_in_language_agent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/remem_reasoning_with_episodic_memory_in_language_agent/) for clean math rendering, diagrams, and cross-venue search.
+
 # REMem: Reasoning with Episodic Memory in Language Agents
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.13530](https://arxiv.org/abs/2602.13530)  
 **Code**: [intuit-ai-research/REMem](https://github.com/intuit-ai-research/REMem)  
 **Area**: LLM Agent  
-**Keywords**: episodic memory, language agent, hybrid memory graph, temporal reasoning, agentic retrieval, gist extraction
+**Keywords**: episodic memory, language agent, hybrid memory graph, temporal reasoning, agentic retrieval, gist extraction  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/remem_reasoning_with_episodic_memory_in_language_agent/](https://en.papernotes.org/ICLR2026/llm_agent/remem_reasoning_with_episodic_memory_in_language_agent/)  
 
 ## TL;DR
 

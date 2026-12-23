@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0e9ad3da6f856747
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/surprisal_minimisation_over_goal-directed_alternatives_predicts_production_choic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/surprisal_minimisation_over_goal-directed_alternatives_predicts_production_choic/) for clean math rendering, diagrams, and cross-venue search.
+
 # Surprisal Minimisation over Goal-directed Alternatives Predicts Production Choice in Dialogue
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: 0e9ad3da6f856747
 **Code**: None  
 **Area**: LLM (Other)  
 **Keywords**: surprisal, goal-directed alternatives, language production, UID, dialogue corpora  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/surprisal_minimisation_over_goal-directed_alternatives_predicts_production_choic/](https://en.papernotes.org/ACL2026/llm_nlp/surprisal_minimisation_over_goal-directed_alternatives_predicts_production_choic/)  
 
 ## TL;DR
 This paper models utterance generation in natural dialogue as a cost-sensitive choice among contextual alternatives. It finds that minimizing surprisal relative to "goal-directed alternatives" (sharing the same communicative goal) best predicts actual human continuations.

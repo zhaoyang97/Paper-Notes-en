@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e951ff47dd1793d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/videophy-2_a_challenging_action-centric_physical_commonsense_evaluation_in_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/videophy-2_a_challenging_action-centric_physical_commonsense_evaluation_in_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # VideoPhy-2: A Challenging Action-Centric Physical Commonsense Evaluation in Video Generation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=HA8KSQW7SO](https://openreview.net/forum?id=HA8KSQW7SO)  
 **Code**: https://videophy2.github.io/  
 **Area**: Video Generation / Evaluation Benchmark  
-**Keywords**: Physical Commonsense, Video Generation Evaluation, Action-Centric, Automatic Evaluator, Human Annotation
+**Keywords**: Physical Commonsense, Video Generation Evaluation, Action-Centric, Automatic Evaluator, Human Annotation  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/videophy-2_a_challenging_action-centric_physical_commonsense_evaluation_in_video/](https://en.papernotes.org/ICLR2026/video_generation/videophy-2_a_challenging_action-centric_physical_commonsense_evaluation_in_video/)  
 
 ## TL;DR
 VideoPhy-2 utilizes 3,940 multi-event prompts derived from 197 real-world actions. Generated videos from modern text-to-video models are scored by humans across three axes: Semantic Adherence, Physical Commonsense, and Physical Rules. The results reveal that even the strongest model, Wan2.2-27B-A14B, achieves only $47.7\%$ joint performance on the hard subset. Furthermore, a 7B VideoPhy-2-AutoEval evaluator was trained to reduce human evaluation costs.

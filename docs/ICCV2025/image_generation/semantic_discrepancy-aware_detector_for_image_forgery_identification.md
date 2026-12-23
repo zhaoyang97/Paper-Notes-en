@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c266f573a1ab322f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/semantic_discrepancy-aware_detector_for_image_forgery_identification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/semantic_discrepancy-aware_detector_for_image_forgery_identification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semantic Discrepancy-aware Detector for Image Forgery Identification
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.12341](https://arxiv.org/abs/2508.12341)  
 **Code**: [GitHub](https://github.com/wzy1111111/SSD)  
 **Area**: Image Generation
-**Keywords**: Image forgery detection, semantic concept space, reconstruction learning, CLIP, vision-language models
+**Keywords**: Image forgery detection, semantic concept space, reconstruction learning, CLIP, vision-language models  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/semantic_discrepancy-aware_detector_for_image_forgery_identification/](https://en.papernotes.org/ICCV2025/image_generation/semantic_discrepancy-aware_detector_for_image_forgery_identification/)  
 
 ## TL;DR
 

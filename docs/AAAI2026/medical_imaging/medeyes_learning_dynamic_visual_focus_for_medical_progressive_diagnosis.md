@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b9fa94d0582f4319
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/medeyes_learning_dynamic_visual_focus_for_medical_progressive_diagnosis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/medeyes_learning_dynamic_visual_focus_for_medical_progressive_diagnosis/) for clean math rendering, diagrams, and cross-venue search.
+
 # MedEyes: Learning Dynamic Visual Focus for Medical Progressive Diagnosis
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.22018](https://arxiv.org/abs/2511.22018)  
 **Code**: [GitHub](https://github.com/zhcz328/MedEyes)  
 **Area**: Medical Imaging
-**Keywords**: Medical VQA, Reinforcement Learning, Visual Chain-of-Thought, Dynamic Attention, GRPO
+**Keywords**: Medical VQA, Reinforcement Learning, Visual Chain-of-Thought, Dynamic Attention, GRPO  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/medeyes_learning_dynamic_visual_focus_for_medical_progressive_diagnosis/](https://en.papernotes.org/AAAI2026/medical_imaging/medeyes_learning_dynamic_visual_focus_for_medical_progressive_diagnosis/)  
 
 ## TL;DR
 MedEyes is a hybrid-policy reinforcement learning framework that introduces a Gaze-guided Reasoning Navigator (GRN) to simulate the "scan-and-drill" visual search pattern of clinical physicians. Combined with a Confidence Value Sampler (CVS) and dual-stream GRPO optimization, the framework enables dynamic visual focus for progressive medical diagnostic reasoning, achieving an average improvement of 8.5 pp across five medical VQA benchmarks.

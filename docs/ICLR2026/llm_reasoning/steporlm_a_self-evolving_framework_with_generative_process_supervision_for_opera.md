@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f7738dd9becde092
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/steporlm_a_self-evolving_framework_with_generative_process_supervision_for_opera/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/steporlm_a_self-evolving_framework_with_generative_process_supervision_for_opera/) for clean math rendering, diagrams, and cross-venue search.
+
 # StepORLM: A Self-Evolving Framework with Generative Process Supervision for Operations Research Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZrgxU8WMmG](https://openreview.net/forum?id=ZrgxU8WMmG)  
 **Code**: https://github.com/0xzhouchenyu/StepORLM (Available)  
 **Area**: LLM Reasoning  
-**Keywords**: Operations Research, Generative Process Reward, Self-Evolution, W-DPO, Solver Verification
+**Keywords**: Operations Research, Generative Process Reward, Self-Evolution, W-DPO, Solver Verification  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/steporlm_a_self-evolving_framework_with_generative_process_supervision_for_opera/](https://en.papernotes.org/ICLR2026/llm_reasoning/steporlm_a_self-evolving_framework_with_generative_process_supervision_for_opera/)  
 
 ## TL;DR
 StepORLM enables an 8B policy model and a Generative Process Reward Model (GenPRM) to refine each other in a self-evolving loop: each modeling trajectory sampled by the policy receives dual feedback from "solver result verification" and "GenPRM global process critique." The policy is aligned via weighted DPO (W-DPO) and the GenPRM is refined via SFT, achieving SOTA results across six OR benchmarks using a small model. The co-evolved GenPRM also serves as a general-purpose inference-time verifier.

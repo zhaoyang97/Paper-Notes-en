@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2f5ef31b2b13c086
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/plug-and-play_fidelity_optimization_for_diffusion_transformer_acceleration_via_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/plug-and-play_fidelity_optimization_for_diffusion_transformer_acceleration_via_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # Plug-and-Play Fidelity Optimization for Diffusion Transformer Acceleration via Cumulative Error Minimization
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=pt4iKnAm0M](https://openreview.net/forum?id=pt4iKnAm0M)  
 **Code**: https://github.com/leaves162/CEM  
 **Area**: Model Compression / Diffusion Model Acceleration  
-**Keywords**: Diffusion Transformer, Caching Acceleration, Cumulative Error, Dynamic Programming, Plug-and-Play
+**Keywords**: Diffusion Transformer, Caching Acceleration, Cumulative Error, Dynamic Programming, Plug-and-Play  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/plug-and-play_fidelity_optimization_for_diffusion_transformer_acceleration_via_c/](https://en.papernotes.org/ICLR2026/model_compression/plug-and-play_fidelity_optimization_for_diffusion_transformer_acceleration_via_c/)  
 
 ## TL;DR
 CEM achieves high-fidelity DiT generation by modeling intrinsic "timestep × cache interval" errors offline and applying dynamic programming to find an optimal caching strategy under a given acceleration budget. It serves as a zero-overhead, plug-and-play plugin for various caching acceleration and quantization methods.

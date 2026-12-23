@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 078c40798fc62b7a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_agent/gui-xplore_empowering_generalizable_gui_agents_with_one_exploration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_agent/gui-xplore_empowering_generalizable_gui_agents_with_one_exploration/) for clean math rendering, diagrams, and cross-venue search.
+
 # GUI-Xplore: Empowering Generalizable GUI Agents with One Exploration
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.17709](https://arxiv.org/abs/2503.17709)  
 **Code**: To be confirmed  
 **Area**: LLM Agent  
-**Keywords**: GUI Agent, cross-application generalization, exploration video, graph-guided reasoning, multi-task evaluation
+**Keywords**: GUI Agent, cross-application generalization, exploration video, graph-guided reasoning, multi-task evaluation  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_agent/gui-xplore_empowering_generalizable_gui_agents_with_one_exploration/](https://en.papernotes.org/CVPR2025/llm_agent/gui-xplore_empowering_generalizable_gui_agents_with_one_exploration/)  
 
 ## TL;DR
 Proposed the GUI-Xplore dataset (312 applications, 32K+ QA pairs, 5-level tasks) and the Xplore-Agent framework (Action-aware GUI Modeling + GUI Transition Graph Reasoning). By simulating the human strategy of "exploring before reasoning", it improves StepSR by approximately 10% on unfamiliar applications compared to state-of-the-art GUI agents.

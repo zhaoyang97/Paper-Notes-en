@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4ab59fbc40fe0f5c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/autoencoding_random_forests/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/autoencoding_random_forests/) for clean math rendering, diagrams, and cross-venue search.
+
 # Autoencoding Random Forests
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.21441](https://arxiv.org/abs/2505.21441)  
 **Code**: [https://github.com/bips-hb/RFAE](https://github.com/bips-hb/RFAE)  
 **Area**: Representation Learning / Tree Models
-**Keywords**: Random Forests, Autoencoder, Diffusion Maps, Spectral Decomposition, Tabular Data
+**Keywords**: Random Forests, Autoencoder, Diffusion Maps, Spectral Decomposition, Tabular Data  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/autoencoding_random_forests/](https://en.papernotes.org/NeurIPS2025/computational_biology/autoencoding_random_forests/)  
 
 ## TL;DR
 RFAE is the first principled encode-decode framework for random forests. It exploits the positive-definiteness and universality of the RF kernel to derive low-dimensional encodings via diffusion-map spectral decomposition, and decodes back to the original feature space through k-NN regression in leaf-node space. Across 20 tabular datasets, RFAE achieves an average reconstruction rank of 1.80, substantially outperforming TVAE (3.38) and AE (3.27), and is successfully applied to MNIST reconstruction and scRNA-seq batch-effect removal.

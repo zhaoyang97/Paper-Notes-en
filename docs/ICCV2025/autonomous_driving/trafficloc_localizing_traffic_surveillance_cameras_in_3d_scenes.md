@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: be7131983d06d648
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/trafficloc_localizing_traffic_surveillance_cameras_in_3d_scenes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/trafficloc_localizing_traffic_surveillance_cameras_in_3d_scenes/) for clean math rendering, diagrams, and cross-venue search.
+
 # TrafficLoc: Localizing Traffic Surveillance Cameras in 3D Scenes
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.10308](https://arxiv.org/abs/2412.10308)  
 **Code**: [GitHub](https://tum-luk.github.io/projects/trafficloc/)  
 **Area**: Autonomous Driving
-**Keywords**: Image-to-point cloud registration, traffic camera localization, cross-modal feature fusion, contrastive learning, 6-DoF pose estimation
+**Keywords**: Image-to-point cloud registration, traffic camera localization, cross-modal feature fusion, contrastive learning, 6-DoF pose estimation  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/trafficloc_localizing_traffic_surveillance_cameras_in_3d_scenes/](https://en.papernotes.org/ICCV2025/autonomous_driving/trafficloc_localizing_traffic_surveillance_cameras_in_3d_scenes/)  
 
 ## TL;DR
 This paper proposes TrafficLoc, a coarse-to-fine image-to-point cloud registration method that achieves high-accuracy localization of traffic surveillance cameras in 3D reference maps via Geometry-guided Attention Loss (GAL), Inter- and Intra-modal Contrastive Learning (ICL), and Dense Training Alignment (DTA). On the self-constructed Carla Intersection dataset, it outperforms the previous state of the art by up to 86%.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b44f050880130656
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_evaluation/authority_truth_and_citation_bias_a_large-scale_multi-domain_benchmark_for_study/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_evaluation/authority_truth_and_citation_bias_a_large-scale_multi-domain_benchmark_for_study/) for clean math rendering, diagrams, and cross-venue search.
+
 # Authority, Truth, and Citation Bias: A Large-Scale Multi-Domain Benchmark for Studying Epistemic Susceptibility in Large Language Models
 
 **Conference**: ICML2026  
 **arXiv**: [2606.13104](https://arxiv.org/abs/2606.13104)  
 **Code**: https://github.com/floating-reeds/AuthorityBench  
 **Area**: LLM Evaluation / Hallucination / Citation Bias  
-**Keywords**: Citation Authority, Epistemic Susceptibility, Hallucination Evaluation, 2×2 Factorial Design, Multi-domain Benchmark
+**Keywords**: Citation Authority, Epistemic Susceptibility, Hallucination Evaluation, 2×2 Factorial Design, Multi-domain Benchmark  
+**Web**: [https://en.papernotes.org/ICML2026/llm_evaluation/authority_truth_and_citation_bias_a_large-scale_multi-domain_benchmark_for_study/](https://en.papernotes.org/ICML2026/llm_evaluation/authority_truth_and_citation_bias_a_large-scale_multi-domain_benchmark_for_study/)  
 
 ## TL;DR
 This paper introduces AuthorityBench—a multi-domain benchmark with 220,000 prompts using a **fully balanced 2×2 factorial design** (independently manipulating "claim veracity × citation veracity") to isolate the influence of the "citation authority signal" itself on LLM cognitive behavior. It finds that **adding a citation (regardless of its veracity) increases hallucination rates**, with the "True Claim + Fabricated Citation" condition causing the most severe hallucinations across all tested models (raising hallucinations in general knowledge domains to 35–77%), and larger models are not necessarily more robust.

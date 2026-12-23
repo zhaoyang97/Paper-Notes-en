@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 02522a7e193423e7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/precise_object_and_effect_removal_with_adaptive_target-aware_attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/precise_object_and_effect_removal_with_adaptive_target-aware_attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # Precise Object and Effect Removal with Adaptive Target-Aware Attention
 
 **Conference**: CVPR 2026  
 **arXiv**: [2505.22636](https://arxiv.org/abs/2505.22636)  
 **Code**: [https://zjx0101.github.io/projects/ObjectClear](https://zjx0101.github.io/projects/ObjectClear)  
 **Area**: Image Generation  
-**Keywords**: Object Removal, Shadow/Reflection Elimination, Diffusion Models, Attention-Guided Fusion, Dataset Construction
+**Keywords**: Object Removal, Shadow/Reflection Elimination, Diffusion Models, Attention-Guided Fusion, Dataset Construction  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/precise_object_and_effect_removal_with_adaptive_target-aware_attention/](https://en.papernotes.org/CVPR2026/image_generation/precise_object_and_effect_removal_with_adaptive_target-aware_attention/)  
 
 ## TL;DR
 The ObjectClear framework is proposed, which decouples foreground removal from background reconstruction via Adaptive Target-Aware Attention (ATA). Combined with Attention-Guided Fusion (AGF) and Spatially-Varying Denoising Strength (SVDS) strategies, it achieves precise removal of target objects and their incidental effects (shadows, reflections). Additionally, the first large-scale Object-Effect Removal dataset, OBER, is constructed.

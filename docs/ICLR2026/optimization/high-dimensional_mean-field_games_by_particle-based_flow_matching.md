@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: e7558045214b8dab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/high-dimensional_mean-field_games_by_particle-based_flow_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/high-dimensional_mean-field_games_by_particle-based_flow_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # High-dimensional Mean-Field Games by Particle-based Flow Matching
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: e7558045214b8dab
 **Code**: [https://github.com/jiajia-yu/mfg_flow_matching](https://github.com/jiajia-yu/mfg_flow_matching)  
 **Area**: Optimization / Mean-Field Games / Generative Modeling  
 **Keywords**: Mean-Field Games, Flow Matching, Fictitious Play, Optimal Transport, Lagrangian Coordinates, Convergence Analysis  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/high-dimensional_mean-field_games_by_particle-based_flow_matching/](https://en.papernotes.org/ICLR2026/optimization/high-dimensional_mean-field_games_by_particle-based_flow_matching/)  
 
 ## TL;DR
 The authors reformulate the solution of high-dimensional Mean-Field Games (MFG) as a particle optimization problem in Lagrangian coordinates. By employing an alternating iteration of "particle proximal descent + Flow Matching for velocity field fitting" to approximate fictitious play, the method can solve both potential and non-potential games with high-dimensional scalability while providing provable convergence rates.

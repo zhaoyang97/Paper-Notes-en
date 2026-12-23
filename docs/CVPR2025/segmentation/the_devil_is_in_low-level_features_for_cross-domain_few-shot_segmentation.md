@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 401de119af9c35cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/the_devil_is_in_low-level_features_for_cross-domain_few-shot_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/the_devil_is_in_low-level_features_for_cross-domain_few-shot_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Devil is in Low-Level Features for Cross-Domain Few-Shot Segmentation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.21150](https://arxiv.org/abs/2503.21150)  
 **Code**: None  
 **Area**: Segmentation / Few-Shot Learning  
-**Keywords**: Cross-Domain Few-Shot Segmentation, Low-Level Features, Loss Landscape Flattening, Domain Generalization, Sharpness-Aware Minimization
+**Keywords**: Cross-Domain Few-Shot Segmentation, Low-Level Features, Loss Landscape Flattening, Domain Generalization, Sharpness-Aware Minimization  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/the_devil_is_in_low-level_features_for_cross-domain_few-shot_segmentation/](https://en.papernotes.org/CVPR2025/segmentation/the_devil_is_in_low-level_features_for_cross-domain_few-shot_segmentation/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 1722a2e1b92321ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/transformer_key-value_memories_are_nearly_as_interpretable_as_sparse_autoencoder/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/transformer_key-value_memories_are_nearly_as_interpretable_as_sparse_autoencoder/) for clean math rendering, diagrams, and cross-venue search.
+
 # Transformer Key-Value Memories Are Nearly as Interpretable as Sparse Autoencoders
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.22332](https://arxiv.org/abs/2510.22332)  
 **Code**: [https://muyo8692.com/projects/ff-kv-sae](https://muyo8692.com/projects/ff-kv-sae)  
 **Area**: Model Compression / Interpretability
-**Keywords**: Sparse Autoencoders, Feed-Forward Layers, Key-Value Memories, Interpretability, Feature Discovery
+**Keywords**: Sparse Autoencoders, Feed-Forward Layers, Key-Value Memories, Interpretability, Feature Discovery  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/transformer_key-value_memories_are_nearly_as_interpretable_as_sparse_autoencoder/](https://en.papernotes.org/NeurIPS2025/interpretability/transformer_key-value_memories_are_nearly_as_interpretable_as_sparse_autoencoder/)  
 
 ## TL;DR
 

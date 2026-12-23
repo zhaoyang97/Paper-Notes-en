@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 4cd9d297c62eff3b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/efficient_credal_prediction_through_decalibration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/efficient_credal_prediction_through_decalibration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Credal Prediction through Decalibration
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=BqOmsYIe7M](https://openreview.net/forum?id=BqOmsYIe7M)  
 **Code**: https://github.com/pwhofman/efficient-credal-prediction  
 **Area**: Uncertainty Quantification / Credal Set Prediction / Probabilistic Methods  
-**Keywords**: credal set, epistemic uncertainty, relative likelihood, decalibration, post-hoc
+**Keywords**: credal set, epistemic uncertainty, relative likelihood, decalibration, post-hoc  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/efficient_credal_prediction_through_decalibration/](https://en.papernotes.org/ICLR2026/learning_theory/efficient_credal_prediction_through_decalibration/)  
 
 ## TL;DR
 This paper proposes **decalibration**: starting from a single pre-trained model, by simply adding a global bias vector to logits and perturbing probabilities inversely within a "relative likelihood budget," it calculates a "plausible probability interval" for each class. This constructs credal sets expressing epistemic uncertainty without retraining or ensembles, marking the first application of credal prediction to foundation models like TabPFN and CLIP that cannot be easily retrained.

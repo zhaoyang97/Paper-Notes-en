@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 21d2eaea34d02714
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/sapave_active_perception_manipulation_vla_roboti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/sapave_active_perception_manipulation_vla_roboti/) for clean math rendering, diagrams, and cross-venue search.
+
 # SaPaVe: Towards Active Perception and Manipulation in Vision-Language-Action Models for Robotics
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.12193](https://arxiv.org/abs/2603.12193)  
 **Code**: [https://lmzpai.github.io/SaPaVe](https://lmzpai.github.io/SaPaVe)  
 **Area**: Multimodal VLM / Robotics  
-**Keywords**: Active Perception, VLA Models, Decoupled Action Space, 3D Spatial Injection, Humanoid Robots
+**Keywords**: Active Perception, VLA Models, Decoupled Action Space, 3D Spatial Injection, Humanoid Robots  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/sapave_active_perception_manipulation_vla_roboti/](https://en.papernotes.org/CVPR2026/multimodal_vlm/sapave_active_perception_manipulation_vla_roboti/)  
 
 ## TL;DR
 SaPaVe proposes an end-to-end active manipulation framework. By employing a bottom-to-top training strategy with decoupled camera and manipulation actions, it first learns active perception priors using 200,000 semantic camera control pairs, followed by joint optimization for active manipulation. In real-world scenarios, it surpasses π₀ and GR00T N1 by a 31.25% improvement in success rate.

@@ -13,6 +13,9 @@ date: 2026-12-19
 content_hash: cf8eae63a74e22cd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/robotics/dex-one2many_learning_dexterous_manipulation_from_a_single_human_demonstration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/robotics/dex-one2many_learning_dexterous_manipulation_from_a_single_human_demonstration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dex-One2Many: Learning Dexterous Manipulation from a Single Human Demonstration
 
 **Conference**: ICLR 2027  
@@ -20,7 +23,8 @@ content_hash: cf8eae63a74e22cd
 **OpenReview**: [https://openreview.net/forum?id=mFld0i4oyi](https://openreview.net/forum?id=mFld0i4oyi)  
 **Paper**: [Project Page](https://dex-one2many.github.io)  
 **Area**: Robotics & Embodied AI  
-**Keywords**: Dexterous Manipulation, Scene Graph Abstraction, Reinforcement Learning, Single-Video Learning, Zero-Shot Sim-to-Real
+**Keywords**: Dexterous Manipulation, Scene Graph Abstraction, Reinforcement Learning, Single-Video Learning, Zero-Shot Sim-to-Real  
+**Web**: [https://en.papernotes.org/ICLR2027/robotics/dex-one2many_learning_dexterous_manipulation_from_a_single_human_demonstration/](https://en.papernotes.org/ICLR2027/robotics/dex-one2many_learning_dexterous_manipulation_from_a_single_human_demonstration/)  
 
 ## TL;DR
 Dex-One2Many abstracts a single human demonstration video into coordinate-free, stage-wise scene graphs that constrain physically verified reset-state generation and assemble predicate-level RL rewards, achieving 75% mean real-world success on unseen object configurations across five dexterous manipulation tasks (+71 percentage points over the next-best baseline).

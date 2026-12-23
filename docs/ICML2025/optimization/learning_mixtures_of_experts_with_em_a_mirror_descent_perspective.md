@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ea59f7efe0a3dfb6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/learning_mixtures_of_experts_with_em_a_mirror_descent_perspective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/learning_mixtures_of_experts_with_em_a_mirror_descent_perspective/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Mixtures of Experts with EM: A Mirror Descent Perspective
 
 **Conference**: ICML 2025  
 **arXiv**: [2411.06056](https://arxiv.org/abs/2411.06056)  
 **Code**: None  
 **Area**: Optimization  
-**Keywords**: Mixture of Experts, EM algorithm, mirror descent, convergence analysis, exponential family
+**Keywords**: Mixture of Experts, EM algorithm, mirror descent, convergence analysis, exponential family  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/learning_mixtures_of_experts_with_em_a_mirror_descent_perspective/](https://en.papernotes.org/ICML2025/optimization/learning_mixtures_of_experts_with_em_a_mirror_descent_perspective/)  
 
 ## TL;DR
 This paper rigorously analyzes the convergence of the EM algorithm for training Mixture of Experts (MoE) models from the perspective of mirror descent. It proves that EM is equivalent to projected mirror descent with KL divergence as the regularization term, establishes conditions for local linear convergence, and demonstrates that EM outperforms gradient descent on both synthetic and real-world datasets.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cec8c6c75b591b7d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_evaluation/consistency_in_language_models_current_landscape_challenges_and_future_direction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_evaluation/consistency_in_language_models_current_landscape_challenges_and_future_direction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Consistency in Language Models: Current Landscape, Challenges, and Future Directions
 
 **Conference**: ICML 2025 (Workshop on Reliable and Responsible Foundation Models)  
 **arXiv**: [2505.00268](https://arxiv.org/abs/2505.00268)  
 **Code**: None  
 **Area**: LLM Reliability / Evaluation & Benchmarking  
-**Keywords**: LLM Consistency, Behavioral Consistency, Evaluation Frameworks, Multilingual, Trustworthy AI
+**Keywords**: LLM Consistency, Behavioral Consistency, Evaluation Frameworks, Multilingual, Trustworthy AI  
+**Web**: [https://en.papernotes.org/ICML2025/llm_evaluation/consistency_in_language_models_current_landscape_challenges_and_future_direction/](https://en.papernotes.org/ICML2025/llm_evaluation/consistency_in_language_models_current_landscape_challenges_and_future_direction/)  
 
 ## TL;DR
 

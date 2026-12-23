@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d87c2455711d592f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/global_prior_meets_local_consistency_dual-memory_augmented_vision-language-actio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/global_prior_meets_local_consistency_dual-memory_augmented_vision-language-actio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Global Prior Meets Local Consistency: Dual-Memory Augmented Vision-Language-Action Model for Efficient Robotic Manipulation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.20200](https://arxiv.org/abs/2602.20200)  
 **Code**: https://cybertronagent.github.io/OptimusVLA.github.io/ (Project Page)  
 **Area**: Robotics / Embodied AI / VLA  
-**Keywords**: Vision-Language-Action Model, Flow Matching, Retrieval-based Prior, Temporal Consistency, Memory Mechanism
+**Keywords**: Vision-Language-Action Model, Flow Matching, Retrieval-based Prior, Temporal Consistency, Memory Mechanism  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/global_prior_meets_local_consistency_dual-memory_augmented_vision-language-actio/](https://en.papernotes.org/CVPR2026/robotics/global_prior_meets_local_consistency_dual-memory_augmented_vision-language-actio/)  
 
 ## TL;DR
 OptimusVLA equips the action generator of a hierarchical VLA with two memory modules: the Global Prior Memory (GPM) replaces the Gaussian noise starting point with retrieved similar trajectories to shorten the flow matching path, and the Local Consistency Memory (LCM) models historical actions with a lightweight structure to inject temporal consistency constraints. This achieves higher success rates (98.6% on LIBERO) while delivering 2.9× inference acceleration on real robots.

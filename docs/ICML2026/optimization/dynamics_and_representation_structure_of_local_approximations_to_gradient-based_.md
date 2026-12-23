@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 87766aaeeb32bfe4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/dynamics_and_representation_structure_of_local_approximations_to_gradient-based_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/dynamics_and_representation_structure_of_local_approximations_to_gradient-based_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamics and Representation Structure of Local Approximations to Gradient-Based Learning in Linear Recurrent Neural Networks
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.00243](https://arxiv.org/abs/2606.00243)  
 **Code**: To be confirmed  
 **Area**: Optimization / Learning Theory / Neuroscience  
-**Keywords**: Linear RNN, RFLO, tBPTT, Learning Dynamics, Low-rank constraints
+**Keywords**: Linear RNN, RFLO, tBPTT, Learning Dynamics, Low-rank constraints  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/dynamics_and_representation_structure_of_local_approximations_to_gradient-based_/](https://en.papernotes.org/ICML2026/optimization/dynamics_and_representation_structure_of_local_approximations_to_gradient-based_/)  
 
 ## TL;DR
 This paper derives analytical ODEs for the updates of BPTT, one-step tBPTT, and RFLO in student–teacher data-aligned linear RNNs. By comparing their fixed-point manifolds, stability, and convergence rates, it is found that RFLO lacks the non-optimal saddle manifold of BPTT/tBPTT but at the cost of sign-dependent stability and slower convergence. Furthermore, RFLO is **intrinsically limited to low-rank perturbations of initial weights**, a constraint that generalizes to non-data-aligned settings.

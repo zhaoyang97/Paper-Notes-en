@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 58667df0e2cbf974
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_understanding/omni-rgpt_unifying_image_and_video_region-level_understanding_via_token_marks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_understanding/omni-rgpt_unifying_image_and_video_region-level_understanding_via_token_marks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Omni-RGPT: Unifying Image and Video Region-level Understanding via Token Marks
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.08326](https://arxiv.org/abs/2501.08326)  
 **Code**: [Project Page](https://miranheo.github.io/omni-rgpt)  
 **Area**: Video Understanding / Multimodal LLM  
-**Keywords**: Region-level Understanding, Multimodal LLM, Token Mark, Video Understanding, Region-level Instruction Dataset
+**Keywords**: Region-level Understanding, Multimodal LLM, Token Mark, Video Understanding, Region-level Instruction Dataset  
+**Web**: [https://en.papernotes.org/CVPR2025/video_understanding/omni-rgpt_unifying_image_and_video_region-level_understanding_via_token_marks/](https://en.papernotes.org/CVPR2025/video_understanding/omni-rgpt_unifying_image_and_video_region-level_understanding_via_token_marks/)  
 
 ## TL;DR
 

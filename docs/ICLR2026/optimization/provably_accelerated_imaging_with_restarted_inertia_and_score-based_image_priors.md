@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b91e8f335a72776a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/provably_accelerated_imaging_with_restarted_inertia_and_score-based_image_priors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/provably_accelerated_imaging_with_restarted_inertia_and_score-based_image_priors/) for clean math rendering, diagrams, and cross-venue search.
+
 # Provably Accelerated Imaging with Restarted Inertia and Score-based Image Priors
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=8pQsiFyTQi](https://openreview.net/forum?id=8pQsiFyTQi)  
 **Code**: https://github.com/Hopkins-CIG/RISP  
 **Area**: Optimization Algorithms / Imaging Inverse Problems / Diffusion Model Priors  
-**Keywords**: Imaging Inverse Problems, RED, Inertial Acceleration, Restart Mechanism, Score-based Priors
+**Keywords**: Imaging Inverse Problems, RED, Inertial Acceleration, Restart Mechanism, Score-based Priors  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/provably_accelerated_imaging_with_restarted_inertia_and_score-based_image_priors/](https://en.papernotes.org/ICLR2026/optimization/provably_accelerated_imaging_with_restarted_inertia_and_score-based_image_priors/)  
 
 ## TL;DR
 To address the slow convergence of RED-like imaging reconstruction algorithms, this paper proposes RISP, which adds "inertial steps + restart mechanism" to iterations. Without requiring convexity of the prior, it provably improves the convergence rate from $O(n^{-1/2})$ to $O(n^{-4/7})$, achieving up to 24× speedup in large-scale imaging while maintaining reconstruction quality.

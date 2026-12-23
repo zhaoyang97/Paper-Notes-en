@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 9a6816a48730c6e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/learning_non-equilibrium_diffusions_with_schrödinger_bridges_from_exactly_solvab/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/learning_non-equilibrium_diffusions_with_schrödinger_bridges_from_exactly_solvab/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning non-equilibrium diffusions with Schrödinger bridges: from exactly solvable to simulation-free
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.16644](https://arxiv.org/abs/2505.16644)  
 **Code**: None  
 **Area**: Other
-**Keywords**: Schrödinger bridge, non-equilibrium diffusion, Ornstein-Uhlenbeck process, Flow Matching, optimal transport
+**Keywords**: Schrödinger bridge, non-equilibrium diffusion, Ornstein-Uhlenbeck process, Flow Matching, optimal transport  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/learning_non-equilibrium_diffusions_with_schrödinger_bridges_from_exactly_solvab/](https://en.papernotes.org/NeurIPS2025/others/learning_non-equilibrium_diffusions_with_schrödinger_bridges_from_exactly_solvab/)  
 
 ## TL;DR
 

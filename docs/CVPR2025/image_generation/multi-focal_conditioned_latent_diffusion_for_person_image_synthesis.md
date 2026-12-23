@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e4513655c018fc03
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/multi-focal_conditioned_latent_diffusion_for_person_image_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/multi-focal_conditioned_latent_diffusion_for_person_image_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-focal Conditioned Latent Diffusion for Person Image Synthesis
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.15686](https://arxiv.org/abs/2503.15686)  
 **Code**: [https://github.com/jqliu09/mcld](https://github.com/jqliu09/mcld)  
 **Area**: Diffusion Models / Person Image Generation  
-**Keywords**: Pose-Guided Person Image Synthesis, Latent Diffusion Models, Multi-focal Conditioning, Face Identity Preservation, Appearance Texture Preservation
+**Keywords**: Pose-Guided Person Image Synthesis, Latent Diffusion Models, Multi-focal Conditioning, Face Identity Preservation, Appearance Texture Preservation  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/multi-focal_conditioned_latent_diffusion_for_person_image_synthesis/](https://en.papernotes.org/CVPR2025/image_generation/multi-focal_conditioned_latent_diffusion_for_person_image_synthesis/)  
 
 ## TL;DR
 MCLD decouples the source person image into three focal conditions: face region, appearance texture, and overall image. It designs a Multi-Focal Condition Aggregation (MFCA) module to selectively inject different conditions at different stages of the UNet, effectively mitigating the face and texture detail degradation caused by LDM compression and achieving SOTA results on DeepFashion.

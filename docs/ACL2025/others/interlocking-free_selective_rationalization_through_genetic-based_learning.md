@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 5e528611a72a6c1d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/interlocking-free_selective_rationalization_through_genetic-based_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/interlocking-free_selective_rationalization_through_genetic-based_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Interlocking-free Selective Rationalization Through Genetic-based Learning
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.10312](https://arxiv.org/abs/2412.10312)  
 **Code**: Yes (the paper mentions open-source data and code)  
 **Area**: Others  
-**Keywords**: Selective rationalization, genetic algorithms, interlocking problem, self-interpreting models, rationale extraction
+**Keywords**: Selective rationalization, genetic algorithms, interlocking problem, self-interpreting models, rationale extraction  
+**Web**: [https://en.papernotes.org/ACL2025/others/interlocking-free_selective_rationalization_through_genetic-based_learning/](https://en.papernotes.org/ACL2025/others/interlocking-free_selective_rationalization_through_genetic-based_learning/)  
 
 ## TL;DR
 

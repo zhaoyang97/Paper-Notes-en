@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0caa14a803c97ade
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/critical_patch-aware_sparse_prompting_with_decoupled_training_for_continual_lear/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/critical_patch-aware_sparse_prompting_with_decoupled_training_for_continual_lear/) for clean math rendering, diagrams, and cross-venue search.
+
 # Critical Patch-Aware Sparse Prompting with Decoupled Training for Continual Learning on the Edge
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.07399](https://arxiv.org/abs/2604.07399)  
 **Code**: [https://github.com/laymond1/cps-prompt](https://github.com/laymond1/cps-prompt)  
 **Area**: Model Compression / Continual Learning  
-**Keywords**: Continual Learning, Edge Devices, Prompt-based CL, Token Reduction, Training Efficiency
+**Keywords**: Continual Learning, Edge Devices, Prompt-based CL, Token Reduction, Training Efficiency  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/critical_patch-aware_sparse_prompting_with_decoupled_training_for_continual_lear/](https://en.papernotes.org/CVPR2026/model_compression/critical_patch-aware_sparse_prompting_with_decoupled_training_for_continual_lear/)  
 
 ## TL;DR
 The CPS-Prompt framework is proposed, which achieves approximately 1.6× improvement in training-time memory and computational efficiency for Prompt-based continual learning on edge devices through two modules: task-aware Critical Patch Sampling (CPS) and Decoupled Prompt-Classifier Training (DPCT), while only incurring an approximately 2% drop in accuracy.

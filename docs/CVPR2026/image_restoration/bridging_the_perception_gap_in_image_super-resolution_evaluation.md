@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 51cc9760cd72119e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/bridging_the_perception_gap_in_image_super-resolution_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/bridging_the_perception_gap_in_image_super-resolution_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging the Perception Gap in Image Super-Resolution Evaluation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2503.13074](https://arxiv.org/abs/2503.13074)  
 **Code**: [Project Page](https://color.cvc.uab.cat/rqi/)  
 **Area**: Image Super-Resolution / Image Quality Assessment  
-**Keywords**: Super-resolution evaluation, image quality metrics, perception gap, relative quality index, user study
+**Keywords**: Super-resolution evaluation, image quality metrics, perception gap, relative quality index, user study  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/bridging_the_perception_gap_in_image_super-resolution_evaluation/](https://en.papernotes.org/CVPR2026/image_restoration/bridging_the_perception_gap_in_image_super-resolution_evaluation/)  
 
 ## TL;DR
 A large-scale user study reveals that existing SR evaluation metrics (PSNR, SSIM, LPIPS, etc.) are severely inconsistent with human perception. After analyzing these inherent defects, a minimalist yet effective framework called Relative Quality Index (RQI) is proposed. By learning the relative quality difference between image pairs, RQI achieves more reliable SR evaluation and can serve as a loss function to guide SR training.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ef30734510c707d6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/swan_semantic_watermarking_with_abstract_meaning_representation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/swan_semantic_watermarking_with_abstract_meaning_representation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SWAN: Semantic Watermarking with Abstract Meaning Representation
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: ef30734510c707d6
 **Code**: None  
 **Area**: LLM Security / Text Watermarking / Semantic Representation  
 **Keywords**: Semantic Watermarking, AMR, paraphrase robustness, S2match, text provenance  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/swan_semantic_watermarking_with_abstract_meaning_representation/](https://en.papernotes.org/ACL2026/llm_safety/swan_semantic_watermarking_with_abstract_meaning_representation/)  
 
 ## TL;DR
 SWAN embeds watermarks into the semantic graph structure of sentences using Abstract Meaning Representation (AMR) templates rather than token or embedding regions. Consequently, after paraphrasing that preserves the original meaning, the watermark can still be detected through AMR parsing, template matching, and proportion z-testing.

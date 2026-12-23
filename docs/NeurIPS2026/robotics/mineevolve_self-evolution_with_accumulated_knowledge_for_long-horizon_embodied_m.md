@@ -13,6 +13,9 @@ tags:
   - "Local Plan Repair"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/mineevolve_self-evolution_with_accumulated_knowledge_for_long-horizon_embodied_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/mineevolve_self-evolution_with_accumulated_knowledge_for_long-horizon_embodied_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # MineEvolve: Self-Evolution with Accumulated Knowledge for Long-Horizon Embodied Minecraft Agents
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=7Szr25wtMg](https://openreview.net/forum?id=7Szr25wtMg)  
 **Code**: [https://github.com/xzw-ustc/MC-MineEvolve](https://github.com/xzw-ustc/MC-MineEvolve)  
 **Area**: Robotics  
-**Keywords**: Embodied AI, Minecraft Agent, Self-Evolution, Behavioral Knowledge Bank, Local Plan Repair
+**Keywords**: Embodied AI, Minecraft Agent, Self-Evolution, Behavioral Knowledge Bank, Local Plan Repair  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/mineevolve_self-evolution_with_accumulated_knowledge_for_long-horizon_embodied_m/](https://en.papernotes.org/NeurIPS2026/robotics/mineevolve_self-evolution_with_accumulated_knowledge_for_long-horizon_embodied_m/)  
 
 ## TL;DR
 MineEvolve introduces a training-free self-evolution framework for embodied agents that converts execution traces into typed feedback, induces reusable skills and failure remedies, and performs prefix-frozen local plan repair on long-horizon tasks.

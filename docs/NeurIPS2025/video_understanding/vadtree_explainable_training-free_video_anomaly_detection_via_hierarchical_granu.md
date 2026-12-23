@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f51fe937379ea392
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_understanding/vadtree_explainable_training-free_video_anomaly_detection_via_hierarchical_granu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_understanding/vadtree_explainable_training-free_video_anomaly_detection_via_hierarchical_granu/) for clean math rendering, diagrams, and cross-venue search.
+
 # VADTree: Explainable Training-Free Video Anomaly Detection via Hierarchical Granularity
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.22693](https://arxiv.org/abs/2510.22693)  
 **Code**: [GitHub](https://github.com/wenlongli10/VADTree)  
 **Area**: Interpretability
-**Keywords**: Video Anomaly Detection, Training-Free, Hierarchical Granularity Tree, Generic Event Boundary Detection, Multi-Granularity Reasoning
+**Keywords**: Video Anomaly Detection, Training-Free, Hierarchical Granularity Tree, Generic Event Boundary Detection, Multi-Granularity Reasoning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_understanding/vadtree_explainable_training-free_video_anomaly_detection_via_hierarchical_granu/](https://en.papernotes.org/NeurIPS2025/video_understanding/vadtree_explainable_training-free_video_anomaly_detection_via_hierarchical_granu/)  
 
 ## TL;DR
 

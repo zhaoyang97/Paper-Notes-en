@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9900288a135efb1a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/output_supervision_can_obfuscate_the_chain_of_thought/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/output_supervision_can_obfuscate_the_chain_of_thought/) for clean math rendering, diagrams, and cross-venue search.
+
 # Output Supervision Can Obfuscate the Chain of Thought
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=JTX0iqxBjk](https://openreview.net/forum?id=JTX0iqxBjk)  
 **Code**: Yes (Repository link provided in the paper)  
 **Area**: LLM Safety / Alignment / CoT Monitorability  
-**Keywords**: Chain-of-Thought Monitoring, Feedback Spillover, Reward Targeting, Mind & Face, Reinforcement Learning
+**Keywords**: Chain-of-Thought Monitoring, Feedback Spillover, Reward Targeting, Mind & Face, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/output_supervision_can_obfuscate_the_chain_of_thought/](https://en.papernotes.org/ICLR2026/llm_safety/output_supervision_can_obfuscate_the_chain_of_thought/)  
 
 ## TL;DR
 This paper demonstrates that even when supervised training is applied only to the model's **final output** (without examining the CoT), the chain of thought becomes "obfuscated" through "feedback spillover." By decomposing two spillover mechanisms from the perspective of policy gradients, the authors propose two mitigations—"Reward Targeting" and "Mind & Face"—achieving Pareto improvements in both monitorability and task performance across three RL environments.

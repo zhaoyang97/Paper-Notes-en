@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 46c4b2099dce3280
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/flexhinm-gp_flexible_hierarchical_pruning_via_region_allocation_and_channel_perm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/flexhinm-gp_flexible_hierarchical_pruning_via_region_allocation_and_channel_perm/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlexHiNM-GP: Flexible Hierarchical Pruning via Region Allocation and Channel Permutation
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 46c4b2099dce3280
 **Code**: To be confirmed  
 **Area**: Model Compression / Structured Pruning  
 **Keywords**: N:M Sparsity, Hierarchical Sparsity, Channel Permutation, Sparse Tensor Core, Hard Concrete, Gradual Pruning  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/flexhinm-gp_flexible_hierarchical_pruning_via_region_allocation_and_channel_perm/](https://en.papernotes.org/ICLR2026/model_compression/flexhinm-gp_flexible_hierarchical_pruning_via_region_allocation_and_channel_perm/)  
 
 ## TL;DR
 Weight layers are adaptively partitioned into "dense (4:4)", "N:M (2:4)", and "fully pruned (0:4)" regions. This is coupled with a structure-aware Gyro-Permutation and differentiable 2:4 mask learning, enabling structured pruning to approach unstructured accuracy while maintaining GPU Sparse Tensor Core compatibility.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 56c159b466a39e2e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_nlp/va_gpt_aligning_effective_tokens_video_anomaly/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_nlp/va_gpt_aligning_effective_tokens_video_anomaly/) for clean math rendering, diagrams, and cross-venue search.
+
 # VA-GPT: Aligning Effective Tokens with Video Anomaly in Large Language Models
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.06350](https://arxiv.org/abs/2508.06350)  
 **Code**: N/A  
 **Area**: LLM/NLP
-**Keywords**: Video anomaly detection, multimodal large language models, spatial effective tokens, temporal effective tokens, cross-domain generalization
+**Keywords**: Video anomaly detection, multimodal large language models, spatial effective tokens, temporal effective tokens, cross-domain generalization  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_nlp/va_gpt_aligning_effective_tokens_video_anomaly/](https://en.papernotes.org/ICCV2025/llm_nlp/va_gpt_aligning_effective_tokens_video_anomaly/)  
 
 ## TL;DR
 This paper proposes VA-GPT, a multimodal large language model for video anomaly event understanding. Through two modules—Spatial Effective Token Selection (SETS) and Temporal Effective Token Generation (TETG)—VA-GPT enables MLLMs to precisely align anomaly-relevant information in both spatial and temporal dimensions, achieving state-of-the-art performance on both in-domain and cross-domain anomaly detection benchmarks.

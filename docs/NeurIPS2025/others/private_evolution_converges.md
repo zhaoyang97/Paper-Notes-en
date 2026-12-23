@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 54d56da6fe78acac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/private_evolution_converges/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/private_evolution_converges/) for clean math rendering, diagrams, and cross-venue search.
+
 # Private Evolution Converges
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.08312](https://arxiv.org/abs/2506.08312)  
 **Code**: Unavailable  
 **Area**: Other
-**Keywords**: Differential Privacy, Synthetic Data, Private Evolution, Wasserstein Distance, Convergence Analysis
+**Keywords**: Differential Privacy, Synthetic Data, Private Evolution, Wasserstein Distance, Convergence Analysis  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/private_evolution_converges/](https://en.papernotes.org/NeurIPS2025/others/private_evolution_converges/)  
 
 ## TL;DR
 

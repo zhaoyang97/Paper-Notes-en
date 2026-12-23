@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 62d4f5b9897e8f7f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/multi-aspect_cross-modal_quantization_for_generative_recommendation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/multi-aspect_cross-modal_quantization_for_generative_recommendation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Aspect Cross-modal Quantization for Generative Recommendation
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.15122](https://arxiv.org/abs/2511.15122)  
 **Code**: [github.com/zhangfw123/MACRec](https://github.com/zhangfw123/MACRec)  
 **Area**: Image Generation / Recommender Systems
-**Keywords**: Generative Recommendation, Cross-modal Quantization, Residual Quantization, Contrastive Learning, Semantic ID
+**Keywords**: Generative Recommendation, Cross-modal Quantization, Residual Quantization, Contrastive Learning, Semantic ID  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/multi-aspect_cross-modal_quantization_for_generative_recommendation/](https://en.papernotes.org/AAAI2026/image_generation/multi-aspect_cross-modal_quantization_for_generative_recommendation/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bf22f7d82f5a09f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/flare_task-agnostic_embedding_model_evaluation_through_a_normalization_process/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/flare_task-agnostic_embedding_model_evaluation_through_a_normalization_process/) for clean math rendering, diagrams, and cross-venue search.
+
 # FLARE: Task-Agnostic Embedding Model Evaluation via Normalizing Flows
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.17344](https://arxiv.org/abs/2604.17344)  
 **Code**: None  
 **Area**: Information Retrieval  
-**Keywords**: Embedding Model Evaluation, Label-free Evaluation, Normalizing Flows, Information Sufficiency, High-dimensional Density Estimation
+**Keywords**: Embedding Model Evaluation, Label-free Evaluation, Normalizing Flows, Information Sufficiency, High-dimensional Density Estimation  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/flare_task-agnostic_embedding_model_evaluation_through_a_normalization_process/](https://en.papernotes.org/ACL2026/information_retrieval/flare_task-agnostic_embedding_model_evaluation_through_a_normalization_process/)  
 
 ## TL;DR
 

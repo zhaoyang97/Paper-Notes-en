@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9d4ddc7327220a8b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_pretraining/rethinking_data_curation_in_llm_training_online_reweighting_offers_better_genera/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_pretraining/rethinking_data_curation_in_llm_training_online_reweighting_offers_better_genera/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Data Curation in LLM Training: Online Reweighting Offers Better Generalization than Offline Methods
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=UFwnsmFZ6R](https://openreview.net/forum?id=UFwnsmFZ6R)  
 **Code**: https://github.com/Ryan0v0/ADAPT  
 **Area**: LLM Pre-training / Data Curation  
-**Keywords**: Data Curation, Online Reweighting, Implicit Curriculum Learning, Generalization, Per-sample Learning Rate
+**Keywords**: Data Curation, Online Reweighting, Implicit Curriculum Learning, Generalization, Per-sample Learning Rate  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_pretraining/rethinking_data_curation_in_llm_training_online_reweighting_offers_better_genera/](https://en.papernotes.org/ICLR2026/llm_pretraining/rethinking_data_curation_in_llm_training_online_reweighting_offers_better_genera/)  
 
 ## TL;DR
 This paper unifies LLM data curation (selection) and data mixing into an "online reweighting" problem. It proposes ADAPT, which dynamically adjusts the per-sample learning rate based on the semantic similarity between training samples and a validation set during training. Without removing any data and with near-zero additional overhead, ADAPT achieves stronger cross-benchmark generalization than offline selection/mixing methods in both instruction tuning and pre-training.

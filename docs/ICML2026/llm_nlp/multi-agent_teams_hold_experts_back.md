@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8f4865c67ce82ec0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_nlp/multi-agent_teams_hold_experts_back/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_nlp/multi-agent_teams_hold_experts_back/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Agent Teams Hold Experts Back: Why Self-Organized LLM Teams Fail to Retain "Experts"
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.01011](https://arxiv.org/abs/2602.01011)  
 **Code**: https://github.com/apappu97/multi-agent-teams-hold-experts-back  
 **Area**: Multi-Agent / LLM Collaboration / Organizational Psychology  
-**Keywords**: Multi-agent, self-organized teams, expert utilization, consensus bias, alignment side-effects
+**Keywords**: Multi-agent, self-organized teams, expert utilization, consensus bias, alignment side-effects  
+**Web**: [https://en.papernotes.org/ICML2026/llm_nlp/multi-agent_teams_hold_experts_back/](https://en.papernotes.org/ICML2026/llm_nlp/multi-agent_teams_hold_experts_back/)  
 
 ## TL;DR
 This paper systematically evaluates self-organized heterogeneous LLM teams using the organizational psychology standard of "strong synergy" (team $\ge$ strongest individual). It finds that even when explicitly informed of expert identities, teams underperform experts by 6.3%–41.1% on frontier ML benchmarks. The root cause is not the inability to recognize experts, but a reluctance to let them lead—LLMs favor "middle-ground integration" over "epistemic deference." This consensus mechanism dilutes expertise as team size grows but, conversely, makes teams exceptionally robust against adversarial members.

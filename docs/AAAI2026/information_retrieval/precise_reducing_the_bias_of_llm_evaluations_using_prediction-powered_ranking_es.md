@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4fcd641585d26428
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/information_retrieval/precise_reducing_the_bias_of_llm_evaluations_using_prediction-powered_ranking_es/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/information_retrieval/precise_reducing_the_bias_of_llm_evaluations_using_prediction-powered_ranking_es/) for clean math rendering, diagrams, and cross-venue search.
+
 # PRECISE: Reducing the Bias of LLM Evaluations Using Prediction-Powered Ranking Estimation
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.18777](https://arxiv.org/abs/2601.18777)  
 **Code**: None  
 **Area**: Information Retrieval
-**Keywords**: LLM Evaluation, Prediction-Powered Inference, Ranking Metrics, Bias Correction, Human Annotation
+**Keywords**: LLM Evaluation, Prediction-Powered Inference, Ranking Metrics, Bias Correction, Human Annotation  
+**Web**: [https://en.papernotes.org/AAAI2026/information_retrieval/precise_reducing_the_bias_of_llm_evaluations_using_prediction-powered_ranking_es/](https://en.papernotes.org/AAAI2026/information_retrieval/precise_reducing_the_bias_of_llm_evaluations_using_prediction-powered_ranking_es/)  
 
 ## TL;DR
 This paper extends the Prediction-Powered Inference (PPI) framework to sub-instance-level ranking metrics (e.g., Precision@K), achieving unbiased ranking metric estimation using only 30–100 human annotations combined with large-scale LLM judgments. The computational complexity is reduced from $O(2^{|C|})$ to $O(2^K)$, and the approach has been successfully deployed to guide an LLM-based query rewriting system in an Indian e-commerce search setting.

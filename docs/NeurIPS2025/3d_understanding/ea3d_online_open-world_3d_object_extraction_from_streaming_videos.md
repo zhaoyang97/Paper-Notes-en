@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 94af1ce202b9cae1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_understanding/ea3d_online_open-world_3d_object_extraction_from_streaming_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_understanding/ea3d_online_open-world_3d_object_extraction_from_streaming_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # EA3D: Online Open-World 3D Object Extraction from Streaming Videos
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.25146](https://arxiv.org/abs/2510.25146)  
 **Code**: [VDIGPKU/EA3D](https://github.com/VDIGPKU/EA3D)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Online 3D Reconstruction, Open-World Scene Understanding, Gaussian Splatting, VLM, Feature Gaussians, Semantic Segmentation
+**Keywords**: Online 3D Reconstruction, Open-World Scene Understanding, Gaussian Splatting, VLM, Feature Gaussians, Semantic Segmentation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_understanding/ea3d_online_open-world_3d_object_extraction_from_streaming_videos/](https://en.papernotes.org/NeurIPS2025/3d_understanding/ea3d_online_open-world_3d_object_extraction_from_streaming_videos/)  
 
 ## TL;DR
 

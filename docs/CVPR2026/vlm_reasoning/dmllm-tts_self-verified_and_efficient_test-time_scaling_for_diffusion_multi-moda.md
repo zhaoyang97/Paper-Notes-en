@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4d0e1b619fe1a97f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/dmllm-tts_self-verified_and_efficient_test-time_scaling_for_diffusion_multi-moda/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/dmllm-tts_self-verified_and_efficient_test-time_scaling_for_diffusion_multi-moda/) for clean math rendering, diagrams, and cross-venue search.
+
 # dMLLM-TTS: Self-Verified and Efficient Test-Time Scaling for Diffusion Multi-Modal Large Language Models
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 4d0e1b619fe1a97f
 **Code**: https://github.com/Alpha-VLLM/Lumina-DiMOO  
 **Area**: Multi-modal VLM / Diffusion Models  
 **Keywords**: Test-time scaling, Diffusion multi-modal large language models, Self-verification, Text-to-image, Trajectory search  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/dmllm-tts_self-verified_and_efficient_test-time_scaling_for_diffusion_multi-moda/](https://en.papernotes.org/CVPR2026/vlm_reasoning/dmllm-tts_self-verified_and_efficient_test-time_scaling_for_diffusion_multi-moda/)  
 
 ## TL;DR
 For unified generative-understanding diffusion multi-modal large language models (dMLLMs), this work utilizes the model's own image-text understanding capabilities as a "judge" (Self-Verified Feedback) to score candidate images. Combined with a coarse-to-fine Hierarchical Trajectory Search, it reduces the complexity of traditional linear search from $O(NT)$ to near-linear $O(N+T)$. This significantly improves the generation quality of three dMLLMs on GenEval while being 5–6 times faster than linear search.

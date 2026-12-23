@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 55dcba78b4dcd172
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/rethinking_flow_and_diffusion_bridge_models_for_speech_enhancement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/rethinking_flow_and_diffusion_bridge_models_for_speech_enhancement/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Flow and Diffusion Bridge Models for Speech Enhancement
 
 **Conference**: AAAI 2026
 **arXiv**: [2602.18355](https://arxiv.org/abs/2602.18355)  
 **Code**: [GitHub](https://github.com/Dahan-Wang/Rethinking-Flow-and-Diffusion-Bridge-Models-for-Speech-Enhancement)  
 **Area**: Other
-**Keywords**: Speech Enhancement, Diffusion Bridge Models, Flow Matching, Schrödinger Bridge, Unified Framework
+**Keywords**: Speech Enhancement, Diffusion Bridge Models, Flow Matching, Schrödinger Bridge, Unified Framework  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/rethinking_flow_and_diffusion_bridge_models_for_speech_enhancement/](https://en.papernotes.org/AAAI2026/image_generation/rethinking_flow_and_diffusion_bridge_models_for_speech_enhancement/)  
 
 ## TL;DR
 

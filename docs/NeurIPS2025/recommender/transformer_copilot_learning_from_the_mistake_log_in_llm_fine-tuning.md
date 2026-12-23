@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 096445313661de39
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/recommender/transformer_copilot_learning_from_the_mistake_log_in_llm_fine-tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/recommender/transformer_copilot_learning_from_the_mistake_log_in_llm_fine-tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Transformer Copilot: Learning from The Mistake Log in LLM Fine-tuning
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.16270](https://arxiv.org/abs/2505.16270)  
 **Code**: [GitHub](https://github.com/jiaruzouu/TransformerCopilot)  
 **Area**: Recommender Systems
-**Keywords**: Mistake Log, Pilot-Copilot, logits rectification, fine-tuning, error-aware
+**Keywords**: Mistake Log, Pilot-Copilot, logits rectification, fine-tuning, error-aware  
+**Web**: [https://en.papernotes.org/NeurIPS2025/recommender/transformer_copilot_learning_from_the_mistake_log_in_llm_fine-tuning/](https://en.papernotes.org/NeurIPS2025/recommender/transformer_copilot_learning_from_the_mistake_log_in_llm_fine-tuning/)  
 
 ## TL;DR
 This paper proposes the Transformer Copilot framework, which systematically records a "Mistake Log" during LLM fine-tuning, trains an auxiliary Copilot model to learn the Pilot's error patterns, and rectifies logits at inference time to improve generation quality, achieving up to 34.5% improvement across 12 benchmarks.

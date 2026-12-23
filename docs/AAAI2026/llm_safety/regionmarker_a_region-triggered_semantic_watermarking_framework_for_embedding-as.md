@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 33ff777b7a042e69
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/regionmarker_a_region-triggered_semantic_watermarking_framework_for_embedding-as/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/regionmarker_a_region-triggered_semantic_watermarking_framework_for_embedding-as/) for clean math rendering, diagrams, and cross-venue search.
+
 # RegionMarker: A Region-Triggered Semantic Watermarking Framework for Embedding-as-a-Service
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.13329](https://arxiv.org/abs/2511.13329)  
 **Code**: Not publicly available  
 **Area**: Safety  
-**Keywords**: EaaS Copyright Protection, Embedding Watermarking, Semantic Region Triggering, Model Extraction Attack Defense, Locality-Sensitive Hashing
+**Keywords**: EaaS Copyright Protection, Embedding Watermarking, Semantic Region Triggering, Model Extraction Attack Defense, Locality-Sensitive Hashing  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/regionmarker_a_region-triggered_semantic_watermarking_framework_for_embedding-as/](https://en.papernotes.org/AAAI2026/llm_safety/regionmarker_a_region-triggered_semantic_watermarking_framework_for_embedding-as/)  
 
 ## TL;DR
 

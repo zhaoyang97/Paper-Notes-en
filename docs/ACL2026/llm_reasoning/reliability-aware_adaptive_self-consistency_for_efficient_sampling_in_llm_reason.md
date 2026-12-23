@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: be1edd4b4121ec72
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/reliability-aware_adaptive_self-consistency_for_efficient_sampling_in_llm_reason/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/reliability-aware_adaptive_self-consistency_for_efficient_sampling_in_llm_reason/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reliability-Aware Adaptive Self-Consistency for Efficient Sampling in LLM Reasoning
 
 **Conference**: ACL2026  
 **arXiv**: [2601.02970](https://arxiv.org/abs/2601.02970)  
 **Code**: Not disclosed  
 **Area**: LLM Reasoning  
-**Keywords**: Self-consistency, Reasoning sampling, Confidence estimation, Adaptive stopping, Inference efficiency
+**Keywords**: Self-consistency, Reasoning sampling, Confidence estimation, Adaptive stopping, Inference efficiency  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/reliability-aware_adaptive_self-consistency_for_efficient_sampling_in_llm_reason/](https://en.papernotes.org/ACL2026/llm_reasoning/reliability-aware_adaptive_self-consistency_for_efficient_sampling_in_llm_reason/)  
 
 ## TL;DR
 ReASC transforms adaptive self-consistency from "counting answer votes" into "determining if sufficient reliable evidence exists." By utilizing response-confidence-weighted Beta accumulation, it significantly reduces multi-sample reasoning costs on GSM8K, MATH500, Omni-Math, and GPQA-Diamond while maintaining near-original accuracy.

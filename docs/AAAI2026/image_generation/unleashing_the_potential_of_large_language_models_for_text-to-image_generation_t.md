@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d7e8e70de403f085
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/unleashing_the_potential_of_large_language_models_for_text-to-image_generation_t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/unleashing_the_potential_of_large_language_models_for_text-to-image_generation_t/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unleashing the Potential of Large Language Models for Text-to-Image Generation through Autoregressive Representation Alignment
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2503.07334](https://arxiv.org/abs/2503.07334)  
 **Code**: [https://github.com/HKU-HealthAI/ARRA](https://github.com/HKU-HealthAI/ARRA)  
 **Area**: Medical Imaging / Image Generation
-**Keywords**: Autoregressive image generation, representation alignment, large language models, text-to-image, global consistency
+**Keywords**: Autoregressive image generation, representation alignment, large language models, text-to-image, global consistency  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/unleashing_the_potential_of_large_language_models_for_text-to-image_generation_t/](https://en.papernotes.org/AAAI2026/image_generation/unleashing_the_potential_of_large_language_models_for_text-to-image_generation_t/)  
 
 ## TL;DR
 

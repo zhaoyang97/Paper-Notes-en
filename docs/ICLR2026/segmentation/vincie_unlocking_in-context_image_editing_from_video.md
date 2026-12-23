@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f8a0c985b474de43
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/segmentation/vincie_unlocking_in-context_image_editing_from_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/segmentation/vincie_unlocking_in-context_image_editing_from_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # VINCIE: Unlocking In-context Image Editing from Video
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.10941](https://arxiv.org/abs/2506.10941)  
 **Code**: [vincie2025.github.io](https://vincie2025.github.io/)  
 **Area**: Image Segmentation  
-**Keywords**: in-context editing, video learning, multi-turn editing, DiT, segmentation prediction
+**Keywords**: in-context editing, video learning, multi-turn editing, DiT, segmentation prediction  
+**Web**: [https://en.papernotes.org/ICLR2026/segmentation/vincie_unlocking_in-context_image_editing_from_video/](https://en.papernotes.org/ICLR2026/segmentation/vincie_unlocking_in-context_image_editing_from_video/)  
 
 ## TL;DR
 

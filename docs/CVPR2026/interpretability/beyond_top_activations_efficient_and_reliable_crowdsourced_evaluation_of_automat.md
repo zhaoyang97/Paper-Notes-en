@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0ec881019e637293
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/interpretability/beyond_top_activations_efficient_and_reliable_crowdsourced_evaluation_of_automat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/interpretability/beyond_top_activations_efficient_and_reliable_crowdsourced_evaluation_of_automat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Top Activations: Efficient and Reliable Crowdsourced Evaluation of Automated Interpretability
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Oikarinen_Beyond_Top_Activations_Efficient_and_Reliable_Crowdsourced_Evaluation_of_Automated_CVPR_2026_paper.html)  
 **Code**: https://github.com/Trustworthy-MLLab/Efficient-Interpretability-Eval  
 **Area**: Interpretability Evaluation  
-**Keywords**: Neuron explanation, crowdsourced evaluation, importance sampling, Bayesian aggregation, mechanistic interpretability
+**Keywords**: Neuron explanation, crowdsourced evaluation, importance sampling, Bayesian aggregation, mechanistic interpretability  
+**Web**: [https://en.papernotes.org/CVPR2026/interpretability/beyond_top_activations_efficient_and_reliable_crowdsourced_evaluation_of_automat/](https://en.papernotes.org/CVPR2026/interpretability/beyond_top_activations_efficient_and_reliable_crowdsourced_evaluation_of_automat/)  
 
 ## TL;DR
 For the problem of "how to evaluate automated neuron explanations," this paper utilizes **Model-Guided Importance Sampling (MG-IS)** to select the most informative inputs for crowdsourced labeling and **Bayesian Rating Aggregation (BRAgg)** to remove noise. This reduces the cost of a reliable full-distribution correlation evaluation from approximately \$90k to \$2.16k (~40×). Using this method, the authors systematically compare mainstream interpretability methods across multiple vision models, finding that Linear Explanations perform best overall, surprisingly outperforming recent LLM-based methods.

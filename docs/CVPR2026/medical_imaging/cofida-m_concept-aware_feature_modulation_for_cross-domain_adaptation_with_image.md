@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4ca22a7372f7c914
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/cofida-m_concept-aware_feature_modulation_for_cross-domain_adaptation_with_image/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/cofida-m_concept-aware_feature_modulation_for_cross-domain_adaptation_with_image/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoFiDA-M: Concept-Aware Feature Modulation for Cross-Domain Adaptation with Image-Only Inference
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.31591](https://arxiv.org/abs/2605.31591)  
 **Code**: Yes (Implementation code available at GitHub, ⚠️ Refer to the original paper for the specific repository)  
 **Area**: Medical Imaging / Domain Adaptation / Knowledge Distillation  
-**Keywords**: Skin Cancer Screening, Privileged Information, FiLM Feature Modulation, Concept Guidance, Teacher-Student Distillation
+**Keywords**: Skin Cancer Screening, Privileged Information, FiLM Feature Modulation, Concept Guidance, Teacher-Student Distillation  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/cofida-m_concept-aware_feature_modulation_for_cross-domain_adaptation_with_image/](https://en.papernotes.org/CVPR2026/medical_imaging/cofida-m_concept-aware_feature_modulation_for_cross-domain_adaptation_with_image/)  
 
 ## TL;DR
 To address the domain shift between "expert dermoscopic images" and "handheld clinical images," CoFiDA-M uses MONET clinical concept scores (privileged information) to guide FiLM-based visual feature editing during **training**, creating a "clinically reasoning" teacher. The teacher's **edited features** are then distilled into an **image-only** student. This allows the student to maintain high AUROC and melanoma recall across six unseen datasets without relying on any concept metadata during deployment.

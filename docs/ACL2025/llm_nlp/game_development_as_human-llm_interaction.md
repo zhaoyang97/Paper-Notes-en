@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e97b2c0537369bed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/game_development_as_human-llm_interaction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/game_development_as_human-llm_interaction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Game Development as Human-LLM Interaction
 
 **Conference**: ACL 2025  
 **arXiv**: [2408.09386](https://arxiv.org/abs/2408.09386)  
 **Code**: None  
 **Area**: LLM Applications  
-**Keywords**: Game Development, Human-Computer Interaction, Code Generation, Dialogue Systems, Progressive Training
+**Keywords**: Game Development, Human-Computer Interaction, Code Generation, Dialogue Systems, Progressive Training  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/game_development_as_human-llm_interaction/](https://en.papernotes.org/ACL2025/llm_nlp/game_development_as_human-llm_interaction/)  
 
 ## TL;DR
 

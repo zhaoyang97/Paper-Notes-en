@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0715d8962740bf12
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/ub-smoe_universally_balanced_sparse_mixture-of-experts_for_resource-adaptive_fed/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/ub-smoe_universally_balanced_sparse_mixture-of-experts_for_resource-adaptive_fed/) for clean math rendering, diagrams, and cross-venue search.
+
 # UB-SMoE: Universally Balanced Sparse Mixture-of-Experts for Resource-Adaptive Federated Fine-tuning of Foundation Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.16690](https://arxiv.org/abs/2605.16690)  
 **Code**: None  
 **Area**: Federated Learning / Model Compression / Sparse MoE / LoRA Fine-tuning  
-**Keywords**: Federated Fine-tuning, Sparse MoE, Heterogeneous Clients, Dynamic Routing, Pseudo-Gradient
+**Keywords**: Federated Fine-tuning, Sparse MoE, Heterogeneous Clients, Dynamic Routing, Pseudo-Gradient  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/ub-smoe_universally_balanced_sparse_mixture-of-experts_for_resource-adaptive_fed/](https://en.papernotes.org/ICML2026/model_compression/ub-smoe_universally_balanced_sparse_mixture-of-experts_for_resource-adaptive_fed/)  
 
 ## TL;DR
 The authors observe that directly applying Sparse MoE to heterogeneous federated LoRA fine-tuning leads to two critical issues: "expert utilization imbalance" and "non-differentiability of Top-K". They propose Dynamic Modulated Routing (DMR) to rebalance expert activation and Universal Pseudo-Gradient (PG) to provide signals for inactive experts, forming a self-reinforcing cycle. This allows low-compute clients to achieve an 8.7× performance improvement while saving 45% of computation.

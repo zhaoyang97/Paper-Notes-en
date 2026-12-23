@@ -17,6 +17,9 @@ tags:
 - Monte Carlo estimation
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/model_compression/asyncopd_how_stale_can_on-policy_distillation_be/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/model_compression/asyncopd_how_stale_can_on-policy_distillation_be/) for clean math rendering, diagrams, and cross-venue search.
+
 # AsyncOPD: How Stale Can On-Policy Distillation Be?
 
 **Conference**: NeurIPS 2026  
@@ -24,7 +27,8 @@ tags:
 **Paper**: [https://arxiv.org/abs/2606.24143](https://arxiv.org/abs/2606.24143)  
 **Code**: [https://github.com/furiosa-ai/async-opd](https://github.com/furiosa-ai/async-opd)  
 **Area**: Model Compression  
-**Keywords**: on-policy distillation, asynchronous reinforcement learning, policy staleness, importance sampling, Monte Carlo estimation
+**Keywords**: on-policy distillation, asynchronous reinforcement learning, policy staleness, importance sampling, Monte Carlo estimation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/model_compression/asyncopd_how_stale_can_on-policy_distillation_be/](https://en.papernotes.org/NeurIPS2026/model_compression/asyncopd_how_stale_can_on-policy_distillation_be/)  
 
 ## TL;DR
 Addressing the system bottleneck where on-policy distillation (OPD) for long chain-of-thought reasoning is stalled by synchronous generation barriers, this paper reveals the fragility of reverse KL under finite teacher-score caches, proposes an unclipped current-advantage surrogate with Multi-Sample Monte Carlo (MC) estimation, and achieves 1.6× to 3.8× throughput speedups without sacrificing reasoning accuracy.

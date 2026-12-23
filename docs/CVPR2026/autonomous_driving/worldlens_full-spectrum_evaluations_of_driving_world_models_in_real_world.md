@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 51e3e1fd25372174
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/worldlens_full-spectrum_evaluations_of_driving_world_models_in_real_world/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/worldlens_full-spectrum_evaluations_of_driving_world_models_in_real_world/) for clean math rendering, diagrams, and cross-venue search.
+
 # WorldLens: Full-Spectrum Evaluations of Driving World Models in Real World
 
 **Conference**: CVPR 2026  
 **arXiv**: [2512.10958](https://arxiv.org/abs/2512.10958)  
 **Code**: https://github.com/worldbench/WorldLens (Available)  
 **Area**: Autonomous Driving / World Models / Evaluation Benchmark  
-**Keywords**: Driving World Models, Full-Spectrum Evaluation, 4D Reconstruction, Closed-Loop Action-Following, Human Preference Alignment
+**Keywords**: Driving World Models, Full-Spectrum Evaluation, 4D Reconstruction, Closed-Loop Action-Following, Human Preference Alignment  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/worldlens_full-spectrum_evaluations_of_driving_world_models_in_real_world/](https://en.papernotes.org/CVPR2026/autonomous_driving/worldlens_full-spectrum_evaluations_of_driving_world_models_in_real_world/)  
 
 ## TL;DR
 WorldLens proposes a full-spectrum evaluation benchmark for driving world models covering five dimensions—"generation, reconstruction, action-following, downstream tasks, and human preference"—with a total of 24 fine-grained metrics. Along with the WorldLens-26K human-annotated dataset and the distilled interpretable auto-evaluator WorldLens-Agent, it systematically reveals that current world models "look real but behave unreal"; no single model leads across all dimensions simultaneously.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: fdb47d478649e456
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/statistical_inference_for_gradient_boosting_regression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/statistical_inference_for_gradient_boosting_regression/) for clean math rendering, diagrams, and cross-venue search.
+
 # Statistical Inference for Gradient Boosting Regression
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.23127](https://arxiv.org/abs/2509.23127)  
 **Code**: None  
 **Area**: Statistical Inference / Ensemble Learning
-**Keywords**: Gradient Boosting, Central Limit Theorem, Confidence Intervals, Hypothesis Testing, Random Forests
+**Keywords**: Gradient Boosting, Central Limit Theorem, Confidence Intervals, Hypothesis Testing, Random Forests  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/statistical_inference_for_gradient_boosting_regression/](https://en.papernotes.org/NeurIPS2025/others/statistical_inference_for_gradient_boosting_regression/)  
 
 ## TL;DR
 

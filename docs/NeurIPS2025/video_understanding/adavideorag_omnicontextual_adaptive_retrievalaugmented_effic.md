@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b2bfee3dbf131e72
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_understanding/adavideorag_omnicontextual_adaptive_retrievalaugmented_effic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_understanding/adavideorag_omnicontextual_adaptive_retrievalaugmented_effic/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdaVideoRAG: Omni-Contextual Adaptive Retrieval-Augmented Efficient Long Video Understanding
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.13589](https://arxiv.org/abs/2506.13589)  
 **Code**: [https://github.com/xzc-zju/AdaVideoRAG](https://github.com/xzc-zju/AdaVideoRAG)  
 **Area**: Multimodal VLM / Video Understanding
-**Keywords**: long video understanding, retrieval-augmented generation, adaptive retrieval, knowledge graph, intent classification
+**Keywords**: long video understanding, retrieval-augmented generation, adaptive retrieval, knowledge graph, intent classification  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_understanding/adavideorag_omnicontextual_adaptive_retrievalaugmented_effic/](https://en.papernotes.org/NeurIPS2025/video_understanding/adavideorag_omnicontextual_adaptive_retrievalaugmented_effic/)  
 
 ## TL;DR
 AdaVideoRAG is proposed to route queries to one of three retrieval pathways (no retrieval / naive retrieval / graph retrieval) via a lightweight intent classifier, combined with an omni-knowledge indexing module (caption + ASR + OCR + visual + knowledge graph) to achieve an optimal efficiency–accuracy trade-off in long video understanding, yielding a 39.8% improvement for Qwen2.5-VL-7B on MLVU.

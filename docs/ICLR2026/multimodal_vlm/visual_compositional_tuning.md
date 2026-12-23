@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ccdf9fa834dde611
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/visual_compositional_tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/visual_compositional_tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Visual Compositional Tuning
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: ccdf9fa834dde611
 **Paper**: [https://princetonvisualai.github.io/compact/](https://princetonvisualai.github.io/compact/)  
 **Code**: Project page available; code not confirmed in cache  
 **Area**: Multimodal VLM / Visual Instruction Tuning / Data-efficient training  
-**Keywords**: Visual Compositional Tuning, Multimodal Large Language Models, Instruction Tuning, Data Synthesis, Compositional Generalization
+**Keywords**: Visual Compositional Tuning, Multimodal Large Language Models, Instruction Tuning, Data Synthesis, Compositional Generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/visual_compositional_tuning/](https://en.papernotes.org/ICLR2026/multimodal_vlm/visual_compositional_tuning/)  
 
 ## TL;DR
 COMPACT transforms visual instruction tuning samples from "single-visual-ability QA" into "natural combinations of multiple atomic visual abilities," achieving or even slightly exceeding the average performance of full visual instruction tuning using only 10% of the LLaVA-665K data volume.

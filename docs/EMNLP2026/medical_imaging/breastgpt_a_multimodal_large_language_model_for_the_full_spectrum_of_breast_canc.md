@@ -14,13 +14,17 @@ tags:
 content_hash: 864e484121e9faed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/medical_imaging/breastgpt_a_multimodal_large_language_model_for_the_full_spectrum_of_breast_canc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/medical_imaging/breastgpt_a_multimodal_large_language_model_for_the_full_spectrum_of_breast_canc/) for clean math rendering, diagrams, and cross-venue search.
+
 # BreastGPT: A Multimodal Large Language Model for the Full Spectrum of Breast Cancer Clinical Routine
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.740/)  
 **Code**: [https://yangyy-liu.github.io/BreastGPT.io](https://yangyy-liu.github.io/BreastGPT.io)  
 **Area**: Medical Imaging  
-**Keywords**: medical multimodal large language model, breast cancer clinical workflow, dual-branch visual encoding, concept-preserving token compression, BreastStage benchmark
+**Keywords**: medical multimodal large language model, breast cancer clinical workflow, dual-branch visual encoding, concept-preserving token compression, BreastStage benchmark  
+**Web**: [https://en.papernotes.org/EMNLP2026/medical_imaging/breastgpt_a_multimodal_large_language_model_for_the_full_spectrum_of_breast_canc/](https://en.papernotes.org/EMNLP2026/medical_imaging/breastgpt_a_multimodal_large_language_model_for_the_full_spectrum_of_breast_canc/)  
 
 ## TL;DR
 Addressing the limitation of existing medical vision-language models confined to isolated modalities and narrow clinical stages, BreastGPT introduces an end-to-end multimodal large language model spanning screening, diagnosis, and treatment planning, integrating a dual-branch visual architecture with training-free concept-coverage token compression to unify standard radiology and gigapixel pathology.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a242960f71eff722
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/naming_to_learn_class_incremental_learning_for_vision-language_model_with_unlabe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/naming_to_learn_class_incremental_learning_for_vision-language_model_with_unlabe/) for clean math rendering, diagrams, and cross-venue search.
+
 # Naming to Learn: Class Incremental Learning for Vision-Language Model with Unlabeled Data
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: a242960f71eff722
 **Code**: [https://github.com/zhoujiahuan1991/ICLR2026-N2L](https://github.com/zhoujiahuan1991/ICLR2026-N2L)  
 **Area**: Vision-Language Models / Class Incremental Learning / Unlabeled Learning  
 **Keywords**: Class Incremental Learning, CLIP, Pseudo-label Refinement, Analytic Continual Learning, Ridge Regression  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/naming_to_learn_class_incremental_learning_for_vision-language_model_with_unlabe/](https://en.papernotes.org/ICLR2026/multimodal_vlm/naming_to_learn_class_incremental_learning_for_vision-language_model_with_unlabe/)  
 
 ## TL;DR
 N2L situates Class Incremental Learning (CIL) in a more realistic setting—where each new task provides only class names and unlabeled images. It utilizes CLIP zero-shot for initial pseudo-labeling, followed by pseudo-label refinement through dimensionality reduction, dual-level sample weighting, and recursively solvable ridge regression. This approach allows unlabeled incremental training to approximate joint-training performance while maintaining robustness against noise and forgetting.

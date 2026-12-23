@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: c0ffa67e0c7899a3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/how_transformers_learn_regular_language_recognition_a_theoretical_study_on_train/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/how_transformers_learn_regular_language_recognition_a_theoretical_study_on_train/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Transformers Learn Regular Language Recognition: A Theoretical Study on Training Dynamics and Implicit Bias
 
 **Conference**: ICML2025  
 **arXiv**: [2505.00926](https://arxiv.org/abs/2505.00926)  
 **Code**: None  
 **Area**: Optimization  
-**Keywords**: Transformer theory, training dynamics, implicit bias, regular language recognition, Chain-of-Thought, max-margin
+**Keywords**: Transformer theory, training dynamics, implicit bias, regular language recognition, Chain-of-Thought, max-margin  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/how_transformers_learn_regular_language_recognition_a_theoretical_study_on_train/](https://en.papernotes.org/ICML2025/optimization/how_transformers_learn_regular_language_recognition_a_theoretical_study_on_train/)  
 
 ## TL;DR
 

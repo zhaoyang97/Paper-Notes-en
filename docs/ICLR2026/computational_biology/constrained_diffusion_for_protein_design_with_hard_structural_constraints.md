@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fec8513c2d55f66f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/constrained_diffusion_for_protein_design_with_hard_structural_constraints/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/constrained_diffusion_for_protein_design_with_hard_structural_constraints/) for clean math rendering, diagrams, and cross-venue search.
+
 # Constrained Diffusion for Protein Design with Hard Structural Constraints
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=kkvqVRu2Zy](https://openreview.net/forum?id=kkvqVRu2Zy)  
 **Code**: Released with supplementary materials (including PDZ benchmark)  
 **Area**: Computational Biology / Protein Design / Diffusion Models  
-**Keywords**: Constrained Diffusion, Protein Design, Proximal Optimization, ADMM, motif scaffolding
+**Keywords**: Constrained Diffusion, Protein Design, Proximal Optimization, ADMM, motif scaffolding  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/constrained_diffusion_for_protein_design_with_hard_structural_constraints/](https://en.papernotes.org/ICLR2026/computational_biology/constrained_diffusion_for_protein_design_with_hard_structural_constraints/)  
 
 ## TL;DR
 This work reinterprets constrained diffusion as "stochastic proximal optimization." By applying feasibility corrections to the **predicted clean structure** at each step and then re-noising back to the data manifold (predict-prox-renoise), and using ADMM to decouple local stereochemistry from global topological constraints, the method achieves **100% strict satisfaction of bond length and angle constraints** in protein motif scaffolding and cavity design, with success rates far exceeding RFDiffusion-based baselines.

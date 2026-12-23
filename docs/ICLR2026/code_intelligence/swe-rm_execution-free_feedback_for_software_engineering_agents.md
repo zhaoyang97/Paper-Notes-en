@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 49a2f79bd2fcf772
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/swe-rm_execution-free_feedback_for_software_engineering_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/swe-rm_execution-free_feedback_for_software_engineering_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # SWE-RM: Execution-Free Feedback for Software Engineering Agents
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=H9wMe1G76j](https://openreview.net/forum?id=H9wMe1G76j)  
 **Code**: None  
 **Area**: Code Intelligence / Agent / Reward Model / Reinforcement Learning  
-**Keywords**: SWE Agent, Reward Model, Execution-Free Feedback, Calibration, Test-time Scaling
+**Keywords**: SWE Agent, Reward Model, Execution-Free Feedback, Calibration, Test-time Scaling  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/swe-rm_execution-free_feedback_for_software_engineering_agents/](https://en.papernotes.org/ICLR2026/code_intelligence/swe-rm_execution-free_feedback_for_software_engineering_agents/)  
 
 ## TL;DR
 This paper points out that "strong Test-Time Scaling (TTS) performance" does not guarantee that a reward model will be effective in reinforcement learning (RL). It proposes to evaluate reward models through three dimensions: **TTS + Discriminability (AUC) + Calibration (ECE)**. Based on this, it trains SWE-RM (30B-A3B), an execution-free reward model that improves Qwen3-Coder-Max from 67.0% to 74.6% (open-source SOTA) via TTS on SWE-Bench Verified, and provides an additional 3% gain when used as an RL reward compared to pure execution feedback.

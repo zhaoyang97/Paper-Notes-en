@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 687ab2a1a2e07b19
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/computational_biology/protein_language_model_embeddings_improve_generalization_of_implicit_transfer_op/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/computational_biology/protein_language_model_embeddings_improve_generalization_of_implicit_transfer_op/) for clean math rendering, diagrams, and cross-venue search.
+
 # Protein Language Model Embeddings Improve Generalization of Implicit Transfer Operators
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.11216](https://arxiv.org/abs/2602.11216)  
 **Code**: https://github.com/PanosAntoniadis/platito (Available)  
 **Area**: Scientific Computing / Molecular Dynamics / Generative Models / Protein Representation  
-**Keywords**: Protein Language Models, Implicit Transfer Operators, Flow Matching, Coarse-grained MD, Cross-system Generalization
+**Keywords**: Protein Language Models, Implicit Transfer Operators, Flow Matching, Coarse-grained MD, Cross-system Generalization  
+**Web**: [https://en.papernotes.org/ICML2026/computational_biology/protein_language_model_embeddings_improve_generalization_of_implicit_transfer_op/](https://en.papernotes.org/ICML2026/computational_biology/protein_language_model_embeddings_improve_generalization_of_implicit_transfer_op/)  
 
 ## TL;DR
 This paper integrates residue embeddings from pre-trained protein language models (pLM) directly into Transferable Implicit Transfer Operators (TITO). The resulting PLaTITO, trained on mdCATH using only 56 ms of trajectories and 1100 GPU hours, allows a coarse-grained $C_\alpha$ model with as few as 19M parameters to outperform BioEmu in equilibrium sampling of outlier systems such as fast-folding proteins.

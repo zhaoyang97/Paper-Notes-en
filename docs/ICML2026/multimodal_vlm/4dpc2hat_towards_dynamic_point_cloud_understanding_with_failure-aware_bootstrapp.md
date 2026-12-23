@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e38f76b289c9bdc9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/4dpc2hat_towards_dynamic_point_cloud_understanding_with_failure-aware_bootstrapp/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/4dpc2hat_towards_dynamic_point_cloud_understanding_with_failure-aware_bootstrapp/) for clean math rendering, diagrams, and cross-venue search.
+
 # 4DPC$^2$hat: Towards Dynamic Point Cloud Understanding with Failure-Aware Bootstrapping
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.03890](https://arxiv.org/abs/2602.03890)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM  
-**Keywords**: Dynamic point cloud, 4D understanding, Multimodal Large Language Model, Bidirectional Mamba, Failure-aware bootstrapping
+**Keywords**: Dynamic point cloud, 4D understanding, Multimodal Large Language Model, Bidirectional Mamba, Failure-aware bootstrapping  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/4dpc2hat_towards_dynamic_point_cloud_understanding_with_failure-aware_bootstrapp/](https://en.papernotes.org/ICML2026/multimodal_vlm/4dpc2hat_towards_dynamic_point_cloud_understanding_with_failure-aware_bootstrapp/)  
 
 ## TL;DR
 4DPC$^2$hat is the first Multimodal Large Language Model (MLLM) designed for "dynamic point cloud sequence" (4D point cloud) understanding. The authors first use a topologically consistent construction pipeline to transform 44,000 animation assets into a dataset of 200,000 cross-modal QA pairs. Then, they employ a spatio-temporal architecture using "preserved group tokens + global tokens + bidirectional Mamba" to avoid compressing a frame into a single vector. Finally, "failure-aware bootstrapping" is used to iteratively identify incorrect model responses and synthesize targeted QA for supplementary training, enabling action understanding and temporal reasoning that significantly outperform approaches that feed video frames to static 3D models.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 02d9c6d270e7edb9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/the_art_of_deception_color_visual_illusions_and_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/the_art_of_deception_color_visual_illusions_and_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Art of Deception: Color Visual Illusions and Diffusion Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.10122](https://arxiv.org/abs/2412.10122)  
 **Code**: [https://alviur.github.io/color-illusion-diffusion](https://alviur.github.io/color-illusion-diffusion)  
 **Area**: Image Generation / Visual Perception  
-**Keywords**: Visual Illusions, Diffusion Models, Human Perception, Luminance Illusions, DDIM Inversion
+**Keywords**: Visual Illusions, Diffusion Models, Human Perception, Luminance Illusions, DDIM Inversion  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/the_art_of_deception_color_visual_illusions_and_diffusion_models/](https://en.papernotes.org/CVPR2025/image_generation/the_art_of_deception_color_visual_illusions_and_diffusion_models/)  
 
 ## TL;DR
 

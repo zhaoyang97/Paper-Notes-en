@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 594bd187580eb77a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/lt-soups_bridging_head_and_tail_classes_via_subsampled_model_soups/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/lt-soups_bridging_head_and_tail_classes_via_subsampled_model_soups/) for clean math rendering, diagrams, and cross-venue search.
+
 # LT-Soups: Bridging Head and Tail Classes via Subsampled Model Soups
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.10683](https://arxiv.org/abs/2511.10683)  
 **Code**: [GitHub](https://github.com/Masseeh/LT-Soups)  
 **Area**: Model Compression & Efficient Learning
-**Keywords**: Long-tail distribution, model merging, CLIP fine-tuning, class imbalance, parameter-efficient fine-tuning
+**Keywords**: Long-tail distribution, model merging, CLIP fine-tuning, class imbalance, parameter-efficient fine-tuning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/lt-soups_bridging_head_and_tail_classes_via_subsampled_model_soups/](https://en.papernotes.org/NeurIPS2025/model_compression/lt-soups_bridging_head_and_tail_classes_via_subsampled_model_soups/)  
 
 ## TL;DR
 

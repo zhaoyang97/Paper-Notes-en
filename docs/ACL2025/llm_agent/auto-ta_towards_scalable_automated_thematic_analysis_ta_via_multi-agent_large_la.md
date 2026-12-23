@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d7d573b0884888ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/auto-ta_towards_scalable_automated_thematic_analysis_ta_via_multi-agent_large_la/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/auto-ta_towards_scalable_automated_thematic_analysis_ta_via_multi-agent_large_la/) for clean math rendering, diagrams, and cross-venue search.
+
 # Auto-TA: Towards Scalable Automated Thematic Analysis (TA) via Multi-Agent Large Language Models with Reinforcement Learning
 
 **Conference**: ACL 2025 (SRW)  
 **arXiv**: [2506.23998](https://arxiv.org/abs/2506.23998)  
 **Code**: None  
 **Area**: LLM Agent / NLP Application  
-**Keywords**: Thematic Analysis, Multi-Agent, Reinforcement Learning, Clinical Narratives, Congenital Heart Disease
+**Keywords**: Thematic Analysis, Multi-Agent, Reinforcement Learning, Clinical Narratives, Congenital Heart Disease  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/auto-ta_towards_scalable_automated_thematic_analysis_ta_via_multi-agent_large_la/](https://en.papernotes.org/ACL2025/llm_agent/auto-ta_towards_scalable_automated_thematic_analysis_ta_via_multi-agent_large_la/)  
 
 ## TL;DR
 

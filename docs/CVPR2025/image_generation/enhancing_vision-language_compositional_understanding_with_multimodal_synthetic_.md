@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b037250f20d956d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/enhancing_vision-language_compositional_understanding_with_multimodal_synthetic_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/enhancing_vision-language_compositional_understanding_with_multimodal_synthetic_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Vision-Language Compositional Understanding with Multimodal Synthetic Data (SPARCL)
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.01167](https://arxiv.org/abs/2503.01167)  
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: Compositional Understanding, CLIP Fine-tuning, Synthetic Data, Adaptive Margin Loss, Image Feature Injection
+**Keywords**: Compositional Understanding, CLIP Fine-tuning, Synthetic Data, Adaptive Margin Loss, Image Feature Injection  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/enhancing_vision-language_compositional_understanding_with_multimodal_synthetic_/](https://en.papernotes.org/CVPR2025/image_generation/enhancing_vision-language_compositional_understanding_with_multimodal_synthetic_/)  
 
 ## TL;DR
 This paper proposes SPARCL, which generates high-fidelity, fine-grained counterfactual synthetic images by injecting real image features into the padding embeddings of a fast T2I model. It also designs an adaptive margin loss to filter noisy synthetic samples and focus on learning hard samples, improving CLIP's compositional understanding accuracy by over 8% on average across four benchmarks, outperforming the state-of-the-art by 2% on three of them.

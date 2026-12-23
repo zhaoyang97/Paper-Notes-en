@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5f43f95103bf49df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multilingual_mt/exploring_the_translation_mechanism_of_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multilingual_mt/exploring_the_translation_mechanism_of_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring the Translation Mechanism of Large Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.11806](https://arxiv.org/abs/2502.11806)  
 **Code**: Available (link provided in paper)  
 **Area**: Multilingual Translation
-**Keywords**: translation mechanism, mechanistic interpretability, attention head, path patching, subspace intervention
+**Keywords**: translation mechanism, mechanistic interpretability, attention head, path patching, subspace intervention  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multilingual_mt/exploring_the_translation_mechanism_of_large_language_models/](https://en.papernotes.org/NeurIPS2025/multilingual_mt/exploring_the_translation_mechanism_of_large_language_models/)  
 
 ## TL;DR
 This paper proposes a subspace-intervened path patching method for fine-grained causal analysis of the translation mechanism in LLMs. The study finds that translation is driven by a sparse set of attention heads comprising fewer than 5% of all heads, categorized into three functional roles: source heads, indicator heads, and positional heads. MLP layers integrate these features into an English-centric intermediate representation, and fine-tuning only 64 critical heads achieves performance comparable to full-parameter fine-tuning.

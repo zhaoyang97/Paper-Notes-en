@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1a15d8f71612bd47
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/information_retrieval/n2n-gqa_noise-to-narrative_for_graph-based_table-text_question_answering_using_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/information_retrieval/n2n-gqa_noise-to-narrative_for_graph-based_table-text_question_answering_using_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # N2N-GQA: Noise-to-Narrative for Graph-Based Table-Text Question Answering Using LLMs
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.06603](https://arxiv.org/abs/2601.06603)  
 **Code**: None  
 **Area**: LLM Reasoning / RAG
-**Keywords**: Multi-hop QA, Graph-based Retrieval, Table-Text Hybrid QA, Zero-shot, GraphRank
+**Keywords**: Multi-hop QA, Graph-based Retrieval, Table-Text Hybrid QA, Zero-shot, GraphRank  
+**Web**: [https://en.papernotes.org/AAAI2026/information_retrieval/n2n-gqa_noise-to-narrative_for_graph-based_table-text_question_answering_using_l/](https://en.papernotes.org/AAAI2026/information_retrieval/n2n-gqa_noise-to-narrative_for_graph-based_table-text_question_answering_using_l/)  
 
 ## TL;DR
 N2N-GQA is proposed as the first zero-shot framework for open-domain hybrid table-text question answering. Its core mechanism transforms noisy retrieved documents into a dynamic evidence graph (documents as nodes, TF-IDF shared-term weights as edges), and employs graph centrality-based pruning to identify "bridging documents" that connect multi-hop reasoning chains. On OTT-QA, it achieves +39.6 EM over Vanilla RAG (8.0 → 48.8), approaching the fine-tuned system CORE (49.0 EM) in a zero-shot setting.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fee50f78382413ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/frieda_benchmarking_multi-step_cartographic_reasoning_in_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/frieda_benchmarking_multi-step_cartographic_reasoning_in_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # FRIEDA: Benchmarking Multi-Step Cartographic Reasoning in Vision-Language Models
 
 **Conference**: ICLR2026  
 **arXiv**: [2512.08016](https://arxiv.org/abs/2512.08016)  
 **Code**: [knowledge-computing/FRIEDA](https://github.com/knowledge-computing/FRIEDA)  
 **Area**: Multimodal VLM  
-**Keywords**: cartographic reasoning, map VQA, spatial relations, multi-image reasoning, benchmark
+**Keywords**: cartographic reasoning, map VQA, spatial relations, multi-image reasoning, benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/frieda_benchmarking_multi-step_cartographic_reasoning_in_vision-language_models/](https://en.papernotes.org/ICLR2026/vlm_reasoning/frieda_benchmarking_multi-step_cartographic_reasoning_in_vision-language_models/)  
 
 ## TL;DR
 

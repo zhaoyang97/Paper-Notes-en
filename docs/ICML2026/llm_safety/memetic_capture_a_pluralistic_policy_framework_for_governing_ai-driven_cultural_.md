@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8913c4541594903e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/memetic_capture_a_pluralistic_policy_framework_for_governing_ai-driven_cultural_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/memetic_capture_a_pluralistic_policy_framework_for_governing_ai-driven_cultural_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Memetic Capture: A Pluralistic Policy Framework for Governing AI-Driven Cultural Disempowerment
 
 **Conference**: ICML2026  
 **arXiv**: [2606.07802](https://arxiv.org/abs/2606.07802)  
 **Code**: None (Position paper, no code)  
 **Area**: Safety  
-**Keywords**: Cultural Disempowerment, Memetic Capture, Pluralistic Alignment, AI Governance Framework, Prospective Regulation
+**Keywords**: Cultural Disempowerment, Memetic Capture, Pluralistic Alignment, AI Governance Framework, Prospective Regulation  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/memetic_capture_a_pluralistic_policy_framework_for_governing_ai-driven_cultural_/](https://en.papernotes.org/ICML2026/llm_safety/memetic_capture_a_pluralistic_policy_framework_for_governing_ai-driven_cultural_/)  
 
 ## TL;DR
 This AI governance position paper identifies "memetic capture" as the process by which AI incrementally strips humans of cultural agency. It proposes the CPGF (Cultural Policy Governance Framework), a four-tier architecture featuring quantifiable impact indices, democratic assemblies, pluralistic deployment standards, and transnational coordination. The core argument is that **pluralism is a structural necessity rather than a moral choice**—monocultural AI governance itself accelerates the very disempowerment it seeks to prevent.

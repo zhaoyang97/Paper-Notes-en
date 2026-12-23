@@ -13,6 +13,9 @@ date: 2026-10-27
 content_hash: eecfac47a4b104ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/code_intelligence/swe-chain_benchmarking_coding_agents_on_chained_release-level_package_upgrades/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/code_intelligence/swe-chain_benchmarking_coding_agents_on_chained_release-level_package_upgrades/) for clean math rendering, diagrams, and cross-venue search.
+
 # SWE-Chain: Benchmarking Coding Agents on Chained Release-Level Package Upgrades
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ content_hash: eecfac47a4b104ed
 **OpenReview**: [https://openreview.net/forum?id=pQ3yrw2J9j](https://openreview.net/forum?id=pQ3yrw2J9j)  
 **Code**: [https://github.com/mh-lam/SWE-Chain](https://github.com/mh-lam/SWE-Chain)  
 **Area**: Code Intelligence  
-**Keywords**: coding agents, continuous software evolution, package upgrades, benchmark evaluation, specification synthesis
+**Keywords**: coding agents, continuous software evolution, package upgrades, benchmark evaluation, specification synthesis  
+**Web**: [https://en.papernotes.org/NeurIPS2026/code_intelligence/swe-chain_benchmarking_coding_agents_on_chained_release-level_package_upgrades/](https://en.papernotes.org/NeurIPS2026/code_intelligence/swe-chain_benchmarking_coding_agents_on_chained_release-level_package_upgrades/)  
 
 ## TL;DR
 Presents SWE-Chain, the first benchmark evaluating coding agents on continuous chained release-level upgrades across real Python packages, using DecompSynth to ground specifications in release notes and code diffs while uncovering critical agent bottlenecks in preventing regressions across version transitions.

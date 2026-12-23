@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 1148b30f4115a84c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/i0t_embedding_standardization_method_towards_zero_modality_gap/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/i0t_embedding_standardization_method_towards_zero_modality_gap/) for clean math rendering, diagrams, and cross-venue search.
+
 # I0T: Embedding Standardization Method Towards Zero Modality Gap
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.14384](https://arxiv.org/abs/2412.14384)  
 **Code**: [GitHub](https://github.com/xfactlab/I0T)  
 **Area**: Others  
-**Keywords**: Modality gap, CLIP, Embedding standardization, Batch normalization, Cross-modal alignment
+**Keywords**: Modality gap, CLIP, Embedding standardization, Batch normalization, Cross-modal alignment  
+**Web**: [https://en.papernotes.org/ACL2025/others/i0t_embedding_standardization_method_towards_zero_modality_gap/](https://en.papernotes.org/ACL2025/others/i0t_embedding_standardization_method_towards_zero_modality_gap/)  
 
 ## TL;DR
 

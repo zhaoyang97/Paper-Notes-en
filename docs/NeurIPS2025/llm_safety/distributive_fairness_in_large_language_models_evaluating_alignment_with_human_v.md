@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ef4794884db126df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/distributive_fairness_in_large_language_models_evaluating_alignment_with_human_v/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/distributive_fairness_in_large_language_models_evaluating_alignment_with_human_v/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distributive Fairness in Large Language Models: Evaluating Alignment with Human Values
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.00313](https://arxiv.org/abs/2502.00313)  
 **Code**: [github.com/SamarthKhanna/Distributive-Fairness-LLMs](https://github.com/SamarthKhanna/Distributive-Fairness-LLMs)  
 **Area**: AI Safety / LLM Alignment
-**Keywords**: distributive fairness, LLM alignment, human values, fair allocation, resource distribution
+**Keywords**: distributive fairness, LLM alignment, human values, fair allocation, resource distribution  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/distributive_fairness_in_large_language_models_evaluating_alignment_with_human_v/](https://en.papernotes.org/NeurIPS2025/llm_safety/distributive_fairness_in_large_language_models_evaluating_alignment_with_human_v/)  
 
 ## TL;DR
 This paper systematically evaluates the distributive fairness preferences of several SOTA LLMs (GPT-4o, Claude-3.5S, Llama3-70b, Gemini-1.5P) on non-strategic resource allocation tasks. The results reveal significant divergence between LLMs and humans: LLMs favor efficiency and envy-freeness (EF) while neglecting equality (EQ), which humans prioritize. However, in multiple-choice settings, GPT-4o and Claude can correctly identify the fairest allocation.

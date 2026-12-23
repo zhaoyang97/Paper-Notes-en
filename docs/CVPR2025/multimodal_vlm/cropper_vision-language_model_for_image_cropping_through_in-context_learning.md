@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 26623685dd7220ce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/cropper_vision-language_model_for_image_cropping_through_in-context_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/cropper_vision-language_model_for_image_cropping_through_in-context_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cropper: Vision-Language Model for Image Cropping through In-Context Learning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2408.07790](https://arxiv.org/abs/2408.07790)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Image cropping, visual in-context learning, VLM, prompt retrieval, iterative refinement
+**Keywords**: Image cropping, visual in-context learning, VLM, prompt retrieval, iterative refinement  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/cropper_vision-language_model_for_image_cropping_through_in-context_learning/](https://en.papernotes.org/CVPR2025/multimodal_vlm/cropper_vision-language_model_for_image_cropping_through_in-context_learning/)  
 
 ## TL;DR
 This paper proposes the Cropper framework, which is the first to leverage the in-context learning (ICL) capability of large vision-language models (VLMs) for image cropping. Through efficient prompt retrieval and feedback-based iterative crop refinement strategies, it significantly outperforms supervised state-of-the-art (SOTA) methods across three tasks—free cropping, subject-aware cropping, and aspect-ratio cropping—without requiring any training.

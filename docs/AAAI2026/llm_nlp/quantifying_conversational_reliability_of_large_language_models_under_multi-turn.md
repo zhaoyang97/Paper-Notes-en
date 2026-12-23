@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 301b211cf79874e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_nlp/quantifying_conversational_reliability_of_large_language_models_under_multi-turn/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_nlp/quantifying_conversational_reliability_of_large_language_models_under_multi-turn/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quantifying Conversational Reliability of Large Language Models under Multi-Turn Interaction
 
 **Conference**: AAAI 2026
 **arXiv**: [2603.01423](https://arxiv.org/abs/2603.01423)  
 **Code**: None  
 **Area**: Video Understanding
-**Keywords**: LLM Evaluation, Multi-Turn Dialogue, Reliability, Instruction Following, Tool Selection
+**Keywords**: LLM Evaluation, Multi-Turn Dialogue, Reliability, Instruction Following, Tool Selection  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_nlp/quantifying_conversational_reliability_of_large_language_models_under_multi-turn/](https://en.papernotes.org/AAAI2026/llm_nlp/quantifying_conversational_reliability_of_large_language_models_under_multi-turn/)  
 
 ## TL;DR
 

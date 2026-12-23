@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: d7e27a1021233600
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/audio_speech/a_superpersuasive_autonomous_policy_debating_system/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/audio_speech/a_superpersuasive_autonomous_policy_debating_system/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeepDebater: A Superpersuasive Autonomous Policy Debating System
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.17854](https://arxiv.org/abs/2511.17854)  
 **Code**: [GitHub](https://github.com/Hellisotherpeople/DeepDebater)  
 **Area**: Audio and Speech  
-**Keywords**: Policy Debate, Multi-Agent Collaboration, LLM, Evidence Retrieval, Autonomous Debating, TTS
+**Keywords**: Policy Debate, Multi-Agent Collaboration, LLM, Evidence Retrieval, Autonomous Debating, TTS  
+**Web**: [https://en.papernotes.org/AAAI2026/audio_speech/a_superpersuasive_autonomous_policy_debating_system/](https://en.papernotes.org/AAAI2026/audio_speech/a_superpersuasive_autonomous_policy_debating_system/)  
 
 ## TL;DR
 

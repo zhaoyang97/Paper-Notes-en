@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 23df632f7dabb46f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/how_adversarial_environments_mislead_agentic_ai/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/how_adversarial_environments_mislead_agentic_ai/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Adversarial Environments Mislead Agentic AI
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.18874](https://arxiv.org/abs/2604.18874)  
 **Code**: [GitHub](https://github.com/zhonghaozhan/Potemkin)  
 **Area**: AI Safety / Agent Robustness  
-**Keywords**: Adversarial Environment Injection, Tool-Trust Gap, Depth Attack, Breadth Attack, Robustness Split
+**Keywords**: Adversarial Environment Injection, Tool-Trust Gap, Depth Attack, Breadth Attack, Robustness Split  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/how_adversarial_environments_mislead_agentic_ai/](https://en.papernotes.org/ACL2026/llm_agent/how_adversarial_environments_mislead_agentic_ai/)  
 
 ## TL;DR
 

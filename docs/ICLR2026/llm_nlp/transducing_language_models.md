@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8571d5015ec3c1ce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/transducing_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/transducing_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Transducing Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=qOyF214xmg](https://openreview.net/forum?id=qOyF214xmg)  
 **Code**: https://github.com/rycolab/transducing-language-models  
 **Area**: NLP Understanding / LLM Efficiency  
-**Keywords**: Finite-State Transducers, String Transformations, Subword-to-Byte, Prefix Probabilities, Inference-time Adaptation
+**Keywords**: Finite-State Transducers, String Transformations, Subword-to-Byte, Prefix Probabilities, Inference-time Adaptation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/transducing_language_models/](https://en.papernotes.org/ICLR2026/llm_nlp/transducing_language_models/)  
 
 ## TL;DR
 This paper formally elevates the engineering task of "applying deterministic string transformations to language model outputs" to a new class of language models. By encoding transformations using Finite-State Transducers (FSTs) and combining them with pre-trained LMs, the authors propose an algorithm capable of summing over all "source strings mapping to a target string" in finite time. This restores an autoregressive interface (symbol-by-symbol distribution, prefix probability, conditioning) to transformed models **without changing any parameters**, as demonstrated in "subword-to-byte," "subword-to-word," and "DNA-to-amino acid" scenarios.

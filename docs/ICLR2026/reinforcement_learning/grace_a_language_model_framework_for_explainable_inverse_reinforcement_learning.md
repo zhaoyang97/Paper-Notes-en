@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 52ee276500c70b17
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/grace_a_language_model_framework_for_explainable_inverse_reinforcement_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/grace_a_language_model_framework_for_explainable_inverse_reinforcement_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # GRACE: A Language Model Framework for Explainable Inverse Reinforcement Learning
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 52ee276500c70b17
 **Code**: To be confirmed  
 **Area**: Reinforcement Learning / Inverse Reinforcement Learning  
 **Keywords**: Inverse Reinforcement Learning, Reward-As-Code, Large Language Models, Evolutionary Search, Explainability  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/grace_a_language_model_framework_for_explainable_inverse_reinforcement_learning/](https://en.papernotes.org/ICLR2026/reinforcement_learning/grace_a_language_model_framework_for_explainable_inverse_reinforcement_learning/)  
 
 ## TL;DR
 GRACE replaces the black-box neural network reward models in Inverse Reinforcement Learning (IRL) with "executable Python code." It utilizes code LLMs within an evolutionary search to infer readable and verifiable reward functions using only expert trajectories, without requiring task descriptions or ground-truth rewards.

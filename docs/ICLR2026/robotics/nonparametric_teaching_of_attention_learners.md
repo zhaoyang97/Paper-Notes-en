@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: d814970343116493
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/nonparametric_teaching_of_attention_learners/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/nonparametric_teaching_of_attention_learners/) for clean math rendering, diagrams, and cross-venue search.
+
 # Nonparametric Teaching of Attention Learners
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.20461](https://arxiv.org/abs/2602.20461)  
 **Area**: Training Efficiency/Learning Theory  
-**Keywords**: Nonparametric Teaching, Attention Mechanism, Functional Gradient, Training Acceleration, Kernel Methods
+**Keywords**: Nonparametric Teaching, Attention Mechanism, Functional Gradient, Training Acceleration, Kernel Methods  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/nonparametric_teaching_of_attention_learners/](https://en.papernotes.org/ICLR2026/robotics/nonparametric_teaching_of_attention_learners/)  
 
 ## TL;DR
 

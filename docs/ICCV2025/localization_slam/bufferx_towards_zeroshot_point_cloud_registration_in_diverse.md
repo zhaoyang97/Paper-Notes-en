@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 065ad8b6c8a317cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/localization_slam/bufferx_towards_zeroshot_point_cloud_registration_in_diverse/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/localization_slam/bufferx_towards_zeroshot_point_cloud_registration_in_diverse/) for clean math rendering, diagrams, and cross-venue search.
+
 # BUFFER-X: Towards Zero-Shot Point Cloud Registration in Diverse Scenes
 
 **Conference**: ICCV 2025 (Highlight)
 **arXiv**: [2503.07940](https://arxiv.org/abs/2503.07940)  
 **Code**: [https://github.com/MIT-SPARK/BUFFER-X](https://github.com/MIT-SPARK/BUFFER-X)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: point cloud registration, zero-shot generalization, multi-scale descriptors, adaptive parameters, cross-domain robustness
+**Keywords**: point cloud registration, zero-shot generalization, multi-scale descriptors, adaptive parameters, cross-domain robustness  
+**Web**: [https://en.papernotes.org/ICCV2025/localization_slam/bufferx_towards_zeroshot_point_cloud_registration_in_diverse/](https://en.papernotes.org/ICCV2025/localization_slam/bufferx_towards_zeroshot_point_cloud_registration_in_diverse/)  
 
 ## TL;DR
 BUFFER-X is a registration pipeline that determines voxel size and search radii via geometry-adaptive bootstrapping, replaces learned keypoint detectors with FPS, and applies patch-level coordinate normalization. Without any manual parameter tuning, it achieves zero-shot point cloud registration across 11 cross-domain datasets, attaining the best average-rank success rate across indoor/outdoor, multi-sensor, and multi-scene settings.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 42cd469be9e36247
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/in_the_llm_era_word_sense_induction_remains_unsolved/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/in_the_llm_era_word_sense_induction_remains_unsolved/) for clean math rendering, diagrams, and cross-venue search.
+
 # In the LLM Era, Word Sense Induction Remains Unsolved
 
 **Conference**: ACL 2025 (Findings)  
 **arXiv**: [2603.11686](https://arxiv.org/abs/2603.11686)  
 **Code**: None  
 **Area**: LLM (Other)  
-**Keywords**: Word Sense Induction, Word Sense Disambiguation, LLM, Clustering, Wiktionary
+**Keywords**: Word Sense Induction, Word Sense Disambiguation, LLM, Clustering, Wiktionary  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/in_the_llm_era_word_sense_induction_remains_unsolved/](https://en.papernotes.org/ACL2025/llm_nlp/in_the_llm_era_word_sense_induction_remains_unsolved/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: b1091290c9d35afb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/rapid_poison_practical_poisoning_attacks_against_the_rapid_response_framework/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/rapid_poison_practical_poisoning_attacks_against_the_rapid_response_framework/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rapid Poison: Practical Poisoning Attacks Against the Rapid Response Framework
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.16242](https://arxiv.org/abs/2606.16242)  
 **Code**: https://github.com/DH-davidhuang/rapid-poison  
 **Area**: Safety  
-**Keywords**: Data Poisoning, Backdoor Attack, Safety Classifier, Prompt Injection, Rapid Response, Jailbreak Detection
+**Keywords**: Data Poisoning, Backdoor Attack, Safety Classifier, Prompt Injection, Rapid Response, Jailbreak Detection  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/rapid_poison_practical_poisoning_attacks_against_the_rapid_response_framework/](https://en.papernotes.org/ICML2026/llm_safety/rapid_poison_practical_poisoning_attacks_against_the_rapid_response_framework/)  
 
 ## TL;DR
 This paper reveals that the Rapid Response (RR) jailbreak detection framework, deployed in production systems like Anthropic's ASL-3, can be systematically poisoned. By delivering malicious samples into the RR "proliferation" pipeline via prompt injection, an attacker can achieve up to 100% False Positive Rate (FPR) on benign samples or up to 96% False Negative Rate (FNR) on jailbreak samples with only a 1% poisoning rate. The mission attack is realized through a novel "Omission Attack," which implants backdoors by modifying only positive (unsafe) samples through deletion rather than addition.

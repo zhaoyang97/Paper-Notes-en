@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cfd47eef16820db3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_restoration/generalized_recorrupted-to-recorrupted_self-supervised_learning_beyond_gaussian_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_restoration/generalized_recorrupted-to-recorrupted_self-supervised_learning_beyond_gaussian_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generalized Recorrupted-to-Recorrupted: Self-Supervised Learning Beyond Gaussian Noise
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.04648](https://arxiv.org/abs/2412.04648)  
 **Code**: [https://github.com/bemc22/GeneralizedR2R](https://github.com/bemc22/GeneralizedR2R)  
 **Area**: Image Restoration  
-**Keywords**: Self-Supervised Denoising, Non-Gaussian Noise, Natural Exponential Family, Unbiased Estimation, Recorrupted-to-Recorrupted
+**Keywords**: Self-Supervised Denoising, Non-Gaussian Noise, Natural Exponential Family, Unbiased Estimation, Recorrupted-to-Recorrupted  
+**Web**: [https://en.papernotes.org/CVPR2025/image_restoration/generalized_recorrupted-to-recorrupted_self-supervised_learning_beyond_gaussian_/](https://en.papernotes.org/CVPR2025/image_restoration/generalized_recorrupted-to-recorrupted_self-supervised_learning_beyond_gaussian_/)  
 
 ## TL;DR
 This paper proposes Generalized R2R (GR2R), generalizing the original self-supervised denoising framework Recorrupted-to-Recorrupted (R2R) from Gaussian noise to natural exponential family (NEF) distributions—including Poisson, Gamma, and Binomial noise. It proves that the GR2R loss is an unbiased estimator of supervised loss, with SURE being its special case, achieving performance close to supervised learning in applications like low-light imaging and SAR.

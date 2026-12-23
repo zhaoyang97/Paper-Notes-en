@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2fe2876b9fe5f7bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/semantic_audio-visual_navigation_in_continuous_environments/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/semantic_audio-visual_navigation_in_continuous_environments/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semantic Audio-Visual Navigation in Continuous Environments
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.19660](https://arxiv.org/abs/2603.19660)  
 **Code**: [https://github.com/yichenzeng24/SAVN-CE](https://github.com/yichenzeng24/SAVN-CE)  
 **Area**: Robotics  
-**Keywords**: Audio-Visual Navigation, Continuous Environments, Memory Augmentation, Goal Reasoning, Embodied AI
+**Keywords**: Audio-Visual Navigation, Continuous Environments, Memory Augmentation, Goal Reasoning, Embodied AI  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/semantic_audio-visual_navigation_in_continuous_environments/](https://en.papernotes.org/CVPR2026/robotics/semantic_audio-visual_navigation_in_continuous_environments/)  
 
 ## TL;DR
 This paper proposes the SAVN-CE task, extending semantic audio-visual navigation to continuous 3D environments. It introduces MAGNet (Memory-Augmented Goal-description Network), which achieves robust goal reasoning after the target sound ceases by fusing historical context with self-motion cues, resulting in an absolute success rate improvement of up to 12.1%.

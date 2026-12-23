@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 10c2a32e2be0f7d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/time_series/combinationts_a_modular_framework_for_understanding_time-series_forecasting_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/time_series/combinationts_a_modular_framework_for_understanding_time-series_forecasting_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # CombinationTS: A Modular Framework for Understanding Time-Series Forecasting Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.01231](https://arxiv.org/abs/2605.01231)  
 **Code**: https://github.com/BenchCouncil/CombinationTS  
 **Area**: Time-Series Forecasting  
-**Keywords**: Modular Attribution, Probabilistic Evaluation, Identity Paradox, Data Views, Evaluatology
+**Keywords**: Modular Attribution, Probabilistic Evaluation, Identity Paradox, Data Views, Evaluatology  
+**Web**: [https://en.papernotes.org/ICML2026/time_series/combinationts_a_modular_framework_for_understanding_time-series_forecasting_mode/](https://en.papernotes.org/ICML2026/time_series/combinationts_a_modular_framework_for_understanding_time-series_forecasting_mode/)  
 
 ## TL;DR
 CombinationTS decouples time-series forecasting models into five orthogonal modules: Input Transformation, Embedding, Encoder, Decoder, and Output Transformation. By performing paired Monte Carlo sampling on a shared "Evaluation Condition Space," it replaces fragile single-point MSE with marginal performance $\mu$ and stability $\sigma$. The primary conclusion is that with a well-designed data view (Embedding), a parameter-free Identity Encoder can match or even outperform complex Transformers, suggesting that "SOTA gains" in time-series forecasting largely stem from data representation rather than modeling capacity.

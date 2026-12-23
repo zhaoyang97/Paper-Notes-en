@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: a541d990b3c4803e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/specialization_after_generalization_towards_understanding_test-time_training_in_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/specialization_after_generalization_towards_understanding_test-time_training_in_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Specialization after Generalization: Towards Understanding Test-Time Training in Foundation Models
 
 **Conference**: NeurIPS 2025 Oral  
@@ -23,7 +26,8 @@ content_hash: a541d990b3c4803e
 **Authors**: Jonas Hübotter, Patrik Wolf, Alexander Shevchenko, Dennis Jüni, Andreas Krause, Gil Kur (ETH Zürich, MPI)
 **Code**: Not released  
 **Area**: Model Compression
-**Keywords**: test-time training, linear representation hypothesis, sparse autoencoders, foundation models, local specialization, underparameterization
+**Keywords**: test-time training, linear representation hypothesis, sparse autoencoders, foundation models, local specialization, underparameterization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/specialization_after_generalization_towards_understanding_test-time_training_in_/](https://en.papernotes.org/NeurIPS2025/interpretability/specialization_after_generalization_towards_understanding_test-time_training_in_/)  
 
 ## TL;DR
 

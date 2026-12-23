@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8e307e5852ff89fb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/cosmobench_a_multiscale_multiview_multitask_cosmology_benchmark_for_geometric_de/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/cosmobench_a_multiscale_multiview_multitask_cosmology_benchmark_for_geometric_de/) for clean math rendering, diagrams, and cross-venue search.
+
 # CosmoBench: A Multiscale, Multiview, Multitask Cosmology Benchmark for Geometric Deep Learning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.03707](https://arxiv.org/abs/2507.03707)  
 **Code**: [GitHub](https://github.com/TeresaHuang/CosmoBench)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: geometric deep learning, cosmology benchmark, point cloud, graph neural network, merger tree
+**Keywords**: geometric deep learning, cosmology benchmark, point cloud, graph neural network, merger tree  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/cosmobench_a_multiscale_multiview_multitask_cosmology_benchmark_for_geometric_de/](https://en.papernotes.org/NeurIPS2025/physics/cosmobench_a_multiscale_multiview_multitask_cosmology_benchmark_for_geometric_de/)  
 
 ## TL;DR
 

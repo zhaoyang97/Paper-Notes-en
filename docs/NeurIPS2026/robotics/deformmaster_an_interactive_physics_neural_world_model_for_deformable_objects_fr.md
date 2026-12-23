@@ -13,12 +13,16 @@ date: 2026-10-29
 content_hash: 2312a300e58732a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/deformmaster_an_interactive_physics_neural_world_model_for_deformable_objects_fr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/deformmaster_an_interactive_physics_neural_world_model_for_deformable_objects_fr/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeformMaster: An Interactive Physics-Neural World Model for Deformable Objects from Videos
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.09586](https://arxiv.org/abs/2605.09586)  
 **Area**: Robotics  
-**Keywords**: Interactive World Model, Deformable Object Dynamics, Physics-Neural Network, Distributed Compliant Actuators, Mixture of Constitutive Experts
+**Keywords**: Interactive World Model, Deformable Object Dynamics, Physics-Neural Network, Distributed Compliant Actuators, Mixture of Constitutive Experts  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/deformmaster_an_interactive_physics_neural_world_model_for_deformable_objects_fr/](https://en.papernotes.org/NeurIPS2026/robotics/deformmaster_an_interactive_physics_neural_world_model_for_deformable_objects_fr/)  
 
 ## TL;DR
 DeformMaster transforms phone-captured or multi-view interaction videos into an online interactive physics-neural world model, combining differentiable Material Point Method (MPM) rollouts with neural velocity residuals, distributed compliant actuation, and a mixture of constitutive experts to drive high-fidelity 4D Gaussian appearance under novel interactions.

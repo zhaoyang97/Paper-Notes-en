@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6147a5ee48ca411c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/soft_prompt_generation_for_domain_generalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/soft_prompt_generation_for_domain_generalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Soft Prompt Generation for Domain Generalization
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.19286](https://arxiv.org/abs/2404.19286)  
 **Code**: [https://github.com/renytek13/Soft-Prompt-Generation-with-CGAN](https://github.com/renytek13/Soft-Prompt-Generation-with-CGAN)  
 **Area**: Image Generation  
-**Keywords**: domain generalization, prompt learning, CLIP, CGAN, generative model
+**Keywords**: domain generalization, prompt learning, CLIP, CGAN, generative model  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/soft_prompt_generation_for_domain_generalization/](https://en.papernotes.org/ECCV2024/image_generation/soft_prompt_generation_for_domain_generalization/)  
 
 ## TL;DR
 

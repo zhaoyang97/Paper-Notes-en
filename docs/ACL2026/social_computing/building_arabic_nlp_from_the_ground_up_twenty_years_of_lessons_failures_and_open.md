@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6d1c7bbb3a978a2a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/social_computing/building_arabic_nlp_from_the_ground_up_twenty_years_of_lessons_failures_and_open/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/social_computing/building_arabic_nlp_from_the_ground_up_twenty_years_of_lessons_failures_and_open/) for clean math rendering, diagrams, and cross-venue search.
+
 # Building Arabic NLP from the Ground Up: Twenty Years of Lessons, Failures, and Open Problems
 
 **Conference**: ACL2026  
 **arXiv**: [2605.20786](https://arxiv.org/abs/2605.20786)  
 **Code**: None  
 **Area**: Arabic NLP / Low-resource Languages / Social Computing  
-**Keywords**: Arabic NLP, Low-resource languages, data community, shared task, research reflection
+**Keywords**: Arabic NLP, Low-resource languages, data community, shared task, research reflection  
+**Web**: [https://en.papernotes.org/ACL2026/social_computing/building_arabic_nlp_from_the_ground_up_twenty_years_of_lessons_failures_and_open/](https://en.papernotes.org/ACL2026/social_computing/building_arabic_nlp_from_the_ground_up_twenty_years_of_lessons_failures_and_open/)  
 
 ## TL;DR
 This is a reflective paper rather than an experimental one. The authors review twenty years of Arabic NLP construction, pointing out that the most difficult problems in low-resource languages are often not linguistics or model technology, but community, institutions, deployment governance, and modes of knowledge production.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 05c88f3a5ecc868e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/weakly_supervised_teacher-student_framework_with_progressive_pseudo-mask_refinem/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/weakly_supervised_teacher-student_framework_with_progressive_pseudo-mask_refinem/) for clean math rendering, diagrams, and cross-venue search.
+
 # Weakly Supervised Teacher-Student Framework with Progressive Pseudo-mask Refinement for Gland Segmentation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.08605](https://arxiv.org/abs/2603.08605)  
 **Code**: None  
 **Area**: Medical Image / Weakly Supervised Segmentation  
-**Keywords**: Gland segmentation, weakly supervised semantic segmentation, teacher-student framework, pseudo-mask refinement, colorectal cancer
+**Keywords**: Gland segmentation, weakly supervised semantic segmentation, teacher-student framework, pseudo-mask refinement, colorectal cancer  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/weakly_supervised_teacher-student_framework_with_progressive_pseudo-mask_refinem/](https://en.papernotes.org/CVPR2025/medical_imaging/weakly_supervised_teacher-student_framework_with_progressive_pseudo-mask_refinem/)  
 
 ## TL;DR
 This paper proposes a weakly supervised teacher-student framework that leverages sparse pathologist annotations and an EMA-stabilized teacher network to generate progressively refined pseudo-masks, achieving excellent performance with mIoU of 80.10 and mDice of 89.10 on the gland segmentation task using far fewer annotations than full supervision.

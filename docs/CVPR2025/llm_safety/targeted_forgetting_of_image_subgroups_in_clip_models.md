@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 36e3d5f577ff100a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_safety/targeted_forgetting_of_image_subgroups_in_clip_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_safety/targeted_forgetting_of_image_subgroups_in_clip_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Targeted Forgetting of Image Subgroups in CLIP Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2506.03117](https://arxiv.org/abs/2506.03117)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: CLIP unlearning, subgroup image forgetting, relative Fisher Information, model merging, knowledge distillation
+**Keywords**: CLIP unlearning, subgroup image forgetting, relative Fisher Information, model merging, knowledge distillation  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_safety/targeted_forgetting_of_image_subgroups_in_clip_models/](https://en.papernotes.org/CVPR2025/llm_safety/targeted_forgetting_of_image_subgroups_in_clip_models/)  
 
 ## TL;DR
 A three-stage CLIP subgroup image forgetting framework (forgetting → reminding → restoring) is proposed. It selects key layers for LoRA fine-tuning using relative Fisher Information, aligns the retain data distribution utilizing BatchNorm statistics, and restores zero-shot capability via model souping, achieving precise subgroup forgetting (target ↓ to 0%) on ImageNet-1K and CIFAR-10 while maintaining 85-93% of the overall score.

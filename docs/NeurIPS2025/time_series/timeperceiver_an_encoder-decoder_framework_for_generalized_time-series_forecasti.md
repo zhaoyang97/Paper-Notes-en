@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5c36c51ea5349b35
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/timeperceiver_an_encoder-decoder_framework_for_generalized_time-series_forecasti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/timeperceiver_an_encoder-decoder_framework_for_generalized_time-series_forecasti/) for clean math rendering, diagrams, and cross-venue search.
+
 # TimePerceiver: An Encoder-Decoder Framework for Generalized Time-Series Forecasting
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.22550](https://arxiv.org/abs/2512.22550)  
 **Code**: [GitHub](https://github.com/efficient-learning-lab/TimePerceiver)  
 **Area**: Time Series
-**Keywords**: Time series forecasting, encoder-decoder, latent bottleneck, generalized forecasting formulation, cross-attention
+**Keywords**: Time series forecasting, encoder-decoder, latent bottleneck, generalized forecasting formulation, cross-attention  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/timeperceiver_an_encoder-decoder_framework_for_generalized_time-series_forecasti/](https://en.papernotes.org/NeurIPS2025/time_series/timeperceiver_an_encoder-decoder_framework_for_generalized_time-series_forecasti/)  
 
 ## TL;DR
 

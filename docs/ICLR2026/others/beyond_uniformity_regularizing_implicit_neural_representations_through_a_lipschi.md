@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 3f773000fe60cb2a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/beyond_uniformity_regularizing_implicit_neural_representations_through_a_lipschi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/beyond_uniformity_regularizing_implicit_neural_representations_through_a_lipschi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Uniformity: Regularizing Implicit Neural Representations through a Lipschitz Lens
 
 **Conference**: ICLR 2026  
@@ -21,6 +24,7 @@ content_hash: 3f773000fe60cb2a
 **Code**: [https://lipschitz-inrs.github.io](https://lipschitz-inrs.github.io)  
 **Area**: Implicit Neural Representation / Spectral Regularization / Inverse Problems  
 **Keywords**: Implicit Neural Representation, Lipschitz Regularization, Spectral Normalization, Deformable Registration, Image Inpainting  
+**Web**: [https://en.papernotes.org/ICLR2026/others/beyond_uniformity_regularizing_implicit_neural_representations_through_a_lipschi/](https://en.papernotes.org/ICLR2026/others/beyond_uniformity_regularizing_implicit_neural_representations_through_a_lipschi/)  
 
 ## TL;DR
 This work reframes Lipschitz regularization for INRs from a "rigid uniform 1-Lipschitz constraint" into a framework of "estimable, non-uniformly distributable Lipschitz budgets." By deriving a global budget $K$ from task priors and intelligently allocating it across layers, the method achieves a superior balance between smoothness and expressivity.

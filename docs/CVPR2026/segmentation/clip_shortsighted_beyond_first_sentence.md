@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 510a8d9b4729e2b4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/clip_shortsighted_beyond_first_sentence/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/clip_shortsighted_beyond_first_sentence/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeBias-CLIP: CLIP Is Shortsighted — Paying Attention Beyond the First Sentence
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.22419](https://arxiv.org/abs/2602.22419)  
 **Code**: [https://github.com/TRAILab/DeBias-CLIP.git](https://github.com/TRAILab/DeBias-CLIP.git)  
 **Area**: Semantic Segmentation  
-**Keywords**: CLIP, Long-text Retrieval, Attention Bias, First-sentence Bias, Data Augmentation
+**Keywords**: CLIP, Long-text Retrieval, Attention Bias, First-sentence Bias, Data Augmentation  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/clip_shortsighted_beyond_first_sentence/](https://en.papernotes.org/CVPR2026/segmentation/clip_shortsighted_beyond_first_sentence/)  
 
 ## TL;DR
 It is discovered that CLIP models exhibit a heavy bias towards encoding summary sentences and early tokens in long-text scenarios ("shortsighted" behavior). By employing three zero-parameter incremental training augmentation strategies — summary removal, random sentence sampling, and token prefix padding — the proposed method achieves comprehensive SOTA performance in long-text retrieval while simultaneously improving short-text retrieval.

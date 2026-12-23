@@ -13,13 +13,18 @@ date: 2026-12-19
 content_hash: 47c4cb45289318fb
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/model_compression/not_how_many_but_which_parameter_placement_in_low-rank_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/model_compression/not_how_many_but_which_parameter_placement_in_low-rank_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Not How Many, But Which: Parameter Placement in Low-Rank Adaptation
 
 **Conference**: ICLR 2027  
 **arXiv**: [2605.12207](https://arxiv.org/abs/2605.12207)  
 **OpenReview**: [https://openreview.net/forum?id=v9o0A0YbXt](https://openreview.net/forum?id=v9o0A0YbXt)  
 **Area**: Model Compression  
-**Keywords**: Parameter-Efficient Fine-Tuning, Sparse LoRA, Parameter Placement, GRPO Reinforcement Learning, Gradient Structure
+**Keywords**: Parameter-Efficient Fine-Tuning, Sparse LoRA, Parameter Placement, GRPO Reinforcement Learning, Gradient Structure  
+**Web**: [https://en.papernotes.org/ICLR2027/model_compression/not_how_many_but_which_parameter_placement_in_low-rank_adaptation/](https://en.papernotes.org/ICLR2027/model_compression/not_how_many_but_which_parameter_placement_in_low-rank_adaptation/)  
 
 ## TL;DR
 This paper demonstrates a sharp regime split for ultra-sparse LoRA: under GRPO on base models, random parameter placement completely fails, whereas selecting fewer than 0.05% of $\mathbf{B}$-matrix entries via 50 initialization forward-backward passes (gradient magnitude or diagonal Fisher) recovers full LoRA accuracy in under 10 seconds.

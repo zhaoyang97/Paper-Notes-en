@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ca7642ba64e05ca0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/a_derandomization_framework_for_structure_discovery_applications_in_neural_netwo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/a_derandomization_framework_for_structure_discovery_applications_in_neural_netwo/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Derandomization Framework for Structure Discovery: Applications in Neural Networks and Beyond
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=dtIf5HsOIn](https://openreview.net/forum?id=dtIf5HsOIn)  
 **Code**: https://github.com/TPMT26/StructureDiscovery  
 **Area**: learning theory  
-**Keywords**: structure discovery, derandomization, second-order stationary point, implicit regularization, Johnson-Lindenstrauss
+**Keywords**: structure discovery, derandomization, second-order stationary point, implicit regularization, Johnson-Lindenstrauss  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/a_derandomization_framework_for_structure_discovery_applications_in_neural_netwo/](https://en.papernotes.org/ICLR2026/learning_theory/a_derandomization_framework_for_structure_discovery_applications_in_neural_netwo/)  
 
 ## TL;DR
 This paper proposes a general derandomization lemma based on $\rho$-SOSP, proving that under Gaussian inputs, smooth targets, and minimal weight regularization, second-order stationary points automatically suppress random linear components. This mechanism explains the low-rank structure discovery of first-layer weights in neural networks and extends to deterministic constructions for MAXCUT rounding and Johnson-Lindenstrauss embeddings.

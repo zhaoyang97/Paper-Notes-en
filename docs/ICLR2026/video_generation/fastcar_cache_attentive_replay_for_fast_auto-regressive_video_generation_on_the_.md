@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: d268e8b7e853052a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/fastcar_cache_attentive_replay_for_fast_auto-regressive_video_generation_on_the_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/fastcar_cache_attentive_replay_for_fast_auto-regressive_video_generation_on_the_/) for clean math rendering, diagrams, and cross-venue search.
+
 # FastCar: Cache Attentive Replay for Fast Auto-Regressive Video Generation on the Edge
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: d268e8b7e853052a
 **Code**: [https://github.com/shawnricecake/fast-car](https://github.com/shawnricecake/fast-car)  
 **Area**: Video Generation / Auto-regressive Generation Acceleration / Hardware-Software Co-design  
 **Keywords**: Auto-regressive Video Generation, MLP Reuse, Temporal Redundancy, Temporal Attention Score, FPGA Accelerator, Edge Inference  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/fastcar_cache_attentive_replay_for_fast_auto-regressive_video_generation_on_the_/](https://en.papernotes.org/ICLR2026/video_generation/fastcar_cache_attentive_replay_for_fast_auto-regressive_video_generation_on_the_/)  
 
 ## TL;DR
 Addressing the phenomenon where the decoding phase of auto-regressive (AR) video generation is dominated by MLP modules and adjacent frames exhibit highly similar MLP outputs, FastCar utilizes the "Temporal Attention Score (TAS)" to determine when to directly reuse cached MLP outputs from the previous frame to skip computations. Accompanied by an FPGA accelerator with dynamic resource scheduling, it achieves over 2.1× decoding acceleration on edge devices with negligible loss in visual quality.

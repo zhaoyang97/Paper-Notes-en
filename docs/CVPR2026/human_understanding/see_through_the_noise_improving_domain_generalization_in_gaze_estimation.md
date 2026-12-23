@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e89ab54c5598177a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/see_through_the_noise_improving_domain_generalization_in_gaze_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/see_through_the_noise_improving_domain_generalization_in_gaze_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # See Through the Noise: Improving Domain Generalization in Gaze Estimation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.16562](https://arxiv.org/abs/2604.16562)  
 **Code**: To be confirmed  
 **Area**: Human Understanding / Gaze Estimation / Domain Generalization  
-**Keywords**: Gaze Estimation, Domain Generalization, Label Noise, Semantic Manifold, Noise-Robust Regularization
+**Keywords**: Gaze Estimation, Domain Generalization, Label Noise, Semantic Manifold, Noise-Robust Regularization  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/see_through_the_noise_improving_domain_generalization_in_gaze_estimation/](https://en.papernotes.org/CVPR2026/human_understanding/see_through_the_noise_improving_domain_generalization_in_gaze_estimation/)  
 
 ## TL;DR
 SeeTN attributes "poor cross-domain generalization in gaze estimation" to source domain label noise for the first time. It identifies noisy samples by aligning feature affinities with continuous label affinities via a prototype-constructed semantic manifold. By applying specific regularization to clean and noisy samples, it transfers supervision from clean to noisy samples, reducing angular error by 12–18% across four cross-domain settings without sacrificing source domain accuracy.

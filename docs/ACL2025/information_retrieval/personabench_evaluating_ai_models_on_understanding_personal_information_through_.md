@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: db452b94dec2a683
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/personabench_evaluating_ai_models_on_understanding_personal_information_through_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/personabench_evaluating_ai_models_on_understanding_personal_information_through_/) for clean math rendering, diagrams, and cross-venue search.
+
 # PersonaBench: Evaluating AI Models on Understanding Personal Information through Accessing (Synthetic) Private User Data
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.20616](https://arxiv.org/abs/2502.20616)  
 **Code**: None (Dataset scheduled for release without ground-truth profiles)  
 **Area**: NLP / Personalized AI  
-**Keywords**: Personalization, RAG, Synthetic Data, User Persona, Private Data Understanding
+**Keywords**: Personalization, RAG, Synthetic Data, User Persona, Private Data Understanding  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/personabench_evaluating_ai_models_on_understanding_personal_information_through_/](https://en.papernotes.org/ACL2025/information_retrieval/personabench_evaluating_ai_models_on_understanding_personal_information_through_/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0a4398f34b96104d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/understand_before_you_generate_self-guided_training_for_autoregressive_image_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/understand_before_you_generate_self-guided_training_for_autoregressive_image_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understand Before You Generate: Self-Guided Training for Autoregressive Image Generation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.15185](https://arxiv.org/abs/2509.15185)  
 **Code**: [https://github.com/yuexy/ST-AR](https://github.com/yuexy/ST-AR)  
 **Area**: Autoregressive Image Generation / Self-Supervised Learning
-**Keywords**: Autoregressive models, visual understanding, contrastive learning, masked image modeling, LlamaGen
+**Keywords**: Autoregressive models, visual understanding, contrastive learning, masked image modeling, LlamaGen  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/understand_before_you_generate_self-guided_training_for_autoregressive_image_gen/](https://en.papernotes.org/NeurIPS2025/image_generation/understand_before_you_generate_self-guided_training_for_autoregressive_image_gen/)  
 
 ## TL;DR
 

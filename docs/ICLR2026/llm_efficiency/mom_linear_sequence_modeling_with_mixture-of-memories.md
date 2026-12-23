@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 0907d2b639caa26a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/mom_linear_sequence_modeling_with_mixture-of-memories/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/mom_linear_sequence_modeling_with_mixture-of-memories/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoM: Linear Sequence Modeling with Mixture-of-Memories
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 0907d2b639caa26a
 **Code**: TBD  
 **Area**: Linear Sequence Modeling / Efficient Attention Architectures  
 **Keywords**: Linear Attention, Mixture-of-Memories, Recall-intensive tasks, Memory Interference, Gated DeltaNet, Test-Time Training  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/mom_linear_sequence_modeling_with_mixture-of-memories/](https://en.papernotes.org/ICLR2026/llm_efficiency/mom_linear_sequence_modeling_with_mixture-of-memories/)  
 
 ## TL;DR
 MoM replaces the single fixed-size memory in linear models with a set of independent memory states and a routing network. This allows different tokens to update only their assigned memories, significantly expanding memory capacity and eliminating write interference while maintaining linear complexity, bringing performance on recall-intensive tasks close to Transformers.

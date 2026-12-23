@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ea421a5ec4761fae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/follow-the-perturbed-leader_for_decoupled_bandits_best-of-both-worlds_and_practi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/follow-the-perturbed-leader_for_decoupled_bandits_best-of-both-worlds_and_practi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Follow-the-Perturbed-Leader for Decoupled Bandits: Best-of-Both-Worlds and Practicality
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: ea421a5ec4761fae
 **Code**: Not disclosed  
 **Area**: Online Learning / Bandits / Optimization  
 **Keywords**: Follow-the-Perturbed-Leader, Decoupled bandits, Best-of-Both-Worlds, Pareto perturbation, Convex-optimization-free  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/follow-the-perturbed-leader_for_decoupled_bandits_best-of-both-worlds_and_practi/](https://en.papernotes.org/ICML2026/optimization/follow-the-perturbed-leader_for_decoupled_bandits_best-of-both-worlds_and_practi/)  
 
 ## TL;DR
 This paper designs the first Best-of-Both-Worlds (BOBW) FTPL algorithm for the decoupled multi-armed bandit problem (where each round selects one arm to "exploit" and another to "explore"). By employing Pareto perturbations for exploitation and a proxy $q_{t,i}$—dependent only on the ranking of cumulative estimated losses—to define the exploration distribution, the algorithm eliminates the need for per-step convex optimization required by FTRL or geometric resampling required by standard FTPL. It achieves regret bounds of $\mathcal{O}(\sqrt{KT})$ in adversarial environments and $\mathcal{O}(K/\Delta_{\min})$ in stochastic environments, matching state-of-the-art FTRL methods while being approximately 130× faster for $K=2$.

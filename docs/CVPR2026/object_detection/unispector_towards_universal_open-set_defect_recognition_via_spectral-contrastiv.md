@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0643d5a9a34861a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/unispector_towards_universal_open-set_defect_recognition_via_spectral-contrastiv/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/unispector_towards_universal_open-set_defect_recognition_via_spectral-contrastiv/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniSpector: Towards Universal Open-set Defect Recognition via Spectral-Contrastive Visual Prompting
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.02905](https://arxiv.org/abs/2604.02905)  
 **Code**: [https://geonuk-kimmm.github.io/UniSpector](https://geonuk-kimmm.github.io/UniSpector)  
 **Area**: Object Detection  
-**Keywords**: Open-set Defect Detection, Frequency-domain Features, Contrastive Prompt Encoding, Visual Prompting, Industrial Inspection
+**Keywords**: Open-set Defect Detection, Frequency-domain Features, Contrastive Prompt Encoding, Visual Prompting, Industrial Inspection  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/unispector_towards_universal_open-set_defect_recognition_via_spectral-contrastiv/](https://en.papernotes.org/CVPR2026/object_detection/unispector_towards_universal_open-set_defect_recognition_via_spectral-contrastiv/)  
 
 ## TL;DR
 

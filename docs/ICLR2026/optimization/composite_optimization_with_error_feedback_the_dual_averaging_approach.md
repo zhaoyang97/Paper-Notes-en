@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a9596baa186ebcd0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/composite_optimization_with_error_feedback_the_dual_averaging_approach/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/composite_optimization_with_error_feedback_the_dual_averaging_approach/) for clean math rendering, diagrams, and cross-venue search.
+
 # Composite Optimization with Error Feedback: the Dual Averaging Approach
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=PSmakC4sw5](https://openreview.net/forum?id=PSmakC4sw5)  
 **Code**: https://github.com/mlolab/comp-opt-da_iclr  
 **Area**: Distributed Optimization / Communication Compression / Convex Optimization Theory  
-**Keywords**: Error Feedback, Composite Optimization, Dual Averaging, Communication Compression, Virtual Iteration
+**Keywords**: Error Feedback, Composite Optimization, Dual Averaging, Communication Compression, Virtual Iteration  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/composite_optimization_with_error_feedback_the_dual_averaging_approach/](https://en.papernotes.org/ICLR2026/optimization/composite_optimization_with_error_feedback_the_dual_averaging_approach/)  
 
 ## TL;DR
 To address the long-standing gap where "Error Feedback (EF) fails in composite optimization with non-smooth regularization/constraints," this paper reshapes the summation structure of iterations using **Dual Averaging (DA)**. By combining it with the recent EControl error feedback mechanism, it provides the first convergence rate for composite convex optimization that **perfectly matches** the rate of non-composite cases.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 054213a9346c72e7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_understanding/livestar_live_streaming_assistant_for_real-world_online_video_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_understanding/livestar_live_streaming_assistant_for_real-world_online_video_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # LiveStar: Live Streaming Assistant for Real-World Online Video Understanding
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.05299](https://arxiv.org/abs/2511.05299)  
 **Code**: [yzy-bupt/LiveStar](https://github.com/yzy-bupt/LiveStar)  
 **Area**: Video Understanding
-**Keywords**: online video understanding, streaming decoding, video-language alignment, live streaming, response timing
+**Keywords**: online video understanding, streaming decoding, video-language alignment, live streaming, response timing  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_understanding/livestar_live_streaming_assistant_for_real-world_online_video_understanding/](https://en.papernotes.org/NeurIPS2025/video_understanding/livestar_live_streaming_assistant_for_real-world_online_video_understanding/)  
 
 ## TL;DR
 

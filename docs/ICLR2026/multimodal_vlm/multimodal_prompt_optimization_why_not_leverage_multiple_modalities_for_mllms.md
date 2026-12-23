@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 69ed32af4101fd5a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/multimodal_prompt_optimization_why_not_leverage_multiple_modalities_for_mllms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/multimodal_prompt_optimization_why_not_leverage_multiple_modalities_for_mllms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multimodal Prompt Optimization: Why Not Leverage Multiple Modalities for MLLMs
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.09201](https://arxiv.org/abs/2510.09201)  
 **Code**: [GitHub](https://github.com/Dozi01/MPO)  
 **Area**: Multimodal VLM/Prompt Optimization  
-**Keywords**: Multimodal Prompt, Automated Prompt Optimization, Bayesian Selection, MLLM, Cross-modal Alignment
+**Keywords**: Multimodal Prompt, Automated Prompt Optimization, Bayesian Selection, MLLM, Cross-modal Alignment  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/multimodal_prompt_optimization_why_not_leverage_multiple_modalities_for_mllms/](https://en.papernotes.org/ICLR2026/multimodal_vlm/multimodal_prompt_optimization_why_not_leverage_multiple_modalities_for_mllms/)  
 
 ## TL;DR
 This work extends Automated Prompt Optimization (APO) from a text-only space to a multimodal space for the first time. It proposes the MPO framework, featuring alignment-preserving joint exploration (driven by unified semantic gradients for text and non-text updates with Generation/Edit/Mix operators) and prior-inherited Bayesian UCB candidate selection (using parent performance to warm-start child Beta priors). MPO achieves an average accuracy of 65.1% across 10 datasets (image, video, molecule), outperforming the leading text-based APO baseline, ProTeGi (60.0%).

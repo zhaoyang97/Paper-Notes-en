@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a58bd5b4819cb473
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/learning_memory-enhanced_improvement_heuristics_for_flexible_job_shop_scheduling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/learning_memory-enhanced_improvement_heuristics_for_flexible_job_shop_scheduling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Memory-Enhanced Improvement Heuristics for Flexible Job Shop Scheduling
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2603.02846](https://arxiv.org/abs/2603.02846)  
 **Code**: None  
 **Area**: Combinatorial Optimization / Reinforcement Learning / Scheduling
-**Keywords**: flexible job shop scheduling, improvement heuristics, memory-enhanced GNN, heterogeneous disjunctive graph, parallel greedy search
+**Keywords**: flexible job shop scheduling, improvement heuristics, memory-enhanced GNN, heterogeneous disjunctive graph, parallel greedy search  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/learning_memory-enhanced_improvement_heuristics_for_flexible_job_shop_scheduling/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/learning_memory-enhanced_improvement_heuristics_for_flexible_job_shop_scheduling/)  
 
 ## TL;DR
 

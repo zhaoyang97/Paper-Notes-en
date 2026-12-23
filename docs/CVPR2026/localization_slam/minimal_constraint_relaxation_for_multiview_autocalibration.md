@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d587dd49d8c0e3fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/minimal_constraint_relaxation_for_multiview_autocalibration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/minimal_constraint_relaxation_for_multiview_autocalibration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Minimal Constraint Relaxation for Multiview Autocalibration
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kosaka_Minimal_Constraint_Relaxation_for_Multiview_Autocalibration_CVPR_2026_paper.html)  
 **Code**: Available (The paper claims open source on GitHub, specific address not provided ⚠️)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Autocalibration, Kruppa equations, Minimal problems, Constraint relaxation, Homotopy continuation
+**Keywords**: Autocalibration, Kruppa equations, Minimal problems, Constraint relaxation, Homotopy continuation  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/minimal_constraint_relaxation_for_multiview_autocalibration/](https://en.papernotes.org/CVPR2026/localization_slam/minimal_constraint_relaxation_for_multiview_autocalibration/)  
 
 ## TL;DR
 Addressing the long-standing issue where the three-view Kruppa autocalibration equations are over-constrained (45 equations for 5 unknowns), leading to no solution or ill-conditioned results, this paper proposes a "minimal relaxation" framework. By systematically retaining only a subset of equations and using symbolic computation with numerical homotopy continuation to exhaustively search all subsets yielding finite solutions, the authors identify a unique feasible $(1,2,2)$ selection pattern. An offline "Global-Best" relaxation is then selected based on Jacobian condition numbers. This approach proves more robust and accurate than classic Kruppa formulas and recent branch-and-bound methods on both synthetic and real data.

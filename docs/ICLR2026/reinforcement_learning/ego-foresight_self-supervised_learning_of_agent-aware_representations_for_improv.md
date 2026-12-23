@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e45ddb686f09b887
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/ego-foresight_self-supervised_learning_of_agent-aware_representations_for_improv/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/ego-foresight_self-supervised_learning_of_agent-aware_representations_for_improv/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ego-Foresight: Self-supervised Learning of Agent-Aware Representations for Improved RL
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: e45ddb686f09b887
 **Code**: [https://mserranunes.github.io/ego-foresight](https://mserranunes.github.io/ego-foresight)  
 **Area**: Reinforcement Learning / Self-supervised Representation Learning / Visual Control  
 **Keywords**: Agent-environment disentanglement, motion prediction, self-supervised auxiliary tasks, sample efficiency, embodied adaptation  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/ego-foresight_self-supervised_learning_of_agent-aware_representations_for_improv/](https://en.papernotes.org/ICLR2026/reinforcement_learning/ego-foresight_self-supervised_learning_of_agent-aware_representations_for_improv/)  
 
 ## TL;DR
 Inspired by human "motion prediction," Ego-Foresight utilizes the cue that "the agent's body configuration is predictable by future actions when it moves" to disentangle agent features from scene features **without any supervised masks**. Integrated as an auxiliary task into DrQ-v2 and TD-MPC2, it significantly enhances the sample efficiency and performance of visual RL.

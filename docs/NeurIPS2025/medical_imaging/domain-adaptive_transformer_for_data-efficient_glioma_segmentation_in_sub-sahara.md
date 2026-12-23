@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 334966fd4da055ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/domain-adaptive_transformer_for_data-efficient_glioma_segmentation_in_sub-sahara/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/domain-adaptive_transformer_for_data-efficient_glioma_segmentation_in_sub-sahara/) for clean math rendering, diagrams, and cross-venue search.
+
 # Domain-Adaptive Transformer for Data-Efficient Glioma Segmentation in Sub-Saharan MRI
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.02928](https://arxiv.org/abs/2511.02928)  
 **Code**: None  
 **Area**: Medical Imaging
-**Keywords**: Glioma segmentation, domain adaptation, Transformer, resource-constrained, BraTS-Africa
+**Keywords**: Glioma segmentation, domain adaptation, Transformer, resource-constrained, BraTS-Africa  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/domain-adaptive_transformer_for_data-efficient_glioma_segmentation_in_sub-sahara/](https://en.papernotes.org/NeurIPS2025/medical_imaging/domain-adaptive_transformer_for_data-efficient_glioma_segmentation_in_sub-sahara/)  
 
 ## TL;DR
 This paper proposes SegFormer3D+, a domain-adaptive Transformer architecture tailored for heterogeneous MRI data from Sub-Saharan Africa. By integrating histogram matching, radiomics-guided stratified sampling, a frequency-aware dual-path encoder, and a dual attention mechanism, the model achieves a mean Dice of 0.81 for glioma segmentation with only 60 annotated cases for fine-tuning, outperforming nnU-Net by +2.5%.

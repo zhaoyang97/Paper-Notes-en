@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f6321b45bb6c6dc8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/how_far_are_llms_from_being_our_digital_twins_a_benchmark_for_persona-based_beha/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/how_far_are_llms_from_being_our_digital_twins_a_benchmark_for_persona-based_beha/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Far are LLMs from Being Our Digital Twins? A Benchmark for Persona-Based Behavior Chain Simulation
 
 **Conference**: ACL 2025 (Findings)  
 **arXiv**: [2502.14642](https://arxiv.org/abs/2502.14642)  
 **Code**: None  
 **Area**: LLM Evaluation  
-**Keywords**: Digital Twin, Persona-Driven Behavior Simulation, Behavior Chain, Benchmark, LLM Evaluation
+**Keywords**: Digital Twin, Persona-Driven Behavior Simulation, Behavior Chain, Benchmark, LLM Evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/how_far_are_llms_from_being_our_digital_twins_a_benchmark_for_persona-based_beha/](https://en.papernotes.org/ACL2025/llm_evaluation/how_far_are_llms_from_being_our_digital_twins_a_benchmark_for_persona-based_beha/)  
 
 ## TL;DR
 

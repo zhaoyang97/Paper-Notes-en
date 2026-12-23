@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 97a247862360b5d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/smgdiff_soccer_motion_generation_using_diffusion_probabilistic_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/smgdiff_soccer_motion_generation_using_diffusion_probabilistic_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # SMGDiff: Soccer Motion Generation using Diffusion Probabilistic Models
 
 **Conference**: ICCV 2025
 **arXiv**: [2411.16216](https://arxiv.org/abs/2411.16216)  
 **Code**: [https://github.com/SMGDiff/SMGDiff](https://github.com/SMGDiff/SMGDiff)  
 **Area**: Image Generation
-**Keywords**: motion generation, diffusion model, soccer animation, human-object interaction, character control
+**Keywords**: motion generation, diffusion model, soccer animation, human-object interaction, character control  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/smgdiff_soccer_motion_generation_using_diffusion_probabilistic_models/](https://en.papernotes.org/ICCV2025/image_generation/smgdiff_soccer_motion_generation_using_diffusion_probabilistic_models/)  
 
 ## TL;DR
 

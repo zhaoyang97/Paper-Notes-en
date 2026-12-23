@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 412a3d9a6561fab7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_alignment/cad-llama_leveraging_large_language_models_for_computer-aided_design_parametric_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_alignment/cad-llama_leveraging_large_language_models_for_computer-aided_design_parametric_/) for clean math rendering, diagrams, and cross-venue search.
+
 # CAD-Llama: Leveraging Large Language Models for Computer-Aided Design Parametric 3D Model Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.04481](https://arxiv.org/abs/2505.04481)  
 **Code**: None  
 **Area**: Alignment RLHF / CAD Generation  
-**Keywords**: Parametric CAD Generation, Large Language Models, Structured CAD Code, Hierarchical Annotation, Instruction Tuning
+**Keywords**: Parametric CAD Generation, Large Language Models, Structured CAD Code, Hierarchical Annotation, Instruction Tuning  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_alignment/cad-llama_leveraging_large_language_models_for_computer-aided_design_parametric_/](https://en.papernotes.org/CVPR2025/llm_alignment/cad-llama_leveraging_large_language_models_for_computer-aided_design_parametric_/)  
 
 ## TL;DR
 

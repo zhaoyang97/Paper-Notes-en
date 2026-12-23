@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 891ad84a55e4ce1c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/audio_speech/double_entendre_robust_audio-based_ai-generated_lyrics_detection_via_multi-view_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/audio_speech/double_entendre_robust_audio-based_ai-generated_lyrics_detection_via_multi-view_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Double Entendre: Robust Audio-Based AI-Generated Lyrics Detection via Multi-View Fusion
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.15981](https://arxiv.org/abs/2506.15981)  
 **Code**: [https://github.com/deezer/robust-AI-lyrics-detection](https://github.com/deezer/robust-AI-lyrics-detection)  
 **Area**: Speech  
-**Keywords**: AI-generated lyrics detection, multimodal fusion, speech embeddings, robust detection, multi-view fusion
+**Keywords**: AI-generated lyrics detection, multimodal fusion, speech embeddings, robust detection, multi-view fusion  
+**Web**: [https://en.papernotes.org/ACL2025/audio_speech/double_entendre_robust_audio-based_ai-generated_lyrics_detection_via_multi-view_/](https://en.papernotes.org/ACL2025/audio_speech/double_entendre_robust_audio-based_ai-generated_lyrics_detection_via_multi-view_/)  
 
 ## TL;DR
 

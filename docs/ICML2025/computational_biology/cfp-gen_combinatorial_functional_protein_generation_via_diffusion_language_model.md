@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 43fcc6c6294f9113
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/computational_biology/cfp-gen_combinatorial_functional_protein_generation_via_diffusion_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/computational_biology/cfp-gen_combinatorial_functional_protein_generation_via_diffusion_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # CFP-Gen: Combinatorial Functional Protein Generation via Diffusion Language Models
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.22869](https://arxiv.org/abs/2505.22869)  
 **Code**: None  
 **Area**: Medical Imaging/Protein Design  
-**Keywords**: Protein Design, Diffusion Language Models, Multi-functional Constraints, Combinatorial Conditional Generation, Functional Annotation
+**Keywords**: Protein Design, Diffusion Language Models, Multi-functional Constraints, Combinatorial Conditional Generation, Functional Annotation  
+**Web**: [https://en.papernotes.org/ICML2025/computational_biology/cfp-gen_combinatorial_functional_protein_generation_via_diffusion_language_model/](https://en.papernotes.org/ICML2025/computational_biology/cfp-gen_combinatorial_functional_protein_generation_via_diffusion_language_model/)  
 
 ## TL;DR
 Proposing CFP-Gen—a large-scale diffusion language model that achieves combinatorial protein generation under multimodal functional constraints (functional annotations + sequence motifs + 3D structures) via Annotation-Guided Feature Modulation (AGFM) and Residue-level Control Function Encoding (RCFE), improving the F1 score by 30% compared to ESM3.

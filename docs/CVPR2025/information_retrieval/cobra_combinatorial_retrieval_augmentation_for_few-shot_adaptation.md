@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 117609a551610c6f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/information_retrieval/cobra_combinatorial_retrieval_augmentation_for_few-shot_adaptation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/information_retrieval/cobra_combinatorial_retrieval_augmentation_for_few-shot_adaptation/) for clean math rendering, diagrams, and cross-venue search.
+
 # COBRA: COmBinatorial Retrieval Augmentation for Few-Shot Adaptation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.17684](https://arxiv.org/abs/2412.17684)  
 **Code**: None  
 **Area**: Information Retrieval  
-**Keywords**: Retrieval Augmentation, Few-Shot Learning, Combinatorial Mutual Information, Data Selection, Diversity
+**Keywords**: Retrieval Augmentation, Few-Shot Learning, Combinatorial Mutual Information, Data Selection, Diversity  
+**Web**: [https://en.papernotes.org/CVPR2025/information_retrieval/cobra_combinatorial_retrieval_augmentation_for_few-shot_adaptation/](https://en.papernotes.org/CVPR2025/information_retrieval/cobra_combinatorial_retrieval_augmentation_for_few-shot_adaptation/)  
 
 ## TL;DR
 

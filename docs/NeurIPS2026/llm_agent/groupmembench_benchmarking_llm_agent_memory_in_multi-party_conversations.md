@@ -13,13 +13,17 @@ tags:
   - "Adversarial Benchmarking"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/groupmembench_benchmarking_llm_agent_memory_in_multi-party_conversations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/groupmembench_benchmarking_llm_agent_memory_in_multi-party_conversations/) for clean math rendering, diagrams, and cross-venue search.
+
 # GroupMemBench: Benchmarking LLM Agent Memory in Multi-Party Conversations
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.14498](https://arxiv.org/abs/2605.14498)  
 **Code**: [https://github.com/microsoft/GroupMemBench](https://github.com/microsoft/GroupMemBench)  
 **Area**: LLM Agent  
-**Keywords**: Agent Memory, Multi-Party Conversation, Belief Tracking, Theory-of-Mind Lexical Drift, Adversarial Benchmarking
+**Keywords**: Agent Memory, Multi-Party Conversation, Belief Tracking, Theory-of-Mind Lexical Drift, Adversarial Benchmarking  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/groupmembench_benchmarking_llm_agent_memory_in_multi-party_conversations/](https://en.papernotes.org/NeurIPS2026/llm_agent/groupmembench_benchmarking_llm_agent_memory_in_multi-party_conversations/)  
 
 ## TL;DR
 Addressing the limitation of existing agent memory systems tailored exclusively to dyadic single-user settings, this paper introduces GroupMemBench, the first multi-party long-term conversation memory benchmark, showing that leading memory systems collapse under group dynamics and are even outperformed by bare BM25 retrieval.

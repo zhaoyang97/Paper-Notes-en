@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: ffbbfd72aafb0e45
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/efficient_algorithms_for_incremental_metric_bipartite_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/efficient_algorithms_for_incremental_metric_bipartite_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Algorithms for Incremental Metric Bipartite Matching
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: ffbbfd72aafb0e45
 **Code**: [https://github.com/ritesh-777/Incremental-Metric-Bipartite-Matching-Algorithm](https://github.com/ritesh-777/Incremental-Metric-Bipartite-Matching-Algorithm)  
 **Area**: optimization  
 **Keywords**: bipartite matching, incremental algorithm, metric space, push-relabel, optimal transport, Wasserstein distance, approximation algorithm  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/efficient_algorithms_for_incremental_metric_bipartite_matching/](https://en.papernotes.org/ICLR2026/optimization/efficient_algorithms_for_incremental_metric_bipartite_matching/)  
 
 ## TL;DR
 This paper provides the **first constant-factor approximation algorithm for incremental minimum-cost bipartite matching in arbitrary metric spaces**. Under the setting of a fixed server set $S$ and requests arriving online on one side, a "distance scaling hierarchy + push-relabel" framework is used to maintain an $O(1/\delta^{0.631})$ approximate matching. The amortized update time per insertion is $\tilde{O}(n^{1+\delta})$, and the approach is naturally parallelizable and GPU-compatible.

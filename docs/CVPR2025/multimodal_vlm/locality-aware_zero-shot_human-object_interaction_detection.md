@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 193f7cb07be3e54f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/locality-aware_zero-shot_human-object_interaction_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/locality-aware_zero-shot_human-object_interaction_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Locality-Aware Zero-Shot Human-Object Interaction Detection
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.19503](https://arxiv.org/abs/2505.19503)  
 **Code**: [http://cvlab.postech.ac.kr/research/LAIN](http://cvlab.postech.ac.kr/research/LAIN)  
 **Area**: Multimodal VLMs  
-**Keywords**: Zero-Shot HOI Detection, CLIP Adaptation, Locality-Awareness, Interaction Reasoning, Vision-Language Models
+**Keywords**: Zero-Shot HOI Detection, CLIP Adaptation, Locality-Awareness, Interaction Reasoning, Vision-Language Models  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/locality-aware_zero-shot_human-object_interaction_detection/](https://en.papernotes.org/CVPR2025/multimodal_vlm/locality-aware_zero-shot_human-object_interaction_detection/)  
 
 ## TL;DR
 

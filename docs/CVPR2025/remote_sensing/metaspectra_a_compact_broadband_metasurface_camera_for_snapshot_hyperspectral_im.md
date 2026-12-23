@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 24a86fe2ede30fbc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/remote_sensing/metaspectra_a_compact_broadband_metasurface_camera_for_snapshot_hyperspectral_im/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/remote_sensing/metaspectra_a_compact_broadband_metasurface_camera_for_snapshot_hyperspectral_im/) for clean math rendering, diagrams, and cross-venue search.
+
 # MetaSpectra+: A Compact Broadband Metasurface Camera for Snapshot Hyperspectral+ Imaging
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.09116](https://arxiv.org/abs/2603.09116)  
 **Code**: [meta-imaging.qiguo.org](https://meta-imaging.qiguo.org)  
 **Area**: Remote Sensing  
-**Keywords**: Metasurface, Hyperspectral imaging, Snapshot imaging, HDR, Polarization imaging, Computational optics
+**Keywords**: Metasurface, Hyperspectral imaging, Snapshot imaging, HDR, Polarization imaging, Computational optics  
+**Web**: [https://en.papernotes.org/CVPR2025/remote_sensing/metaspectra_a_compact_broadband_metasurface_camera_for_snapshot_hyperspectral_im/](https://en.papernotes.org/CVPR2025/remote_sensing/metaspectra_a_compact_broadband_metasurface_camera_for_snapshot_hyperspectral_im/)  
 
 ## TL;DR
 

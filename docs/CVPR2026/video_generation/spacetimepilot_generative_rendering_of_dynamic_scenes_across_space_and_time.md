@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c35716830d01d36a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/spacetimepilot_generative_rendering_of_dynamic_scenes_across_space_and_time/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/spacetimepilot_generative_rendering_of_dynamic_scenes_across_space_and_time/) for clean math rendering, diagrams, and cross-venue search.
+
 # SpaceTimePilot: Generative Rendering of Dynamic Scenes Across Space and Time
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_SpaceTimePilot_Generative_Rendering_of_Dynamic_Scenes_Across_Space_and_Time_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://zheninghuang.github.io/Space-Time-Pilot/)  
 **Area**: Video Generation / Diffusion Models / Dynamic Scene Rendering  
-**Keywords**: Video Diffusion Models, Spatiotemporal Decoupling, Novel View Synthesis, Camera Control, Animation Time Embedding
+**Keywords**: Video Diffusion Models, Spatiotemporal Decoupling, Novel View Synthesis, Camera Control, Animation Time Embedding  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/spacetimepilot_generative_rendering_of_dynamic_scenes_across_space_and_time/](https://en.papernotes.org/CVPR2026/video_generation/spacetimepilot_generative_rendering_of_dynamic_scenes_across_space_and_time/)  
 
 ## TL;DR
 SpaceTimePilot is the first video diffusion model that decouples and independently controls "camera viewpoint (space)" and "motion progress (time)". Given a monocular video, it can independently overwrite the camera trajectory and playback tempo (bullet time, slow motion, reversal, and arbitrary mixtures) during the generation process, thereby re-rendering the dynamic scene along any spatiotemporal trajectory.

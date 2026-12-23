@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2f2acb277d9598b6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/improving_personalized_search_with_regularized_low-rank_parameter_updates/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/improving_personalized_search_with_regularized_low-rank_parameter_updates/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Personalized Search with Regularized Low-Rank Parameter Updates
 
 **Conference**: CVPR 2025  
 **arXiv**: [2506.10182](https://arxiv.org/abs/2506.10182)  
 **Code**: None  
 **Area**: Multimodal VLMs  
-**Keywords**: Personalized Retrieval, LoRA Fine-Tuning, Text Encoder, Catastrophic Forgetting, Vision-Language Models
+**Keywords**: Personalized Retrieval, LoRA Fine-Tuning, Text Encoder, Catastrophic Forgetting, Vision-Language Models  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/improving_personalized_search_with_regularized_low-rank_parameter_updates/](https://en.papernotes.org/CVPR2025/multimodal_vlm/improving_personalized_search_with_regularized_low-rank_parameter_updates/)  
 
 ## TL;DR
 

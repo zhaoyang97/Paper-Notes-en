@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2c61b0a3ad87575a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/autonomous_driving/embracing_large_language_models_in_traffic_flow_forecasting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/autonomous_driving/embracing_large_language_models_in_traffic_flow_forecasting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Embracing Large Language Models in Traffic Flow Forecasting
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.12201](https://arxiv.org/abs/2412.12201)  
 **Code**: [https://github.com/YushengZhao/LEAF](https://github.com/YushengZhao/LEAF)  
 **Area**: Autonomous Driving  
-**Keywords**: Traffic Flow Forecasting, LLM Discriminative Ability, Graph Neural Network, Hypergraph, Ranking Loss
+**Keywords**: Traffic Flow Forecasting, LLM Discriminative Ability, Graph Neural Network, Hypergraph, Ranking Loss  
+**Web**: [https://en.papernotes.org/ACL2025/autonomous_driving/embracing_large_language_models_in_traffic_flow_forecasting/](https://en.papernotes.org/ACL2025/autonomous_driving/embracing_large_language_models_in_traffic_flow_forecasting/)  
 
 ## TL;DR
 The LEAF framework is proposed, which utilizes a dual-branch predictor comprising a graph branch (for pair-wise relations) and a hypergraph branch (for non-pair-wise relations) to generate candidate forecasts. A frozen LLM is then employed as a selector (interpreting discriminatively rather than generatively) to choose the optimal forecast, optimizing the predictor through feedback via ranking loss, achieving SOTA on PEMS datasets.

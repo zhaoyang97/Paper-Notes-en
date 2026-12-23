@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8731c5c651fe624b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/unleashing_the_temporal_potential_of_stereo_event_cameras_for_continuous-time_3d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/unleashing_the_temporal_potential_of_stereo_event_cameras_for_continuous-time_3d/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unleashing the Temporal Potential of Stereo Event Cameras for Continuous-Time 3D Perception
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.02288](https://arxiv.org/abs/2508.02288)  
 **Code**: [GitHub](https://github.com/mickeykang16/Ev-Stereo3D)  
 **Area**: Autonomous Driving
-**Keywords**: Event Camera, Stereo Vision, 3D Object Detection, Continuous-Time Perception, Semantic-Geometric Dual Filtering
+**Keywords**: Event Camera, Stereo Vision, 3D Object Detection, Continuous-Time Perception, Semantic-Geometric Dual Filtering  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/unleashing_the_temporal_potential_of_stereo_event_cameras_for_continuous-time_3d/](https://en.papernotes.org/ICCV2025/autonomous_driving/unleashing_the_temporal_potential_of_stereo_event_cameras_for_continuous-time_3d/)  
 
 ## TL;DR
 This paper proposes the first 3D object detection framework relying solely on stereo event cameras. Through a semantic-geometric dual filtering module and object-centric ROI alignment, it enables continuous-time 3D detection during blind time periods, significantly outperforming methods that depend on synchronized sensors (Ev-3DOD) in dynamic large-motion scenarios. Its pedestrian AP3D even surpasses methods that use LiDAR+RGB+Event.

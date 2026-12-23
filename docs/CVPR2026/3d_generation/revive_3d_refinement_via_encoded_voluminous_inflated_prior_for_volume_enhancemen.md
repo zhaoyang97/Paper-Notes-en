@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0896681eacf3f764
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/revive_3d_refinement_via_encoded_voluminous_inflated_prior_for_volume_enhancemen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/revive_3d_refinement_via_encoded_voluminous_inflated_prior_for_volume_enhancemen/) for clean math rendering, diagrams, and cross-venue search.
+
 # REVIVE 3D: Refinement via Encoded Voluminous Inflated prior for Volume Enhancement
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.27504](https://arxiv.org/abs/2604.27504)  
 **Code**: https://guts4.github.io/REVIVE3D/ (Project Page)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Single-image to 3D, flat images, inflated prior, 3D latent refinement, volumetric metrics
+**Keywords**: Single-image to 3D, flat images, inflated prior, 3D latent refinement, volumetric metrics  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/revive_3d_refinement_via_encoded_voluminous_inflated_prior_for_volume_enhancemen/](https://en.papernotes.org/CVPR2026/3d_generation/revive_3d_refinement_via_encoded_voluminous_inflated_prior_for_volume_enhancemen/)  
 
 ## TL;DR
 REVIVE 3D utilizes a "two-stage, plug-and-play" pipeline to transform flat images lacking 3D cues (cartoons, line art, flat illustrations) into voluminous 3D meshes. It first inflates the image into a volumetric "inflated prior" mesh, then performs noise injection and denoising refinement within the latent space of a pre-trained 3D latent diffusion backbone. The method also introduces two reference-free metrics, Compactness and Normal Anisotropy, to quantify "volume" and "surface flatness."

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 332d3b97f021a6da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/videocof_unified_video_editing_with_temporal_reasoner/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/videocof_unified_video_editing_with_temporal_reasoner/) for clean math rendering, diagrams, and cross-venue search.
+
 # VideoCoF: Unified Video Editing with Temporal Reasoner
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 332d3b97f021a6da
 **Code**: [https://github.com/knightyxp/VideoCoF](https://github.com/knightyxp/VideoCoF)  
 **Area**: Diffusion Models / Video Editing  
 **Keywords**: Video editing, Chain-of-Frames, Video diffusion models, Reasoning frames, Length extrapolation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/videocof_unified_video_editing_with_temporal_reasoner/](https://en.papernotes.org/CVPR2026/image_generation/videocof_unified_video_editing_with_temporal_reasoner/)  
 
 ## TL;DR
 

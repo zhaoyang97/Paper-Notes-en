@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 01fb4271465f6ec7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/failure_prediction_at_runtime_for_generative_robot_policies/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/failure_prediction_at_runtime_for_generative_robot_policies/) for clean math rendering, diagrams, and cross-venue search.
+
 # Failure Prediction at Runtime for Generative Robot Policies
 
 **Conference**: NeurIPS 2025
@@ -23,7 +26,8 @@ content_hash: 01fb4271465f6ec7
 **Project Page**: [FIPER Website](https://tum-lsy.github.io/fiper_website)
 **Authors**: Ralf Römer*, Adrian Kobras*, Luca Worbis, Angela P. Schoellig (TUM Learning Systems and Robotics Lab)
 **Area**: Image Generation
-**Keywords**: Failure Prediction, Generative Policies, RND, Action Chunk Entropy, Conformal Prediction
+**Keywords**: Failure Prediction, Generative Policies, RND, Action Chunk Entropy, Conformal Prediction  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/failure_prediction_at_runtime_for_generative_robot_policies/](https://en.papernotes.org/NeurIPS2025/image_generation/failure_prediction_at_runtime_for_generative_robot_policies/)  
 
 ## TL;DR
 

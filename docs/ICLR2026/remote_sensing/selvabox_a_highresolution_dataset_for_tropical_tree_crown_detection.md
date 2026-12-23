@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3b365a01f2d18981
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/remote_sensing/selvabox_a_highresolution_dataset_for_tropical_tree_crown_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/remote_sensing/selvabox_a_highresolution_dataset_for_tropical_tree_crown_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # SelvaBox: A high-resolution dataset for tropical tree crown detection
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 3b365a01f2d18981
 **Code**: https://github.com/hugobaudchon/CanopyRS; https://github.com/hugobaudchon/geodataset  
 **Area**: Remote Sensing / Tropical Forest Tree Crown Detection Dataset  
 **Keywords**: Tropical Forest, Tree Crown Detection, UAV Remote Sensing, Multi-resolution Training, Raster-level F1  
+**Web**: [https://en.papernotes.org/ICLR2026/remote_sensing/selvabox_a_highresolution_dataset_for_tropical_tree_crown_detection/](https://en.papernotes.org/ICLR2026/remote_sensing/selvabox_a_highresolution_dataset_for_tropical_tree_crown_detection/)  
 
 ## TL;DR
 SelvaBox constructs the largest open-access high-resolution UAV RGB tree crown detection dataset for tropical forests. Using a unified multi-resolution detection benchmark, it demonstrates that high-resolution inputs, DINO-Swin detectors, and cross-dataset training significantly improve in-distribution and zero-shot generalization for tropical tree crown detection.

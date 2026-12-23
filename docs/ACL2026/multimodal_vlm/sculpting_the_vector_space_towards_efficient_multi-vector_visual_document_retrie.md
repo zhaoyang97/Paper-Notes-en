@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f27367f55a2a517b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/sculpting_the_vector_space_towards_efficient_multi-vector_visual_document_retrie/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/sculpting_the_vector_space_towards_efficient_multi-vector_visual_document_retrie/) for clean math rendering, diagrams, and cross-venue search.
+
 # Prune-then-Merge: Towards Efficient Multi-Vector Visual Document Retrieval
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2602.19549](https://arxiv.org/abs/2602.19549)  
 **Code**: None  
 **Area**: Information Retrieval / Document Retrieval  
-**Keywords**: Visual Document Retrieval, Multi-vector compression, adaptive pruning, hierarchical aggregation, ColPali
+**Keywords**: Visual Document Retrieval, Multi-vector compression, adaptive pruning, hierarchical aggregation, ColPali  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/sculpting_the_vector_space_towards_efficient_multi-vector_visual_document_retrie/](https://en.papernotes.org/ACL2026/multimodal_vlm/sculpting_the_vector_space_towards_efficient_multi-vector_visual_document_retrie/)  
 
 ## TL;DR
 

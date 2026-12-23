@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8fa42f9c66a21e17
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_generation/sar3d_autoregressive_3d_object_generation_and_understanding_via_multi-scale_3d_v/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_generation/sar3d_autoregressive_3d_object_generation_and_understanding_via_multi-scale_3d_v/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAR3D: Autoregressive 3D Object Generation and Understanding via Multi-scale 3D VQVAE
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.16856](https://arxiv.org/abs/2411.16856)  
 **Code**: [https://cyw-3d.github.io/projects/SAR3D/](https://cyw-3d.github.io/projects/SAR3D/)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D Generation, Autoregressive Model, VQVAE, 3D Understanding, Multi-scale Representation
+**Keywords**: 3D Generation, Autoregressive Model, VQVAE, 3D Understanding, Multi-scale Representation  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_generation/sar3d_autoregressive_3d_object_generation_and_understanding_via_multi-scale_3d_v/](https://en.papernotes.org/CVPR2025/3d_generation/sar3d_autoregressive_3d_object_generation_and_understanding_via_multi-scale_3d_v/)  
 
 ## TL;DR
 

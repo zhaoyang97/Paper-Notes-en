@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 46f65a5bb25d6d68
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/markov_chain_monte_carlo_without_evaluating_the_target_an_auxiliary_variable_app/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/markov_chain_monte_carlo_without_evaluating_the_target_an_auxiliary_variable_app/) for clean math rendering, diagrams, and cross-venue search.
+
 # Markov Chain Monte Carlo without Evaluating the Target: An Auxiliary Variable Approach
 
 **Conference**: ICML 2026 Oral  
@@ -21,6 +24,7 @@ content_hash: 46f65a5bb25d6d68
 **Code**: https://github.com/ywwes26/Auxiliary-MCMC  
 **Area**: Sampling / Bayesian Inference / MCMC  
 **Keywords**: Auxiliary variables, minibatch MCMC, gradient-based proposals, doubly-intractable, Peskun ordering  
+**Web**: [https://en.papernotes.org/ICML2026/others/markov_chain_monte_carlo_without_evaluating_the_target_an_auxiliary_variable_app/](https://en.papernotes.org/ICML2026/others/markov_chain_monte_carlo_without_evaluating_the_target_an_auxiliary_variable_app/)  
 
 ## TL;DR
 The authors unify three categories of "target-free" MCMC—exchange, PoissonMH, and TunaMH—into a meta-algorithm using auxiliary variables. By introducing auxiliary randomness in both the proposal and the acceptance rate, they design gradient-based MCMC methods (Poisson–Barker, Poisson–MALA, Tuna–SGLD) that maintain exact stationary distributions under minibatch data, significantly outperforming baselines such as PoissonMH/TunaMH/SGLD.

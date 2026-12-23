@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 81fcc2788890a6dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/vlm_reasoning/hierarchical_visual_agent_managing_contexts_in_joint_image-text_space_for_advanc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/vlm_reasoning/hierarchical_visual_agent_managing_contexts_in_joint_image-text_space_for_advanc/) for clean math rendering, diagrams, and cross-venue search.
+
 # HierVA: Hierarchical Visual Agent — Managing Contexts in Joint Image-Text Space for Advanced Chart Reasoning
 
 **Conference**: ACL 2026  
 **arXiv**: [2605.04304](https://arxiv.org/abs/2605.04304)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM / Agent / Chart Reasoning  
-**Keywords**: chart QA, hierarchical agent, multimodal context, zoom-in, training-free
+**Keywords**: chart QA, hierarchical agent, multimodal context, zoom-in, training-free  
+**Web**: [https://en.papernotes.org/ACL2026/vlm_reasoning/hierarchical_visual_agent_managing_contexts_in_joint_image-text_space_for_advanc/](https://en.papernotes.org/ACL2026/vlm_reasoning/hierarchical_visual_agent_managing_contexts_in_joint_image-text_space_for_advanc/)  
 
 ## TL;DR
 HierVA utilizes a "manager–worker" dual-layer multimodal agent to manage both image and text contexts during chart reasoning through a disciplined "acquisition–limitation–distillation" approach. It outperforms strong baselines like CoT and "thinking with images" on complex chart reasoning benchmarks such as CharXiv in a training-free manner.

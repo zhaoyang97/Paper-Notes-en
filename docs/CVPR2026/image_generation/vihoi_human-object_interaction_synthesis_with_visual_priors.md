@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4bbc549b0487e352
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/vihoi_human-object_interaction_synthesis_with_visual_priors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/vihoi_human-object_interaction_synthesis_with_visual_priors/) for clean math rendering, diagrams, and cross-venue search.
+
 # ViHOI: Human-Object Interaction Synthesis with Visual Priors
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.24383](https://arxiv.org/abs/2603.24383)  
 **Code**: [https://github.com/MPI-Lab/ViHOI](https://github.com/MPI-Lab/ViHOI)  
 **Area**: Image Generation / Motion Generation  
-**Keywords**: Human-Object Interaction Generation, Visual Priors, Diffusion Models, VLM, Q-Former
+**Keywords**: Human-Object Interaction Generation, Visual Priors, Diffusion Models, VLM, Q-Former  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/vihoi_human-object_interaction_synthesis_with_visual_priors/](https://en.papernotes.org/CVPR2026/image_generation/vihoi_human-object_interaction_synthesis_with_visual_priors/)  
 
 ## TL;DR
 

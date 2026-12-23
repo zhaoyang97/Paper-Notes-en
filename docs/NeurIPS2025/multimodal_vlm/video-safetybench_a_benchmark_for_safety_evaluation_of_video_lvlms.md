@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 65ac749ec1a0a2c8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/video-safetybench_a_benchmark_for_safety_evaluation_of_video_lvlms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/video-safetybench_a_benchmark_for_safety_evaluation_of_video_lvlms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Video-SafetyBench: A Benchmark for Safety Evaluation of Video LVLMs
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.11842](https://arxiv.org/abs/2505.11842)  
 **Code**: [https://liuxuannan.github.io/Video-SafetyBench.github.io/](https://liuxuannan.github.io/Video-SafetyBench.github.io/)  
 **Area**: Multimodal / VLM Safety
-**Keywords**: Video Safety, LVLM Evaluation, Attack Success Rate, Multimodal Safety Benchmark, RJScore
+**Keywords**: Video Safety, LVLM Evaluation, Attack Success Rate, Multimodal Safety Benchmark, RJScore  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/video-safetybench_a_benchmark_for_safety_evaluation_of_video_lvlms/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/video-safetybench_a_benchmark_for_safety_evaluation_of_video_lvlms/)  
 
 ## TL;DR
 

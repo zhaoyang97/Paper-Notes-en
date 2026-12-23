@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d1c1f77c7dd5978a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/brepgaussian_cad_reconstruction_from_multi-view_images_with_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/brepgaussian_cad_reconstruction_from_multi-view_images_with_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # BRepGaussian: CAD Reconstruction from Multi-View Images with Gaussian Splatting
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.21105](https://arxiv.org/abs/2602.21105)  
 **Code**: Coming soon (to be released after acceptance)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: CAD reconstruction, B-rep, Gaussian Splatting, Parametric surface fitting, Contrastive learning
+**Keywords**: CAD reconstruction, B-rep, Gaussian Splatting, Parametric surface fitting, Contrastive learning  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/brepgaussian_cad_reconstruction_from_multi-view_images_with_gaussian_splatting/](https://en.papernotes.org/CVPR2026/3d_reconstruction/brepgaussian_cad_reconstruction_from_multi-view_images_with_gaussian_splatting/)  
 
 ## TL;DR
 

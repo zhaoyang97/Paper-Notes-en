@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 83b608b1a39018da
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/multi-agent_vlms_guided_self-training_with_pnu_loss_for_low-resource_offensive_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/multi-agent_vlms_guided_self-training_with_pnu_loss_for_low-resource_offensive_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Agent VLMs Guided Self-Training with PNU Loss for Low-Resource Offensive Content Detection
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.13759](https://arxiv.org/abs/2511.13759)  
 **Code**: [github](https://github.com/Social-AI-Studio/MA-VLM.git)  
 **Area**: Multimodal VLM
-**Keywords**: Self-training, Multi-agent VLM, Pseudo-labels, PNU loss, Offensive content detection
+**Keywords**: Self-training, Multi-agent VLM, Pseudo-labels, PNU loss, Offensive content detection  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/multi-agent_vlms_guided_self-training_with_pnu_loss_for_low-resource_offensive_c/](https://en.papernotes.org/AAAI2026/multimodal_vlm/multi-agent_vlms_guided_self-training_with_pnu_loss_for_low-resource_offensive_c/)  
 
 ## TL;DR
 This paper proposes a multi-agent vision-language model (MA-VLMs) guided self-training framework combined with a novel PNU loss function, achieving high-quality offensive content detection under low-resource settings (as few as 50 labeled samples), with performance approaching that of large-scale models.

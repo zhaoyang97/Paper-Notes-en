@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ef7adf58e9ba1b9a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/cheating_stereo_matching_in_full-scale_physical_adversarial_attack_against_binoc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/cheating_stereo_matching_in_full-scale_physical_adversarial_attack_against_binoc/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cheating Stereo Matching in Full-Scale: Physical Adversarial Attack against Binocular Depth Estimation
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.14386](https://arxiv.org/abs/2511.14386)  
 **Code**: None  
 **Area**: Autonomous Driving  
-**Keywords**: Adversarial Attack, Stereo Matching, Binocular Depth Estimation, 3D Texture Camouflage, Physical Adversarial Examples
+**Keywords**: Adversarial Attack, Stereo Matching, Binocular Depth Estimation, 3D Texture Camouflage, Physical Adversarial Examples  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/cheating_stereo_matching_in_full-scale_physical_adversarial_attack_against_binoc/](https://en.papernotes.org/AAAI2026/autonomous_driving/cheating_stereo_matching_in_full-scale_physical_adversarial_attack_against_binoc/)  
 
 ## TL;DR
 

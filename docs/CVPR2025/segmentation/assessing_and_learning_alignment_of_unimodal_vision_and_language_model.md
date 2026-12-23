@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 91ec3832a359f3c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/assessing_and_learning_alignment_of_unimodal_vision_and_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/assessing_and_learning_alignment_of_unimodal_vision_and_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Assessing and Learning Alignment of Unimodal Vision and Language Models (SAIL)
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.04616](https://arxiv.org/abs/2412.04616)  
 **Code**: [https://lezhang7.github.io/sail.github.io/](https://lezhang7.github.io/sail.github.io/)  
 **Area**: Image Segmentation  
-**Keywords**: Vision-Language Alignment, DINOv2, CLIP, Transfer Learning, Efficient Training
+**Keywords**: Vision-Language Alignment, DINOv2, CLIP, Transfer Learning, Efficient Training  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/assessing_and_learning_alignment_of_unimodal_vision_and_language_model/](https://en.papernotes.org/CVPR2025/segmentation/assessing_and_learning_alignment_of_unimodal_vision_and_language_model/)  
 
 ## TL;DR
 

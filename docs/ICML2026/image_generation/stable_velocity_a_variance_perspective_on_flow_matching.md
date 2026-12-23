@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 43f3a21e71e18baa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/stable_velocity_a_variance_perspective_on_flow_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/stable_velocity_a_variance_perspective_on_flow_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stable Velocity: A Variance Perspective on Flow Matching
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.05435](https://arxiv.org/abs/2602.05435)  
 **Code**: https://github.com/linYDTHU/StableVelocity  
 **Area**: Image Generation / Flow Matching / Diffusion Models  
-**Keywords**: flow matching, variance reduction, representation alignment, sampling acceleration, stochastic interpolation
+**Keywords**: flow matching, variance reduction, representation alignment, sampling acceleration, stochastic interpolation  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/stable_velocity_a_variance_perspective_on_flow_matching/](https://en.papernotes.org/ICML2026/image_generation/stable_velocity_a_variance_perspective_on_flow_matching/)  
 
 ## TL;DR
 This paper re-examines flow matching from the overlooked perspective of "conditional velocity variance." It discovers that training trajectories naturally split into a high-variance zone near the prior and a low-variance zone near the data. Based on this, a unified framework, Stable Velocity, is proposed, featuring an unbiased multi-sample variance reduction loss (StableVM), a VA-REPA module that enables representation alignment only in low-variance zones, and a training-free sampler (StableVS) that utilizes closed-form solutions in low-variance zones. The method achieves improved training efficiency and >2× sampling acceleration on ImageNet 256 and SD3.5/Flux/Qwen-Image/Wan2.2.

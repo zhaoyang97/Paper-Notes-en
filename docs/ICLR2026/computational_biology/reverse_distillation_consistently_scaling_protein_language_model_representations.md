@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a7b40f750edf5dad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/reverse_distillation_consistently_scaling_protein_language_model_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/reverse_distillation_consistently_scaling_protein_language_model_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reverse Distillation: Consistently Scaling Protein Language Model Representations
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.07710](https://arxiv.org/abs/2603.07710)  
 **Code**: [GitHub](https://github.com/rohitsinghlab/plm_reverse_distillation)  
 **Area**: AI for Protein / Representation Learning  
-**Keywords**: Reverse Distillation, Protein Language Models, Scaling Behavior, Matryoshka Nested Representations, ESM-2
+**Keywords**: Reverse Distillation, Protein Language Models, Scaling Behavior, Matryoshka Nested Representations, ESM-2  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/reverse_distillation_consistently_scaling_protein_language_model_representations/](https://en.papernotes.org/ICLR2026/computational_biology/reverse_distillation_consistently_scaling_protein_language_model_representations/)  
 
 ## TL;DR
 

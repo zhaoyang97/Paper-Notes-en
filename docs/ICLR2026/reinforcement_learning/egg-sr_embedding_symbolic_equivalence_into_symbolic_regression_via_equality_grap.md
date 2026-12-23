@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9800a364ffc28415
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/egg-sr_embedding_symbolic_equivalence_into_symbolic_regression_via_equality_grap/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/egg-sr_embedding_symbolic_equivalence_into_symbolic_regression_via_equality_grap/) for clean math rendering, diagrams, and cross-venue search.
+
 # EGG-SR: Embedding Symbolic Equivalence into Symbolic Regression via Equality Graph
 
 **Conference**: ICLR 2026  
 **arXiv**: [2511.05849](https://arxiv.org/abs/2511.05849)  
 **Code**: [Project Page](https://nan-jiang-group.github.io/egg-sr)  
 **Area**: Reinforcement Learning  
-**Keywords**: Symbolic Regression, Symbolic Equivalence, Equality Graph, Monte Carlo Tree Search, Deep Reinforcement Learning
+**Keywords**: Symbolic Regression, Symbolic Equivalence, Equality Graph, Monte Carlo Tree Search, Deep Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/egg-sr_embedding_symbolic_equivalence_into_symbolic_regression_via_equality_grap/](https://en.papernotes.org/ICLR2026/reinforcement_learning/egg-sr_embedding_symbolic_equivalence_into_symbolic_regression_via_equality_grap/)  
 
 ## TL;DR
 

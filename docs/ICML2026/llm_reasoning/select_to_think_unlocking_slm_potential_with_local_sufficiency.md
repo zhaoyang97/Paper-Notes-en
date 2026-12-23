@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 18aefaf3b8464810
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/select_to_think_unlocking_slm_potential_with_local_sufficiency/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/select_to_think_unlocking_slm_potential_with_local_sufficiency/) for clean math rendering, diagrams, and cross-venue search.
+
 # Select to Think: Unlocking SLM Potential with Local Sufficiency
 
 **Conference**: ICML 2026  
 **arXiv**: [2604.26940](https://arxiv.org/abs/2604.26940)  
 **Code**: https://github.com/YeRona/Select-to-Think  
 **Area**: LLM Reasoning / SLM Reasoning Enhancement  
-**Keywords**: Small Language Models, Collaborative Reasoning, Local Sufficiency, Candidate Reranking, Distillation
+**Keywords**: Small Language Models, Collaborative Reasoning, Local Sufficiency, Candidate Reranking, Distillation  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/select_to_think_unlocking_slm_potential_with_local_sufficiency/](https://en.papernotes.org/ICML2026/llm_reasoning/select_to_think_unlocking_slm_potential_with_local_sufficiency/)  
 
 ## TL;DR
 This paper discovers that Small Language Models (SLMs) often **already include the token preferred by Large Language Models (LLMs) in their top-K candidate sets** at reasoning "divergence points" (the top-8 of a 1.5B model hits the 32B teacher's choice 95% of the time), but these are missed by greedy decoding. The authors reframe the LLM's role from "open-ended generation" to "selecting from SLM candidates" and distill this selection logic into the SLM itself. This allows a 1.5B model to improve its Math score by 24.1% relative to the baseline using single-track decoding, matching the performance of 8-way self-consistency while using only 1/8 of the compute.

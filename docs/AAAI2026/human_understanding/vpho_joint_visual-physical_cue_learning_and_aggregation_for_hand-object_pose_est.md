@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 53068459015ce93c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/human_understanding/vpho_joint_visual-physical_cue_learning_and_aggregation_for_hand-object_pose_est/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/human_understanding/vpho_joint_visual-physical_cue_learning_and_aggregation_for_hand-object_pose_est/) for clean math rendering, diagrams, and cross-venue search.
+
 # VPHO: Joint Visual-Physical Cue Learning and Aggregation for Hand-Object Pose Estimation
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.12030](https://arxiv.org/abs/2511.12030)  
 **Code**: [github.com/zhoujun-7/VPHO](https://github.com/zhoujun-7/VPHO)  
 **Area**: Human Understanding
-**Keywords**: Hand-object pose estimation, visual-physical cues, diffusion model, force prediction, candidate pose aggregation
+**Keywords**: Hand-object pose estimation, visual-physical cues, diffusion model, force prediction, candidate pose aggregation  
+**Web**: [https://en.papernotes.org/AAAI2026/human_understanding/vpho_joint_visual-physical_cue_learning_and_aggregation_for_hand-object_pose_est/](https://en.papernotes.org/AAAI2026/human_understanding/vpho_joint_visual-physical_cue_learning_and_aggregation_for_hand-object_pose_est/)  
 
 ## TL;DR
 

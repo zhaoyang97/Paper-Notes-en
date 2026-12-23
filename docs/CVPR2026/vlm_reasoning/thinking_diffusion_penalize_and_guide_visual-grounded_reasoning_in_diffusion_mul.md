@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 066441328665efbd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/thinking_diffusion_penalize_and_guide_visual-grounded_reasoning_in_diffusion_mul/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/thinking_diffusion_penalize_and_guide_visual-grounded_reasoning_in_diffusion_mul/) for clean math rendering, diagrams, and cross-venue search.
+
 # Thinking Diffusion: Penalize and Guide Visual-Grounded Reasoning in Diffusion Multimodal Language Models
 
 **Conference**: CVPR2026  
 **arXiv**: [2604.05497](https://arxiv.org/abs/2604.05497)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Diffusion Language Models, Multimodal Reasoning, Chain-of-Thought, Visual Grounding, Re-masking Strategy
+**Keywords**: Diffusion Language Models, Multimodal Reasoning, Chain-of-Thought, Visual Grounding, Re-masking Strategy  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/thinking_diffusion_penalize_and_guide_visual-grounded_reasoning_in_diffusion_mul/](https://en.papernotes.org/CVPR2026/vlm_reasoning/thinking_diffusion_penalize_and_guide_visual-grounded_reasoning_in_diffusion_mul/)  
 
 ## TL;DR
 This paper provides the first quantitative analysis of the CoT reasoning process in diffusion multimodal LLMs (dMLLM), identifying two key issues: "early answer generation" and "weak visual dependence." It proposes two training-free methods, Position-Step Penalty (PSP) and Visual Reasoning Guidance (VRG), achieving up to a 7.5% accuracy improvement with 3x acceleration.

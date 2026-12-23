@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d782bf3c35cc2eed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/chartmuseum_testing_visual_reasoning_capabilities_of_large_v/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/chartmuseum_testing_visual_reasoning_capabilities_of_large_v/) for clean math rendering, diagrams, and cross-venue search.
+
 # ChartMuseum: Testing Chart Visual Reasoning in Large Vision-Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.13444](https://arxiv.org/abs/2505.13444)  
 **Code**: [https://chartmuseum-leaderboard.github.io](https://chartmuseum-leaderboard.github.io)  
 **Area**: Multimodal VLM
-**Keywords**: Chart Understanding, Visual Reasoning, Benchmark, VLM Evaluation, Chart QA
+**Keywords**: Chart Understanding, Visual Reasoning, Benchmark, VLM Evaluation, Chart QA  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/chartmuseum_testing_visual_reasoning_capabilities_of_large_v/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/chartmuseum_testing_visual_reasoning_capabilities_of_large_v/)  
 
 ## TL;DR
 

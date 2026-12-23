@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dc08839062b230f4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/unicon_unified_framework_for_efficient_contrastive_alignment_via_kernels/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/unicon_unified_framework_for_efficient_contrastive_alignment_via_kernels/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniCon: Unified Framework for Efficient Contrastive Alignment via Kernels
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=BjL4CSNJug](https://openreview.net/forum?id=BjL4CSNJug)  
 **Code**: https://github.com/suihangke/UniCon.git  
 **Area**: Learning Theory / Contrastive Learning / Multimodal Alignment  
-**Keywords**: Contrastive Learning, Kernel Methods, RKHS, Spectral Decomposition, Multimodal Alignment
+**Keywords**: Contrastive Learning, Kernel Methods, RKHS, Spectral Decomposition, Multimodal Alignment  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/unicon_unified_framework_for_efficient_contrastive_alignment_via_kernels/](https://en.papernotes.org/ICLR2026/learning_theory/unicon_unified_framework_for_efficient_contrastive_alignment_via_kernels/)  
 
 ## TL;DR
 UniCon reformulates contrastive learning objectives, such as CLIP and InfoNCE, into a spectral problem driven by a contrastive similarity weight matrix $S(\gamma)$. By extending this to non-linear encoders via kernel methods, it replaces prolonged SGD training with closed-form spectral updates, delivering order-of-magnitude acceleration while maintaining or enhancing performance in multimodal retrieval.

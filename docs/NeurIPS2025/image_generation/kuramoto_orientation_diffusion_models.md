@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a0cffce1823da109
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/kuramoto_orientation_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/kuramoto_orientation_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Kuramoto Orientation Diffusion Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.15328](https://arxiv.org/abs/2509.15328)  
 **Code**: [GitHub](https://github.com/KingJamesSong/OrientationDiffusion)  
 **Area**: Diffusion Models / Image Generation
-**Keywords**: Kuramoto model, synchronization dynamics, orientation field, periodic domain, score-based generative models
+**Keywords**: Kuramoto model, synchronization dynamics, orientation field, periodic domain, score-based generative models  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/kuramoto_orientation_diffusion_models/](https://en.papernotes.org/NeurIPS2025/image_generation/kuramoto_orientation_diffusion_models/)  
 
 ## TL;DR
 

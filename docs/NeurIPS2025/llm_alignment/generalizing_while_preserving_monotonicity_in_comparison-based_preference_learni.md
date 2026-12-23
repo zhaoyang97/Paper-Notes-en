@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d4d40329cc193085
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_alignment/generalizing_while_preserving_monotonicity_in_comparison-based_preference_learni/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_alignment/generalizing_while_preserving_monotonicity_in_comparison-based_preference_learni/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generalizing while Preserving Monotonicity in Comparison-based Preference Learning Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.08616](https://arxiv.org/abs/2506.08616)  
 **Code**: [github.com/pevab/gbtlab2](https://github.com/pevab/gbtlab2)  
 **Area**: LLM Alignment
-**Keywords**: preference learning, monotonicity, Bradley-Terry, diffusion prior, alignment
+**Keywords**: preference learning, monotonicity, Bradley-Terry, diffusion prior, alignment  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_alignment/generalizing_while_preserving_monotonicity_in_comparison-based_preference_learni/](https://en.papernotes.org/NeurIPS2025/llm_alignment/generalizing_while_preserving_monotonicity_in_comparison-based_preference_learni/)  
 
 ## TL;DR
 

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 9ee4ab3f0ccde363
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_nlp/making_old_film_great_again_degradation-aware_state_space_model_for_old_film_res/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_nlp/making_old_film_great_again_degradation-aware_state_space_model_for_old_film_res/) for clean math rendering, diagrams, and cross-venue search.
+
 # Making Old Film Great Again: Degradation-aware State Space Model for Old Film Restoration
 
 **Conference**: CVPR 2025  
 **Code**: None  
 **Area**: Video Restoration / Old Film Restoration  
-**Keywords**: Old Film Restoration, Mamba, Degradation-aware, Optical Flow Alignment, State Space Model
+**Keywords**: Old Film Restoration, Mamba, Degradation-aware, Optical Flow Alignment, State Space Model  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_nlp/making_old_film_great_again_degradation-aware_state_space_model_for_old_film_res/](https://en.papernotes.org/CVPR2025/llm_nlp/making_old_film_great_again_degradation-aware_state_space_model_for_old_film_res/)  
 
 ## TL;DR
 

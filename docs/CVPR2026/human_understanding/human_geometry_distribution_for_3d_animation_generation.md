@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d4511e383a7e03e1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/human_geometry_distribution_for_3d_animation_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/human_geometry_distribution_for_3d_animation_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Human Geometry Distribution for 3D Animation Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Tang_Human_Geometry_Distribution_for_3D_Animation_Generation_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: Human Understanding  
-**Keywords**: 3D Human Animation Generation, Geometry Distribution, Flow Matching, Autoregressive Diffusion, Clothing Dynamics
+**Keywords**: 3D Human Animation Generation, Geometry Distribution, Flow Matching, Autoregressive Diffusion, Clothing Dynamics  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/human_geometry_distribution_for_3d_animation_generation/](https://en.papernotes.org/CVPR2026/human_understanding/human_geometry_distribution_for_3d_animation_generation/)  
 
 ## TL;DR
 This paper proposes a two-stage generation framework that first compresses per-frame 3D human geometry into a compact latent using an improved "Human Geometry Distribution (HuGeoDis)" and then generates short-term transitions in the latent space via identity-conditioned autoregressive diffusion. This approach synthesizes 3D human sequences with fine-grained clothing wrinkles, natural dynamics, and consistent identity even with scarce 3D animation data (reducing reconstruction Chamfer distance by approximately 90% and improving user study scores by 2.2x).

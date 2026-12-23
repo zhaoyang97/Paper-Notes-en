@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 99a70c36700f7383
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/turning_stale_gradients_into_stable_gradients_coherent_coordinate_descent_with_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/turning_stale_gradients_into_stable_gradients_coherent_coordinate_descent_with_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # Turning Stale Gradients into Stable Gradients: Coherent Coordinate Descent with Implicit Landscape Smoothing for Lightweight Zeroth-Order Optimization
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 99a70c36700f7383
 **Code**: https://github.com/chen-dylan-liang/CoCD (Available)  
 **Area**: Model Compression / Zeroth-Order Optimization / Edge Training  
 **Keywords**: Zeroth-order optimization, Coordinate descent, Stale gradients, Implicit smoothing, On-device learning  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/turning_stale_gradients_into_stable_gradients_coherent_coordinate_descent_with_i/](https://en.papernotes.org/ICML2026/model_compression/turning_stale_gradients_into_stable_gradients_coherent_coordinate_descent_with_i/)  
 
 ## TL;DR
 This paper stores "stale" block-cyclic coordinate descent gradient estimates in a FIFO buffer, reuses them with momentum decay, and proves this is equivalent to BCCD with a warm-start. Simultaneously, it provides the counter-intuitive conclusion that a larger finite-difference step size $\epsilon$ implicitly smooths the loss landscape and reduces the effective Lipschitz constant, allowing stale gradients to achieve stable descent.

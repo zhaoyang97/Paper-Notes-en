@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ece3d22f4801e449
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/computational_biology/qgshap_quantum_acceleration_for_faithful_gnn_explanations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/computational_biology/qgshap_quantum_acceleration_for_faithful_gnn_explanations/) for clean math rendering, diagrams, and cross-venue search.
+
 # QGShap: Quantum Acceleration for Faithful GNN Explanations
 
 **Conference**: AAAI 2026 (QC+AI Workshop)  
 **arXiv**: [2512.03099](https://arxiv.org/abs/2512.03099)  
 **Code**: [GitHub](https://github.com/smlab-niser/qgshap)  
 **Area**: Medical Imaging  
-**Keywords**: GNN explanation, Shapley values, quantum amplitude estimation, exact attribution, graph explainability
+**Keywords**: GNN explanation, Shapley values, quantum amplitude estimation, exact attribution, graph explainability  
+**Web**: [https://en.papernotes.org/AAAI2026/computational_biology/qgshap_quantum_acceleration_for_faithful_gnn_explanations/](https://en.papernotes.org/AAAI2026/computational_biology/qgshap_quantum_acceleration_for_faithful_gnn_explanations/)  
 
 ## TL;DR
 

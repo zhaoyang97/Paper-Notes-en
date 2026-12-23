@@ -14,13 +14,17 @@ content_hash: a87bbfc14f25e86a
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_agent/beyond_on-policy_vs_off-policy_at_what_level_should_llm_agent_distillation_follo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_agent/beyond_on-policy_vs_off-policy_at_what_level_should_llm_agent_distillation_follo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond On-Policy vs. Off-Policy: At What Level Should LLM Agent Distillation Follow the Student?
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.31918](https://arxiv.org/abs/2610.31918)  
 **OpenReview**: [https://openreview.net/forum?id=gJbDXyh1pV](https://openreview.net/forum?id=gJbDXyh1pV)  
 **Area**: LLM Agent  
-**Keywords**: LLM agent distillation, on-policy distillation, privileged-information self-distillation, hierarchical on-policiness, curriculum scheduling
+**Keywords**: LLM agent distillation, on-policy distillation, privileged-information self-distillation, hierarchical on-policiness, curriculum scheduling  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_agent/beyond_on-policy_vs_off-policy_at_what_level_should_llm_agent_distillation_follo/](https://en.papernotes.org/ICLR2027/llm_agent/beyond_on-policy_vs_off-policy_at_what_level_should_llm_agent_distillation_follo/)  
 
 ## TL;DR
 Arguing that the binary on-policy vs. off-policy framing is too coarse for interactive LLM agents, this paper introduces hierarchical agent distillation to decouple interaction-history and current-action-prefix sources into four configurations (TT/ST/TS/SS) and demonstrates via a three-stage controlled study that student histories with teacher actions (ST) perform best standalone, fully on-policy (SS) is weakest alone yet valuable in mixtures, cross-level pairing matters beyond total on-policy ratio, and front-loading TT while delaying SS outperforms static allocations.

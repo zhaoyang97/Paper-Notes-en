@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9e3ac3ea2c4c2cc7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/overthinking_reduction_with_decoupled_rewards_and_curriculum_data_scheduling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/overthinking_reduction_with_decoupled_rewards_and_curriculum_data_scheduling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Overthinking Reduction with Decoupled Rewards and Curriculum Data Scheduling
 
 **Conference**: ICLR 2026 Oral  
 **arXiv**: [2509.25827](https://arxiv.org/abs/2509.25827)  
 **Code**: [github.com/pixas/DECS](https://github.com/pixas/DECS)  
 **Area**: LLM Reasoning  
-**Keywords**: overthinking, decoupled rewards, curriculum learning, RLVR, NRP
+**Keywords**: overthinking, decoupled rewards, curriculum learning, RLVR, NRP  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/overthinking_reduction_with_decoupled_rewards_and_curriculum_data_scheduling/](https://en.papernotes.org/ICLR2026/llm_reasoning/overthinking_reduction_with_decoupled_rewards_and_curriculum_data_scheduling/)  
 
 ## TL;DR
 

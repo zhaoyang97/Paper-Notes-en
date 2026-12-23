@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5e790010ae265eed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/dual-branch_robust_unlearnable_examples/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/dual-branch_robust_unlearnable_examples/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dual-branch Robust Unlearnable Examples
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.01718](https://arxiv.org/abs/2605.01718)  
 **Code**: https://github.com/wxldragon/DUNE (Available)  
 **Area**: Safety  
-**Keywords**: Unlearnable Examples, Data Poisoning, Spatial-Color Dual-Domain, Ensemble Perturbation, Robust Defense
+**Keywords**: Unlearnable Examples, Data Poisoning, Spatial-Color Dual-Domain, Ensemble Perturbation, Robust Defense  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/dual-branch_robust_unlearnable_examples/](https://en.papernotes.org/ICML2026/llm_safety/dual-branch_robust_unlearnable_examples/)  
 
 ## TL;DR
 This paper proposes DUNE, which extends the perturbation of Unlearnable Examples (UEs) from a single spatial domain to a "spatial + color" dual-domain optimization. By aligning perturbation features with shift-induced labels and utilizing pre-trained model ensembles, DUNE maintains robustness against 7 mainstream defenses (including ECLIPSE, ISS-J, and COIN) on CIFAR-10 / ImageNet. The average test accuracy is further reduced by 14.95%–50.82% compared to 12 SOTA UE schemes.

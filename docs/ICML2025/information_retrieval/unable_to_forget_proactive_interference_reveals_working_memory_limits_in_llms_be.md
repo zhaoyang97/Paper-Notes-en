@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dae5b0ad3bae75c4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/information_retrieval/unable_to_forget_proactive_interference_reveals_working_memory_limits_in_llms_be/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/information_retrieval/unable_to_forget_proactive_interference_reveals_working_memory_limits_in_llms_be/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unable to Forget: Proactive Interference Reveals Working Memory Limits in LLMs Beyond Context Length
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.08184](https://arxiv.org/abs/2506.08184)  
 **Code**: [Yes](https://github.com/zhuangziGiantfish/Unable-to-Forget)  
 **Area**: Robotics  
-**Keywords**: Proactive Interference, Working Memory, Information Retrieval, Context Length, LLM Evaluation
+**Keywords**: Proactive Interference, Working Memory, Information Retrieval, Context Length, LLM Evaluation  
+**Web**: [https://en.papernotes.org/ICML2025/information_retrieval/unable_to_forget_proactive_interference_reveals_working_memory_limits_in_llms_be/](https://en.papernotes.org/ICML2025/information_retrieval/unable_to_forget_proactive_interference_reveals_working_memory_limits_in_llms_be/)  
 
 ## TL;DR
 

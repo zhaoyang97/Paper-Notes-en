@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4c6c7572df07f780
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/temporal_representations_for_exploration_learning_complex_exploratory_behavior_w/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/temporal_representations_for_exploration_learning_complex_exploratory_behavior_w/) for clean math rendering, diagrams, and cross-venue search.
+
 # Temporal Representations for Exploration: Learning Complex Exploratory Behavior without Extrinsic Rewards
 
 **Conference**: ICLR2026  
@@ -22,7 +25,8 @@ content_hash: 4c6c7572df07f780
 **Project Website**: [Project Website](https://temp-contrastive-explr.github.io/)  
 **Code**: https://github.com/FaisalAhmed0/c-tec.git  
 **Area**: Reinforcement Learning / Exploration / Representation Learning  
-**Keywords**: Temporal Contrastive Learning, Intrinsic Rewards, Unsupervised Reinforcement Learning, State Coverage, Exploratory Representations
+**Keywords**: Temporal Contrastive Learning, Intrinsic Rewards, Unsupervised Reinforcement Learning, State Coverage, Exploratory Representations  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/temporal_representations_for_exploration_learning_complex_exploratory_behavior_w/](https://en.papernotes.org/ICLR2026/reinforcement_learning/temporal_representations_for_exploration_learning_complex_exploratory_behavior_w/)  
 
 ## TL;DR
 This paper proposes C-TeC, which utilizes temporal contrastive representations to estimate the similarity between current state-action pairs and future states. By converting the degree to which "future outcomes are difficult to predict in the representation space" into intrinsic rewards, it learns complex exploratory behaviors in maze coverage, robotic arm pick-and-place, and Craftax survival games without extrinsic rewards.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 775b97d196dde953
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/automatic_dialectic_jailbreak_a_framework_for_generating_effective_jailbreak_str/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/automatic_dialectic_jailbreak_a_framework_for_generating_effective_jailbreak_str/) for clean math rendering, diagrams, and cross-venue search.
+
 # Automatic Dialectic Jailbreak: A Framework for Generating Effective Jailbreak Strategies
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ilnKzaQSCh](https://openreview.net/forum?id=ilnKzaQSCh)  
 **Code**: https://github.com/johnston1yu/ADJ  
 **Area**: LLM Security / Jailbreak Attacks  
-**Keywords**: Jailbreak Attack, Hegelian Dialectic, Stackelberg Multi-objective Game, Haar Wavelet, Pareto-Nash Equilibrium
+**Keywords**: Jailbreak Attack, Hegelian Dialectic, Stackelberg Multi-objective Game, Haar Wavelet, Pareto-Nash Equilibrium  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/automatic_dialectic_jailbreak_a_framework_for_generating_effective_jailbreak_str/](https://en.papernotes.org/ICLR2026/llm_safety/automatic_dialectic_jailbreak_a_framework_for_generating_effective_jailbreak_str/)  
 
 ## TL;DR
 ADJ models the jailbreak attack against LLMs as a Stackelberg multi-objective game of "Hegelian dialectic debate" between an attacker and a defender. Through the iteration of thesis-antithesis-synthesis, it produces diverse and defense-resistant jailbreak strategies. It utilizes Haar wavelets to project gradients into Hilbert space to find a common descent direction, paired with Armijo line search to converge to a Pareto–Nash equilibrium. It consistently outperforms baselines such as GCG, PAIR, and AutoDAN-turbo in ASR and Harmful Score on AdvBench and HarmBench.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d0a763a5cb91ea27
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/prompthub_enhancing_multi-prompt_visual_in-context_learning_with_locality-aware_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/prompthub_enhancing_multi-prompt_visual_in-context_learning_with_locality-aware_/) for clean math rendering, diagrams, and cross-venue search.
+
 # PromptHub: Enhancing Multi-Prompt Visual In-Context Learning with Locality-Aware Fusion, Concentration and Alignment
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=FBbO5I40VZ](https://openreview.net/forum?id=FBbO5I40VZ)  
 **Code**: https://github.com/luotc-why/ICLR26-PromptHub  
 **Area**: Self-supervised / Visual In-Context Learning  
-**Keywords**: Visual In-Context Learning, multi-prompt fusion, locality prior, MAE-VQGAN, cross-attention
+**Keywords**: Visual In-Context Learning, multi-prompt fusion, locality prior, MAE-VQGAN, cross-attention  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/prompthub_enhancing_multi-prompt_visual_in-context_learning_with_locality-aware_/](https://en.papernotes.org/ICLR2026/self_supervised/prompthub_enhancing_multi-prompt_visual_in-context_learning_with_locality-aware_/)  
 
 ## TL;DR
 PromptHub upgrades Multi-Prompt Visual In-Context Learning (VICL) fusion from "patch-wise concatenation" to "locality-enhanced fusion in embedding space." Coupled with a triple loss loop (prediction/alignment/utilization) and VICL-specific data augmentation, it ensures the backbone backbone truly trusts and utilizes the fused prompts, consistently outperforming the predecessor CONDENSER in segmentation, detection, and colorization tasks.

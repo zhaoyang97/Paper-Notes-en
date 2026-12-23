@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2a88d7ae6c5f0358
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/towards_scalable_human-aligned_benchmark_for_text-guided_image_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/towards_scalable_human-aligned_benchmark_for_text-guided_image_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Scalable Human-Aligned Benchmark for Text-Guided Image Editing
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.00502](https://arxiv.org/abs/2505.00502)  
 **Code**: [https://github.com/SuhoRyu/HATIE](https://github.com/SuhoRyu/HATIE)  
 **Area**: Image Generation / Image Editing Evaluation  
-**Keywords**: Image Editing, Evaluation Benchmark, Human Alignment, Automated Evaluation, Multi-dimensional Metrics
+**Keywords**: Image Editing, Evaluation Benchmark, Human Alignment, Automated Evaluation, Multi-dimensional Metrics  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/towards_scalable_human-aligned_benchmark_for_text-guided_image_editing/](https://en.papernotes.org/CVPR2025/image_generation/towards_scalable_human-aligned_benchmark_for_text-guided_image_editing/)  
 
 ## TL;DR
 

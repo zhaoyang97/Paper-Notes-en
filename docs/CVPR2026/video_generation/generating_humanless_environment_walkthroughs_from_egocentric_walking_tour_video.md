@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e3c18e981c3e0810
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/generating_humanless_environment_walkthroughs_from_egocentric_walking_tour_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/generating_humanless_environment_walkthroughs_from_egocentric_walking_tour_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generating Humanless Environment Walkthroughs from Egocentric Walking Tour Videos
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ham_Generating_Humanless_Environment_Walkthroughs_from_Egocentric_Walking_Tour_Videos_CVPR_2026_paper.html)  
 **Code**: https://crowd-eraser.github.io/  
 **Area**: Video Generation / Video Inpainting  
-**Keywords**: Video De-humanization, Video Diffusion Inpainting, Semi-synthetic Dataset, Shadow Simulation, First-person Walking Video
+**Keywords**: Video De-humanization, Video Diffusion Inpainting, Semi-synthetic Dataset, Shadow Simulation, First-person Walking Video  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/generating_humanless_environment_walkthroughs_from_egocentric_walking_tour_video/](https://en.papernotes.org/CVPR2026/video_generation/generating_humanless_environment_walkthroughs_from_egocentric_walking_tour_video/)  
 
 ## TL;DR
 The authors utilize the vast amount of online first-person "city walking tour" videos as a source for urban environment modeling, which are typically crowded with pedestrians and their shadows. They construct a semi-synthetic dataset, EgoCrowds (consisting of 1000 pairs of "populated/empty" video clips), assembled from real-world footage. By fine-tuning the Casper video diffusion model on this dataset, they obtain CrowdEraser, which cleanly removes people and their accompanying shadows in dense crowds and complex background scenes. The resulting humanless videos can be directly used for 3D/4D urban reconstruction.

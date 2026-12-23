@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 203e7476d240241b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/from_softmax_to_dirichlet_evidential_learning_for_semi-supervised_semantic_segme/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/from_softmax_to_dirichlet_evidential_learning_for_semi-supervised_semantic_segme/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Softmax to Dirichlet: Evidential Learning for Semi-supervised Semantic Segmentation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mai_From_Softmax_to_Dirichlet_Evidential_Learning_for_Semi-supervised_Semantic_Segmentation_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Semi-supervised Semantic Segmentation  
-**Keywords**: Evidential Learning, Dirichlet Distribution, Uncertainty Estimation, Pseudo-label Filtering, Teacher-Student Framework
+**Keywords**: Evidential Learning, Dirichlet Distribution, Uncertainty Estimation, Pseudo-label Filtering, Teacher-Student Framework  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/from_softmax_to_dirichlet_evidential_learning_for_semi-supervised_semantic_segme/](https://en.papernotes.org/CVPR2026/segmentation/from_softmax_to_dirichlet_evidential_learning_for_semi-supervised_semantic_segme/)  
 
 ## TL;DR
 To address the issue of unreliable pseudo-label filtering caused by network overconfidence in softmax scores, this paper utilizes evidential learning to model per-pixel class probabilities as a Dirichlet distribution, obtaining principled uncertainty. Furthermore, HESS is proposed to decouple "exclusive evidence" from "collective evidence." Serving as a plug-and-play module for UniMatch/UniMatch V2, it achieves stable performance gains across Pascal/Cityscapes/COCO benchmarks under low-label settings (up to +2.3% mIoU on the most challenging 1/16 split).

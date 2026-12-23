@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c2e43fcfa7555b85
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/d3fer_dual_channel_and_dual_branch_network_for_robust_facial_expression_recognit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/d3fer_dual_channel_and_dual_branch_network_for_robust_facial_expression_recognit/) for clean math rendering, diagrams, and cross-venue search.
+
 # D³FER: Dual Channel and Dual Branch Network for Robust Facial Expression Recognition under Dual Challenges
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: c2e43fcfa7555b85
 **Code**: https://github.com/D3FER/D3FER  
 **Area**: Human Understanding / Facial Expression Recognition  
 **Keywords**: Facial Expression Recognition, Label Noise, Momentum Contrastive Learning, Dynamic Queue, Robustness  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/d3fer_dual_channel_and_dual_branch_network_for_robust_facial_expression_recognit/](https://en.papernotes.org/CVPR2026/human_understanding/d3fer_dual_channel_and_dual_branch_network_for_robust_facial_expression_recognit/)  
 
 ## TL;DR
 Aiming at the compound challenge of "visual disturbances (occlusion/pose) + label noise" in in-the-wild facial expression recognition (FER), D³FER feeds weak/strong dual-channel augmentations into a Query-Key momentum dual-branch network. It utilizes a cross-batch dynamic queue to cache both confidence scores for adaptive threshold-based sample filtering and label correction, as well as features for supervised contrastive learning. During inference, the smoother Key branch is used, achieving new SOTA results on RAF-DB/FERPlus/AffectNet and their occlusion/pose/noise subsets.

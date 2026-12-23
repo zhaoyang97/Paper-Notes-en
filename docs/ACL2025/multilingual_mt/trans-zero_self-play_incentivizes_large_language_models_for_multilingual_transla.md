@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 963281b89a30f277
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/trans-zero_self-play_incentivizes_large_language_models_for_multilingual_transla/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/trans-zero_self-play_incentivizes_large_language_models_for_multilingual_transla/) for clean math rendering, diagrams, and cross-venue search.
+
 # Trans-Zero: Self-Play Incentivizes Large Language Models for Multilingual Translation
 
 **Conference**: ACL2025  
 **arXiv**: [2504.14669](https://arxiv.org/abs/2504.14669)  
 **Code**: [NJUNLP/trans0](https://github.com/NJUNLP/trans0)  
 **Area**: Multilingual Translation  
-**Keywords**: Multilingual Translation, Self-Play, Monte-Carlo Tree Search, Preference Optimization, Parallel-Data-Free
+**Keywords**: Multilingual Translation, Self-Play, Monte-Carlo Tree Search, Preference Optimization, Parallel-Data-Free  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/trans-zero_self-play_incentivizes_large_language_models_for_multilingual_transla/](https://en.papernotes.org/ACL2025/multilingual_mt/trans-zero_self-play_incentivizes_large_language_models_for_multilingual_transla/)  
 
 ## TL;DR
 The Trans-Zero self-play framework is proposed, which utilizes only monolingual data. By exploring semantically consistent candidate translations during the multilingual translation process through Genetic Monte-Carlo Tree Search (G-MCTS) and combining this with preference optimization, it achieves parallel-data-free multilingual translation training with performance comparable to large-scale supervised fine-tuning (SFT) methods.

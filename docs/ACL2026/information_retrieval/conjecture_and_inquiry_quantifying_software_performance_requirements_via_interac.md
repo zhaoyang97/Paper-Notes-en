@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 754d641c8b480d8b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/conjecture_and_inquiry_quantifying_software_performance_requirements_via_interac/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/conjecture_and_inquiry_quantifying_software_performance_requirements_via_interac/) for clean math rendering, diagrams, and cross-venue search.
+
 # Conjecture and Inquiry: Quantifying Software Performance Requirements via Interactive Retrieval-Augmented Preference Elicitation
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.21380](https://arxiv.org/abs/2604.21380)  
 **Code**: TBD  
 **Area**: Information Retrieval  
-**Keywords**: Requirement Quantification, Preference Elicitation, Retrieval-Augmented Generation, Interactive Systems, Software Performance Requirements
+**Keywords**: Requirement Quantification, Preference Elicitation, Retrieval-Augmented Generation, Interactive Systems, Software Performance Requirements  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/conjecture_and_inquiry_quantifying_software_performance_requirements_via_interac/](https://en.papernotes.org/ACL2026/information_retrieval/conjecture_and_inquiry_quantifying_software_performance_requirements_via_interac/)  
 
 ## TL;DR
 

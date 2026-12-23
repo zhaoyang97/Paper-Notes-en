@@ -13,6 +13,9 @@ tags:
 date: 2026-10-30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/learning_theory/time-sensitive_anytime-valid_testing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/learning_theory/time-sensitive_anytime-valid_testing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Time-Sensitive Anytime-Valid Testing
 
 **Conference**: NeurIPS 2026  
@@ -20,6 +23,7 @@ date: 2026-10-30
 **OpenReview**: [https://openreview.net/forum?id=ugSaVm063Y](https://openreview.net/forum?id=ugSaVm063Y)  
 **Area**: Learning Theory  
 **Keywords**: Anytime-Valid Testing, Testing-by-Betting, E-process, Bellman Equation, Exponentially Decaying Reward  
+**Web**: [https://en.papernotes.org/NeurIPS2026/learning_theory/time-sensitive_anytime-valid_testing/](https://en.papernotes.org/NeurIPS2026/learning_theory/time-sensitive_anytime-valid_testing/)  
 
 ## TL;DR
 The paper formulates anytime-valid testing-by-betting as an optimal control problem that maximizes expected rewards over rejection times, establishes a Markovian Bellman representation and equivalence to general e-processes, and derives the closed-form exponential-decay-optimal (EDO) betting rule governed by Rényi divergences.

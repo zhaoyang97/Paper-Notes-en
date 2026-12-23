@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2b66657959bd2638
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/sprint_sparse-dense_residual_fusion_for_efficient_diffusion_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/sprint_sparse-dense_residual_fusion_for_efficient_diffusion_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPRINT: Sparse-Dense Residual Fusion for Efficient Diffusion Transformers
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=aTVollXaaI](https://openreview.net/forum?id=aTVollXaaI)  
 **Code**: To be confirmed  
 **Area**: Diffusion Models / Image Generation / Efficient Training  
-**Keywords**: Sparse training, Diffusion Transformer, token dropping, residual fusion, efficient sampling
+**Keywords**: Sparse training, Diffusion Transformer, token dropping, residual fusion, efficient sampling  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/sprint_sparse-dense_residual_fusion_for_efficient_diffusion_transformers/](https://en.papernotes.org/ICLR2026/image_generation/sprint_sparse-dense_residual_fusion_for_efficient_diffusion_transformers/)  
 
 ## TL;DR
 SPRINT merges the shallow dense local features and deep sparse global features of the Diffusion Transformer using a residual approach, enabling DiT to be efficiently pre-trained at a 75% token dropping ratio and further reducing sampling costs through Path-Drop Guidance.

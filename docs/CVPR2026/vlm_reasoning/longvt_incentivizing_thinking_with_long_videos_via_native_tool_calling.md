@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 078f1654c6a50c6f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/longvt_incentivizing_thinking_with_long_videos_via_native_tool_calling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/longvt_incentivizing_thinking_with_long_videos_via_native_tool_calling/) for clean math rendering, diagrams, and cross-venue search.
+
 # LongVT: Incentivizing "Thinking with Long Videos" via Native Tool Calling
 
 **Conference**: CVPR2026  
@@ -22,6 +25,7 @@ content_hash: 078f1654c6a50c6f
 **Code**: https://github.com/EvolvingLMMs-Lab/LongVT  
 **Area**: Video Understanding / Multimodal VLM / LLM Reasoning  
 **Keywords**: Long Video Reasoning, Agents, Tool Calling, Temporal Grounding, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/longvt_incentivizing_thinking_with_long_videos_via_native_tool_calling/](https://en.papernotes.org/CVPR2026/vlm_reasoning/longvt_incentivizing_thinking_with_long_videos_via_native_tool_calling/)  
 
 ## TL;DR
 LongVT enables multimodal large language models to process long videos by emulating the human strategy of "global skimming followed by zooming into suspicious clips." It encapsulates the model's inherent temporal grounding capability into a native `crop_video` tool, which is interleaved within the reasoning chain to iteratively "re-examine" and correct errors. Supported by the self-constructed VideoSIAH data suite and a three-stage training pipeline, it achieves new open-source SOTA results across four long-video benchmarks.

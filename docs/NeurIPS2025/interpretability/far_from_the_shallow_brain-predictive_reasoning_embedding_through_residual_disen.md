@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: b3904a96731b72af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/far_from_the_shallow_brain-predictive_reasoning_embedding_through_residual_disen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/far_from_the_shallow_brain-predictive_reasoning_embedding_through_residual_disen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Far from the Shallow: Brain-Predictive Reasoning Embedding through Residual Disentanglement
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.22860](https://arxiv.org/abs/2510.22860)  
 **Code**: Available (footnote link in paper)  
 **Area**: Neuroscience / Language Encoding Models
-**Keywords**: Brain encoding, LLM alignment, residual disentanglement, ECoG, reasoning representations, language hierarchy
+**Keywords**: Brain encoding, LLM alignment, residual disentanglement, ECoG, reasoning representations, language hierarchy  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/far_from_the_shallow_brain-predictive_reasoning_embedding_through_residual_disen/](https://en.papernotes.org/NeurIPS2025/interpretability/far_from_the_shallow_brain-predictive_reasoning_embedding_through_residual_disen/)  
 
 ## TL;DR
 

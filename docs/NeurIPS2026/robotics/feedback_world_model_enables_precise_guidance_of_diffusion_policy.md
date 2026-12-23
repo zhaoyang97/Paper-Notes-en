@@ -13,13 +13,17 @@ date: 2026-10-25
 content_hash: fe110e7ae892b8bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/feedback_world_model_enables_precise_guidance_of_diffusion_policy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/feedback_world_model_enables_precise_guidance_of_diffusion_policy/) for clean math rendering, diagrams, and cross-venue search.
+
 # Feedback World Model Enables Precise Guidance of Diffusion Policy
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.15705](https://arxiv.org/abs/2605.15705)  
 **Code**: [https://ntumars.github.io/Feedback_World_Model/](https://ntumars.github.io/Feedback_World_Model/)  
 **Area**: Robotics & Embodied AI  
-**Keywords**: world model, diffusion policy, inference-time guidance, feedback correction, distribution shift
+**Keywords**: world model, diffusion policy, inference-time guidance, feedback correction, distribution shift  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/feedback_world_model_enables_precise_guidance_of_diffusion_policy/](https://en.papernotes.org/NeurIPS2026/robotics/feedback_world_model_enables_precise_guidance_of_diffusion_policy/)  
 
 ## TL;DR
 Addressing the issue where open-loop world model prediction drift misguides diffusion policy denoising under distribution shift, this paper proposes an inference-time feedback world model that maintains a lightweight latent state to absorb real-time observation residuals and combines it with counterfactual variance-weighted action-aware guidance, substantially cutting prediction error and boosting policy success without retraining or extra data.

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f2b9a2923163463d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/dynamic_label_name_refinement_for_few-shot_dialogue_intent_classification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/dynamic_label_name_refinement_for_few-shot_dialogue_intent_classification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic Label Name Refinement for Few-Shot Dialogue Intent Classification
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.15603](https://arxiv.org/abs/2412.15603)  
 **Code**: None  
 **Area**: LLM (Other)  
-**Keywords**: intent classification, few-shot learning, label refinement, in-context learning, LLM, semantic disambiguation
+**Keywords**: intent classification, few-shot learning, label refinement, in-context learning, LLM, semantic disambiguation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/dynamic_label_name_refinement_for_few-shot_dialogue_intent_classification/](https://en.papernotes.org/ACL2025/llm_nlp/dynamic_label_name_refinement_for_few-shot_dialogue_intent_classification/)  
 
 ## TL;DR
 

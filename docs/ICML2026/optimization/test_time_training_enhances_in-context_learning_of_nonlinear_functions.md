@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 814f762b5d11112d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/test_time_training_enhances_in-context_learning_of_nonlinear_functions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/test_time_training_enhances_in-context_learning_of_nonlinear_functions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Test time training enhances in-context learning of nonlinear functions
 
 **Conference**: ICML 2026  
 **arXiv**: [2509.25741](https://arxiv.org/abs/2509.25741)  
 **Code**: None  
 **Area**: Learning Theory / Transformer / Test-time Training  
-**Keywords**: in-context learning, test-time training, single-index model, general exponent, LoRA
+**Keywords**: in-context learning, test-time training, single-index model, general exponent, LoRA  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/test_time_training_enhances_in-context_learning_of_nonlinear_functions/](https://en.papernotes.org/ICML2026/optimization/test_time_training_enhances_in-context_learning_of_nonlinear_functions/)  
 
 ## TL;DR
 This paper establishes the first rigorous generalization bound for the combination of a single-layer softmax-attention transformer and LoRA test-time fine-tuning. It proves that TTT compresses the sample complexity of ICL from $r^{\Theta(\mathrm{ie}(\sigma_*))}$ to $r^{\Theta(\mathrm{ge}(\sigma_*))}$ on single-index polynomial tasks, allows the link function to vary per task, and ensures that inference error scales with context length $\to$ noise level.

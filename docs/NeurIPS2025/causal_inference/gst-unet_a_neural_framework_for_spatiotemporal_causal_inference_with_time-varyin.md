@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a64fd3e48b576c0d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/causal_inference/gst-unet_a_neural_framework_for_spatiotemporal_causal_inference_with_time-varyin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/causal_inference/gst-unet_a_neural_framework_for_spatiotemporal_causal_inference_with_time-varyin/) for clean math rendering, diagrams, and cross-venue search.
+
 # GST-UNet: A Neural Framework for Spatiotemporal Causal Inference with Time-Varying Confounding
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.05295](https://arxiv.org/abs/2502.05295)  
 **Code**: [moprescu/GSTUNet](https://github.com/moprescu/GSTUNet)  
 **Area**: Causal Inference
-**Keywords**: Spatiotemporal causal inference, G-computation, UNet, time-varying confounding, potential outcomes
+**Keywords**: Spatiotemporal causal inference, G-computation, UNet, time-varying confounding, potential outcomes  
+**Web**: [https://en.papernotes.org/NeurIPS2025/causal_inference/gst-unet_a_neural_framework_for_spatiotemporal_causal_inference_with_time-varyin/](https://en.papernotes.org/NeurIPS2025/causal_inference/gst-unet_a_neural_framework_for_spatiotemporal_causal_inference_with_time-varyin/)  
 
 ## TL;DR
 This paper proposes GST-UNet, which integrates a U-Net spatiotemporal encoder with iterative G-computation to estimate location-specific conditional average potential outcomes (CAPOs) from a **single spatiotemporal observational trajectory**. The framework simultaneously handles interference, spatial confounding, temporal carry-over effects, and time-varying confounding, and is validated on a real-world causal analysis of wildfire smoke effects on respiratory hospitalization rates in California.

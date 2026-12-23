@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: af640a145dbf8a85
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/learning_adaptive_distribution_alignment_with_neural_characteristic_function_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/learning_adaptive_distribution_alignment_with_neural_characteristic_function_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Adaptive Distribution Alignment with Neural Characteristic Function for Graph Domain Adaptation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.10489](https://arxiv.org/abs/2602.10489)  
 **Code**: [https://github.com/gxingyu/ADAlign](https://github.com/gxingyu/ADAlign)  
 **Area**: Others / Graph Neural Networks  
-**Keywords**: Graph Domain Adaptation, Characteristic Function, Spectral Domain Alignment, Adaptive Frequency Sampling, minimax Optimization
+**Keywords**: Graph Domain Adaptation, Characteristic Function, Spectral Domain Alignment, Adaptive Frequency Sampling, minimax Optimization  
+**Web**: [https://en.papernotes.org/ICLR2026/others/learning_adaptive_distribution_alignment_with_neural_characteristic_function_for/](https://en.papernotes.org/ICLR2026/others/learning_adaptive_distribution_alignment_with_neural_characteristic_function_for/)  
 
 ## TL;DR
 The ADAlign framework is proposed to adaptively align source and target graph distributions in the spectral domain using neural characteristic functions. This eliminates the need for manual selection of alignment criteria by automatically identifying the most significant distribution discrepancies in each transfer scenario. It achieves SOTA on 16 transfer tasks across 10 datasets while reducing memory and training time.

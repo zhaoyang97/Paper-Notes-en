@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: ce0e3f7d84233fba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/recursive_visual_imagination_and_adaptive_linguistic_grounding_for_vision_langua/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/recursive_visual_imagination_and_adaptive_linguistic_grounding_for_vision_langua/) for clean math rendering, diagrams, and cross-venue search.
+
 # Recursive Visual Imagination and Adaptive Linguistic Grounding for Vision Language Navigation
 
 **Conference**: AAAI 2026
 **arXiv**: [2507.21450](https://arxiv.org/abs/2507.21450)  
 **Code**: None (authors indicate public release after anonymous review; not yet available)  
 **Area**: Embodied Intelligence / Vision-Language Navigation
-**Keywords**: VLN, scene representation, language grounding, visual imagination, neural grid, contrastive learning
+**Keywords**: VLN, scene representation, language grounding, visual imagination, neural grid, contrastive learning  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/recursive_visual_imagination_and_adaptive_linguistic_grounding_for_vision_langua/](https://en.papernotes.org/AAAI2026/multimodal_vlm/recursive_visual_imagination_and_adaptive_linguistic_grounding_for_vision_langua/)  
 
 ## TL;DR
 

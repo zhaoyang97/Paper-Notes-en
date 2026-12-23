@@ -11,6 +11,10 @@ tags:
   - Positional Encoding
 content_hash: bcbef971d8a52b8c
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/3d_understanding/flexpt_learning_flexible_poin_transformers_with_flexbuckets/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/3d_understanding/flexpt_learning_flexible_poin_transformers_with_flexbuckets/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlexPT: Learning Flexible Point Transformers with FlexBuckets
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors; not independently verified)  
@@ -18,6 +22,7 @@ content_hash: bcbef971d8a52b8c
 **Code**: [https://github.com/Ben-Lau1/FlexPT](https://github.com/Ben-Lau1/FlexPT)  
 **Area**: 3D Representation & Scene Understanding  
 **Keywords**: point cloud, local attention, spatial bucketing, positional encoding, semantic segmentation  
+**Web**: [https://en.papernotes.org/AAAI2027/3d_understanding/flexpt_learning_flexible_poin_transformers_with_flexbuckets/](https://en.papernotes.org/AAAI2027/3d_understanding/flexpt_learning_flexible_poin_transformers_with_flexbuckets/)  
 
 ## TL;DR
 

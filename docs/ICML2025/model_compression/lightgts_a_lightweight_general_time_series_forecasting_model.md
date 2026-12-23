@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: b4ba40782386b402
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/lightgts_a_lightweight_general_time_series_forecasting_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/lightgts_a_lightweight_general_time_series_forecasting_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # LightGTS: A Lightweight General Time Series Forecasting Model
 
 **Conference**: ICML2025  
 **arXiv**: [2506.06005](https://arxiv.org/abs/2506.06005)  
 **Code**: [decisionintelligence/LightGTS](https://github.com/decisionintelligence/LightGTS)  
 **Area**: Time Series  
-**Keywords**: Time Series Foundation Models, Periodical Tokenization, Lightweight Forecasting, Cross-Scale Generalization
+**Keywords**: Time Series Foundation Models, Periodical Tokenization, Lightweight Forecasting, Cross-Scale Generalization  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/lightgts_a_lightweight_general_time_series_forecasting_model/](https://en.papernotes.org/ICML2025/model_compression/lightgts_a_lightweight_general_time_series_forecasting_model/)  
 
 ## TL;DR
 

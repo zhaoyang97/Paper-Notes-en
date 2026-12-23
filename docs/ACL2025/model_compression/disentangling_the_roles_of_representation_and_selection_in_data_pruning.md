@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6341236033d6b3e6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/model_compression/disentangling_the_roles_of_representation_and_selection_in_data_pruning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/model_compression/disentangling_the_roles_of_representation_and_selection_in_data_pruning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Disentangling the Roles of Representation and Selection in Data Pruning
 
 **Conference**: ACL 2025  
 **arXiv**: [2507.03648](https://arxiv.org/abs/2507.03648)  
 **Code**: None  
 **Area**: Model Compression / Data Pruning  
-**Keywords**: Data Pruning, Data Representation, Selection Algorithms, Training Gradient, Efficient NLP Training
+**Keywords**: Data Pruning, Data Representation, Selection Algorithms, Training Gradient, Efficient NLP Training  
+**Web**: [https://en.papernotes.org/ACL2025/model_compression/disentangling_the_roles_of_representation_and_selection_in_data_pruning/](https://en.papernotes.org/ACL2025/model_compression/disentangling_the_roles_of_representation_and_selection_in_data_pruning/)  
 
 ## TL;DR
 

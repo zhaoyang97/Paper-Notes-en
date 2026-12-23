@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dd57141b99f378aa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/when_does_mixing_help_analyzing_query_embedding_interpolation_in_multilingual_de/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/when_does_mixing_help_analyzing_query_embedding_interpolation_in_multilingual_de/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Does Mixing Help? Analyzing Query Embedding Interpolation in Multilingual Dense Retrieval
 
 **Conference**: ACL2026  
 **arXiv**: [2606.13537](https://arxiv.org/abs/2606.13537)  
 **Code**: https://github.com/tongyao-zhu/query-embedding-mix  
 **Area**: Information Retrieval / Multilingual NLP  
-**Keywords**: Multilingual Dense Retrieval, Code-mixed Queries, Embedding Interpolation, mMARCO, English Dominance
+**Keywords**: Multilingual Dense Retrieval, Code-mixed Queries, Embedding Interpolation, mMARCO, English Dominance  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/when_does_mixing_help_analyzing_query_embedding_interpolation_in_multilingual_de/](https://en.papernotes.org/ACL2026/information_retrieval/when_does_mixing_help_analyzing_query_embedding_interpolation_in_multilingual_de/)  
 
 ## TL;DR
 This paper employs "embedding-level interpolation" as a controllable proxy to investigate the sensitivity of multilingual dense retrieval to mixed-language queries. By systematically varying the mixing ratio of two parallel queries on mMARCO, the study finds that the optimal mixing ratio outperforms the best monolingual query in 88/105 settings. This gain is highly structured: English plays the role of the "strongest mixing partner" and an "asymmetric hegemon" within the vector space.

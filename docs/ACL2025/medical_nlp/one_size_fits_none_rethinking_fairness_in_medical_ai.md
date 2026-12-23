@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fae910dcf1cef53f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/medical_nlp/one_size_fits_none_rethinking_fairness_in_medical_ai/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/medical_nlp/one_size_fits_none_rethinking_fairness_in_medical_ai/) for clean math rendering, diagrams, and cross-venue search.
+
 # One Size Fits None: Rethinking Fairness in Medical AI
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.14400](https://arxiv.org/abs/2506.14400)  
 **Code**: None  
 **Area**: Medical NLP  
-**Keywords**: Fairness, Subpopulation Analysis, Medical ML, Multimodal, Clinical Decision Making
+**Keywords**: Fairness, Subpopulation Analysis, Medical ML, Multimodal, Clinical Decision Making  
+**Web**: [https://en.papernotes.org/ACL2025/medical_nlp/one_size_fits_none_rethinking_fairness_in_medical_ai/](https://en.papernotes.org/ACL2025/medical_nlp/one_size_fits_none_rethinking_fairness_in_medical_ai/)  
 
 ## TL;DR
 This paper conducts a subpopulation performance analysis across three multimodal medical prediction tasks (ICU mortality, graft failure, and emergency triage), exposing performance disparities among groups that are otherwise masked by aggregated metrics. It advocates for tightly coupling fairness with transparency to promote responsible medical AI deployment through routine subpopulation reporting.

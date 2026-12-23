@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1db40b62e273e37f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/physics/rethink_the_role_of_neural_decoders_in_quantum_error_correction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/physics/rethink_the_role_of_neural_decoders_in_quantum_error_correction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethink the Role of Neural Decoders in Quantum Error Correction
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.12046](https://arxiv.org/abs/2605.12046)  
 **Code**: Not yet public  
 **Area**: Quantum Error Correction / Neural Compression & Hardware Deployment  
-**Keywords**: Surface Code, Neural Decoder, FPGA, INT4 Quantization, Inductive Bias
+**Keywords**: Surface Code, Neural Decoder, FPGA, INT4 Quantization, Inductive Bias  
+**Web**: [https://en.papernotes.org/ICML2026/physics/rethink_the_role_of_neural_decoders_in_quantum_error_correction/](https://en.papernotes.org/ICML2026/physics/rethink_the_role_of_neural_decoders_in_quantum_error_correction/)  
 
 ## TL;DR
 This paper systematically re-evaluates five types of neural decoders (MLP, 3D-CNN, TCN, Transformer, and GNN) on surface codes with $d\le9$. By integrating "quantization + pruning + FPGA resource modeling" as first-class citizens into the training pipeline, the study concludes that contemporary decoding performance is dominated by data volume rather than architectural complexity, and that INT4 + QAT is a necessary prerequisite for achieving microsecond-level real-time decoding.

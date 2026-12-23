@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7a078a37f556de69
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/scalable_spatio-temporal_se3_diffusion_for_long-horizon_protein_dynamics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/scalable_spatio-temporal_se3_diffusion_for_long-horizon_protein_dynamics/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scalable Spatio-Temporal SE(3) Diffusion for Long-Horizon Protein Dynamics
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.02128](https://arxiv.org/abs/2602.02128)  
 **Code**: [https://bytedance-seed.github.io/ConfRover/starmd](https://bytedance-seed.github.io/ConfRover/starmd)  
 **Area**: Computational Biology  
-**Keywords**: Protein Conformation Generation, SE(3) Diffusion Model, Spatio-Temporal Attention, Autoregressive Trajectory Generation, Molecular Dynamics Acceleration
+**Keywords**: Protein Conformation Generation, SE(3) Diffusion Model, Spatio-Temporal Attention, Autoregressive Trajectory Generation, Molecular Dynamics Acceleration  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/scalable_spatio-temporal_se3_diffusion_for_long-horizon_protein_dynamics/](https://en.papernotes.org/ICLR2026/computational_biology/scalable_spatio-temporal_se3_diffusion_for_long-horizon_protein_dynamics/)  
 
 ## TL;DR
 Ours proposes STAR-MD, an SE(3)-equivariant causal diffusion Transformer that achieves microsecond-scale protein dynamics trajectory generation through joint spatio-temporal attention and contextual noise perturbation. It achieves SOTA across all metrics on the ATLAS benchmark and stably extrapolates to microsecond time scales unseen during training.

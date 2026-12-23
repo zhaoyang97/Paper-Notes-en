@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e14e5c7eae481b83
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_efficiency/efficient_training-free_multi-token_prediction_via_embedding-space_probing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_efficiency/efficient_training-free_multi-token_prediction_via_embedding-space_probing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Training-Free Multi-Token Prediction via Embedding-Space Probing
 
 **Conference**: ICML 2026  
 **arXiv**: [2603.17942](https://arxiv.org/abs/2603.17942)  
 **Code**: TBD  
 **Area**: LLM Efficiency / Speculative Decoding / Multi-token Prediction  
-**Keywords**: Multi-token prediction, training-free, embedding-space probing, speculative decoding, dynamic draft tree
+**Keywords**: Multi-token prediction, training-free, embedding-space probing, speculative decoding, dynamic draft tree  
+**Web**: [https://en.papernotes.org/ICML2026/llm_efficiency/efficient_training-free_multi-token_prediction_via_embedding-space_probing/](https://en.papernotes.org/ICML2026/llm_efficiency/efficient_training-free_multi-token_prediction_via_embedding-space_probing/)  
 
 ## TL;DR
 This paper proposes ESP (Embedding-Space Probing): without modifying any weights or training auxiliary models, it injects "mean prompt embeddings" as mask tokens into the input sequence of a frozen LLM. It probes multiple future tokens simultaneously in a single forward pass and uses the base model itself for lossless speculative verification. On LLaMA3 / Qwen3, it achieves 7–11% higher average acceptance length and 15–19% higher throughput than similar training-free baselines (LADE / STAND / PLD).

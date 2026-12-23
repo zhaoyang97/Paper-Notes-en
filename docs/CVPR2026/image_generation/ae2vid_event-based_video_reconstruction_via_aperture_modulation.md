@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 99326aaa2965db54
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/ae2vid_event-based_video_reconstruction_via_aperture_modulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/ae2vid_event-based_video_reconstruction_via_aperture_modulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # AE2VID: Event-based Video Reconstruction via Aperture Modulation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bai_AE2VID_Event-based_Video_Reconstruction_via_Aperture_Modulation_CVPR_2026_paper.html)  
 **Code**: https://github.com/a1henu/AE2VID/ (Available, to be open-sourced)  
 **Area**: Image/Video Restoration · Event Camera  
-**Keywords**: Event camera, video reconstruction, aperture modulation, bidirectional recurrent network, high dynamic range
+**Keywords**: Event camera, video reconstruction, aperture modulation, bidirectional recurrent network, high dynamic range  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/ae2vid_event-based_video_reconstruction_via_aperture_modulation/](https://en.papernotes.org/CVPR2026/image_generation/ae2vid_event-based_video_reconstruction_via_aperture_modulation/)  
 
 ## TL;DR
 Addressing the pain points where event-based video reconstruction fails in static regions and suffers from error accumulation when relying solely on sparse motion events, this paper actively modulates the aperture periodically. This "passively triggers" dense events even in static regions, allowing for the resolution of dense intensity reference maps. A dual-network architecture (AENet for aperture events and MENet for bidirectional fusion of motion events) is then used to reconstruct high-speed HDR video, achieving a 27.4% reduction in MSE compared to the SOTA on EvAid.

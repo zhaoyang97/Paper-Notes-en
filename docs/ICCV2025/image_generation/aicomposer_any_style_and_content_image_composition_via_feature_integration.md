@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5fb0223ef4849328
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/aicomposer_any_style_and_content_image_composition_via_feature_integration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/aicomposer_any_style_and_content_image_composition_via_feature_integration/) for clean math rendering, diagrams, and cross-venue search.
+
 # AIComposer: Any Style and Content Image Composition via Feature Integration
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.20721](https://arxiv.org/abs/2507.20721)  
 **Code**: [https://github.com/sherlhw/AIComposer](https://github.com/sherlhw/AIComposer)  
 **Area**: Diffusion Models / Image Composition
-**Keywords**: Cross-domain image composition, text-prompt-free, CLIP feature fusion, local cross-attention, diffusion model inversion
+**Keywords**: Cross-domain image composition, text-prompt-free, CLIP feature fusion, local cross-attention, diffusion model inversion  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/aicomposer_any_style_and_content_image_composition_via_feature_integration/](https://en.papernotes.org/ICCV2025/image_generation/aicomposer_any_style_and_content_image_composition_via_feature_integration/)  
 
 ## TL;DR
 

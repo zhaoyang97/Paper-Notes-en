@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 18b230dd808f2bda
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/unirain_unified_image_deraining_rag_dataset_distillation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/unirain_unified_image_deraining_rag_dataset_distillation/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniRain: Unified Image Deraining with RAG-based Dataset Distillation and Multi-objective Reweighted Optimization
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 18b230dd808f2bda
 **Code**: [https://github.com/QianfengY/UniRain](https://github.com/QianfengY/UniRain)  
 **Area**: Image Restoration / Image Deraining  
 **Keywords**: Unified Deraining, RAG Data Distillation, Multi-objective Optimization, Mixture of Experts, Day/Night  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/unirain_unified_image_deraining_rag_dataset_distillation/](https://en.papernotes.org/CVPR2026/image_restoration/unirain_unified_image_deraining_rag_dataset_distillation/)  
 
 ## TL;DR
 

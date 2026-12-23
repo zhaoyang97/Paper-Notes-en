@@ -14,12 +14,16 @@ date: 2026-11-10
 content_hash: e260d89ce3720c2e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/model_compression/counterfactual_constraint_conditioned_on_policy_distillation_for_multi_constra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/model_compression/counterfactual_constraint_conditioned_on_policy_distillation_for_multi_constra/) for clean math rendering, diagrams, and cross-venue search.
+
 # Counterfactual Constraint-Conditioned On-Policy Distillation for Multi-Constraint Instruction Following
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1037/)  
 **Area**: Model Compression  
-**Keywords**: On-Policy Distillation, Multi-Constraint Instruction Following, Counterfactual Scoring, Reward Shaping, Reinforcement Learning
+**Keywords**: On-Policy Distillation, Multi-Constraint Instruction Following, Counterfactual Scoring, Reward Shaping, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/EMNLP2026/model_compression/counterfactual_constraint_conditioned_on_policy_distillation_for_multi_constra/](https://en.papernotes.org/EMNLP2026/model_compression/counterfactual_constraint_conditioned_on_policy_distillation_for_multi_constra/)  
 
 ## TL;DR
 To alleviate constraint dilution in on-policy distillation where a frozen teacher's probability mass is stretched over joint prompt requirements, CC-OPD forces the teacher to rescore the student's rollout under leave-one-out constraint contexts, extracting dense per-constraint token-level likelihood differences as a clipped shaping reward that allows a 1.5B student to surpass its 7B RL-trained teacher.

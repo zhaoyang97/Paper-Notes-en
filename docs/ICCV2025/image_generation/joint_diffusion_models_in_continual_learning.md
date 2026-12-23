@@ -9,7 +9,12 @@ date: 2026-05-08
 content_hash: e728ca452bbea308
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/joint_diffusion_models_in_continual_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/joint_diffusion_models_in_continual_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Joint Diffusion Models in Continual Learning
+
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/joint_diffusion_models_in_continual_learning/](https://en.papernotes.org/ICCV2025/image_generation/joint_diffusion_models_in_continual_learning/)  
 
 | Info | Content |
 |------|------|

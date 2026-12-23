@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 02afadee37c47111
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_agent/is_your_llm-based_multi-agent_a_reliable_real-world_planner_exploring_fraud_dete/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_agent/is_your_llm-based_multi-agent_a_reliable_real-world_planner_exploring_fraud_dete/) for clean math rendering, diagrams, and cross-venue search.
+
 # Is Your LLM-Based Multi-Agent a Reliable Real-World Planner? Exploring Fraud Detection in Travel Planning
 
 **Conference**: ICML 2025 (Workshop MAS)  
 **arXiv**: [2505.16557](https://arxiv.org/abs/2505.16557)  
 **Code**: None  
 **Area**: LLM Agent  
-**Keywords**: multi-agent planning, fraud detection, travel planning, LLM reliability, evaluation benchmark
+**Keywords**: multi-agent planning, fraud detection, travel planning, LLM reliability, evaluation benchmark  
+**Web**: [https://en.papernotes.org/ICML2025/llm_agent/is_your_llm-based_multi-agent_a_reliable_real-world_planner_exploring_fraud_dete/](https://en.papernotes.org/ICML2025/llm_agent/is_your_llm-based_multi-agent_a_reliable_real-world_planner_exploring_fraud_dete/)  
 
 ## TL;DR
 

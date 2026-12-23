@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 77e22b45665be73a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/on_the_sample_complexity_of_differentially_private_policy_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/on_the_sample_complexity_of_differentially_private_policy_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Sample Complexity of Differentially Private Policy Optimization
 
 **Conference**: NeurIPS 2025
@@ -22,7 +25,8 @@ content_hash: 77e22b45665be73a
 **Authors**: Yi He (Wayne State University), Xingyu Zhou (Wayne State University)
 **Code**: Not available  
 **Area**: AI Safety
-**Keywords**: Differential Privacy, Policy Optimization, Sample Complexity, Reinforcement Learning, Privacy Protection
+**Keywords**: Differential Privacy, Policy Optimization, Sample Complexity, Reinforcement Learning, Privacy Protection  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/on_the_sample_complexity_of_differentially_private_policy_optimization/](https://en.papernotes.org/NeurIPS2025/llm_safety/on_the_sample_complexity_of_differentially_private_policy_optimization/)  
 
 ## TL;DR
 

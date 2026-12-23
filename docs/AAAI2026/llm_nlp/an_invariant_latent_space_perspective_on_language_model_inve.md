@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 175f0ad0b3451d3d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_nlp/an_invariant_latent_space_perspective_on_language_model_inve/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_nlp/an_invariant_latent_space_perspective_on_language_model_inve/) for clean math rendering, diagrams, and cross-venue search.
+
 # An Invariant Latent Space Perspective on Language Model Inversion
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.19569v1](https://arxiv.org/abs/2511.19569v1)  
 **Code**: [https://github.com/yyy01/Invariant_Attacker](https://github.com/yyy01/Invariant_Attacker)  
 **Area**: AI Security / LLM Privacy Attacks
-**Keywords**: language model inversion, privacy attack, invariant latent space, prompt recovery, contrastive learning
+**Keywords**: language model inversion, privacy attack, invariant latent space, prompt recovery, contrastive learning  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_nlp/an_invariant_latent_space_perspective_on_language_model_inve/](https://en.papernotes.org/AAAI2026/llm_nlp/an_invariant_latent_space_perspective_on_language_model_inve/)  
 
 ## TL;DR
 This paper proposes the Invariant Latent Space Hypothesis (ILSH), which reframes the LLM inversion problem as reusing the LLM's own latent space. The Inv²A framework is designed to map outputs to denoised pseudo-representations via a lightweight inverse encoder, which are then decoded by a frozen LLM to recover hidden prompts. Inv²A achieves an average BLEU improvement of 4.77% across 9 datasets and attains comparable performance with only 20% of the training data.

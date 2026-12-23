@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eb91287fb7a168e3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/mastering_negation_boosting_grounding_models_via_grouped_opposition-based_learni/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/mastering_negation_boosting_grounding_models_via_grouped_opposition-based_learni/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mastering Negation: Boosting Grounding Models via Grouped Opposition-Based Learning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12606](https://arxiv.org/abs/2603.12606)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM  
-**Keywords**: visual grounding, negation understanding, opposition-based learning, negative semantics, efficient fine-tuning
+**Keywords**: visual grounding, negation understanding, opposition-based learning, negative semantics, efficient fine-tuning  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/mastering_negation_boosting_grounding_models_via_grouped_opposition-based_learni/](https://en.papernotes.org/CVPR2025/multimodal_vlm/mastering_negation_boosting_grounding_models_via_grouped_opposition-based_learni/)  
 
 ## TL;DR
 

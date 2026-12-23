@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3eb1bc7a5fce308e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/avatar_forcing_real-time_interactive_head_avatar_generation_for_natural_conversa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/avatar_forcing_real-time_interactive_head_avatar_generation_for_natural_conversa/) for clean math rendering, diagrams, and cross-venue search.
+
 # Avatar Forcing: Real-Time Interactive Head Avatar Generation for Natural Conversation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2601.00664](https://arxiv.org/abs/2601.00664)  
 **Code**: https://taekyungki.github.io/AvatarForcing (Project Page)  
 **Area**: Human Understanding / Digital Human / Diffusion Models  
-**Keywords**: Interactive Digital Human, Diffusion Forcing, Causal Generation, Preference Optimization, Real-time Low Latency
+**Keywords**: Interactive Digital Human, Diffusion Forcing, Causal Generation, Preference Optimization, Real-time Low Latency  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/avatar_forcing_real-time_interactive_head_avatar_generation_for_natural_conversa/](https://en.papernotes.org/CVPR2026/human_understanding/avatar_forcing_real-time_interactive_head_avatar_generation_for_natural_conversa/)  
 
 ## TL;DR
 The authors upgrade "talking head generation" from unidirectional broadcasting to genuine bidirectional conversation. By utilizing causal diffusion forcing in the motion latent space, the model receives user audio/motion while auto-regressively generating avatar head movements. Combined with KV caching, the latency is reduced to ~500ms (6.8x faster than baselines). Furthermore, a label-free DPO (Direct Preference Optimization), which generates negative samples by "dropping user conditions," enables the avatar to learn expressive reactions like nodding and smiling, achieving over an 80% preference rate against the strongest baseline in human evaluations.

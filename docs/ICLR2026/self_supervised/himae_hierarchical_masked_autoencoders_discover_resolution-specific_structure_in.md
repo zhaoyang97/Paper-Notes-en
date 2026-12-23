@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: fcec4272fabb3a58
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/himae_hierarchical_masked_autoencoders_discover_resolution-specific_structure_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/himae_hierarchical_masked_autoencoders_discover_resolution-specific_structure_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # HiMAE: Hierarchical Masked Autoencoders Discover Resolution-Specific Structure in Wearable Time Series
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: fcec4272fabb3a58
 **Code**: TBD  
 **Area**: Self-Supervised Representation Learning / Wearable Physiological Time Series  
 **Keywords**: Masked Autoencoders, Hierarchical Convolution, U-Net, Multi-resolution Representations, PPG, Edge Inference  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/himae_hierarchical_masked_autoencoders_discover_resolution-specific_structure_in/](https://en.papernotes.org/ICLR2026/self_supervised/himae_hierarchical_masked_autoencoders_discover_resolution-specific_structure_in/)  
 
 ## TL;DR
 HiMAE integrates masked autoencoders into a U-Net-style hierarchical 1D CNN, allowing intermediate layers to naturally correspond to embeddings at different temporal resolutions. This transforms "resolution" from a hyperparameter into a probe-based diagnostic tool, while the model is small enough to perform sub-millisecond inference on smartwatch CPUs.

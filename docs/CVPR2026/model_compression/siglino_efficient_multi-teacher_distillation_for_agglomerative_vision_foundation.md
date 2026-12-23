@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 08c0a833e4377505
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/siglino_efficient_multi-teacher_distillation_for_agglomerative_vision_foundation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/siglino_efficient_multi-teacher_distillation_for_agglomerative_vision_foundation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SigLino: Efficient Multi-Teacher Distillation for Agglomerative Vision Foundation Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chaybouti_SigLino_Efficient_Multi-Teacher_Distillation_for_Agglomerative_Vision_Foundation_Models_CVPR_2026_paper.html)  
 **Code**: Project page sofianchay.github.io/amoe (Releasing OpenLVD200M dataset + 5 distillation checkpoints)  
 **Area**: Model Compression / Multi-Teacher Knowledge Distillation  
-**Keywords**: Multi-Teacher Distillation, Agglomerative Vision Foundation Models, Relation Distillation, Token-Balanced Batching, MoE
+**Keywords**: Multi-Teacher Distillation, Agglomerative Vision Foundation Models, Relation Distillation, Token-Balanced Batching, MoE  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/siglino_efficient_multi-teacher_distillation_for_agglomerative_vision_foundation/](https://en.papernotes.org/CVPR2026/model_compression/siglino_efficient_multi-teacher_distillation_for_agglomerative_vision_foundation/)  
 
 ## TL;DR
 SigLino systematically studies the data efficiency of distilling multiple vision foundation models (SigLIP2 + DINOv3) into a single agglomerative student model. It proposes a three-part suite including asymmetric relation knowledge distillation (ARKD), token-balanced batching, and hierarchical clustering data filtering. Using only 200M images (approximately 1/4.7 of the token budget of RADIO), it outperforms the same-sized RADIOv2.5 in classification, retrieval, and segmentation. Furthermore, the resulting student is directly utilized to initialize the vision experts in early-fusion grounding VLMs.

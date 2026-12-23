@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: c2562a5186cf9d5f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/beyond_ground-truth_leveraging_image_quality_priors_for_real-world_image_restora/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/beyond_ground-truth_leveraging_image_quality_priors_for_real-world_image_restora/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Ground-Truth: Leveraging Image Quality Priors for Real-World Image Restoration
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.29773](https://arxiv.org/abs/2603.29773)  
 **Code**: [https://github.com/fengyang1399-pixel/IQPIR](https://github.com/fengyang1399-pixel/IQPIR)  
 **Area**: Image Restoration  
-**Keywords**: Image Restoration, Image Quality Prior, Dual Codebook, NR-IQA, Quality Conditioning
+**Keywords**: Image Restoration, Image Quality Prior, Dual Codebook, NR-IQA, Quality Conditioning  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/beyond_ground-truth_leveraging_image_quality_priors_for_real-world_image_restora/](https://en.papernotes.org/CVPR2026/image_restoration/beyond_ground-truth_leveraging_image_quality_priors_for_real-world_image_restora/)  
 
 ## TL;DR
 The IQPIR framework is proposed, which introduces Image Quality Priors (IQP) from pre-trained NR-IQA models as conditioning signals. Through three mechanisms—a quality-conditioned Transformer, a dual-codebook structure, and quality optimization in discrete representation space—the model guides the restoration process toward the highest perceptual quality, comprehensively outperforming SOTA on tasks such as blind face restoration.

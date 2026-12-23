@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e94f090a6d227b8f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_restoration/coloring_the_noise_adversarial_sobolev_alignment_for_faithful_image_super_resolu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_restoration/coloring_the_noise_adversarial_sobolev_alignment_for_faithful_image_super_resolu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Coloring the Noise: Adversarial Sobolev Alignment for Faithful Image Super Resolution
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: e94f090a6d227b8f
 **Code**: https://github.com/wafer-bob/ASASR  
 **Area**: Image Restoration  
 **Keywords**: Image Super-Resolution, Sobolev Space, DPO Alignment, Adversarial Learning, Spectral Consistency  
+**Web**: [https://en.papernotes.org/ICML2026/image_restoration/coloring_the_noise_adversarial_sobolev_alignment_for_faithful_image_super_resolu/](https://en.papernotes.org/ICML2026/image_restoration/coloring_the_noise_adversarial_sobolev_alignment_for_faithful_image_super_resolu/)  
 
 ## TL;DR
 

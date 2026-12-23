@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8bb5612178caf29b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_alignment/f-tis_harnessing_diverse_models_in_collaborative_grpo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_alignment/f-tis_harnessing_diverse_models_in_collaborative_grpo/) for clean math rendering, diagrams, and cross-venue search.
+
 # F-TIS: Harnessing Diverse Models in Collaborative GRPO
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.22537](https://arxiv.org/abs/2605.22537)  
 **Code**: None  
 **Area**: Reinforcement Learning / LLM Post-training / Decentralized Training  
-**Keywords**: GRPO, Decentralized RL, Heterogeneous Model Collaboration, Importance Sampling, Truncation + Filtering
+**Keywords**: GRPO, Decentralized RL, Heterogeneous Model Collaboration, Importance Sampling, Truncation + Filtering  
+**Web**: [https://en.papernotes.org/ICML2026/llm_alignment/f-tis_harnessing_diverse_models_in_collaborative_grpo/](https://en.papernotes.org/ICML2026/llm_alignment/f-tis_harnessing_diverse_models_in_collaborative_grpo/)  
 
 ## TL;DR
 F-TIS combines "Truncated Importance Sampling (TIS)" with "filtering negative advantage off-policy samples based on KL thresholds" into a single GRPO loss. This allows multiple LLMs—varying in size, expertise, or trainable parameter subsets—to exchange samples during a single decentralized GRPO training session. The approach achieves convergence comparable to pure on-policy training and delivers up to a +12% performance gain on OOD math tasks.

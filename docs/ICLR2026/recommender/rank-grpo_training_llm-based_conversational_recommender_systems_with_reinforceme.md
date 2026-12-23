@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 065e5e43c0a502e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/recommender/rank-grpo_training_llm-based_conversational_recommender_systems_with_reinforceme/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/recommender/rank-grpo_training_llm-based_conversational_recommender_systems_with_reinforceme/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rank-GRPO: Training LLM-based Conversational Recommender Systems with Reinforcement Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Xgw2D9cALS](https://openreview.net/forum?id=Xgw2D9cALS)  
 **Code**: https://github.com/yaochenzhu/Rank-GRPO  
 **Area**: Recommender Systems / RLHF Alignment / LLM Reasoning  
-**Keywords**: Conversational Recommendation, GRPO, RL Alignment, Ranking Reward, Behavior Cloning
+**Keywords**: Conversational Recommendation, GRPO, RL Alignment, Ranking Reward, Behavior Cloning  
+**Web**: [https://en.papernotes.org/ICLR2026/recommender/rank-grpo_training_llm-based_conversational_recommender_systems_with_reinforceme/](https://en.papernotes.org/ICLR2026/recommender/rank-grpo_training_llm-based_conversational_recommender_systems_with_reinforceme/)  
 
 ## TL;DR
 This paper proposes the ConvRec-R1 two-stage framework to train LLM-based conversational recommender systems: first, a Remap–Reflect–Adjust distillation pipeline is used to generate high-quality demonstrations from a black-box teacher that are "grounded within the target catalog" for SFT warmup; then, Rank-GRPO (recrafting GRPO to treat "each rank" in the recommendation list as an action unit) is applied for RL alignment. This allows small models (0.5B–3B) to converge faster on REDDIT-V2 in terms of Recall/NDCG and match or even exceed GPT-4o.

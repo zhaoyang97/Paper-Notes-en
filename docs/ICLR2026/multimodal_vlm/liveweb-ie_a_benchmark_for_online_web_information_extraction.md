@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 38653c34394840a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/liveweb-ie_a_benchmark_for_online_web_information_extraction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/liveweb-ie_a_benchmark_for_online_web_information_extraction/) for clean math rendering, diagrams, and cross-venue search.
+
 # LiveWeb-IE: A Benchmark For Online Web Information Extraction
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.13773](https://arxiv.org/abs/2603.13773)  
 **Code**: [GitHub](https://github.com/sbY99/LiveWeb-IE)  
 **Area**: Multimodal VLM  
-**Keywords**: Web Information Extraction, Online Evaluation, Visual Grounding, XPath Generation, Multimodal Agent
+**Keywords**: Web Information Extraction, Online Evaluation, Visual Grounding, XPath Generation, Multimodal Agent  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/liveweb-ie_a_benchmark_for_online_web_information_extraction/](https://en.papernotes.org/ICLR2026/multimodal_vlm/liveweb-ie_a_benchmark_for_online_web_information_extraction/)  
 
 ## TL;DR
 

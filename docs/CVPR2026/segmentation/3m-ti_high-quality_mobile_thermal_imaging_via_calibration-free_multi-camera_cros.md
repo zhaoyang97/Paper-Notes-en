@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3b3f6c53fa82be62
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/3m-ti_high-quality_mobile_thermal_imaging_via_calibration-free_multi-camera_cros/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/3m-ti_high-quality_mobile_thermal_imaging_via_calibration-free_multi-camera_cros/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3M-TI: High-Quality Mobile Thermal Imaging via Calibration-free Multi-Camera Cross-Modal Diffusion
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.19117](https://arxiv.org/abs/2511.19117)  
 **Code**: [GitHub](https://github.com/work-submit/3MTI)  
 **Area**: Image Segmentation  
-**Keywords**: Thermal image super-resolution, cross-modal diffusion, calibration-free fusion, RGB guidance, mobile thermal imaging
+**Keywords**: Thermal image super-resolution, cross-modal diffusion, calibration-free fusion, RGB guidance, mobile thermal imaging  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/3m-ti_high-quality_mobile_thermal_imaging_via_calibration-free_multi-camera_cros/](https://en.papernotes.org/CVPR2026/segmentation/3m-ti_high-quality_mobile_thermal_imaging_via_calibration-free_multi-camera_cros/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e80621263a1a1bc4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/where_computation_lives_inside_tabpfn_causal_localisation_of_attention_head_func/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/where_computation_lives_inside_tabpfn_causal_localisation_of_attention_head_func/) for clean math rendering, diagrams, and cross-venue search.
+
 # Where Computation Lives Inside TabPFN: Causal Localisation of Attention Head Function
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.12917](https://arxiv.org/abs/2606.12917)  
 **Code**: TBD  
 **Area**: Mechanistic Interpretability / Tabular Foundation Models  
-**Keywords**: TabPFN, Activation Patching, Attention Head Ablation, Attention Entropy, In-Context Learning (ICL)
+**Keywords**: TabPFN, Activation Patching, Attention Head Ablation, Attention Entropy, In-Context Learning (ICL)  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/where_computation_lives_inside_tabpfn_causal_localisation_of_attention_head_func/](https://en.papernotes.org/ICML2026/interpretability/where_computation_lives_inside_tabpfn_causal_localisation_of_attention_head_func/)  
 
 ## TL;DR
 This paper presents the first causal mechanistic analysis of the tabular foundation model TabPFN-2.5 using activation patching, ablation, and attention entropy. The study reveals that one of the three feature attention heads (Head 2) possesses a causal necessity $2\text{--}5\times$ greater at its peak layer than other heads, with the peak layer shifting based on task complexity. In contrast, other heads exhibit symmetric late-layer patterns. Furthermore, the failure of activation steering across samples suggests that pure ICL architectures lack "injectable stable task directions."

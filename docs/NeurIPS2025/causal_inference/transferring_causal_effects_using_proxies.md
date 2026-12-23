@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fbad294bc10ac0b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/causal_inference/transferring_causal_effects_using_proxies/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/causal_inference/transferring_causal_effects_using_proxies/) for clean math rendering, diagrams, and cross-venue search.
+
 # Transferring Causal Effects using Proxies
 
 **Conference**: NEURIPS2025
 **arXiv**: [2510.25924](https://arxiv.org/abs/2510.25924)  
 **Code**: [manueligal/proxy-intervention](https://github.com/manueligal/proxy-intervention)  
 **Area**: Causal Inference
-**Keywords**: proximal causal inference, domain adaptation, unobserved confounders, proxy variables, interventional distribution
+**Keywords**: proximal causal inference, domain adaptation, unobserved confounders, proxy variables, interventional distribution  
+**Web**: [https://en.papernotes.org/NeurIPS2025/causal_inference/transferring_causal_effects_using_proxies/](https://en.papernotes.org/NeurIPS2025/causal_inference/transferring_causal_effects_using_proxies/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 56706f8aa2edca83
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/spherical_leech_quantization_for_visual_tokenization_and_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/spherical_leech_quantization_for_visual_tokenization_and_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spherical Leech Quantization for Visual Tokenization and Generation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 56706f8aa2edca83
 **Code**: http://cs.stanford.edu/~yzz/npq/  
 **Area**: Image Generation / Visual tokenizer / Vector Quantization  
 **Keywords**: Non-parametric quantization, Lattice code, Leech lattice, Visual tokenizer, Ultra-large codebook autoregressive generation  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/spherical_leech_quantization_for_visual_tokenization_and_generation/](https://en.papernotes.org/CVPR2026/image_generation/spherical_leech_quantization_for_visual_tokenization_and_generation/)  
 
 ## TL;DR
 This paper unifies non-parametric quantization (NPQ) methods like LFQ, FSQ, and BSQ into the language of "lattice codes." It identifies that entropy regularization essentially performs lattice relocation. Consequently, based on the "densest sphere packing" principle, the authors derive $\Lambda_{24}$-SQ using the 24-dimensional Leech lattice. This pushes the visual codebook size to approximately 200,000, enabling tokenizer training without any entropy or commitment regularization. It also marks the first time a discrete visual autoregressive model achieves a near-oracle 1.82 gFID on ImageNet-1k using a ~200k codebook.

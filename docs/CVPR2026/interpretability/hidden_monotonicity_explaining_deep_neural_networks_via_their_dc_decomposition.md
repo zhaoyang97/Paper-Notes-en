@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 3a047ca79860bce7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/interpretability/hidden_monotonicity_explaining_deep_neural_networks_via_their_dc_decomposition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/interpretability/hidden_monotonicity_explaining_deep_neural_networks_via_their_dc_decomposition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hidden Monotonicity: Explaining Deep Neural Networks via their DC Decomposition
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zimmermann_Hidden_Monotonic_Explaining_Deep_Neural_Networks_via_their_DC_Decomposition_CVPR_2026_paper.html)  
 **Code**: Not public (code included in supplementary materials)  
 **Area**: Interpretability / Saliency Map Attribution  
-**Keywords**: Interpretability, DC Decomposition, Monotonic Networks, Saliency Maps, ReLU Decomposition
+**Keywords**: Interpretability, DC Decomposition, Monotonic Networks, Saliency Maps, ReLU Decomposition  
+**Web**: [https://en.papernotes.org/CVPR2026/interpretability/hidden_monotonicity_explaining_deep_neural_networks_via_their_dc_decomposition/](https://en.papernotes.org/CVPR2026/interpretability/hidden_monotonicity_explaining_deep_neural_networks_via_their_dc_decomposition/)  
 
 ## TL;DR
 This paper losslessly decomposes any pre-trained ReLU network into the difference of two "monotonic and convex" subnetworks $f=g-h$. By resolving the numerical explosion inherent in such decompositions, it introduces three attribution methods—SplitCAM, SplitLRP, and SplitGrad—setting new state-of-the-art (SOTA) results for saliency maps across faithfulness, localization, and robustness on VGG16 and ResNet18 (ImageNet-S).

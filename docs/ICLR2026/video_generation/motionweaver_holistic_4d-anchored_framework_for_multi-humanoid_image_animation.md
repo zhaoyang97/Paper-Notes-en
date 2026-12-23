@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 6daa8414e817d85d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/motionweaver_holistic_4d-anchored_framework_for_multi-humanoid_image_animation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/motionweaver_holistic_4d-anchored_framework_for_multi-humanoid_image_animation/) for clean math rendering, diagrams, and cross-venue search.
+
 # MotionWeaver: Holistic 4D-Anchored Framework for Multi-Humanoid Image Animation
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 6daa8414e817d85d
 **Code**: TBD  
 **Area**: Video Generation / Character Image Animation  
 **Keywords**: Multi-Humanoid Animation, 4D Representation, SMPL, Occlusion Modeling, Diffusion Transformer, Motion-Appearance Decoupling  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/motionweaver_holistic_4d-anchored_framework_for_multi-humanoid_image_animation/](https://en.papernotes.org/ICLR2026/video_generation/motionweaver_holistic_4d-anchored_framework_for_multi-humanoid_image_animation/)  
 
 ## TL;DR
 MotionWeaver extends character image animation from single-person to multi-humanoid (robots, anthropomorphic animals, game characters) scenes. By "extracting identity-agnostic unified motion representations + fusing motion and video latents in a shared 4D space + hierarchical 4D supervision," it effectively addresses identity confusion and occlusion in multi-character interactions.

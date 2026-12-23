@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 56defa02c790833f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/video_understanding/skelhcc_a_hyperbolic_clip-driven_cache_adaptation_framework_for_skeleton-based_o/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/video_understanding/skelhcc_a_hyperbolic_clip-driven_cache_adaptation_framework_for_skeleton-based_o/) for clean math rendering, diagrams, and cross-venue search.
+
 # SkelHCC: A Hyperbolic CLIP-Driven Cache Adaptation Framework for Skeleton-based One-Shot Action Recognition
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.03610](https://arxiv.org/abs/2606.03610)  
 **Code**: To be confirmed  
 **Area**: Video Understanding / Skeleton-based Action Recognition / One-Shot Learning  
-**Keywords**: Skeleton-based Action Recognition, One-Shot Learning, Hyperbolic CLIP, LLM-guided, Multi-granularity Cache
+**Keywords**: Skeleton-based Action Recognition, One-Shot Learning, Hyperbolic CLIP, LLM-guided, Multi-granularity Cache  
+**Web**: [https://en.papernotes.org/ICML2026/video_understanding/skelhcc_a_hyperbolic_clip-driven_cache_adaptation_framework_for_skeleton-based_o/](https://en.papernotes.org/ICML2026/video_understanding/skelhcc_a_hyperbolic_clip-driven_cache_adaptation_framework_for_skeleton-based_o/)  
 
 ## TL;DR
 SkelHCC maps CLIP to Hyperbolic space to explicitly align skeleton-language representations across three granularities: "Joint → Body Part → Full Body." It utilizes LLM-generated body part importance masks for training-free multi-granularity voting cache inference, achieving a 9% improvement over Prev. SOTA on NTU120 one-shot action recognition with only 0.5M trainable parameters.

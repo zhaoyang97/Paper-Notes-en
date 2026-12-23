@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: d6218b1f154264ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/lost_in_time_a_meta-learning_framework_for_time-shift-tolerant_physiological_sig/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/lost_in_time_a_meta-learning_framework_for_time-shift-tolerant_physiological_sig/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lost in Time? A Meta-Learning Framework for Time-Shift-Tolerant Physiological Signal Transformation
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.21500](https://arxiv.org/abs/2511.21500)  
 **Code**: [GitHub](https://github.com/HQ-LV/ShiftSyncNet)  
 **Area**: Physiological Signal Processing / Time Series Transformation
-**Keywords**: Meta-Learning, Time-Shift Correction, Fourier Phase Shift, Noisy Label Learning, Physiological Signal Waveform Transformation
+**Keywords**: Meta-Learning, Time-Shift Correction, Fourier Phase Shift, Noisy Label Learning, Physiological Signal Waveform Transformation  
+**Web**: [https://en.papernotes.org/AAAI2026/others/lost_in_time_a_meta-learning_framework_for_time-shift-tolerant_physiological_sig/](https://en.papernotes.org/AAAI2026/others/lost_in_time_a_meta-learning_framework_for_time-shift-tolerant_physiological_sig/)  
 
 ## TL;DR
 

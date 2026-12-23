@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8e06f664efc9dd97
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/causal_inference/transformer-based_spatial-temporal_counterfactual_outcomes_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/causal_inference/transformer-based_spatial-temporal_counterfactual_outcomes_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Transformer-Based Spatial-Temporal Counterfactual Outcomes Estimation
 
 **Conference**: ICML2025  
 **arXiv**: [2506.21154](https://arxiv.org/abs/2506.21154)  
 **Code**: Yes (links attached in paper)  
 **Area**: Causal Inference  
-**Keywords**: Causal Inference, Counterfactual Outcome Estimation, Spatial-Temporal Data, Transformer, Inverse Probability Weighting, Spatial Point Process
+**Keywords**: Causal Inference, Counterfactual Outcome Estimation, Spatial-Temporal Data, Transformer, Inverse Probability Weighting, Spatial Point Process  
+**Web**: [https://en.papernotes.org/ICML2025/causal_inference/transformer-based_spatial-temporal_counterfactual_outcomes_estimation/](https://en.papernotes.org/ICML2025/causal_inference/transformer-based_spatial-temporal_counterfactual_outcomes_estimation/)  
 
 ## TL;DR
 

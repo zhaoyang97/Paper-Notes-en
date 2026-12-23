@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5d3145d5a758d10f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/flexicodec_a_dynamic_neural_audio_codec_for_low_frame_rates/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/flexicodec_a_dynamic_neural_audio_codec_for_low_frame_rates/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlexiCodec: A Dynamic Neural Audio Codec for Low Frame Rates
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.00981](https://arxiv.org/abs/2510.00981)  
 **Code**: [amphionteam/flexicodec](https://github.com/amphionteam/flexicodec)  
 **Area**: Speech & Audio  
-**Keywords**: Neural Audio Codec, Dynamic Frame Rate, Low Frame Rate, Speech Tokenization, TTS
+**Keywords**: Neural Audio Codec, Dynamic Frame Rate, Low Frame Rate, Speech Tokenization, TTS  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/flexicodec_a_dynamic_neural_audio_codec_for_low_frame_rates/](https://en.papernotes.org/ICLR2026/audio_speech/flexicodec_a_dynamic_neural_audio_codec_for_low_frame_rates/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f11bf4d600d1f7a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/hallucination/locate-then-sparsify_attribution_guided_sparse_strategy_for_visual_hallucination/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/hallucination/locate-then-sparsify_attribution_guided_sparse_strategy_for_visual_hallucination/) for clean math rendering, diagrams, and cross-venue search.
+
 # Locate-then-Sparsify: Attribution Guided Sparse Strategy for Visual Hallucination Mitigation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.16284](https://arxiv.org/abs/2603.16284)  
 **Code**: [https://github.com/huttersadan/LTS-FS](https://github.com/huttersadan/LTS-FS)  
 **Area**: Hallucination Detection  
-**Keywords**: Visual Hallucination, Feature Steering, Layer-wise Attribution, Sparse Adjustment, LVLM
+**Keywords**: Visual Hallucination, Feature Steering, Layer-wise Attribution, Sparse Adjustment, LVLM  
+**Web**: [https://en.papernotes.org/CVPR2026/hallucination/locate-then-sparsify_attribution_guided_sparse_strategy_for_visual_hallucination/](https://en.papernotes.org/CVPR2026/hallucination/locate-then-sparsify_attribution_guided_sparse_strategy_for_visual_hallucination/)  
 
 ## TL;DR
 The authors propose the LTS-FS (Locate-Then-Sparsify for Feature Steering) framework, which utilizes a causal intervention attribution method to locate hallucination-related layers. It applies layer-wise sparse control of feature steering intensity based on attribution scores, effectively mitigating LVLM hallucinations while preserving model generalization.

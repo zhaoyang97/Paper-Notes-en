@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8c4978e06049d773
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_understanding/langsplatv2_high-dimensional_3d_language_gaussian_splatting_with_450_fps/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_understanding/langsplatv2_high-dimensional_3d_language_gaussian_splatting_with_450_fps/) for clean math rendering, diagrams, and cross-venue search.
+
 # LangSplatV2: High-dimensional 3D Language Gaussian Splatting with 450+ FPS
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.07136](https://arxiv.org/abs/2507.07136)  
 **Code**: [Project Page](https://langsplat-v2.github.io)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D language field, Gaussian splatting, sparse coding, real-time inference, open-vocabulary query
+**Keywords**: 3D language field, Gaussian splatting, sparse coding, real-time inference, open-vocabulary query  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_understanding/langsplatv2_high-dimensional_3d_language_gaussian_splatting_with_450_fps/](https://en.papernotes.org/NeurIPS2025/3d_understanding/langsplatv2_high-dimensional_3d_language_gaussian_splatting_with_450_fps/)  
 
 ## TL;DR
 

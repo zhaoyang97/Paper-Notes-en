@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7d572b2016df4688
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/depth_stereo/simulating_dual-pixel_images_from_ray_tracing_for_depth_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/depth_stereo/simulating_dual-pixel_images_from_ray_tracing_for_depth_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Simulating Dual-Pixel Images From Ray Tracing For Depth Estimation
 
 **Conference**: ICCV2025
 **arXiv**: [2503.11213](https://arxiv.org/abs/2503.11213)  
 **Code**: [GitHub](https://github.com/LinYark/Sdirt)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: dual-pixel, depth estimation, ray tracing, PSF simulation, domain gap
+**Keywords**: dual-pixel, depth estimation, ray tracing, PSF simulation, domain gap  
+**Web**: [https://en.papernotes.org/ICCV2025/depth_stereo/simulating_dual-pixel_images_from_ray_tracing_for_depth_estimation/](https://en.papernotes.org/ICCV2025/depth_stereo/simulating_dual-pixel_images_from_ray_tracing_for_depth_estimation/)  
 
 ## TL;DR
 

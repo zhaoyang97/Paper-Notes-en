@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 553e3c18a950107f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/self_supervised/task-agnostic_guided_feature_expansion_for_class-incremental_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/self_supervised/task-agnostic_guided_feature_expansion_for_class-incremental_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Task-Agnostic Guided Feature Expansion for Class-Incremental Learning
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.00823](https://arxiv.org/abs/2503.00823)  
 **Code**: [GitHub](https://github.com/bwnzheng/TagFex_CVPR2025)  
 **Area**: Others  
-**Keywords**: Class-Incremental Learning, Feature Expansion, Task-Agnostic Features, Self-Supervised Learning, Feature Collisions
+**Keywords**: Class-Incremental Learning, Feature Expansion, Task-Agnostic Features, Self-Supervised Learning, Feature Collisions  
+**Web**: [https://en.papernotes.org/CVPR2025/self_supervised/task-agnostic_guided_feature_expansion_for_class-incremental_learning/](https://en.papernotes.org/CVPR2025/self_supervised/task-agnostic_guided_feature_expansion_for_class-incremental_learning/)  
 
 ## TL;DR
 

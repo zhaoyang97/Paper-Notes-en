@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d61ea7841e5fd74d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/segmentation/lift_a_surprisingly_simple_lightweight_feature_transform_for_dense_vit_descripto/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/segmentation/lift_a_surprisingly_simple_lightweight_feature_transform_for_dense_vit_descripto/) for clean math rendering, diagrams, and cross-venue search.
+
 # LiFT: A Surprisingly Simple Lightweight Feature Transform for Dense ViT Descriptors
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.14625](https://arxiv.org/abs/2403.14625)  
 **Code**: [Project Page](https://github.com/saksham-s/LiFT)  
 **Area**: Image Segmentation / Feature Densification  
-**Keywords**: ViT Feature Enhancement, Self-Supervised Learning, Feature Upsampling, Dense Prediction, Lightweight Module
+**Keywords**: ViT Feature Enhancement, Self-Supervised Learning, Feature Upsampling, Dense Prediction, Lightweight Module  
+**Web**: [https://en.papernotes.org/ECCV2024/segmentation/lift_a_surprisingly_simple_lightweight_feature_transform_for_dense_vit_descripto/](https://en.papernotes.org/ECCV2024/segmentation/lift_a_surprisingly_simple_lightweight_feature_transform_for_dense_vit_descripto/)  
 
 ## TL;DR
 

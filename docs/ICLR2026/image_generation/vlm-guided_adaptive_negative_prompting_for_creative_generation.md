@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 83472d7ec2cc886d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/vlm-guided_adaptive_negative_prompting_for_creative_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/vlm-guided_adaptive_negative_prompting_for_creative_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # VLM-Guided Adaptive Negative Prompting for Creative Generation
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=JzA6d2II4Q](https://openreview.net/forum?id=JzA6d2II4Q)  
 **Code**: To be released  
 **Area**: Image Generation / Multimodal Feedback Control  
-**Keywords**: Creative Generation, T2I Diffusion Models, VLM Feedback, Negative Prompting, Inference-time Control
+**Keywords**: Creative Generation, T2I Diffusion Models, VLM Feedback, Negative Prompting, Inference-time Control  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/vlm-guided_adaptive_negative_prompting_for_creative_generation/](https://en.papernotes.org/ICLR2026/image_generation/vlm-guided_adaptive_negative_prompting_for_creative_generation/)  
 
 ## TL;DR
 This paper proposes a training-free VLM-guided adaptive negative prompting method that continuously identifies conventional concepts emerging in the image during the diffusion denoising process and accumulates them into negative prompts to push the generation trajectory away, thereby generating novel images that still belong to the target category.

@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 1002c8d390f29597
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/global_underwater_geolocation_from_time-lapse_polarization_imagery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/global_underwater_geolocation_from_time-lapse_polarization_imagery/) for clean math rendering, diagrams, and cross-venue search.
+
 # Global Underwater Geolocation from Time-Lapse Polarization Imagery
 
 **Conference**: CVPR 2026  
@@ -21,6 +24,7 @@ content_hash: 1002c8d390f29597
 **Code**: None (The paper states a new benchmark dataset will be released)  
 **Area**: Underwater Vision / Polarization Imaging / Geolocation  
 **Keywords**: Underwater Geolocation, Sky Polarization, Solar Elevation, Physically-guided Synthesis, Transformer  
+**Web**: [https://en.papernotes.org/CVPR2026/others/global_underwater_geolocation_from_time-lapse_polarization_imagery/](https://en.papernotes.org/CVPR2026/others/global_underwater_geolocation_from_time-lapse_polarization_imagery/)  
 
 ## TL;DR
 By using a single underwater polarization camera to capture a time-lapse sequence looking up at the sky with UTC timestamps, this work employs "physically-guided synthesis of 2.8 million training sequences + a two-stage Transformer to first reconstruct the solar elevation curve and then regress latitude and longitude." This reduces the median cross-site (unseen waters) localization error from the SOTA of approximately 3000 km to approximately 500 km, an improvement of nearly 8x.

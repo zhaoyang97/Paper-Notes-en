@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 2c43da4a182059ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/revisiting_self-consistency_from_dynamic_distributional_alignment_perspective_on/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/revisiting_self-consistency_from_dynamic_distributional_alignment_perspective_on/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting Self-Consistency from Dynamic Distributional Alignment Perspective on Answer Aggregation
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.19830](https://arxiv.org/abs/2502.19830)  
 **Code**: None  
 **Area**: LLM Reasoning  
-**Keywords**: self-consistency, temperature calibration, distributional alignment, confidence-driven, reasoning
+**Keywords**: self-consistency, temperature calibration, distributional alignment, confidence-driven, reasoning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/revisiting_self-consistency_from_dynamic_distributional_alignment_perspective_on/](https://en.papernotes.org/ACL2025/llm_reasoning/revisiting_self-consistency_from_dynamic_distributional_alignment_perspective_on/)  
 
 ## TL;DR
 Reinterprets Self-Consistency as a dynamic alignment problem between the sampling distribution and the true answer distribution, revealing that temperature not only controls sampling randomness but also directly shapes the true answer distribution. Based on this, a confidence-driven three-stage dynamic temperature adjustment mechanism is proposed (with theoretical derivation of the FSD threshold), improving both average and best performance with zero training overhead across 10 models on GSM8K/MATH.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: bceaa5875e0afbe6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/depth_stereo/depth_hypothesis_guided_iterative_refinement_for_event-image_monocular_depth_est/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/depth_stereo/depth_hypothesis_guided_iterative_refinement_for_event-image_monocular_depth_est/) for clean math rendering, diagrams, and cross-venue search.
+
 # Depth Hypothesis Guided Iterative Refinement for Event-Image Monocular Depth Estimation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: bceaa5875e0afbe6
 **Code**: Not available  
 **Area**: Depth, Normals & Stereo  
 **Keywords**: Event camera, Monocular depth estimation, Depth hypothesis volume, Cost volume, Iterative refinement  
+**Web**: [https://en.papernotes.org/CVPR2026/depth_stereo/depth_hypothesis_guided_iterative_refinement_for_event-image_monocular_depth_est/](https://en.papernotes.org/CVPR2026/depth_stereo/depth_hypothesis_guided_iterative_refinement_for_event-image_monocular_depth_est/)  
 
 ## TL;DR
 HypoDepth reformulates event-image monocular depth estimation from "direct regression of continuous depth" to "constrained search within discrete depth hypotheses." By utilizing a lightweight 3D cost volume and a GRU iterative unit, it progressively refines residual depth from low to high resolution. It achieves SOTA on DSEC and MVSEC, with a Tiny version capable of real-time operation on resource-constrained devices.

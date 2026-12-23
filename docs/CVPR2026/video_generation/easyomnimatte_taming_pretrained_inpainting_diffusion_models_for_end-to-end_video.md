@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6a6c34a6c2015d4d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/easyomnimatte_taming_pretrained_inpainting_diffusion_models_for_end-to-end_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/easyomnimatte_taming_pretrained_inpainting_diffusion_models_for_end-to-end_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # EasyOmnimatte: Taming Pretrained Inpainting Diffusion Models for End-to-End Video Layered Decomposition
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hu_EasyOmnimatte_Taming_Pretrained_Inpainting_Diffusion_Models_for_End-to-End_Video_Layered_CVPR_2026_paper.html)  
 **Code**: https://github.com/GVCLab/EasyOmnimatte  
 **Area**: Video Generation / Video Layering / Diffusion Models  
-**Keywords**: Video Omnimatte, Video Layered Decomposition, Diffusion Prior Reuse, LoRA Experts, alpha matte
+**Keywords**: Video Omnimatte, Video Layered Decomposition, Diffusion Prior Reuse, LoRA Experts, alpha matte  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/easyomnimatte_taming_pretrained_inpainting_diffusion_models_for_end-to-end_video/](https://en.papernotes.org/CVPR2026/video_generation/easyomnimatte_taming_pretrained_inpainting_diffusion_models_for_end-to-end_video/)  
 
 ## TL;DR
 By reversing the use of a pretrained video inpainting Record model—instead of erasing the foreground and its shadows/reflections, it is fine-tuned to **extract** the foreground layer and its associated effects. Using a dual-LoRA "Effect Expert + Quality Expert" setup with partitioned sampling during high/low noise diffusion stages, this work achieves the first **end-to-end, feed-forward, tens-of-seconds-level** video omnimatte (whereas the previous Gen-Omnimatte requires hundreds of seconds of layer-by-layer optimization).

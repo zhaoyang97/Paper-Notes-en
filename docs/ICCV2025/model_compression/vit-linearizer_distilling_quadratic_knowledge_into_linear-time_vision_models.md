@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: e6831ae767a25de2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/model_compression/vit-linearizer_distilling_quadratic_knowledge_into_linear-time_vision_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/model_compression/vit-linearizer_distilling_quadratic_knowledge_into_linear-time_vision_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # ViT-Linearizer: Distilling Quadratic Knowledge into Linear-Time Vision Models
 
 **Conference**: ICCV 2025
 **Code**: Not released  
 **Area**: Model Compression
 **Keywords**: Cross-architecture distillation, ViT, Mamba, linear complexity, activation matching, masked prediction
-**Authors**: Guoyizhe Wei, Rama Chellappa (Johns Hopkins University)
+**Authors**: Guoyizhe Wei, Rama Chellappa (Johns Hopkins University)  
+**Web**: [https://en.papernotes.org/ICCV2025/model_compression/vit-linearizer_distilling_quadratic_knowledge_into_linear-time_vision_models/](https://en.papernotes.org/ICCV2025/model_compression/vit-linearizer_distilling_quadratic_knowledge_into_linear-time_vision_models/)  
 
 ## TL;DR
 

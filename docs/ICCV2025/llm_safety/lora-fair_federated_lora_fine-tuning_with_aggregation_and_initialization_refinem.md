@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c3fad4ecd411d2a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_safety/lora-fair_federated_lora_fine-tuning_with_aggregation_and_initialization_refinem/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_safety/lora-fair_federated_lora_fine-tuning_with_aggregation_and_initialization_refinem/) for clean math rendering, diagrams, and cross-venue search.
+
 # LoRA-FAIR: Federated LoRA Fine-Tuning with Aggregation and Initialization Refinement
 
 **Conference**: ICCV 2025  
 **arXiv**: [2411.14961](https://arxiv.org/abs/2411.14961)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: federated learning, LoRA, parameter-efficient fine-tuning, aggregation bias, foundation models
+**Keywords**: federated learning, LoRA, parameter-efficient fine-tuning, aggregation bias, foundation models  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_safety/lora-fair_federated_lora_fine-tuning_with_aggregation_and_initialization_refinem/](https://en.papernotes.org/ICCV2025/llm_safety/lora-fair_federated_lora_fine-tuning_with_aggregation_and_initialization_refinem/)  
 
 ## TL;DR
 This paper proposes LoRA-FAIR, which introduces a server-side residual correction term $\Delta\mathbf{B}$ to simultaneously address two fundamental challenges in federated LoRA fine-tuning — server-side aggregation bias and client-side initialization staleness — consistently outperforming existing federated fine-tuning methods on ViT and MLP-Mixer without incurring additional communication overhead.

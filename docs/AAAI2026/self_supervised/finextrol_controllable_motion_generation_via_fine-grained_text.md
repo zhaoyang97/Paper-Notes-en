@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f4b86f0d6d5b7ede
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/self_supervised/finextrol_controllable_motion_generation_via_fine-grained_text/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/self_supervised/finextrol_controllable_motion_generation_via_fine-grained_text/) for clean math rendering, diagrams, and cross-venue search.
+
 # FineXtrol: Controllable Motion Generation via Fine-Grained Text
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.18927](https://arxiv.org/abs/2511.18927)  
 **Code**: N/A  
 **Area**: Self-Supervised
-**Keywords**: motion generation, controllable generation, fine-grained text, contrastive learning, diffusion model
+**Keywords**: motion generation, controllable generation, fine-grained text, contrastive learning, diffusion model  
+**Web**: [https://en.papernotes.org/AAAI2026/self_supervised/finextrol_controllable_motion_generation_via_fine-grained_text/](https://en.papernotes.org/AAAI2026/self_supervised/finextrol_controllable_motion_generation_via_fine-grained_text/)  
 
 ## TL;DR
 

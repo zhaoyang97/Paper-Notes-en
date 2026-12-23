@@ -11,6 +11,10 @@ tags:
   - Field-wise routing
 content_hash: 0ec3a9e4afd4525a
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/recommender/roblock_wide_and_deep_scaling_of_recommender_systems_via_embedding_collapse_miti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/recommender/roblock_wide_and_deep_scaling_of_recommender_systems_via_embedding_collapse_miti/) for clean math rendering, diagrams, and cross-venue search.
+
 # RoBlock: Wide and Deep Scaling of Recommender Systems via Embedding Collapse Mitigation
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors; not independently verified)  
@@ -18,6 +22,7 @@ content_hash: 0ec3a9e4afd4525a
 **Code**: [https://github.com/vasile-paskardlgm/RoBlock](https://github.com/vasile-paskardlgm/RoBlock)  
 **Area**: Recommender Systems  
 **Keywords**: click-through rate prediction, multi-embedding, embedding rank collapse, spectrum rebalancing, field-wise routing  
+**Web**: [https://en.papernotes.org/AAAI2027/recommender/roblock_wide_and_deep_scaling_of_recommender_systems_via_embedding_collapse_miti/](https://en.papernotes.org/AAAI2027/recommender/roblock_wide_and_deep_scaling_of_recommender_systems_via_embedding_collapse_miti/)  
 
 ## TL;DR
 

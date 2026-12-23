@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: bef2b51cc5cdd7c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/astabench_benchmarking_ai_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/astabench_benchmarking_ai_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # AstaBench: Rigorous Benchmarking of AI Agents with a Scientific Research Suite
 
 **Conference**: ICLR 2026 Oral  
@@ -21,6 +24,7 @@ content_hash: bef2b51cc5cdd7c3
 **Code**: [allenai/asta-bench](https://github.com/allenai/asta-bench)  
 **Area**: LLM Evaluation  
 **Keywords**: Agent Benchmarks, Scientific Research Automation, Reproducible Evaluation, AI for Science  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/astabench_benchmarking_ai_agents/](https://en.papernotes.org/ICLR2026/llm_evaluation/astabench_benchmarking_ai_agents/)  
 
 ## TL;DR
 

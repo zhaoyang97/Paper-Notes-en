@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 100329914601b0d6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/breaking_barriers_do_reinforcement_post_training_gains_transfer_to_unseen_domain/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/breaking_barriers_do_reinforcement_post_training_gains_transfer_to_unseen_domain/) for clean math rendering, diagrams, and cross-venue search.
+
 # Breaking Barriers: Do Reinforcement Post Training Gains Transfer To Unseen Domains?
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.19733](https://arxiv.org/abs/2506.19733)  
 **Code**: TBD  
 **Area**: Reinforcement Learning  
-**Keywords**: Reinforcement Post Training (RPT), RLVR, Cross-Domain Generalization, Structured Reasoning, Unstructured Reasoning, LLM
+**Keywords**: Reinforcement Post Training (RPT), RLVR, Cross-Domain Generalization, Structured Reasoning, Unstructured Reasoning, LLM  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/breaking_barriers_do_reinforcement_post_training_gains_transfer_to_unseen_domain/](https://en.papernotes.org/ICLR2026/reinforcement_learning/breaking_barriers_do_reinforcement_post_training_gains_transfer_to_unseen_domain/)  
 
 ## TL;DR
 Through observational studies (18 open-source RPT models) and interventional studies (single-domain GRPO training), this work systematically reveals the generalization limitations of Reinforcement Post Training (RPT/RLVR). While RPT significantly improves performance within the training domain, cross-domain generalization is inconsistent: gains transfer between structured domains (Math ↔ Code) but fail to generalize to unstructured domains (Law/Finance/Medical). This finding remains consistent across different algorithms, model scales, and training steps.

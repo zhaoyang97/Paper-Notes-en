@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: e2199dcdf763f71c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/hugging_visual_prompt_and_segmentation_tokens_consistency_learning_for_fine-grai/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/hugging_visual_prompt_and_segmentation_tokens_consistency_learning_for_fine-grai/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hugging Visual Prompt and Segmentation Tokens: Consistency Learning for Fine-Grained Visual Understanding in MLLMs
 
 **Conference**: CVPR 2026  
@@ -23,6 +26,7 @@ content_hash: e2199dcdf763f71c
 **Code**: To be confirmed  
 **Area**: Multimodal VLM / Fine-Grained Visual Understanding / Region-level Captioning / Pixel-level Grounding  
 **Keywords**: MLLM, Consistency Learning, Visual Prompt Embedding, Segmentation Tokens, Region Description, Referring Expression Segmentation  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/hugging_visual_prompt_and_segmentation_tokens_consistency_learning_for_fine-grai/](https://en.papernotes.org/CVPR2026/multimodal_vlm/hugging_visual_prompt_and_segmentation_tokens_consistency_learning_for_fine-grai/)  
 
 ## TL;DR
 The authors propose FCLM, identifying that the visual prompt embedding `<VP>` in region captioning and the segmentation token `[SEG]` in grounding actually point to the same region but represent opposite input/output directions. By utilizing a self-reconstruction loss and a latent space cosine consistency loss to align the two, combined with a progressive hybrid region extractor and a two-stage training strategy, a single MLLM achieves SOTA performance across seven fine-grained visual tasks.

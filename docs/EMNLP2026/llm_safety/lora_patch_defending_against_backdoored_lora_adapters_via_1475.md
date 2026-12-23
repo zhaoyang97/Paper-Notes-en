@@ -14,13 +14,17 @@ content_hash: 5c3f6cb55d24312c
 
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_safety/lora_patch_defending_against_backdoored_lora_adapters_via_1475/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_safety/lora_patch_defending_against_backdoored_lora_adapters_via_1475/) for clean math rendering, diagrams, and cross-venue search.
+
 # LoRA-Patch: Defending Against Backdoored LoRA Adapters via Directional Steering
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1475/)  
 **Code**: [https://github.com/FOXVEDA/LoRA-Patch](https://github.com/FOXVEDA/LoRA-Patch)  
 **Area**: LLM Safety  
-**Keywords**: Backdoor Defense, LoRA Adapters, Directional Steering, Refusal Geometry, Supply Chain Security
+**Keywords**: Backdoor Defense, LoRA Adapters, Directional Steering, Refusal Geometry, Supply Chain Security  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_safety/lora_patch_defending_against_backdoored_lora_adapters_via_1475/](https://en.papernotes.org/EMNLP2026/llm_safety/lora_patch_defending_against_backdoored_lora_adapters_via_1475/)  
 
 ## TL;DR
 Addressing the security threat of third-party LoRA adapters embedding hidden jailbreak backdoors while requiring the base model to remain strictly frozen, LoRA-Patch exploits the geometric distortion in residual-stream refusal directions to construct a trigger-free runtime steering patch within 20 seconds, suppressing backdoor activation while preserving benign task utility without modifying any model weights.

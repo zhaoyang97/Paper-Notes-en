@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c7edb51ac6d9dabd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/string_seed_of_thought_prompting_llms_for_distribution-faithful_and_diverse_gene/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/string_seed_of_thought_prompting_llms_for_distribution-faithful_and_diverse_gene/) for clean math rendering, diagrams, and cross-venue search.
+
 # String Seed of Thought: Prompting LLMs for Distribution-Faithful and Diverse Generation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.21150](https://arxiv.org/abs/2510.21150)  
 **Code**: None  
 **Area**: LLM Reasoning  
-**Keywords**: prompting, probabilistic instruction following, diversity, LLM reasoning, randomness
+**Keywords**: prompting, probabilistic instruction following, diversity, LLM reasoning, randomness  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/string_seed_of_thought_prompting_llms_for_distribution-faithful_and_diverse_gene/](https://en.papernotes.org/ICLR2026/llm_reasoning/string_seed_of_thought_prompting_llms_for_distribution-faithful_and_diverse_gene/)  
 
 ## TL;DR
 

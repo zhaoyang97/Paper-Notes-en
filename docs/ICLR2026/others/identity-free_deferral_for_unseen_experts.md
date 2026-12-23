@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: b74d8d6501173e66
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/identity-free_deferral_for_unseen_experts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/identity-free_deferral_for_unseen_experts/) for clean math rendering, diagrams, and cross-venue search.
+
 # Identity-Free Deferral For Unseen Experts
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4YG9ufFg58](https://openreview.net/forum?id=4YG9ufFg58)  
 **Code**: None  
 **Area**: Human-AI Collaboration / Learning to Defer  
-**Keywords**: Learning to Defer, Human-AI Collaboration, Permutation Invariance, Bayesian Expert Profiling, OOD Generalization
+**Keywords**: Learning to Defer, Human-AI Collaboration, Permutation Invariance, Bayesian Expert Profiling, OOD Generalization  
+**Web**: [https://en.papernotes.org/ICLR2026/others/identity-free_deferral_for_unseen_experts/](https://en.papernotes.org/ICLR2026/others/identity-free_deferral_for_unseen_experts/)  
 
 ## TL;DR
 This paper points out that existing "Learning to Defer" (L2D) methods fail when facing unseen experts with out-of-distribution (OOD) capability profiles because they learn "identity shortcuts" by processing class-indexed signals in fixed coordinates. The authors propose Identity-Free Deferral (IFD), which structurally enforces permutation invariance using a "role-indexed" low-dimensional state and pairs it with an uncertainty-aware training objective that requires no query-time expert labels. IFD is significantly more stable for unseen and especially OOD experts on medical imaging and ImageNet-16H human annotations.

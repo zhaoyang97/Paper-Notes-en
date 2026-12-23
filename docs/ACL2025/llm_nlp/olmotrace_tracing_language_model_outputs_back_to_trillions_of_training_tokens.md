@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: d3ec34a6dec0dc1d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/olmotrace_tracing_language_model_outputs_back_to_trillions_of_training_tokens/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/olmotrace_tracing_language_model_outputs_back_to_trillions_of_training_tokens/) for clean math rendering, diagrams, and cross-venue search.
+
 # OLMoTrace: Tracing Language Model Outputs Back to Trillions of Training Tokens
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: d3ec34a6dec0dc1d
 **Code**: [allenai/infinigram-api](https://github.com/allenai/infinigram-api)  
 **Area**: LLM/NLP  
 **Keywords**: Training Data Attribution, Verbatim Matching, Suffix Array, infini-gram, Open LM  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/olmotrace_tracing_language_model_outputs_back_to_trillions_of_training_tokens/](https://en.papernotes.org/ACL2025/llm_nlp/olmotrace_tracing_language_model_outputs_back_to_trillions_of_training_tokens/)  
 
 ## TL;DR
 

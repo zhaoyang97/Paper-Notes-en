@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b29a6b59e0c098d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/automatic_slide_updating_with_user-defined_dynamic_templates_and_natural_languag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/automatic_slide_updating_with_user-defined_dynamic_templates_and_natural_languag/) for clean math rendering, diagrams, and cross-venue search.
+
 # Automatic Slide Updating with User-Defined Dynamic Templates and Natural Language Instructions
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.17894](https://arxiv.org/abs/2604.17894)  
 **Code**: [github](https://github.com/XiaoZhou2024/SlideAgent)  
 **Area**: Multimodal/VLM  
-**Keywords**: Slide auto-updating, Dynamic templates, Natural language instructions, Multimodal Agent, Data-driven reporting
+**Keywords**: Slide auto-updating, Dynamic templates, Natural language instructions, Multimodal Agent, Data-driven reporting  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/automatic_slide_updating_with_user-defined_dynamic_templates_and_natural_languag/](https://en.papernotes.org/ACL2026/multimodal_vlm/automatic_slide_updating_with_user-defined_dynamic_templates_and_natural_languag/)  
 
 ## TL;DR
 

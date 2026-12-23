@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: c746af9969bcf3d6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/emergent_world_beliefs_exploring_transformers_in_stochastic_games/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/emergent_world_beliefs_exploring_transformers_in_stochastic_games/) for clean math rendering, diagrams, and cross-venue search.
+
 # Emergent World Beliefs: Exploring Transformers in Stochastic Games
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.23722](https://arxiv.org/abs/2512.23722)  
 **Code**: [GitHub](https://anonymous.4open.science/r/poker-interp-4653/)  
 **Area**: Reinforcement Learning
-**Keywords**: Emergent World Models, Transformer, Poker, POMDP, Belief State, Activation Probing, GPT-2
+**Keywords**: Emergent World Models, Transformer, Poker, POMDP, Belief State, Activation Probing, GPT-2  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/emergent_world_beliefs_exploring_transformers_in_stochastic_games/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/emergent_world_beliefs_exploring_transformers_in_stochastic_games/)  
 
 ## TL;DR
 This work extends the study of emergent world models in LLMs from perfect-information games (Othello, Chess) to the partial-information setting (Texas Hold'em Poker). By pre-training GPT-2 on PHH-format poker data and probing its internal activations, the paper demonstrates that the model not only learns deterministic features (hand rank recognition at ~98% accuracy) but also spontaneously develops internal representations of stochastic features (win rate/equity, correlation coefficient 0.59).

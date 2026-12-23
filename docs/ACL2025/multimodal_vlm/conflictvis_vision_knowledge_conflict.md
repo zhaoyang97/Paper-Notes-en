@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d3b144ba9ac86f9c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/conflictvis_vision_knowledge_conflict/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/conflictvis_vision_knowledge_conflict/) for clean math rendering, diagrams, and cross-venue search.
+
 # Insight Over Sight: Exploring the Vision-Knowledge Conflicts in Multimodal LLMs
 
 **Conference**: ACL 2025  
 **arXiv**: [2410.08145](https://arxiv.org/abs/2410.08145)  
 **Code**: None (benchmark data provided)  
 **Area**: Multimodal VLM  
-**Keywords**: Vision-Knowledge Conflict, MLLM Hallucination, Counter-Commonsense Benchmark, Memorization Ratio, Focus-on-Vision Prompt
+**Keywords**: Vision-Knowledge Conflict, MLLM Hallucination, Counter-Commonsense Benchmark, Memorization Ratio, Focus-on-Vision Prompt  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/conflictvis_vision_knowledge_conflict/](https://en.papernotes.org/ACL2025/multimodal_vlm/conflictvis_vision_knowledge_conflict/)  
 
 ## TL;DR
 This paper presents the first systematic study of commonsense-level vision-knowledge conflicts in MLLMs. It proposes an automated framework to construct the ConflictVis benchmark (374 images + 1122 QA pairs), finding that MLLMs over-rely on parametric knowledge in approximately 20% of conflict scenarios (particularly in Yes-No and action-related questions). Additionally, a Focus-on-Vision prompting strategy is proposed to mitigate this issue.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c71bf1294083c9c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/hermesflow_seamlessly_closing_the_gap_in_multimodal_understanding_and_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/hermesflow_seamlessly_closing_the_gap_in_multimodal_understanding_and_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # HermesFlow: Seamlessly Closing the Gap in Multimodal Understanding and Generation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2502.12148](https://arxiv.org/abs/2502.12148)  
 **Code**: [https://github.com/Gen-Verse/HermesFlow](https://github.com/Gen-Verse/HermesFlow)  
 **Area**: Multimodal VLM / Unified Understanding and Generation / Preference Alignment
-**Keywords**: Pair-DPO, multimodal alignment, understanding-generation gap, self-play optimization, homologous preference data
+**Keywords**: Pair-DPO, multimodal alignment, understanding-generation gap, self-play optimization, homologous preference data  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/hermesflow_seamlessly_closing_the_gap_in_multimodal_understanding_and_generation/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/hermesflow_seamlessly_closing_the_gap_in_multimodal_understanding_and_generation/)  
 
 ## TL;DR
 This work is the first to identify the systematic phenomenon that understanding capability consistently surpasses generation capability in unified multimodal large language models. It proposes the HermesFlow framework, which constructs paired understanding-generation preference data from homologous inputs, and employs Pair-DPO with iterative self-play optimization to simultaneously improve both capabilities and narrow the gap between them—without relying on any external high-quality data.

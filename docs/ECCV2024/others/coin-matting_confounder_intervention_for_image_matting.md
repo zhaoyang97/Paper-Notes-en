@@ -14,12 +14,16 @@ date: 2026-05-08
 content_hash: 8510cd68599608f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/others/coin-matting_confounder_intervention_for_image_matting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/others/coin-matting_confounder_intervention_for_image_matting/) for clean math rendering, diagrams, and cross-venue search.
+
 # COIN-Matting: Confounder Intervention for Image Matting
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: Image Matting / Causal Inference  
-**Keywords**: Image Matting, Causal Inference, Confounder Intervention, Dataset Bias, Backdoor Adjustment
+**Keywords**: Image Matting, Causal Inference, Confounder Intervention, Dataset Bias, Backdoor Adjustment  
+**Web**: [https://en.papernotes.org/ECCV2024/others/coin-matting_confounder_intervention_for_image_matting/](https://en.papernotes.org/ECCV2024/others/coin-matting_confounder_intervention_for_image_matting/)  
 
 ## TL;DR
 

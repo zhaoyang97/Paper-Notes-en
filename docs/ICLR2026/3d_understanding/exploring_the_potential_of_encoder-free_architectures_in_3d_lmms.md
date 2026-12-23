@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 385d92e779fe8f56
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_understanding/exploring_the_potential_of_encoder-free_architectures_in_3d_lmms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_understanding/exploring_the_potential_of_encoder-free_architectures_in_3d_lmms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring the Potential of Encoder-free Architectures in 3D LMMs
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 385d92e779fe8f56
 **Code**: [Ivan-Tang-3D/ENEL](https://github.com/Ivan-Tang-3D/ENEL)  
 **Area**: 3D Representation & Scene Understanding  
 **Keywords**: encoder-free, 3D LMM, point cloud understanding, self-supervised loss, geometric aggregation  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_understanding/exploring_the_potential_of_encoder-free_architectures_in_3d_lmms/](https://en.papernotes.org/ICLR2026/3d_understanding/exploring_the_potential_of_encoder-free_architectures_in_3d_lmms/)  
 
 ## TL;DR
 This paper proposes **ENEL**, the first **encoder-free 3D Large Multimodal Model**. It delegates "high-level semantic extraction" and "local geometric inductive bias"—tasks previously handled by pre-trained 3D encoders—directly to the LLM. The 7B model matches the performance of PointLLM-PiSA-13B in classification, captioning, and VQA.

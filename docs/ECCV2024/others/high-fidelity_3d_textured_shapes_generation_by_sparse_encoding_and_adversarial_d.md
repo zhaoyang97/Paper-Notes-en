@@ -14,12 +14,16 @@ date: 2026-05-08
 content_hash: 0161bb54ab5d5422
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/others/high-fidelity_3d_textured_shapes_generation_by_sparse_encoding_and_adversarial_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/others/high-fidelity_3d_textured_shapes_generation_by_sparse_encoding_and_adversarial_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # High-Fidelity 3D Textured Shapes Generation by Sparse Encoding and Adversarial Decoding
 
 **Conference**: ECCV 2024  
 **Code**: None (Dataset released at [https://aigc3d.github.io/gobjaverse/](https://aigc3d.github.io/gobjaverse/))  
 **Area**: Others  
-**Keywords**: 3D Generation, Textured Shape Generation, Sparse Encoding, Adversarial Decoding, Open-Vocabulary
+**Keywords**: 3D Generation, Textured Shape Generation, Sparse Encoding, Adversarial Decoding, Open-Vocabulary  
+**Web**: [https://en.papernotes.org/ECCV2024/others/high-fidelity_3d_textured_shapes_generation_by_sparse_encoding_and_adversarial_d/](https://en.papernotes.org/ECCV2024/others/high-fidelity_3d_textured_shapes_generation_by_sparse_encoding_and_adversarial_d/)  
 
 ## TL;DR
 

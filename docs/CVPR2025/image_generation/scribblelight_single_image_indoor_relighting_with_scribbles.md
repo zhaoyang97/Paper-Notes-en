@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 57740f4545b79426
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/scribblelight_single_image_indoor_relighting_with_scribbles/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/scribblelight_single_image_indoor_relighting_with_scribbles/) for clean math rendering, diagrams, and cross-venue search.
+
 # ScribbleLight: Single Image Indoor Relighting with Scribbles
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.17696](https://arxiv.org/abs/2411.17696)  
 **Code**: None (Project Page: [https://chedgekorea.github.io/ScribbleLight/](https://chedgekorea.github.io/ScribbleLight/) )  
 **Area**: Diffusion Models / Image Generation  
-**Keywords**: Indoor Relighting, Scribble Control, Stable Diffusion, ControlNet, Intrinsic Image Decomposition
+**Keywords**: Indoor Relighting, Scribble Control, Stable Diffusion, ControlNet, Intrinsic Image Decomposition  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/scribblelight_single_image_indoor_relighting_with_scribbles/](https://en.papernotes.org/CVPR2025/image_generation/scribblelight_single_image_indoor_relighting_with_scribbles/)  
 
 ## TL;DR
 

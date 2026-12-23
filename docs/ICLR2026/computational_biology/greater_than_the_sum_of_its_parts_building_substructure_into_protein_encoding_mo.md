@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 687b529272763366
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/greater_than_the_sum_of_its_parts_building_substructure_into_protein_encoding_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/greater_than_the_sum_of_its_parts_building_substructure_into_protein_encoding_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Greater than the Sum of Its Parts: Building Substructure into Protein Encoding Models
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 687b529272763366
 **Code**: [https://github.com/rcalef/magneton](https://github.com/rcalef/magneton)  
 **Area**: Computational Biology / Protein Representation Learning  
 **Keywords**: Protein representation learning, substructure, supervised fine-tuning, ESM, domains, function prediction  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/greater_than_the_sum_of_its_parts_building_substructure_into_protein_encoding_mo/](https://en.papernotes.org/ICLR2026/computational_biology/greater_than_the_sum_of_its_parts_building_substructure_into_protein_encoding_mo/)  
 
 ## TL;DR
 This paper introduces the **Magneton** environment (including a dataset of 530,000 proteins and 1.7 million substructure annotations, a training framework, and 13 benchmark tasks) and **substructure-tuning**, a model-agnostic supervised fine-tuning method. It explicitly injects the biological prior that "proteins are assembled from evolutionarily conserved recurring substructures (domains, active sites, etc.)" into pre-trained protein encoders, systematically improving performance on function-related tasks without relying on global structure inputs.

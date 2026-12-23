@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d4af04a5296738fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/from_verbatim_to_gist_distilling_pyramidal_multimodal_memory_via_semantic_inform/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/from_verbatim_to_gist_distilling_pyramidal_multimodal_memory_via_semantic_inform/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Verbatim to Gist: Distilling Pyramidal Multimodal Memory via Semantic Information Bottleneck
 
 **Conference**: ACL 2026  
 **arXiv**: [2603.01455](https://arxiv.org/abs/2603.01455)  
 **Code**: [GitHub](https://github.com/EliSpectre/MM-Mem)  
 **Area**: Multimodal VLM  
-**Keywords**: Long Video Understanding, Multimodal Memory, Information Bottleneck, Fuzzy Trace Theory, Reinforcement Learning
+**Keywords**: Long Video Understanding, Multimodal Memory, Information Bottleneck, Fuzzy Trace Theory, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/from_verbatim_to_gist_distilling_pyramidal_multimodal_memory_via_semantic_inform/](https://en.papernotes.org/ACL2026/multimodal_vlm/from_verbatim_to_gist_distilling_pyramidal_multimodal_memory_via_semantic_inform/)  
 
 ## TL;DR
 

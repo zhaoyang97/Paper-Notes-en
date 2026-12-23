@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e0bc3b26a352d5ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/interpretability/probing_preference_representations_a_multi-dimensional_evaluation_and_analysis_m/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/interpretability/probing_preference_representations_a_multi-dimensional_evaluation_and_analysis_m/) for clean math rendering, diagrams, and cross-venue search.
+
 # Probing Preference Representations: A Multi-Dimensional Evaluation and Analysis Method for Reward Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.12464](https://arxiv.org/abs/2511.12464)  
 **Code**: None  
 **Area**: Interpretability
-**Keywords**: Reward Model Evaluation, Preference Probing, MRMBench, Multi-Dimensional Preferences, Inference-Time Probing
+**Keywords**: Reward Model Evaluation, Preference Probing, MRMBench, Multi-Dimensional Preferences, Inference-Time Probing  
+**Web**: [https://en.papernotes.org/AAAI2026/interpretability/probing_preference_representations_a_multi-dimensional_evaluation_and_analysis_m/](https://en.papernotes.org/AAAI2026/interpretability/probing_preference_representations_a_multi-dimensional_evaluation_and_analysis_m/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 766f34cbabc7983b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/understanding_in-context_machine_translation_for_low-resource_languages_a_case_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/understanding_in-context_machine_translation_for_low-resource_languages_a_case_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # Understanding In-Context Machine Translation for Low-Resource Languages: A Case Study on Manchu
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.11862](https://arxiv.org/abs/2502.11862)  
 **Code**: None  
 **Area**: Multilingual Translation  
-**Keywords**: Low-resource machine translation, In-context learning, Manchu, Language resource ablation, Data augmentation
+**Keywords**: Low-resource machine translation, In-context learning, Manchu, Language resource ablation, Data augmentation  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/understanding_in-context_machine_translation_for_low-resource_languages_a_case_s/](https://en.papernotes.org/ACL2025/multilingual_mt/understanding_in-context_machine_translation_for_low-resource_languages_a_case_s/)  
 
 ## TL;DR
 

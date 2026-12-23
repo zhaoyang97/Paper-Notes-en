@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: ba58c264d1dafb0e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/muon_outperforms_adam_in_tail-end_associative_memory_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/muon_outperforms_adam_in_tail-end_associative_memory_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Muon Outperforms Adam in Tail-End Associative Memory Learning
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: ba58c264d1dafb0e
 **Code**: To be confirmed  
 **Area**: optimization  
 **Keywords**: Muon Optimizer, Adam, Associative Memory, Heavy-tailed Distribution, Singular Spectrum Isotropy, Long-tail Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/muon_outperforms_adam_in_tail-end_associative_memory_learning/](https://en.papernotes.org/ICLR2026/optimization/muon_outperforms_adam_in_tail-end_associative_memory_learning/)  
 
 ## TL;DR
 This paper reveals the mechanism behind Muon's speed advantage over Adam through the lens of "associative memory": Muon's update rule normalizes gradient singular values, which naturally matches the outer-product superposition structure of associative memory, thereby enabling more balanced learning of low-frequency "tail" knowledge in heavy-tailed data.

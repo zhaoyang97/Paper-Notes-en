@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bef81d24e3bf5cfe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_understanding/open-vocabulary_octree-graph_for_3d_scene_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_understanding/open-vocabulary_octree-graph_for_3d_scene_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # Open-Vocabulary Octree-Graph for 3D Scene Understanding
 
 **Conference**: ICCV 2025
 **arXiv**: [2411.16253](https://arxiv.org/abs/2411.16253)  
 **Code**: [GitHub](https://github.com/wangzg1/Octree-Graph)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Open-vocabulary, 3D scene understanding, octree, scene graph, semantic segmentation
+**Keywords**: Open-vocabulary, 3D scene understanding, octree, scene graph, semantic segmentation  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_understanding/open-vocabulary_octree-graph_for_3d_scene_understanding/](https://en.papernotes.org/ICCV2025/3d_understanding/open-vocabulary_octree-graph_for_3d_scene_understanding/)  
 
 ## TL;DR
 

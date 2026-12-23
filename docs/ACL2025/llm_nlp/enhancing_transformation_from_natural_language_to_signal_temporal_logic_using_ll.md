@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4d6a453dd7dada94
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/enhancing_transformation_from_natural_language_to_signal_temporal_logic_using_ll/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/enhancing_transformation_from_natural_language_to_signal_temporal_logic_using_ll/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Transformation from Natural Language to Signal Temporal Logic Using LLMs with Diverse External Knowledge
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.20658](https://arxiv.org/abs/2505.20658)  
 **Code**: [https://github.com/YueFang0618/STL-DivEn](https://github.com/YueFang0618/STL-DivEn)  
 **Area**: LLM/NLP - Formal Specification  
-**Keywords**: signal temporal logic, NL-to-STL, formal specification, knowledge-guided refinement, dataset construction
+**Keywords**: signal temporal logic, NL-to-STL, formal specification, knowledge-guided refinement, dataset construction  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/enhancing_transformation_from_natural_language_to_signal_temporal_logic_using_ll/](https://en.papernotes.org/ACL2025/llm_nlp/enhancing_transformation_from_natural_language_to_signal_temporal_logic_using_ll/)  
 
 ## TL;DR
 This paper proposes the STL-DivEn dataset (16K samples) and the KGST (Knowledge-Guided STL Translation) framework. By translating natural language to Signal Temporal Logic (STL) via a two-stage "generate-then-refine" pipeline, it achieves an STL Formula Accuracy of 0.5587, significantly outperforming GPT-4 (0.4733) and DeepSeek (0.4790).

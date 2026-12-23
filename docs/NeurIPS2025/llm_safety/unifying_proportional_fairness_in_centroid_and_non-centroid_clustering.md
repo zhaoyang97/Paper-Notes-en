@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d8431a10e055c0b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/unifying_proportional_fairness_in_centroid_and_non-centroid_clustering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/unifying_proportional_fairness_in_centroid_and_non-centroid_clustering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unifying Proportional Fairness in Centroid and Non-Centroid Clustering
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2601.00447](https://arxiv.org/abs/2601.00447)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: fair clustering, proportional fairness, core stability, semi-centroid clustering, approximation algorithms
+**Keywords**: fair clustering, proportional fairness, core stability, semi-centroid clustering, approximation algorithms  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/unifying_proportional_fairness_in_centroid_and_non-centroid_clustering/](https://en.papernotes.org/NeurIPS2025/llm_safety/unifying_proportional_fairness_in_centroid_and_non-centroid_clustering/)  
 
 ## TL;DR
 This paper unifies the study of proportional fairness in centroid and non-centroid clustering under a single "semi-centroid clustering" framework, establishes an impossibility theorem showing the two cannot be simultaneously achieved, and designs novel algorithms that attain constant-factor core guarantees under dual metric loss.

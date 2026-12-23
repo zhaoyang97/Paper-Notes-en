@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bee9457cc3955b36
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/a_joint_diffusion_model_with_pre-trained_priors_for_rna_sequence-structure_co-de/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/a_joint_diffusion_model_with_pre-trained_priors_for_rna_sequence-structure_co-de/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Joint Diffusion Model with Pre-Trained Priors for RNA Sequence-Structure Co-Design
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=cpc63YrVWN](https://openreview.net/forum?id=cpc63YrVWN)  
 **Code**: TBD  
 **Area**: Computational Biology / Diffusion Models / Generative Molecular Design  
-**Keywords**: RNA Design, Sequence-Structure Co-generation, Pre-trained Priors, Discrete Diffusion, SE(3) Equivariant Diffusion
+**Keywords**: RNA Design, Sequence-Structure Co-generation, Pre-trained Priors, Discrete Diffusion, SE(3) Equivariant Diffusion  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/a_joint_diffusion_model_with_pre-trained_priors_for_rna_sequence-structure_co-de/](https://en.papernotes.org/ICLR2026/computational_biology/a_joint_diffusion_model_with_pre-trained_priors_for_rna_sequence-structure_co-de/)  
 
 ## TL;DR
 This work utilizes the pre-trained biomacromolecular structure prediction model RoseTTAFold2NA directly as a diffusion denoiser within a joint framework of "discrete sequence diffusion + SE(3) equivariant structure diffusion" (RiboDiff). With minimal RNA 3D data, it simultaneously generates RNA sequences and all-atom 3D conformations. In tasks involving single-stranded RNA, RNA-protein complexes, and protein-conditioned binding, self-consistency metrics significantly outperform diffusion/flow-matching baselines trained from scratch.

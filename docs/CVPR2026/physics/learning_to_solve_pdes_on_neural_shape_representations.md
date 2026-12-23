@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2e15bf154998edeb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/physics/learning_to_solve_pdes_on_neural_shape_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/physics/learning_to_solve_pdes_on_neural_shape_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Solve PDEs on Neural Shape Representations
 
 **Conference**: CVPR2026  
 **arXiv**: [2512.21311](https://arxiv.org/abs/2512.21311)  
 **Code**: [Project Page](https://welschinger.github.io/Learning-to-Solve-PDEs-on-Neural-Shape-Representations/)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Surface PDEs, Closest Point Method, Neural Implicit Surfaces, Differentiable Solvers, Geometrically-Conditioned Operators
+**Keywords**: Surface PDEs, Closest Point Method, Neural Implicit Surfaces, Differentiable Solvers, Geometrically-Conditioned Operators  
+**Web**: [https://en.papernotes.org/CVPR2026/physics/learning_to_solve_pdes_on_neural_shape_representations/](https://en.papernotes.org/CVPR2026/physics/learning_to_solve_pdes_on_neural_shape_representations/)  
 
 ## TL;DR
 This paper learns the "normal extension" step—the most critical component of the classic Closest Point Method (CPM)—using a lightweight, geometrically-conditioned neural operator. This enables **solving surface PDEs directly on neural surface representations (SNS / SDF / Occupancy Fields / Point Clouds / Gaussian Splatting)** without mesh extraction or per-instance optimization. The pipeline is fully differentiable and, after being trained once on a single example shape (Spike), generalizes to unseen shapes, topologies, and input functions with accuracy comparable to CPM.

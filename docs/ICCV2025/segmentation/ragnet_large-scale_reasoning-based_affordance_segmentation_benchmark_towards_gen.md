@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7e3850620ee98446
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/ragnet_large-scale_reasoning-based_affordance_segmentation_benchmark_towards_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/ragnet_large-scale_reasoning-based_affordance_segmentation_benchmark_towards_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # RAGNet: Large-scale Reasoning-based Affordance Segmentation Benchmark towards General Grasping
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.23734](https://arxiv.org/abs/2507.23734)  
 **Code**: [GitHub](https://github.com/DongmingWu/RAGNet)  
 **Area**: Image Segmentation
-**Keywords**: affordance segmentation, robotic grasping, reasoning instructions, large-scale benchmark, vision-language model
+**Keywords**: affordance segmentation, robotic grasping, reasoning instructions, large-scale benchmark, vision-language model  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/ragnet_large-scale_reasoning-based_affordance_segmentation_benchmark_towards_gen/](https://en.papernotes.org/ICCV2025/segmentation/ragnet_large-scale_reasoning-based_affordance_segmentation_benchmark_towards_gen/)  
 
 ## TL;DR
 

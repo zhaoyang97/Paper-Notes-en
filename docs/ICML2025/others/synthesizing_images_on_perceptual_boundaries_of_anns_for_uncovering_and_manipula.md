@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 356700e4aedc10ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/synthesizing_images_on_perceptual_boundaries_of_anns_for_uncovering_and_manipula/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/synthesizing_images_on_perceptual_boundaries_of_anns_for_uncovering_and_manipula/) for clean math rendering, diagrams, and cross-venue search.
+
 # Synthesizing Images on Perceptual Boundaries of ANNs for Uncovering and Manipulating Human Perceptual Variability
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.03641](https://arxiv.org/abs/2505.03641)  
 **Code**: None  
 **Area**: Cognitive Science / Artificial Intelligence  
-**Keywords**: Perceptual Variability, Decision Boundary Sampling, Diffusion Model Guidance, Human-AI Alignment, Modeling Individual Differences
+**Keywords**: Perceptual Variability, Decision Boundary Sampling, Diffusion Model Guidance, Human-AI Alignment, Modeling Individual Differences  
+**Web**: [https://en.papernotes.org/ICML2025/others/synthesizing_images_on_perceptual_boundaries_of_anns_for_uncovering_and_manipula/](https://en.papernotes.org/ICML2025/others/synthesizing_images_on_perceptual_boundaries_of_anns_for_uncovering_and_manipula/)  
 
 ## TL;DR
 

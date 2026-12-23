@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d7676538f4ae6624
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/instruction-guided_lesion_segmentation_for_chest_x-rays_with_automatically_gener/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/instruction-guided_lesion_segmentation_for_chest_x-rays_with_automatically_gener/) for clean math rendering, diagrams, and cross-venue search.
+
 # Instruction-Guided Lesion Segmentation for Chest X-rays with Automatically Generated Large-Scale Dataset
 
 **Conference**: CVPR 2026  
 **arXiv**: [2511.15186](https://arxiv.org/abs/2511.15186)  
 **Code**: [GitHub](https://github.com/checkoneee/ROSALIA)  
 **Area**: Medical Imaging  
-**Keywords**: Chest X-ray, Lesion Segmentation, Instruction Guidance, Automated Dataset Construction, Vision-Language Models
+**Keywords**: Chest X-ray, Lesion Segmentation, Instruction Guidance, Automated Dataset Construction, Vision-Language Models  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/instruction-guided_lesion_segmentation_for_chest_x-rays_with_automatically_gener/](https://en.papernotes.org/CVPR2026/medical_imaging/instruction-guided_lesion_segmentation_for_chest_x-rays_with_automatically_gener/)  
 
 ## TL;DR
 

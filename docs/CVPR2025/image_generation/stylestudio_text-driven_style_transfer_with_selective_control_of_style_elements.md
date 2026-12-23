@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9d8da05da5fc67b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/stylestudio_text-driven_style_transfer_with_selective_control_of_style_elements/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/stylestudio_text-driven_style_transfer_with_selective_control_of_style_elements/) for clean math rendering, diagrams, and cross-venue search.
+
 # StyleStudio: Text-Driven Style Transfer with Selective Control of Style Elements
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.08503](https://arxiv.org/abs/2412.08503)  
 **Code**: [Project Page](https://stylestudio-official.github.io/)  
 **Area**: Image Generation / Style Transfer  
-**Keywords**: Text-driven style transfer, AdaIN, Classifier guidance, Layout stabilization, Style overfitting
+**Keywords**: Text-driven style transfer, AdaIN, Classifier guidance, Layout stabilization, Style overfitting  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/stylestudio_text-driven_style_transfer_with_selective_control_of_style_elements/](https://en.papernotes.org/CVPR2025/image_generation/stylestudio_text-driven_style_transfer_with_selective_control_of_style_elements/)  
 
 ## TL;DR
 

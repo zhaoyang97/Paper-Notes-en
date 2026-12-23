@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9cce084fdebf522c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/resclip_residual_attention_for_training-free_dense_vision-language_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/resclip_residual_attention_for_training-free_dense_vision-language_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # ResCLIP: Residual Attention for Training-free Dense Vision-language Inference
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.15851](https://arxiv.org/abs/2411.15851)  
 **Code**: [GitHub](https://github.com/yvhangyang/ResCLIP)  
 **Area**: Semantic Segmentation  
-**Keywords**: Open-vocabulary Semantic Segmentation, CLIP, Training-free, Residual Attention, Dense Inference
+**Keywords**: Open-vocabulary Semantic Segmentation, CLIP, Training-free, Residual Attention, Dense Inference  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/resclip_residual_attention_for_training-free_dense_vision-language_inference/](https://en.papernotes.org/CVPR2025/segmentation/resclip_residual_attention_for_training-free_dense_vision-language_inference/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 06e9abdd3cbeb84f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/vlm_efficiency/prefixkv_adaptive_prefix_kv_cache_is_what_vision_instruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/vlm_efficiency/prefixkv_adaptive_prefix_kv_cache_is_what_vision_instruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # PrefixKV: Adaptive Prefix KV Cache is What Vision Instruction-Following Models Need for Efficient Generation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2412.03409](https://arxiv.org/abs/2412.03409)  
 **Code**: [https://github.com/THU-MIG/PrefixKV](https://github.com/THU-MIG/PrefixKV)  
 **Area**: Multimodal VLM / Inference Efficiency
-**Keywords**: KV cache compression, adaptive layer-wise allocation, prefix configuration, binary search, vision-language models
+**Keywords**: KV cache compression, adaptive layer-wise allocation, prefix configuration, binary search, vision-language models  
+**Web**: [https://en.papernotes.org/NeurIPS2025/vlm_efficiency/prefixkv_adaptive_prefix_kv_cache_is_what_vision_instruction/](https://en.papernotes.org/NeurIPS2025/vlm_efficiency/prefixkv_adaptive_prefix_kv_cache_is_what_vision_instruction/)  
 
 ## TL;DR
 

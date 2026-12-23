@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d056b7b75565c1b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/inferring_stochastic_dynamics_with_growth_from_cross-sectional_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/inferring_stochastic_dynamics_with_growth_from_cross-sectional_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Inferring Stochastic Dynamics with Growth from Cross-Sectional Data
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.13197](https://arxiv.org/abs/2505.13197)  
 **Code**: None  
 **Area**: Computational Biology / Stochastic Dynamics Inference
-**Keywords**: Probability flow inference, Fokker-Planck equation, cell dynamics, optimal transport, branching diffusion process
+**Keywords**: Probability flow inference, Fokker-Planck equation, cell dynamics, optimal transport, branching diffusion process  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/inferring_stochastic_dynamics_with_growth_from_cross-sectional_data/](https://en.papernotes.org/NeurIPS2025/computational_biology/inferring_stochastic_dynamics_with_growth_from_cross-sectional_data/)  
 
 ## TL;DR
 

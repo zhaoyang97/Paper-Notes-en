@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0d89c8d0b26f30f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/information_retrieval/hifi-rag_hierarchical_content_filtering_and_two-pass_generation_for_open-domain_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/information_retrieval/hifi-rag_hierarchical_content_filtering_and_two-pass_generation_for_open-domain_/) for clean math rendering, diagrams, and cross-venue search.
+
 # HiFi-RAG: Hierarchical Content Filtering and Two-Pass Generation for Open-Domain RAG
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.22442](https://arxiv.org/abs/2512.22442)  
 **Code**: None  
 **Area**: LLM Agent / RAG
-**Keywords**: Retrieval-Augmented Generation, hierarchical filtering, two-pass generation, multi-LLM strategy, Flash-Pro cascade
+**Keywords**: Retrieval-Augmented Generation, hierarchical filtering, two-pass generation, multi-LLM strategy, Flash-Pro cascade  
+**Web**: [https://en.papernotes.org/NeurIPS2025/information_retrieval/hifi-rag_hierarchical_content_filtering_and_two-pass_generation_for_open-domain_/](https://en.papernotes.org/NeurIPS2025/information_retrieval/hifi-rag_hierarchical_content_filtering_and_two-pass_generation_for_open-domain_/)  
 
 ## TL;DR
 By decoupling the filtering capability of a lightweight Flash model from the reasoning capability of a Pro model, the paper constructs a multi-stage pipeline (query optimization → hierarchical filtering → two-pass generation → citation verification) that achieves SOTA performance in the MMU-RAGent competition.

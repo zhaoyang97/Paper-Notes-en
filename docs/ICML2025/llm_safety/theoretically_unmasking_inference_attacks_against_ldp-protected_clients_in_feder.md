@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 52d7692058e2b029
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/theoretically_unmasking_inference_attacks_against_ldp-protected_clients_in_feder/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/theoretically_unmasking_inference_attacks_against_ldp-protected_clients_in_feder/) for clean math rendering, diagrams, and cross-venue search.
+
 # Theoretically Unmasking Inference Attacks Against LDP-Protected Clients in Federated Vision Models
 
 **Conference**: ICML 2025  
@@ -23,6 +26,7 @@ content_hash: 52d7692058e2b029
 **Code**: None  
 **Area**: Safety  
 **Keywords**: Federated Learning, Local Differential Privacy, Membership Inference Attacks, Fully Connected Layer, Self-attention Mechanism, Vision Transformer  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/theoretically_unmasking_inference_attacks_against_ldp-protected_clients_in_feder/](https://en.papernotes.org/ICML2025/llm_safety/theoretically_unmasking_inference_attacks_against_ldp-protected_clients_in_feder/)  
 
 ## TL;DR
 

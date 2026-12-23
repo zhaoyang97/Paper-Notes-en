@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8814d2e3182cf9bf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/avere_improving_audiovisual_emotion_reasoning_with_preference_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/avere_improving_audiovisual_emotion_reasoning_with_preference_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # AVERE: Improving Audiovisual Emotion Reasoning with Preference Optimization
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.07054](https://arxiv.org/abs/2602.07054)  
 **Code**: [https://github.com/ihp-lab/AVERE](https://github.com/ihp-lab/AVERE)  
 **Area**: Alignment RLHF  
-**Keywords**: Multimodal emotion understanding, preference optimization, DPO, hallucination mitigation, audiovisual reasoning
+**Keywords**: Multimodal emotion understanding, preference optimization, DPO, hallucination mitigation, audiovisual reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/avere_improving_audiovisual_emotion_reasoning_with_preference_optimization/](https://en.papernotes.org/ICLR2026/audio_speech/avere_improving_audiovisual_emotion_reasoning_with_preference_optimization/)  
 
 ## TL;DR
 Addressing the issues of spurious associations and hallucinations in multimodal large language models (MLLMs) during emotion reasoning, this work proposes the EmoReAlM evaluation benchmark and the AVEm-DPO preference optimization method. By constructing targeted preference pairs and text prior regularization, it achieves a zero-shot relative performance gain of 6-19% on DFEW, RAVDESS, and EMER.

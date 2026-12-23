@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fa1689c55ad3d2ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/improving_preference_extraction_in_llms_by_identifying_latent_knowledge_through_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/improving_preference_extraction_in_llms_by_identifying_latent_knowledge_through_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Preference Extraction In LLMs By Identifying Latent Knowledge Through Classifying Probes
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.17755](https://arxiv.org/abs/2503.17755)  
 **Code**: None (the paper states it will be released)  
 **Area**: LLM/NLP  
-**Keywords**: LLM-as-Judge, Linear Probes, Contrast Pairs, Latent Knowledge, Preference Extraction
+**Keywords**: LLM-as-Judge, Linear Probes, Contrast Pairs, Latent Knowledge, Preference Extraction  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/improving_preference_extraction_in_llms_by_identifying_latent_knowledge_through_/](https://en.papernotes.org/ACL2025/llm_nlp/improving_preference_extraction_in_llms_by_identifying_latent_knowledge_through_/)  
 
 ## TL;DR
 

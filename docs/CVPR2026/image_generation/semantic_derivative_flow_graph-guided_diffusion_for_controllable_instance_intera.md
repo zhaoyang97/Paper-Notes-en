@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bdea8bfb50b66538
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/semantic_derivative_flow_graph-guided_diffusion_for_controllable_instance_intera/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/semantic_derivative_flow_graph-guided_diffusion_for_controllable_instance_intera/) for clean math rendering, diagrams, and cross-venue search.
+
 # Semantic Derivative Flow: Graph-Guided Diffusion for Controllable Instance Interactions
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Mei_Semantic_Derivative_Flow_Graph-Guided_Diffusion_for_Controllable_Instance_Interactions_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Image Generation / Controllable Diffusion  
-**Keywords**: Interaction Generation, Graph-Guided Diffusion, Derivative Attention, Human-Object Interaction, Layout Control
+**Keywords**: Interaction Generation, Graph-Guided Diffusion, Derivative Attention, Human-Object Interaction, Layout Control  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/semantic_derivative_flow_graph-guided_diffusion_for_controllable_instance_intera/](https://en.papernotes.org/CVPR2026/image_generation/semantic_derivative_flow_graph-guided_diffusion_for_controllable_instance_intera/)  
 
 ## TL;DR
 The interaction relationship of "subject → predicate → object" is constructed as a directed acyclic interaction graph. A "Derivative Attention" mechanism is proposed to force predicate semantics to derive from the subject and object semantics to derive from the predicate. A region refinement module then back-injects visual features into graph nodes in real-time. This achieves semantically coherent and spatially reasonable human-object interaction images on HICODet, reaching SOTA in both FID and HOI detection mAP.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 10e4dac7d3d5250f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/multi-scale_local_speculative_decoding_for_image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/multi-scale_local_speculative_decoding_for_image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Scale Local Speculative Decoding for Image Generation
 
 **Conference**: CVPR2026  
@@ -22,6 +25,7 @@ content_hash: 10e4dac7d3d5250f
 **Code**: https://qualcomm-ai-research.github.io/mulo-sd-webpage/ (Project Page)  
 **Area**: Image Generation  
 **Keywords**: Autoregressive image generation, speculative decoding, multi-scale, spatial locality, parallel decoding  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/multi-scale_local_speculative_decoding_for_image_generation/](https://en.papernotes.org/CVPR2026/image_generation/multi-scale_local_speculative_decoding_for_image_generation/)  
 
 ## TL;DR
 MuLo-SD introduces a multi-scale approach—"low-resolution draft + upsampling + high-resolution parallel verification"—into speculative decoding. By replacing traditional raster-scan full-sequence backtracking with "local neighborhood resampling of rejected tokens" combined with parallel decoding, it achieves up to $5.33\times$ end-to-end acceleration for autoregressive image generation on Tar-1.5B/7B while maintaining semantic alignment and perceptual quality.

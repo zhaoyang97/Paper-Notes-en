@@ -15,11 +15,15 @@ date: 2026-05-08
 content_hash: 5a14c41f1bd3d18a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/memory_matters_boosting_training-free_zero-shot_temporal_action_localization_wit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/memory_matters_boosting_training-free_zero-shot_temporal_action_localization_wit/) for clean math rendering, diagrams, and cross-venue search.
+
 # Memory Matters: Boosting Training-Free Zero-Shot Temporal Action Localization with a Learnable Lookup Table
 
 **Conference**: CVPR 2026  
 **Area**: Video Understanding  
-**Keywords**: Zero-Shot Temporal Action Localization, Training-Free, Test-Time Adaptation, Learnable Lookup Table, Vision-Language Models
+**Keywords**: Zero-Shot Temporal Action Localization, Training-Free, Test-Time Adaptation, Learnable Lookup Table, Vision-Language Models  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/memory_matters_boosting_training-free_zero-shot_temporal_action_localization_wit/](https://en.papernotes.org/CVPR2026/video_understanding/memory_matters_boosting_training-free_zero-shot_temporal_action_localization_wit/)  
 
 ## TL;DR
 Addressing the issue where "Training-Free Zero-Shot Temporal Action Localization (TF ZS-TAL) adapts independently per video, discards knowledge after use, and cannot accumulate historical insights," this paper proposes a **Learnable Lookup Table (LLT) maintained by action category and updated online during the test stream**. High-confidence "easy-to-judge frames" are aggregated into category prototypes, and a lightweight residual module aligns lookup items and text prototypes to the current video. Without fine-tuning the VLM, this allows training-free ZS-TAL to reuse knowledge across videos, improving the average mAP on THUMOS'14 (75/25 split) from 9.2 (T3AL) to 12.8 (a relative +40%).

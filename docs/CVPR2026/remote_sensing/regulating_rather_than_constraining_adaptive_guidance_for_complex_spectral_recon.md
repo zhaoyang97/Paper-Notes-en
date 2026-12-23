@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 05c798fb633c8dc0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/regulating_rather_than_constraining_adaptive_guidance_for_complex_spectral_recon/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/regulating_rather_than_constraining_adaptive_guidance_for_complex_spectral_recon/) for clean math rendering, diagrams, and cross-venue search.
+
 # Regulating Rather than Constraining: Adaptive Guidance for Complex Spectral Reconstruction in Pansharpening
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wen_Regulating_Rather_than_Constraining_Adaptive_Guidance_for_Complex_Spectral_Reconstruction_CVPR_2026_paper.html)  
 **Code**: https://github.com/Geo-Tell/DANet  
 **Area**: Remote Sensing / Pansharpening  
-**Keywords**: Pansharpening, spectral reconstruction, data augmentation, gradient reweighting, regularization
+**Keywords**: Pansharpening, spectral reconstruction, data augmentation, gradient reweighting, regularization  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/regulating_rather_than_constraining_adaptive_guidance_for_complex_spectral_recon/](https://en.papernotes.org/CVPR2026/remote_sensing/regulating_rather_than_constraining_adaptive_guidance_for_complex_spectral_recon/)  
 
 ## TL;DR
 To address the poor reconstruction performance in "spectral mixing zones" (object boundaries, internal textures) in pansharpening, this paper proposes an **architecture-agnostic regularization framework**: on the data side, MixShuffle is used to construct "hard samples" via cross-sample and cross-spectral-channel convex combinations; on the loss side, HAL is used to adaptively amplify gradients in hard regions at sample, channel, and pixel levels. This is coupled with a dual-scale attention network, DANet, serving as the backbone, achieving SOTA on WV3/GF2/QB and consistently boosting various baselines plug-and-play.

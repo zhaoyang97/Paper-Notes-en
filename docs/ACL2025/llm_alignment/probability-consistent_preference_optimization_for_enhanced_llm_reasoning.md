@@ -10,12 +10,16 @@ date: 2026-05-08
 content_hash: 3e5eb9e622705e95
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/probability-consistent_preference_optimization_for_enhanced_llm_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/probability-consistent_preference_optimization_for_enhanced_llm_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Probability-Consistent Preference Optimization for Enhanced LLM Reasoning
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.23540](https://arxiv.org/abs/2505.23540)  
 **Code**: [https://github.com/YunqiaoYang/PCPO](https://github.com/YunqiaoYang/PCPO)  
 **Institution**: CUHK MMLab, SenseTime Research, Shanghai AI Lab  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/probability-consistent_preference_optimization_for_enhanced_llm_reasoning/](https://en.papernotes.org/ACL2025/llm_alignment/probability-consistent_preference_optimization_for_enhanced_llm_reasoning/)  
 
 ## TL;DR
 

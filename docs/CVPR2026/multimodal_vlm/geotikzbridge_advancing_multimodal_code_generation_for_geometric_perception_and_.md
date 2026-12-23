@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 43729e1708aab3eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/geotikzbridge_advancing_multimodal_code_generation_for_geometric_perception_and_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/geotikzbridge_advancing_multimodal_code_generation_for_geometric_perception_and_/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeoTikzBridge: Advancing Multimodal Code Generation for Geometric Perception and Reasoning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.22687](https://arxiv.org/abs/2603.22687)  
 **Code**: Available (Public)  
 **Area**: Code Intelligence  
-**Keywords**: Geometric Perception, TikZ Code Generation, Multimodal Reasoning, Auxiliary Line Generation, Image-to-Code
+**Keywords**: Geometric Perception, TikZ Code Generation, Multimodal Reasoning, Auxiliary Line Generation, Image-to-Code  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/geotikzbridge_advancing_multimodal_code_generation_for_geometric_perception_and_/](https://en.papernotes.org/CVPR2026/multimodal_vlm/geotikzbridge_advancing_multimodal_code_generation_for_geometric_perception_and_/)  
 
 ## TL;DR
 GeoTikzBridge constructs the largest 2.5M image-TikZ code dataset and the first auxiliary line instruction dataset. It trains a code generation model capable of precise geometric reconstruction, which serves as a plug-and-play module to enhance the geometric reasoning capabilities of any MLLM/LLM.

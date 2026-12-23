@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0b145a160dd438dd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/pamotion_physics-aware_motion_generation_for_full-body_interaction_with_multiple/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/pamotion_physics-aware_motion_generation_for_full-body_interaction_with_multiple/) for clean math rendering, diagrams, and cross-venue search.
+
 # PAMotion: Physics-Aware Motion Generation for Full-Body Interaction with Multiple Objects
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Di_PAMotion_Physics-Aware_Motion_Generation_for_Full-Body_Interaction_with_Multiple_Objects_CVPR_2026_paper.html)  
 **Code**: https://github.com/liyuheng520/PAMotion  
 **Area**: Human Motion Generation  
-**Keywords**: Human-Object Interaction, Motion Generation, Diffusion Models, Physics-Aware, Full-Body Interaction
+**Keywords**: Human-Object Interaction, Motion Generation, Diffusion Models, Physics-Aware, Full-Body Interaction  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/pamotion_physics-aware_motion_generation_for_full-body_interaction_with_multiple/](https://en.papernotes.org/CVPR2026/human_understanding/pamotion_physics-aware_motion_generation_for_full-body_interaction_with_multiple/)  
 
 ## TL;DR
 PAMotion utilizes the physical intuition that "object acceleration exposes the contact state" to design a soft physics-aware interaction loss. Combined with a coarse-to-fine two-stage conditional diffusion, it ensures text-driven full-body multi-object interaction motions are semantically aligned while eliminating issues like hand interpenetration and floating objects, achieving SOTA on HIMO and ParaHome.

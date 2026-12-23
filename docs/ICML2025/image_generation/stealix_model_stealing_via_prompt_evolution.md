@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 00a4a78663e69f77
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/stealix_model_stealing_via_prompt_evolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/stealix_model_stealing_via_prompt_evolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stealix: Model Stealing via Prompt Evolution
 
 **Conference**: ICML2025  
 **arXiv**: [2506.05867](https://arxiv.org/abs/2506.05867)  
 **Code**: [https://zhixiongzh.github.io/stealix/](https://zhixiongzh.github.io/stealix/) (Project Page)  
 **Area**: Diffusion Models / AI Security  
-**Keywords**: Model Stealing, Prompt Optimization, Genetic Algorithm, Diffusion Models, Contrastive Learning
+**Keywords**: Model Stealing, Prompt Optimization, Genetic Algorithm, Diffusion Models, Contrastive Learning  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/stealix_model_stealing_via_prompt_evolution/](https://en.papernotes.org/ICML2025/image_generation/stealix_model_stealing_via_prompt_evolution/)  
 
 ## TL;DR
 

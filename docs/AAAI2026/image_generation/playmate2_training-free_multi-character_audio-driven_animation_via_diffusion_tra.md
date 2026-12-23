@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dca1d01102b636ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/playmate2_training-free_multi-character_audio-driven_animation_via_diffusion_tra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/playmate2_training-free_multi-character_audio-driven_animation_via_diffusion_tra/) for clean math rendering, diagrams, and cross-venue search.
+
 # Playmate2: Training-Free Multi-Character Audio-Driven Animation via Diffusion Transformer with Reward Feedback
 
 **Conference**: AAAI 2026
 **arXiv**: [2510.12089](https://arxiv.org/abs/2510.12089)  
 **Code**: [https://playmate111.github.io/Playmate2/](https://playmate111.github.io/Playmate2/)  
 **Area**: Image Generation
-**Keywords**: Audio-driven animation, multi-character animation, Diffusion Transformer, training-free inference, DPO
+**Keywords**: Audio-driven animation, multi-character animation, Diffusion Transformer, training-free inference, DPO  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/playmate2_training-free_multi-character_audio-driven_animation_via_diffusion_tra/](https://en.papernotes.org/AAAI2026/image_generation/playmate2_training-free_multi-character_audio-driven_animation_via_diffusion_tra/)  
 
 ## TL;DR
 

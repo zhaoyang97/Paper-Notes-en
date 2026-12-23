@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 98ba242de5b92e73
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/language_on_demand_knowledge_at_core_composing_llms_with_encoder-decoder_transla/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/language_on_demand_knowledge_at_core_composing_llms_with_encoder-decoder_transla/) for clean math rendering, diagrams, and cross-venue search.
+
 # Language on Demand, Knowledge at Core: Composing LLMs with Encoder-Decoder Translation Models for Extensible Multilinguality
 
 **Conference**: ACL 2026  
 **arXiv**: [2603.17512](https://arxiv.org/abs/2603.17512)  
 **Code**: [GitHub](https://github.com/ictnlp/XBridge)  
 **Area**: Multilingual Translation  
-**Keywords**: Multilingual LLMs, Model Composition, Encoder-Decoder Translation Models, Optimal Transport Alignment, Low-Resource Languages
+**Keywords**: Multilingual LLMs, Model Composition, Encoder-Decoder Translation Models, Optimal Transport Alignment, Low-Resource Languages  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/language_on_demand_knowledge_at_core_composing_llms_with_encoder-decoder_transla/](https://en.papernotes.org/ACL2026/multilingual_mt/language_on_demand_knowledge_at_core_composing_llms_with_encoder-decoder_transla/)  
 
 ## TL;DR
 

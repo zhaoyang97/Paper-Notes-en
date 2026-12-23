@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d69badb043ff78a1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/ctrl-d_controllable_dynamic_3d_scene_editing_with_personalized_2d_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/ctrl-d_controllable_dynamic_3d_scene_editing_with_personalized_2d_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ctrl-D: Controllable Dynamic 3D Scene Editing with Personalized 2D Diffusion
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.01792](https://arxiv.org/abs/2412.01792)  
 **Code**: [Project Page](https://IHe-KaiI.github.io/CTRL-D/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Dynamic 3D Editing, Deformable Gaussian, InstructPix2Pix, Personalized Diffusion, Scene Editing
+**Keywords**: Dynamic 3D Editing, Deformable Gaussian, InstructPix2Pix, Personalized Diffusion, Scene Editing  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/ctrl-d_controllable_dynamic_3d_scene_editing_with_personalized_2d_diffusion/](https://en.papernotes.org/CVPR2025/3d_reconstruction/ctrl-d_controllable_dynamic_3d_scene_editing_with_personalized_2d_diffusion/)  
 
 ## TL;DR
 

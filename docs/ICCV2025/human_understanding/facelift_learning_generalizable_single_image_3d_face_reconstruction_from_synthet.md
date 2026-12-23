@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 199aa42e96900720
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/facelift_learning_generalizable_single_image_3d_face_reconstruction_from_synthet/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/facelift_learning_generalizable_single_image_3d_face_reconstruction_from_synthet/) for clean math rendering, diagrams, and cross-venue search.
+
 # FaceLift: Learning Generalizable Single Image 3D Face Reconstruction from Synthetic Heads
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.17812](https://arxiv.org/abs/2412.17812)  
 **Code**: [weijielyu.github.io/FaceLift](https://weijielyu.github.io/FaceLift)  
 **Area**: Human Understanding  
-**Keywords**: 3D face reconstruction, 3D Gaussian splatting, synthetic data, multi-view diffusion, single-image reconstruction, identity preservation
+**Keywords**: 3D face reconstruction, 3D Gaussian splatting, synthetic data, multi-view diffusion, single-image reconstruction, identity preservation  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/facelift_learning_generalizable_single_image_3d_face_reconstruction_from_synthet/](https://en.papernotes.org/ICCV2025/human_understanding/facelift_learning_generalizable_single_image_3d_face_reconstruction_from_synthet/)  
 
 ## TL;DR
 

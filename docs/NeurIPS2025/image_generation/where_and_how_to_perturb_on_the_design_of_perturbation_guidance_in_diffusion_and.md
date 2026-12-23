@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f4a5cfd05e4e735f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/where_and_how_to_perturb_on_the_design_of_perturbation_guidance_in_diffusion_and/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/where_and_how_to_perturb_on_the_design_of_perturbation_guidance_in_diffusion_and/) for clean math rendering, diagrams, and cross-venue search.
+
 # Where and How to Perturb: On the Design of Perturbation Guidance in Diffusion and Flow Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.10978](https://arxiv.org/abs/2506.10978)  
 **Code**: [Project Page](https://cvlab-kaist.github.io/HeadHunter/)  
 **Area**: Diffusion Models / Image Generation
-**Keywords**: Attention Perturbation Guidance, Attention Heads, Diffusion Transformer, Fine-Grained Control, Style Transfer
+**Keywords**: Attention Perturbation Guidance, Attention Heads, Diffusion Transformer, Fine-Grained Control, Style Transfer  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/where_and_how_to_perturb_on_the_design_of_perturbation_guidance_in_diffusion_and/](https://en.papernotes.org/NeurIPS2025/image_generation/where_and_how_to_perturb_on_the_design_of_perturbation_guidance_in_diffusion_and/)  
 
 ## TL;DR
 

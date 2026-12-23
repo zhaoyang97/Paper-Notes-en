@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6065fbb256cd37b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/sdpo_segment-level_direct_preference_optimization_for_social_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/sdpo_segment-level_direct_preference_optimization_for_social_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # SDPO: Segment-Level Direct Preference Optimization for Social Agents
 
 **Conference**: ACL 2025  
 **arXiv**: [2501.01821](https://arxiv.org/abs/2501.01821)  
 **Code**: Open-sourced (see paper for details)  
 **Area**: LLM Alignment  
-**Keywords**: Preference Optimization, Multi-turn Dialogue Alignment, Social Agents, Segment-level Optimization, DPO
+**Keywords**: Preference Optimization, Multi-turn Dialogue Alignment, Social Agents, Segment-level Optimization, DPO  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/sdpo_segment-level_direct_preference_optimization_for_social_agents/](https://en.papernotes.org/ACL2025/llm_alignment/sdpo_segment-level_direct_preference_optimization_for_social_agents/)  
 
 ## TL;DR
 

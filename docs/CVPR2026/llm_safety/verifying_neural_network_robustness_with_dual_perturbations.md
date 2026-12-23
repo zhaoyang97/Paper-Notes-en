@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a7da81d33c434de2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/verifying_neural_network_robustness_with_dual_perturbations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/verifying_neural_network_robustness_with_dual_perturbations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Verifying Neural Network Robustness with Dual Perturbations
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Duong_Verifying_Neural_Network_Robustness_with_Dual_Perturbations_CVPR_2026_paper.html)  
 **Code**: https://github.com/dynaroars/VeriDou  
 **Area**: Safety  
-**Keywords**: Formal Verification, Robustness, Convolutional Perturbations, Adversarial Examples, Abstract Interpretation
+**Keywords**: Formal Verification, Robustness, Convolutional Perturbations, Adversarial Examples, Abstract Interpretation  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/verifying_neural_network_robustness_with_dual_perturbations/](https://en.papernotes.org/CVPR2026/llm_safety/verifying_neural_network_robustness_with_dual_perturbations/)  
 
 ## TL;DR
 VeriDou integrates "arbitrary continuous convolutional perturbations (e.g., motion blur at various angles)" and "pixel-independent noise" into a unified perturbation space, encoded as an affine network layer prepended to the original network. This allows existing DNN verifiers (αβ-CROWN / Venus / NeuralSAT) to verify robustness under such "dual perturbations" in a single pass. The results reveal that many networks judged 100% robust by existing methods yield up to 99% adversarial examples under dual perturbations.

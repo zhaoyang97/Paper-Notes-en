@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9a7facbb08babfb7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/ag-repa_causal_layer_selection_for_representation_alignment_in_audio_flow_matchi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/ag-repa_causal_layer_selection_for_representation_alignment_in_audio_flow_matchi/) for clean math rendering, diagrams, and cross-venue search.
+
 # AG-REPA: Causal Layer Selection for Representation Alignment in Audio Flow Matching
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 9a7facbb08babfb7
 **Code**: https://github.com/zpforlove/AG-REPA  
 **Area**: Audio Generation / Flow Matching  
 **Keywords**: REPA, Audio Generation, Flow Matching, Causal Attribution, Layer Selection  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/ag-repa_causal_layer_selection_for_representation_alignment_in_audio_flow_matchi/](https://en.papernotes.org/ICML2026/image_generation/ag-repa_causal_layer_selection_for_representation_alignment_in_audio_flow_matchi/)  
 
 ## TL;DR
 AG-REPA discovers that the "layers storing semantic information" and the "layers actually driving the velocity field" in audio Flow Matching do not coincide. It proposes using forward-only gate ablation to select layers with the highest causal contribution for representation alignment, achieving faster convergence and lower FAD than fixed-layer REPA in speech and general audio generation.

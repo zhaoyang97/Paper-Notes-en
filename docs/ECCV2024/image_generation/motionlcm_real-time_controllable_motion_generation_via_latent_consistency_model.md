@@ -10,11 +10,15 @@ date: 2026-05-08
 content_hash: deda74c4e279c5e7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/motionlcm_real-time_controllable_motion_generation_via_latent_consistency_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/motionlcm_real-time_controllable_motion_generation_via_latent_consistency_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # MotionLCM: Real-time Controllable Motion Generation via Latent Consistency Model
 
 **Conference**: ECCV 2024  
 **arXiv**: [2404.19759](https://arxiv.org/abs/2404.19759)  
-**Area**: Image Generation
+**Area**: Image Generation  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/motionlcm_real-time_controllable_motion_generation_via_latent_consistency_model/](https://en.papernotes.org/ECCV2024/image_generation/motionlcm_real-time_controllable_motion_generation_via_latent_consistency_model/)  
 
 ## TL;DR
 

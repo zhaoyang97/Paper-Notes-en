@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 45b4aaf52b243c73
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/efficiency_follows_global-local_decoupling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/efficiency_follows_global-local_decoupling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficiency Follows Global-Local Decoupling
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Efficiency_Follows_Global-Local_Decoupling_CVPR_2026_paper.html)  
 **Code**: https://github.com/NUST-Machine-Intelligence-Laboratory/ConvNeur  
 **Area**: Model Compression / Efficient Vision Backbones  
-**Keywords**: Global-Local Decoupling, Neural Memory, Chunked Aggregation, Gated Modulation, Efficient Backbone
+**Keywords**: Global-Local Decoupling, Neural Memory, Chunked Aggregation, Gated Modulation, Efficient Backbone  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/efficiency_follows_global-local_decoupling/](https://en.papernotes.org/CVPR2026/model_compression/efficiency_follows_global-local_decoupling/)  
 
 ## TL;DR
 ConvNeur decouples the tasks of "global reasoning" and "preserving local details" into two independent branches: a convolutional branch dedicated to retaining local textural details, and a compressed "neural memory" branch that aggregates image-level context using a chunked approach with sub-quadratic complexity. A learned gating mechanism allows the global signal to **modulate** rather than overwrite local features. It achieves superior accuracy-efficiency tradeoffs on ImageNet/COCO/ADE20K with fewer FLOPs and parameters.

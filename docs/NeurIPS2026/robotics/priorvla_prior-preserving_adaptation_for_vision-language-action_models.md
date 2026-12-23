@@ -13,6 +13,9 @@ tags:
   - "expert queries"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/priorvla_prior-preserving_adaptation_for_vision-language-action_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/priorvla_prior-preserving_adaptation_for_vision-language-action_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # PriorVLA: Prior-Preserving Adaptation for Vision-Language-Action Models
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **Paper**: [https://arxiv.org/abs/2605.10925](https://arxiv.org/abs/2605.10925)  
 **Code**: [https://priorvla.github.io/](https://priorvla.github.io/)  
 **Area**: Robotics & Embodied AI  
-**Keywords**: vision-language-action models, embodied AI, downstream adaptation, prior preservation, expert queries
+**Keywords**: vision-language-action models, embodied AI, downstream adaptation, prior preservation, expert queries  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/priorvla_prior-preserving_adaptation_for_vision-language-action_models/](https://en.papernotes.org/NeurIPS2026/robotics/priorvla_prior-preserving_adaptation_for_vision-language-action_models/)  
 
 ## TL;DR
 PriorVLA introduces a prior-preserving adaptation framework that decouples prior preservation from task specialization using Dual Action Experts (a frozen Prior Expert and a trainable Adaptation Expert) and Expert Queries to capture scene and motor priors, updating only 25% of full fine-tuning parameters while dramatically boosting OOD generalization and few-shot manipulation.

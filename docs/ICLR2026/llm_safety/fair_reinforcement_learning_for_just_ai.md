@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: babdb9bcb5b6703c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/fair_reinforcement_learning_for_just_ai/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/fair_reinforcement_learning_for_just_ai/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fair Reinforcement Learning for Just AI
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: babdb9bcb5b6703c
 **Code**: To be confirmed  
 **Area**: Safety  
 **Keywords**: quantile fairness, policy aggregation, oracle-efficient RL, pluralistic alignment, multiplicative weights  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/fair_reinforcement_learning_for_just_ai/](https://en.papernotes.org/ICLR2026/llm_safety/fair_reinforcement_learning_for_just_ai/)  
 
 ## TL;DR
 The authors transform "quantile fairness" from a tabular algorithm requiring complete MDP transition tables into an oracle-efficient algorithm that calls a standard policy optimization oracle (approximately $O(n)$ times). This allows "fair aggregation across multiple conflicting values" to scale to deep RL for the first time, achieving speeds several orders of magnitude faster than prior work.

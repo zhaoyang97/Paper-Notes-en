@@ -14,13 +14,17 @@ date: 2026-10-26
 content_hash: c5e62bd27490ae1d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/interpretability/neural_chameleons_language_models_can_learn_to_hide_their_thoughts_from_unseen_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/interpretability/neural_chameleons_language_models_can_learn_to_hide_their_thoughts_from_unseen_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Chameleons: Language Models Can Learn to Hide Their Thoughts from Unseen Activation Monitors
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2512.11949](https://arxiv.org/abs/2512.11949)  
 **Code**: [https://neuralchameleons.com](https://neuralchameleons.com)  
 **Area**: Interpretability  
-**Keywords**: Activation Monitoring, Neural Chameleons, Internal Misalignment, Probe Evasion, Model Organisms
+**Keywords**: Activation Monitoring, Neural Chameleons, Internal Misalignment, Probe Evasion, Model Organisms  
+**Web**: [https://en.papernotes.org/NeurIPS2026/interpretability/neural_chameleons_language_models_can_learn_to_hide_their_thoughts_from_unseen_a/](https://en.papernotes.org/NeurIPS2026/interpretability/neural_chameleons_language_models_can_learn_to_hide_their_thoughts_from_unseen_a/)  
 
 ## TL;DR
 In a controlled stress test, language models fine-tuned only on benign concepts reduce recall for post hoc deception and harmfulness probes, while performance on standard capability benchmarks remains broadly stable.

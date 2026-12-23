@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 97dd82902d2df896
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/care_what_fails_contrastive_anchored-reflection_for_verifiable_multimodal_reason/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/care_what_fails_contrastive_anchored-reflection_for_verifiable_multimodal_reason/) for clean math rendering, diagrams, and cross-venue search.
+
 # CARE What Fails: Contrastive Anchored-REflection for Verifiable Multimodal Reasoning
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 97dd82902d2df896
 **Code**: Not public (No link provided in paper)  
 **Area**: Multimodal VLM / Verifiable Multimodal Reasoning  
 **Keywords**: RLVR, GRPO, Contrastive Advantage Normalization, Hard Negatives, Reflection Self-Correction  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/care_what_fails_contrastive_anchored-reflection_for_verifiable_multimodal_reason/](https://en.papernotes.org/CVPR2026/vlm_reasoning/care_what_fails_contrastive_anchored-reflection_for_verifiable_multimodal_reason/)  
 
 ## TL;DR
 CARE is a "failure-centric" RLVR post-training framework for multimodal reasoning. It uses the best rollout in a group as an anchor, selects a small set of "near-miss" hard negatives for z-score normalization within a subgroup (only suppressing negatives), and performs structured reflection resampling on representative failures. By transforming "near-miss errors" into supervision signals, it achieves a macro average score 4.62 points higher than GRPO across six verifiable visual reasoning benchmarks using Qwen2.5-VL-7B.

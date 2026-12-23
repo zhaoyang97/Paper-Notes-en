@@ -15,9 +15,13 @@ date: 2026-05-08
 content_hash: 3d729275f929d4e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_agent/aguvis_unified_pure_vision_agents_for_autonomous_gui_interaction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_agent/aguvis_unified_pure_vision_agents_for_autonomous_gui_interaction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Aguvis: Unified Pure Vision Agents for Autonomous GUI Interaction
 
-**Conference**: ICML 2025
+**Conference**: ICML 2025  
+**Web**: [https://en.papernotes.org/ICML2025/llm_agent/aguvis_unified_pure_vision_agents_for_autonomous_gui_interaction/](https://en.papernotes.org/ICML2025/llm_agent/aguvis_unified_pure_vision_agents_for_autonomous_gui_interaction/)  
 
 **arXiv**: [2412.04454](https://arxiv.org/abs/2412.04454)
 

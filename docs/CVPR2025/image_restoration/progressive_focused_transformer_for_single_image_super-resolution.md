@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: bcdb7e67542fe149
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_restoration/progressive_focused_transformer_for_single_image_super-resolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_restoration/progressive_focused_transformer_for_single_image_super-resolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Progressive Focused Transformer for Single Image Super-Resolution
 
 **Conference**: CVPR 2025  
@@ -22,6 +25,7 @@ content_hash: bcdb7e67542fe149
 **Code**: [https://github.com/LabShuHangGU/PFT-SR](https://github.com/LabShuHangGU/PFT-SR)  
 **Area**: Image Restoration  
 **Keywords**: Super-Resolution, Sparse Attention, Transformer, Progressive Focused, Attention Transfer  
+**Web**: [https://en.papernotes.org/CVPR2025/image_restoration/progressive_focused_transformer_for_single_image_super-resolution/](https://en.papernotes.org/CVPR2025/image_restoration/progressive_focused_transformer_for_single_image_super-resolution/)  
 
 ## TL;DR
 

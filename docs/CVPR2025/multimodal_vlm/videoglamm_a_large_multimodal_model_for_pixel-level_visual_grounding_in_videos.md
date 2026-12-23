@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7dbf6336d9d1f448
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/videoglamm_a_large_multimodal_model_for_pixel-level_visual_grounding_in_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/videoglamm_a_large_multimodal_model_for_pixel-level_visual_grounding_in_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # VideoGLaMM: A Large Multimodal Model for Pixel-Level Visual Grounding in Videos
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.04923](https://arxiv.org/abs/2411.04923)  
 **Code**: [https://mbzuai-oryx.github.io/VideoGLaMM](https://mbzuai-oryx.github.io/VideoGLaMM)  
 **Area**: Multimodal VLM  
-**Keywords**: Visual Grounding, Pixel-Level Annotation, Video Segmentation, Large Multimodal Models, Spatiotemporal Alignment
+**Keywords**: Visual Grounding, Pixel-Level Annotation, Video Segmentation, Large Multimodal Models, Spatiotemporal Alignment  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/videoglamm_a_large_multimodal_model_for_pixel-level_visual_grounding_in_videos/](https://en.papernotes.org/CVPR2025/multimodal_vlm/videoglamm_a_large_multimodal_model_for_pixel-level_visual_grounding_in_videos/)  
 
 ## TL;DR
 

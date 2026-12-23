@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6c72c5abe6451f1b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/medical_imaging/scivid_cross-domain_evaluation_of_video_models_in_scientific_applications/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/medical_imaging/scivid_cross-domain_evaluation_of_video_models_in_scientific_applications/) for clean math rendering, diagrams, and cross-venue search.
+
 # SciVid: Cross-Domain Evaluation of Video Models in Scientific Applications
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.03578](https://arxiv.org/abs/2507.03578)  
 **Code**: [github.com/google-deepmind/scivid](https://github.com/google-deepmind/scivid)  
 **Area**: Medical Imaging
-**Keywords**: Video Foundation Models, Cross-Domain Evaluation, Scientific Applications, Benchmark, Spatiotemporal Modeling
+**Keywords**: Video Foundation Models, Cross-Domain Evaluation, Scientific Applications, Benchmark, Spatiotemporal Modeling  
+**Web**: [https://en.papernotes.org/ICCV2025/medical_imaging/scivid_cross-domain_evaluation_of_video_models_in_scientific_applications/](https://en.papernotes.org/ICCV2025/medical_imaging/scivid_cross-domain_evaluation_of_video_models_in_scientific_applications/)  
 
 ## TL;DR
 

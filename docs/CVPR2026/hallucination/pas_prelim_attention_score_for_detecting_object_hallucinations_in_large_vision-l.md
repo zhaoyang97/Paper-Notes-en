@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e5cdf70dfd737db6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/hallucination/pas_prelim_attention_score_for_detecting_object_hallucinations_in_large_vision-l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/hallucination/pas_prelim_attention_score_for_detecting_object_hallucinations_in_large_vision-l/) for clean math rendering, diagrams, and cross-venue search.
+
 # PAS: Prelim Attention Score for Detecting Object Hallucinations in Large Vision-Language Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hoang_PAS_Prelim_Attention_Score_for_Detecting_Object_Hallucinations_in_Large_CVPR_2026_paper.html)  
 **Code**: https://github.com/lanl/pas  
 **Area**: Multimodal VLM  
-**Keywords**: Object Hallucination Detection, LVLM, Attention, Mutual Information, Training-free
+**Keywords**: Object Hallucination Detection, LVLM, Attention, Mutual Information, Training-free  
+**Web**: [https://en.papernotes.org/CVPR2026/hallucination/pas_prelim_attention_score_for_detecting_object_hallucinations_in_large_vision-l/](https://en.papernotes.org/CVPR2026/hallucination/pas_prelim_attention_score_for_detecting_object_hallucinations_in_large_vision-l/)  
 
 ## TL;DR
 This study discovers that when Large Vision-Language Models (LVLMs) generate object hallucinations, they tend to "ignore the image and instead rely on previously generated tokens (prelim)". Based on this, it proposes the Prelim Attention Score (PAS), a training-free method requiring no additional forward passes. By summing the attention weights of prelim tokens as the hallucination score, PAS achieves SOTA object hallucination detection performance across multiple models and datasets.

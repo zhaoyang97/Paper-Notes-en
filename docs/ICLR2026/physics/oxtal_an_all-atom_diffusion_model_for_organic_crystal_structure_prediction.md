@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1bd33052f364902e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/oxtal_an_all-atom_diffusion_model_for_organic_crystal_structure_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/oxtal_an_all-atom_diffusion_model_for_organic_crystal_structure_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # OXtal: An All-Atom Diffusion Model for Organic Crystal Structure Prediction
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=6Jd5aBml0y](https://openreview.net/forum?id=6Jd5aBml0y)  
 **Code**: TBD  
 **Area**: Diffusion Models / Molecular Crystal Structure Prediction / AI for Science  
-**Keywords**: Crystal Structure Prediction, All-atom Diffusion Model, Molecular Crystals, Periodic Packing, Data Augmentation
+**Keywords**: Crystal Structure Prediction, All-atom Diffusion Model, Molecular Crystals, Periodic Packing, Data Augmentation  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/oxtal_an_all-atom_diffusion_model_for_organic_crystal_structure_prediction/](https://en.papernotes.org/ICLR2026/physics/oxtal_an_all-atom_diffusion_model_for_organic_crystal_structure_prediction/)  
 
 ## TL;DR
 OXtal is a 100M-parameter all-atom diffusion Transformer that directly samples experimentally realizable 3D crystal structures (molecular conformations + periodic packing) given only the 2D chemical graph of a molecule. By replacing explicit lattice parameterization and equivariant architectures with an "equilibrium-free" stochastic shell sampling training scheme ($S^4$) and SE(3) data augmentation, it outperforms existing ML methods for CSP by several orders of magnitude after being trained on 600,000 experimental crystals, while being significantly cheaper than traditional DFT-based methods.

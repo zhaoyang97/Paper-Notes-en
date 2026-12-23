@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e827752a30b40f27
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/zim_zero-shot_image_matting_for_anything/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/zim_zero-shot_image_matting_for_anything/) for clean math rendering, diagrams, and cross-venue search.
+
 # ZIM: Zero-Shot Image Matting for Anything
 
 **Conference**: ICCV 2025
 **arXiv**: [2411.00626](https://arxiv.org/abs/2411.00626)  
 **Code**: [https://naver-ai.github.io/ZIM](https://naver-ai.github.io/ZIM)  
 **Area**: Image Segmentation
-**Keywords**: Image Matting, Zero-Shot, SAM, Label Conversion, Hierarchical Decoder
+**Keywords**: Image Matting, Zero-Shot, SAM, Label Conversion, Hierarchical Decoder  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/zim_zero-shot_image_matting_for_anything/](https://en.papernotes.org/ICCV2025/segmentation/zim_zero-shot_image_matting_for_anything/)  
 
 ## TL;DR
 

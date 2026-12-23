@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 32741bec0012284d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/autonomous_driving/segment_any_events_with_language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/autonomous_driving/segment_any_events_with_language/) for clean math rendering, diagrams, and cross-venue search.
+
 # SEAL: Segment Any Events with Language
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.23159](https://arxiv.org/abs/2601.23159)  
 **Code**: [https://0nandon.github.io/SEAL](https://0nandon.github.io/SEAL) (Coming soon)  
 **Area**: Autonomous Driving  
-**Keywords**: Event Cameras, Open-Vocabulary Instance Segmentation, SAM, CLIP, Multi-modal Fusion, Annotation-free Training
+**Keywords**: Event Cameras, Open-Vocabulary Instance Segmentation, SAM, CLIP, Multi-modal Fusion, Annotation-free Training  
+**Web**: [https://en.papernotes.org/ICLR2026/autonomous_driving/segment_any_events_with_language/](https://en.papernotes.org/ICLR2026/autonomous_driving/segment_any_events_with_language/)  
 
 ## TL;DR
 

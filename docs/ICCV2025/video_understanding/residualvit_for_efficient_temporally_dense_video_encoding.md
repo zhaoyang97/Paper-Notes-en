@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fd51fe0673083d18
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_understanding/residualvit_for_efficient_temporally_dense_video_encoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_understanding/residualvit_for_efficient_temporally_dense_video_encoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # ResidualViT for Efficient Temporally Dense Video Encoding
 
 **Conference**: ICCV 2025
 **arXiv**: [2509.13255](https://arxiv.org/abs/2509.13255)  
 **Code**: None  
 **Area**: Video Understanding
-**Keywords**: Video encoding efficiency, ViT, temporal redundancy, knowledge distillation, temporally dense features
+**Keywords**: Video encoding efficiency, ViT, temporal redundancy, knowledge distillation, temporally dense features  
+**Web**: [https://en.papernotes.org/ICCV2025/video_understanding/residualvit_for_efficient_temporally_dense_video_encoding/](https://en.papernotes.org/ICCV2025/video_understanding/residualvit_for_efficient_temporally_dense_video_encoding/)  
 
 ## TL;DR
 This paper proposes ResidualViT, which draws an analogy to I-frame/P-frame strategies in video compression by alternating between a full ViT and a lightweight residual ViT for encoding video frames. The approach achieves up to 60% reduction in computational cost and 2.5× inference speedup while maintaining accuracy close to the original CLIP.

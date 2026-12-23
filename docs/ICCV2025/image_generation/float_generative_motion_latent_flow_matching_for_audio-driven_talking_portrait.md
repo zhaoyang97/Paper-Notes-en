@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c5a3b0119efee673
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/float_generative_motion_latent_flow_matching_for_audio-driven_talking_portrait/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/float_generative_motion_latent_flow_matching_for_audio-driven_talking_portrait/) for clean math rendering, diagrams, and cross-venue search.
+
 # FLOAT: Generative Motion Latent Flow Matching for Audio-driven Talking Portrait
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.01064](https://arxiv.org/abs/2412.01064)  
 **Code**: [GitHub](https://deepbrainai-research.github.io/float/)  
 **Area**: Image Generation
-**Keywords**: Flow Matching, Talking Portrait Generation, Motion Latent Space, Orthogonal Basis, Speech Emotion Enhancement
+**Keywords**: Flow Matching, Talking Portrait Generation, Motion Latent Space, Orthogonal Basis, Speech Emotion Enhancement  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/float_generative_motion_latent_flow_matching_for_audio-driven_talking_portrait/](https://en.papernotes.org/ICCV2025/image_generation/float_generative_motion_latent_flow_matching_for_audio-driven_talking_portrait/)  
 
 ## TL;DR
 

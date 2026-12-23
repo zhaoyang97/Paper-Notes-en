@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9a99d53a5aedac37
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/cogniedit_dense_gradient_flow_optimization_for_fine-grained_image_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/cogniedit_dense_gradient_flow_optimization_for_fine-grained_image_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # CogniEdit: Dense Gradient Flow Optimization for Fine-Grained Image Editing
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_CogniEdit_Dense_Gradient_Flow_Optimization_for_Fine-Grained_Image_Editing_CVPR_2026_paper.html)  
 **Code**: https://github.com/yl4467/CogniEdit  
 **Area**: Diffusion Models / Image Editing  
-**Keywords**: Instructed Image Editing, Fine-grained Alignment, GRPO, Dense Reward Optimization, Multimodal Reasoning
+**Keywords**: Instructed Image Editing, Fine-grained Alignment, GRPO, Dense Reward Optimization, Multimodal Reasoning  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/cogniedit_dense_gradient_flow_optimization_for_fine-grained_image_editing/](https://en.papernotes.org/CVPR2026/image_generation/cogniedit_dense_gradient_flow_optimization_for_fine-grained_image_editing/)  
 
 ## TL;DR
 CogniEdit utilizes an MLLM to decompose complex instructions into executable editing commands and employs dynamic token focus to let different network layers attend to attributes of varying granularities. It transforms GRPO from "single-step independent optimization" into "trajectory-level dense optimization" by accumulating gradients across consecutive denoising steps. The approach achieves SOTA performance on Kris-Bench and GEdit-Bench for fine-grained instructions involving color, quantity, and position without sacrificing general editing capabilities.

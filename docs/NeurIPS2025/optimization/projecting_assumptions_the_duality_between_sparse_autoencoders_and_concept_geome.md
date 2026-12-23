@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5155e2e9862f6840
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/projecting_assumptions_the_duality_between_sparse_autoencoders_and_concept_geome/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/projecting_assumptions_the_duality_between_sparse_autoencoders_and_concept_geome/) for clean math rendering, diagrams, and cross-venue search.
+
 # Projecting Assumptions: The Duality Between Sparse Autoencoders and Concept Geometry
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.01822](https://arxiv.org/abs/2503.01822)  
 **Code**: [GitHub](https://github.com/Sai-Sumedh/SaeConceptDuality-SpaDE)  
 **Area**: Optimization
-**Keywords**: Sparse Autoencoders, Concept Geometry, Projection Nonlinearity, Interpretability, Duality
+**Keywords**: Sparse Autoencoders, Concept Geometry, Projection Nonlinearity, Interpretability, Duality  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/projecting_assumptions_the_duality_between_sparse_autoencoders_and_concept_geome/](https://en.papernotes.org/NeurIPS2025/optimization/projecting_assumptions_the_duality_between_sparse_autoencoders_and_concept_geome/)  
 
 ## TL;DR
 

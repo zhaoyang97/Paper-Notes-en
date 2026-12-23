@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c53a1a39bbe8103b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/ilrm_an_iterative_large_3d_reconstruction_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/ilrm_an_iterative_large_3d_reconstruction_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # iLRM: An Iterative Large 3D Reconstruction Model
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kang_iLRM_An_Iterative_Large_3D_Reconstruction_Model_CVPR_2026_paper.html)  
 **Code**: https://gynjn.github.io/iLRM/ (Project Page)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Feed-forward 3D reconstruction, 3D Gaussian Splatting, Iterative refinement, Scalable attention, Viewpoint embedding
+**Keywords**: Feed-forward 3D reconstruction, 3D Gaussian Splatting, Iterative refinement, Scalable attention, Viewpoint embedding  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/ilrm_an_iterative_large_3d_reconstruction_model/](https://en.papernotes.org/CVPR2026/3d_reconstruction/ilrm_an_iterative_large_3d_reconstruction_model/)  
 
 ## TL;DR
 iLRM reformulates feed-forward 3D Gaussian reconstruction from "mapping all image tokens to pixel-aligned Gaussians in a single pass" to "using low-resolution viewpoint embeddings as carriers and iteratively refining them layer-by-layer with multi-view image feedback." By combining representation decoupling and two-stage attention to reduce computational costs, it achieves high quality and speed on RE10K/DL3DV (0.5s for 32-view 540×960 inference, compared to 8 minutes for optimization-based methods).

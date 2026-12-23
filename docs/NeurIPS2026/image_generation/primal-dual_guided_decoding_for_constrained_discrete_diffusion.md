@@ -12,13 +12,17 @@ tags:
   - "guided decoding"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/primal-dual_guided_decoding_for_constrained_discrete_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/primal-dual_guided_decoding_for_constrained_discrete_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Primal-Dual Guided Decoding for Constrained Discrete Diffusion
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.09749](https://arxiv.org/abs/2605.09749)  
 **OpenReview**: [https://openreview.net/forum?id=RdcJpbmm7F](https://openreview.net/forum?id=RdcJpbmm7F)  
 **Area**: Image Generation  
-**Keywords**: discrete diffusion models, constrained generation, primal-dual optimization, mirror descent, guided decoding
+**Keywords**: discrete diffusion models, constrained generation, primal-dual optimization, mirror descent, guided decoding  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/primal-dual_guided_decoding_for_constrained_discrete_diffusion/](https://en.papernotes.org/NeurIPS2026/image_generation/primal-dual_guided_decoding_for_constrained_discrete_diffusion/)  
 
 ## TL;DR
 Addressing the heavy computational overhead and auxiliary classifier dependencies of existing constrained discrete diffusion decoding, this paper introduces Stochastic Primal-Dual guided Decoding (SPDD), which reformulates constrained generation as online KL-regularized optimization via mirror descent to adaptively adjust token logits with minimal inference overhead and superior distributional fidelity.

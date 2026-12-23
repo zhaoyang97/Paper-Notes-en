@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 146c92d7d5655ba5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/diversity_over_frequency_rethinking_tool_use_in_visual_chain-of-thought_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/diversity_over_frequency_rethinking_tool_use_in_visual_chain-of-thought_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diversity Over Frequency: Rethinking Tool Use in Visual Chain-of-Thought Agents
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.00096](https://arxiv.org/abs/2606.00096)  
 **Code**: https://scaffolded-exploration.github.io  
 **Area**: LLM Reasoning / Visual Agent / Reinforcement Learning  
-**Keywords**: Visual Chain-of-Thought, Tool Use Collapse, Entropy Regularization, RFT, Exploration Diversity
+**Keywords**: Visual Chain-of-Thought, Tool Use Collapse, Entropy Regularization, RFT, Exploration Diversity  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/diversity_over_frequency_rethinking_tool_use_in_visual_chain-of-thought_agents/](https://en.papernotes.org/ICML2026/llm_reasoning/diversity_over_frequency_rethinking_tool_use_in_visual_chain-of-thought_agents/)  
 
 ## TL;DR
 In "tool-optional" visual agent tasks such as 3D spatial reasoning, authors found that vanilla RFT causes tool calling rates to collapse to near zero, while explicitly encouraging tool use yields only marginal gains. The true driver of performance is the exploration diversity of rollouts. By employing adaptive entropy regularization, 3DSRBench accuracy is improved from 59.2% to 62.9%, repositioning tools as "training-time scaffolding" rather than inference-time necessities.

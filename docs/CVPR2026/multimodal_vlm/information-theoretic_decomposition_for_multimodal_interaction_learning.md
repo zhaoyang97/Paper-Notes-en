@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9db90e9b696c7664
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/information-theoretic_decomposition_for_multimodal_interaction_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/information-theoretic_decomposition_for_multimodal_interaction_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Information-Theoretic Decomposition for Multimodal Interaction Learning
 
 **Conference**: CVPR 2026  
 **arXiv**: [2606.11614](https://arxiv.org/abs/2606.11614)  
 **Code**: https://github.com/GeWu-Lab/DMIL (Yes)  
 **Area**: Multimodal VLM  
-**Keywords**: Multimodal Interaction, Information Decomposition, Redundancy/Uniqueness/Synergy, Variational Inference, Sample-level Adaptation
+**Keywords**: Multimodal Interaction, Information Decomposition, Redundancy/Uniqueness/Synergy, Variational Inference, Sample-level Adaptation  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/information-theoretic_decomposition_for_multimodal_interaction_learning/](https://en.papernotes.org/CVPR2026/multimodal_vlm/information-theoretic_decomposition_for_multimodal_interaction_learning/)  
 
 ## TL;DR
 This paper points out from an information-theoretic perspective that "multimodal interaction (Redundant R / Unique U / Synergistic S) varies dynamically per sample." It proves that conventional joint learning and modality ensembles are each only proficient in one type of interaction. The authors propose DMIL, which explicitly decomposes representations into R/U/S components using variational decomposition and specifically reinforces them through three-stage fine-tuning, achieving optimal performance across samples with different interaction compositions.

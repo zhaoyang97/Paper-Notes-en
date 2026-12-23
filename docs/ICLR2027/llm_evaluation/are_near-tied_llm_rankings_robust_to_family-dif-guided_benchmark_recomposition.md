@@ -14,13 +14,17 @@ content_hash: dd0ddd27a3508b76
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_evaluation/are_near-tied_llm_rankings_robust_to_family-dif-guided_benchmark_recomposition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_evaluation/are_near-tied_llm_rankings_robust_to_family-dif-guided_benchmark_recomposition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Are Near-Tied LLM Rankings Robust to Family-DIF-Guided Benchmark Recomposition?
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.00482](https://arxiv.org/abs/2609.00482)  
 **Code**: [https://github.com/qiaoyuan667/near-tie-robustness](https://github.com/qiaoyuan667/near-tie-robustness)  
 **Area**: LLM Evaluation  
-**Keywords**: LLM evaluation, leaderboard robustness, differential item functioning (DIF), multidimensional item response theory (MIRT), benchmark recomposition
+**Keywords**: LLM evaluation, leaderboard robustness, differential item functioning (DIF), multidimensional item response theory (MIRT), benchmark recomposition  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_evaluation/are_near-tied_llm_rankings_robust_to_family-dif-guided_benchmark_recomposition/](https://en.papernotes.org/ICLR2027/llm_evaluation/are_near-tied_llm_rankings_robust_to_family-dif-guided_benchmark_recomposition/)  
 
 ## TL;DR
 This paper introduces an owner-disjoint, family-label-free spectral MIRT audit for benchmark recomposition and demonstrates across five LLM benchmarks that even when global rankings stay tightly correlated ($\tau_b = 0.900\text{--}0.948$), 30.9–47.1% of cross-family near-tied pairs within one percentage point reverse order on four benchmarks—exceeding blueprint-matched random subtests by 16.9–28.6 percentage points ($p = 0.001$).

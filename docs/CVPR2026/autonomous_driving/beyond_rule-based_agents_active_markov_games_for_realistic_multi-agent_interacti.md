@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b3ea2bbc91d7a6fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/beyond_rule-based_agents_active_markov_games_for_realistic_multi-agent_interacti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/beyond_rule-based_agents_active_markov_games_for_realistic_multi-agent_interacti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Rule-Based Agents: Active Markov Games for Realistic Multi-Agent Interaction in Autonomous Driving
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gui_Beyond_Rule-Based_Agents_Active_Markov_Games_for_Realistic_Multi_Agent_Interaction_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Autonomous Driving  
-**Keywords**: Autonomous Driving Decision-Making, Multi-Agent, Active Markov Games, Co-evolutionary Training, Potential Field Reward Shaping
+**Keywords**: Autonomous Driving Decision-Making, Multi-Agent, Active Markov Games, Co-evolutionary Training, Potential Field Reward Shaping  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/beyond_rule-based_agents_active_markov_games_for_realistic_multi-agent_interacti/](https://en.papernotes.org/CVPR2026/autonomous_driving/beyond_rule-based_agents_active_markov_games_for_realistic_multi-agent_interacti/)  
 
 ## TL;DR
 This paper models the driving environment as an "Active Markov Game" (AMG) where both state transitions and rewards depend on the current policies of all agents. By employing multi-agent co-evolutionary training, the ego policy plays against and evolves with a pool of diverse opponent strategies. This approach learns robust interactive decision-making in CARLA unsignaled intersections and long-tail scenarios, reducing the collision rate to 0.02 and achieving a success rate of 98%.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 46d911fdb16f7d3e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_understanding/dspnet_dual-vision_scene_perception_for_robust_3d_question_answering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_understanding/dspnet_dual-vision_scene_perception_for_robust_3d_question_answering/) for clean math rendering, diagrams, and cross-venue search.
+
 # DSPNet: Dual-vision Scene Perception for Robust 3D Question Answering
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.03190](https://arxiv.org/abs/2503.03190)  
 **Code**: [https://github.com/LZ-CH/DSPNet](https://github.com/LZ-CH/DSPNet)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D Question Answering, Dual-vision Perception, Multi-view Fusion, Point Cloud Feature Enhancement, Cross-modal Reasoning
+**Keywords**: 3D Question Answering, Dual-vision Perception, Multi-view Fusion, Point Cloud Feature Enhancement, Cross-modal Reasoning  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_understanding/dspnet_dual-vision_scene_perception_for_robust_3d_question_answering/](https://en.papernotes.org/CVPR2025/3d_understanding/dspnet_dual-vision_scene_perception_for_robust_3d_question_answering/)  
 
 ## TL;DR
 DSPNet introduces a dual-vision scene perception network. To overcome limitations regarding fine-grained perception and robust reasoning in 3D QA, it comprehensively integrates point clouds and multi-view images through three joint modules: Text-guided Multi-view Fusion (TGMF), Adaptive Dual-vision Perception (ADVP), and Multimodal Context-guided Reasoning (MCGR), achieving SOTA results on the SQA3D and ScanQA datasets.

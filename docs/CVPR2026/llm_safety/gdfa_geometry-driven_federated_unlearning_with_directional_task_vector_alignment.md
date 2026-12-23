@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e4a98386de6a1940
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/gdfa_geometry-driven_federated_unlearning_with_directional_task_vector_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/gdfa_geometry-driven_federated_unlearning_with_directional_task_vector_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # GDFA: Geometry-Driven Federated Unlearning with Directional Task Vector Alignment
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Weng_GDFA_Geometry-Driven_Federated_Unlearning_with_Directional_Task_Vector_Alignment_CVPR_2026_paper.html)  
 **Code**: Not disclosed  
 **Area**: Safety  
-**Keywords**: Federated Unlearning, Flat Minima, Task Vector, Directional Alignment, Non-IID
+**Keywords**: Federated Unlearning, Flat Minima, Task Vector, Directional Alignment, Non-IID  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/gdfa_geometry-driven_federated_unlearning_with_directional_task_vector_alignment/](https://en.papernotes.org/CVPR2026/llm_safety/gdfa_geometry-driven_federated_unlearning_with_directional_task_vector_alignment/)  
 
 ## TL;DR
 GDFA reinterprets "Federated Unlearning" as a **loss surface geometry** problem: it first migrates the global model to a flat minima region via perturbations, then has relevant clients generate task vectors on unlearning data, retaining only components with **directional consensus (sign consensus)** for reverse aggregation. This achieves precise erasure of target client knowledge in Non-IID scenarios with almost no loss in retention task accuracy.

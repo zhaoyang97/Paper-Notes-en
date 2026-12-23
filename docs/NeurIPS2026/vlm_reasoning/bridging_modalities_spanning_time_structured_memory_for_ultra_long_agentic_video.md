@@ -13,13 +13,17 @@ date: 2026-10-29
 content_hash: 5202e8fe4fb9fcab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/bridging_modalities_spanning_time_structured_memory_for_ultra_long_agentic_video/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/bridging_modalities_spanning_time_structured_memory_for_ultra_long_agentic_video/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging Modalities, Spanning Time: Structured Memory for Ultra-Long Agentic Video Reasoning
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.08271](https://arxiv.org/abs/2605.08271)  
 **Code**: [https://github.com/MAGIC-Video/MAGIC-Video](https://github.com/MAGIC-Video/MAGIC-Video)  
 **Area**: VLM Reasoning  
-**Keywords**: ultra-long video reasoning, egocentric video, multimodal memory graph, narrative memory chain, Personalized PageRank
+**Keywords**: ultra-long video reasoning, egocentric video, multimodal memory graph, narrative memory chain, Personalized PageRank  
+**Web**: [https://en.papernotes.org/NeurIPS2026/vlm_reasoning/bridging_modalities_spanning_time_structured_memory_for_ultra_long_agentic_video/](https://en.papernotes.org/NeurIPS2026/vlm_reasoning/bridging_modalities_spanning_time_structured_memory_for_ultra_long_agentic_video/)  
 
 ## TL;DR
 For ultra-long video understanding spanning days to weeks, MAGIC-Video introduces a training-free framework that combines a Multimodal Memory Graph and a Narrative Memory Chain, enabling cross-modal retrieval via Personalized PageRank and top-down cross-time fact injection for multi-round agentic reasoning.

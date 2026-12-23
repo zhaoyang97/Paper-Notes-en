@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a2f925cdaa2cc0e1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/audio_speech/ahamask_reliable_task_specification_for_large_audio_language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/audio_speech/ahamask_reliable_task_specification_for_large_audio_language/) for clean math rendering, diagrams, and cross-venue search.
+
 # AHAMask: Reliable Task Specification for Large Audio Language Models without Instructions
 
 **Conference**: AAAI 2026  
@@ -22,6 +25,7 @@ content_hash: a2f925cdaa2cc0e1
 **Code**: [https://github.com/X-LANCE/SALMONN-AHAMask](https://github.com/X-LANCE/SALMONN-AHAMask)  
 **Area**: Speech and Audio Processing / Large Language Model Interpretability  
 **Keywords**: Large Audio Language Models, Attention Head Masking, Prompt Sensitivity, Task Specification, Functional Pathways  
+**Web**: [https://en.papernotes.org/AAAI2026/audio_speech/ahamask_reliable_task_specification_for_large_audio_language/](https://en.papernotes.org/AAAI2026/audio_speech/ahamask_reliable_task_specification_for_large_audio_language/)  
 
 ## TL;DR
 By applying binary masking (AHAMask) to attention heads within the Transformer backbone of Large Audio Language Models (LALMs), specific acoustic task functionalities can be reliably triggered without textual instructions, while simultaneously revealing the existence of "acoustic functional pathways" inside LALMs.

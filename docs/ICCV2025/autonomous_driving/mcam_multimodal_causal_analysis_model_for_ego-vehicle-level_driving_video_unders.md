@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3f3b2f3882fe9d07
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/autonomous_driving/mcam_multimodal_causal_analysis_model_for_ego-vehicle-level_driving_video_unders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/autonomous_driving/mcam_multimodal_causal_analysis_model_for_ego-vehicle-level_driving_video_unders/) for clean math rendering, diagrams, and cross-venue search.
+
 # MCAM: Multimodal Causal Analysis Model for Ego-Vehicle-Level Driving Video Understanding
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.06072](https://arxiv.org/abs/2507.06072)  
 **Code**: [GitHub](https://github.com/SixCorePeach/MCAM)  
 **Area**: Autonomous Driving
-**Keywords**: driving video understanding, causal analysis, directed acyclic graph, vision-language, ego-vehicle behavior understanding
+**Keywords**: driving video understanding, causal analysis, directed acyclic graph, vision-language, ego-vehicle behavior understanding  
+**Web**: [https://en.papernotes.org/ICCV2025/autonomous_driving/mcam_multimodal_causal_analysis_model_for_ego-vehicle-level_driving_video_unders/](https://en.papernotes.org/ICCV2025/autonomous_driving/mcam_multimodal_causal_analysis_model_for_ego-vehicle-level_driving_video_unders/)  
 
 ## TL;DR
 

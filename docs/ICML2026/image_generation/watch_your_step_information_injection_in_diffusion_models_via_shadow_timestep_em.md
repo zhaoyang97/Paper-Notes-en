@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 15f47294dd6c0a18
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/watch_your_step_information_injection_in_diffusion_models_via_shadow_timestep_em/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/watch_your_step_information_injection_in_diffusion_models_via_shadow_timestep_em/) for clean math rendering, diagrams, and cross-venue search.
+
 # Watch Your Step: Information Injection in Diffusion Models via Shadow Timestep Embedding
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.00935](https://arxiv.org/abs/2605.00935)  
 **Code**: Not explicitly provided in the paper  
 **Area**: Diffusion Models / AI Security / Steganography & Watermarking  
-**Keywords**: Timestep embedding, Shadow Timestep, Backdoor Attack, Watermarking, Mutual Coherence, Steganography
+**Keywords**: Timestep embedding, Shadow Timestep, Backdoor Attack, Watermarking, Mutual Coherence, Steganography  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/watch_your_step_information_injection_in_diffusion_models_via_shadow_timestep_em/](https://en.papernotes.org/ICML2026/image_generation/watch_your_step_information_injection_in_diffusion_models_via_shadow_timestep_em/)  
 
 ## TL;DR
 This paper reveals that the long-overlooked "timestep embedding" in diffusion models serves as an unoccupied information side channel. By extending the training timestep range to a "shadow interval" (shadow timestep) and binding an alternative data distribution to it, the same diffusion model can generate normal images in the explicit interval and "hidden" images in the shadow interval without changing the scheduler interface. This can be used for both covert backdoor attacks and model watermark verification. The paper also provides a theoretical analysis of mutual coherence based on sinusoidal position encoding to explain why two disjoint intervals can carry independent information.

@@ -14,13 +14,17 @@ date: 2026-11-10
 content_hash: 07a24cdb307c06f1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_reasoning/towards_ai-assisted_research_writing_benchmarking_llms_for_aiml_introduction_gen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_reasoning/towards_ai-assisted_research_writing_benchmarking_llms_for_aiml_introduction_gen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards AI-Assisted Research Writing: Benchmarking LLMs for AI/ML Introduction Generation
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1288/)  
 **Code**: [https://kgarg8.github.io/emnlp26-sciig/](https://kgarg8.github.io/emnlp26-sciig/)  
 **Area**: LLM Reasoning  
-**Keywords**: Scientific Introduction Generation, Academic Writing Benchmark, Multi-Input Generation, Citation Grounding, LLM Evaluation
+**Keywords**: Scientific Introduction Generation, Academic Writing Benchmark, Multi-Input Generation, Citation Grounding, LLM Evaluation  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_reasoning/towards_ai-assisted_research_writing_benchmarking_llms_for_aiml_introduction_gen/](https://en.papernotes.org/EMNLP2026/llm_reasoning/towards_ai-assisted_research_writing_benchmarking_llms_for_aiml_introduction_gen/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5bf53ec716e4a7b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/autonomous_driving/detecting_temporal_misalignment_attacks_in_multimodal_fusion_for_autonomous_driv/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/autonomous_driving/detecting_temporal_misalignment_attacks_in_multimodal_fusion_for_autonomous_driv/) for clean math rendering, diagrams, and cross-venue search.
+
 # Detecting Temporal Misalignment Attacks in Multimodal Fusion for Autonomous Driving
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=SWlCJab9gZ](https://openreview.net/forum?id=SWlCJab9gZ)  
 **Code**: https://github.com/shahriar0651/AION  
 **Area**: Autonomous Driving / AI Security / Multimodal Perception  
-**Keywords**: Temporal Misalignment Attack, Multimodal Fusion, Dynamic Time Warping, Contrastive Learning, Autonomous Driving Security
+**Keywords**: Temporal Misalignment Attack, Multimodal Fusion, Dynamic Time Warping, Contrastive Learning, Autonomous Driving Security  
+**Web**: [https://en.papernotes.org/ICLR2026/autonomous_driving/detecting_temporal_misalignment_attacks_in_multimodal_fusion_for_autonomous_driv/](https://en.papernotes.org/ICLR2026/autonomous_driving/detecting_temporal_misalignment_attacks_in_multimodal_fusion_for_autonomous_driv/)  
 
 ## TL;DR
 Addressing the vulnerability of camera-LiDAR fusion’s dependence on precise time synchronization, this paper proposes AION, a lightweight plug-and-play defense. AION utilizes "Continuity-Aware Contrastive Learning" to train a shared multimodal encoder and employs Dynamic Time Warping (DTW) to track the alignment path of dual-sensor representations. Deviations from the diagonal are converted into anomaly scores, achieving an average AUROC of 0.92–0.95 against seven types of temporal misalignment attacks on KITTI/nuScenes, with an inference overhead of only ~3.26 ms.

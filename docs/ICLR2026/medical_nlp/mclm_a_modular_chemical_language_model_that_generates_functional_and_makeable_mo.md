@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b2c2455592f394f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_nlp/mclm_a_modular_chemical_language_model_that_generates_functional_and_makeable_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_nlp/mclm_a_modular_chemical_language_model_that_generates_functional_and_makeable_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # mCLM: A Modular Chemical Language Model that Generates Functional and Makeable Molecules
 
 **Conference**: ICLR 2026 Oral  
 **arXiv**: [2505.12565](https://arxiv.org/abs/2505.12565)  
 **Code**: Yes (provided in the paper)  
 **Area**: Medicine / Molecule Generation  
-**Keywords**: Chemical Language Model, Molecule Optimization, Automated Synthesis, Modular Design, Drug Discovery
+**Keywords**: Chemical Language Model, Molecule Optimization, Automated Synthesis, Modular Design, Drug Discovery  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_nlp/mclm_a_modular_chemical_language_model_that_generates_functional_and_makeable_mo/](https://en.papernotes.org/ICLR2026/medical_nlp/mclm_a_modular_chemical_language_model_that_generates_functional_and_makeable_mo/)  
 
 ## TL;DR
 The paper proposes mCLM (Modular Chemical Language Model), which represents molecules as sequences of synthesizable building blocks. This allows LLMs to generate molecules that satisfy both pharmacological functions and automated synthesis feasibility, showing significant improvements in pharmacokinetic and toxicological properties across 430 FDA-approved drugs.

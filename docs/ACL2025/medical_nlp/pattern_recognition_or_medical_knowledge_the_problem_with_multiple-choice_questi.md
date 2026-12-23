@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 875ca4c1f1a10c8f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/medical_nlp/pattern_recognition_or_medical_knowledge_the_problem_with_multiple-choice_questi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/medical_nlp/pattern_recognition_or_medical_knowledge_the_problem_with_multiple-choice_questi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pattern Recognition or Medical Knowledge? The Problem with Multiple-Choice Questions in Medicine
 
 **Conference**: ACL 2025  
 **arXiv**: [2406.02394](https://arxiv.org/abs/2406.02394)  
 **Code**: [glianorex-gen](https://github.com/maximegmd/glianorex-gen)  
 **Area**: Medical NLP  
-**Keywords**: Medical benchmarking, multiple-choice question assessment, fictitious knowledge, pattern recognition, clinical reasoning
+**Keywords**: Medical benchmarking, multiple-choice question assessment, fictitious knowledge, pattern recognition, clinical reasoning  
+**Web**: [https://en.papernotes.org/ACL2025/medical_nlp/pattern_recognition_or_medical_knowledge_the_problem_with_multiple-choice_questi/](https://en.papernotes.org/ACL2025/medical_nlp/pattern_recognition_or_medical_knowledge_the_problem_with_multiple-choice_questi/)  
 
 ## TL;DR
 

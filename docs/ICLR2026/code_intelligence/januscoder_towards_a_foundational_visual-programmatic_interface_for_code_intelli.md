@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bb4a05d7e99b9864
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/januscoder_towards_a_foundational_visual-programmatic_interface_for_code_intelli/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/januscoder_towards_a_foundational_visual-programmatic_interface_for_code_intelli/) for clean math rendering, diagrams, and cross-venue search.
+
 # JanusCoder: Towards a Foundational Visual-Programmatic Interface for Code Intelligence
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=N4BB09TXad](https://openreview.net/forum?id=N4BB09TXad)  
 **Code**: Yes (The paper claims open-source Code / Checkpoints / JanusCode-800K, see OpenReview project page)  
 **Area**: Code Intelligence / Multimodal / Data Synthesis  
-**Keywords**: Visual-Programmatic Interface, Multimodal Code, Data Synthesis, Reward Modeling, Unified Model
+**Keywords**: Visual-Programmatic Interface, Multimodal Code, Data Synthesis, Reward Modeling, Unified Model  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/januscoder_towards_a_foundational_visual-programmatic_interface_for_code_intelli/](https://en.papernotes.org/ICLR2026/code_intelligence/januscoder_towards_a_foundational_visual-programmatic_interface_for_code_intelli/)  
 
 ## TL;DR
 Addressing the bottleneck of scarce "code + vision" multimodal corpora, this work introduces a data synthesis toolbox to construct JanusCode-800K, the largest multimodal code corpus to date. Unified models JanusCoder / JanusCoderV are trained to simultaneously cover text-side and vision-side tasks such as chart generation, web UI, animation, and scientific demonstrations, approaching or even surpassing GPT-4o at scales of 7B–14B.

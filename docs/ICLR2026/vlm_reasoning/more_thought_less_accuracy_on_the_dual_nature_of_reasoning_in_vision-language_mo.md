@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: fa2ca78d873f055d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/more_thought_less_accuracy_on_the_dual_nature_of_reasoning_in_vision-language_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/more_thought_less_accuracy_on_the_dual_nature_of_reasoning_in_vision-language_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # More Thought, Less Accuracy? On the Dual Nature of Reasoning in Vision-Language Models
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: fa2ca78d873f055d
 **Code**: To be confirmed  
 **Area**: Multimodal Reasoning / VLM Reinforcement Learning  
 **Keywords**: VLM, Multimodal Reasoning, GRPO, Visual Forgetting, Perceptual Reward, Test-time Scaling  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/more_thought_less_accuracy_on_the_dual_nature_of_reasoning_in_vision-language_mo/](https://en.papernotes.org/ICLR2026/vlm_reasoning/more_thought_less_accuracy_on_the_dual_nature_of_reasoning_in_vision-language_mo/)  
 
 ## TL;DR
 The paper reveals the "double-edged sword" nature of multimodal reasoning—longer reasoning improves logic but weakens perceptual grounding due to "visual forgetting." It proposes VAPO (Visual-Anchored Policy Optimization), which inserts visual anchors and utilizes perceptual rewards to pull reasoning back to visual evidence, achieving a new SOTA with VAPO-Thinker-7B.

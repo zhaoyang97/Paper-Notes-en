@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 59817c9e505dba2d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/musculoskeletal_simulation_of_limb_movement_biomechanics_in_drosophila_melanogas/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/musculoskeletal_simulation_of_limb_movement_biomechanics_in_drosophila_melanogas/) for clean math rendering, diagrams, and cross-venue search.
+
 # Musculoskeletal simulation of limb movement biomechanics in Drosophila melanogaster
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 59817c9e505dba2d
 **Code**: TBD  
 **Area**: Computational Biology / Neuroscience / Motor Control  
 **Keywords**: Drosophila, Musculoskeletal model, Hill-type muscle, OpenSim, MuJoCo, Imitation learning, Muscle synergy  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/musculoskeletal_simulation_of_limb_movement_biomechanics_in_drosophila_melanogas/](https://en.papernotes.org/ICLR2026/computational_biology/musculoskeletal_simulation_of_limb_movement_biomechanics_in_drosophila_melanogas/)  
 
 ## TL;DR
 Constructs the first anatomically and physiologically accurate 3D musculoskeletal model for the Drosophila leg (OpenSim + MuJoCo dual engines). It bridges motor neuron activity with joint movement using Hill-type muscles, infers muscle synergies from real behavioral data, and demonstrates that passive joint properties (stiffness/damping) accelerate the learning of muscle-driven control.

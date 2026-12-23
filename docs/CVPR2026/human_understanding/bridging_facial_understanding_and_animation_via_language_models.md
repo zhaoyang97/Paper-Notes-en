@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 118601c4c1abb626
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/bridging_facial_understanding_and_animation_via_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/bridging_facial_understanding_and_animation_via_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging Facial Understanding and Animation via Language Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Song_Bridging_Facial_Understanding_and_Animation_via_Language_Models_CVPR_2026_paper.html)  
 **Code**: [Project Page TDMM-LM](https://songluchuan.github.io/TDMM-LM/) (including dataset and visualizations)  
 **Area**: Human Understanding / 3D Facial Animation / Multimodal  
-**Keywords**: 3D Facial Parameters, Geometric Tokens, Motion2Language, Language2Motion, Synthetic Dataset
+**Keywords**: 3D Facial Parameters, Geometric Tokens, Motion2Language, Language2Motion, Synthetic Dataset  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/bridging_facial_understanding_and_animation_via_language_models/](https://en.papernotes.org/CVPR2026/human_understanding/bridging_facial_understanding_and_animation_via_language_models/)  
 
 ## TL;DR
 This paper leverages text-to-video (T2V) large models to synthesize an approximately 80-hour, emotion-balanced 3D facial corpus named Open3DFaceVid. By discretizing the facial geometry of each frame into "geometric tokens" via a VQ-VAE and feeding them to an LLM, this work, for the first time, models 3D facial parameters as a "language problem." A single, unified LLM can both translate facial motion tokens into natural language descriptions (Motion2Language) and generate controllable 3D facial motion trajectories from textual prompts (Language2Motion).

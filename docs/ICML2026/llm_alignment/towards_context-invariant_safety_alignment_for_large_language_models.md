@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d14fc3a1ab19f9b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_alignment/towards_context-invariant_safety_alignment_for_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_alignment/towards_context-invariant_safety_alignment_for_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Context-Invariant Safety Alignment for Large Language Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.20994](https://arxiv.org/abs/2605.20994)  
 **Code**: Not released  
 **Area**: Alignment RLHF  
-**Keywords**: Context invariance, safety alignment, GRPO, invariant risk minimization, reward hacking
+**Keywords**: Context invariance, safety alignment, GRPO, invariant risk minimization, reward hacking  
+**Web**: [https://en.papernotes.org/ICML2026/llm_alignment/towards_context-invariant_safety_alignment_for_large_language_models/](https://en.papernotes.org/ICML2026/llm_alignment/towards_context-invariant_safety_alignment_for_large_language_models/)  
 
 ## TL;DR
 The authors propose AIR (Anchor Invariance Regularization), which treats verifiable prompts as "anchors" and utilizes stop-gradients to pull open-ended variants toward the anchor's performance. Inserted as an auxiliary loss in GRPO, it improves OOD group-level consistency across safety, moral, and mathematical domains by an average of 33.49% and ID by 12.71%.

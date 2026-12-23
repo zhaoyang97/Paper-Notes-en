@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 1edcb22285ec5afc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/memorizing_is_not_enough_deep_knowledge_injection_through_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/memorizing_is_not_enough_deep_knowledge_injection_through_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Memorizing is Not Enough: Deep Knowledge Injection Through Reasoning
 
 **Conference**: ACL 2025  
@@ -24,7 +27,8 @@ content_hash: 1edcb22285ec5afc
 **Authors**: Ruoxi Xu, Yunjie Ji, Boxi Cao, Yaojie Lu, Hongyu Lin, Xianpei Han, Ben He, Yingfei Sun, Xiangang Li, Le Sun  
 **Institutions**: Institute of Software, Chinese Academy of Sciences, University of Chinese Academy of Sciences, a-m-team  
 **Area**: LLM (Other)  
-**Keywords**: Knowledge Injection, Four-level Framework, Memorization-Retrieval-Reasoning-Association, Continual Pre-training, DeepKnowledge, Knowledge Types
+**Keywords**: Knowledge Injection, Four-level Framework, Memorization-Retrieval-Reasoning-Association, Continual Pre-training, DeepKnowledge, Knowledge Types  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/memorizing_is_not_enough_deep_knowledge_injection_through_reasoning/](https://en.papernotes.org/ACL2025/llm_nlp/memorizing_is_not_enough_deep_knowledge_injection_through_reasoning/)  
 
 ## TL;DR
 

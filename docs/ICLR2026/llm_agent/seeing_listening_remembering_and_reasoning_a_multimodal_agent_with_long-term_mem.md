@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0c0bfbfa5d2a47e5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/seeing_listening_remembering_and_reasoning_a_multimodal_agent_with_long-term_mem/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/seeing_listening_remembering_and_reasoning_a_multimodal_agent_with_long-term_mem/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seeing, Listening, Remembering, and Reasoning: A Multimodal Agent with Long-Term Memory
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 0c0bfbfa5d2a47e5
 **Code**: https://github.com/ByteDance-Seed/m3-agent  
 **Area**: Multimodal Agent / Long-term Memory / Video Understanding  
 **Keywords**: Multimodal Agent, Long-term Memory, Memory-Augmented Reasoning, Long Video QA, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/seeing_listening_remembering_and_reasoning_a_multimodal_agent_with_long-term_mem/](https://en.papernotes.org/ICLR2026/llm_agent/seeing_listening_remembering_and_reasoning_a_multimodal_agent_with_long-term_mem/)  
 
 ## TL;DR
 M3-Agent converts real-time visual and audio streams into entity-centric multimodal long-term memory, utilizing a reinforcement learning-trained control model for multi-turn retrieval and reasoning. It outperforms prompt-based closed-source agents and online long video understanding baselines on M3-Bench and VideoMME-long.

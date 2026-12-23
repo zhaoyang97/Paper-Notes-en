@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e0f62aa6e2e79f24
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/hificl_highfidelity_incontext_learning_for_multimo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/hificl_highfidelity_incontext_learning_for_multimo/) for clean math rendering, diagrams, and cross-venue search.
+
 # HiFICL: High-Fidelity In-Context Learning for Multimodal Tasks
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.12760](https://arxiv.org/abs/2603.12760)  
 **Code**: [https://github.com/bbbandari/HiFICL](https://github.com/bbbandari/HiFICL)  
 **Area**: Multimodal VLM  
-**Keywords**: In-Context Learning, Parameter-Efficient Fine-Tuning, Large Multimodal Models, Virtual Key-Value Pairs, Low-Rank Decomposition
+**Keywords**: In-Context Learning, Parameter-Efficient Fine-Tuning, Large Multimodal Models, Virtual Key-Value Pairs, Low-Rank Decomposition  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/hificl_highfidelity_incontext_learning_for_multimo/](https://en.papernotes.org/CVPR2026/multimodal_vlm/hificl_highfidelity_incontext_learning_for_multimo/)  
 
 ## TL;DR
 

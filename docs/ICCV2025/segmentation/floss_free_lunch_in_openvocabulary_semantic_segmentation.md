@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: dc5c641d428bf048
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/floss_free_lunch_in_openvocabulary_semantic_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/floss_free_lunch_in_openvocabulary_semantic_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # FLOSS: Free Lunch in Open-vocabulary Semantic Segmentation
 
 **Conference**: ICCV 2025
 **arXiv**: [2504.10487](https://arxiv.org/abs/2504.10487)  
 **Code**: [https://github.com/yasserben/FLOSS](https://github.com/yasserben/FLOSS)  
 **Area**: Segmentation / Open-Vocabulary / Text Prompting
-**Keywords**: open-vocabulary segmentation, template selection, class-expert, entropy, plug-and-play, training-free
+**Keywords**: open-vocabulary segmentation, template selection, class-expert, entropy, plug-and-play, training-free  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/floss_free_lunch_in_openvocabulary_semantic_segmentation/](https://en.papernotes.org/ICCV2025/segmentation/floss_free_lunch_in_openvocabulary_semantic_segmentation/)  
 
 ## TL;DR
 This paper challenges the default practice of averaging 80 templates in open-vocabulary semantic segmentation (OVSS), revealing that each class has specific "class-expert" templates that significantly outperform the averaged classifier. It proposes FLOSS, a method that uses prediction entropy to unsupervisedly select expert templates and fuse their predictions, consistently improving existing OVSS methods without any labels or training.

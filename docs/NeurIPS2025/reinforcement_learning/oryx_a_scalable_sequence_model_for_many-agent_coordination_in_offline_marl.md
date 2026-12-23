@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0f0471f2128b8f3a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/oryx_a_scalable_sequence_model_for_many-agent_coordination_in_offline_marl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/oryx_a_scalable_sequence_model_for_many-agent_coordination_in_offline_marl/) for clean math rendering, diagrams, and cross-venue search.
+
 # Oryx: a Scalable Sequence Model for Many-Agent Coordination in Offline MARL
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.22151](https://arxiv.org/abs/2505.22151)  
 **Code**: [https://github.com/instadeepai/og-marl](https://github.com/instadeepai/og-marl)  
 **Area**: Reinforcement Learning
-**Keywords**: Offline Multi-Agent Reinforcement Learning, Sequence Modeling, Autoregressive Policy, Multi-Agent Coordination, Retention Mechanism
+**Keywords**: Offline Multi-Agent Reinforcement Learning, Sequence Modeling, Autoregressive Policy, Multi-Agent Coordination, Retention Mechanism  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/oryx_a_scalable_sequence_model_for_many-agent_coordination_in_offline_marl/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/oryx_a_scalable_sequence_model_for_many-agent_coordination_in_offline_marl/)  
 
 ## TL;DR
 This paper proposes Oryx, a scalable sequence model algorithm for offline cooperative MARL that integrates the Retention-based Sable architecture with an autoregressive formulation of ICQ offline regularization. Through a dual-decoder that jointly outputs policies and Q-values, combined with counterfactual advantage estimation, Oryx achieves state-of-the-art performance on more than 80% of 65 datasets and demonstrates robust scalability to 50-agent scenarios.

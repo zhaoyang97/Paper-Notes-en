@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fac5feb4604fea10
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/reinforcement_learning/cloning_deterministic_worlds_the_critical_role_of_latent_geometry_in_long-horizo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/reinforcement_learning/cloning_deterministic_worlds_the_critical_role_of_latent_geometry_in_long-horizo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cloning Deterministic Worlds: The Critical Role of Latent Geometry in Long-Horizon World Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xia_Cloning_Deterministic_Worlds_The_Critical_Role_of_Latent_Geometry_in_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://xiafire.github.io/grwm-project-page)  
 **Area**: Reinforcement Learning / World Models  
-**Keywords**: World Models, Long-horizon Prediction, Contrastive Learning, Latent Space Geometry, Deterministic Environments
+**Keywords**: World Models, Long-horizon Prediction, Contrastive Learning, Latent Space Geometry, Deterministic Environments  
+**Web**: [https://en.papernotes.org/CVPR2026/reinforcement_learning/cloning_deterministic_worlds_the_critical_role_of_latent_geometry_in_long-horizo/](https://en.papernotes.org/CVPR2026/reinforcement_learning/cloning_deterministic_worlds_the_critical_role_of_latent_geometry_in_long-horizo/)  
 
 ## TL;DR
 Through an "oracle" diagnostic experiment, the authors demonstrate that the bottleneck of long-horizon collapse in world models within deterministic environments is not the dynamics model, but rather the geometric structure of the latent representation. Consequently, they propose GRWM, which utilizes temporal contrastive learning as a geometric regularization term to reshape the latent space of the autoencoder to align with the true environmental state manifold. As a plug-and-play module, GRWM significantly extends the faithful prediction horizon of various world models.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a9facfdb36aec007
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/coupled_variational_reinforcement_learning_for_language_model_general_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/coupled_variational_reinforcement_learning_for_language_model_general_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Coupled Variational Reinforcement Learning for Language Model General Reasoning
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: a9facfdb36aec007
 **Code**: https://github.com/wenxueru/CoVRL  
 **Area**: LLM Reasoning / Reinforcement Learning / Variational Inference / Verifier-free RL  
 **Keywords**: Variational RL, Prior/Posterior Coupling, Hybrid Sampling, GRPO, Verifier-free Reward  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/coupled_variational_reinforcement_learning_for_language_model_general_reasoning/](https://en.papernotes.org/ICML2026/reinforcement_learning/coupled_variational_reinforcement_learning_for_language_model_general_reasoning/)  
 
 ## TL;DR
 CoVRL reformulates verifier-free RL, which uses answer probabilities as rewards, as a variational inference problem. It constructs a composite distribution—"prior (question only) + posterior (question with answer)"—and optimizes both simultaneously via hybrid sampling and importance weighting. This approach improves Qwen2.5-7B by an average of 12.4% across 9 general and mathematical reasoning benchmarks compared to the base model, outperforming the strongest verifier-free baseline by an additional 2.3%.

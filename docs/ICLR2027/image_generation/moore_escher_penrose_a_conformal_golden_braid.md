@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: 0a3556c29b8b83bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/image_generation/moore_escher_penrose_a_conformal_golden_braid/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/image_generation/moore_escher_penrose_a_conformal_golden_braid/) for clean math rendering, diagrams, and cross-venue search.
+
 # Moore, Escher, Penrose: A Conformal Golden Braid
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.02210](https://arxiv.org/abs/2610.02210)  
 **OpenReview**: [https://openreview.net/forum?id=LHm0tOWX3c](https://openreview.net/forum?id=LHm0tOWX3c)  
 **Area**: Image Generation  
-**Keywords**: Conformal Transform, Constrained Diffusion Sampling, Generalized Inverse, Escher Recursive Imagery, Zero-Shot Image Generation
+**Keywords**: Conformal Transform, Constrained Diffusion Sampling, Generalized Inverse, Escher Recursive Imagery, Zero-Shot Image Generation  
+**Web**: [https://en.papernotes.org/ICLR2027/image_generation/moore_escher_penrose_a_conformal_golden_braid/](https://en.papernotes.org/ICLR2027/image_generation/moore_escher_penrose_a_conformal_golden_braid/)  
 
 ## TL;DR
 This paper introduces a training-free braided sampler for frozen text-to-image diffusion and flow-matching models that pairs a non-invertible Escher conformal warp $T$ with a matched reflexive generalized inverse $T^\dagger$, alternating denoising between the untwisted Droste source space and the twisted Escher space so scene content and recursive geometry evolve together.

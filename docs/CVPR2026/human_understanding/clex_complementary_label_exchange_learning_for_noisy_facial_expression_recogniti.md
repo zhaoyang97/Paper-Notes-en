@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: cd793c527a9df8bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/clex_complementary_label_exchange_learning_for_noisy_facial_expression_recogniti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/clex_complementary_label_exchange_learning_for_noisy_facial_expression_recogniti/) for clean math rendering, diagrams, and cross-venue search.
+
 # CLEX: Complementary Label Exchange Learning for Noisy Facial Expression Recognition
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: cd793c527a9df8bc
 **Code**: Not disclosed  
 **Area**: Human Understanding / Facial Expression Recognition / Noisy Label Learning  
 **Keywords**: Noisy facial expression recognition, complementary labels, non-target logit exchange, consistency regularization, robust learning  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/clex_complementary_label_exchange_learning_for_noisy_facial_expression_recogniti/](https://en.papernotes.org/CVPR2026/human_understanding/clex_complementary_label_exchange_learning_for_noisy_facial_expression_recogniti/)  
 
 ## TL;DR
 CLEX suppresses spurious activations by **randomly exchanging a subset of non-target logits** between a primary and an augmented branch, followed by scale-invariant normalization. It then employs a "complementary suppression loss" to specifically suppress responses of randomly retained non-target classes. Without requiring clean data or noise priors, CLEX achieves SOTA performance across various noise rates on three in-the-wild FER datasets: RAF-DB, AffectNet, and FERPlus.

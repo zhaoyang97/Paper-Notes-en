@@ -15,11 +15,15 @@ date: 2026-05-08
 content_hash: cfc5d3fd0eb7e85a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/vidtag_temporally_aligned_video_to_gps_geolocalization_with_denoising_sequence_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/vidtag_temporally_aligned_video_to_gps_geolocalization_with_denoising_sequence_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # VidTAG: Temporally Aligned Video to GPS Geolocalization with Denoising Sequence Prediction at a Global Scale
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kulkarni_VidTAG_Temporally_Aligned_Video_to_GPS_Geolocalization_with_Denoising_Sequence_CVPR_2026_paper.html)  
-**Keywords**: Video Geolocalization, Frame-to-GPS Retrieval, Temporal Consistency, Trajectory Denoising, Cross-modal Contrastive Learning
+**Keywords**: Video Geolocalization, Frame-to-GPS Retrieval, Temporal Consistency, Trajectory Denoising, Cross-modal Contrastive Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/vidtag_temporally_aligned_video_to_gps_geolocalization_with_denoising_sequence_p/](https://en.papernotes.org/CVPR2026/video_generation/vidtag_temporally_aligned_video_to_gps_geolocalization_with_denoising_sequence_p/)  
 
 ## TL;DR
 VidTAG reformulates "video geolocalization" as a **frame-to-GPS coordinate retrieval** problem. By utilizing dual encoders (CLIP+DINOv2) for frame features, TempGeo for inter-frame temporal alignment, and GeoRefiner for trajectory denoising, it generates temporally coherent GPS trajectories on a global scale, achieving an approximate 20% improvement over GeoCLIP at the 1km threshold.

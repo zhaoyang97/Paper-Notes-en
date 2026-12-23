@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 556a8be8338f23b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/mirror_descent_under_generalized_smoothness/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/mirror_descent_under_generalized_smoothness/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mirror Descent Under Generalized Smoothness
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 556a8be8338f23b1
 **Code**: None  
 **Area**: Optimization Theory / Mirror Descent / Generalized Smoothness  
 **Keywords**: $\ell*$-smoothness, Mirror Descent, Non-Euclidean geometry, Self-boundness, LLM training curvature  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/mirror_descent_under_generalized_smoothness/](https://en.papernotes.org/ICML2026/optimization/mirror_descent_under_generalized_smoothness/)  
 
 ## TL;DR
 This paper proposes the concept of $\ell*$-generalized smoothness based on an arbitrary norm and its dual norm. By utilizing a "generalized self-bounding lemma," the gradient dual norm is controlled within the initial sub-optimality gap. This establishes, for the first time, convergence rates for Mirror Descent and its accelerated, optimistic, Mirror Prox, stochastic, and composite variants under non-Euclidean geometry that match those under classic $L$-smoothness.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b563eeee410f8377
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/constraint-guided_hardware-aware_nas_through_gradient_modification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/constraint-guided_hardware-aware_nas_through_gradient_modification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Constraint-guided Hardware-aware NAS through Gradient Modification
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=fcKMFIiNFQ](https://openreview.net/forum?id=fcKMFIiNFQ)  
 **Code**: https://gitlab.kuleuven.be/m-group-campus-brugge/distrinet_public/connas  
 **Area**: Model Compression / Neural Architecture Search / Hardware-aware / Edge Deployment  
-**Keywords**: Hardware-aware NAS, Gradient Modification, Constrained Optimization, Feasible Region, Edge ML
+**Keywords**: Hardware-aware NAS, Gradient Modification, Constrained Optimization, Feasible Region, Edge ML  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/constraint-guided_hardware-aware_nas_through_gradient_modification/](https://en.papernotes.org/ICLR2026/model_compression/constraint-guided_hardware-aware_nas_through_gradient_modification/)  
 
 ## TL;DR
 CONNAS replaces hardware constraints from "regularization terms in the loss" to "direct gradient direction modification of architecture weights." This allows the gradient search process to automatically avoid infeasible architectures, eliminating the need for differentiable hardware metrics and regularization weight tuning. On NATS-Bench, the gap between the discovered architectures and the optimal feasible solutions is as small as 0.14%.

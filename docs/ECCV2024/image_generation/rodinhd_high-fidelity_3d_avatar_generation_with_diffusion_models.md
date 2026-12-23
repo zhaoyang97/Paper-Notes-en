@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 285f369ae881f248
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/rodinhd_high-fidelity_3d_avatar_generation_with_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/rodinhd_high-fidelity_3d_avatar_generation_with_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # RodinHD: High-Fidelity 3D Avatar Generation with Diffusion Models
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.06938](https://arxiv.org/abs/2407.06938)  
 **Code**: Yes (Project Page)  
 **Area**: Image Generation  
-**Keywords**: 3D Avatar Generation, High Fidelity, Diffusion Models, Triplane, Catastrophic Forgetting
+**Keywords**: 3D Avatar Generation, High Fidelity, Diffusion Models, Triplane, Catastrophic Forgetting  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/rodinhd_high-fidelity_3d_avatar_generation_with_diffusion_models/](https://en.papernotes.org/ECCV2024/image_generation/rodinhd_high-fidelity_3d_avatar_generation_with_diffusion_models/)  
 
 ## TL;DR
 

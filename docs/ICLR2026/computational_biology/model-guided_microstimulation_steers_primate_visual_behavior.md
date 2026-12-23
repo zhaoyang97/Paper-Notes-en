@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 6b834487d6165efd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/model-guided_microstimulation_steers_primate_visual_behavior/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/model-guided_microstimulation_steers_primate_visual_behavior/) for clean math rendering, diagrams, and cross-venue search.
+
 # Model-Guided Microstimulation Steers Primate Visual Behavior
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 6b834487d6165efd
 **Code**: To be confirmed  
 **Area**: Computational Neuroscience / Visual Prostheses / Brain-like Models  
 **Keywords**: Topographic Deep Neural Networks, Microstimulation, Visual Prosthesis, High-level Visual Cortex, Causal Intervention, Primate Behavior  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/model-guided_microstimulation_steers_primate_visual_behavior/](https://en.papernotes.org/ICLR2026/computational_biology/model-guided_microstimulation_steers_primate_visual_behavior/)  
 
 ## TL;DR
 A topographic deep visual model is used to rehearse microstimulation experiments "in silico," identifying stimulation sites and images most likely to alter behavior. These predictions were then validated in the inferior temporal (IT) cortex of live macaques. The results show a significant correlation between model-predicted behavioral shifts and the monkeys' actual choices, achieving the first model-in-the-loop guided stimulation of the high-level visual cortex.

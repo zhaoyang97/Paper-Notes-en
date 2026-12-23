@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 06f6d924f4ba093f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/pairwise_optimal_transports_for_training_all-to-all_flow-based_condition_transfe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/pairwise_optimal_transports_for_training_all-to-all_flow-based_condition_transfe/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pairwise Optimal Transports for Training All-to-All Flow-Based Condition Transfer Model
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2504.03188](https://arxiv.org/abs/2504.03188)  
 **Code**: [GitHub](https://github.com/kotatumuri-room/A2A-FM)  
 **Area**: Diffusion Models / Flow Matching
-**Keywords**: Optimal Transport, Flow Matching, Condition Transfer, Pairwise Optimal Transport, Molecular Optimization
+**Keywords**: Optimal Transport, Flow Matching, Condition Transfer, Pairwise Optimal Transport, Molecular Optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/pairwise_optimal_transports_for_training_all-to-all_flow-based_condition_transfe/](https://en.papernotes.org/NeurIPS2025/image_generation/pairwise_optimal_transports_for_training_all-to-all_flow-based_condition_transfe/)  
 
 ## TL;DR
 

@@ -13,12 +13,16 @@ date: 2026-11-08
 content_hash: 64d49316792a0405
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/llm_agent/last_step_matters_early_uncertainty_cannot_predict_failure_in_long_horizon_agent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/llm_agent/last_step_matters_early_uncertainty_cannot_predict_failure_in_long_horizon_agent/) for clean math rendering, diagrams, and cross-venue search.
+
 # Last Step Matters: Early Uncertainty Cannot Predict Failure in Long-Horizon Agent Tasks
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.475/)  
 **Area**: LLM Agent  
 **Keywords**: LLM agents, Uncertainty quantification, Failure prediction, Path switching, Long-horizon reasoning  
+**Web**: [https://en.papernotes.org/EMNLP2026/llm_agent/last_step_matters_early_uncertainty_cannot_predict_failure_in_long_horizon_agent/](https://en.papernotes.org/EMNLP2026/llm_agent/last_step_matters_early_uncertainty_cannot_predict_failure_in_long_horizon_agent/)  
 
 ## TL;DR
 This paper systematically assesses uncertainty dynamics throughout long-horizon deep-research agent execution, demonstrating that frequent in-trajectory path switching decouples early uncertainty from final outcomes (mean AUROC < 0.60 at 50% progress), whereas final-step verbal confidence reliably predicts failure (mean AUROC 0.85), proving that post-completion retry Pareto-dominates in-trajectory intervention.

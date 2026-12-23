@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fe53f74cf5ca8038
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/align-then-steer_adapting_the_vision-language_action_models_through_unified_late/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/align-then-steer_adapting_the_vision-language_action_models_through_unified_late/) for clean math rendering, diagrams, and cross-venue search.
+
 # Align-Then-stEer: Adapting the Vision-Language Action Models through Unified Latent Guidance
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=T3i7Ifeatk](https://openreview.net/forum?id=T3i7Ifeatk)  
 **Code**: https://github.com/TeleHuman/Align-Then-Steer  
 **Area**: Robotics / VLA / Cross-Embodiment Policy Adaptation  
-**Keywords**: [VLA Adaptation, Cross-Embodiment, Action Latent Space, Diffusion Policy, Flow Matching]
+**Keywords**: [VLA Adaptation, Cross-Embodiment, Action Latent Space, Diffusion Policy, Flow Matching]  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/align-then-steer_adapting_the_vision-language_action_models_through_unified_late/](https://en.papernotes.org/ICLR2026/robotics/align-then-steer_adapting_the_vision-language_action_models_through_unified_late/)  
 
 ## TL;DR
 ATE first aligns pre-trained robot actions and target robot actions into a single structured latent space. It then utilizes gradients generated from latent space distances to guide the fine-tuning of diffusion-based or flow-matching VLAs, enabling faster adaptation to new embodiments and tasks with limited demonstration data.

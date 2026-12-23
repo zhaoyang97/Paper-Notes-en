@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e2cd7763c1bf3e54
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/gender_bias_in_emotion_recognition_by_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/gender_bias_in_emotion_recognition_by_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gender Bias in Emotion Recognition by Large Language Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.19785](https://arxiv.org/abs/2511.19785)  
 **Code**: None  
 **Area**: AI Safety
-**Keywords**: gender bias, emotion recognition, large language models, debiasing strategies, fairness
+**Keywords**: gender bias, emotion recognition, large language models, debiasing strategies, fairness  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/gender_bias_in_emotion_recognition_by_large_language_models/](https://en.papernotes.org/AAAI2026/llm_safety/gender_bias_in_emotion_recognition_by_large_language_models/)  
 
 ## TL;DR
 

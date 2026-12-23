@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 03dabab6093b4012
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/code_intelligence/tapas_are_free_training-free_adaptation_of_programmatic_agen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/code_intelligence/tapas_are_free_training-free_adaptation_of_programmatic_agen/) for clean math rendering, diagrams, and cross-venue search.
+
 # TAPA: Training-Free Adaptation of Programmatic Agents via LLM-Guided Program Synthesis in Dynamic Environments
 
 **Conference**: AAAI 2026
 **arXiv**: [2508.11425](https://arxiv.org/abs/2508.11425)  
 **Code**: None  
 **Area**: Code Intelligence
-**Keywords**: Programmatic Agent, LLM-guided program synthesis, dynamic environment adaptation, logical primitives, symbolic action space
+**Keywords**: Programmatic Agent, LLM-guided program synthesis, dynamic environment adaptation, logical primitives, symbolic action space  
+**Web**: [https://en.papernotes.org/AAAI2026/code_intelligence/tapas_are_free_training-free_adaptation_of_programmatic_agen/](https://en.papernotes.org/AAAI2026/code_intelligence/tapas_are_free_training-free_adaptation_of_programmatic_agen/)  
 
 ## TL;DR
 TAPA positions LLMs as "intelligent modulators" of the symbolic action space rather than direct decision-makers. Through LLM-guided program synthesis, it dynamically adapts the symbolic actions of programmatic agents without retraining, achieving strong performance in cybersecurity DDoS defense (77.7% network uptime) and swarm intelligence formation control.

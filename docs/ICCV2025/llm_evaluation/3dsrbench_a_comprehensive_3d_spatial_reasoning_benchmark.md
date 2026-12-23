@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 43f3c35bf5083e00
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_evaluation/3dsrbench_a_comprehensive_3d_spatial_reasoning_benchmark/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_evaluation/3dsrbench_a_comprehensive_3d_spatial_reasoning_benchmark/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3DSRBench: A Comprehensive 3D Spatial Reasoning Benchmark
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.07825](https://arxiv.org/abs/2412.07825)  
 **Code**: [Project Page](https://3dsrbench.github.io/)  
 **Area**: LLM Evaluation
-**Keywords**: 3D Spatial Reasoning, benchmark, Large Multimodal Models, visual question answering, Camera Viewpoint Robustness
+**Keywords**: 3D Spatial Reasoning, benchmark, Large Multimodal Models, visual question answering, Camera Viewpoint Robustness  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_evaluation/3dsrbench_a_comprehensive_3d_spatial_reasoning_benchmark/](https://en.papernotes.org/ICCV2025/llm_evaluation/3dsrbench_a_comprehensive_3d_spatial_reasoning_benchmark/)  
 
 ## TL;DR
 

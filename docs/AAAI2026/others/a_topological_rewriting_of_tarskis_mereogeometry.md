@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f60ede6dcd66b306
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/a_topological_rewriting_of_tarskis_mereogeometry/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/a_topological_rewriting_of_tarskis_mereogeometry/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Topological Rewriting of Tarski's Mereogeometry
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.12727](https://arxiv.org/abs/2511.12727)  
 **Code**: [λ-MM Coq Library](https://www.univ-smb.fr/listic/technologies/logiciels/modeles-decidables-pour-la-specification-d-ontologies/extending-tarskis-mereo-geometry-with-topological-definitions/)  
 **Area**: Other
-**Keywords**: Tarski Geometry, Mereology, Topological Space, Coq Theorem Proving, Regular Open Sets, Qualitative Spatial Reasoning
+**Keywords**: Tarski Geometry, Mereology, Topological Space, Coq Theorem Proving, Regular Open Sets, Qualitative Spatial Reasoning  
+**Web**: [https://en.papernotes.org/AAAI2026/others/a_topological_rewriting_of_tarskis_mereogeometry/](https://en.papernotes.org/AAAI2026/others/a_topological_rewriting_of_tarskis_mereogeometry/)  
 
 ## TL;DR
 

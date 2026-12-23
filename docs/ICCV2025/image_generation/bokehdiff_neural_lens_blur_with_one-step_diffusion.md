@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: beefa8c0f7456a8e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/bokehdiff_neural_lens_blur_with_one-step_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/bokehdiff_neural_lens_blur_with_one-step_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # BokehDiff: Neural Lens Blur with One-Step Diffusion
 
 **Conference**: ICCV 2025  
 **arXiv**: [2507.18060](https://arxiv.org/abs/2507.18060)  
 **Code**: [https://github.com/FreeButUselessSoul/bokehdiff](https://github.com/FreeButUselessSoul/bokehdiff)  
 **Area**: Image Generation  
-**Keywords**: Bokeh rendering, diffusion models, one-step inference, physics-inspired attention, data synthesis
+**Keywords**: Bokeh rendering, diffusion models, one-step inference, physics-inspired attention, data synthesis  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/bokehdiff_neural_lens_blur_with_one-step_diffusion/](https://en.papernotes.org/ICCV2025/image_generation/bokehdiff_neural_lens_blur_with_one-step_diffusion/)  
 
 ## TL;DR
 BokehDiff proposes a one-step inference bokeh rendering method built upon a pretrained diffusion model. It incorporates energy conservation, circle-of-confusion constraints, and self-occlusion effects via a Physics-Inspired Self-Attention (PISA) module, combined with synthetic foreground data for training, achieving significant improvements over conventional methods at depth-discontinuous regions.

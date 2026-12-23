@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 720ee410ded54b3c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/grade_benchmarking_discipline-informed_reasoning_in_image_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/grade_benchmarking_discipline-informed_reasoning_in_image_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # GRADE: Benchmarking Discipline-Informed Reasoning in Image Editing
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.12264](https://arxiv.org/abs/2603.12264)  
 **Code**: [https://github.com/VisionXLab/GRADE](https://github.com/VisionXLab/GRADE)  
 **Area**: Diffusion Models / Image Editing  
-**Keywords**: Image Editing Benchmark, Discipline-Informed Reasoning, Multimodal Model Evaluation, Knowledge-Intensive Editing, Evaluation Protocol
+**Keywords**: Image Editing Benchmark, Discipline-Informed Reasoning, Multimodal Model Evaluation, Knowledge-Intensive Editing, Evaluation Protocol  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/grade_benchmarking_discipline-informed_reasoning_in_image_editing/](https://en.papernotes.org/CVPR2025/image_generation/grade_benchmarking_discipline-informed_reasoning_in_image_editing/)  
 
 ## TL;DR
 This paper introduces GRADE, the first benchmark designed to evaluate discipline-informed reasoning in image editing. Spanning 520 samples across 10 academic disciplines, it establishes a multidimensional evaluation protocol that reveals significant deficiencies in 20 state-of-the-art multimodal models on knowledge-intensive editing tasks.

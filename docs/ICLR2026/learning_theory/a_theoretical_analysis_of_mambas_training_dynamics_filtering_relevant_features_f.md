@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 384970b2d90b3a69
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/a_theoretical_analysis_of_mambas_training_dynamics_filtering_relevant_features_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/a_theoretical_analysis_of_mambas_training_dynamics_filtering_relevant_features_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Theoretical Analysis of Mamba's Training Dynamics: Filtering Relevant Features for Generalization in State Space Models
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 384970b2d90b3a69
 **Code**: To be confirmed  
 **Area**: learning theory  
 **Keywords**: Mamba, Selective State Space Models, Training Dynamics, Generalization Analysis, Feature Learning, Gating Mechanism  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/a_theoretical_analysis_of_mambas_training_dynamics_filtering_relevant_features_f/](https://en.papernotes.org/ICLR2026/learning_theory/a_theoretical_analysis_of_mambas_training_dynamics_filtering_relevant_features_f/)  
 
 ## TL;DR
 This paper provides the first characterization of the Gradient Descent (GD) training dynamics of Mamba (a selective SSM with input-dependent gating) from a feature learning perspective. It proves that under two types of structured data, the gating vector $w_\Delta$ automatically aligns with class-relevant features and suppresses irrelevant ones. The authors provide non-asymptotic sample complexity and convergence rate bounds, theoretically answering "when and why Mamba can learn and generalize efficiently."

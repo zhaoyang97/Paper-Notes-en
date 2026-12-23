@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 50069027f775103b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/tiger_a_unified_framework_for_time_images_and_geo-location_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/tiger_a_unified_framework_for_time_images_and_geo-location_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # TIGeR: A Unified Framework for Time, Images and Geo-location Retrieval
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.24749](https://arxiv.org/abs/2603.24749)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Geo-temporal aware retrieval, Multimodal Transformer, Geolocation, Time prediction, Webcam data cleaning
+**Keywords**: Geo-temporal aware retrieval, Multimodal Transformer, Geolocation, Time prediction, Webcam data cleaning  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/tiger_a_unified_framework_for_time_images_and_geo-location_retrieval/](https://en.papernotes.org/CVPR2026/multimodal_vlm/tiger_a_unified_framework_for_time_images_and_geo-location_retrieval/)  
 
 ## TL;DR
 The TIGeR framework is proposed to learn a unified geo-temporal embedding space for images, locations, and time using a multimodal Transformer. It unifies three tasks—geolocation, time-of-capture prediction, and geo-temporal aware image retrieval—and introduces a high-quality benchmark dataset of 4.5M images.

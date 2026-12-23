@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5b77e2a8909bcf36
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/autonomous_driving/sp3d_boosting_sparsely-supervised_3d_object_detection_via_accurate_cross-modal_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/autonomous_driving/sp3d_boosting_sparsely-supervised_3d_object_detection_via_accurate_cross-modal_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # SP3D: Boosting Sparsely-Supervised 3D Object Detection via Accurate Cross-Modal Semantic Prompts
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.06467](https://arxiv.org/abs/2503.06467)  
 **Code**: [GitHub](https://github.com/xmuqimingxia/SP3D)  
 **Area**: Autonomous Driving  
-**Keywords**: Sparse Supervision, 3D Object Detection, Cross-Modal Semantic Prompts, Pseudo-Label Generation, Large Multimodal Models
+**Keywords**: Sparse Supervision, 3D Object Detection, Cross-Modal Semantic Prompts, Pseudo-Label Generation, Large Multimodal Models  
+**Web**: [https://en.papernotes.org/CVPR2025/autonomous_driving/sp3d_boosting_sparsely-supervised_3d_object_detection_via_accurate_cross-modal_s/](https://en.papernotes.org/CVPR2025/autonomous_driving/sp3d_boosting_sparsely-supervised_3d_object_detection_via_accurate_cross-modal_s/)  
 
 ## TL;DR
 

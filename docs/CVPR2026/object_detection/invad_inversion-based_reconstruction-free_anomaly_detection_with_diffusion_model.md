@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 95b4f5d651e7ed0d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/invad_inversion-based_reconstruction-free_anomaly_detection_with_diffusion_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/invad_inversion-based_reconstruction-free_anomaly_detection_with_diffusion_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # InvAD: Inversion-based Reconstruction-Free Anomaly Detection with Diffusion Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2504.05662](https://arxiv.org/abs/2504.05662)  
 **Code**: [Project Page](https://invad-project.com)  
 **Area**: Object Detection
-**Keywords**: Anomaly detection, diffusion models, DDIM inversion, reconstruction-free paradigm, industrial/medical defect detection
+**Keywords**: Anomaly detection, diffusion models, DDIM inversion, reconstruction-free paradigm, industrial/medical defect detection  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/invad_inversion-based_reconstruction-free_anomaly_detection_with_diffusion_model/](https://en.papernotes.org/CVPR2026/object_detection/invad_inversion-based_reconstruction-free_anomaly_detection_with_diffusion_model/)  
 
 ## TL;DR
 

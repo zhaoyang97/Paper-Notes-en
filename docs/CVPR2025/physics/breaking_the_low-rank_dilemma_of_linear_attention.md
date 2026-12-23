@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 298317c9b394ecbf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/physics/breaking_the_low-rank_dilemma_of_linear_attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/physics/breaking_the_low-rank_dilemma_of_linear_attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # Breaking the Low-Rank Dilemma of Linear Attention
 
 **Conference**: CVPR 2025  
@@ -23,7 +26,8 @@ content_hash: 298317c9b394ecbf
 **Authors**: Qihang Fan, Huaibo Huang, Ran He  
 **Institution**: CRIPAC, Institute of Automation, CAS; University of CAS  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Linear Attention, Rank Augmentation, Vision Transformer, Efficient Attention, RALA
+**Keywords**: Linear Attention, Rank Augmentation, Vision Transformer, Efficient Attention, RALA  
+**Web**: [https://en.papernotes.org/CVPR2025/physics/breaking_the_low-rank_dilemma_of_linear_attention/](https://en.papernotes.org/CVPR2025/physics/breaking_the_low-rank_dilemma_of_linear_attention/)  
 
 ## TL;DR
 This paper theoretically reveals that the fundamental cause of linear attention's performance lagging behind Softmax attention is the low-rank bottleneck of output features. It proposes Rank-Augmented Linear Attention (RALA), which utilizes two complementary strategies—enhancing KV buffer rank and output feature rank—to match or even surpass the performance of Softmax attention while maintaining linear complexity.

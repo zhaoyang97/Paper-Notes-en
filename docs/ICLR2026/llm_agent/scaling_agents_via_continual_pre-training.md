@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ae161fd2169d5534
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/scaling_agents_via_continual_pre-training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/scaling_agents_via_continual_pre-training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Agents via Continual Pre-training
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: ae161fd2169d5534
 **Code**: Not released / To be confirmed  
 **Area**: LLM Agent  
 **Keywords**: Agentic CPT, Deep Research Agent, Tool Calling, Synthetic Trajectories, Continual Pre-training  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/scaling_agents_via_continual_pre-training/](https://en.papernotes.org/ICLR2026/llm_agent/scaling_agents_via_continual_pre-training/)  
 
 ## TL;DR
 This paper shifts the learning of agent capabilities to the continual pre-training stage by proposing Agentic Continual Pre-Training. Using two types of large-scale synthetic data, FAS and HAS, the authors train AgentFounder. This allows an open-source 30B-class deep research agent to achieve strong performance across 10 benchmarks, including BrowseComp, GAIA, and HLE.

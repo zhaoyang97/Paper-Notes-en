@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d8bf37d631fbd3a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/decoupling_dynamical_richness_from_representation_learning_towards_practical_mea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/decoupling_dynamical_richness_from_representation_learning_towards_practical_mea/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decoupling Dynamical Richness from Representation Learning: Towards Practical Measurement
 
 **Conference**: ICLR 2026  
 **arXiv**: [2410.04264](https://arxiv.org/abs/2410.04264)  
 **Code**: Available (provided in appendix)  
 **Area**: Interpretability  
-**Keywords**: rich dynamics, lazy training, neural collapse, feature learning, CKA
+**Keywords**: rich dynamics, lazy training, neural collapse, feature learning, CKA  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/decoupling_dynamical_richness_from_representation_learning_towards_practical_mea/](https://en.papernotes.org/ICLR2026/interpretability/decoupling_dynamical_richness_from_representation_learning_towards_practical_mea/)  
 
 ## TL;DR
 The authors propose $\mathcal{D}_{LR}$, a computationally efficient and performance-independent metric for dynamical richness. It measures rich/lazy training dynamics by comparing activations before and after the final layer and demonstrates that neural collapse is a special case of this metric.

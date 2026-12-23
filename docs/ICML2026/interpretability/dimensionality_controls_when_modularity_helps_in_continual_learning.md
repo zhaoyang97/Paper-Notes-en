@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: f4cb4e3c48da08fb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/dimensionality_controls_when_modularity_helps_in_continual_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/dimensionality_controls_when_modularity_helps_in_continual_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dimensionality Controls When Modularity Helps in Continual Learning
 
 **Conference**: ICML2026  
 **arXiv**: [2606.17889](https://arxiv.org/abs/2606.17889)  
 **Code**: TBD  
 **Area**: Interpretability / Representation Geometry / Continual Learning  
-**Keywords**: Continual Learning, Catastrophic Forgetting, Compositionality, Representation Dimensionality, Modularity, Stability-Plasticity
+**Keywords**: Continual Learning, Catastrophic Forgetting, Compositionality, Representation Dimensionality, Modularity, Stability-Plasticity  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/dimensionality_controls_when_modularity_helps_in_continual_learning/](https://en.papernotes.org/ICML2026/interpretability/dimensionality_controls_when_modularity_helps_in_continual_learning/)  
 
 ## TL;DR
 This paper systematically compares "task-blocked modular recurrent networks" with "single networks" using an A→B→A sequential learning paradigm. It finds that modularity is not always beneficial—only when the initialization scale $\gamma$ compresses representations into the **low-dimensional "rich" regime** does modularity lead to lower interference and spontaneously organize a gradient geometry where "similar tasks overlap in subspace while dissimilar tasks are orthogonal." In the high-dimensional "lazy" regime, the two architectures show negligible differences.

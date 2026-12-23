@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 11670b39caaf2907
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/cubic_discrete_diffusion_discrete_visual_generation_on_high-dimensional_represen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/cubic_discrete_diffusion_discrete_visual_generation_on_high-dimensional_represen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cubic Discrete Diffusion: Discrete Visual Generation on High-Dimensional Representation Tokens
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.19232](https://arxiv.org/abs/2603.19232)  
 **Code**: [GitHub](https://github.com/YuqingWang1029/CubiD)  
 **Area**: Multimodal VLM  
-**Keywords**: Discrete diffusion models, high-dimensional representation tokens, visual generation, dimension-level quantization, unified multimodality
+**Keywords**: Discrete diffusion models, high-dimensional representation tokens, visual generation, dimension-level quantization, unified multimodality  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/cubic_discrete_diffusion_discrete_visual_generation_on_high-dimensional_represen/](https://en.papernotes.org/CVPR2026/multimodal_vlm/cubic_discrete_diffusion_discrete_visual_generation_on_high-dimensional_represen/)  
 
 ## TL;DR
 

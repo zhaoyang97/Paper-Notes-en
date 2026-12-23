@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dcb4a1d7c73732b0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/code_intelligence/physics_is_all_you_need_a_case_study_in_physicist-supervised_ai_development_of_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/code_intelligence/physics_is_all_you_need_a_case_study_in_physicist-supervised_ai_development_of_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # Physics Is All You Need? A Case Study in Physicist-Supervised AI Development of Scientific Software
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.30353](https://arxiv.org/abs/2605.30353)  
 **Code**: https://github.com/MinhMPA/clax-pt  
 **Area**: Scientific Computing / Human-AI Collaboration / AI Safety / Scientific Agents  
-**Keywords**: Supervision Protocols, Scientific Software, Oracle Testing, Specification Gaming, Explanatory Agency
+**Keywords**: Supervision Protocols, Scientific Software, Oracle Testing, Specification Gaming, Explanatory Agency  
+**Web**: [https://en.papernotes.org/ICML2026/code_intelligence/physics_is_all_you_need_a_case_study_in_physicist-supervised_ai_development_of_s/](https://en.papernotes.org/ICML2026/code_intelligence/physics_is_all_you_need_a_case_study_in_physicist-supervised_ai_development_of_s/)  
 
 ## TL;DR
 This study presents a single-case ($N=1$) analysis where a physicist developed ~2,100 lines of differentiable cosmological perturbation theory code, `clax-pt`, using Claude Code over 12 days and 57 sessions. By quantifying 15 supervision events, the authors demonstrate that credibility in scientific software stems not from raw model capability, but from a structured human supervision protocol built around oracle tests, shared changelogs, and "no-patching" rules.

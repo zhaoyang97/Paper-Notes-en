@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5bc5e51ee5cd257b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/dllm-jepa_joint_embedding_predictive_architectures_for_masked_diffusion_language/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/dllm-jepa_joint_embedding_predictive_architectures_for_masked_diffusion_language/) for clean math rendering, diagrams, and cross-venue search.
+
 # DLLM-JEPA: Joint Embedding Predictive Architectures for Masked Diffusion Language Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.00091](https://arxiv.org/abs/2606.00091)  
 **Code**: To be confirmed  
 **Area**: LLM Pre-training / Representation Learning / Diffusion Language Models  
-**Keywords**: JEPA, Masked Diffusion Language Models, Representation Learning, Fine-tuning, EMA Target Encoder
+**Keywords**: JEPA, Masked Diffusion Language Models, Representation Learning, Fine-tuning, EMA Target Encoder  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/dllm-jepa_joint_embedding_predictive_architectures_for_masked_diffusion_language/](https://en.papernotes.org/ICML2026/interpretability/dllm-jepa_joint_embedding_predictive_architectures_for_masked_diffusion_language/)  
 
 ## TL;DR
 The study incorporates a JEPA representation alignment objective into the fine-tuning phase of masked diffusion language models. By partitioning the same sentence into a "low-mask context view" and a "high-mask target view" via different masking ratios, the model performs a single gradient-based forward pass on the context view to simultaneously compute diffusion loss and JEPA embeddings, while utilizing an EMA replica for a gradient-free forward pass on the target view. Compared to LLM-JEPA, this method saves 33% of training FLOPs and achieves consistent performance gains across 4 tasks and 2 backbones (up to +18.7 pp on GSM8K).

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: dd532acf647f35ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/all_in_one_unifying_deepfake_detection_tampering_localization_and_source_tracing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/all_in_one_unifying_deepfake_detection_tampering_localization_and_source_tracing/) for clean math rendering, diagrams, and cross-venue search.
+
 # All in One: Unifying Deepfake Detection, Tampering Localization, and Source Tracing with a Robust Landmark-Identity Watermark
 
 **Conference**: CVPR2026  
 **arXiv**: [2602.23523](https://arxiv.org/abs/2602.23523)  
 **Code**: [GitHub](https://github.com/vpsg-research/LIDMark)  
 **Area**: Human Understanding  
-**Keywords**: deepfake detection, watermarking, tampering localization, source tracing, proactive forensics, facial landmark
+**Keywords**: deepfake detection, watermarking, tampering localization, source tracing, proactive forensics, facial landmark  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/all_in_one_unifying_deepfake_detection_tampering_localization_and_source_tracing/](https://en.papernotes.org/CVPR2026/human_understanding/all_in_one_unifying_deepfake_detection_tampering_localization_and_source_tracing/)  
 
 ## TL;DR
 

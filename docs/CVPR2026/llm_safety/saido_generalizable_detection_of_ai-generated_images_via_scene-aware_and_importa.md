@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 93f327d98451cefc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/saido_generalizable_detection_of_ai-generated_images_via_scene-aware_and_importa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/saido_generalizable_detection_of_ai-generated_images_via_scene-aware_and_importa/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAIDO: Scene-Aware and Importance-Guided Dynamic Optimization for Generalizable AI-Generated Image Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Hu_SAIDO_Generalizable_Detection_of_AI-Generated_Images_via_Scene-Aware_and_Importance-Guided_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: AIGI Detection, Continual Learning, Catastrophic Forgetting, Gradient Projection, LoRA Experts
+**Keywords**: AIGI Detection, Continual Learning, Catastrophic Forgetting, Gradient Projection, LoRA Experts  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/saido_generalizable_detection_of_ai-generated_images_via_scene-aware_and_importa/](https://en.papernotes.org/CVPR2026/llm_safety/saido_generalizable_detection_of_ai-generated_images_via_scene-aware_and_importa/)  
 
 ## TL;DR
 SAIDO frames AI-generated image detection as a replay-free continual learning framework: a Vision-Large Language Model (VLLM) routes images to scene-specific LoRA experts based on scene awareness, while a "neuron-level" importance-guided gradient projection based on Fisher information harmonizes plasticity and stability. This reduces the detection error rate by 44.22% in the continual learning protocol and improves open-set accuracy by 9.47%.

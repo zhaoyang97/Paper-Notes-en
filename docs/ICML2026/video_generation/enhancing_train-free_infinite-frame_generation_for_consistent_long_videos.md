@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 77307d0f24c88c6d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/video_generation/enhancing_train-free_infinite-frame_generation_for_consistent_long_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/video_generation/enhancing_train-free_infinite-frame_generation_for_consistent_long_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Train-Free Infinite-Frame Generation for Consistent Long Videos
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.18233](https://arxiv.org/abs/2605.18233)  
 **Code**: To be confirmed  
 **Area**: Video Generation / Long Video  
-**Keywords**: Long Video Generation, Training-free Extension, Temporal Consistency, Autoregressive Generation
+**Keywords**: Long Video Generation, Training-free Extension, Temporal Consistency, Autoregressive Generation  
+**Web**: [https://en.papernotes.org/ICML2026/video_generation/enhancing_train-free_infinite-frame_generation_for_consistent_long_videos/](https://en.papernotes.org/ICML2026/video_generation/enhancing_train-free_infinite-frame_generation_for_consistent_long_videos/)  
 
 ## TL;DR
 MIGA enables base video models to generate **infinitely long** and **highly temporally consistent** videos without training through two core mechanisms: **Two-Stage Training-Inference Alignment** (TTA) and **Dual Consistency Enhancement** (DCE: Self-Reflection + Long-Range Frame Guidance). It achieves a 2.8% improvement in VBench composite score compared to FIFO-Diffusion (97.82 vs 95.02).

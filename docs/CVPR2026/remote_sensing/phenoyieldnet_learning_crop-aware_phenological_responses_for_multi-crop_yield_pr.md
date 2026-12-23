@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 184b3d593cbbb7f3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/phenoyieldnet_learning_crop-aware_phenological_responses_for_multi-crop_yield_pr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/phenoyieldnet_learning_crop-aware_phenological_responses_for_multi-crop_yield_pr/) for clean math rendering, diagrams, and cross-venue search.
+
 # PhenoYieldNet: Learning Crop-Aware Phenological Responses for Multi-Crop Yield Prediction
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Luo_PhenoYieldNet_Learning_Crop-Aware_Phenological_Responses_for_Multi-Crop_Yield_Prediction_CVPR_2026_paper.html)  
 **Code**: https://github.com/roroyo/PhenoYieldNet  
 **Area**: Remote Sensing / Agricultural Crop Yield Prediction  
-**Keywords**: Multi-crop yield prediction, crop phenology, temporal attention, remote sensing foundation models, contrastive adaptation
+**Keywords**: Multi-crop yield prediction, crop phenology, temporal attention, remote sensing foundation models, contrastive adaptation  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/phenoyieldnet_learning_crop-aware_phenological_responses_for_multi-crop_yield_pr/](https://en.papernotes.org/CVPR2026/remote_sensing/phenoyieldnet_learning_crop-aware_phenological_responses_for_multi-crop_yield_pr/)  
 
 ## TL;DR
 PhenoYieldNet utilizes a unified model for multi-crop county-level yield prediction: it assigns learnable query vectors via a "Crop Phenology Bank" to each crop, decomposes temporal features into long-term trends and short-term fluctuations via "Crop Phenology Attention" (injecting them into attention biases), and utilizes two-stage Temporal Contrastive Adaptation to transfer remote sensing foundation models to agricultural time series. It consistently outperforms single-crop and multi-crop SOTA on CropNet and MODIS.

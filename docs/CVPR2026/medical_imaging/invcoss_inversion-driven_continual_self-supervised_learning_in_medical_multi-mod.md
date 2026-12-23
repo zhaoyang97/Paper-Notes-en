@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 967f6927373b62cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/invcoss_inversion-driven_continual_self-supervised_learning_in_medical_multi-mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/invcoss_inversion-driven_continual_self-supervised_learning_in_medical_multi-mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # InvCoSS: Inversion-driven Continual Self-supervised Learning in Medical Multi-modal Image Pre-training
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Luo_InvCoSS_Inversion-driven_Continual_Self-supervised_Learning_in_Medical_Multi-modal_Image_Pre-training_CVPR_2026_paper.html)  
 **Code**: https://zihaoluoh.github.io/InvCoSS (Project Page)  
 **Area**: Medical Image / Self-supervised / Continual Learning  
-**Keywords**: Continual Self-supervised Learning, Model Inversion, Catastrophic Forgetting, Data-free, Medical Multi-modal Pre-training
+**Keywords**: Continual Self-supervised Learning, Model Inversion, Catastrophic Forgetting, Data-free, Medical Multi-modal Pre-training  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/invcoss_inversion-driven_continual_self-supervised_learning_in_medical_multi-mod/](https://en.papernotes.org/CVPR2026/medical_imaging/invcoss_inversion-driven_continual_self-supervised_learning_in_medical_multi-mod/)  
 
 ## TL;DR
 InvCoSS utilizes "model inversion" to synthesize images from self-supervised models of previous stages, replacing privacy-sensitive real data replay buffers. It performs continual self-supervised pre-training without storing any original data, matching or even exceeding the performance of data replay methods across nine medical downstream tasks while reducing storage overhead by up to $590\times$.

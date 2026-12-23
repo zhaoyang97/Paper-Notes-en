@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 621252382301bed9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/multiverse_a_multi-turn_conversation_benchmark_for_evaluating_large_vision_and_l/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/multiverse_a_multi-turn_conversation_benchmark_for_evaluating_large_vision_and_l/) for clean math rendering, diagrams, and cross-venue search.
+
 # MultiVerse: A Multi-Turn Conversation Benchmark for Evaluating Large Vision and Language Models
 
 **Conference**: ICCV 2025
 **arXiv**: [2510.16641](https://arxiv.org/abs/2510.16641)  
 **Code**: [MultiVerse](https://passing2961.github.io/multiverse-project-page/)  
 **Area**: Multimodal VLM
-**Keywords**: multi-turn dialogue, VLM evaluation, benchmark dataset, checklist evaluation, in-context learning
+**Keywords**: multi-turn dialogue, VLM evaluation, benchmark dataset, checklist evaluation, in-context learning  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/multiverse_a_multi-turn_conversation_benchmark_for_evaluating_large_vision_and_l/](https://en.papernotes.org/ICCV2025/multimodal_vlm/multiverse_a_multi-turn_conversation_benchmark_for_evaluating_large_vision_and_l/)  
 
 ## TL;DR
 

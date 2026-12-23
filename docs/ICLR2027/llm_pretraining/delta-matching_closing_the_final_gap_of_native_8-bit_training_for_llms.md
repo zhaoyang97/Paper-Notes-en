@@ -14,13 +14,17 @@ content_hash: dbdea56ced4ae709
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_pretraining/delta-matching_closing_the_final_gap_of_native_8-bit_training_for_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_pretraining/delta-matching_closing_the_final_gap_of_native_8-bit_training_for_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Delta-Matching: Closing the Final Gap of Native 8-bit Training for LLMs
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.37852](https://arxiv.org/abs/2609.37852)  
 **OpenReview**: [https://openreview.net/forum?id=P5WG3ugXiS](https://openreview.net/forum?id=P5WG3ugXiS)  
 **Area**: Pretraining  
-**Keywords**: FP8 training, low-precision attention, softmax backward, numerical consistency, LLM pretraining
+**Keywords**: FP8 training, low-precision attention, softmax backward, numerical consistency, LLM pretraining  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_pretraining/delta-matching_closing_the_final_gap_of_native_8-bit_training_for_llms/](https://en.papernotes.org/ICLR2027/llm_pretraining/delta-matching_closing_the_final_gap_of_native_8-bit_training_for_llms/)  
 
 ## TL;DR
 This paper traces native FP8 attention training failures to FlashAttention's saved-output backward shortcut producing a "stale delta" that breaks the softmax score gradient's zero-row-sum invariant, and proposes Delta-Matching—recomputing the row correction directly from unquantized FP32 probabilities and FP32 products of FP8 backward operands—to match BF16/FP32 mixed-precision training across architectures, scales, and context extension while keeping all seven attention-core matmuls in native block-scaled FP8.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8c119deec973d1df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/video_generation/where_concept_erasure_should_occur_concept-layer_alignment_in_text-to-video_diff/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/video_generation/where_concept_erasure_should_occur_concept-layer_alignment_in_text-to-video_diff/) for clean math rendering, diagrams, and cross-venue search.
+
 # Where Concept Erasure Should Occur: Concept-Layer Alignment in Text-to-Video Diffusion Models
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 8c119deec973d1df
 **Code**: No public code  
 **Area**: Video Generation / Diffusion Model Safety  
 **Keywords**: Text-to-Video Diffusion, Concept Erasure, Layer Selection, Sparse Autoencoder, Safety Generation  
+**Web**: [https://en.papernotes.org/ICML2026/video_generation/where_concept_erasure_should_occur_concept-layer_alignment_in_text-to-video_diff/](https://en.papernotes.org/ICML2026/video_generation/where_concept_erasure_should_occur_concept-layer_alignment_in_text-to-video_diff/)  
 
 ## TL;DR
 This paper discovers that target concepts in text-to-video (T2V) diffusion models are most separable only at specific depths. It proposes CLEAR, which utilizes Gumbel-Softmax to learn "where to erase" and Sparse Autoencoders (SAE) to learn "which concept direction to erase," enabling precise suppression of target concepts while preserving video quality without modifying diffusion model weights.

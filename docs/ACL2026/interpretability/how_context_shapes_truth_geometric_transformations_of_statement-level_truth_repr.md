@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4cbff6a6d964e095
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/how_context_shapes_truth_geometric_transformations_of_statement-level_truth_repr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/how_context_shapes_truth_geometric_transformations_of_statement-level_truth_repr/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Context Shapes Truth: Geometric Transformations of Statement-level Truth Representations in LLMs
 
 **Conference**: ACL2026  
 **arXiv**: [2601.06599](https://arxiv.org/abs/2601.06599)  
 **Code**: Available (provided in paper footnotes)  
 **Area**: Interpretability / Representation Geometry  
-**Keywords**: Truth Vector, Residual Stream, Context, Directional Change, Relative Magnitude
+**Keywords**: Truth Vector, Residual Stream, Context, Directional Change, Relative Magnitude  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/how_context_shapes_truth_geometric_transformations_of_statement-level_truth_repr/](https://en.papernotes.org/ACL2026/interpretability/how_context_shapes_truth_geometric_transformations_of_statement-level_truth_repr/)  
 
 ## TL;DR
 This paper characterizes the geometric evolution of internal truth representations in LLMs when context is introduced. By measuring the **directional angle $\theta$** and **relative magnitude** of truth vectors under context-present vs. context-absent conditions across 4 models and multiple datasets, the study identifies a three-phase pattern: "near-orthogonal in early layers → rapid convergence in middle layers → stabilization or further increase in late layers." Context generally amplifies truth-falsity separability, and context conflicting with parametric knowledge induces greater geometric shifts than aligned context.

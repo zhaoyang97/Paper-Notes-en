@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d911c03c7569a6f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/recommender/adaptive_regularization_for_large-scale_sparse_feature_embedding_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/recommender/adaptive_regularization_for_large-scale_sparse_feature_embedding_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Regularization for Large-Scale Sparse Feature Embedding Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=QFH5mwP9oH](https://openreview.net/forum?id=QFH5mwP9oH)  
 **Code**: https://github.com/alibaba-aidc/adaptive-regularization.git  
 **Area**: Recommendation / CTR Prediction / Sparse Feature Embedding  
-**Keywords**: one-epoch overfitting, Rademacher complexity, adaptive regularization, embedding norm budget, AdamAR
+**Keywords**: one-epoch overfitting, Rademacher complexity, adaptive regularization, embedding norm budget, AdamAR  
+**Web**: [https://en.papernotes.org/ICLR2026/recommender/adaptive_regularization_for_large-scale_sparse_feature_embedding_models/](https://en.papernotes.org/ICLR2026/recommender/adaptive_regularization_for_large-scale_sparse_feature_embedding_models/)  
 
 ## TL;DR
 This paper theoretically explains the root cause of "one-epoch overfitting" in CTR/CVR models—where performance collapses after the first epoch—using Rademacher complexity. It identifies that the unconstrained growth of embedding norms expands the generalization bound. Consequently, the authors propose AdamAR, an adaptive regularization method that allocates norm budgets based on feature frequency: applying light regularization for high-frequency features and heavy regularization for low-frequency ones. This approach eliminates multi-epoch overfitting while improving single-epoch performance and has been deployed in Alibaba's search advertising system.

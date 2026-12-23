@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ec911da008d7dd87
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/scalable_gpu-accelerated_euler_characteristic_curves_optimization_and_differenti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/scalable_gpu-accelerated_euler_characteristic_curves_optimization_and_differenti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scalable GPU-Accelerated Euler Characteristic Curves: Optimization and Differentiable Learning for PyTorch
 
 **Conference**: NeurIPS 2025 (NeurReps Workshop)
 **arXiv**: [2510.20271](https://arxiv.org/abs/2510.20271)  
 **Code**: Available  
 **Area**: Topological Deep Learning / GPU Computing
-**Keywords**: Euler characteristic curves, GPU acceleration, differentiable programming, CUDA kernels, topological data analysis
+**Keywords**: Euler characteristic curves, GPU acceleration, differentiable programming, CUDA kernels, topological data analysis  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/scalable_gpu-accelerated_euler_characteristic_curves_optimization_and_differenti/](https://en.papernotes.org/NeurIPS2025/others/scalable_gpu-accelerated_euler_characteristic_curves_optimization_and_differenti/)  
 
 ## TL;DR
 

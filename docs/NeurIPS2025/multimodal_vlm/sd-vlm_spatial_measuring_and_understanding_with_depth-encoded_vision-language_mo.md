@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bf6e489eb7a12f71
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/sd-vlm_spatial_measuring_and_understanding_with_depth-encoded_vision-language_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/sd-vlm_spatial_measuring_and_understanding_with_depth-encoded_vision-language_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # SD-VLM: Spatial Measuring and Understanding with Depth-Encoded Vision-Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.17664](https://arxiv.org/abs/2509.17664)  
 **Code**: [GitHub](https://github.com/cpystan/SD-VLM)  
 **Area**: Multimodal VLM
-**Keywords**: Spatial reasoning, depth encoding, VLM, quantitative spatial understanding, 3D perception
+**Keywords**: Spatial reasoning, depth encoding, VLM, quantitative spatial understanding, 3D perception  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/sd-vlm_spatial_measuring_and_understanding_with_depth-encoded_vision-language_mo/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/sd-vlm_spatial_measuring_and_understanding_with_depth-encoded_vision-language_mo/)  
 
 ## TL;DR
 

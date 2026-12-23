@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 731d27548b403595
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/extending_sequence_length_is_not_all_you_need_effective_integration_of_multimoda/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/extending_sequence_length_is_not_all_you_need_effective_integration_of_multimoda/) for clean math rendering, diagrams, and cross-venue search.
+
 # Extending Sequence Length is Not All You Need: Effective Integration of Multimodal Signals for Gene Expression Prediction
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.21550](https://arxiv.org/abs/2602.21550)  
 **Code**: [https://github.com/yangzhao1230/Prism](https://github.com/yangzhao1230/Prism)  
 **Area**: Computational Biology  
-**Keywords**: Gene expression prediction, epigenomic signals, causal inference, backdoor adjustment, confounding variables
+**Keywords**: Gene expression prediction, epigenomic signals, causal inference, backdoor adjustment, confounding variables  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/extending_sequence_length_is_not_all_you_need_effective_integration_of_multimoda/](https://en.papernotes.org/ICLR2026/computational_biology/extending_sequence_length_is_not_all_you_need_effective_integration_of_multimoda/)  
 
 ## TL;DR
 The study challenges the "longer is better" paradigm in long-sequence modeling for gene expression prediction, discovering that current SSM models essentially utilize only proximal information. It further identifies background chromatin signals (DNase-seq/Hi-C) as confounding variables that introduce spurious correlations and proposes the Prism framework to perform deconfounding via backdoor adjustment, outperforming 200k-sequence SOTA models using only 2k short sequences.

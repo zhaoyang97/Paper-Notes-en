@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 0d6d88e54b911a8d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/engiagent_fully_connected_coordination_of_llm_agents_for_solving_open-ended_engi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/engiagent_fully_connected_coordination_of_llm_agents_for_solving_open-ended_engi/) for clean math rendering, diagrams, and cross-venue search.
+
 # EngiAgent: Fully Connected Coordination of LLM Agents for Solving Open-ended Engineering Problems with Feasible Solutions
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.02289](https://arxiv.org/abs/2605.02289)  
 **Code**: https://github.com/AI4Engi/EngiAgent (Available)  
 **Area**: LLM Agent  
-**Keywords**: Fully Connected Coordinator, Feasibility, Engineering Modeling, Multi-Agent, Feedback Routing
+**Keywords**: Fully Connected Coordinator, Feasibility, Engineering Modeling, Multi-Agent, Feedback Routing  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/engiagent_fully_connected_coordination_of_llm_agents_for_solving_open-ended_engi/](https://en.papernotes.org/ICML2026/llm_agent/engiagent_fully_connected_coordination_of_llm_agents_for_solving_open-ended_engi/)  
 
 ## TL;DR
 EngiAgent decomposes engineering problem solving into five specialist agents: Analyzer, Modeler, Verifier, Solver, and Evaluator. It utilizes a **fully connected coordinator** for dynamic feedback routing (replacing rigid pipelines). This approach improves the feasible solution rate on GPT-4o for engineering tasks from 5.66% (zero-shot) and 7.55% (MM-Agent) to 64.15%, representing an approximate 7x increase over previous SOTAs.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d7ea739d8d957db6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/realtime_video_frame_interpolation_using_one-step_diffusion_sampling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/realtime_video_frame_interpolation_using_one-step_diffusion_sampling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Realtime Video Frame Interpolation Using One-Step Diffusion Sampling
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=OiWyf1BNtC](https://openreview.net/forum?id=OiWyf1BNtC)  
 **Code**: See project page (mentioned in the paper, no explicit repository link provided)  
 **Area**: Video Generation / Diffusion Models / Video Frame Interpolation  
-**Keywords**: Video Frame Interpolation, Latent Video Diffusion, One-step Sampling, Continuous Pixel Trajectory, Real-time
+**Keywords**: Video Frame Interpolation, Latent Video Diffusion, One-step Sampling, Continuous Pixel Trajectory, Real-time  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/realtime_video_frame_interpolation_using_one-step_diffusion_sampling/](https://en.papernotes.org/ICLR2026/video_generation/realtime_video_frame_interpolation_using_one-step_diffusion_sampling/)  
 
 ## TL;DR
 RDVFI transforms video frame interpolation from "directly drawing intermediate frames with diffusion" into "using one-step diffusion to generate sparse latent keyframes and fitting high-order continuous pixel trajectories to warp input pixels." It achieves real-time speeds of 17 FPS at 1024×576 (approx. 44× faster than SOTA) while minimizing ghosting and deformation in large-motion scenes.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ba9fb98b80d583a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/ground-v_teaching_vlms_to_ground_complex_instructions_in_pixels/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/ground-v_teaching_vlms_to_ground_complex_instructions_in_pixels/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ground-V: Teaching VLMs to Ground Complex Instructions in Pixels
 
 **Conference**: CVPR 2025  
 **arXiv**: [2505.13788](https://arxiv.org/abs/2505.13788)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Visual grounding, referring expression segmentation, dataset construction, complex instructions, pixel-level grounding
+**Keywords**: Visual grounding, referring expression segmentation, dataset construction, complex instructions, pixel-level grounding  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/ground-v_teaching_vlms_to_ground_complex_instructions_in_pixels/](https://en.papernotes.org/CVPR2025/multimodal_vlm/ground-v_teaching_vlms_to_ground_complex_instructions_in_pixels/)  
 
 ## TL;DR
 

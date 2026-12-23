@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: df3348e54123b09c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/scal3r_scalable_test-time_training_for_large-scale_3d_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/scal3r_scalable_test-time_training_for_large-scale_3d_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scal3R: Scalable Test-Time Training for Large-Scale 3D Reconstruction
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xie_Scal3R_Scalable_Test-Time_Training_for_Large-Scale_3D_Reconstruction_CVPR_2026_paper.html)  
 **Code**: https://zju3dv.github.io/scal3r (Project page, including code)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Large-scale 3D reconstruction, Feed-forward reconstruction, Test-time training, Global context memory, VGGT
+**Keywords**: Large-scale 3D reconstruction, Feed-forward reconstruction, Test-time training, Global context memory, VGGT  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/scal3r_scalable_test-time_training_for_large-scale_3d_reconstruction/](https://en.papernotes.org/CVPR2026/3d_reconstruction/scal3r_scalable_test-time_training_for_large-scale_3d_reconstruction/)  
 
 ## TL;DR
 Scal3R inserts a set of test-time online adaptive lightweight memory sub-networks (GCM) into the feed-forward reconstruction model VGGT, and utilizes cross-chunk/cross-GPU gradient synchronization (GCS) to enable chunk-processed long sequences to share a unified global context. Consequently, it achieves state-of-the-art camera pose and reconstruction accuracy on kilometer-scale RGB sequences while maintaining single-GPU runnable efficiency.

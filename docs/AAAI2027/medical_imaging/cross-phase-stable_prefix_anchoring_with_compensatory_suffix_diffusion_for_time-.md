@@ -11,12 +11,17 @@ tags:
   - Prefix anchoring
 content_hash: 888bf7973356f26e
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/medical_imaging/cross-phase-stable_prefix_anchoring_with_compensatory_suffix_diffusion_for_time-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/medical_imaging/cross-phase-stable_prefix_anchoring_with_compensatory_suffix_diffusion_for_time-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Cross-Phase-Stable Prefix Anchoring with Compensatory Suffix Diffusion for Time-Conditioned DCE-MRI Synthesis
 
 **Conference**: AAAI2027 (acceptance author-reported, not independently verified)  
 **arXiv**: [2612.03773](https://arxiv.org/abs/2612.03773)  
 **Area**: Medical Imaging  
 **Keywords**: dynamic contrast-enhanced MRI, latent diffusion, prefix anchoring, residual re-quantization, time conditioning  
+**Web**: [https://en.papernotes.org/AAAI2027/medical_imaging/cross-phase-stable_prefix_anchoring_with_compensatory_suffix_diffusion_for_time-/](https://en.papernotes.org/AAAI2027/medical_imaging/cross-phase-stable_prefix_anchoring_with_compensatory_suffix_diffusion_for_time-/)  
 
 ## TL;DR
 

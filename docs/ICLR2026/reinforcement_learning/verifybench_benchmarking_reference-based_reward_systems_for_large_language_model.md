@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d66c761e5cdd119e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/verifybench_benchmarking_reference-based_reward_systems_for_large_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/verifybench_benchmarking_reference-based_reward_systems_for_large_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # VerifyBench: Benchmarking Reference-based Reward Systems for Large Language Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.15801](https://arxiv.org/abs/2505.15801)  
 **Code**: [GitHub](https://github.com/ZJU-REAL/VerifyBench)  
 **Area**: Reinforcement Learning  
-**Keywords**: reward model, benchmark, verification, LLM, reinforcement-learning
+**Keywords**: reward model, benchmark, verification, LLM, reinforcement-learning  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/verifybench_benchmarking_reference-based_reward_systems_for_large_language_model/](https://en.papernotes.org/ICLR2026/reinforcement_learning/verifybench_benchmarking_reference-based_reward_systems_for_large_language_model/)  
 
 ## TL;DR
 

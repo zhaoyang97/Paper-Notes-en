@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 03e70ae88a5a2923
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_understanding/memfof_high-resolution_training_for_memory-efficient_multi-frame_optical_flow_es/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_understanding/memfof_high-resolution_training_for_memory-efficient_multi-frame_optical_flow_es/) for clean math rendering, diagrams, and cross-venue search.
+
 # MEMFOF: High-Resolution Training for Memory-Efficient Multi-Frame Optical Flow Estimation
 
 **Conference**: ICCV 2025
 **arXiv**: [2506.23151](https://arxiv.org/abs/2506.23151)  
 **Code**: [https://github.com/msu-video-group/memfof](https://github.com/msu-video-group/memfof)  
 **Area**: Video Understanding
-**Keywords**: Optical Flow Estimation, Memory Efficiency, Multi-Frame Estimation, High-Resolution Training, RAFT
+**Keywords**: Optical Flow Estimation, Memory Efficiency, Multi-Frame Estimation, High-Resolution Training, RAFT  
+**Web**: [https://en.papernotes.org/ICCV2025/video_understanding/memfof_high-resolution_training_for_memory-efficient_multi-frame_optical_flow_es/](https://en.papernotes.org/ICCV2025/video_understanding/memfof_high-resolution_training_for_memory-efficient_multi-frame_optical_flow_es/)  
 
 ## TL;DR
 

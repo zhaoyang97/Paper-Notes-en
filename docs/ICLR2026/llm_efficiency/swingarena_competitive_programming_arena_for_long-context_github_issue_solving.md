@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: bbfb68e7e45b3231
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/swingarena_competitive_programming_arena_for_long-context_github_issue_solving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/swingarena_competitive_programming_arena_for_long-context_github_issue_solving/) for clean math rendering, diagrams, and cross-venue search.
+
 # SwingArena: Adversarial Programming Arena for Long-context GitHub Issue Solving
 
 **Conference**: ICLR 2026 Oral  
@@ -22,6 +25,7 @@ content_hash: bbfb68e7e45b3231
 **Code**: [GitHub](https://github.com/) / [HuggingFace Dataset](https://huggingface.co/)  
 **Area**: LLM Efficiency  
 **Keywords**: Adversarial Evaluation, CI Pipeline, Submitter-Reviewer, Retrieval-Augmented Code Generation (RACG), Multilingual Code Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/swingarena_competitive_programming_arena_for_long-context_github_issue_solving/](https://en.papernotes.org/ICLR2026/llm_efficiency/swingarena_competitive_programming_arena_for_long-context_github_issue_solving/)  
 
 ## TL;DR
 Ours proposes SwingArena, an adversarial evaluation framework where two LLMs alternately play the roles of patch submitter and test reviewer on real GitHub issues. Verified end-to-end via repository-native CI pipelines (compilation/lint/regression testing), across 400 instances in C++, Python, Rust, and Go, it reveals a behavioral divergence between "aggressive patch generation" and "defensive quality assurance."

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: ac7f54b7836ca4ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/action_chunking_and_data_augmentation_yield_exponential_improvements_in_behavior/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/action_chunking_and_data_augmentation_yield_exponential_improvements_in_behavior/) for clean math rendering, diagrams, and cross-venue search.
+
 # Action Chunking and Exploratory Data Collection Yield Exponential Improvements in Behavior Cloning for Continuous Control
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: ac7f54b7836ca4ed
 **Code**: TBD  
 **Area**: Robotics / Imitation Learning Theory  
 **Keywords**: Imitation Learning, Behavior Cloning, Compounding Error, Action Chunking, Noise Injection, Incremental Stability  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/action_chunking_and_data_augmentation_yield_exponential_improvements_in_behavior/](https://en.papernotes.org/ICLR2026/robotics/action_chunking_and_data_augmentation_yield_exponential_improvements_in_behavior/)  
 
 ## TL;DR
 This paper provides the first theoretical guarantee for two empirical techniques in imitation learning—action chunking and expert noise-injection data augmentation—using "incremental stability" from control theory. It proves they suppress the compounding error that accumulates exponentially over time in continuous control behavior cloning (BC) to be "horizon-free" under various conditions.

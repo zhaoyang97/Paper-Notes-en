@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 1657c68ca1c5ff9f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/hallucination/estimating_semantic_alphabet_size_for_llm_uncertainty_quantification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/hallucination/estimating_semantic_alphabet_size_for_llm_uncertainty_quantification/) for clean math rendering, diagrams, and cross-venue search.
+
 # Estimating Semantic Alphabet Size for LLM Uncertainty Quantification
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 1657c68ca1c5ff9f
 **Code**: TBD  
 **Area**: LLM Uncertainty Quantification / Hallucination Detection  
 **Keywords**: Semantic Entropy, Uncertainty Quantification, Hallucination Detection, Black-box methods, unseen species, Good-Turing, coverage correction  
+**Web**: [https://en.papernotes.org/ICLR2026/hallucination/estimating_semantic_alphabet_size_for_llm_uncertainty_quantification/](https://en.papernotes.org/ICLR2026/hallucination/estimating_semantic_alphabet_size_for_llm_uncertainty_quantification/)  
 
 ## TL;DR
 This paper identifies that the classic "Discrete Semantic Entropy" (DSE) systematically underestimates true semantic entropy in low-sample regimes. Drawing from the "unseen species" problem in population ecology, the authors propose a hybrid semantic alphabet size estimator and apply coverage correction to DSE. This allows black-box uncertainty estimation to match or exceed complex SOTA methods like KLE and SNNE while maintaining superior interpretability.

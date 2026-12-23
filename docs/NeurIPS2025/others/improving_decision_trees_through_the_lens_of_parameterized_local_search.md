@@ -14,6 +14,9 @@ date: 2026-05-08
 content_hash: 589046eb866ca271
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/improving_decision_trees_through_the_lens_of_parameterized_local_search/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/improving_decision_trees_through_the_lens_of_parameterized_local_search/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Decision Trees through the Lens of Parameterized Local Search
 
 **Conference**: NeurIPS 2025
@@ -21,7 +24,8 @@ content_hash: 589046eb866ca271
 **Authors**: Juha Harviainen, Frank Sommer, Manuel Sorge
 **Code**: Available (proof-of-concept implementation)  
 **Area**: Machine Learning Theory / Decision Tree Optimization
-**Keywords**: Decision Trees, Parameterized Complexity, Local Search, NP-Completeness, Fixed-Parameter Tractability
+**Keywords**: Decision Trees, Parameterized Complexity, Local Search, NP-Completeness, Fixed-Parameter Tractability  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/improving_decision_trees_through_the_lens_of_parameterized_local_search/](https://en.papernotes.org/NeurIPS2025/others/improving_decision_trees_through_the_lens_of_parameterized_local_search/)  
 
 ## TL;DR
 

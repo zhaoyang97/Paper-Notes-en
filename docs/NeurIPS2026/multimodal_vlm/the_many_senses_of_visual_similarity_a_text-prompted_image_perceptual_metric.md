@@ -13,13 +13,17 @@ date: 2026-10-30
 content_hash: 4a500b9ec5efec7a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/the_many_senses_of_visual_similarity_a_text-prompted_image_perceptual_metric/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/the_many_senses_of_visual_similarity_a_text-prompted_image_perceptual_metric/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Many Senses of Visual Similarity: A Text-Prompted Image Perceptual Metric
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2607.18237](https://arxiv.org/abs/2607.18237)  
 **Code**: [https://peterwang512.github.io/TPIPS](https://peterwang512.github.io/TPIPS)  
 **Area**: Multimodal VLM  
-**Keywords**: Image Perceptual Similarity, Text-Prompted Metric, Vision-Language Models, Fine-Grained Attribute Alignment, Multimodal Retrieval
+**Keywords**: Image Perceptual Similarity, Text-Prompted Metric, Vision-Language Models, Fine-Grained Attribute Alignment, Multimodal Retrieval  
+**Web**: [https://en.papernotes.org/NeurIPS2026/multimodal_vlm/the_many_senses_of_visual_similarity_a_text-prompted_image_perceptual_metric/](https://en.papernotes.org/NeurIPS2026/multimodal_vlm/the_many_senses_of_visual_similarity_a_text-prompted_image_perceptual_metric/)  
 
 ## TL;DR
 Addressing the limitation of classic perceptual metrics (such as LPIPS and DreamSim) that collapse visual similarity into an ambiguous scalar, this paper introduces a dataset of 1 million human relative perceptual judgments across free-form visual aspects and proposes TPIPS, a text-prompted perceptual metric that significantly narrows the gap to human consensus.

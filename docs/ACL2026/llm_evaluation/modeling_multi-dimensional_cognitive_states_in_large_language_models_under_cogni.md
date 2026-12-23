@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 331983c47d49f5ec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/modeling_multi-dimensional_cognitive_states_in_large_language_models_under_cogni/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/modeling_multi-dimensional_cognitive_states_in_large_language_models_under_cogni/) for clean math rendering, diagrams, and cross-venue search.
+
 # Modeling Multi-Dimensional Cognitive States in Large Language Models under Cognitive Crowding
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.17174](https://arxiv.org/abs/2604.17174)  
 **Code**: [GitHub](https://github.com/Chips98/HyCoLLM_for_ACL2026)  
 **Area**: LLM Evaluation  
-**Keywords**: Cognitive state modeling, cognitive crowding, hyperbolic space, multi-dimensional joint prediction, CognitiveBench
+**Keywords**: Cognitive state modeling, cognitive crowding, hyperbolic space, multi-dimensional joint prediction, CognitiveBench  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/modeling_multi-dimensional_cognitive_states_in_large_language_models_under_cogni/](https://en.papernotes.org/ACL2026/llm_evaluation/modeling_multi-dimensional_cognitive_states_in_large_language_models_under_cogni/)  
 
 ## TL;DR
 

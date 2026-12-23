@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: 82d68594371b8f49
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_alignment/one_token_away_from_collapse_the_fragility_of_instruction-tuned_helpfulness/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_alignment/one_token_away_from_collapse_the_fragility_of_instruction-tuned_helpfulness/) for clean math rendering, diagrams, and cross-venue search.
+
 # One Token Away from Collapse: The Fragility of Instruction-Tuned Helpfulness
 
 **Conference**: ICLR 2027  
 **arXiv**: [2604.13006](https://arxiv.org/abs/2604.13006)  
 **OpenReview**: [https://openreview.net/forum?id=Yw4tyBzytd](https://openreview.net/forum?id=Yw4tyBzytd)  
 **Area**: Alignment & RLHF  
-**Keywords**: instruction tuning, constraint-induced collapse, template dependence, planning failure, evaluation blind spot
+**Keywords**: instruction tuning, constraint-induced collapse, template dependence, planning failure, evaluation blind spot  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_alignment/one_token_away_from_collapse_the_fragility_of_instruction-tuned_helpfulness/](https://en.papernotes.org/ICLR2027/llm_alignment/one_token_away_from_collapse_the_fragility_of_instruction-tuned_helpfulness/)  
 
 ## TL;DR
 This paper reveals that trivial lexical or deployment constraints cause instruction-tuned LLMs to suffer 14%–48% comprehensiveness collapse, traces the failure to instruction tuning coupling task competence to narrow surface-form templates prior to generation, and exposes a 6.7x blind spot in standard independent LLM-as-a-judge evaluation.

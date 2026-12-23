@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e46208935f79e926
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/bridging_modalities_via_progressive_re-alignment_for_multimo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/bridging_modalities_via_progressive_re-alignment_for_multimo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging Modalities via Progressive Re-alignment for Multimodal Test-Time Adaptation (BriMPR)
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.22862](https://arxiv.org/abs/2511.22862)  
 **Code**: [https://github.com/Luchicken/BriMPR](https://github.com/Luchicken/BriMPR)  
 **Area**: Multimodal VLM
-**Keywords**: Multimodal test-time adaptation, cross-modal alignment, prompt tuning, contrastive learning, distribution calibration
+**Keywords**: Multimodal test-time adaptation, cross-modal alignment, prompt tuning, contrastive learning, distribution calibration  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/bridging_modalities_via_progressive_re-alignment_for_multimo/](https://en.papernotes.org/AAAI2026/multimodal_vlm/bridging_modalities_via_progressive_re-alignment_for_multimo/)  
 
 ## TL;DR
 

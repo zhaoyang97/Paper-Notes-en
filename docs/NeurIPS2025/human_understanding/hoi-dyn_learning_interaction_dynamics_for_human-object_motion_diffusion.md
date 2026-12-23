@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e25be492dd00cad9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/human_understanding/hoi-dyn_learning_interaction_dynamics_for_human-object_motion_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/human_understanding/hoi-dyn_learning_interaction_dynamics_for_human-object_motion_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # HOI-Dyn: Learning Interaction Dynamics for Human-Object Motion Diffusion
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.01737](https://arxiv.org/abs/2507.01737)  
 **Code**: [Available](https://wulin97.github.io/hoi-dyn)  
 **Area**: Human Understanding
-**Keywords**: Human-Object Interaction, Motion Diffusion, Interaction Dynamics, Driver-Responder, Transformer
+**Keywords**: Human-Object Interaction, Motion Diffusion, Interaction Dynamics, Driver-Responder, Transformer  
+**Web**: [https://en.papernotes.org/NeurIPS2025/human_understanding/hoi-dyn_learning_interaction_dynamics_for_human-object_motion_diffusion/](https://en.papernotes.org/NeurIPS2025/human_understanding/hoi-dyn_learning_interaction_dynamics_for_human-object_motion_diffusion/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 68d28591b2aee6de
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/interpretability/the_perceived_fragility_of_explanations_in_audio_models_manipulation_of_attribut/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/interpretability/the_perceived_fragility_of_explanations_in_audio_models_manipulation_of_attribut/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Perceived Fragility of Explanations in Audio Models: Manipulation of Attribution with Unchanged Predictions
 
 **Conference**: ICML2026  
 **arXiv**: [2606.14466](https://arxiv.org/abs/2606.14466)  
 **Code**: https://github.com/cncPomper/Audio-XAI  
 **Area**: Interpretability / XAI Security / Audio Deepfake Detection  
-**Keywords**: Attribution Map Manipulation, Psychoacoustic Masking, Adversarial Perturbation, Audio Deepfake, Interpretability Fragility
+**Keywords**: Attribution Map Manipulation, Psychoacoustic Masking, Adversarial Perturbation, Audio Deepfake, Interpretability Fragility  
+**Web**: [https://en.papernotes.org/ICML2026/interpretability/the_perceived_fragility_of_explanations_in_audio_models_manipulation_of_attribut/](https://en.papernotes.org/ICML2026/interpretability/the_perceived_fragility_of_explanations_in_audio_models_manipulation_of_attribut/)  
 
 ## TL;DR
 The authors transfer "explanation manipulation attacks" from the visual to the audio deepfake detection domain, proposing an **optimization framework constrained by psychoacoustic masking thresholds**. This framework systematically alters Grad-CAM/LRP attribution heatmaps while remaining **completely inaudible and without changing the model's final prediction**, demonstrating that "explanations" in audio models are fragile in a security context.

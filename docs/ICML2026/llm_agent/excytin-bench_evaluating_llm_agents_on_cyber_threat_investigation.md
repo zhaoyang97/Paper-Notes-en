@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7cdb00fec08c673c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/excytin-bench_evaluating_llm_agents_on_cyber_threat_investigation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/excytin-bench_evaluating_llm_agents_on_cyber_threat_investigation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ExCyTIn-Bench: Evaluating LLM Agents on Cyber Threat Investigation
 
 **Conference**: ICML 2026  
 **arXiv**: [2507.14201](https://arxiv.org/abs/2507.14201)  
 **Code**: https://github.com/microsoft/ExCyTIn-Bench (SecRL)  
 **Area**: LLM Agent / Cybersecurity / Benchmark  
-**Keywords**: Threat Investigation, SQL Agent, Bipartite Graph QA, Azure Sentinel, ReAct
+**Keywords**: Threat Investigation, SQL Agent, Bipartite Graph QA, Azure Sentinel, ReAct  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/excytin-bench_evaluating_llm_agents_on_cyber_threat_investigation/](https://en.papernotes.org/ICML2026/llm_agent/excytin-bench_evaluating_llm_agents_on_cyber_threat_investigation/)  
 
 ## TL;DR
 This paper constructs ExCyTIn-Bench, the first benchmark evaluating LLM Agents for end-to-end "cyber threat investigation." Using 57 security log tables from a real Azure tenant, it automatically generates 7,542 SQL Q&A pairs with evidence chains via alert-entity bipartite graphs. It provides a MySQL environment for Agents to answer by querying logs and performing multi-hop evidence tracking. Currently, the strongest model, Claude-Opus-4.5, achieves a reward of only 0.606.

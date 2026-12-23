@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2e0f4dd225e9e5a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/medical_imaging/radgpt_constructing_3d_image-text_tumor_datasets/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/medical_imaging/radgpt_constructing_3d_image-text_tumor_datasets/) for clean math rendering, diagrams, and cross-venue search.
+
 # RadGPT: Constructing 3D Image-Text Tumor Datasets
 
 **Conference**: ICCV 2025  
 **arXiv**: [2501.04678](https://arxiv.org/abs/2501.04678)  
 **Code**: [https://github.com/MrGiovanni/RadGPT](https://github.com/MrGiovanni/RadGPT)  
 **Area**: Medical Imaging / Report Generation  
-**Keywords**: CT report generation, tumor dataset, segmentation-assisted reporting, abdominal CT, structured report
+**Keywords**: CT report generation, tumor dataset, segmentation-assisted reporting, abdominal CT, structured report  
+**Web**: [https://en.papernotes.org/ICCV2025/medical_imaging/radgpt_constructing_3d_image-text_tumor_datasets/](https://en.papernotes.org/ICCV2025/medical_imaging/radgpt_constructing_3d_image-text_tumor_datasets/)  
 
 ## TL;DR
 This paper proposes RadGPT — an anatomy-aware vision-language AI pipeline that converts radiologist-revised tumor segmentation masks into structured reports via deterministic algorithms, then adapts them into narrative-style reports using an LLM. This pipeline is used to construct AbdomenAtlas 3.0, the first large-scale public abdominal CT image-text tumor dataset (9,262 CT scans with per-voxel annotations and reports). The work demonstrates that segmentation assistance significantly improves tumor detection rates in AI-generated reports.

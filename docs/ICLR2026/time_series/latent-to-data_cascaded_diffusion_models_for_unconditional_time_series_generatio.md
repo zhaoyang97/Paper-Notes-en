@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7faea0eb3aeb78e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/latent-to-data_cascaded_diffusion_models_for_unconditional_time_series_generatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/latent-to-data_cascaded_diffusion_models_for_unconditional_time_series_generatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # Latent-to-Data Cascaded Diffusion Models for Unconditional Time Series Generation
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 7faea0eb3aeb78e2
 **Code**: To be confirmed  
 **Area**: Time Series Generation / Diffusion Models  
 **Keywords**: Unconditional Time Series Generation, Cascaded Diffusion, Latent Space Diffusion, Data Space Diffusion, Representation Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/latent-to-data_cascaded_diffusion_models_for_unconditional_time_series_generatio/](https://en.papernotes.org/ICLR2026/time_series/latent-to-data_cascaded_diffusion_models_for_unconditional_time_series_generatio/)  
 
 ## TL;DR
 Ours proposes L2D-Diff—a cascaded (latent-to-data) dual-space framework that decomposes unconditional time series generation into two steps: modeling the high-level representation distribution in latent space and using these representations as conditions to guide the refinement of local details in data space, thereby balancing representation consistency and local fidelity.

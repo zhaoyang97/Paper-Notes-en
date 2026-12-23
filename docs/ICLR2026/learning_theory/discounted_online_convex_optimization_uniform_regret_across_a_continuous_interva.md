@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e5dce98d48f9a3ac
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/discounted_online_convex_optimization_uniform_regret_across_a_continuous_interva/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/discounted_online_convex_optimization_uniform_regret_across_a_continuous_interva/) for clean math rendering, diagrams, and cross-venue search.
+
 # Discounted Online Convex Optimization: Uniform Regret Across a Continuous Interval
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: e5dce98d48f9a3ac
 **Code**: To be confirmed  
 **Area**: learning_theory  
 **Keywords**: Online Convex Optimization, Discounted Regret, Adaptive Regret, Discounted-Normal-Predictor, Unknown Discount Factor  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/discounted_online_convex_optimization_uniform_regret_across_a_continuous_interva/](https://en.papernotes.org/ICLR2026/learning_theory/discounted_online_convex_optimization_uniform_regret_across_a_continuous_interva/)  
 
 ## TL;DR
 Addressing the open problem of the unknown discount factor $\lambda$ in Online Convex Optimization (OCO), this paper proves that Smoothed OGD (SOGD) achieves a uniform discounted regret bound of $O(\sqrt{\log T/(1-\lambda)})$ across a continuous interval for **all** $\lambda$ **simultaneously**, without prior knowledge of the true discount factor.

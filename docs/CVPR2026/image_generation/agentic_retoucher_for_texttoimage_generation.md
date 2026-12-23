@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ce661678d13c44f5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/agentic_retoucher_for_texttoimage_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/agentic_retoucher_for_texttoimage_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Agentic Retoucher for Text-To-Image Generation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: ce661678d13c44f5
 **Code**: None  
 **Area**: Image Generation / Agent / Image Quality Assessment  
 **Keywords**: T2I Post-processing, Perception-Reasoning-Action Loop, Distortion Detection, Local Inpainting, GenBlemish-27K  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/agentic_retoucher_for_texttoimage_generation/](https://en.papernotes.org/CVPR2026/image_generation/agentic_retoucher_for_texttoimage_generation/)  
 
 ## TL;DR
 Agentic Retoucher reformulates defect repair after T2I generation into a human-like "Perception $\rightarrow$ Reasoning $\rightarrow$ Action" closed-loop decision process. Utilizing three collaborative agents for context-aware distortion detection, human-aligned diagnostic reasoning, and adaptive local repair, it improves plausibility by 2.89 points on GenBlemish-27K, with 83.2% of results rated by humans as superior to the original images.

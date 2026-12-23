@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: a013c0e3f91315d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/4diff_3d-aware_diffusion_model_for_third-to-first_viewpoint_translation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/4diff_3d-aware_diffusion_model_for_third-to-first_viewpoint_translation/) for clean math rendering, diagrams, and cross-venue search.
+
 # 4Diff: 3D-Aware Diffusion Model for Third-to-First Viewpoint Translation
 
 **Conference**: ECCV 2024  
 **Code**: [https://klauscc.github.io/4diff](https://klauscc.github.io/4diff)  
 **Area**: Image Generation  
-**Keywords**: Viewpoint Translation, Diffusion Models, Third-to-First Person Translation, 3D Geometric Prior, Cross-View Image Generation
+**Keywords**: Viewpoint Translation, Diffusion Models, Third-to-First Person Translation, 3D Geometric Prior, Cross-View Image Generation  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/4diff_3d-aware_diffusion_model_for_third-to-first_viewpoint_translation/](https://en.papernotes.org/ECCV2024/image_generation/4diff_3d-aware_diffusion_model_for_third-to-first_viewpoint_translation/)  
 
 ## TL;DR
 

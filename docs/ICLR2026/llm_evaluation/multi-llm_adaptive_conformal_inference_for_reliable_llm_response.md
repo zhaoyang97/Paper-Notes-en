@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 51ef0e7b0651bffe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/multi-llm_adaptive_conformal_inference_for_reliable_llm_response/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/multi-llm_adaptive_conformal_inference_for_reliable_llm_response/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-LLM Adaptive Conformal Inference for Reliable LLM Responses
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 51ef0e7b0651bffe
 **Code**: [https://github.com/MLAI-Yonsei/MACI](https://github.com/MLAI-Yonsei/MACI)  
 **Area**: LLM Evaluation / Factuality Assurance / Conformal Inference  
 **Keywords**: Conformal Inference, Factuality Filtering, Group-Conditional Coverage, Retention Rate, Multi-LLM Ensemble  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/multi-llm_adaptive_conformal_inference_for_reliable_llm_response/](https://en.papernotes.org/ICLR2026/llm_evaluation/multi-llm_adaptive_conformal_inference_for_reliable_llm_response/)  
 
 ## TL;DR
 The authors model LLM factuality as a "cumulative product of per-claim scores," apply group-conditional conformal calibration to provide distribution-free coverage guarantees, and employ a multi-LLM ensemble to refine factuality score estimation. This approach strictly controls error rates while retaining as much truthful information as possible.

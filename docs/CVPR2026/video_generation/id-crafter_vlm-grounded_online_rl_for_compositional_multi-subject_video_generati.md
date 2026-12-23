@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e7b7ac2e2232fa96
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/id-crafter_vlm-grounded_online_rl_for_compositional_multi-subject_video_generati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/id-crafter_vlm-grounded_online_rl_for_compositional_multi-subject_video_generati/) for clean math rendering, diagrams, and cross-venue search.
+
 # ID-Crafter: VLM-Grounded Online RL for Compositional Multi-Subject Video Generation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Pan_ID-Crafter_VLM-Grounded_Online_RL_for_Compositional_Multi-Subject_Video_Generation_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://angericky.github.io/ID-Crafter)  
 **Area**: Video Generation / Multi-Subject Customization / Online Reinforcement Learning  
-**Keywords**: Multi-subject video generation, identity preservation, VLM semantic grounding, Flow-GRPO, reward design
+**Keywords**: Multi-subject video generation, identity preservation, VLM semantic grounding, Flow-GRPO, reward design  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/id-crafter_vlm-grounded_online_rl_for_compositional_multi-subject_video_generati/](https://en.papernotes.org/CVPR2026/video_generation/id-crafter_vlm-grounded_online_rl_for_compositional_multi-subject_video_generati/)  
 
 ## TL;DR
 ID-Crafter integrates "hierarchical identity-preserving attention + VLM semantic grounding + online RL post-training" into a unified framework. It specifically addresses the inherent contradiction in multi-subject video generation of "preventing identity leakage among subjects while maintaining natural and dynamic motion", achieving new SOTA on the open-source multi-subject S2V benchmark in metrics such as FaceSim.

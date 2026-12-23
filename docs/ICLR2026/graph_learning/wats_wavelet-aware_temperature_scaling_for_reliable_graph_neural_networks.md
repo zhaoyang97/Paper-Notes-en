@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: be8e966eebf83371
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/wats_wavelet-aware_temperature_scaling_for_reliable_graph_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/wats_wavelet-aware_temperature_scaling_for_reliable_graph_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # WATS: Wavelet-Aware Temperature Scaling for Reliable Graph Neural Networks
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=ZrrVEMyQeU](https://openreview.net/forum?id=ZrrVEMyQeU)  
 **Code**: https://github.com/lxy1134/WATS  
 **Area**: Graph Learning / GNN Confidence Calibration  
-**Keywords**: Graph Neural Networks, Confidence Calibration, Temperature Scaling, Graph Wavelets, Post-hoc Calibration
+**Keywords**: Graph Neural Networks, Confidence Calibration, Temperature Scaling, Graph Wavelets, Post-hoc Calibration  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/wats_wavelet-aware_temperature_scaling_for_reliable_graph_neural_networks/](https://en.papernotes.org/ICLR2026/graph_learning/wats_wavelet-aware_temperature_scaling_for_reliable_graph_neural_networks/)  
 
 ## TL;DR
 WATS is a post-hoc calibration framework for node classification. It predicts a personalized temperature for each node using heat-kernel graph wavelet features with adjustable scales to scale logits. Without retraining the model or relying on neighbor logits, WATS aligns GNN confidence with true accuracy, reducing ECE by up to 41.2% across 9 datasets.

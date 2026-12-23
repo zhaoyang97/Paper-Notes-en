@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 94ab652332aaf830
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/temporal_difference_learning_for_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/temporal_difference_learning_for_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Temporal Difference Learning for Diffusion Models
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 94ab652332aaf830
 **Code**: https://github.com/StephenYing/Temporal_Difference_Learning_for_Diffusion_Models  
 **Area**: Diffusion Models / Image Generation  
 **Keywords**: Diffusion Models, Temporal Difference, Reinforcement Learning, Cross-time Consistency, Few-step Sampling  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/temporal_difference_learning_for_diffusion_models/](https://en.papernotes.org/ICML2026/image_generation/temporal_difference_learning_for_diffusion_models/)  
 
 ## TL;DR
 The paper reformulates the diffusion denoising process as a Markov Reward Process (MRP) and treats training as policy evaluation in reinforcement learning. It proposes a Temporal Difference (TD) objective that enforces the model's "multi-step drift" along the denoising trajectory to match the true diffusion drift. As a plug-and-play regularizer added to baseline losses like EDM or Consistency Training, it significantly improves FID, particularly in few-step sampling (low NFE) scenarios.

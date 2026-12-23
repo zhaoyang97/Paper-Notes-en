@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fdf40ad6ae9dfa3e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/a2d_any-order_any-step_safety_alignment_for_diffusion_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/a2d_any-order_any-step_safety_alignment_for_diffusion_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # A2D: Any-Order, Any-Step Safety Alignment for Diffusion Language Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.23286](https://arxiv.org/abs/2509.23286)  
 **Code**: Available  
 **Area**: LLM Alignment  
-**Keywords**: diffusion language model, safety alignment, token-level defense, jailbreak, masked diffusion
+**Keywords**: diffusion language model, safety alignment, token-level defense, jailbreak, masked diffusion  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/a2d_any-order_any-step_safety_alignment_for_diffusion_language_models/](https://en.papernotes.org/ICLR2026/llm_alignment/a2d_any-order_any-step_safety_alignment_for_diffusion_language_models/)  
 
 ## TL;DR
 The authors propose A2D, a token-level safety alignment method for diffusion language models (dLLMs). By training the model to output the `[EOS]` token at masked positions when encountering harmful content, it achieves safety defense across any decoding order and any decoding step. This reduces the DIJA template attack success rate from 80%+ to near zero (1.3%/0.0%) and supports early rejection for 19.3x acceleration.

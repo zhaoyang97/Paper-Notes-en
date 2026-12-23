@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1f8983cc4f17f310
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/multimodal_vlm/dynamic_mixture_of_curriculum_lora_experts_for_continual_multimodal_instruction_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/multimodal_vlm/dynamic_mixture_of_curriculum_lora_experts_for_continual_multimodal_instruction_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic Mixture of Curriculum LoRA Experts for Continual Multimodal Instruction Tuning
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.11672](https://arxiv.org/abs/2506.11672)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Continual Learning, Mixture of LoRA Experts, Curriculum Learning, Multimodal Instruction Tuning, Dynamic Architecture
+**Keywords**: Continual Learning, Mixture of LoRA Experts, Curriculum Learning, Multimodal Instruction Tuning, Dynamic Architecture  
+**Web**: [https://en.papernotes.org/ICML2025/multimodal_vlm/dynamic_mixture_of_curriculum_lora_experts_for_continual_multimodal_instruction_/](https://en.papernotes.org/ICML2025/multimodal_vlm/dynamic_mixture_of_curriculum_lora_experts_for_continual_multimodal_instruction_/)  
 
 ## TL;DR
 This paper proposes the D-MoLE method, which automatically evolves the MLLM architecture under parameter budget constraints to continuously adapt to new tasks, achieving an average improvement of 15% over the best baseline through a dynamic layer-wise LoRA expert allocator and a gradient-based inter-modal continual curriculum strategy.

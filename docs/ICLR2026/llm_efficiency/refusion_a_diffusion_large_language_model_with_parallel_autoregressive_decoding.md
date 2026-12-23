@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 700c05f412a34cf0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/refusion_a_diffusion_large_language_model_with_parallel_autoregressive_decoding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/refusion_a_diffusion_large_language_model_with_parallel_autoregressive_decoding/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReFusion: A Diffusion Large Language Model with Parallel Autoregressive Decoding
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 700c05f412a34cf0
 **Code**: https://github.com/ML-GSAI/ReFusion  
 **Model**: https://huggingface.co/GSAI-ML/ReFusion  
 **Area**: LLM Efficiency / Diffusion Language Models  
-**Keywords**: Masked Diffusion Models, Parallel Decoding, KV Cache Reuse, Sequence Reordering, Autoregressive Infilling
+**Keywords**: Masked Diffusion Models, Parallel Decoding, KV Cache Reuse, Sequence Reordering, Autoregressive Infilling  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/refusion_a_diffusion_large_language_model_with_parallel_autoregressive_decoding/](https://en.papernotes.org/ICLR2026/llm_efficiency/refusion_a_diffusion_large_language_model_with_parallel_autoregressive_decoding/)  
 
 ## TL;DR
 ReFusion elevates parallel decoding in masked diffusion language models from the token level to the slot level (multi-token segments). Slots are selected in parallel via diffusion and filled serially via autoregression. By reordering generated slots ahead of masked ones at each step, it achieves full KV cache reuse and manageable learning complexity. Compared to previous diffusion models, it yields a 34% average performance improvement and 18× acceleration, while outperforming or matching strong autoregressive models with a 2.33× speed advantage.

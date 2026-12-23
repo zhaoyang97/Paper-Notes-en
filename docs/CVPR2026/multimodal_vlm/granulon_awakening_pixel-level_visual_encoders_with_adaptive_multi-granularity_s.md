@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 43c25a0edd2aee48
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/granulon_awakening_pixel-level_visual_encoders_with_adaptive_multi-granularity_s/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/granulon_awakening_pixel-level_visual_encoders_with_adaptive_multi-granularity_s/) for clean math rendering, diagrams, and cross-venue search.
+
 # Granulon: Awakening Pixel-Level Visual Encoders with Adaptive Multi-Granularity Semantics for MLLM
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 43c25a0edd2aee48
 **Code**: https://github.com/jinlab-imvr/Granulon  
 **Area**: Multimodal VLM  
 **Keywords**: Pixel-level visual encoder, DINOv3, text-conditioned granularity control, token aggregation, multi-granularity reasoning  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/granulon_awakening_pixel-level_visual_encoders_with_adaptive_multi-granularity_s/](https://en.papernotes.org/CVPR2026/multimodal_vlm/granulon_awakening_pixel-level_visual_encoders_with_adaptive_multi-granularity_s/)  
 
 ## TL;DR
 Granulon enhances pixel-level visual encoders (represented by DINOv3)—which excel at details but lack coarse-grained semantic abstraction—with a "text-conditioned granularity controller + adaptive token aggregation" module. This allows a single encoder to dynamically perform "pixel $\rightarrow$ fine $\rightarrow$ coarse" multi-granularity reasoning based on the question's semantics in a single forward pass. Under identical settings, it achieves approximately a 30% increase in inference accuracy and a 20% reduction in hallucination rates.

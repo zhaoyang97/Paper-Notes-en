@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b2d3cbffc9c616e0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/de-anonymization_at_scale_via_tournament-style_attribution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/de-anonymization_at_scale_via_tournament-style_attribution/) for clean math rendering, diagrams, and cross-venue search.
+
 # De-Anonymization at Scale via Tournament-Style Attribution
 
 **Conference**: ACL 2026 Oral  
 **arXiv**: [2601.12407](https://arxiv.org/abs/2601.12407)  
 **Code**: None  
 **Area**: AI Security / Privacy  
-**Keywords**: Authorship Attribution, De-anonymization, LLM Privacy Threats, Tournament-Style Matching, Peer Review
+**Keywords**: Authorship Attribution, De-anonymization, LLM Privacy Threats, Tournament-Style Matching, Peer Review  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/de-anonymization_at_scale_via_tournament-style_attribution/](https://en.papernotes.org/ACL2026/llm_safety/de-anonymization_at_scale_via_tournament-style_attribution/)  
 
 ## TL;DR
 

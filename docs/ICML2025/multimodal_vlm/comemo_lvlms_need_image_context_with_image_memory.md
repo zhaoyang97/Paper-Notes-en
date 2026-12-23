@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 569a248b0a869dcd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/multimodal_vlm/comemo_lvlms_need_image_context_with_image_memory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/multimodal_vlm/comemo_lvlms_need_image_context_with_image_memory/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoMemo: LVLMs Need Image Context with Image Memory
 
 **Conference**: ICML2025  
 **arXiv**: [2506.06279](https://arxiv.org/abs/2506.06279)  
 **Code**: [Project Page](https://lalbj.github.io/projects/CoMemo/)  
 **Area**: Multimodal VLM  
-**Keywords**: LVLM, Dual-Path Architecture, Cross-Attention, RoPE, Dynamic High Resolution, Lost in the Middle
+**Keywords**: LVLM, Dual-Path Architecture, Cross-Attention, RoPE, Dynamic High Resolution, Lost in the Middle  
+**Web**: [https://en.papernotes.org/ICML2025/multimodal_vlm/comemo_lvlms_need_image_context_with_image_memory/](https://en.papernotes.org/ICML2025/multimodal_vlm/comemo_lvlms_need_image_context_with_image_memory/)  
 
 ## TL;DR
 This work proposes CoMemo, a dual-path architecture where the Context path concatenates image tokens with text for autoregressive processing, and the Memory path utilizes cross-attention for persistent image memory. Combined with RoPE-DHR positional encoding to maintain 2D spatial awareness and alleviate long-range decay, and a three-stage training strategy to balance the dual paths, this approach comprehensively outperforms LVLM-S and LVLM-X under equivalent settings.

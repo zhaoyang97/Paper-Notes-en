@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 652cc4e19d8a7254
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/enhancing_video_vision_language_model_with_hippocampal_sensing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/enhancing_video_vision_language_model_with_hippocampal_sensing/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Video Vision Language Model with Hippocampal Sensing
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Cao_Enhancing_Video_Vision_Language_Model_with_Hippocampal_Sensing_CVPR_2026_paper.html)  
 **Code**: None (not public)  
 **Area**: Video Understanding / Multimodal VLM  
-**Keywords**: Video VLM, cross-modal prediction, joint audio-visual reasoning, hippocampal sensing, contrastive reinforcement learning
+**Keywords**: Video VLM, cross-modal prediction, joint audio-visual reasoning, hippocampal sensing, contrastive reinforcement learning  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/enhancing_video_vision_language_model_with_hippocampal_sensing/](https://en.papernotes.org/CVPR2026/video_understanding/enhancing_video_vision_language_model_with_hippocampal_sensing/)  
 
 ## TL;DR
 This paper mimics the hippocampal cross-modal association mechanism by first performing SFT on a Video VLM using "cross-modal temporal prediction" (completing audio from video, and vice versa), followed by a contrastive RL strategy (VANAO) with "negative-aware rewards" to enforce genuine joint audio-visual reasoning. This approach enables 7B/8B small models to rival GPT-4o and Gemini-1.5-Pro across multiple video VQA benchmarks.

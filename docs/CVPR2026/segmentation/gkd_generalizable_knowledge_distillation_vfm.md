@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 17720f89617f642c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/gkd_generalizable_knowledge_distillation_vfm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/gkd_generalizable_knowledge_distillation_vfm/) for clean math rendering, diagrams, and cross-venue search.
+
 # GKD: Generalizable Knowledge Distillation from Vision Foundation Models for Semantic Segmentation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.02554](https://arxiv.org/abs/2603.02554)  
 **Code**: [https://github.com/Younger-hua/GKD](https://github.com/Younger-hua/GKD)  
 **Area**: Semantic Segmentation / Knowledge Distillation / Domain Generalization  
-**Keywords**: Knowledge Distillation, Vision Foundation Models, Domain Generalizable Segmentation, DINOv2, Multi-stage Distillation
+**Keywords**: Knowledge Distillation, Vision Foundation Models, Domain Generalizable Segmentation, DINOv2, Multi-stage Distillation  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/gkd_generalizable_knowledge_distillation_vfm/](https://en.papernotes.org/CVPR2026/segmentation/gkd_generalizable_knowledge_distillation_vfm/)  
 
 ## TL;DR
 

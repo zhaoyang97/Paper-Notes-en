@@ -15,13 +15,17 @@ tags:
 - Policy Optimization
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/others/on_the_meta_design_of_allocation_problems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/others/on_the_meta_design_of_allocation_problems/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Meta-Design of Allocation Problems
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2602.08786](https://arxiv.org/abs/2602.08786)  
 **Code**: [https://github.com/unai-fa/relative-value-of-prediction](https://github.com/unai-fa/relative-value-of-prediction)  
 **Area**: Others  
-**Keywords**: Resource Allocation, Meta-Design, Welfare Surface, Marginal Rate of Substitution, Policy Optimization
+**Keywords**: Resource Allocation, Meta-Design, Welfare Surface, Marginal Rate of Substitution, Policy Optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2026/others/on_the_meta_design_of_allocation_problems/](https://en.papernotes.org/NeurIPS2026/others/on_the_meta_design_of_allocation_problems/)  
 
 ## TL;DR
 Departing from the conventional policy learning paradigm that treats data collection, program capacity, and intervention quality as fixed constraints, this paper formalizes the meta-design space of resource allocation problems and introduces a geometric framework based on the welfare surface to empirically evaluate and optimize trade-offs between prediction investments and capacity expansions across real-world social assistance domains.

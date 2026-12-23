@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 21bb6b8d33eb3c39
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/hallucination/enhancing_hallucination_detection_through_noise_injection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/hallucination/enhancing_hallucination_detection_through_noise_injection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Hallucination Detection through Noise Injection
 
 **Conference**: ICLR 2026  
 **arXiv**: [2502.03799](https://arxiv.org/abs/2502.03799)  
 **Code**: Not disclosed  
 **Area**: Hallucination Detection  
-**Keywords**: Hallucination Detection, Noise Injection, Epistemic Uncertainty, Bayesian Approximation, Intermediate Representations
+**Keywords**: Hallucination Detection, Noise Injection, Epistemic Uncertainty, Bayesian Approximation, Intermediate Representations  
+**Web**: [https://en.papernotes.org/ICLR2026/hallucination/enhancing_hallucination_detection_through_noise_injection/](https://en.papernotes.org/ICLR2026/hallucination/enhancing_hallucination_detection_through_noise_injection/)  
 
 ## TL;DR
 By injecting uniform noise into the MLP activations of intermediate LLM layers to approximate the Bayesian posterior, this method captures epistemic uncertainty. It complements aleatoric uncertainty captured via sampling temperature, improving the hallucination detection AUROC on GSM8K from 71.56 to 76.14.

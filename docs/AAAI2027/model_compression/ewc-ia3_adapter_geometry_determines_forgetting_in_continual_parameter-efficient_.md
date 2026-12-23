@@ -11,6 +11,10 @@ tags:
   - Empirical Fisher
 content_hash: 87cde93be0075352
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/model_compression/ewc-ia3_adapter_geometry_determines_forgetting_in_continual_parameter-efficient_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/model_compression/ewc-ia3_adapter_geometry_determines_forgetting_in_continual_parameter-efficient_/) for clean math rendering, diagrams, and cross-venue search.
+
 # EWC-IA3: Adapter Geometry Determines Forgetting in Continual Parameter-Efficient Fine-Tuning
 
 **Conference**: AAAI 2027 (acceptance reported by the authors only)  
@@ -18,6 +22,7 @@ content_hash: 87cde93be0075352
 **Code**: [https://github.com/atlas-luiss/EWC-IA3](https://github.com/atlas-luiss/EWC-IA3)  
 **Area**: Model Compression  
 **Keywords**: continual learning, parameter-efficient fine-tuning, IA3, empirical Fisher, elastic weight consolidation  
+**Web**: [https://en.papernotes.org/AAAI2027/model_compression/ewc-ia3_adapter_geometry_determines_forgetting_in_continual_parameter-efficient_/](https://en.papernotes.org/AAAI2027/model_compression/ewc-ia3_adapter_geometry_determines_forgetting_in_continual_parameter-efficient_/)  
 
 ## TL;DR
 

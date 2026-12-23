@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ae9f9f68d09e5adb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/tar_token-aware_refinement_for_fine-grained_generalized_category_discovery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/tar_token-aware_refinement_for_fine-grained_generalized_category_discovery/) for clean math rendering, diagrams, and cross-venue search.
+
 # TAR: Token-Aware Refinement for Fine-grained Generalized Category Discovery
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_TAR_Token-Aware_Refinement_for_Fine-grained_Generalized_Category_Discovery_CVPR_2026_paper.html)  
 **Code**: https://github.com/VectorYangYiStar/TAR  
 **Area**: Self-supervised / Representation Learning  
-**Keywords**: Generalized Category Discovery (GCD), Fine-grained Recognition, Attention Artifacts, Token Reweighting, Plug-and-play
+**Keywords**: Generalized Category Discovery (GCD), Fine-grained Recognition, Attention Artifacts, Token Reweighting, Plug-and-play  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/tar_token-aware_refinement_for_fine-grained_generalized_category_discovery/](https://en.papernotes.org/CVPR2026/self_supervised/tar_token-aware_refinement_for_fine-grained_generalized_category_discovery/)  
 
 ## TL;DR
 Targeting the "attention artifacts" issue in ViTs for fine-grained Generalized Category Discovery (GCD)—where a few high-norm tokens sequester attention, causing the [CLS] token to over-rely on global semantics while ignoring local discriminative cues—TAR introduces a plug-and-play three-module pipeline. It utilizes parameter-free reweighting to exclude high-norm tokens, samples reliable local tokens based on [CLS] consistency, and injects local details into [CLS] via gating, achieving consistent performance gains across fine-grained benchmarks like CUB, Cars, and Aircraft.

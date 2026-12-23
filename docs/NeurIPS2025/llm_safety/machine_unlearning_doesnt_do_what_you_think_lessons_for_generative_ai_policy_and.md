@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3681fb03268b1a3b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/machine_unlearning_doesnt_do_what_you_think_lessons_for_generative_ai_policy_and/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/machine_unlearning_doesnt_do_what_you_think_lessons_for_generative_ai_policy_and/) for clean math rendering, diagrams, and cross-venue search.
+
 # Machine Unlearning Doesn't Do What You Think: Lessons for Generative AI Policy and Research
 
 **Conference**: NeurIPS 2025 Oral  
 **arXiv**: [2412.06966](https://arxiv.org/abs/2412.06966)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Machine Unlearning, Generative AI Policy, Privacy Compliance, Copyright Protection, Safety Governance
+**Keywords**: Machine Unlearning, Generative AI Policy, Privacy Compliance, Copyright Protection, Safety Governance  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/machine_unlearning_doesnt_do_what_you_think_lessons_for_generative_ai_policy_and/](https://en.papernotes.org/NeurIPS2025/llm_safety/machine_unlearning_doesnt_do_what_you_think_lessons_for_generative_ai_policy_and/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 662db81cb5a64a97
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/towards_visually_grounded_multimodal_summarization_via_cross-modal_transformer_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/towards_visually_grounded_multimodal_summarization_via_cross-modal_transformer_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Visually Grounded Multimodal Summarization via Cross-Modal Transformer and Gated Attention
 
 **Conference**: ACL2026 Findings  
 **arXiv**: [2605.11753](https://arxiv.org/abs/2605.11753)  
 **Code**: https://github.com/abidmeeraj/SPeCTrA-Sum  
 **Area**: Multimodal VLM / Multimodal Summarization  
-**Keywords**: Multimodal Summarization, Visual Grounding, Image Selection, DPP Distillation, Gated Cross-Attention
+**Keywords**: Multimodal Summarization, Visual Grounding, Image Selection, DPP Distillation, Gated Cross-Attention  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/towards_visually_grounded_multimodal_summarization_via_cross-modal_transformer_a/](https://en.papernotes.org/ACL2026/multimodal_vlm/towards_visually_grounded_multimodal_summarization_via_cross-modal_transformer_a/)  
 
 ## TL;DR
 This paper proposes SPeCTrA-Sum, which integrates a layer-aligned Deep Visual Processor, gated cross-modal attention, and a DPP-distilled image selector. This allows multimodal summarization to maintain near-SOTA ROUGE scores while selecting more relevant and diverse supporting images.

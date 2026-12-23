@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: daf838e4d84cd312
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/densemllm_standard_multimodal_llms_for_dense_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/densemllm_standard_multimodal_llms_for_dense_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # DenseMLLM: Standard Multimodal LLMs for Dense Prediction
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.14134](https://arxiv.org/abs/2602.14134)  
 **Code**: https://github.com/Eli-YiLi/DenseMLLM (Available)  
 **Area**: Multimodal VLM  
-**Keywords**: Dense Prediction, Multimodal LLM, Vision Token Supervision, Multi-label NTP, Unified Architecture
+**Keywords**: Dense Prediction, Multimodal LLM, Vision Token Supervision, Multi-label NTP, Unified Architecture  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/densemllm_standard_multimodal_llms_for_dense_prediction/](https://en.papernotes.org/ICML2026/multimodal_vlm/densemllm_standard_multimodal_llms_for_dense_prediction/)  
 
 ## TL;DR
 The authors integrate dense prediction tasks—such as semantic segmentation, depth estimation, and referring expression segmentation—directly into a standard 4B MLLM (ViT + Projector + LLM) without any task-specific decoders. By introducing "Multi-label Next-Token Prediction" (NTP-M) supervision for vision tokens, the model achieves 54.2 mIoU on ADE20K, 87.6 $\delta_1$ on DDAD, and 80.7 cIoU on RefCOCO val, while maintaining general VL performance comparable to Qwen3-VL-4B.

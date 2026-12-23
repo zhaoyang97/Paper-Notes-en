@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7ba9a9988051e08a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/zero-shot_context_generalization_in_reinforcement_learning_from_few_training_con/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/zero-shot_context_generalization_in_reinforcement_learning_from_few_training_con/) for clean math rendering, diagrams, and cross-venue search.
+
 # Zero-Shot Context Generalization in Reinforcement Learning from Few Training Contexts
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.07348](https://arxiv.org/abs/2507.07348)  
 **Code**: [https://github.com/chapman20j/ZeroShotGeneralization-CMDPs](https://github.com/chapman20j/ZeroShotGeneralization-CMDPs)  
 **Area**: Reinforcement Learning
-**Keywords**: context generalization, contextual MDP, data augmentation, Bellman equation, zero-shot transfer
+**Keywords**: context generalization, contextual MDP, data augmentation, Bellman equation, zero-shot transfer  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/zero-shot_context_generalization_in_reinforcement_learning_from_few_training_con/](https://en.papernotes.org/NeurIPS2025/robotics/zero-shot_context_generalization_in_reinforcement_learning_from_few_training_con/)  
 
 ## TL;DR
 This paper proposes the Context-Enhanced Bellman Equation (CEBE) and Context Sample Enhancement (CSE), which leverage first-order derivative information of environment dynamics and reward functions with respect to context parameters to achieve zero-shot generalization to unseen contexts when training is restricted to a single context.

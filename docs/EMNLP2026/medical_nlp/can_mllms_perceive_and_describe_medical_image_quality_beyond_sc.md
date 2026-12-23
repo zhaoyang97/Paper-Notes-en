@@ -15,13 +15,17 @@ date: 2026-11-10
 content_hash: 322fa4e10487c815
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/medical_nlp/can_mllms_perceive_and_describe_medical_image_quality_beyond_sc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/medical_nlp/can_mllms_perceive_and_describe_medical_image_quality_beyond_sc/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can MLLMs Perceive and Describe Medical Image Quality Beyond Scores?
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1129/)  
 **Code**: [https://github.com/liujiyaoFDU/MedQ-Bench](https://github.com/liujiyaoFDU/MedQ-Bench)  
 **Area**: Medical NLP  
-**Keywords**: Medical Image Quality Assessment, Multimodal Large Language Models, MedQ-Bench, Perception-Description Paradigm, Low-Level Vision
+**Keywords**: Medical Image Quality Assessment, Multimodal Large Language Models, MedQ-Bench, Perception-Description Paradigm, Low-Level Vision  
+**Web**: [https://en.papernotes.org/EMNLP2026/medical_nlp/can_mllms_perceive_and_describe_medical_image_quality_beyond_sc/](https://en.papernotes.org/EMNLP2026/medical_nlp/can_mllms_perceive_and_describe_medical_image_quality_beyond_sc/)  
 
 ## TL;DR
 MedQ-Bench establishes the first comprehensive multimodal benchmark for language-based medical image quality assessment across 5 modalities, 40+ degradation types, and 3,308 images. Evaluating 23 frontier MLLMs reveals substantial gaps against human experts, identifying severe performance drops in mild degradations and highlighting a pervasive diagnostic bias where medical-specialized models overlook catastrophic imaging artifacts.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c152b8151a870e8f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/enhancing_out-of-distribution_detection_with_extended_logit_normalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/enhancing_out-of-distribution_detection_with_extended_logit_normalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Out-of-Distribution Detection with Extended Logit Normalization
 
 **Conference**: CVPR 2026  
 **arXiv**: [2504.11434](https://arxiv.org/abs/2504.11434)  
 **Code**: [https://github.com/limchaos/ElogitNorm](https://github.com/limchaos/ElogitNorm)  
 **Area**: Safety  
-**Keywords**: OOD Detection, Logit Normalization, Feature Collapse, Decision Boundary, Model Calibration
+**Keywords**: OOD Detection, Logit Normalization, Feature Collapse, Decision Boundary, Model Calibration  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/enhancing_out-of-distribution_detection_with_extended_logit_normalization/](https://en.papernotes.org/CVPR2026/llm_safety/enhancing_out-of-distribution_detection_with_extended_logit_normalization/)  
 
 ## TL;DR
 This paper identifies that LogitNorm leads to two types of feature collapse (dimensional collapse and origin collapse) during training. It proposes a hyperparameter-free Extended Logit Normalization (ELogitNorm), which replaces the distance-to-origin scaling factor with the distance from features to decision boundaries. This significantly enhances the performance of various post-hoc OOD detection methods and improves confidence calibration without compromising classification accuracy.

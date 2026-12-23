@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 43127bab9c3404df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/towards_style_alignment_in_cross-cultural_translation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/towards_style_alignment_in_cross-cultural_translation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Style Alignment in Cross-Cultural Translation
 
 **Conference**: ACL 2025  
 **arXiv**: [2507.00216](https://arxiv.org/abs/2507.00216)  
 **Code**: [shreyahavaldar/style_alignment](https://github.com/shreyahavaldar/style_alignment)  
 **Area**: Others  
-**Keywords**: Style Alignment, Cross-Cultural Translation, RASTA, Stylistic Concepts, Retrieval-Augmented Translation
+**Keywords**: Style Alignment, Cross-Cultural Translation, RASTA, Stylistic Concepts, Retrieval-Augmented Translation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/towards_style_alignment_in_cross-cultural_translation/](https://en.papernotes.org/ACL2025/llm_nlp/towards_style_alignment_in_cross-cultural_translation/)  
 
 ## TL;DR
 

@@ -14,13 +14,17 @@ content_hash: b2523f38bbcbe88c
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_agent/metaexp_learning_to_self-improve_through_experience_via_verifiable_cross-task_en/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_agent/metaexp_learning_to_self-improve_through_experience_via_verifiable_cross-task_en/) for clean math rendering, diagrams, and cross-venue search.
+
 # MetaExp: Learning to Self-Improve through Experience via Verifiable Cross-Task Environment Scaling
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.21492](https://arxiv.org/abs/2610.21492)  
 **OpenReview**: [https://openreview.net/forum?id=ZJIqqHVTnE](https://openreview.net/forum?id=ZJIqqHVTnE)  
 **Area**: LLM Agent  
-**Keywords**: experience learning, self-evolving agents, cross-task environment scaling, agent skills, test-time adaptation
+**Keywords**: experience learning, self-evolving agents, cross-task environment scaling, agent skills, test-time adaptation  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_agent/metaexp_learning_to_self-improve_through_experience_via_verifiable_cross-task_en/](https://en.papernotes.org/ICLR2027/llm_agent/metaexp_learning_to_self-improve_through_experience_via_verifiable_cross-task_en/)  
 
 ## TL;DR
 MetaExp constructs verifiable Shared-Tool and Shared-Workflow cross-task families and collects sequential execution-and-reflection trajectories to fine-tune an LLM agent, enabling frozen-parameter models to self-improve from an empty skill bank on unseen task distributions (+8.5 on SpreadsheetBench, +2.3 peak on APEX-Agents, and +14.8 on AutomationBench).

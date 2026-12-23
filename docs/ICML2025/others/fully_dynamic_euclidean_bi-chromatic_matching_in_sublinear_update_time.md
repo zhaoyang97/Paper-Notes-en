@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 8081abd9787d819a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/fully_dynamic_euclidean_bi-chromatic_matching_in_sublinear_update_time/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/fully_dynamic_euclidean_bi-chromatic_matching_in_sublinear_update_time/) for clean math rendering, diagrams, and cross-venue search.
+
 # Fully Dynamic Euclidean Bi-Chromatic Matching in Sublinear Update Time
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.09010](https://arxiv.org/abs/2505.09010)  
 **Code**: None  
 **Area**: Algorithms / Geometric Optimization  
-**Keywords**: bi-chromatic matching, dynamic algorithms, Wasserstein distance, sublinear update, geometric optimization
+**Keywords**: bi-chromatic matching, dynamic algorithms, Wasserstein distance, sublinear update, geometric optimization  
+**Web**: [https://en.papernotes.org/ICML2025/others/fully_dynamic_euclidean_bi-chromatic_matching_in_sublinear_update_time/](https://en.papernotes.org/ICML2025/others/fully_dynamic_euclidean_bi-chromatic_matching_in_sublinear_update_time/)  
 
 ## TL;DR
 This work presents the first fully dynamic sublinear update algorithm for the Euclidean bi-chromatic matching problem. For any fixed $\varepsilon > 0$, it achieves an $O(1/\varepsilon)$ approximation ratio and $O(n^{\varepsilon})$ update time, which can be utilized to efficiently monitor distribution shifts (Wasserstein distance).

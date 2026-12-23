@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5f8599bf7e20cd2f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/object_detection/visrl_intention-driven_visual_perception_via_reinforced_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/object_detection/visrl_intention-driven_visual_perception_via_reinforced_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # VisRL: Intention-Driven Visual Perception via Reinforced Reasoning
 
 **Conference**: ICCV 2025
 **arXiv**: [2503.07523](https://arxiv.org/abs/2503.07523)  
 **Code**: [https://github.com/zhangquanchen/VisRL](https://github.com/zhangquanchen/VisRL)  
 **Area**: Object Detection / Multimodal Reasoning
-**Keywords**: Intention-driven visual perception, reinforcement learning, Visual CoT, DPO, large multimodal models
+**Keywords**: Intention-driven visual perception, reinforcement learning, Visual CoT, DPO, large multimodal models  
+**Web**: [https://en.papernotes.org/ICCV2025/object_detection/visrl_intention-driven_visual_perception_via_reinforced_reasoning/](https://en.papernotes.org/ICCV2025/object_detection/visrl_intention-driven_visual_perception_via_reinforced_reasoning/)  
 
 ## TL;DR
 VisRL is the first framework to apply reinforcement learning to intention-driven visual perception. Through iterative DPO training, it enables large multimodal models (LMMs) to autonomously select focus regions (by predicting bounding boxes) according to query intent, achieving superior visual reasoning over SFT without requiring costly intermediate bounding box annotations.

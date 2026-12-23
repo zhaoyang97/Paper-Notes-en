@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 05a8d5b010dc6580
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/risk-sensitive_reinforcement_learning_for_alleviating_exploration_dilemmas_in_la/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/risk-sensitive_reinforcement_learning_for_alleviating_exploration_dilemmas_in_la/) for clean math rendering, diagrams, and cross-venue search.
+
 # Risk-Sensitive Reinforcement Learning for Alleviating Exploration Dilemmas in Large Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7kC8ORye4l](https://openreview.net/forum?id=7kC8ORye4l)  
 **Area**: Reinforcement Learning / LLM Reasoning  
-**Keywords**: Risk-sensitive RL, RLVR, Exploration Dilemma, pass@k, GRPO
+**Keywords**: Risk-sensitive RL, RLVR, Exploration Dilemma, pass@k, GRPO  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/risk-sensitive_reinforcement_learning_for_alleviating_exploration_dilemmas_in_la/](https://en.papernotes.org/ICLR2026/reinforcement_learning/risk-sensitive_reinforcement_learning_for_alleviating_exploration_dilemmas_in_la/)  
 
 ## TL;DR
 To address the "exploration dilemma" in Reinforcement Learning with Verifiable Rewards (RLVR), where pre-trained LLMs only strengthen existing sparse solutions leading to stagnant or declining diversity (pass@k), this paper constructs a risk-seeking objective using exponential utility that smoothly interpolates between "mean reward" and "max reward." This derives the RS-GRPO algorithm, which requires only modifying the advantage function, effectively improving pass@k while maintaining or enhancing pass@1 across 6 mathematical reasoning benchmarks and 5-6 LLMs.

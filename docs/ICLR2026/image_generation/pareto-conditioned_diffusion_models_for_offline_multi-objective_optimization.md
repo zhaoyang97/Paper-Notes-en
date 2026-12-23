@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f8baf4d4c36fbc41
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/pareto-conditioned_diffusion_models_for_offline_multi-objective_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/pareto-conditioned_diffusion_models_for_offline_multi-objective_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Pareto-Conditioned Diffusion Models for Offline Multi-Objective Optimization
 
 **Conference**: ICLR 2026 Oral  
 **arXiv**: [2602.00737](https://arxiv.org/abs/2602.00737)  
 **Code**: [GitHub](https://github.com/jatan12/PCD)  
 **Area**: Image Generation  
-**Keywords**: Offline Multi-Objective Optimization, Conditional Diffusion Models, Pareto Frontier, Surrogate-free, Reference Directions
+**Keywords**: Offline Multi-Objective Optimization, Conditional Diffusion Models, Pareto Frontier, Surrogate-free, Reference Directions  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/pareto-conditioned_diffusion_models_for_offline_multi-objective_optimization/](https://en.papernotes.org/ICLR2026/image_generation/pareto-conditioned_diffusion_models_for_offline_multi-objective_optimization/)  
 
 ## TL;DR
 

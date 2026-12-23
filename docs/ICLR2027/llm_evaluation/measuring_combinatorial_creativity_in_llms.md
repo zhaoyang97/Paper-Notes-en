@@ -13,13 +13,18 @@ tags:
 date: 2026-12-19
 content_hash: e38f40dc6741652b
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_evaluation/measuring_combinatorial_creativity_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_evaluation/measuring_combinatorial_creativity_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Measuring Combinatorial Creativity in LLMs
 
 **Conference**: ICLR 2027  
 **arXiv**: [2509.21043](https://arxiv.org/abs/2509.21043)  
 **OpenReview**: [https://openreview.net/forum?id=pO7UlTVbOI](https://openreview.net/forum?id=pO7UlTVbOI)  
 **Area**: LLM Evaluation  
-**Keywords**: Combinatorial Creativity, Benchmark Evaluation, Conceptual Blending, Analogical Reasoning, Inventive Homogeneity
+**Keywords**: Combinatorial Creativity, Benchmark Evaluation, Conceptual Blending, Analogical Reasoning, Inventive Homogeneity  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_evaluation/measuring_combinatorial_creativity_in_llms/](https://en.papernotes.org/ICLR2027/llm_evaluation/measuring_combinatorial_creativity_in_llms/)  
 
 ## TL;DR
 This paper introduces **Kombine**, an open-ended combinatorial creativity benchmark covering remote association, analogical structure mapping, conceptual blending, and concept invention across 35 LLMs and 75 human participants, revealing an abstraction bottleneck in blending, pronounced inventive homogeneity across models, and complementary semantic spaces between humans and LLMs.

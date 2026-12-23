@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 03ec1717d5d6c160
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/reliability-adjusted_prioritized_experience_replay/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/reliability-adjusted_prioritized_experience_replay/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reliability-Adjusted Prioritized Experience Replay
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=hmQk2Iwdh0](https://openreview.net/forum?id=hmQk2Iwdh0)  
 **Code**: The paper states it will be open-sourced (source code included in supplementary materials)  
 **Area**: Reinforcement Learning / Experience Replay  
-**Keywords**: Experience Replay, Prioritized Sampling, Temporal Difference Error, Target Reliability, Off-policy RL
+**Keywords**: Experience Replay, Prioritized Sampling, Temporal Difference Error, Target Reliability, Off-policy RL  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/reliability-adjusted_prioritized_experience_replay/](https://en.papernotes.org/ICLR2026/reinforcement_learning/reliability-adjusted_prioritized_experience_replay/)  
 
 ## TL;DR
 The authors argue that using absolute Temporal Difference Error (TDE) as sampling weights in PER can "mislead learning" if the target Q-values themselves are inaccurate. They propose a "reliability score" $R_t$ based on the sum of subsequent TDEs within a trajectory, modifying the sampling weights to "Reliability × Absolute TDE." Theoretically, the convergence error is proven to be strictly superior to PER, and empirically, it consistently outperforms PER in classic control and Atari-10 (with a 22.97% higher median peak score in Atari-10).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cc740611a673bf9d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_generation/repaint123_fast_and_high-quality_one_image_to_3d_generation_with_progressive_con/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_generation/repaint123_fast_and_high-quality_one_image_to_3d_generation_with_progressive_con/) for clean math rendering, diagrams, and cross-venue search.
+
 # Repaint123: Fast and High-Quality One Image to 3D Generation with Progressive Controllable Repainting
 
 **Conference**: ECCV 2024  
 **arXiv**: [2312.13271](https://arxiv.org/abs/2312.13271)  
 **Code**: [https://pku-yuangroup.github.io/repaint123/](https://pku-yuangroup.github.io/repaint123/)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Single Image to 3D Generation, Progressive Repainting, Multi-view Consistency, Score Distillation Sampling, 3D Gaussian Splatting
+**Keywords**: Single Image to 3D Generation, Progressive Repainting, Multi-view Consistency, Score Distillation Sampling, 3D Gaussian Splatting  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_generation/repaint123_fast_and_high-quality_one_image_to_3d_generation_with_progressive_con/](https://en.papernotes.org/ECCV2024/3d_generation/repaint123_fast_and_high-quality_one_image_to_3d_generation_with_progressive_con/)  
 
 ## TL;DR
 

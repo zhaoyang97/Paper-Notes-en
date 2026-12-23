@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 63e3e24fceb9ed8c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/expertlongbench_benchmarking_language_models_on_expert-level_long-form_generatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/expertlongbench_benchmarking_language_models_on_expert-level_long-form_generatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # ExpertLongBench: Benchmarking Language Models on Expert-Level Long-Form Generation Tasks with Structured Checklists
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 63e3e24fceb9ed8c
 **Code/Leaderboard**: [https://huggingface.co/spaces/launch/ExpertLongBench](https://huggingface.co/spaces/launch/ExpertLongBench)  
 **Area**: LLM Evaluation / Benchmark / Long-form Generation  
 **Keywords**: expert-level evaluation, long-form generation, checklist-based evaluation, rubric, LLM-as-a-judge  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/expertlongbench_benchmarking_language_models_on_expert-level_long-form_generatio/](https://en.papernotes.org/ICLR2026/llm_evaluation/expertlongbench_benchmarking_language_models_on_expert-level_long-form_generatio/)  
 
 ## TL;DR
 The authors propose EXPERTLONGBENCH (11 expert-level long-form generation tasks across 9 domains) and the CLEAR evaluation framework. By using expert-designed rubrics to decompose both model outputs and reference answers into checkable checklists, the study finds that even the strongest model, Gemini-2.5-Pro, achieves an average F1 of only 33.4, indicating a massive performance gap in expert-level long-form generation for current LLMs.

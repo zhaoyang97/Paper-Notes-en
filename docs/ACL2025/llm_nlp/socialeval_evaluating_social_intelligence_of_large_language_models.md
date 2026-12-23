@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 78447367ced87c31
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/socialeval_evaluating_social_intelligence_of_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/socialeval_evaluating_social_intelligence_of_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # SocialEval: Evaluating Social Intelligence of Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.00900](https://arxiv.org/abs/2506.00900)  
 **Code**: [https://github.com/thu-coai/SocialEval](https://github.com/thu-coai/SocialEval)  
 **Area**: LLM NLP / Social Intelligence Evaluation  
-**Keywords**: Social Intelligence, Benchmark, World Tree, Interpersonal Ability, Goal Achievement, BESSI
+**Keywords**: Social Intelligence, Benchmark, World Tree, Interpersonal Ability, Goal Achievement, BESSI  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/socialeval_evaluating_social_intelligence_of_large_language_models/](https://en.papernotes.org/ACL2025/llm_nlp/socialeval_evaluating_social_intelligence_of_large_language_models/)  
 
 ## TL;DR
 

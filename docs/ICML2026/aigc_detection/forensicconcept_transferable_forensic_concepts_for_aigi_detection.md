@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d8a603ad7cb1a3a8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/aigc_detection/forensicconcept_transferable_forensic_concepts_for_aigi_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/aigc_detection/forensicconcept_transferable_forensic_concepts_for_aigi_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # ForensicConcept: Transferable Forensic Concepts for AIGI Detection
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.07034](https://arxiv.org/abs/2606.07034)  
 **Code**: https://github.com/EthanAdamm/FORENSICCONCEPT  
 **Area**: AIGC Detection / Interpretability / Representation Alignment  
-**Keywords**: AI-Generated Image Detection, Forensic Concepts, Cross-generator Generalization, Diffusion Feature Alignment, CKNNA
+**Keywords**: AI-Generated Image Detection, Forensic Concepts, Cross-generator Generalization, Diffusion Feature Alignment, CKNNA  
+**Web**: [https://en.papernotes.org/ICML2026/aigc_detection/forensicconcept_transferable_forensic_concepts_for_aigi_detection/](https://en.papernotes.org/ICML2026/aigc_detection/forensicconcept_transferable_forensic_concepts_for_aigi_detection/)  
 
 ## TL;DR
 Addressing the issues where AI-Generated Image (AIGI) detectors are "highly accurate within the training distribution but fail on unseen generators" and remain entirely black-box, this paper explicitly extracts dispersed evidence relied upon by detectors into a "forensic concept codebook." It uses diffusion features (CleanDIFT) as external generative trace references and employs the neighborhood-structure consistency metric CKNNA to measure the geometric alignment between backbone evidence and diffusion traces. By injecting the diffusion codebook into a target backbone, cross-generator transfer is achieved; the average accuracy on GenImage reaches 92.0%, and higher CKNNA correlates with greater transfer gains.

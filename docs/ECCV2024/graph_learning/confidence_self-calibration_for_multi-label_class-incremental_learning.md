@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e157ab8d70c28951
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/graph_learning/confidence_self-calibration_for_multi-label_class-incremental_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/graph_learning/confidence_self-calibration_for_multi-label_class-incremental_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Confidence Self-Calibration for Multi-Label Class-Incremental Learning
 
 **Conference**: ECCV2024  
 **arXiv**: [2403.12559](https://arxiv.org/abs/2403.12559)  
 **Authors**: Kaile Du, Yifan Zhou, Fan Lyu, Yuyang Li, Chen Lu, Guangcan Liu (Southeast University, Institute of Automation, Chinese Academy of Sciences)  
 **Area**: Graph Learning  
-**Keywords**: multi-label class-incremental learning, confidence calibration, graph convolutional network, max-entropy regularization, partial label
+**Keywords**: multi-label class-incremental learning, confidence calibration, graph convolutional network, max-entropy regularization, partial label  
+**Web**: [https://en.papernotes.org/ECCV2024/graph_learning/confidence_self-calibration_for_multi-label_class-incremental_learning/](https://en.papernotes.org/ECCV2024/graph_learning/confidence_self-calibration_for_multi-label_class-incremental_learning/)  
 
 ## TL;DR
 

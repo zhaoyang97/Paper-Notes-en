@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f8434739d196abc9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/orienpose_orientation-guided_novel_view_synthesis_for_single-image_unseen_object/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/orienpose_orientation-guided_novel_view_synthesis_for_single-image_unseen_object/) for clean math rendering, diagrams, and cross-venue search.
+
 # OrienPose: Orientation-Guided Novel View Synthesis for Single-Image Unseen Object Pose Estimation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_OrienPose_Orientation-Guided_Novel_View_Synthesis_for_Single-Image_Unseen_Object_Pose_CVPR_2026_paper.html)  
 **Code**: https://github.com/pubyLu/OrienPose  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Object Pose Estimation, Novel View Synthesis, Orientation Prior, Unseen Objects, Generate-and-Compare
+**Keywords**: Object Pose Estimation, Novel View Synthesis, Orientation Prior, Unseen Objects, Generate-and-Compare  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/orienpose_orientation-guided_novel_view_synthesis_for_single-image_unseen_object/](https://en.papernotes.org/CVPR2026/localization_slam/orienpose_orientation-guided_novel_view_synthesis_for_single-image_unseen_object/)  
 
 ## TL;DR
 OrienPose explicitly injects the "orientation prior" of an object into the reference latent variables of Novel View Synthesis (NVS) and employs an orientation consistency loss to supervise view transformations at the geometric level. This converts unseen object pose estimation—from a single image without a CAD model—from an "unconstrained pixel-wise transformation" into a "geometrically defined transformation with a known starting point." On ShapeNet, it improves ACC30 by 7.3% and reduces median error by 7.3° compared to the previous SOTA, NOPE.

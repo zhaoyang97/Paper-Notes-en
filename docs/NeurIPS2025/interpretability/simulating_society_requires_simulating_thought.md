@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7ea693db01e00ff6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/interpretability/simulating_society_requires_simulating_thought/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/interpretability/simulating_society_requires_simulating_thought/) for clean math rendering, diagrams, and cross-venue search.
+
 # Simulating Society Requires Simulating Thought
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.06958](https://arxiv.org/abs/2506.06958)  
 **Code**: None  
 **Area**: Interpretability
-**Keywords**: social simulation, cognitive modeling, causal reasoning, belief graphs, reasoning fidelity
+**Keywords**: social simulation, cognitive modeling, causal reasoning, belief graphs, reasoning fidelity  
+**Web**: [https://en.papernotes.org/NeurIPS2025/interpretability/simulating_society_requires_simulating_thought/](https://en.papernotes.org/NeurIPS2025/interpretability/simulating_society_requires_simulating_thought/)  
 
 ## TL;DR
 This paper proposes a paradigm shift from "behaviorism" to "cognitive modeling" in LLM-based social simulation. The GenMinds framework models the internal reasoning processes of LLM agents via causal belief graphs, and the RECAP benchmark evaluates reasoning fidelity along three dimensions: traceability, demographic sensitivity, and intervention consistency.

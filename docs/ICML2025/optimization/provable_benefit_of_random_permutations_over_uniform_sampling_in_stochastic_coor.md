@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8f6fb2d0e354a115
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/optimization/provable_benefit_of_random_permutations_over_uniform_sampling_in_stochastic_coor/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/optimization/provable_benefit_of_random_permutations_over_uniform_sampling_in_stochastic_coor/) for clean math rendering, diagrams, and cross-venue search.
+
 # Provable Benefit of Random Permutations over Uniform Sampling in Stochastic Coordinate Descent
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.23152](https://arxiv.org/abs/2505.23152)  
 **Code**: None  
 **Area**: Optimization  
-**Keywords**: coordinate descent, random permutation, convergence rate, quadratic optimization, contraction rate
+**Keywords**: coordinate descent, random permutation, convergence rate, quadratic optimization, contraction rate  
+**Web**: [https://en.papernotes.org/ICML2025/optimization/provable_benefit_of_random_permutations_over_uniform_sampling_in_stochastic_coor/](https://en.papernotes.org/ICML2025/optimization/provable_benefit_of_random_permutations_over_uniform_sampling_in_stochastic_coor/)  
 
 ## TL;DR
 This paper provides the first theoretical proof that, in coordinate descent for positive definite quadratic functions, the contraction rate of Random Permutation Coordinate Descent (RPCD) is strictly superior to that of Randomized Coordinate Descent (RCD), thereby resolving a long-standing open theoretical question.

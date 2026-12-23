@@ -14,12 +14,16 @@ date: 2026-05-08
 content_hash: f5ee9de1f1c262c2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_restoration/efficient_cascaded_multiscale_adaptive_network_for_image_restoration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_restoration/efficient_cascaded_multiscale_adaptive_network_for_image_restoration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Cascaded Multiscale Adaptive Network for Image Restoration
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: Image Restoration  
-**Keywords**: image restoration, multiscale learning, local adaptation, dynamic convolution, efficient networks
+**Keywords**: image restoration, multiscale learning, local adaptation, dynamic convolution, efficient networks  
+**Web**: [https://en.papernotes.org/ECCV2024/image_restoration/efficient_cascaded_multiscale_adaptive_network_for_image_restoration/](https://en.papernotes.org/ECCV2024/image_restoration/efficient_cascaded_multiscale_adaptive_network_for_image_restoration/)  
 
 ## TL;DR
 

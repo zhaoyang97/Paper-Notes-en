@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: ae3c1f6e033291d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_efficiency/dssd_efficient_edge-device_llm_deployment_and_collaborative_inference_via_distri/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_efficiency/dssd_efficient_edge-device_llm_deployment_and_collaborative_inference_via_distri/) for clean math rendering, diagrams, and cross-venue search.
+
 # DSSD: Efficient Edge-Device LLM Deployment and Collaborative Inference via Distributed Split Speculative Decoding
 
 **Conference**: ICML2025  
@@ -23,7 +26,8 @@ content_hash: ae3c1f6e033291d7
 **Authors**: Jiahong Ning, Ce Zheng, Tingting Yang  
 **Code**: [JasonNing96/DSSD-Efficient-Edge-Computing](https://github.com/JasonNing96/DSSD-Efficient-Edge-Computing)  
 **Area**: LLM Efficiency  
-**Keywords**: Speculative Decoding, Edge Computing, LLM Deployment, Device-Edge Collaboration, Communication Optimization, Distributed Inference
+**Keywords**: Speculative Decoding, Edge Computing, LLM Deployment, Device-Edge Collaboration, Communication Optimization, Distributed Inference  
+**Web**: [https://en.papernotes.org/ICML2025/llm_efficiency/dssd_efficient_edge-device_llm_deployment_and_collaborative_inference_via_distri/](https://en.papernotes.org/ICML2025/llm_efficiency/dssd_efficient_edge-device_llm_deployment_and_collaborative_inference_via_distri/)  
 
 ## TL;DR
 

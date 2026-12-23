@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4ee507a96d3f6289
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/parallel_rigidity_matters_for_bundle_adjustment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/parallel_rigidity_matters_for_bundle_adjustment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Parallel Rigidity Matters for Bundle Adjustment
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Manam_Parallel_Rigidity_Matters_for_Bundle_Adjustment_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Bundle Adjustment, Parallel Rigidity, Structure from Motion, Unique Solvability, Viewgraph
+**Keywords**: Bundle Adjustment, Parallel Rigidity, Structure from Motion, Unique Solvability, Viewgraph  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/parallel_rigidity_matters_for_bundle_adjustment/](https://en.papernotes.org/CVPR2026/localization_slam/parallel_rigidity_matters_for_bundle_adjustment/)  
 
 ## TL;DR
 This paper employs "parallel rigidity" theory to systematically address the long-overlooked fundamental question of "when the solution to Bundle Adjustment (BA) is unique." By treating the joint optimization of camera translations and 3D points as a direction-constrained problem on a bipartite graph, the authors design the GPRBA algorithm. This algorithm efficiently extracts "generically parallel rigid" (GPR) subgraphs via the camera-to-camera viewgraph. Integrating this into the global SfM pipeline GLOMAP enables the clean removal of cameras and 3D points that are misplaced due to independent scaling.

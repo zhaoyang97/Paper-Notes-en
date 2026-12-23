@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4cee7dd9921b4f61
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/vlm_reasoning/chartpoint_guiding_mllms_with_grounding_reflection_for_chart_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/vlm_reasoning/chartpoint_guiding_mllms_with_grounding_reflection_for_chart_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # ChartPoint: Guiding MLLMs with Grounding Reflection for Chart Reasoning
 
 **Conference**: ICCV 2025
 **arXiv**: [2512.00305](https://arxiv.org/abs/2512.00305)  
 **Code**: None  
 **Area**: Chart Understanding / Multimodal Reasoning
-**Keywords**: Chart Reasoning, Multimodal Large Language Models, Chain-of-Thought, Visual Grounding, Numerical Hallucination
+**Keywords**: Chart Reasoning, Multimodal Large Language Models, Chain-of-Thought, Visual Grounding, Numerical Hallucination  
+**Web**: [https://en.papernotes.org/ICCV2025/vlm_reasoning/chartpoint_guiding_mllms_with_grounding_reflection_for_chart_reasoning/](https://en.papernotes.org/ICCV2025/vlm_reasoning/chartpoint_guiding_mllms_with_grounding_reflection_for_chart_reasoning/)  
 
 ## TL;DR
 

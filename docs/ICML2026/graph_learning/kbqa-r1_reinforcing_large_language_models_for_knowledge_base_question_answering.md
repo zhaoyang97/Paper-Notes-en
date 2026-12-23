@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f765d71dc9990997
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/graph_learning/kbqa-r1_reinforcing_large_language_models_for_knowledge_base_question_answering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/graph_learning/kbqa-r1_reinforcing_large_language_models_for_knowledge_base_question_answering/) for clean math rendering, diagrams, and cross-venue search.
+
 # KBQA-R1: Reinforcing Large Language Models for Knowledge Base Question Answering
 
 **Conference**: ICML 2026  
 **arXiv**: [2512.10999](https://arxiv.org/abs/2512.10999)  
 **Code**: https://github.com/sunxin000/KBQA-R1 (Existing)  
 **Area**: LLM Reasoning / Reinforcement Learning / Knowledge Base Question Answering  
-**Keywords**: KBQA, Multi-turn RL, GRPO, Referenced Rejection Sampling, Action Space
+**Keywords**: KBQA, Multi-turn RL, GRPO, Referenced Rejection Sampling, Action Space  
+**Web**: [https://en.papernotes.org/ICML2026/graph_learning/kbqa-r1_reinforcing_large_language_models_for_knowledge_base_question_answering/](https://en.papernotes.org/ICML2026/graph_learning/kbqa-r1_reinforcing_large_language_models_for_knowledge_base_question_answering/)  
 
 ## TL;DR
 Redefines KBQA from a "one-shot logical expression generation" task to a "multi-turn decision process." It utilizes Referenced Rejection Sampling guided by gold-standard action sequences to generate executable reasoning trajectories for SFT cold start, followed by GRPO optimization based on F1 outcome rewards. This allows an 8B Llama to outperform both GPT-4 prompting methods and graph retrieval SOTA across three benchmarks: WebQSP, GrailQA, and GraphQ.

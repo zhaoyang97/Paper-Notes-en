@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ad8d0bfb92a3c574
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/diffvax_optimization-free_image_immunization_against_diffusion-based_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/diffvax_optimization-free_image_immunization_against_diffusion-based_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiffVax: Optimization-Free Image Immunization Against Diffusion-Based Editing
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: ad8d0bfb92a3c574
 **Code**: Available (Project Webpage)  
 **Area**: Diffusion Models / Security  
 **Keywords**: Image Immunization, Adversarial Perturbation, Diffusion Editing Protection, Feed-forward Network, Video Protection  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/diffvax_optimization-free_image_immunization_against_diffusion-based_editing/](https://en.papernotes.org/ICLR2026/model_compression/diffvax_optimization-free_image_immunization_against_diffusion-based_editing/)  
 
 ## TL;DR
 

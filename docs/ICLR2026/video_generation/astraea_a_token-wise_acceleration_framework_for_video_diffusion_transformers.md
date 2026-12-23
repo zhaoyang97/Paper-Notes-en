@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2f4ca8e0d23c39bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/astraea_a_token-wise_acceleration_framework_for_video_diffusion_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/astraea_a_token-wise_acceleration_framework_for_video_diffusion_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Astraea: A Token-wise Acceleration Framework for Video Diffusion Transformers
 
 **Conference**: ICLR2026  
@@ -22,7 +25,8 @@ content_hash: 2f4ca8e0d23c39bd
 **Paper**: [Project Site](https://astraea-project.github.io/ASTRAEA/)  
 **Code**: Not confirmed to be public  
 **Area**: Video Generation / Video Diffusion Acceleration  
-**Keywords**: Video Diffusion Transformer, token-wise acceleration, sparse attention, token caching, evolutionary search
+**Keywords**: Video Diffusion Transformer, token-wise acceleration, sparse attention, token caching, evolutionary search  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/astraea_a_token-wise_acceleration_framework_for_video_diffusion_transformers/](https://en.papernotes.org/ICLR2026/video_generation/astraea_a_token-wise_acceleration_framework_for_video_diffusion_transformers/)  
 
 ## TL;DR
 Addressing the inference bottlenecks of Video Diffusion Transformers, Astraea proposes a framework comprising token-wise selection, GPU-friendly sparse attention, and evolutionary token budget search, achieving up to 2.4× acceleration on a single GPU and up to 13.2× in multi-GPU scenarios while maintaining generation quality.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e327a225c3373fa5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/object_detection/clip_behaves_like_a_bag-of-words_model_cross-modally_but_not_uni-modally/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/object_detection/clip_behaves_like_a_bag-of-words_model_cross-modally_but_not_uni-modally/) for clean math rendering, diagrams, and cross-venue search.
+
 # CLIP Behaves like a Bag-of-Words Model Cross-modally but not Uni-modally
 
 **Conference**: ICLR 2026  
 **arXiv**: [2502.03566](https://arxiv.org/abs/2502.03566)  
 **Code**: [GitHub](https://github.com/kdariina/CLIP-not-BoW-unimodally)  
 **Area**: Object Detection  
-**Keywords**: CLIP, compositionality, bag-of-words, attribute-object binding, cross-modal alignment
+**Keywords**: CLIP, compositionality, bag-of-words, attribute-object binding, cross-modal alignment  
+**Web**: [https://en.papernotes.org/ICLR2026/object_detection/clip_behaves_like_a_bag-of-words_model_cross-modally_but_not_uni-modally/](https://en.papernotes.org/ICLR2026/object_detection/clip_behaves_like_a_bag-of-words_model_cross-modally_but_not_uni-modally/)  
 
 ## TL;DR
 It is demonstrated through linear probing experiments that CLIP's Bag-of-Words (BoW) behavior originates from cross-modal alignment failure rather than a lack of binding information in the encoders. LABCLIP is proposed, which significantly restores attribute-object binding capabilities by training only a lightweight linear transformation.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e431ecb35eaaac8a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_alignment/measuring_data_diversity_for_instruction_tuning_a_systematic_analysis_and_a_reli/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_alignment/measuring_data_diversity_for_instruction_tuning_a_systematic_analysis_and_a_reli/) for clean math rendering, diagrams, and cross-venue search.
+
 # Measuring Data Diversity for Instruction Tuning: A Systematic Analysis and A Reliable Metric
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.17184](https://arxiv.org/abs/2502.17184)  
 **Code**: [https://github.com/UmeanNever/NovelSum](https://github.com/UmeanNever/NovelSum)  
 **Area**: LLM Alignment / Data Engineering  
-**Keywords**: Data Diversity, instruction tuning, NovelSum, Data Selection, Metric Design
+**Keywords**: Data Diversity, instruction tuning, NovelSum, Data Selection, Metric Design  
+**Web**: [https://en.papernotes.org/ACL2025/llm_alignment/measuring_data_diversity_for_instruction_tuning_a_systematic_analysis_and_a_reli/](https://en.papernotes.org/ACL2025/llm_alignment/measuring_data_diversity_for_instruction_tuning_a_systematic_analysis_and_a_reli/)  
 
 ## TL;DR
 Systematically analyzes the limitations of 11 existing diversity measurement methods and proposes NovelSum—a data diversity metric that simultaneously considers sample uniqueness and information density, achieving a 0.97 correlation with instruction tuning performance.

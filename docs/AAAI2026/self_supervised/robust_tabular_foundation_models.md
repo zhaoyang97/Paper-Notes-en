@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 4e3d2954d7787cf3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/self_supervised/robust_tabular_foundation_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/self_supervised/robust_tabular_foundation_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust Tabular Foundation Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.03307](https://arxiv.org/abs/2512.03307)  
 **Code**: To be confirmed  
 **Area**: Self-Supervised Learning / Tabular Foundation Models
-**Keywords**: tabular foundation model, adversarial training, synthetic data, distributionally robust optimization
+**Keywords**: tabular foundation model, adversarial training, synthetic data, distributionally robust optimization  
+**Web**: [https://en.papernotes.org/AAAI2026/self_supervised/robust_tabular_foundation_models/](https://en.papernotes.org/AAAI2026/self_supervised/robust_tabular_foundation_models/)  
 
 ## TL;DR
 

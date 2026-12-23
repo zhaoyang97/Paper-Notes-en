@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ebc7c5c33888b1f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/interpretability/explainable_melanoma_diagnosis_with_contrastive_learning_and_llm-based_report_ge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/interpretability/explainable_melanoma_diagnosis_with_contrastive_learning_and_llm-based_report_ge/) for clean math rendering, diagrams, and cross-venue search.
+
 # Explainable Melanoma Diagnosis with Contrastive Learning and LLM-based Report Generation
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.06105](https://arxiv.org/abs/2512.06105)  
 **Code**: [https://eattt-wen.github.io/CEFM/](https://eattt-wen.github.io/CEFM/)  
 **Area**: Interpretability
-**Keywords**: Melanoma Diagnosis, Contrastive Learning, Explainable AI, ABCD Rule, Report Generation
+**Keywords**: Melanoma Diagnosis, Contrastive Learning, Explainable AI, ABCD Rule, Report Generation  
+**Web**: [https://en.papernotes.org/AAAI2026/interpretability/explainable_melanoma_diagnosis_with_contrastive_learning_and_llm-based_report_ge/](https://en.papernotes.org/AAAI2026/interpretability/explainable_melanoma_diagnosis_with_contrastive_learning_and_llm-based_report_ge/)  
 
 ## TL;DR
 This paper proposes the CEFM framework, which aligns ViT visual features with ABCD-rule-based clinical features (asymmetry, border, color) via cross-modal contrastive learning, and subsequently employs CLIP and DeepSeek to generate structured diagnostic reports. On the ISIC dataset, the framework achieves 92.79% accuracy and 0.961 AUC, with an expert-rated interpretability score of 4.6/5.

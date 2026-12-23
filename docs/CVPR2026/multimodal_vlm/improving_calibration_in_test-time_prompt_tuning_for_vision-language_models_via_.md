@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b6fb92133c49ff3a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/improving_calibration_in_test-time_prompt_tuning_for_vision-language_models_via_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/improving_calibration_in_test-time_prompt_tuning_for_vision-language_models_via_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Calibration in Test-Time Prompt Tuning for Vision-Language Models via Data-Free Flatness-Aware Prompt Pretraining
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.27715](https://arxiv.org/abs/2604.27715)  
 **Code**: https://github.com/YonseiML/fpp (Yes)  
 **Area**: Multi-modal VLM / Test-time Adaptation / Calibration  
-**Keywords**: CLIP, Test-time Prompt Tuning (TPT), Model Calibration, Flat Minima, Data-free Pretraining
+**Keywords**: CLIP, Test-time Prompt Tuning (TPT), Model Calibration, Flat Minima, Data-free Pretraining  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/improving_calibration_in_test-time_prompt_tuning_for_vision-language_models_via_/](https://en.papernotes.org/CVPR2026/multimodal_vlm/improving_calibration_in_test-time_prompt_tuning_for_vision-language_models_via_/)  
 
 ## TL;DR
 This paper discovers that the essence of "adding regularization to TPT to improve calibration" is pushing the prompt towards the flat minima of the loss surface. Consequently, it proposes FPP—a data-free prompt pretraining framework that positions the initial prompt directly in a flat region. By only replacing the initialization without modifying any TPT procedures, it simultaneously achieves SOTA results in both accuracy and calibration (ECE/SCE).

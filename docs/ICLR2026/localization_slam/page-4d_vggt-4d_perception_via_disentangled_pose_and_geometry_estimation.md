@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ec88ee02f49400e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/localization_slam/page-4d_vggt-4d_perception_via_disentangled_pose_and_geometry_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/localization_slam/page-4d_vggt-4d_perception_via_disentangled_pose_and_geometry_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # PAGE-4D: VGGT-4D Perception via Disentangled Pose and Geometry Estimation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Nfmzp5PBzr](https://openreview.net/forum?id=Nfmzp5PBzr)  
 **Code**: To be confirmed (Paper claims to provide necessary code and demo)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Dynamic scene reconstruction, VGGT, Camera pose estimation, Dynamics-aware mask, Feed-forward 3D model
+**Keywords**: Dynamic scene reconstruction, VGGT, Camera pose estimation, Dynamics-aware mask, Feed-forward 3D model  
+**Web**: [https://en.papernotes.org/ICLR2026/localization_slam/page-4d_vggt-4d_perception_via_disentangled_pose_and_geometry_estimation/](https://en.papernotes.org/ICLR2026/localization_slam/page-4d_vggt-4d_perception_via_disentangled_pose_and_geometry_estimation/)  
 
 ## TL;DR
 PAGE-4D attaches a "Dynamics-Aware Aggregator" to the feed-forward 3D foundation model VGGT. It utilizes a self-supervised dynamic mask to decouple motion information based on the specific task—masking it during pose estimation and amplifying it during geometry reconstruction. Fine-tuning only the middle 10 layers enables VGGT to outperform the original version in pose, depth, and point cloud reconstruction for dynamic scenes.

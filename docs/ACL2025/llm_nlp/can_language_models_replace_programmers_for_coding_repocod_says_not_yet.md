@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: acfe65afbc0968e2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/can_language_models_replace_programmers_for_coding_repocod_says_not_yet/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/can_language_models_replace_programmers_for_coding_repocod_says_not_yet/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can Language Models Replace Programmers for Coding? RepoCod Says 'Not Yet'
 
 **Conference**: ACL2025  
@@ -22,6 +25,7 @@ content_hash: acfe65afbc0968e2
 **Code**: Yes (mentioned in the paper)  
 **Area**: LLM NLP / Code Generation Benchmark  
 **Keywords**: Code Generation, Repository-Level, Benchmark, RAG, LLM Evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/can_language_models_replace_programmers_for_coding_repocod_says_not_yet/](https://en.papernotes.org/ACL2025/llm_nlp/can_language_models_replace_programmers_for_coding_repocod_says_not_yet/)  
 
 ## TL;DR
 

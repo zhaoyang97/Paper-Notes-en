@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 719de775ebb28d76
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multilingual_mt/sasft_sparse_autoencoder-guided_supervised_finetuning_to_mitigate_unexpected_cod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multilingual_mt/sasft_sparse_autoencoder-guided_supervised_finetuning_to_mitigate_unexpected_cod/) for clean math rendering, diagrams, and cross-venue search.
+
 # SASFT: Sparse Autoencoder-guided Supervised Finetuning to Mitigate Unexpected Code-Switching in LLMs
 
 ## Basic Information
@@ -18,6 +21,7 @@ content_hash: 719de775ebb28d76
 - **Code**: [GitHub](https://github.com/Aatrox103/SASFT)
 - **Area**: Natural Language Processing / Large Language Models
 - **Keywords**: Code-Switching, Sparse Autoencoder, Multilingual LLMs, SFT, Language Features
+- **Web**: [https://en.papernotes.org/ICLR2026/multilingual_mt/sasft_sparse_autoencoder-guided_supervised_finetuning_to_mitigate_unexpected_cod/](https://en.papernotes.org/ICLR2026/multilingual_mt/sasft_sparse_autoencoder-guided_supervised_finetuning_to_mitigate_unexpected_cod/)
 
 ## TL;DR
 

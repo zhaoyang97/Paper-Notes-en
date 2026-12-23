@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5947f2fccac2e0c2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/revisual-r1_advancing_multimodal_reasoning_from_optimized_cold_start_to_staged_r/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/revisual-r1_advancing_multimodal_reasoning_from_optimized_cold_start_to_staged_r/) for clean math rendering, diagrams, and cross-venue search.
+
 # ReVisual-R1: Advancing Multimodal Reasoning from Optimized Cold Start to Staged Reinforcement Learning
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=NTo6f6GENJ](https://openreview.net/forum?id=NTo6f6GENJ)  
 **Code**: https://github.com/CSfufu/Revisual-R1  
 **Area**: Multimodal VLM / LLM Reasoning  
-**Keywords**: Multimodal Reasoning, Cold Start, Reinforcement Learning, GRPO, Curriculum Training
+**Keywords**: Multimodal Reasoning, Cold Start, Reinforcement Learning, GRPO, Curriculum Training  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/revisual-r1_advancing_multimodal_reasoning_from_optimized_cold_start_to_staged_r/](https://en.papernotes.org/ICLR2026/vlm_reasoning/revisual-r1_advancing_multimodal_reasoning_from_optimized_cold_start_to_staged_r/)  
 
 ## TL;DR
 This paper systematically deconstructs the training pipeline of Multimodal Large Language Models (MLLMs). It discovers that a three-stage curriculum—consisting of "high-difficulty text-only cold start + multimodal RL + text RL"—is the key to activating complex reasoning. Furthermore, it proposes the PAD sampling mechanism to address "gradient stagnation" in multimodal GRPO. ReVisual-R1-7B achieves open-source SOTA across nine reasoning benchmarks, even surpassing GPT-4o.

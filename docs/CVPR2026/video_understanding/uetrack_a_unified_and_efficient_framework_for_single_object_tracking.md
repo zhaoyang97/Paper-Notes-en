@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f9a6697639262cd8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/uetrack_a_unified_and_efficient_framework_for_single_object_tracking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/uetrack_a_unified_and_efficient_framework_for_single_object_tracking/) for clean math rendering, diagrams, and cross-venue search.
+
 # UETrack: A Unified and Efficient Framework for Single Object Tracking
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.01412](https://arxiv.org/abs/2603.01412)  
 **Code**: [https://github.com/kangben258/UETrack](https://github.com/kangben258/UETrack)  
 **Area**: Video Understanding  
-**Keywords**: single object tracking, multi-modal tracking, mixture of experts, knowledge distillation, efficient inference
+**Keywords**: single object tracking, multi-modal tracking, mixture of experts, knowledge distillation, efficient inference  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/uetrack_a_unified_and_efficient_framework_for_single_object_tracking/](https://en.papernotes.org/CVPR2026/video_understanding/uetrack_a_unified_and_efficient_framework_for_single_object_tracking/)  
 
 ## TL;DR
 

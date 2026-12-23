@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4d8d70d6db2d6f09
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/taming_video_models_for_3d_and_4d_generation_via_zero-shot_camera_control/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/taming_video_models_for_3d_and_4d_generation_via_zero-shot_camera_control/) for clean math rendering, diagrams, and cross-venue search.
+
 # Taming Video Models for 3D and 4D Generation via Zero-Shot Camera Control
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 4d8d70d6db2d6f09
 **Code**: [https://worldforge-agi.github.io](https://worldforge-agi.github.io) (Project Page)  
 **Area**: Diffusion Models / 3D Vision  
 **Keywords**: Video Diffusion Models, 3D Generation, 4D Generation, Camera Control, Training-free Inference  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/taming_video_models_for_3d_and_4d_generation_via_zero-shot_camera_control/](https://en.papernotes.org/CVPR2026/image_generation/taming_video_models_for_3d_and_4d_generation_via_zero-shot_camera_control/)  
 
 ## TL;DR
 WorldForge proposes a completely training-free inference-time guidance framework that transforms pre-trained video diffusion models into 3D/4D generation tools with precise camera trajectory control through three synergistic components: Intra-step Recursive Refinement (IRR), Flow-guided Latent Fusion (FLF), and Dual-path Self-correcting Guidance (DSG), surpassing both training-based and inference-based baselines in trajectory accuracy and perceptual quality.

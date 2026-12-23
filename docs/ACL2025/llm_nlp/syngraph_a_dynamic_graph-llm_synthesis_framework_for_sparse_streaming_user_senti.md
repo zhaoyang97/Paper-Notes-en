@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3537e01671373c50
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/syngraph_a_dynamic_graph-llm_synthesis_framework_for_sparse_streaming_user_senti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/syngraph_a_dynamic_graph-llm_synthesis_framework_for_sparse_streaming_user_senti/) for clean math rendering, diagrams, and cross-venue search.
+
 # SynGraph: A Dynamic Graph-LLM Synthesis Framework for Sparse Streaming User Sentiment Analysis
 
 **Conference**: ACL 2025  
@@ -22,7 +25,8 @@ content_hash: 3537e01671373c50
 **Authors**: Xin Zhang (Manchester), Qiyu Wei (Manchester), Yingjie Zhu (HIT), Linhai Zhang (KCL), Deyu Zhou (SEU), Sophia Ananiadou (Manchester)
 **Code**: Not released  
 **Area**: LLM (Other)  
-**Keywords**: Streaming Sentiment Analysis, Data Sparsity, Dynamic Graphs, LLM Data Augmentation, User Modeling
+**Keywords**: Streaming Sentiment Analysis, Data Sparsity, Dynamic Graphs, LLM Data Augmentation, User Modeling  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/syngraph_a_dynamic_graph-llm_synthesis_framework_for_sparse_streaming_user_senti/](https://en.papernotes.org/ACL2025/llm_nlp/syngraph_a_dynamic_graph-llm_synthesis_framework_for_sparse_streaming_user_senti/)  
 
 ## TL;DR
 

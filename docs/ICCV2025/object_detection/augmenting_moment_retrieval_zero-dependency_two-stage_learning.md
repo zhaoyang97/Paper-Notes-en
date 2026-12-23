@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4eed68c81d03a4b5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/object_detection/augmenting_moment_retrieval_zero-dependency_two-stage_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/object_detection/augmenting_moment_retrieval_zero-dependency_two-stage_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Augmenting Moment Retrieval: Zero-Dependency Two-Stage Learning
 
 **Conference**: ICCV 2025
 **arXiv**: [2510.19622](https://arxiv.org/abs/2510.19622)  
 **Code**: [https://github.com/SooLab/AMR](https://github.com/SooLab/AMR)  
 **Area**: Object Detection
-**Keywords**: Moment Retrieval, Data Augmentation, Knowledge Distillation, DETR, Video Temporal Grounding
+**Keywords**: Moment Retrieval, Data Augmentation, Knowledge Distillation, DETR, Video Temporal Grounding  
+**Web**: [https://en.papernotes.org/ICCV2025/object_detection/augmenting_moment_retrieval_zero-dependency_two-stage_learning/](https://en.papernotes.org/ICCV2025/object_detection/augmenting_moment_retrieval_zero-dependency_two-stage_learning/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 147312d2752a104d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/effectmaker_unifying_reasoning_and_generation_for_customized_visual_effect_creat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/effectmaker_unifying_reasoning_and_generation_for_customized_visual_effect_creat/) for clean math rendering, diagrams, and cross-venue search.
+
 # EffectMaker: Unifying Reasoning and Generation for Customized Visual Effect Creation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yang_EffectMaker_Unifying_Reasoning_and_Generation_for_Customized_Visual_Effect_Creation_CVPR_2026_paper.html)  
 **Code**: [Project Page](https://effectmaker.github.io)  
 **Area**: Video Generation  
-**Keywords**: Visual Effect Generation, Reference-driven, MLLM Reasoning, Diffusion Transformer, In-context Learning
+**Keywords**: Visual Effect Generation, Reference-driven, MLLM Reasoning, Diffusion Transformer, In-context Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/effectmaker_unifying_reasoning_and_generation_for_customized_visual_effect_creat/](https://en.papernotes.org/CVPR2026/video_generation/effectmaker_unifying_reasoning_and_generation_for_customized_visual_effect_creat/)  
 
 ## TL;DR
 EffectMaker reformulates "visual effects (VFX) generation" as a **reference-driven** task. Given a reference video with visual effects and a target image, an MLLM first understands and reasons about how to adapt the effect to the new subject. Then, a video DiT extracts fine-grained visual cues from the reference video through in-context learning. This forms a dual "semantic-visual" guidance that transfers the effects to the target image and generates consistent videos **without requiring separate LoRA fine-tuning for each effect**.

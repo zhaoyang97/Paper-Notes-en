@@ -14,12 +14,16 @@ date: 2026-11-08
 content_hash: a1a968ba9d83f425
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/model_compression/scaling_laws_for_mixed_quantization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/model_compression/scaling_laws_for_mixed_quantization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling Laws for Mixed Quantization
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.142/)  
 **Area**: Model Compression  
 **Keywords**: mixed-precision quantization, scaling laws, block granularity, post-training quantization, deployment optimization  
+**Web**: [https://en.papernotes.org/EMNLP2026/model_compression/scaling_laws_for_mixed_quantization/](https://en.papernotes.org/EMNLP2026/model_compression/scaling_laws_for_mixed_quantization/)  
 
 ## TL;DR
 Presents the first unified scaling law for post-training mixed-precision quantization in large language models, modeling perplexity degradation as a separable multiplicative function of model parameter count, low-precision parameter ratio, and block size, establishing that larger models tolerate higher low-precision ratios while the absolute loss benefit of fine-grained block scaling diminishes with scale.

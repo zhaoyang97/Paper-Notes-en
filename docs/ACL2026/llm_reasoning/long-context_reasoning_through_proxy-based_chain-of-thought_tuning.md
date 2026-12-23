@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0929ad17239a601d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/long-context_reasoning_through_proxy-based_chain-of-thought_tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/long-context_reasoning_through_proxy-based_chain-of-thought_tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Long-Context Reasoning Through Proxy-Based Chain-of-Thought Tuning
 
 **Conference**: ACL2026  
@@ -22,6 +25,7 @@ content_hash: 0929ad17239a601d
 **Code**: https://github.com/oaimli/ProxyCoT  
 **Area**: LLM Reasoning / Long Context / Chain-of-Thought  
 **Keywords**: Long-context reasoning, proxy context, CoT distillation, RLVR, ProxyCoT  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/long-context_reasoning_through_proxy-based_chain-of-thought_tuning/](https://en.papernotes.org/ACL2026/llm_reasoning/long-context_reasoning_through_proxy-based_chain-of-thought_tuning/)  
 
 ## TL;DR
 ProxyCoT leverages short yet sufficient proxy contexts to obtain high-quality reasoning trajectories, which are then distilled into full long-context inputs. This approach enables 4B models to significantly improve long-context reasoning on SciTrek, HotpotQA, and Loong while reducing the number of CoT tokens during inference.

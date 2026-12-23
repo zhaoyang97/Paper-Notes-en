@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e0c54370cdb30a66
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/hierarchical_self-attention_generalizing_neural_attention_mechanics_to_multi-sca/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/hierarchical_self-attention_generalizing_neural_attention_mechanics_to_multi-sca/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchical Self-Attention: Generalizing Neural Attention Mechanics to Multi-Scale Problems
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.15448](https://arxiv.org/abs/2509.15448)  
 **Code**: N/A (not publicly released)  
 **Area**: Multimodal VLM
-**Keywords**: hierarchical attention, nested signals, multimodal Transformer, information entropy minimization, dynamic programming
+**Keywords**: hierarchical attention, nested signals, multimodal Transformer, information entropy minimization, dynamic programming  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/hierarchical_self-attention_generalizing_neural_attention_mechanics_to_multi-sca/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/hierarchical_self-attention_generalizing_neural_attention_mechanics_to_multi-sca/)  
 
 ## TL;DR
 

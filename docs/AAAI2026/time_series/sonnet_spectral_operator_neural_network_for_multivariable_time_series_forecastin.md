@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 9ac65133ff978735
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/time_series/sonnet_spectral_operator_neural_network_for_multivariable_time_series_forecastin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/time_series/sonnet_spectral_operator_neural_network_for_multivariable_time_series_forecastin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sonnet: Spectral Operator Neural Network for Multivariable Time Series Forecasting
 
 **Conference**: AAAI 2026 (Oral)  
 **arXiv**: [2505.15312](https://arxiv.org/abs/2505.15312)  
 **Code**: [https://github.com/ClaudiaShu/Sonnet](https://github.com/ClaudiaShu/Sonnet)  
 **Area**: Time Series Forecasting  
-**Keywords**: Multivariate time series, spectral analysis, wavelet transform, Koopman operator, spectral coherence attention, exogenous variables
+**Keywords**: Multivariate time series, spectral analysis, wavelet transform, Koopman operator, spectral coherence attention, exogenous variables  
+**Web**: [https://en.papernotes.org/AAAI2026/time_series/sonnet_spectral_operator_neural_network_for_multivariable_time_series_forecastin/](https://en.papernotes.org/AAAI2026/time_series/sonnet_spectral_operator_neural_network_for_multivariable_time_series_forecastin/)  
 
 ## TL;DR
 This paper proposes Sonnet, which maps inputs to the time-frequency domain via learnable wavelet transforms, introduces multivariate coherence-based attention (MVCA) to model inter-variable dependencies, and employs a Koopman operator for stable temporal evolution forecasting. Sonnet achieves state-of-the-art performance on 34 out of 47 forecasting tasks, reducing average MAE by 2.2%.

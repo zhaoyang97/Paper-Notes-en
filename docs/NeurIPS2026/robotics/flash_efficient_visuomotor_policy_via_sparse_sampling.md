@@ -12,6 +12,9 @@ tags:
   - Robot Control
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/flash_efficient_visuomotor_policy_via_sparse_sampling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/flash_efficient_visuomotor_policy_via_sparse_sampling/) for clean math rendering, diagrams, and cross-venue search.
+
 # FLASH: Efficient Visuomotor Policy via Sparse Sampling
 
 **Conference**: NeurIPS 2026  
@@ -19,7 +22,8 @@ tags:
 **Paper**: [https://arxiv.org/abs/2605.15492](https://arxiv.org/abs/2605.15492)  
 **Project Page**: [https://b1ue-jay.github.io/FLASH](https://b1ue-jay.github.io/FLASH)  
 **Area**: Robotics  
-**Keywords**: visuomotor policy, Legendre polynomials, sparse sampling, history-anchored flow matching, torque feedforward control
+**Keywords**: visuomotor policy, Legendre polynomials, sparse sampling, history-anchored flow matching, torque feedforward control  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/flash_efficient_visuomotor_policy_via_sparse_sampling/](https://en.papernotes.org/NeurIPS2026/robotics/flash_efficient_visuomotor_policy_via_sparse_sampling/)  
 
 ## TL;DR
 FLASH parameterizes robot action trajectories into a compact orthogonal Legendre polynomial coefficient space, expands the physical control horizon via temporal sparse sampling, initiates single-step Flow Matching from an informative history polynomial prior, and directly provides analytic velocity feed-forward to dramatically reduce low-level torque tracking errors.

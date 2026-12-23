@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 9ee17f9630780411
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/statistical_deficiency_task_inclusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/statistical_deficiency_task_inclusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Statistical Deficiency for Task Inclusion Estimation
 
 **Conference**: ACL 2025 (Long Paper, acl-long.18)  
@@ -22,6 +25,7 @@ content_hash: 9ee17f9630780411
 **Code**: None  
 **Area**: Task Relationship Modeling / Information Theory / NLP Pipeline  
 **Keywords**: Task Inclusion, Statistical Deficiency, Information Sufficiency, Task Relationship, NLP Pipeline, Mutual Information  
+**Web**: [https://en.papernotes.org/ACL2025/others/statistical_deficiency_task_inclusion/](https://en.papernotes.org/ACL2025/others/statistical_deficiency_task_inclusion/)  
 
 ## TL;DR
 Based on the theory of statistical deficiency, this paper proposes a theory-driven framework for defining and measuring task inclusion relations. Using information sufficiency (IS) as a computable proxy metric, the framework estimates the degree of inclusion between tasks by comparing the intermediate layer representations of fine-tuned models. It successfully reconstructs the hierarchical relationships of a classic NLP pipeline on both synthetic data and real-world NLP tasks.

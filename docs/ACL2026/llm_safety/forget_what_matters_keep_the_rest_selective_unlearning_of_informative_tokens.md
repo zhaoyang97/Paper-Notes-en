@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3d4811329a0daf2b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/forget_what_matters_keep_the_rest_selective_unlearning_of_informative_tokens/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/forget_what_matters_keep_the_rest_selective_unlearning_of_informative_tokens/) for clean math rendering, diagrams, and cross-venue search.
+
 # Forget What Matters, Keep the Rest: Selective Unlearning of Informative Tokens
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.17785](https://arxiv.org/abs/2604.17785)  
 **Code**: None  
 **Area**: LLM Efficiency / Machine Unlearning  
-**Keywords**: Machine Unlearning, Informative Tokens, Entropy-guided, Token Weighting, Selective Unlearning
+**Keywords**: Machine Unlearning, Informative Tokens, Entropy-guided, Token Weighting, Selective Unlearning  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/forget_what_matters_keep_the_rest_selective_unlearning_of_informative_tokens/](https://en.papernotes.org/ACL2026/llm_safety/forget_what_matters_keep_the_rest_selective_unlearning_of_informative_tokens/)  
 
 ## TL;DR
 

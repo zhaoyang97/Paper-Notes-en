@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 816a7c1ee898e467
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/video_generation/camgeo_sparse_camera-conditioned_image-to-video_generation_with_3d_geometry_prio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/video_generation/camgeo_sparse_camera-conditioned_image-to-video_generation_with_3d_geometry_prio/) for clean math rendering, diagrams, and cross-venue search.
+
 # CamGeo: Sparse Camera-Conditioned Image-to-Video Generation with 3D Geometry Prior
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.30895](https://arxiv.org/abs/2605.30895)  
 **Code**: To be confirmed  
 **Area**: Video Generation / 3D Vision / Knowledge Distillation  
-**Keywords**: Image-to-Video Generation, Sparse Camera Conditioning, 3D Geometry Prior, Training-Only Distillation
+**Keywords**: Image-to-Video Generation, Sparse Camera Conditioning, 3D Geometry Prior, Training-Only Distillation  
+**Web**: [https://en.papernotes.org/ICML2026/video_generation/camgeo_sparse_camera-conditioned_image-to-video_generation_with_3d_geometry_prio/](https://en.papernotes.org/ICML2026/video_generation/camgeo_sparse_camera-conditioned_image-to-video_generation_with_3d_geometry_prio/)  
 
 ## TL;DR
 CamGeo distills 3D geometric knowledge from a pre-trained 3D video model (VGGT) through **training-only distillation**. By providing supervision signals only during the training phase, the diffusion model generates high-quality videos with geometric consistency and smooth motion under **sparse camera inputs**, while VGGT is completely removed during inference to maintain efficiency.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e4ee805ff46757bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/precisecache_precise_feature_caching_for_efficient_and_high-fidelity_video_gener/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/precisecache_precise_feature_caching_for_efficient_and_high-fidelity_video_gener/) for clean math rendering, diagrams, and cross-venue search.
+
 # PreciseCache: Precise Feature Caching for Efficient and High-fidelity Video Generation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.00976](https://arxiv.org/abs/2603.00976)  
 **Code**: None  
 **Area**: Video Generation/Inference Acceleration  
-**Keywords**: Feature caching, video diffusion, low-frequency difference, step-level caching, block-level caching
+**Keywords**: Feature caching, video diffusion, low-frequency difference, step-level caching, block-level caching  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/precisecache_precise_feature_caching_for_efficient_and_high-fidelity_video_gener/](https://en.papernotes.org/ICLR2026/video_generation/precisecache_precise_feature_caching_for_efficient_and_high-fidelity_video_gener/)  
 
 ## TL;DR
 

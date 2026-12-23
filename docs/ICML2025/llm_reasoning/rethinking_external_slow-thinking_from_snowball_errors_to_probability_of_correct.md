@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 120cfa909231f8b8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_reasoning/rethinking_external_slow-thinking_from_snowball_errors_to_probability_of_correct/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_reasoning/rethinking_external_slow-thinking_from_snowball_errors_to_probability_of_correct/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking External Slow-Thinking: From Snowball Errors to Probability of Correct Reasoning
 
 **Conference**: ICML 2025  
 **arXiv**: [2501.15602](https://arxiv.org/abs/2501.15602)  
 **Code**: [ZyGan1999/Snowball-Errors-and-Probability](https://github.com/ZyGan1999/Snowball-Errors-and-Probability)  
 **Area**: LLM Reasoning  
-**Keywords**: Test-time scaling, snowball errors, information theory, Best-of-N, MCTS
+**Keywords**: Test-time scaling, snowball errors, information theory, Best-of-N, MCTS  
+**Web**: [https://en.papernotes.org/ICML2025/llm_reasoning/rethinking_external_slow-thinking_from_snowball_errors_to_probability_of_correct/](https://en.papernotes.org/ICML2025/llm_reasoning/rethinking_external_slow-thinking_from_snowball_errors_to_probability_of_correct/)  
 
 ## TL;DR
 This work systematically analyzes the "snowball error" phenomenon in LLM reasoning from an information-theoretic perspective, establishes a theoretical link between snowball errors and the probability of correct reasoning, and demonstrates that external slow-thinking methods (e.g., BoN, MCTS) inherently mitigate error accumulation by scaling search width. Both theoretically and experimentally, it is proven that the effectiveness of these methods primarily depends on the total inference budget and the reliability of the reward function rather than the search framework itself.

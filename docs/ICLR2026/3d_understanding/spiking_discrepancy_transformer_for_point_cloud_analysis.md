@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fe7a712a20241c9b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_understanding/spiking_discrepancy_transformer_for_point_cloud_analysis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_understanding/spiking_discrepancy_transformer_for_point_cloud_analysis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spiking Discrepancy Transformer for Point Cloud Analysis
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=7Brnh0aNFn](https://openreview.net/forum?id=7Brnh0aNFn)  
 **Code**: None  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Spiking Neural Networks, Point Cloud Analysis, Spiking Transformer, Spiking Discrepancy Attention, Energy Efficiency
+**Keywords**: Spiking Neural Networks, Point Cloud Analysis, Spiking Transformer, Spiking Discrepancy Attention, Energy Efficiency  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_understanding/spiking_discrepancy_transformer_for_point_cloud_analysis/](https://en.papernotes.org/ICLR2026/3d_understanding/spiking_discrepancy_transformer_for_point_cloud_analysis/)  
 
 ## TL;DR
 To address the issues in Spiking Neural Networks (SNNs) for point cloud analysis, where "dot-product attention tends to smooth edges and struggles to model local and global features simultaneously," this paper proposes using the **discrepancy** between spike sequences instead of dot-product similarity as the attention mechanism. Combined with a spatial-aware spiking neuron that injects coordinates into the initial membrane potential, the hierarchical Spiking Discrepancy Transformer achieves SOTA within the SNN domain, with energy consumption at only a few percent of ANN SOTA.

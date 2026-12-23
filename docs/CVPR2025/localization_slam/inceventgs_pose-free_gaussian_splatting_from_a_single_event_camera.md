@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 55f344bd175755d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/localization_slam/inceventgs_pose-free_gaussian_splatting_from_a_single_event_camera/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/localization_slam/inceventgs_pose-free_gaussian_splatting_from_a_single_event_camera/) for clean math rendering, diagrams, and cross-venue search.
+
 # IncEventGS: Pose-Free Gaussian Splatting from a Single Event Camera
 
 **Conference**: CVPR 2025  
 **arXiv**: [2410.08107](https://arxiv.org/abs/2410.08107)  
 **Code**: [https://github.com/WU-CVGL/IncEventGS](https://github.com/WU-CVGL/IncEventGS)  
 **Area**: Geometric Matching & Localization  
-**Keywords**: Event Camera, 3D Gaussian Splatting, Incremental Reconstruction, Visual Odometry, SLAM
+**Keywords**: Event Camera, 3D Gaussian Splatting, Incremental Reconstruction, Visual Odometry, SLAM  
+**Web**: [https://en.papernotes.org/CVPR2025/localization_slam/inceventgs_pose-free_gaussian_splatting_from_a_single_event_camera/](https://en.papernotes.org/CVPR2025/localization_slam/inceventgs_pose-free_gaussian_splatting_from_a_single_event_camera/)  
 
 ## TL;DR
 

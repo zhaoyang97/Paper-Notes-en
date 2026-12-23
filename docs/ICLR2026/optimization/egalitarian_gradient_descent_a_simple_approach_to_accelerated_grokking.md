@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c342eec49dff7268
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/egalitarian_gradient_descent_a_simple_approach_to_accelerated_grokking/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/egalitarian_gradient_descent_a_simple_approach_to_accelerated_grokking/) for clean math rendering, diagrams, and cross-venue search.
+
 # Egalitarian Gradient Descent: A Simple Approach to Accelerated Grokking
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: c342eec49dff7268
 **Code**: https://github.com/asahebpa/Egalitarian-Gradient-Descent (Official)  
 **Area**: optimization  
 **Keywords**: Grokking, Gradient Spectral Normalization, Fisher Preconditioning, Randomized SVD, Generalization Delay  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/egalitarian_gradient_descent_a_simple_approach_to_accelerated_grokking/](https://en.papernotes.org/ICLR2026/optimization/egalitarian_gradient_descent_a_simple_approach_to_accelerated_grokking/)  
 
 ## TL;DR
 The paper attributes the long plateau in grokking to the severe imbalance of the gradient spectrum and proposes EGD: leveling the update speed across different singular directions without changing the primary gradient direction, thereby significantly compressing the "memorization-then-generalization" delay into a few epochs.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8d292b1df1673309
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/code_intelligence/reposhapley_shapley-enhanced_context_filtering_for_repository-level_code_complet/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/code_intelligence/reposhapley_shapley-enhanced_context_filtering_for_repository-level_code_complet/) for clean math rendering, diagrams, and cross-venue search.
+
 # RepoShapley: Shapley-Enhanced Context Filtering for Repository-Level Code Completion
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2601.03378](https://arxiv.org/abs/2601.03378)  
 **Code**: [github](https://github.com/yuhuo03/RepoShapley)  
 **Area**: Information Retrieval / Code Completion  
-**Keywords**: Shapley Value, Context Filtering, Repository-Level Code Completion, Retrieval-Augmented Generation, Coalitional Game
+**Keywords**: Shapley Value, Context Filtering, Repository-Level Code Completion, Retrieval-Augmented Generation, Coalitional Game  
+**Web**: [https://en.papernotes.org/ACL2026/code_intelligence/reposhapley_shapley-enhanced_context_filtering_for_repository-level_code_complet/](https://en.papernotes.org/ACL2026/code_intelligence/reposhapley_shapley-enhanced_context_filtering_for_repository-level_code_complet/)  
 
 ## TL;DR
 

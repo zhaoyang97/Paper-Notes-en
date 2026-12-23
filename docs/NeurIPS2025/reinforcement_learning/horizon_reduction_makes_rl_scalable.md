@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 07fcd72cdeafe3cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/horizon_reduction_makes_rl_scalable/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/horizon_reduction_makes_rl_scalable/) for clean math rendering, diagrams, and cross-venue search.
+
 # Horizon Reduction Makes RL Scalable
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.04168](https://arxiv.org/abs/2506.04168)  
 **Code**: None  
 **Area**: Reinforcement Learning
-**Keywords**: offline RL, scalability, horizon reduction, hierarchical RL, goal-conditioned RL
+**Keywords**: offline RL, scalability, horizon reduction, hierarchical RL, goal-conditioned RL  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/horizon_reduction_makes_rl_scalable/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/horizon_reduction_makes_rl_scalable/)  
 
 ## TL;DR
 

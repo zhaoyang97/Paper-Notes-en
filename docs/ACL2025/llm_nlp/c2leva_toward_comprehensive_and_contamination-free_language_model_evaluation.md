@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b9d455bbeb900f79
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/c2leva_toward_comprehensive_and_contamination-free_language_model_evaluation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/c2leva_toward_comprehensive_and_contamination-free_language_model_evaluation/) for clean math rendering, diagrams, and cross-venue search.
+
 # C²LEVA: Toward Comprehensive and Contamination-Free Language Model Evaluation
 
 **Conference**: ACL 2025 (Findings)  
 **arXiv**: [2412.04947](https://arxiv.org/abs/2412.04947)  
 **Code**: Yes (Project Page)  
 **Area**: LLM/NLP  
-**Keywords**: Language Model Evaluation, Data Contamination, Bilingual Benchmark, Test Data Renewal, Evaluation Credibility
+**Keywords**: Language Model Evaluation, Data Contamination, Bilingual Benchmark, Test Data Renewal, Evaluation Credibility  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/c2leva_toward_comprehensive_and_contamination-free_language_model_evaluation/](https://en.papernotes.org/ACL2025/llm_nlp/c2leva_toward_comprehensive_and_contamination-free_language_model_evaluation/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b437b07ed973e2af
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/robotics/urbannav_learning_language-guided_urban_navigation_from_web-scale_human_trajecto/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/robotics/urbannav_learning_language-guided_urban_navigation_from_web-scale_human_trajecto/) for clean math rendering, diagrams, and cross-venue search.
+
 # UrbanNav: Learning Language-Guided Urban Navigation from Web-Scale Human Trajectories
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.09607](https://arxiv.org/abs/2512.09607)  
 **Code**: [https://github.com/CASIA-IVA-Lab/UrbanNav](https://github.com/CASIA-IVA-Lab/UrbanNav)  
 **Area**: Robotics
-**Keywords**: Urban Navigation, Language Guidance, Large-Scale Web Video, Imitation Learning, Landmark Detection
+**Keywords**: Urban Navigation, Language Guidance, Large-Scale Web Video, Imitation Learning, Landmark Detection  
+**Web**: [https://en.papernotes.org/AAAI2026/robotics/urbannav_learning_language-guided_urban_navigation_from_web-scale_human_trajecto/](https://en.papernotes.org/AAAI2026/robotics/urbannav_learning_language-guided_urban_navigation_from_web-scale_human_trajecto/)  
 
 ## TL;DR
 

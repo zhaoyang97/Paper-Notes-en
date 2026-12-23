@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 087bba0050780a3b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/compressed-domain-aware_online_video_super-resolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/compressed-domain-aware_online_video_super-resolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Compressed-Domain-Aware Online Video Super-Resolution
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.07694](https://arxiv.org/abs/2603.07694)  
 **Code**: [https://github.com/sspBIT/CDA-VSR](https://github.com/sspBIT/CDA-VSR)  
 **Area**: Video Generation  
-**Keywords**: Online Video Super-Resolution, Compressed Domain Information, Motion Vectors, Deformable Alignment, Frame-Type Awareness
+**Keywords**: Online Video Super-Resolution, Compressed Domain Information, Motion Vectors, Deformable Alignment, Frame-Type Awareness  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/compressed-domain-aware_online_video_super-resolution/](https://en.papernotes.org/CVPR2026/video_generation/compressed-domain-aware_online_video_super-resolution/)  
 
 ## TL;DR
 CDA-VSR proposes leveraging video compressed domain information (motion vectors, residual maps, and frame types) to guide three key stages of online video super-resolution: motion-vector-guided deformable alignment for efficient and precise registration, residual-map-gated fusion to suppress misaligned regions, and frame-type-aware reconstruction for adaptive computational resource allocation. It achieves optimal PSNR on REDS4 at 93 FPS (>2x the speed of SOTA).

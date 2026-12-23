@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f895e73790546b29
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/graph_learning/dynamic_bundling_with_large_language_models_for_zero-shot_inference_on_text-attr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/graph_learning/dynamic_bundling_with_large_language_models_for_zero-shot_inference_on_text-attr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dynamic Bundling with Large Language Models for Zero-Shot Inference on Text-Attributed Graphs
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.17599](https://arxiv.org/abs/2505.17599)  
 **Code**: None  
 **Area**: Graph Learning
-**Keywords**: Text-Attributed Graphs, Zero-Shot Inference, LLM, Graph Neural Networks, Bundle Supervision
+**Keywords**: Text-Attributed Graphs, Zero-Shot Inference, LLM, Graph Neural Networks, Bundle Supervision  
+**Web**: [https://en.papernotes.org/NeurIPS2025/graph_learning/dynamic_bundling_with_large_language_models_for_zero-shot_inference_on_text-attr/](https://en.papernotes.org/NeurIPS2025/graph_learning/dynamic_bundling_with_large_language_models_for_zero-shot_inference_on_text-attr/)  
 
 ## TL;DR
 DENSE proposes a "text bundling" strategy that packages textually and topologically/semantically similar nodes into bundles, queries LLMs for bundle-level labels, supervises GNN training via entropy-based and ranking-based losses, and dynamically refines bundles to exclude noisy nodes. It achieves comprehensive zero-shot inference improvements over GPT-4o and graph foundation models across 10 TAG datasets.

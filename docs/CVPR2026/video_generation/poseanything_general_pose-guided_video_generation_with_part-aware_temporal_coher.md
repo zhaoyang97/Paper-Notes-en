@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0cf7cd2a184d7dd9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/poseanything_general_pose-guided_video_generation_with_part-aware_temporal_coher/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/poseanything_general_pose-guided_video_generation_with_part-aware_temporal_coher/) for clean math rendering, diagrams, and cross-venue search.
+
 # PoseAnything: General Pose-guided Video Generation with Part-aware Temporal Coherence
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_PoseAnything_General_Pose-guided_Video_Generation_with_Part-aware_Temporal_Coherence_CVPR_2026_paper.html)  
 **Code**: None (Project page only: https://ryan-w2024.github.io/project/PoseAnything/)  
 **Area**: Video Generation / Controllable Generation  
-**Keywords**: Pose-guided video generation, General skeleton, Part-level coherence, Decoupled CFG, Camera motion control
+**Keywords**: Pose-guided video generation, General skeleton, Part-level coherence, Decoupled CFG, Camera motion control  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/poseanything_general_pose-guided_video_generation_with_part-aware_temporal_coher/](https://en.papernotes.org/CVPR2026/video_generation/poseanything_general_pose-guided_video_generation_with_part-aware_temporal_coher/)  
 
 ## TL;DR
 PoseAnything enables pose-guided video generation to break free from "human-only" constraints for the first time. Given an initial frame and an arbitrary subject's skeleton sequence, it generates corresponding motion videos. It relies on a "Part-aware Temporal Coherence Module" to refine appearance consistency to local body parts and a "Subject-Camera Motion Decoupled CFG" to achieve independent camera control. The authors release XPose, a dataset of 50,000 non-human pose-video pairs, outperforming SOTA on TikTok (human) and custom non-human benchmarks.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9233686b66800a5d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/quaffure_real-time_quasi-static_neural_hair_simulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/quaffure_real-time_quasi-static_neural_hair_simulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Quaffure: Real-Time Quasi-Static Neural Hair Simulation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.10061](https://arxiv.org/abs/2412.10061)  
 **Code**: None  
 **Area**: Human Understanding  
-**Keywords**: Hair Simulation, Quasi-Static, Self-Supervised Learning, Cosserat Rod Model, Real-Time Inference
+**Keywords**: Hair Simulation, Quasi-Static, Self-Supervised Learning, Cosserat Rod Model, Real-Time Inference  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/quaffure_real-time_quasi-static_neural_hair_simulation/](https://en.papernotes.org/CVPR2025/human_understanding/quaffure_real-time_quasi-static_neural_hair_simulation/)  
 
 ## TL;DR
 

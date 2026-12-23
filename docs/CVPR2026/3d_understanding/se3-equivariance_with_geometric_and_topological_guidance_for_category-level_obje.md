@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eaddc90e5d9ec10b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_understanding/se3-equivariance_with_geometric_and_topological_guidance_for_category-level_obje/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_understanding/se3-equivariance_with_geometric_and_topological_guidance_for_category-level_obje/) for clean math rendering, diagrams, and cross-venue search.
+
 # SE(3)-Equivariance with Geometric and Topological Guidance for Category-Level Object Pose Estimation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Yu_SE3-Equivariance_with_Geometric_and_Topological_Guidance_for_Category-Level_Object_Pose_CVPR_2026_paper.html)  
 **Code**: Not mentioned  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Category-level pose estimation, SE(3)-equivariant, Persistent homology, Point cloud reconstruction, Robotic grasping
+**Keywords**: Category-level pose estimation, SE(3)-equivariant, Persistent homology, Point cloud reconstruction, Robotic grasping  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_understanding/se3-equivariance_with_geometric_and_topological_guidance_for_category-level_obje/](https://en.papernotes.org/CVPR2026/3d_understanding/se3-equivariance_with_geometric_and_topological_guidance_for_category-level_obje/)  
 
 ## TL;DR
 SEGPose is a depth-only (point cloud) category-level 6D object pose estimation method. It is the first to simultaneously introduce geometric features, topological features, and SE(3)-equivariance into pose estimation: persistent homology generates topological labels to guide point cloud reconstruction, while Vector Neuron Networks extract SE(3)-equivariant features to guide the pose prediction head. It outperforms all similar depth-based methods on REAL275 / CAMERA25 and approaches the performance of most RGB-D methods.

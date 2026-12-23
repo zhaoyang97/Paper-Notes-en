@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 77775d3ee831ff31
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/audio_speech/probing_token_spaces_under_generator_shift_in_ai-generated_music_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/audio_speech/probing_token_spaces_under_generator_shift_in_ai-generated_music_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Probing Token Spaces under Generator Shift in AI-Generated Music Detection
 
 **Conference**: ICML2026  
 **arXiv**: [2606.08663](https://arxiv.org/abs/2606.08663)  
 **Code**: https://github.com/MAAP-LAB/CoMoE  
 **Area**: Audio/Speech · AI-Generated Content Detection  
-**Keywords**: AI music detection, neural audio codecs, discrete tokens, generator shift, cross-source generalization
+**Keywords**: AI music detection, neural audio codecs, discrete tokens, generator shift, cross-source generalization  
+**Web**: [https://en.papernotes.org/ICML2026/audio_speech/probing_token_spaces_under_generator_shift_in_ai-generated_music_detection/](https://en.papernotes.org/ICML2026/audio_speech/probing_token_spaces_under_generator_shift_in_ai-generated_music_detection/)  
 
 ## TL;DR
 This paper elevates the **token space** (choice of tokenizer), which was previously treated as a "preprocessing detail" in AI music detection, to a **primary experimental variable**. By fixing the downstream classifier (CoMoE) and swapping only the input tokens, and conducting "source-restricted" evaluations on the newly constructed MoM-open (where only one fake generator is seen during training while others are used for testing), the study demonstrates that different token spaces exhibit massive robustness gaps under generator shift (e.g., X-Codec tokens achieving 89.0% AUC vs. EnCodec tokens at 58.6% on Fake-Udio).

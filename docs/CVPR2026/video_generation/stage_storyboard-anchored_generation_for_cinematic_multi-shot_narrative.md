@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 87a9498504baf5f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_generation/stage_storyboard-anchored_generation_for_cinematic_multi-shot_narrative/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_generation/stage_storyboard-anchored_generation_for_cinematic_multi-shot_narrative/) for clean math rendering, diagrams, and cross-venue search.
+
 # STAGE: Storyboard-Anchored Generation for Cinematic Multi-shot Narrative
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhang_STAGE_Storyboard-Anchored_Generation_for_Cinematic_Multi-shot_Narrative_CVPR_2026_paper.html)  
 **Code**: To be open-sourced (Paper states code/dataset will be public upon acceptance)  
 **Area**: Video Generation / Multi-shot Narrative  
-**Keywords**: Multi-shot video generation, storyboard, start-end frame pairs, shot consistency, cinematic language
+**Keywords**: Multi-shot video generation, storyboard, start-end frame pairs, shot consistency, cinematic language  
+**Web**: [https://en.papernotes.org/CVPR2026/video_generation/stage_storyboard-anchored_generation_for_cinematic_multi-shot_narrative/](https://en.papernotes.org/CVPR2026/video_generation/stage_storyboard-anchored_generation_for_cinematic_multi-shot_narrative/)  
 
 ## TL;DR
 STAGE reformulates "keyframe-based multi-shot video generation" into a storyboard-anchored problem by "predicting a pair of start/end frames for each shot." By using the STEP2 model (multi-shot memory pack + dual encoding + two-stage training) to iteratively generate these pairs and delegating the completion to off-the-shelf I2V models, it significantly outperforms existing end-to-end and keyframe methods in cross-shot consistency and cinematic transitions.

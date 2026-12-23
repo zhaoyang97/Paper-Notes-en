@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 78f753e654946820
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/hierarchical_synthetic_tabular_data_generation_a_hybrid_top-down_and_bottom-up_f/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/hierarchical_synthetic_tabular_data_generation_a_hybrid_top-down_and_bottom-up_f/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchical Synthetic Tabular Data Generation: A Hybrid Top-Down and Bottom-Up Framework
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.28198](https://arxiv.org/abs/2605.28198)  
 **Code**: None  
 **Area**: Synthetic Tabular Data Generation / Multimodal Financial Data / Weak Multimodal Alignment / Controllable Generation  
-**Keywords**: Tabular Synthesis, Top-Down/Bottom-Up, Rule Constraints, LLM as Rule Generator, XGBoost Conditional Generation
+**Keywords**: Tabular Synthesis, Top-Down/Bottom-Up, Rule Constraints, LLM as Rule Generator, XGBoost Conditional Generation  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/hierarchical_synthetic_tabular_data_generation_a_hybrid_top-down_and_bottom-up_f/](https://en.papernotes.org/ICML2026/multimodal_vlm/hierarchical_synthetic_tabular_data_generation_a_hybrid_top-down_and_bottom-up_f/)  
 
 ## TL;DR
 This paper proposes the H-TDBU framework: utilizing LLMs or human-written rules in a top-down path to generate a "logical skeleton" $\mathcal{S}$, while using lightweight bottom-up generators such as RandomForest, XGBoost, or CTGAN to learn "statistical texture" $z$. These components are integrated via a conditional generator $G(z\in\mathcal{Z}\mid\mathcal{S})$ and iteratively refined through a TSTR + XModal feedback loop. On weak multimodal financial benchmarks, it achieves TSTR AUROC superior to pure neural network baselines while maintaining cross-modal consistency.

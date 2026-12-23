@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d76e7cd491110d70
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/osv_one_step_is_enough_for_high-quality_image_to_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/osv_one_step_is_enough_for_high-quality_image_to_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # OSV: One Step is Enough for High-Quality Image to Video Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2409.11367](https://arxiv.org/abs/2409.11367)  
 **Code**: None  
 **Area**: Video Generation  
-**Keywords**: Single-step video generation, Consistency Distillation, Adversarial Training, Video Diffusion Acceleration, GAN
+**Keywords**: Single-step video generation, Consistency Distillation, Adversarial Training, Video Diffusion Acceleration, GAN  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/osv_one_step_is_enough_for_high-quality_image_to_video_generation/](https://en.papernotes.org/CVPR2025/video_generation/osv_one_step_is_enough_for_high-quality_image_to_video_generation/)  
 
 ## TL;DR
 

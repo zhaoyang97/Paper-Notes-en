@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0a5283fdc657dd8e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/robomme_benchmarking_and_understanding_memory_for_robotic_generalist_policies/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/robomme_benchmarking_and_understanding_memory_for_robotic_generalist_policies/) for clean math rendering, diagrams, and cross-venue search.
+
 # RoboMME: Benchmarking and Understanding Memory for Robotic Generalist Policies
 
 **Conference**: ICML 2026  
 **arXiv**: [2603.04639](https://arxiv.org/abs/2603.04639)  
 **Code**: https://robomme.github.io/  
 **Area**: Robotics  
-**Keywords**: Memory augmentation, VLA, Robot benchmark, Long-horizon manipulation, π0.5
+**Keywords**: Memory augmentation, VLA, Robot benchmark, Long-horizon manipulation, π0.5  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/robomme_benchmarking_and_understanding_memory_for_robotic_generalist_policies/](https://en.papernotes.org/ICML2026/robotics/robomme_benchmarking_and_understanding_memory_for_robotic_generalist_policies/)  
 
 ## TL;DR
 RoboMME is the first to systematically map "temporal/spatial/object/procedural" memory from human cognition to 16 long-horizon robotic manipulation tasks (770k high-quality timesteps). By performing a systematic ablation of 14 "memory representation × integration method" combinations on a π0.5 base, it concludes that "Perceptual Memory + AdaLN Modulator" currently offers the best comprehensive trade-off.

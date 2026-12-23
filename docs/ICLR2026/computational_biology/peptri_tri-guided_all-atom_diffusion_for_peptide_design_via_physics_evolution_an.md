@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b365df4f11426f64
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/peptri_tri-guided_all-atom_diffusion_for_peptide_design_via_physics_evolution_an/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/peptri_tri-guided_all-atom_diffusion_for_peptide_design_via_physics_evolution_an/) for clean math rendering, diagrams, and cross-venue search.
+
 # PepTri: Physical, Evolutionary, and Mutual Information Tri-guided All-atom Diffusion Peptide Design
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yQlTgHo1um](https://openreview.net/forum?id=yQlTgHo1um)  
 **Code**: https://github.com/aigensciences/PepTri  
 **Area**: Computational Biology / Diffusion Models / Peptide Design  
-**Keywords**: Peptide Design, All-atom Diffusion, SE(3) Equivariance, Physics-guided, Mutual Information
+**Keywords**: Peptide Design, All-atom Diffusion, SE(3) Equivariance, Physics-guided, Mutual Information  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/peptri_tri-guided_all-atom_diffusion_for_peptide_design_via_physics_evolution_an/](https://en.papernotes.org/ICLR2026/computational_biology/peptri_tri-guided_all-atom_diffusion_for_peptide_design_via_physics_evolution_an/)  
 
 ## TL;DR
 PepTri performs joint diffusion generation of peptide sequences and 3D structures within an SE(3)-equivariant latent space. By injecting physical, evolutionary, and mutual information tri-guidance during the denoising process, it ensures the generated peptides are physically stable, evolutionarily plausible, and sequence-structure consistent, achieving SOTA performance across multiple peptide-protein design benchmarks.

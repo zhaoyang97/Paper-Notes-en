@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8e8aeb7657174ff7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/generalizing_visual_geometry_priors_to_sparse_gaussian_occupancy_prediction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/generalizing_visual_geometry_priors_to_sparse_gaussian_occupancy_prediction/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generalizing Visual Geometry Priors to Sparse Gaussian Occupancy Prediction
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.21552](https://arxiv.org/abs/2602.21552)  
 **Code**: [https://github.com/JuIvyy/GPOcc](https://github.com/JuIvyy/GPOcc)  
 **Area**: Autonomous Driving  
-**Keywords**: Occupancy Prediction, Visual Geometry Priors, Gaussian Representation, Ray Sampling, Streaming Update
+**Keywords**: Occupancy Prediction, Visual Geometry Priors, Gaussian Representation, Ray Sampling, Streaming Update  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/generalizing_visual_geometry_priors_to_sparse_gaussian_occupancy_prediction/](https://en.papernotes.org/CVPR2026/autonomous_driving/generalizing_visual_geometry_priors_to_sparse_gaussian_occupancy_prediction/)  
 
 ## TL;DR
 GPOcc proposes utilizing generalizable visual geometry priors (e.g., VGGT, DepthAnything) for monocular 3D occupancy prediction. By extending surface points inward along camera rays to generate volumetric samples, the method performs probabilistic occupancy inference using sparse Gaussian primitives. It introduces a training-free incremental update strategy for streaming inputs, achieving a +9.99 mIoU gain in monocular settings and +11.79 in streaming settings over the previous SOTA on Occ-ScanNet, while running 2.65x faster under the same depth prior.

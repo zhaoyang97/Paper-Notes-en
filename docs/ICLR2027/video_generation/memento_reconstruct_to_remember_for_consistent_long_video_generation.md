@@ -14,13 +14,17 @@ content_hash: c46fcff7d7a1f1f3
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/video_generation/memento_reconstruct_to_remember_for_consistent_long_video_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/video_generation/memento_reconstruct_to_remember_for_consistent_long_video_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Memento: Reconstruct to Remember for Consistent Long Video Generation
 
 **Conference**: ICLR 2027  
 **arXiv**: [2606.14667](https://arxiv.org/abs/2606.14667)  
 **OpenReview**: [https://openreview.net/forum?id=rW0pCo2qvE](https://openreview.net/forum?id=rW0pCo2qvE)  
 **Area**: Video Generation  
-**Keywords**: long video generation, multi-shot storytelling, subject consistency, memory mechanism, autoregressive diffusion model
+**Keywords**: long video generation, multi-shot storytelling, subject consistency, memory mechanism, autoregressive diffusion model  
+**Web**: [https://en.papernotes.org/ICLR2027/video_generation/memento_reconstruct_to_remember_for_consistent_long_video_generation/](https://en.papernotes.org/ICLR2027/video_generation/memento_reconstruct_to_remember_for_consistent_long_video_generation/)  
 
 ## TL;DR
 Memento introduces an auxiliary memory-based subject reconstruction objective alongside a dual-query disentangled memory bank and a pronoun-free subject-aware data curation pipeline, substantially improving cross-shot and inter-scene subject consistency on a Wan2.2 14B autoregressive backbone and scaling to 5-minute narrative videos.

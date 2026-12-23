@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 9341ffedb647243d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/binaryattention_one-bit_qk-attention_for_vision_and_diffusion_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/binaryattention_one-bit_qk-attention_for_vision_and_diffusion_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # BinaryAttention: One-Bit QK-Attention for Vision and Diffusion Transformers
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.09582](https://arxiv.org/abs/2603.09582)  
 **Code**: [EdwardChasel/BinaryAttention](https://github.com/EdwardChasel/BinaryAttention)  
 **Area**: Model Compression  
-**Keywords**: attention quantization, binary quantization, vision transformer, diffusion transformer, 1-bit attention, FlashAttention
+**Keywords**: attention quantization, binary quantization, vision transformer, diffusion transformer, 1-bit attention, FlashAttention  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/binaryattention_one-bit_qk-attention_for_vision_and_diffusion_transformers/](https://en.papernotes.org/CVPR2026/model_compression/binaryattention_one-bit_qk-attention_for_vision_and_diffusion_transformers/)  
 
 ## TL;DR
 

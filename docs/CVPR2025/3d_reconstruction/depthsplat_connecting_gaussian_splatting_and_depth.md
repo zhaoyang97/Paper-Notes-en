@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1ac765a72fa9f2c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/depthsplat_connecting_gaussian_splatting_and_depth/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/depthsplat_connecting_gaussian_splatting_and_depth/) for clean math rendering, diagrams, and cross-venue search.
+
 # DepthSplat: Connecting Gaussian Splatting and Depth
 
 **Conference**: CVPR 2025  
 **arXiv**: [2410.13862](https://arxiv.org/abs/2410.13862)  
 **Code**: [https://github.com/cvg/depthsplat](https://github.com/cvg/depthsplat)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Gaussian Splatting, depth estimation, multi-view reconstruction, feed-forward 3D reconstruction, monocular depth prior
+**Keywords**: Gaussian Splatting, depth estimation, multi-view reconstruction, feed-forward 3D reconstruction, monocular depth prior  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/depthsplat_connecting_gaussian_splatting_and_depth/](https://en.papernotes.org/CVPR2025/3d_reconstruction/depthsplat_connecting_gaussian_splatting_and_depth/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e5cac738bad01ed7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/meshflow_efficient_artistic_mesh_generation_via_meshvae_and_flow-based_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/meshflow_efficient_artistic_mesh_generation_via_meshvae_and_flow-based_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # MeshFlow: Efficient Artistic Mesh Generation via MeshVAE and Flow-based Diffusion Transformer
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_MeshFlow_Efficient_Artistic_Mesh_Generation_via_MeshVAE_and_Flow-based_Diffusion_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: 3D Generation & Editing  
-**Keywords**: Artist-level mesh generation, MeshVAE, Rectified Flow, Continuous latent space, Non-autoregressive
+**Keywords**: Artist-level mesh generation, MeshVAE, Rectified Flow, Continuous latent space, Non-autoregressive  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/meshflow_efficient_artistic_mesh_generation_via_meshvae_and_flow-based_diffusion/](https://en.papernotes.org/CVPR2026/3d_generation/meshflow_efficient_artistic_mesh_generation_via_meshvae_and_flow-based_diffusion/)  
 
 ## TL;DR
 MeshFlow employs a MeshVAE that encodes vertex positions, normals, and "discrete connectivity" entirely into a **continuous latent space**. Combined with a Rectified Flow diffusion Transformer, it **parallelly** generates all vertices and edges, producing artist-level triangular meshes in approximately 1 second—about 18x faster than the fastest autoregressive generators while avoiding quantization errors.

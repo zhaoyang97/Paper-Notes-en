@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 094af15b1d032f41
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/mllmsplat_a_2d_mllm-powered_framework_for_3d_gaussian_splatting_understanding_ge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/mllmsplat_a_2d_mllm-powered_framework_for_3d_gaussian_splatting_understanding_ge/) for clean math rendering, diagrams, and cross-venue search.
+
 # MLLMSplat: A 2D MLLM-Powered Framework for 3D Gaussian Splatting Understanding, Generation, and Editing
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xiu_MLLMSplat_A_2D_MLLM-Powered_Framework_for_3D_Gaussian_Splatting_Understanding_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D Gaussian Splatting, Multimodal Large Model, 3DGS tokenizer, Latent Diffusion, Feedforward Editing
+**Keywords**: 3D Gaussian Splatting, Multimodal Large Model, 3DGS tokenizer, Latent Diffusion, Feedforward Editing  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/mllmsplat_a_2d_mllm-powered_framework_for_3d_gaussian_splatting_understanding_ge/](https://en.papernotes.org/CVPR2026/3d_generation/mllmsplat_a_2d_mllm-powered_framework_for_3d_gaussian_splatting_understanding_ge/)  
 
 ## TL;DR
 MLLMSplat integrates an off-the-shelf 2D Multimodal Large Language Model (OmniGen2) into 3DGS with almost frozen weights. It employs a training-free 3DGS tokenizer to enable scene **understanding**, utilizes a dual rotary position encoding and a dual-stream decoder to guide its 2D latent diffuser for 3D-consistent Gaussian **generation**, and transfers image-editing capabilities to single-forward 3DGS **editing** via a novel view extrapolation proxy task, achieving SOTA across all three tasks.

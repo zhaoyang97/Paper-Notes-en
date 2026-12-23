@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: caf8e37e35b85105
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/think_outside_the_policy_in-context_steered_policy_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/think_outside_the_policy_in-context_steered_policy_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Think Outside the Policy: In-Context Steered Policy Optimization
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2510.26519](https://arxiv.org/abs/2510.26519)  
 **Code**: [GitHub](https://github.com/Celine-hxy/ICPO)  
 **Area**: LLM Reasoning / Reinforcement Learning  
-**Keywords**: Reinforcement Learning, In-Context Steering, Policy Optimization, Exploration Enhancement, Mathematical Reasoning
+**Keywords**: Reinforcement Learning, In-Context Steering, Policy Optimization, Exploration Enhancement, Mathematical Reasoning  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/think_outside_the_policy_in-context_steered_policy_optimization/](https://en.papernotes.org/ACL2026/llm_reasoning/think_outside_the_policy_in-context_steered_policy_optimization/)  
 
 ## TL;DR
 

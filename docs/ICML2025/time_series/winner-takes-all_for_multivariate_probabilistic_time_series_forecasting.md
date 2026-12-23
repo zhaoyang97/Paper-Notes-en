@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a033119f71b3eb98
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/time_series/winner-takes-all_for_multivariate_probabilistic_time_series_forecasting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/time_series/winner-takes-all_for_multivariate_probabilistic_time_series_forecasting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Winner-takes-all for Multivariate Probabilistic Time Series Forecasting
 
 **Conference**: ICML2025  
 **arXiv**: [2506.05515](https://arxiv.org/abs/2506.05515)  
 **Code**: [GitHub](https://github.com/Victorletzelter/timeMCL)  
 **Area**: Time Series Forecasting  
-**Keywords**: Probabilistic Time Series Forecasting, Winner-Takes-All, Multiple Choice Learning, Functional Quantization, Multimodal Distribution
+**Keywords**: Probabilistic Time Series Forecasting, Winner-Takes-All, Multiple Choice Learning, Functional Quantization, Multimodal Distribution  
+**Web**: [https://en.papernotes.org/ICML2025/time_series/winner-takes-all_for_multivariate_probabilistic_time_series_forecasting/](https://en.papernotes.org/ICML2025/time_series/winner-takes-all_for_multivariate_probabilistic_time_series_forecasting/)  
 
 ## TL;DR
 

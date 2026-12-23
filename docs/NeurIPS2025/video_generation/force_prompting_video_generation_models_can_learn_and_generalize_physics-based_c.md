@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: eadb2b458df5f622
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_generation/force_prompting_video_generation_models_can_learn_and_generalize_physics-based_c/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_generation/force_prompting_video_generation_models_can_learn_and_generalize_physics-based_c/) for clean math rendering, diagrams, and cross-venue search.
+
 # Force Prompting: Video Generation Models Can Learn and Generalize Physics-based Control Signals
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.19386](https://arxiv.org/abs/2505.19386)  
 **Code**: [force-prompting.github.io](https://force-prompting.github.io/) (dataset + code + model weights fully open-sourced)  
 **Area**: Video Generation / Physics-Controllable Generation / World Models
-**Keywords**: force prompting, video generation, physics control, sim2real, CogVideoX
+**Keywords**: force prompting, video generation, physics control, sim2real, CogVideoX  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_generation/force_prompting_video_generation_models_can_learn_and_generalize_physics-based_c/](https://en.papernotes.org/NeurIPS2025/video_generation/force_prompting_video_generation_models_can_learn_and_generalize_physics-based_c/)  
 
 ## TL;DR
 This paper proposes Force Prompting, which uses physical forces (local point forces and global wind forces) as control signals for video generation models. Using only ~15K synthetic training videos (Blender flags and rolling balls) and a single day of training on 4×A100 GPUs, the method achieves remarkable generalization across diverse real-world scenes with varying objects, materials, and geometries, including preliminary mass understanding capabilities.

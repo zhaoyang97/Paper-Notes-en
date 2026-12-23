@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 07512fefca6eaea8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/physics-constrained_fine-tuning_of_flow-matching_models_for_generation_and_inver/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/physics-constrained_fine-tuning_of_flow-matching_models_for_generation_and_inver/) for clean math rendering, diagrams, and cross-venue search.
+
 # Physics-Constrained Fine-Tuning of Flow-Matching Models for Generation and Inverse Problems
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=khBHJz2wcV](https://openreview.net/forum?id=khBHJz2wcV)  
 **Code**: https://github.com/jantauberschmidt/PCFT  
 **Area**: Diffusion Models / Scientific Computing / Generative Models  
-**Keywords**: Flow Matching, PDE Constraints, Adjoint Matching, Inverse Problems, Post-training Fine-tuning
+**Keywords**: Flow Matching, PDE Constraints, Adjoint Matching, Inverse Problems, Post-training Fine-tuning  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/physics-constrained_fine-tuning_of_flow-matching_models_for_generation_and_inver/](https://en.papernotes.org/ICLR2026/physics/physics-constrained_fine-tuning_of_flow-matching_models_for_generation_and_inver/)  
 
 ## TL;DR
 This paper proposes a **post-training framework** that fine-tunes a flow-matching generative model, trained solely on observational data, into a "physics-consistent" model. By using weak-form PDE residuals as rewards and leveraging Adjoint Matching to reformulate fine-tuning as a stochastic optimal control problem, the framework introduces an auxiliary "latent parameter" evolution flow. This allows the model to both generate physical fields satisfying PDEs and invert hidden physical parameters (e.g., material coefficients, source terms) even without "solution-parameter" pairs, effectively solving ill-posed inverse problems.

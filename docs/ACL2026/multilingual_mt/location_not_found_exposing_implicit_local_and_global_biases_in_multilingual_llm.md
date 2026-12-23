@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7f70e5ceeede1b7a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multilingual_mt/location_not_found_exposing_implicit_local_and_global_biases_in_multilingual_llm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multilingual_mt/location_not_found_exposing_implicit_local_and_global_biases_in_multilingual_llm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Location Not Found: Exposing Implicit Local and Global Biases in Multilingual LLMs
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.19292](https://arxiv.org/abs/2604.19292)  
 **Code**: [https://github.com/google-research-datasets/locqa/](https://github.com/google-research-datasets/locqa/)  
 **Area**: Multilingual / Bias Analysis  
-**Keywords**: Multilingual LLMs, Regional Bias, US-centrism, Cultural Localization, Implicit Bias
+**Keywords**: Multilingual LLMs, Regional Bias, US-centrism, Cultural Localization, Implicit Bias  
+**Web**: [https://en.papernotes.org/ACL2026/multilingual_mt/location_not_found_exposing_implicit_local_and_global_biases_in_multilingual_llm/](https://en.papernotes.org/ACL2026/multilingual_mt/location_not_found_exposing_implicit_local_and_global_biases_in_multilingual_llm/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 18dc9b197672bc87
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/immunizing_models_against_harmful_long-horizon_fine-tuning_via_contractive_optim/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/immunizing_models_against_harmful_long-horizon_fine-tuning_via_contractive_optim/) for clean math rendering, diagrams, and cross-venue search.
+
 # Immunizing Models Against Harmful Long-Horizon Fine-Tuning via Contractive Optimization Dynamics
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sarker_Immunizing_Models_Against_Harmful_Long_Horizon_Fine-Tuning_via_Contractive_Optimization_Dynamics_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: Safety  
-**Keywords**: Model Immunization, Harmful Fine-tuning, Contractive Dynamics, Bilevel Optimization, Hessian-Free
+**Keywords**: Model Immunization, Harmful Fine-tuning, Contractive Dynamics, Bilevel Optimization, Hessian-Free  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/immunizing_models_against_harmful_long-horizon_fine-tuning_via_contractive_optim/](https://en.papernotes.org/CVPR2026/llm_safety/immunizing_models_against_harmful_long-horizon_fine-tuning_via_contractive_optim/)  
 
 ## TL;DR
 This paper proposes CLAMP, a model immunization method against "long-horizon harmful fine-tuning." Instead of merely shaping the geometry of initial weights, it "contracts" the attacker's entire optimization trajectory—ensuring each update step is smaller than the last. This provides a closed-form upper bound on the attainable gain from step 0 to infinity. It maintains defenses across classification, generation, and autoregressive models even after thousands of fine-tuning steps, with negligible impact on benign fine-tuning capabilities.

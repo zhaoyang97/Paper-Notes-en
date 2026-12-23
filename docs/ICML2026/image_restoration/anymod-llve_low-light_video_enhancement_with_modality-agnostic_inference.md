@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f38a1dcf742db8ba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_restoration/anymod-llve_low-light_video_enhancement_with_modality-agnostic_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_restoration/anymod-llve_low-light_video_enhancement_with_modality-agnostic_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # AnyMod-LLVE: Low-Light Video Enhancement with Modality-Agnostic Inference
 
 **Conference**: ICML2026  
 **arXiv**: [2606.11186](https://arxiv.org/abs/2606.11186)  
 **Code**: Project page (The paper states "Code and models available", but no specific link is provided)  
 **Area**: Image/Video Restoration  
-**Keywords**: Low-light video enhancement, missing modalities, implicit modality generation, frequency-domain gating, multi-modal pre-training
+**Keywords**: Low-light video enhancement, missing modalities, implicit modality generation, frequency-domain gating, multi-modal pre-training  
+**Web**: [https://en.papernotes.org/ICML2026/image_restoration/anymod-llve_low-light_video_enhancement_with_modality-agnostic_inference/](https://en.papernotes.org/ICML2026/image_restoration/anymod-llve_low-light_video_enhancement_with_modality-agnostic_inference/)  
 
 ## TL;DR
 Addressing the issue where "multi-modal low-light video enhancement collapses when event streams or infrared auxiliary modalities are unavailable during inference," AMNet utilizes a Spatial-Spectral Dual-Gated (S2DG) Translator to generate implicit representations of auxiliary modalities from degraded low-light RGB inputs. Combined with large-scale synthetic multi-modal pre-training, this allows stable enhancement regardless of modality availability during testing—achieving SOTA with RGB-only inference, with further gains when auxiliary modalities are provided.

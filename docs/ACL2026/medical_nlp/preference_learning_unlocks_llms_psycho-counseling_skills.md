@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 82637a112787b46e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/medical_nlp/preference_learning_unlocks_llms_psycho-counseling_skills/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/medical_nlp/preference_learning_unlocks_llms_psycho-counseling_skills/) for clean math rendering, diagrams, and cross-venue search.
+
 # Preference Learning Unlocks LLMs' Psycho-Counseling Skills
 
 **Conference**: ACL 2026  
 **arXiv**: [2502.19731](https://arxiv.org/abs/2502.19731)  
 **Code**: [https://huggingface.co/Psychotherapy-LLM](https://huggingface.co/Psychotherapy-LLM)  
 **Area**: Medical LLM  
-**Keywords**: Psycho-counseling, Preference Learning, Reward Model, DPO, Human Preference Alignment
+**Keywords**: Psycho-counseling, Preference Learning, Reward Model, DPO, Human Preference Alignment  
+**Web**: [https://en.papernotes.org/ACL2026/medical_nlp/preference_learning_unlocks_llms_psycho-counseling_skills/](https://en.papernotes.org/ACL2026/medical_nlp/preference_learning_unlocks_llms_psycho-counseling_skills/)  
 
 ## TL;DR
 

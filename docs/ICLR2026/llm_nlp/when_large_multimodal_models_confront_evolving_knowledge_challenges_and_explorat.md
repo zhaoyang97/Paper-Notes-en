@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a69855f6bec1e771
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/when_large_multimodal_models_confront_evolving_knowledge_challenges_and_explorat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/when_large_multimodal_models_confront_evolving_knowledge_challenges_and_explorat/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Large Multimodal Models Confront Evolving Knowledge: Challenges and Explorations
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.24449](https://arxiv.org/abs/2505.24449)  
 **Code**: None  
 **Area**: LLM (Other)  
-**Keywords**: Large Multimodal Models, Knowledge Injection, Evolving Knowledge, Catastrophic Forgetting, Continual Learning
+**Keywords**: Large Multimodal Models, Knowledge Injection, Evolving Knowledge, Catastrophic Forgetting, Continual Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/when_large_multimodal_models_confront_evolving_knowledge_challenges_and_explorat/](https://en.papernotes.org/ICLR2026/llm_nlp/when_large_multimodal_models_confront_evolving_knowledge_challenges_and_explorat/)  
 
 ## TL;DR
 

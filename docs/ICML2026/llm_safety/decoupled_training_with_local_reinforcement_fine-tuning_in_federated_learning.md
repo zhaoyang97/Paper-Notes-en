@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 63733edced03983c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/decoupled_training_with_local_reinforcement_fine-tuning_in_federated_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/decoupled_training_with_local_reinforcement_fine-tuning_in_federated_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Decoupled Training with Local Reinforcement Fine-Tuning in Federated Learning
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.27900](https://arxiv.org/abs/2605.27900)  
 **Code**: To be confirmed  
 **Area**: Safety  
-**Keywords**: Federated Learning, CLIP, LoRA, GRPO, Decoupled Training
+**Keywords**: Federated Learning, CLIP, LoRA, GRPO, Decoupled Training  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/decoupled_training_with_local_reinforcement_fine-tuning_in_federated_learning/](https://en.papernotes.org/ICML2026/llm_safety/decoupled_training_with_local_reinforcement_fine-tuning_in_federated_learning/)  
 
 ## TL;DR
 FedDTL retains the CLIP image encoder on the client while moving the text encoder to the server as a "global semantic anchor." It employs a two-stage local fine-tuning approach (SFT warm-up followed by GRPO-style RL) to simultaneously mitigate inter-client optimization inconsistency and intra-client overfitting in heterogeneous and full-data federated scenarios.

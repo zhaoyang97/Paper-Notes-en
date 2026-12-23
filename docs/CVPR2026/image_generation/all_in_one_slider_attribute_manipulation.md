@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: bb6fa1864572062c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/all_in_one_slider_attribute_manipulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/all_in_one_slider_attribute_manipulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # All-in-One Slider for Attribute Manipulation in Diffusion Models
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: bb6fa1864572062c
 **Code**: [https://github.com/ywxsuperstar/ksaedit](https://github.com/ywxsuperstar/ksaedit)  
 **Area**: Image Generation / Diffusion Models  
 **Keywords**: Attribute manipulation, Sparse Autoencoder, Text embedding decoupling, Continuous control, Zero-shot generalization  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/all_in_one_slider_attribute_manipulation/](https://en.papernotes.org/CVPR2026/image_generation/all_in_one_slider_attribute_manipulation/)  
 
 ## TL;DR
 The All-in-One Slider framework is proposed, which trains an Attribute Sparse Autoencoder (SAE) on the text embedding space to decouple multiple facial attributes into sparse semantic directions. This enables a single lightweight module to achieve fine-grained continuous control of 52+ attributes, supporting multi-attribute composition and zero-shot manipulation of unseen attributes.

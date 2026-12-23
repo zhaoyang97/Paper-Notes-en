@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0b0a1e4d1aaa8697
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/deep_think_with_confidence/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/deep_think_with_confidence/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deep Think with Confidence
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=8LqHs0KIM7](https://openreview.net/forum?id=8LqHs0KIM7)  
 **Code**: https://github.com/facebookresearch/deepconf  
 **Area**: LLM Inference  
-**Keywords**: Test-time scaling, confidence, self-consistency, majority voting, inference efficiency
+**Keywords**: Test-time scaling, confidence, self-consistency, majority voting, inference efficiency  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/deep_think_with_confidence/](https://en.papernotes.org/ICLR2026/llm_reasoning/deep_think_with_confidence/)  
 
 ## TL;DR
 DeepConf leverages local confidence signals inherent in LLM generation to dynamically filter low-quality reasoning chains atop parallel thinking (multi-sampling + majority voting). It uses confidence-weighted voting with Top-η% filtering in offline mode and employs the least grouped confidence as a trigger for early stopping and adaptive sampling in online mode. Without training or hyperparameter tuning, it improves GPT-OSS-120B accuracy to 99.9% on AIME 2025 while reducing generation tokens by up to 84.7%.

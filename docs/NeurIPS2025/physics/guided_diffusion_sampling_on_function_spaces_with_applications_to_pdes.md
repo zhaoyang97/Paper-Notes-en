@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: af6029fb77bbbf03
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/guided_diffusion_sampling_on_function_spaces_with_applications_to_pdes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/guided_diffusion_sampling_on_function_spaces_with_applications_to_pdes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Guided Diffusion Sampling on Function Spaces with Applications to PDEs
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.17004](https://arxiv.org/abs/2505.17004)  
 **Code**: [neuraloperator/FunDPS](https://github.com/neuraloperator/FunDPS)  
 **Area**: Image Generation
-**Keywords**: function-space diffusion models, PDE inverse problems, posterior sampling, Tweedie formula, neural operators, resolution invariance
+**Keywords**: function-space diffusion models, PDE inverse problems, posterior sampling, Tweedie formula, neural operators, resolution invariance  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/guided_diffusion_sampling_on_function_spaces_with_applications_to_pdes/](https://en.papernotes.org/NeurIPS2025/physics/guided_diffusion_sampling_on_function_spaces_with_applications_to_pdes/)  
 
 ## TL;DR
 

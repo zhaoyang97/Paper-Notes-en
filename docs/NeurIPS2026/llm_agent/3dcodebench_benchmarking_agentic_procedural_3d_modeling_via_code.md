@@ -16,6 +16,9 @@ tags:
 - Blender
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/3dcodebench_benchmarking_agentic_procedural_3d_modeling_via_code/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/3dcodebench_benchmarking_agentic_procedural_3d_modeling_via_code/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3DCodeBench: Benchmarking Agentic Procedural 3D Modeling Via Code
 
 **Conference**: NeurIPS 2026  
@@ -23,7 +26,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=P7NuAH00OC](https://openreview.net/forum?id=P7NuAH00OC)  
 **Code**: [https://3dcodebench.com](https://3dcodebench.com)  
 **Area**: LLM Agent  
-**Keywords**: 3D Code Generation, Procedural Modeling, Vision-Language Models, Agent Evaluation, Blender
+**Keywords**: 3D Code Generation, Procedural Modeling, Vision-Language Models, Agent Evaluation, Blender  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/3dcodebench_benchmarking_agentic_procedural_3d_modeling_via_code/](https://en.papernotes.org/NeurIPS2026/llm_agent/3dcodebench_benchmarking_agentic_procedural_3d_modeling_via_code/)  
 
 ## TL;DR
 3DCodeBench introduces a comprehensive benchmark spanning 212 semantic categories and 26K multimodal prompt-code-mesh triplets paired with the 3DCodeArena human preference platform, systematically dissecting the execution capabilities, API adaptabilities, and physical plausibility bottlenecks of 12 frontier VLMs.

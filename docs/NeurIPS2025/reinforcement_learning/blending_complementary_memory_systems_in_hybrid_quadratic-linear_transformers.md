@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 40954a8725d50b36
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/blending_complementary_memory_systems_in_hybrid_quadratic-linear_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/blending_complementary_memory_systems_in_hybrid_quadratic-linear_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Blending Complementary Memory Systems in Hybrid Quadratic-Linear Transformers
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.00744](https://arxiv.org/abs/2506.00744)  
 **Code**: [https://github.com/kazuki-irie/hybrid-memory](https://github.com/kazuki-irie/hybrid-memory)  
 **Area**: Transformer Architecture / Hybrid Models / Sequence Modeling
-**Keywords**: hybrid memory, softmax attention, fast weight programming, DeltaNet, linear transformer, complementary learning systems
+**Keywords**: hybrid memory, softmax attention, fast weight programming, DeltaNet, linear transformer, complementary learning systems  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/blending_complementary_memory_systems_in_hybrid_quadratic-linear_transformers/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/blending_complementary_memory_systems_in_hybrid_quadratic-linear_transformers/)  
 
 ## TL;DR
 This paper proposes Hybrid Quadratic-Linear Transformers (HQLT), which integrate KV-memory (softmax attention: precise retrieval but quadratic complexity) and FW-memory (DeltaNet/linear attention: linear complexity but coarse retrieval) as complementary memory systems. Three hybrid strategies are compared (Delayed-Streaming, Delayed-Chunk, and Synchronous), and the Synchronous variant is shown to be optimal across language modeling, retrieval, algorithmic reasoning, and RL tasks at 340M and 1.3B parameter scales.

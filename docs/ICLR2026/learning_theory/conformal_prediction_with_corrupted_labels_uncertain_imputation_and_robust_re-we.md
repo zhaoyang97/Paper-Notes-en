@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 108fcf64d7996a8f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/conformal_prediction_with_corrupted_labels_uncertain_imputation_and_robust_re-we/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/conformal_prediction_with_corrupted_labels_uncertain_imputation_and_robust_re-we/) for clean math rendering, diagrams, and cross-venue search.
+
 # Conformal Prediction with Corrupted Labels: Uncertain Imputation and Robust Re-weighting
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=ztEKLEUNKS](https://openreview.net/forum?id=ztEKLEUNKS)  
 **Code**: https://github.com/Shai128/ui  
 **Area**: Learning Theory / Conformal Prediction / Uncertainty Quantization  
-**Keywords**: Conformal Prediction, Corrupted Labels, Privileged Information, Weighted Conformal, Uncertain Imputation
+**Keywords**: Conformal Prediction, Corrupted Labels, Privileged Information, Weighted Conformal, Uncertain Imputation  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/conformal_prediction_with_corrupted_labels_uncertain_imputation_and_robust_re-we/](https://en.papernotes.org/ICLR2026/learning_theory/conformal_prediction_with_corrupted_labels_uncertain_imputation_and_robust_re-we/)  
 
 ## TL;DR
 Aiming at scenarios where training labels are corrupted by noise or missing and key features are unavailable at test time (privileged information), this paper first proves the precise conditions under which existing Privileged Conformal Prediction (PCP) remains valid despite inaccurate weight estimation. It then proposes a new method, UI, that relies on "backfilling labels with uncertainty" instead of weights. Finally, it takes the union of Naive CP, PCP, and UI to obtain a TriplyRobust calibration scheme that is valid as long as one of the underlying assumptions holds.

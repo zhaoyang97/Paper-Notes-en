@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 929c0f2a58b567fd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/vlm_reasoning/adammeme_adaptively_probe_the_reasoning_capacity_of_multimodal_large_language_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/vlm_reasoning/adammeme_adaptively_probe_the_reasoning_capacity_of_multimodal_large_language_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdamMeme: Adaptively Probe the Reasoning Capacity of Multimodal Large Language Models on Harmfulness
 
 **Conference**: ACL 2025  
 **arXiv**: [2507.01702](https://arxiv.org/abs/2507.01702)  
 **Code**: [https://github.com/viczxchen/AdamMeme](https://github.com/viczxchen/AdamMeme)  
 **Area**: Multimodal / VLM  
-**Keywords**: meme understanding, harmfulness detection, multimodal evaluation, multi-agent, adaptive probing
+**Keywords**: meme understanding, harmfulness detection, multimodal evaluation, multi-agent, adaptive probing  
+**Web**: [https://en.papernotes.org/ACL2025/vlm_reasoning/adammeme_adaptively_probe_the_reasoning_capacity_of_multimodal_large_language_mo/](https://en.papernotes.org/ACL2025/vlm_reasoning/adammeme_adaptively_probe_the_reasoning_capacity_of_multimodal_large_language_mo/)  
 
 ## TL;DR
 

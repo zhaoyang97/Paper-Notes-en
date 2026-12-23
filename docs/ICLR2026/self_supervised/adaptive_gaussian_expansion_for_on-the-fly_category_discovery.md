@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7d5169deb0acc844
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/adaptive_gaussian_expansion_for_on-the-fly_category_discovery/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/adaptive_gaussian_expansion_for_on-the-fly_category_discovery/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Gaussian Expansion for On-the-fly Category Discovery
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=Y59JeAbM3j](https://openreview.net/forum?id=Y59JeAbM3j)  
 **Code**: https://github.com/Ashengl/AGE  
 **Area**: Self-Supervised / Representation Learning  
-**Keywords**: On-the-fly Category Discovery, Open-Set Recognition, Gaussian Density Estimation, Online Incremental Clustering, Covariance Shrinkage
+**Keywords**: On-the-fly Category Discovery, Open-Set Recognition, Gaussian Density Estimation, Online Incremental Clustering, Covariance Shrinkage  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/adaptive_gaussian_expansion_for_on-the-fly_category_discovery/](https://en.papernotes.org/ICLR2026/self_supervised/adaptive_gaussian_expansion_for_on-the-fly_category_discovery/)  
 
 ## TL;DR
 This paper demonstrates that the "On-the-fly Category Discovery" (OCD) task possesses a performance lower bound overlooked by existing hashing methods. It subsequently decomposes OCD into two sub-tasks: "Open-Set Recognition + Real-time New Category Discovery." By employing soft thresholds to categorize known classes directly and utilizing Adaptive Gaussian Expansion (AGE)—based on multivariate Gaussian density—for online incremental clustering of new classes, the authors improve overall accuracy by approximately 10% across multiple datasets.

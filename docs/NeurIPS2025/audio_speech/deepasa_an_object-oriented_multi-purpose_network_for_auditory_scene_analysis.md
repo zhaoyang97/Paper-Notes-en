@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6d10897e880cbd15
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/audio_speech/deepasa_an_object-oriented_multi-purpose_network_for_auditory_scene_analysis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/audio_speech/deepasa_an_object-oriented_multi-purpose_network_for_auditory_scene_analysis/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeepASA: An Object-Oriented Multi-Purpose Network for Auditory Scene Analysis
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.17247](https://arxiv.org/abs/2509.17247)  
 **Code**: [HuggingFace Demo](https://huggingface.co/spaces/donghoney22/DeepASA)  
 **Area**: Audio & Speech
-**Keywords**: auditory scene analysis, source separation, sound event detection, direction-of-arrival estimation, multi-task learning
+**Keywords**: auditory scene analysis, source separation, sound event detection, direction-of-arrival estimation, multi-task learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/audio_speech/deepasa_an_object-oriented_multi-purpose_network_for_auditory_scene_analysis/](https://en.papernotes.org/NeurIPS2025/audio_speech/deepasa_an_object-oriented_multi-purpose_network_for_auditory_scene_analysis/)  
 
 ## TL;DR
 

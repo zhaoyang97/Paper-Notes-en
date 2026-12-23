@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 89f1e0cf63940378
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/from_intuition_to_investigation_a_tool-augmented_reasoning_mllm_framework_for_ge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/from_intuition_to_investigation_a_tool-augmented_reasoning_mllm_framework_for_ge/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Intuition to Investigation: A Tool-Augmented Reasoning MLLM Framework for Generalizable Face Anti-Spoofing
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.01038](https://arxiv.org/abs/2103.01038)  
 **Code**: None  
 **Area**: Human Understanding  
-**Keywords**: Face Anti-Spoofing, Multimodal Large Language Model, Tool-Augmented Reasoning, Chain-of-Thought, Reinforcement Learning
+**Keywords**: Face Anti-Spoofing, Multimodal Large Language Model, Tool-Augmented Reasoning, Chain-of-Thought, Reinforcement Learning  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/from_intuition_to_investigation_a_tool-augmented_reasoning_mllm_framework_for_ge/](https://en.papernotes.org/CVPR2026/human_understanding/from_intuition_to_investigation_a_tool-augmented_reasoning_mllm_framework_for_ge/)  
 
 ## TL;DR
 

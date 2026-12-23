@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 77d29c36ed2090a7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/agentsense_virtual_sensor_data_generation_using_llm_agents_i/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/agentsense_virtual_sensor_data_generation_using_llm_agents_i/) for clean math rendering, diagrams, and cross-venue search.
+
 # AgentSense: Virtual Sensor Data Generation Using LLM Agents in Simulated Home Environments
 
 **Conference**: AAAI 2026
 **arXiv**: [2506.11773v4](https://arxiv.org/abs/2506.11773v4)  
 **Code**: [https://github.com/ZikangLeng/AgentSense](https://github.com/ZikangLeng/AgentSense)  
 **Area**: Human Activity Recognition (HAR) / Embodied AI / Synthetic Data Generation
-**Keywords**: LLM Agent, Virtual Sensor Data, Smart Home, Human Activity Recognition, Simulated Environment
+**Keywords**: LLM Agent, Virtual Sensor Data, Smart Home, Human Activity Recognition, Simulated Environment  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/agentsense_virtual_sensor_data_generation_using_llm_agents_i/](https://en.papernotes.org/AAAI2026/llm_safety/agentsense_virtual_sensor_data_generation_using_llm_agents_i/)  
 
 ## TL;DR
 LLM-driven embodied agents are instantiated to "live" in simulated smart home environments, generating virtual ambient sensor data for pre-training HAR models, which yields significant gains in activity recognition under low-resource settings.

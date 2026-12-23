@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f70d72be076c7e63
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_generation/comboverse_compositional_3d_assets_creation_using_spatially-aware_diffusion_guid/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_generation/comboverse_compositional_3d_assets_creation_using_spatially-aware_diffusion_guid/) for clean math rendering, diagrams, and cross-venue search.
+
 # ComboVerse: Compositional 3D Assets Creation Using Spatially-Aware Diffusion Guidance
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.12409](https://arxiv.org/abs/2403.12409)  
 **Code**: [https://cyw-3d.github.io/ComboVerse/](https://cyw-3d.github.io/ComboVerse/) (Project Page)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Compositional 3D Generation, Multi-Object 3D Reconstruction, Diffusion Model Guidance, Spatially-Aware SDS, Single-Image 3D Reconstruction
+**Keywords**: Compositional 3D Generation, Multi-Object 3D Reconstruction, Diffusion Model Guidance, Spatially-Aware SDS, Single-Image 3D Reconstruction  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_generation/comboverse_compositional_3d_assets_creation_using_spatially-aware_diffusion_guid/](https://en.papernotes.org/ECCV2024/3d_generation/comboverse_compositional_3d_assets_creation_using_spatially-aware_diffusion_guid/)  
 
 ## TL;DR
 

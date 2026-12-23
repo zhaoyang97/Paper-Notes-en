@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 18440aa024f79102
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/time_series/stcast_adaptive_boundary_alignment_for_global_and_regional_weather_forecasting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/time_series/stcast_adaptive_boundary_alignment_for_global_and_regional_weather_forecasting/) for clean math rendering, diagrams, and cross-venue search.
+
 # STCast: Adaptive Boundary Alignment for Global and Regional Weather Forecasting
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 18440aa024f79102
 **Code**: None  
 **Area**: Spatiotemporal Prediction / Weather Forecasting  
 **Keywords**: weather forecasting, spatial-aligned attention, temporal MoE, global-regional coupling, adaptive boundary  
+**Web**: [https://en.papernotes.org/CVPR2026/time_series/stcast_adaptive_boundary_alignment_for_global_and_regional_weather_forecasting/](https://en.papernotes.org/CVPR2026/time_series/stcast_adaptive_boundary_alignment_for_global_and_regional_weather_forecasting/)  
 
 ## TL;DR
 

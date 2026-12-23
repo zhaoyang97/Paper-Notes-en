@@ -12,6 +12,9 @@ tags:
 content_hash: 5ad72002c9c71e3b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/segmentation/transferable_base_learning_with_class-generic_representations_for_incremental_fe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/segmentation/transferable_base_learning_with_class-generic_representations_for_incremental_fe/) for clean math rendering, diagrams, and cross-venue search.
+
 # Transferable Base Learning with Class-generic Representations for Incremental Few-Shot Semantic Segmentation
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors; not independently verified)  
@@ -19,6 +22,7 @@ content_hash: 5ad72002c9c71e3b
 **Code**: [https://github.com/Sparkling-Water/TBL](https://github.com/Sparkling-Water/TBL)  
 **Area**: Segmentation  
 **Keywords**: incremental few-shot semantic segmentation, base-stage overfitting, shared visual primitives, similarity refinement, class competition  
+**Web**: [https://en.papernotes.org/AAAI2027/segmentation/transferable_base_learning_with_class-generic_representations_for_incremental_fe/](https://en.papernotes.org/AAAI2027/segmentation/transferable_base_learning_with_class-generic_representations_for_incremental_fe/)  
 
 ## TL;DR
 

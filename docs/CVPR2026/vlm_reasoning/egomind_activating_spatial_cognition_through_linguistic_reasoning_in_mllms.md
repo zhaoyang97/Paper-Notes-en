@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 240e61b9f9760d6b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/egomind_activating_spatial_cognition_through_linguistic_reasoning_in_mllms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/egomind_activating_spatial_cognition_through_linguistic_reasoning_in_mllms/) for clean math rendering, diagrams, and cross-venue search.
+
 # EgoMind: Activating Spatial Cognition through Linguistic Reasoning in MLLMs
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.03318](https://arxiv.org/abs/2604.03318)  
 **Code**: [GitHub](https://github.com/Hyggge/EgoMind)  
 **Area**: Multimodal / VLM  
-**Keywords**: Spatial Reasoning, Chain-of-Thought, Multi-frame Understanding, MLLM, Linguistic Reasoning
+**Keywords**: Spatial Reasoning, Chain-of-Thought, Multi-frame Understanding, MLLM, Linguistic Reasoning  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/egomind_activating_spatial_cognition_through_linguistic_reasoning_in_mllms/](https://en.papernotes.org/CVPR2026/vlm_reasoning/egomind_activating_spatial_cognition_through_linguistic_reasoning_in_mllms/)  
 
 ## TL;DR
 

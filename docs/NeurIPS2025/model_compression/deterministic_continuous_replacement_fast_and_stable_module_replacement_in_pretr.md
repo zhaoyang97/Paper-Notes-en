@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b9a3d74b8ea43374
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/deterministic_continuous_replacement_fast_and_stable_module_replacement_in_pretr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/deterministic_continuous_replacement_fast_and_stable_module_replacement_in_pretr/) for clean math rendering, diagrams, and cross-venue search.
+
 # Deterministic Continuous Replacement: Fast and Stable Module Replacement in Pretrained Transformers
 
 **Conference**: NeurIPS 2025 (ScaleOPT Workshop)
 **arXiv**: [2511.18670](https://arxiv.org/abs/2511.18670)  
 **Code**: Not yet released (authors state it will be made available in the extended version)  
 **Area**: Model Compression
-**Keywords**: Module replacement, deterministic mixing, gradient variance, knowledge distillation, Vision Transformer
+**Keywords**: Module replacement, deterministic mixing, gradient variance, knowledge distillation, Vision Transformer  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/deterministic_continuous_replacement_fast_and_stable_module_replacement_in_pretr/](https://en.papernotes.org/NeurIPS2025/model_compression/deterministic_continuous_replacement_fast_and_stable_module_replacement_in_pretr/)  
 
 ## TL;DR
 DCR mixes teacher and student module outputs via a deterministic annealing weight $\alpha(t)$, eliminating the gradient variance introduced by stochastic gating (e.g., BERT-of-Theseus), and achieves faster convergence and stronger feature alignment in cold-start module replacement scenarios.

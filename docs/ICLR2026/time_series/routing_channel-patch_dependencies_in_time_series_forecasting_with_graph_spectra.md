@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 832a2cc421870a4f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/routing_channel-patch_dependencies_in_time_series_forecasting_with_graph_spectra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/routing_channel-patch_dependencies_in_time_series_forecasting_with_graph_spectra/) for clean math rendering, diagrams, and cross-venue search.
+
 # Routing Channel-Patch Dependencies in Time Series Forecasting with Graph Spectral Decomposition
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.13702](https://arxiv.org/abs/2603.13702)  
 **Code**: [GitHub](https://github.com/Clearloveyuan/xCPD)  
 **Area**: Time Series Forecasting  
-**Keywords**: Channel dependencies, graph spectral decomposition, frequency-aware, MoE routing, plug-and-play
+**Keywords**: Channel dependencies, graph spectral decomposition, frequency-aware, MoE routing, plug-and-play  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/routing_channel-patch_dependencies_in_time_series_forecasting_with_graph_spectra/](https://en.papernotes.org/ICLR2026/time_series/routing_channel-patch_dependencies_in_time_series_forecasting_with_graph_spectra/)  
 
 ## TL;DR
 

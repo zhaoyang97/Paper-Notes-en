@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3cef9d0ddd9efb68
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/foundir-v2_optimizing_pre-training_data_mixtures_for_image_restoration_foundatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/foundir-v2_optimizing_pre-training_data_mixtures_for_image_restoration_foundatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # FoundIR-v2: Optimizing Pre-Training Data Mixtures for Image Restoration Foundation Model
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 3cef9d0ddd9efb68
 **Code**: https://github.com/cschenxiang/FoundIR-v2  
 **Area**: Image Restoration / Diffusion Models  
 **Keywords**: Image Restoration Foundation Model, Data Mixture Ratios, Dynamic Data Scheduling, MoE Diffusion Prior, all-in-one  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/foundir-v2_optimizing_pre-training_data_mixtures_for_image_restoration_foundatio/](https://en.papernotes.org/CVPR2026/image_restoration/foundir-v2_optimizing_pre-training_data_mixtures_for_image_restoration_foundatio/)  
 
 ## TL;DR
 FoundIR-v2 discovers that the "training data mixture ratio of different restoration tasks" is a key variable determining all-in-one image restoration performance. Consequently, it employs a dual-scheduling scheme—Dynamic Equilibrium Scheduling (dynamic ratio adjustment) and an MoE-driven Diffusion Scheduler (task-adaptive generative prior allocation)—for generative pre-training on SDXL. A single model covers 50+ sub-tasks and outperforms existing SOTA on multiple benchmarks.

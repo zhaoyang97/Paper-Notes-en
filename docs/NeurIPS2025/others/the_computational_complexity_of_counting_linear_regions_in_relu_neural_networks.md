@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 03d038c6f5947cf2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/the_computational_complexity_of_counting_linear_regions_in_relu_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/the_computational_complexity_of_counting_linear_regions_in_relu_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Computational Complexity of Counting Linear Regions in ReLU Neural Networks
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.16716](https://arxiv.org/abs/2505.16716)  
 **Code**: Unavailable  
 **Area**: Theoretical Deep Learning / Computational Complexity
-**Keywords**: ReLU networks, linear regions, computational complexity, #P-hard, NP-hard
+**Keywords**: ReLU networks, linear regions, computational complexity, #P-hard, NP-hard  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/the_computational_complexity_of_counting_linear_regions_in_relu_neural_networks/](https://en.papernotes.org/NeurIPS2025/others/the_computational_complexity_of_counting_linear_regions_in_relu_neural_networks/)  
 
 ## TL;DR
 

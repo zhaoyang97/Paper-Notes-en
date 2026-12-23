@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9c9bd475248a475e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/training-free_safe_text_embedding_guidance_for_text-to-image_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/training-free_safe_text_embedding_guidance_for_text-to-image_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Training-Free Safe Text Embedding Guidance for Text-to-Image Diffusion Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.24012](https://arxiv.org/abs/2510.24012)  
 **Code**: [GitHub](https://github.com/aailab-kaist/STG)  
 **Area**: Diffusion Models / Image Generation
-**Keywords**: Safe generation, text embedding guidance, diffusion models, training-free methods, content safety
+**Keywords**: Safe generation, text embedding guidance, diffusion models, training-free methods, content safety  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/training-free_safe_text_embedding_guidance_for_text-to-image_diffusion_models/](https://en.papernotes.org/NeurIPS2025/image_generation/training-free_safe_text_embedding_guidance_for_text-to-image_diffusion_models/)  
 
 ## TL;DR
 This paper proposes Safe Text embedding Guidance (STG), a training-free approach for safe text-to-image generation that dynamically adjusts text embeddings during diffusion sampling based on a safety function evaluated on the expected denoised image. STG effectively removes unsafe content while maximally preserving the original semantic intent.

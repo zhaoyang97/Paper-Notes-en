@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3367685161ec202a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/a_language-guided_bayesian_optimization_for_efficient_lora_hyperparameter_search/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/a_language-guided_bayesian_optimization_for_efficient_lora_hyperparameter_search/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Language-Guided Bayesian Optimization for Efficient LoRA Hyperparameter Search
 
 **Conference**: ICML2026  
 **arXiv**: [2602.11171](https://arxiv.org/abs/2602.11171)  
 **Code**: Project Page: https://baekseongeun.github.io/lora-bo/ (Repository not found in cache)  
 **Area**: Model Compression / LLM Efficiency / Parameter-Efficient Fine-Tuning  
-**Keywords**: LoRA Tuning, Bayesian Optimization, LLM Embeddings, Proxy Training, PEFT
+**Keywords**: LoRA Tuning, Bayesian Optimization, LLM Embeddings, Proxy Training, PEFT  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/a_language-guided_bayesian_optimization_for_efficient_lora_hyperparameter_search/](https://en.papernotes.org/ICML2026/model_compression/a_language-guided_bayesian_optimization_for_efficient_lora_hyperparameter_search/)  
 
 ## TL;DR
 The paper converts LoRA hyperparameter configurations into text with domain explanations, using a frozen LLM, learnable tokens, and a projection layer to construct a continuous search space for Bayesian Optimization (BO). By employing 10% of the data for proxy evaluation to reduce trial costs, it significantly outperforms default LoRA configurations and conventional HPO methods within approximately 30 search iterations.

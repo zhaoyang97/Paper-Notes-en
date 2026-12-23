@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c563cddf0bece71d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/a_spectral-grassmann_wasserstein_metric_for_operator_representations_of_dynamica/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/a_spectral-grassmann_wasserstein_metric_for_operator_representations_of_dynamica/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Spectral-Grassmann Wasserstein metric for operator representations of dynamical systems
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=B02EqvyiF3](https://openreview.net/forum?id=B02EqvyiF3)  
 **Code**: No public code discovered yet  
 **Area**: Time Series and Dynamical Systems  
-**Keywords**: Koopman Operator, Dynamical System Metric, Optimal Transport, Grassmann Manifold, Spectral Decomposition
+**Keywords**: Koopman Operator, Dynamical System Metric, Optimal Transport, Grassmann Manifold, Spectral Decomposition  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/a_spectral-grassmann_wasserstein_metric_for_operator_representations_of_dynamica/](https://en.papernotes.org/ICLR2026/time_series/a_spectral-grassmann_wasserstein_metric_for_operator_representations_of_dynamica/)  
 
 ## TL;DR
 This paper represents the Koopman / transfer operators of dynamical systems as discrete distributions consisting of "eigenvalues + spectral projection subspaces." It defines the Spectral-Grassmann Optimal Transport (SGOT) distance on spectral spaces and Grassmann geometry, enabling dynamical systems under different sampling frequencies to be compared, classified, and interpolated via Fréchet barycenters.

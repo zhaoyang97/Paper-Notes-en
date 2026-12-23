@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 653193bcd86080e6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/audio_speech/speech-to-latex_new_models_and_datasets_for_converting_spoken_equations_and_sent/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/audio_speech/speech-to-latex_new_models_and_datasets_for_converting_spoken_equations_and_sent/) for clean math rendering, diagrams, and cross-venue search.
+
 # Speech-to-LaTeX: New Models and Datasets for Converting Spoken Equations and Sentences
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=gk8WMxzIQP](https://openreview.net/forum?id=gk8WMxzIQP)  
 **Code**: https://github.com/dkorzh10/speech2latex (Available)  
 **Area**: Speech Recognition / Multimodal / Datasets  
-**Keywords**: Speech-to-LaTeX, Spoken Math Expressions, ASR Post-Correction, Audio LLMs, Multilingual Datasets
+**Keywords**: Speech-to-LaTeX, Spoken Math Expressions, ASR Post-Correction, Audio LLMs, Multilingual Datasets  
+**Web**: [https://en.papernotes.org/ICLR2026/audio_speech/speech-to-latex_new_models_and_datasets_for_converting_spoken_equations_and_sent/](https://en.papernotes.org/ICLR2026/audio_speech/speech-to-latex_new_models_and_datasets_for_converting_spoken_equations_and_sent/)  
 
 ## TL;DR
 This paper addresses the neglected task of converting spoken mathematical formulas/sentences into LaTeX. It constructs the first large-scale open-source dataset (English and Russian, 66k manual annotations + 571k synthetic audio) and systematically compares "ASR Post-Correction" and "End-to-End Audio LLM" approaches. Notably, SALMONN reduces the Character Error Rate (CER) from MathSpeech's 64% to 17.5% on the self-built S2L-equations benchmark.

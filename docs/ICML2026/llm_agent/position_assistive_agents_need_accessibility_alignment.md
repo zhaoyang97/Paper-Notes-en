@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c3308d4375ceaa19
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/position_assistive_agents_need_accessibility_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/position_assistive_agents_need_accessibility_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position: Assistive Agents Need Accessibility Alignment
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.13579](https://arxiv.org/abs/2605.13579)  
 **Code**: None  
 **Area**: Agent / Accessibility AI / Human-AI Alignment  
-**Keywords**: Blind assistance, accessibility alignment, agentic AI, risk calibration, lifecycle design
+**Keywords**: Blind assistance, accessibility alignment, agentic AI, risk calibration, lifecycle design  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/position_assistive_agents_need_accessibility_alignment/](https://en.papernotes.org/ICML2026/llm_agent/position_assistive_agents_need_accessibility_alignment/)  
 
 ## TL;DR
 This position paper presents a systematic review of 778 blind assistive task instances across 417 publications. It argues that "accessibility alignment" should be a first-class alignment objective for Agents, alongside helpfulness, harmlessness, and honesty. The authors propose a design pipeline covering four dimensions: goal, interaction, risk, and lifecycle.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2591248291870058
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/code_intelligence/a_benchmark_and_framework_for_evaluating_next_action_predictions_in_spreadsheets/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/code_intelligence/a_benchmark_and_framework_for_evaluating_next_action_predictions_in_spreadsheets/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Benchmark and Framework for Evaluating Next Action Predictions in Spreadsheets
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 2591248291870058
 **Code**: https://github.com/Tej-55/NAPE  
 **Area**: Code Intelligence / Auto-completion  
 **Keywords**: Spreadsheet completion, Action prediction, Online evaluation, User behavior modeling, Benchmark  
+**Web**: [https://en.papernotes.org/ICML2026/code_intelligence/a_benchmark_and_framework_for_evaluating_next_action_predictions_in_spreadsheets/](https://en.papernotes.org/ICML2026/code_intelligence/a_benchmark_and_framework_for_evaluating_next_action_predictions_in_spreadsheets/)  
 
 ## TL;DR
 Addressing the gap where spreadsheets lack next-action prediction similar to code completion, this paper constructs NAPE, the first spreadsheet action prediction benchmark (52 human-verified creation trajectories with 11,907 low-level actions). It proposes an **online evaluation** framework: after each action, the system provides predictions, simulates user acceptance/rejection, and dynamically rewrites remaining ground truth actions. Performance is measured by User Action Savings (uas); experiments show that a fine-tuned 360M model matches GPT-5 (both saving 27% of actions).

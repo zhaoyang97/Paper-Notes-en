@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: db26ba9d33623361
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/test-time_sparsity_for_extreme_fast_action_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/test-time_sparsity_for_extreme_fast_action_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Test-time Sparsity for Extreme Fast Action Diffusion
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Ji_Test-time_Sparsity_for_Extreme_Fast_Action_Diffusion_CVPR_2026_paper.html)  
 **Code**: https://github.com/ky-ji/Test-time-Sparsity  
 **Area**: Model Compression / Diffusion Acceleration / Robotic Action Policy  
-**Keywords**: Action Diffusion, Test-time Sparsity, Feature Reuse, Inference Acceleration, VLA
+**Keywords**: Action Diffusion, Test-time Sparsity, Feature Reuse, Inference Acceleration, VLA  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/test-time_sparsity_for_extreme_fast_action_diffusion/](https://en.papernotes.org/CVPR2026/model_compression/test-time_sparsity_for_extreme_fast_action_diffusion/)  
 
 ## TL;DR
 This paper proposes "test-time sparsity," utilizing a lightweight pruner with a shared encoder to dynamically predict residual blocks that can be pruned during each forward pass. Combined with an "omni-reuse" strategy that organizes historical features into a 3D lattice, it achieves 95% sparsity, a 92% reduction in FLOPs, and a 5× actual speedup in robotic action diffusion. This increases the inference frequency from 6Hz to 47.5Hz without a drop in success rate.

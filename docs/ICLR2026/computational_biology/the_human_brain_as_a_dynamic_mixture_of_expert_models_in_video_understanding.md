@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8406523adfb08925
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/the_human_brain_as_a_dynamic_mixture_of_expert_models_in_video_understanding/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/the_human_brain_as_a_dynamic_mixture_of_expert_models_in_video_understanding/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Human Brain as a Dynamic Mixture of Expert Models in Video Understanding
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=bSsNSfyj8m](https://openreview.net/forum?id=bSsNSfyj8m)  
 **Code**: https://github.com/cvai-roig-lab/Net2Brain (CT-RSA has been integrated into the Net2Brain library)  
 **Area**: Computational Neuroscience / Video Understanding / Representational Alignment  
-**Keywords**: EEG, Model-Brain Alignment, Video Understanding, Temporal Integration, Representational Similarity Analysis
+**Keywords**: EEG, Model-Brain Alignment, Video Understanding, Temporal Integration, Representational Similarity Analysis  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/the_human_brain_as_a_dynamic_mixture_of_expert_models_in_video_understanding/](https://en.papernotes.org/ICLR2026/computational_biology/the_human_brain_as_a_dynamic_mixture_of_expert_models_in_video_understanding/)  
 
 ## TL;DR
 The authors perform the first "model-brain representational alignment" benchmark of 110 video/image deep models on large-scale dynamic EEG recordings. They propose Cross-Temporal Representational Similarity Analysis (CT-RSA) to match frame-by-frame model features with millisecond-by-millisecond brain responses. The study reveals that neural preferences switch over time during 3-second natural video clips (from static low-level $\rightarrow$ static high-level objects $\rightarrow$ mid-level temporal actions). Different brain regions (posterior vs. frontal) and different time points favor different model types; thus, the optimal "alignment model" does not exist in a single network but resembles a "mixture of experts" that switches dynamically.

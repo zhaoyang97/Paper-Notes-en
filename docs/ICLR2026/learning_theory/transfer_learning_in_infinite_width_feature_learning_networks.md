@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: 1102645a830fe0df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/transfer_learning_in_infinite_width_feature_learning_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/transfer_learning_in_infinite_width_feature_learning_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Transfer Learning in Infinite Width Feature Learning Networks
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Oox4QOhmi9](https://openreview.net/forum?id=Oox4QOhmi9)  
 **Area**: Learning Theory / Infinite Width Networks / Transfer Learning  
-**Keywords**: Infinite Width Neural Networks, Feature Learning, Transfer Learning, Dynamical Mean-Field Theory (DMFT), Adaptive Kernels
+**Keywords**: Infinite Width Neural Networks, Feature Learning, Transfer Learning, Dynamical Mean-Field Theory (DMFT), Adaptive Kernels  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/transfer_learning_in_infinite_width_feature_learning_networks/](https://en.papernotes.org/ICLR2026/learning_theory/transfer_learning_in_infinite_width_feature_learning_networks/)  
 
 ## TL;DR
 Under mean-field/µP parameterization, the authors use Dynamical Mean-Field Theory (DMFT) to derive a transfer learning theory for infinite-width MLPs trained with gradient flow. They quantify the utility of pre-training as closed-form functions of source/target task alignment $\alpha_s$, data sizes $\nu_1, \nu_2$, and feature learning strengths $\gamma_1, \gamma_2$, while providing a phase diagram for positive and negative transfer.

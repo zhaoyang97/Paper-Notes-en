@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 81e942362d0a53e7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/replicable_reinforcement_learning_with_linear_function_approximation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/replicable_reinforcement_learning_with_linear_function_approximation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Replicable Reinforcement Learning with Linear Function Approximation
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=Ccflf8sqjF](https://openreview.net/forum?id=Ccflf8sqjF)  
 **Code**: None  
 **Area**: Reinforcement Learning / Learning Theory  
-**Keywords**: Replicability, Linear MDP, Function Approximation, Sample Complexity, Randomized Rounding
+**Keywords**: Replicability, Linear MDP, Function Approximation, Sample Complexity, Randomized Rounding  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/replicable_reinforcement_learning_with_linear_function_approximation/](https://en.papernotes.org/ICLR2026/reinforcement_learning/replicable_reinforcement_learning_with_linear_function_approximation/)  
 
 ## TL;DR
 Ours provides the first **provably replicable** reinforcement learning algorithm beyond tabular settings for **linear MDPs**: by constructing two foundational tools—replicable ridge regression and uncentered covariance estimation—and integrating them into LSVI / LSVI-UCB frameworks, the algorithm outputs **bit-wise identical** policies with high probability when run on two independent datasets. Empirical results on CartPole and Atari confirm that quantization ideas lead to more consistent neural policies.

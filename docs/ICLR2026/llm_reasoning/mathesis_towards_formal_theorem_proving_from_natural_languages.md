@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: f7156dd0b97da1bb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/mathesis_towards_formal_theorem_proving_from_natural_languages/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/mathesis_towards_formal_theorem_proving_from_natural_languages/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mathesis: Towards Formal Theorem Proving from Natural Languages
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: f7156dd0b97da1bb
 **Code**: [https://github.com/Huawei-AI4Math/Mathesis](https://github.com/Huawei-AI4Math/Mathesis)  
 **Area**: LLM Reasoning / Autoformalization / Formal Theorem Proving  
 **Keywords**: autoformalization, formal theorem proving, reinforcement learning, GRPO, semantic evaluation, Lean 4  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/mathesis_towards_formal_theorem_proving_from_natural_languages/](https://en.papernotes.org/ICLR2026/llm_reasoning/mathesis_towards_formal_theorem_proving_from_natural_languages/)  
 
 ## TL;DR
 Mathesis systematically bridges the gap from "natural language math problems → formal statements → machine-verifiable proofs" for the first time. The core is an autoformalizer trained using online reinforcement learning (GRPO + Hierarchical Preference Optimization), complemented by the LeanScorer evaluation framework for continuous semantic scoring and the challenging Gaokao-Formal benchmark.

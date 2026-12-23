@@ -13,6 +13,9 @@ date: 2026-12-19
 content_hash: e186dda46b7ac7ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/reinforcement_learning/defeating_the_training-inference_mismatch_via_fp16/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/reinforcement_learning/defeating_the_training-inference_mismatch_via_fp16/) for clean math rendering, diagrams, and cross-venue search.
+
 # Defeating the Training-Inference Mismatch via FP16
 
 **Conference**: ICLR 2027  
@@ -20,7 +23,8 @@ content_hash: e186dda46b7ac7ae
 **OpenReview**: [https://openreview.net/forum?id=VCa6ExL3Zg](https://openreview.net/forum?id=VCa6ExL3Zg)  
 **Code**: [https://github.com/sail-sg/Precision-RL](https://github.com/sail-sg/Precision-RL)  
 **Area**: Reinforcement Learning  
-**Keywords**: RL Fine-Tuning, Training-Inference Mismatch, Mixed Precision, FP16, BF16
+**Keywords**: RL Fine-Tuning, Training-Inference Mismatch, Mixed Precision, FP16, BF16  
+**Web**: [https://en.papernotes.org/ICLR2027/reinforcement_learning/defeating_the_training-inference_mismatch_via_fp16/](https://en.papernotes.org/ICLR2027/reinforcement_learning/defeating_the_training-inference_mismatch_via_fp16/)  
 
 ## TL;DR
 This paper traces the instability of LLM reinforcement learning fine-tuning to the low mantissa precision of BF16, showing that simply switching both training and inference back to FP16 virtually eliminates the training-inference mismatch, closes the deployment gap, and boosts stability and accuracy across diverse RL algorithms, frameworks, and model scales.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 313dd86044a07440
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/context-aware_multimodal_pretraining/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/context-aware_multimodal_pretraining/) for clean math rendering, diagrams, and cross-venue search.
+
 # Context-Aware Multimodal Pretraining
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.15099](https://arxiv.org/abs/2411.15099)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Contrastive Pretraining, Few-shot Transfer, Context-Aware, SigLIP, Metric Learning
+**Keywords**: Contrastive Pretraining, Few-shot Transfer, Context-Aware, SigLIP, Metric Learning  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/context-aware_multimodal_pretraining/](https://en.papernotes.org/CVPR2025/multimodal_vlm/context-aware_multimodal_pretraining/)  
 
 ## TL;DR
 This paper proposes LIxP (Language-Image Contextual Pretraining), which introduces a cross-attention contextualization mechanism into contrastive image-text pretraining. This significantly improves the metric-based few-shot adaptation capability of vision-language models without sacrificing zero-shot performance (achieving an average gain of over 5% across 21 downstream tasks and up to a 4x increase in sample efficiency).

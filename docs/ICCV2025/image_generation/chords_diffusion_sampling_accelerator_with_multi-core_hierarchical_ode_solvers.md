@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e5f06ac4ef3f83fc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/chords_diffusion_sampling_accelerator_with_multi-core_hierarchical_ode_solvers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/chords_diffusion_sampling_accelerator_with_multi-core_hierarchical_ode_solvers/) for clean math rendering, diagrams, and cross-venue search.
+
 # CHORDS: Diffusion Sampling Accelerator with Multi-Core Hierarchical ODE Solvers
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.15260](https://arxiv.org/abs/2507.15260)  
 **Code**: [Project Page](https://hanjq17.github.io/CHORDS)  
 **Area**: Image Generation
-**Keywords**: Diffusion model acceleration, multi-core parallelism, ODE solvers, training-free, video generation
+**Keywords**: Diffusion model acceleration, multi-core parallelism, ODE solvers, training-free, video generation  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/chords_diffusion_sampling_accelerator_with_multi-core_hierarchical_ode_solvers/](https://en.papernotes.org/ICCV2025/image_generation/chords_diffusion_sampling_accelerator_with_multi-core_hierarchical_ode_solvers/)  
 
 ## TL;DR
 

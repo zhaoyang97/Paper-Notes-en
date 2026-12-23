@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 641590e63722ed7f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_understanding/floc_facility_location-based_efficient_visual_token_compression_for_long_video_u/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_understanding/floc_facility_location-based_efficient_visual_token_compression_for_long_video_u/) for clean math rendering, diagrams, and cross-venue search.
+
 # FLoC: Facility Location-Based Efficient Visual Token Compression for Long Video Understanding
 
 **Conference**: ICLR 2026  
 **arXiv**: [2511.00141](https://arxiv.org/abs/2511.00141)  
 **Code**: None  
 **Area**: Video Understanding / Visual Token Compression  
-**Keywords**: Long Video Understanding, Token Compression, Facility Location, Submodular Optimization, Training-free
+**Keywords**: Long Video Understanding, Token Compression, Facility Location, Submodular Optimization, Training-free  
+**Web**: [https://en.papernotes.org/ICLR2026/video_understanding/floc_facility_location-based_efficient_visual_token_compression_for_long_video_u/](https://en.papernotes.org/ICLR2026/video_understanding/floc_facility_location-based_efficient_visual_token_compression_for_long_video_u/)  
 
 ## TL;DR
 

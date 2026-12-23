@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2f4bb3b116ec47e8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/stitch_semantic_transition_and_transportation_in_collaboration_for_training-free/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/stitch_semantic_transition_and_transportation_in_collaboration_for_training-free/) for clean math rendering, diagrams, and cross-venue search.
+
 # STiTch: Semantic Transition and Transportation in Collaboration for Training-Free Zero-Shot Composed Image Retrieval
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_STiTch_Semantic_Transition_and_Transportation_in_Collaboration_for_Training-Free_Zero-Shot_CVPR_2026_paper.html)  
 **Code**: https://github.com/keepgoingjkg/STiTch  
 **Area**: Multimodal VLM (Composed Image Retrieval / Zero-Shot Retrieval)  
-**Keywords**: Composed Image Retrieval, Zero-Shot, Training-Free, Semantic Transition Vector, Bi-directional Transportation Distance
+**Keywords**: Composed Image Retrieval, Zero-Shot, Training-Free, Semantic Transition Vector, Bi-directional Transportation Distance  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/stitch_semantic_transition_and_transportation_in_collaboration_for_training-free/](https://en.papernotes.org/CVPR2026/multimodal_vlm/stitch_semantic_transition_and_transportation_in_collaboration_for_training-free/)  
 
 ## TL;DR
 STiTch is a training-free zero-shot composed image retrieval (ZS-CIR) framework. It first leverages an MLLM to sample multiple target descriptions (treated as a discrete distribution), then constructs a "transition vector" in the embedding space using the text modifier to correct these descriptions toward the target image and filter out noise from the reference image. Finally, it models the "description set vs. target image augmentation set" as a set-to-set Bi-directional Conditional Transport (CT) distance for retrieval scoring. It achieves overall state-of-the-art performance among training-free methods on four benchmarks: CIRCO, CIRR, FashionIQ, and GeneCIS.

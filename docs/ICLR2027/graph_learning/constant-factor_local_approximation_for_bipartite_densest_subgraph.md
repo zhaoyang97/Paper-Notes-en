@@ -14,13 +14,17 @@ content_hash: c90a7bafb1108416
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/graph_learning/constant-factor_local_approximation_for_bipartite_densest_subgraph/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/graph_learning/constant-factor_local_approximation_for_bipartite_densest_subgraph/) for clean math rendering, diagrams, and cross-venue search.
+
 # Constant-Factor Local Approximation for Bipartite Densest Subgraph
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.24114](https://arxiv.org/abs/2610.24114)  
 **OpenReview**: [https://openreview.net/forum?id=hPahHuurCE](https://openreview.net/forum?id=hPahHuurCE)  
 **Area**: Graph Learning  
-**Keywords**: Bipartite Densest Subgraph, Local Graph Algorithms, Constant-Factor Approximation, Weak-$\ell_p$ Norm, Vertex Peeling
+**Keywords**: Bipartite Densest Subgraph, Local Graph Algorithms, Constant-Factor Approximation, Weak-$\ell_p$ Norm, Vertex Peeling  
+**Web**: [https://en.papernotes.org/ICLR2027/graph_learning/constant-factor_local_approximation_for_bipartite_densest_subgraph/](https://en.papernotes.org/ICLR2027/graph_learning/constant-factor_local_approximation_for_bipartite_densest_subgraph/)  
 
 ## TL;DR
 This paper introduces the first constant-factor local approximation algorithm for the bipartite densest subgraph problem whose approximation ratio and query complexity are completely independent of the graph's maximum degree $\Delta$, combining asymmetric vertex peeling with weak-$\ell_p$ Lovász–Simonovits prefix sweeps to find an $\Omega_\epsilon(d(S,T))$-dense subgraph on $O_\epsilon(k^{2+\epsilon})$ vertices in $O_\epsilon(k^{4+\epsilon})$ neighbor queries, while proving that the quadratic $k^2$ output size is essentially unavoidable.

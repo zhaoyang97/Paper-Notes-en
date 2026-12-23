@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c4ae3cf58685ac78
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_alignment/capturing_individual_human_preferences_with_reward_features/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_alignment/capturing_individual_human_preferences_with_reward_features/) for clean math rendering, diagrams, and cross-venue search.
+
 # Capturing Individual Human Preferences with Reward Features
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.17338](https://arxiv.org/abs/2503.17338)  
 **Code**: None  
 **Area**: Alignment / RLHF
-**Keywords**: Reward modeling, personalized preferences, feature decomposition, multi-annotator learning, fast adaptation
+**Keywords**: Reward modeling, personalized preferences, feature decomposition, multi-annotator learning, fast adaptation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_alignment/capturing_individual_human_preferences_with_reward_features/](https://en.papernotes.org/NeurIPS2025/llm_alignment/capturing_individual_human_preferences_with_reward_features/)  
 
 ## TL;DR
 This paper proposes the Reward Feature Model (RFM), which learns shared reward features $\phi_\theta(x,y)$ such that each user obtains a personalized reward $r_h = \langle \phi_\theta, \mathbf{w}_h \rangle$ via a linear weight vector $\mathbf{w}_h$. The work provides the first PAC generalization bound for multi-annotator preference learning, proving that increasing the number of annotators $m$ is more effective than increasing per-annotator sample count $n$, and that as few as 30 samples suffice for fast adaptation to new users.

@@ -16,12 +16,16 @@ date: 2026-05-08
 content_hash: f3acac7284798089
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/increasing_the_utility_of_synthetic_images_through_chamfer_guidance/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/increasing_the_utility_of_synthetic_images_through_chamfer_guidance/) for clean math rendering, diagrams, and cross-venue search.
+
 # Increasing the Utility of Synthetic Images through Chamfer Guidance
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2508.10631](https://arxiv.org/abs/2508.10631)  
 **Area**: Image Generation / Synthetic Data
-**Keywords**: Chamfer Distance, diffusion model guidance, synthetic training data, image diversity, distribution matching, training-free inference guidance
+**Keywords**: Chamfer Distance, diffusion model guidance, synthetic training data, image diversity, distribution matching, training-free inference guidance  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/increasing_the_utility_of_synthetic_images_through_chamfer_guidance/](https://en.papernotes.org/NeurIPS2025/image_generation/increasing_the_utility_of_synthetic_images_through_chamfer_guidance/)  
 
 ## TL;DR
 

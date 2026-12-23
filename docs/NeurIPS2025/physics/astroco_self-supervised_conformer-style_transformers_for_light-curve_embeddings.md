@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: d618ad9e54264299
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/physics/astroco_self-supervised_conformer-style_transformers_for_light-curve_embeddings/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/physics/astroco_self-supervised_conformer-style_transformers_for_light-curve_embeddings/) for clean math rendering, diagrams, and cross-venue search.
+
 # AstroCo: Self-Supervised Conformer-Style Transformers for Light-Curve Embeddings
 
 **Conference**: NeurIPS 2025 (ML4PS Workshop)  
@@ -23,6 +26,7 @@ content_hash: d618ad9e54264299
 **Code**: To be released  
 **Area**: Physics  
 **Keywords**: Self-supervised learning, Conformer, light curves, astronomical time series, masked reconstruction, few-shot classification  
+**Web**: [https://en.papernotes.org/NeurIPS2025/physics/astroco_self-supervised_conformer-style_transformers_for_light-curve_embeddings/](https://en.papernotes.org/NeurIPS2025/physics/astroco_self-supervised_conformer-style_transformers_for_light-curve_embeddings/)  
 
 ---
 

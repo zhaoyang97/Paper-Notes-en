@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 66c90175b6bfddd6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/image_generation/continuous_visual_autoregressive_generation_via_score_maximization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/image_generation/continuous_visual_autoregressive_generation_via_score_maximization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Continuous Visual Autoregressive Generation via Score Maximization
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.07812](https://arxiv.org/abs/2505.07812)  
 **Code**: [GitHub](https://github.com/shaochenze/EAR)  
 **Area**: Image Generation  
-**Keywords**: Continuous Autoregressive, Scoring Rules, Energy Score, Visual Generation, Quantization-free
+**Keywords**: Continuous Autoregressive, Scoring Rules, Energy Score, Visual Generation, Quantization-free  
+**Web**: [https://en.papernotes.org/ICML2025/image_generation/continuous_visual_autoregressive_generation_via_score_maximization/](https://en.papernotes.org/ICML2025/image_generation/continuous_visual_autoregressive_generation_via_score_maximization/)  
 
 ## TL;DR
 Proposes a continuous visual autoregressive framework—based on the theory of strictly proper scoring rules, using energy score as a likelihood-free training objective to replace vector quantization for continuous token autoregressive image generation, where EAR-H achieves an FID of 1.97 and is approximately 10 times faster in inference than the diffusion-loss method MAR.

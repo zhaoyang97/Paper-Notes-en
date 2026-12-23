@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7f65e9e1466df80e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/play2prompt_zero-shot_tool_instruction_optimization_for_llm_agents_via_tool_play/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/play2prompt_zero-shot_tool_instruction_optimization_for_llm_agents_via_tool_play/) for clean math rendering, diagrams, and cross-venue search.
+
 # Play2Prompt: Zero-shot Tool Instruction Optimization for LLM Agents via Tool Play
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.14432](https://arxiv.org/abs/2503.14432)  
 **Code**: [GitHub](https://github.com/wfangtw/play2prompt)  
 **Area**: Agent  
-**Keywords**: tool learning, zero-shot, prompt optimization, beam search, self-reflection
+**Keywords**: tool learning, zero-shot, prompt optimization, beam search, self-reflection  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/play2prompt_zero-shot_tool_instruction_optimization_for_llm_agents_via_tool_play/](https://en.papernotes.org/ACL2025/llm_agent/play2prompt_zero-shot_tool_instruction_optimization_for_llm_agents_via_tool_play/)  
 
 ## TL;DR
 Proposes Play2Prompt, which enables LLMs to autonomously "play" with tools (exploring input-output behaviors) to generate tool-use examples and optimize tool documentation in a zero-shot manner, significantly enhancing the tool-calling capabilities of LLM agents without requiring any annotated data.

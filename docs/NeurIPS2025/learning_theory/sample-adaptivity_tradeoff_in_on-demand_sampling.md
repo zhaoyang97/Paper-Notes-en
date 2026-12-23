@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 6fcdf80ed90e78d6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/learning_theory/sample-adaptivity_tradeoff_in_on-demand_sampling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/learning_theory/sample-adaptivity_tradeoff_in_on-demand_sampling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sample-Adaptivity Tradeoff in On-Demand Sampling
 
 **Conference**: NeurIPS 2025
@@ -23,7 +26,8 @@ content_hash: 6fcdf80ed90e78d6
 **Authors**: Nika Haghtalab (UC Berkeley), Omar Montasser (Yale), Mingda Qiao (UMass Amherst)
 **Code**: Not released  
 **Area**: Other
-**Keywords**: Multi-distribution learning, sample complexity, round complexity, adaptive sampling, online optimization, Boosting
+**Keywords**: Multi-distribution learning, sample complexity, round complexity, adaptive sampling, online optimization, Boosting  
+**Web**: [https://en.papernotes.org/NeurIPS2025/learning_theory/sample-adaptivity_tradeoff_in_on-demand_sampling/](https://en.papernotes.org/NeurIPS2025/learning_theory/sample-adaptivity_tradeoff_in_on-demand_sampling/)  
 
 ## TL;DR
 

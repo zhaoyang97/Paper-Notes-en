@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3e6caae68d03de84
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/optimization/ringleader_asgd_the_first_asynchronous_sgd_with_optimal_time_complexity_under_da/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/optimization/ringleader_asgd_the_first_asynchronous_sgd_with_optimal_time_complexity_under_da/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ringleader ASGD: The First Asynchronous SGD with Optimal Time Complexity under Data Heterogeneity
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 3e6caae68d03de84
 **Code**: To be confirmed  
 **Area**: Asynchronous SGD Optimization Theory / Heterogeneous Data Federated Optimization  
 **Keywords**: Asynchronous Optimization, Stochastic Gradient Descent, Data Heterogeneity, Time Complexity, Delay Control  
+**Web**: [https://en.papernotes.org/ICLR2026/optimization/ringleader_asgd_the_first_asynchronous_sgd_with_optimal_time_complexity_under_da/](https://en.papernotes.org/ICLR2026/optimization/ringleader_asgd_the_first_asynchronous_sgd_with_optimal_time_complexity_under_da/)  
 
 ## TL;DR
 Ringleader ASGD utilizes a "gradient table + round-based buffering + exactly one update per worker per round" asynchronous mechanism to avoid training dominance by fast devices in non-convex stochastic optimization under arbitrary data heterogeneity. It achieves the optimal time complexity for parallel first-order stochastic methods within a fixed computation time model.

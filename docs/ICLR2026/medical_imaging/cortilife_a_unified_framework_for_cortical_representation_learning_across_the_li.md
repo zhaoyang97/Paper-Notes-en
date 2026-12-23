@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1e8531deecbf11d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/cortilife_a_unified_framework_for_cortical_representation_learning_across_the_li/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/cortilife_a_unified_framework_for_cortical_representation_learning_across_the_li/) for clean math rendering, diagrams, and cross-venue search.
+
 # CortiLife: A Unified Framework for Cortical Representation Learning across the Lifespan
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=aHFqIC86Ya](https://openreview.net/forum?id=aHFqIC86Ya)  
 **Code**: TBD  
 **Area**: Medical Imaging / Cortical Representation Learning / Vision-Language Pre-training  
-**Keywords**: Cortical Surface, Lifespan, Icosahedral Patching, Masked Self-distillation, Metadata Prompting
+**Keywords**: Cortical Surface, Lifespan, Icosahedral Patching, Masked Self-distillation, Metadata Prompting  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/cortilife_a_unified_framework_for_cortical_representation_learning_across_the_li/](https://en.papernotes.org/ICLR2026/medical_imaging/cortilife_a_unified_framework_for_cortical_representation_learning_across_the_li/)  
 
 ## TL;DR
 CortiLife introduces CLIP-style vision-language pre-training to non-Euclidean cortical surfaces for the first time. By combining "icosahedral patching + tri-stream multi-level encoding + attention-guided masked self-distillation + metadata language prompting," it constructs a unified cortical representation spanning from infancy to old age, outperforming SOTA models like CLIP, ACLIP, and DetailCLIP in age prediction, cortical parcellation, and four types of brain disease diagnosis.

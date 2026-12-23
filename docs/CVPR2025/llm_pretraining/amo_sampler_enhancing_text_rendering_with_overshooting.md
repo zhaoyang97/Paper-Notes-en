@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0543cfe9cbed9cc9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_pretraining/amo_sampler_enhancing_text_rendering_with_overshooting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_pretraining/amo_sampler_enhancing_text_rendering_with_overshooting/) for clean math rendering, diagrams, and cross-venue search.
+
 # AMO Sampler: Enhancing Text Rendering with Overshooting
 
 **Conference**: CVPR 2025  
@@ -24,6 +27,7 @@ content_hash: 0543cfe9cbed9cc9
 **Code**: [https://github.com/hxixixh/amo-release](https://github.com/hxixixh/amo-release)  
 **Area**: Diffusion Models/Image Generation  
 **Keywords**: text rendering, rectified flow, overshooting sampler, attention modulation, training-free  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_pretraining/amo_sampler_enhancing_text_rendering_with_overshooting/](https://en.papernotes.org/CVPR2025/llm_pretraining/amo_sampler_enhancing_text_rendering_with_overshooting/)  
 
 ## TL;DR
 This paper proposes the Attention-Modulated Overshooting (AMO) sampler, a training-free inference-time enhancement method. By introducing an overshooting-noise compensation Langevin dynamics correction during the sampling process of rectified flow models, and adaptively controlling the overshooting intensity using text-image cross-attention scores, it significantly improves text rendering accuracy while maintaining the overall quality of generated images.

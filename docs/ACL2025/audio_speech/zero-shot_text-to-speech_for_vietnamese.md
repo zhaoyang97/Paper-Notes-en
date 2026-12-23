@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 142e07c0187211b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/audio_speech/zero-shot_text-to-speech_for_vietnamese/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/audio_speech/zero-shot_text-to-speech_for_vietnamese/) for clean math rendering, diagrams, and cross-venue search.
+
 # Zero-Shot Text-to-Speech for Vietnamese
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.01322](https://arxiv.org/abs/2506.01322)  
 **Code**: [https://huggingface.co/datasets/thivux/phoaudiobook (dataset)](https://huggingface.co/datasets/thivux/phoaudiobook)  
 **Area**: Audio & Speech / TTS  
-**Keywords**: Zero-Shot TTS, Vietnamese, PhoAudiobook, Speech Synthesis, Low-Resource Languages
+**Keywords**: Zero-Shot TTS, Vietnamese, PhoAudiobook, Speech Synthesis, Low-Resource Languages  
+**Web**: [https://en.papernotes.org/ACL2025/audio_speech/zero-shot_text-to-speech_for_vietnamese/](https://en.papernotes.org/ACL2025/audio_speech/zero-shot_text-to-speech_for_vietnamese/)  
 
 ## TL;DR
 To address the lack of high-quality long-audio datasets for Vietnamese zero-shot TTS, the 941-hour PhoAudiobook dataset was constructed. Systematic experiments conducted on three SOTA zero-shot TTS models (VALL-E, VoiceCraft, and XTTS-v2) demonstrate that PhoAudiobook significantly improves model performance. Specifically, XTTS-v2 completely outperforms the baseline viXTTS on long-sentence synthesis, while VALL-E and VoiceCraft exhibit higher robustness in short-sentence synthesis.

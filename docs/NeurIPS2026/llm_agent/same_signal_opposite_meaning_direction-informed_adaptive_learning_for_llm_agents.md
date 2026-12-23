@@ -13,12 +13,16 @@ tags:
   - "Simpson's paradox"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/same_signal_opposite_meaning_direction-informed_adaptive_learning_for_llm_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/same_signal_opposite_meaning_direction-informed_adaptive_learning_for_llm_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Same Signal, Opposite Meaning: Direction-Informed Adaptive Learning for LLM Agents
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.06908](https://arxiv.org/abs/2605.06908)  
 **Area**: LLM Agent  
 **Keywords**: LLM agents, test-time compute, adaptive gating, utility calibration, Simpson's paradox  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/same_signal_opposite_meaning_direction-informed_adaptive_learning_for_llm_agents/](https://en.papernotes.org/NeurIPS2026/llm_agent/same_signal_opposite_meaning_direction-informed_adaptive_learning_for_llm_agents/)  
 
 ## TL;DR
 Uncovering that the relationship between uncertainty signals and test-time compute utility reverses across agent environments and LLM backbones due to Simpson's paradox, this paper proposes DIAL, a direction-informed sparse gating framework trained via signal-agnostic counterfactual exploration.

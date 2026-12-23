@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 4bf942e5b5823b15
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/adaptive_highfrequency_transformer_for_diverse_wildlife_reid/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/adaptive_highfrequency_transformer_for_diverse_wildlife_reid/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive High-Frequency Transformer for Diverse Wildlife Re-Identification
 
 **Conference**: ECCV 2024  
@@ -22,6 +25,7 @@ content_hash: 4bf942e5b5823b15
 **Code**: [https://github.com/JigglypuffStitch/AdaFreq.git](https://github.com/JigglypuffStitch/AdaFreq.git)  
 **Area**: Image Retrieval / Re-Identification (ReID) / Wildlife Identification  
 **Keywords**: Wildlife ReID, High-frequency Information, Transformer, Frequency-domain Data Augmentation, Adaptive Selection  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/adaptive_highfrequency_transformer_for_diverse_wildlife_reid/](https://en.papernotes.org/ECCV2024/human_understanding/adaptive_highfrequency_transformer_for_diverse_wildlife_reid/)  
 
 ## TL;DR
 An Adaptive High-frequency Transformer (AdaFreq) is proposed. By employing frequency-domain mixup augmentation, target-aware dynamic selection of high-frequency tokens, and a feature equilibrium loss, it unifies high-frequency information (such as fur texture and contour edges) for the re-identification of diverse wildlife, outperforming existing ReID methods across 8 cross-species datasets.

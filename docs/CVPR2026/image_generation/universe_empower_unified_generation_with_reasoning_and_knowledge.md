@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dc9832c3a6e38d79
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_generation/universe_empower_unified_generation_with_reasoning_and_knowledge/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_generation/universe_empower_unified_generation_with_reasoning_and_knowledge/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniVerse: Empower Unified Generation with Reasoning and Knowledge
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_UniVerse_Empower_Unified_Generation_with_Reasoning_and_Knowledge_CVPR_2026_paper.html)  
 **Code**: https://github.com/KaiyueSun98/UniVerse  
 **Area**: Image Generation  
-**Keywords**: Unified Multimodal Model, Text-to-Image (T2I), Reasoning Enhancement, Chain-of-Thought (CoT), Dataset
+**Keywords**: Unified Multimodal Model, Text-to-Image (T2I), Reasoning Enhancement, Chain-of-Thought (CoT), Dataset  
+**Web**: [https://en.papernotes.org/CVPR2026/image_generation/universe_empower_unified_generation_with_reasoning_and_knowledge/](https://en.papernotes.org/CVPR2026/image_generation/universe_empower_unified_generation_with_reasoning_and_knowledge/)  
 
 ## TL;DR
 Addressing the issue where unified multimodal models "understand complex prompts but fail to generate correctly," this paper constructs UniVerse—a dataset of 120k samples consisting of "implicit prompt → reasoning chain → explicit prompt" triplets paired with ground-truth images. By proposing CoT injection training to explicitly integrate the reasoning process into the generation pipeline, the authors significantly and consistently improve the reasoning and knowledge-based generation of Bagel on WISE and R2I-Bench.

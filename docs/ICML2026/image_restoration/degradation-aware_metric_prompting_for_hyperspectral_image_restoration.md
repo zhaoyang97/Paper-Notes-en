@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dcfe6cc1b992545b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_restoration/degradation-aware_metric_prompting_for_hyperspectral_image_restoration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_restoration/degradation-aware_metric_prompting_for_hyperspectral_image_restoration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Degradation-Aware Metric Prompting for Hyperspectral Image Restoration
 
 **Conference**: ICML 2026  
 **arXiv**: [2512.20251](https://arxiv.org/abs/2512.20251)  
 **Code**: https://github.com/MiliLab/DAMP (Available)  
 **Area**: Image Restoration / Hyperspectral Image / Unified Restoration  
-**Keywords**: Hyperspectral image restoration, degradation-aware prompting, interpretable metrics, Mixture-of-Experts, zero-shot generalization
+**Keywords**: Hyperspectral image restoration, degradation-aware prompting, interpretable metrics, Mixture-of-Experts, zero-shot generalization  
+**Web**: [https://en.papernotes.org/ICML2026/image_restoration/degradation-aware_metric_prompting_for_hyperspectral_image_restoration/](https://en.papernotes.org/ICML2026/image_restoration/degradation-aware_metric_prompting_for_hyperspectral_image_restoration/)  
 
 ## TL;DR
 DAMP utilizes 6 interpretable spatial-spectral physical metrics (high-frequency energy ratio, texture uniformity, spectral curvature, etc.) as "Degradation Prompts" (DP) to replace black-box embeddings and explicit degradation labels. These DPs act as gating signals driving a Spatial-Spectral Adaptive MoE to select different "spatial/spectral experts," achieving SOTA performance across 5 HSI restoration tasks and 2 unseen degradations (motion blur, Poisson noise) simultaneously.

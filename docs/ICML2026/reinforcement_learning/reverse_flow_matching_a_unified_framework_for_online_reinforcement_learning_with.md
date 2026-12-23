@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e5c93688bc27bb9f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/reverse_flow_matching_a_unified_framework_for_online_reinforcement_learning_with/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/reverse_flow_matching_a_unified_framework_for_online_reinforcement_learning_with/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reverse Flow Matching: A Unified Framework for Online Reinforcement Learning with Diffusion and Flow Policies
 
 **Conference**: ICML 2026  
 **arXiv**: [2601.08136](https://arxiv.org/abs/2601.08136)  
 **Code**: See paper (Appendix E provides pseudocode)  
 **Area**: Reinforcement Learning / Diffusion Models / Flow Matching  
-**Keywords**: Reverse Flow Matching, Boltzmann Distribution, Posterior Mean Estimation, Langevin Stein Operator, Control Variables
+**Keywords**: Reverse Flow Matching, Boltzmann Distribution, Posterior Mean Estimation, Langevin Stein Operator, Control Variables  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/reverse_flow_matching_a_unified_framework_for_online_reinforcement_learning_with/](https://en.papernotes.org/ICML2026/reinforcement_learning/reverse_flow_matching_a_unified_framework_for_online_reinforcement_learning_with/)  
 
 ## TL;DR
 Addressing the core challenge that "no direct target policy samples exist in online RL," this paper proposes Reverse Flow Matching (RFM). By transforming the training of diffusion/flow policies to fit Boltzmann distributions into a "posterior mean estimation given intermediate noise" problem, it uses Langevin Stein operators to construct zero-mean control variables. This unifies existing "noise expectation" and "gradient expectation" methods into a single family of estimators. Consequently, it enables flow policies (not just diffusion policies) to sample Boltzmann distributions for the first time, achieving more stable and superior performance on continuous control benchmarks compared to diffusion baselines.

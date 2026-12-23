@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 43ffcea09fd4505b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_evaluation/are_bias_evaluation_methods_biased/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_evaluation/are_bias_evaluation_methods_biased/) for clean math rendering, diagrams, and cross-venue search.
+
 # Are Bias Evaluation Methods Biased?
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.17111](https://arxiv.org/abs/2506.17111)  
 **Code**: None  
 **Area**: Others  
-**Keywords**: Bias Evaluation, Rank Consistency, Social Bias, Benchmark Robustness, Meta-Evaluation
+**Keywords**: Bias Evaluation, Rank Consistency, Social Bias, Benchmark Robustness, Meta-Evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_evaluation/are_bias_evaluation_methods_biased/](https://en.papernotes.org/ACL2025/llm_evaluation/are_bias_evaluation_methods_biased/)  
 
 ## TL;DR
 Under strictly controlled variables, this study compares three mainstream bias evaluation methods (structured Q&A BBQ, LLM-as-a-Judge, and sentiment analysis) and finds that different methods yield significantly different bias rankings for the same set of LLMs—suggesting that bias evaluation methods themselves are biased, and enterprises should not rely on a single bias benchmark for model selection.

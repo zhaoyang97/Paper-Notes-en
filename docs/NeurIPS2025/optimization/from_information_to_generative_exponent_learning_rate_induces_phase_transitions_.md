@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 11ba071affb32d87
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/from_information_to_generative_exponent_learning_rate_induces_phase_transitions_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/from_information_to_generative_exponent_learning_rate_induces_phase_transitions_/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Information to Generative Exponent: Learning Rate Induces Phase Transitions in SGD
 
 **Conference**: NeurIPS 2025  
 **arXiv**: [2510.21020](https://arxiv.org/abs/2510.21020)  
 **Code**: None  
 **Area**: Optimization  
-**Keywords**: Single-index models, learning rate phase transitions, information exponent, generative exponent, SGD sample complexity
+**Keywords**: Single-index models, learning rate phase transitions, information exponent, generative exponent, SGD sample complexity  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/from_information_to_generative_exponent_learning_rate_induces_phase_transitions_/](https://en.papernotes.org/NeurIPS2025/optimization/from_information_to_generative_exponent_learning_rate_induces_phase_transitions_/)  
 
 ## TL;DR
 This work systematically characterizes how the learning rate induces a phase transition between two sample complexity regimes—one dominated by the "information exponent" and the other by the "generative exponent"—when learning Gaussian single-index models. It further proposes a novel layer-wise alternating SGD algorithm that circumvents the CSQ lower bounds without requiring sample reuse.

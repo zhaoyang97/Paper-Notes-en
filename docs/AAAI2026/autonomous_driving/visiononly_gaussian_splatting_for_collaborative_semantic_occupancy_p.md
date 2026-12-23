@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fa7c23b12aec7bfe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/visiononly_gaussian_splatting_for_collaborative_semantic_occupancy_p/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/visiononly_gaussian_splatting_for_collaborative_semantic_occupancy_p/) for clean math rendering, diagrams, and cross-venue search.
+
 # Vision-Only Gaussian Splatting for Collaborative Semantic Occupancy Prediction
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2508.10936](https://arxiv.org/abs/2508.10936)  
 **Code**: [GitHub](https://github.com/ChengChen2020/VOGS-CP)  
 **Area**: Autonomous Driving / Collaborative Perception
-**Keywords**: Collaborative Perception, 3D Gaussian Splatting, Semantic Occupancy, V2X Communication, Vision-Only
+**Keywords**: Collaborative Perception, 3D Gaussian Splatting, Semantic Occupancy, V2X Communication, Vision-Only  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/visiononly_gaussian_splatting_for_collaborative_semantic_occupancy_p/](https://en.papernotes.org/AAAI2026/autonomous_driving/visiononly_gaussian_splatting_for_collaborative_semantic_occupancy_p/)  
 
 ## TL;DR
 

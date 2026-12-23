@@ -14,13 +14,17 @@ content_hash: efb058c43706603d
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/multimodal_vlm/visual_information-guided_parallel_decoding_for_diffusion_multimodal_large_langu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/multimodal_vlm/visual_information-guided_parallel_decoding_for_diffusion_multimodal_large_langu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Visual Information-Guided Parallel Decoding for Diffusion Multimodal Large Language Models
 
 **Conference**: ICLR 2027  
 **arXiv**: [2608.26580](https://arxiv.org/abs/2608.26580)  
 **OpenReview**: [https://openreview.net/forum?id=xWeKOH2FKS](https://openreview.net/forum?id=xWeKOH2FKS)  
 **Area**: Multimodal VLM  
-**Keywords**: Diffusion Multimodal Large Language Models, Parallel Decoding, Image Attention, Visual Grounding, Information Gain
+**Keywords**: Diffusion Multimodal Large Language Models, Parallel Decoding, Image Attention, Visual Grounding, Information Gain  
+**Web**: [https://en.papernotes.org/ICLR2027/multimodal_vlm/visual_information-guided_parallel_decoding_for_diffusion_multimodal_large_langu/](https://en.papernotes.org/ICLR2027/multimodal_vlm/visual_information-guided_parallel_decoding_for_diffusion_multimodal_large_langu/)  
 
 ## TL;DR
 This paper introduces VIG-Sampler, a training-free parallel decoding strategy for diffusion multimodal large language models (dMLLMs) that reweights candidate confidence using image-attention mass and penalizes pairwise image-attention similarity during subset selection, consistently outperforming existing samplers across 7 captioning and VQA benchmarks and 3 open-source dMLLMs—especially under large parallel commit budgets.

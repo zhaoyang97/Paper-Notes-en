@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: ed737630fb54bae2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/physics/fm4npp_a_scaling_foundation_model_for_nuclear_and_particle_physics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/physics/fm4npp_a_scaling_foundation_model_for_nuclear_and_particle_physics/) for clean math rendering, diagrams, and cross-venue search.
+
 # FM4NPP: A Scaling Foundation Model for Nuclear and Particle Physics
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: ed737630fb54bae2
 **Code**: To be confirmed  
 **Area**: AI for Science / Particle Detector Data / Foundation Models  
 **Keywords**: Foundation Model, Self-supervised Learning, Particle Physics, Mamba/SSM, Neural Scaling Law, Track Finding  
+**Web**: [https://en.papernotes.org/ICLR2026/physics/fm4npp_a_scaling_foundation_model_for_nuclear_and_particle_physics/](https://en.papernotes.org/ICLR2026/physics/fm4npp_a_scaling_foundation_model_for_nuclear_and_particle_physics/)  
 
 ## TL;DR
 This work successfully transfers the "large-scale self-supervised pre-training + frozen weights + lightweight adapter" paradigm to sparse, 3D point-cloud-like collider detector data for the first time. Using Mamba, a foundation model FM4NPP with up to 188M parameters was pre-trained on 10 million collision events. With frozen weights and small adapters, it outperforms specialized models across track finding, particle identification (PID), and noise labeling, while demonstrating clear neural scaling laws.

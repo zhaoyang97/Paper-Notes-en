@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: caf1eb256b3fefc6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/completing_missing_annotation_multi-agent_debate_for_accurate_and_scalable_relev/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/completing_missing_annotation_multi-agent_debate_for_accurate_and_scalable_relev/) for clean math rendering, diagrams, and cross-venue search.
+
 # Completing Missing Annotation: Multi-Agent Debate for Accurate and Scalable Relevance Assessment
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.06526](https://arxiv.org/abs/2602.06526)  
 **Code**: [GitHub](https://github.com/DISL-Lab/DREAM-ICLR-26)  
 **Area**: LLM Agent  
-**Keywords**: Information Retrieval Evaluation, Multi-Agent Debate, Relevance Annotation, Human-AI Collaboration, BRIDGE Benchmark
+**Keywords**: Information Retrieval Evaluation, Multi-Agent Debate, Relevance Annotation, Human-AI Collaboration, BRIDGE Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/completing_missing_annotation_multi-agent_debate_for_accurate_and_scalable_relev/](https://en.papernotes.org/ICLR2026/llm_agent/completing_missing_annotation_multi-agent_debate_for_accurate_and_scalable_relev/)  
 
 ## TL;DR
 

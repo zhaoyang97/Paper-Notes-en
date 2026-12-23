@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 01977f3c7c9fe136
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_reconstruction/peering_into_the_unknown_active_view_selection_with_neural_uncertainty_maps_for_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_reconstruction/peering_into_the_unknown_active_view_selection_with_neural_uncertainty_maps_for_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Peering into the Unknown: Active View Selection with Neural Uncertainty Maps for 3D Reconstruction
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.14856](https://arxiv.org/abs/2506.14856)  
 **Code**: [https://github.com/ZhangLab-DeepNeuroCogLab/PUN](https://github.com/ZhangLab-DeepNeuroCogLab/PUN)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: active view selection, neural uncertainty map, 3D reconstruction, NeRF, 3DGS
+**Keywords**: active view selection, neural uncertainty map, 3D reconstruction, NeRF, 3DGS  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_reconstruction/peering_into_the_unknown_active_view_selection_with_neural_uncertainty_maps_for_/](https://en.papernotes.org/ICLR2026/3d_reconstruction/peering_into_the_unknown_active_view_selection_with_neural_uncertainty_maps_for_/)  
 
 ## TL;DR
 

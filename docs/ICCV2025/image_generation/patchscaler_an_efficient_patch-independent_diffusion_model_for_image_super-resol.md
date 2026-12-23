@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 21a46ec8bca782bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/image_generation/patchscaler_an_efficient_patch-independent_diffusion_model_for_image_super-resol/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/image_generation/patchscaler_an_efficient_patch-independent_diffusion_model_for_image_super-resol/) for clean math rendering, diagrams, and cross-venue search.
+
 # PatchScaler: An Efficient Patch-Independent Diffusion Model for Image Super-Resolution
 
 **Conference**: ICCV 2025
 **arXiv**: [2405.17158](https://arxiv.org/abs/2405.17158)  
 **Code**: [https://github.com/yongliuy/PatchScaler](https://github.com/yongliuy/PatchScaler)  
 **Area**: Image Generation
-**Keywords**: Super-Resolution, Patch-Adaptive Sampling, Diffusion Acceleration, Texture Prompt, DiT
+**Keywords**: Super-Resolution, Patch-Adaptive Sampling, Diffusion Acceleration, Texture Prompt, DiT  
+**Web**: [https://en.papernotes.org/ICCV2025/image_generation/patchscaler_an_efficient_patch-independent_diffusion_model_for_image_super-resol/](https://en.papernotes.org/ICCV2025/image_generation/patchscaler_an_efficient_patch-independent_diffusion_model_for_image_super-resol/)  
 
 ## TL;DR
 

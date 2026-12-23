@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: afdcd69655e0e218
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/medical_imaging/gemex_a_large-scale_groundable_and_explainable_medical_vqa_benchmark_for_chest_x/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/medical_imaging/gemex_a_large-scale_groundable_and_explainable_medical_vqa_benchmark_for_chest_x/) for clean math rendering, diagrams, and cross-venue search.
+
 # GEMeX: A Large-Scale, Groundable, and Explainable Medical VQA Benchmark for Chest X-ray Diagnosis
 
 **Conference**: ICCV 2025
 **arXiv**: [2411.16778](https://arxiv.org/abs/2411.16778)  
 **Code**: [www.med-vqa.com/GEMeX](https://www.med-vqa.com/GEMeX)  
 **Area**: Medical Imaging / Medical VQA
-**Keywords**: Medical Visual Question Answering, Chest X-ray, Explainability, Visual Grounding, Large-Scale Benchmark
+**Keywords**: Medical Visual Question Answering, Chest X-ray, Explainability, Visual Grounding, Large-Scale Benchmark  
+**Web**: [https://en.papernotes.org/ICCV2025/medical_imaging/gemex_a_large-scale_groundable_and_explainable_medical_vqa_benchmark_for_chest_x/](https://en.papernotes.org/ICCV2025/medical_imaging/gemex_a_large-scale_groundable_and_explainable_medical_vqa_benchmark_for_chest_x/)  
 
 ## TL;DR
 

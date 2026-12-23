@@ -14,6 +14,9 @@ content_hash: c9a5cd09d5f1bdfe
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_safety/ciaware-bench_benchmarking_control_intervention_awareness_across_frontier_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_safety/ciaware-bench_benchmarking_control_intervention_awareness_across_frontier_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # CIAware-Bench: Benchmarking Control Intervention Awareness Across Frontier LLMs
 
 **Conference**: ICLR 2027  
@@ -21,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=H2Vu07MLhq](https://openreview.net/forum?id=H2Vu07MLhq)  
 **Code**: [https://github.com/JoachimSchaeffer/CIAware-Bench](https://github.com/JoachimSchaeffer/CIAware-Bench)  
 **Area**: LLM Safety  
-**Keywords**: AI control protocols, control intervention awareness, monitor evasion, safety benchmark, frontier LLMs
+**Keywords**: AI control protocols, control intervention awareness, monitor evasion, safety benchmark, frontier LLMs  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_safety/ciaware-bench_benchmarking_control_intervention_awareness_across_frontier_llms/](https://en.papernotes.org/ICLR2027/llm_safety/ciaware-bench_benchmarking_control_intervention_awareness_across_frontier_llms/)  
 
 ## TL;DR
 This paper introduces CIAware-Bench to evaluate whether frontier LLMs can detect when an AI control protocol has modified their execution trajectories, revealing that GPT-6 Astra already achieves 0.86 mean AUROC across four task domains and that intervention feedback substantially improves an agent's monitor evasion and hidden side-task success.

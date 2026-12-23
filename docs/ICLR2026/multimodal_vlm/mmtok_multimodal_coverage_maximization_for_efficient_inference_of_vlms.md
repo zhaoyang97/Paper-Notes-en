@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f4963249fc3b0069
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/mmtok_multimodal_coverage_maximization_for_efficient_inference_of_vlms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/mmtok_multimodal_coverage_maximization_for_efficient_inference_of_vlms/) for clean math rendering, diagrams, and cross-venue search.
+
 # MMTok: Multimodal Coverage Maximization for Efficient Inference of VLMs
 
 **Conference**: ICLR 2026  
 **arXiv**: [2508.18264](https://arxiv.org/abs/2508.18264)  
 **Code**: None  
 **Area**: Multimodal / VLM  
-**Keywords**: vision token selection, coverage maximization, submodular optimization, VLM efficiency, token pruning
+**Keywords**: vision token selection, coverage maximization, submodular optimization, VLM efficiency, token pruning  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/mmtok_multimodal_coverage_maximization_for_efficient_inference_of_vlms/](https://en.papernotes.org/ICLR2026/multimodal_vlm/mmtok_multimodal_coverage_maximization_for_efficient_inference_of_vlms/)  
 
 ## TL;DR
 

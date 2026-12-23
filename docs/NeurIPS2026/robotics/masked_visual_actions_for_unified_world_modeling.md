@@ -14,6 +14,9 @@ tags:
 content_hash: a162f34cf2486132
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/robotics/masked_visual_actions_for_unified_world_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/robotics/masked_visual_actions_for_unified_world_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Masked Visual Actions for Unified World Modeling
 
 **Conference**: NeurIPS 2026  
@@ -22,6 +25,7 @@ content_hash: a162f34cf2486132
 **Code**: [https://masked-visual-actions.github.io](https://masked-visual-actions.github.io)  
 **Area**: Robotics  
 **Keywords**: Masked Visual Actions, World Model, Robotic Manipulation, Inverse Dynamics, Controllable Video Generation  
+**Web**: [https://en.papernotes.org/NeurIPS2026/robotics/masked_visual_actions_for_unified_world_modeling/](https://en.papernotes.org/NeurIPS2026/robotics/masked_visual_actions_for_unified_world_modeling/)  
 
 ## TL;DR
 

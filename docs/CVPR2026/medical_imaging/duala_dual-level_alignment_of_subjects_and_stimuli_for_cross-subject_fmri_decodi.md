@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 68ccab2e2f1c227a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/duala_dual-level_alignment_of_subjects_and_stimuli_for_cross-subject_fmri_decodi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/duala_dual-level_alignment_of_subjects_and_stimuli_for_cross-subject_fmri_decodi/) for clean math rendering, diagrams, and cross-venue search.
+
 # Duala: Dual-Level Alignment of Subjects and Stimuli for Cross-Subject fMRI Decoding
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_Duala_Dual-Level_Alignment_of_Subjects_and_Stimuli_for_Cross-Subject_fMRI_CVPR_2026_paper.html)  
 **Code**: https://github.com/ShumengLI/Duala  
 **Area**: Medical Imaging / Brain-Computer Interface / Cross-Subject fMRI Decoding  
-**Keywords**: fMRI Visual Decoding, Cross-Subject, Semantic Alignment, Distribution Perturbation, Data-Limited Fine-Tuning
+**Keywords**: fMRI Visual Decoding, Cross-Subject, Semantic Alignment, Distribution Perturbation, Data-Limited Fine-Tuning  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/duala_dual-level_alignment_of_subjects_and_stimuli_for_cross-subject_fmri_decodi/](https://en.papernotes.org/CVPR2026/medical_imaging/duala_dual-level_alignment_of_subjects_and_stimuli_for_cross-subject_fmri_decodi/)  
 
 ## TL;DR
 Addressing the pain point of performance collapse when transferring pre-trained fMRI-to-image decoding models to a new subject with only about 1 hour of data, Duala simultaneously performs **stimulus-level semantic preservation** (maintaining category boundaries using triplet alignment loss + relational consistency loss) and **subject-level distribution perturbation** (perturbing the representation of new subjects using the covariance of source subjects) during the fine-tuning stage. By introducing only 4.68M trainable parameters, it pushes the cross-subject image-to-brain and brain-to-image retrieval accuracies to 84.5% and 81.1% respectively, outperforming the previous SOTA, MindTuner, by 1.4% and 5.1%.

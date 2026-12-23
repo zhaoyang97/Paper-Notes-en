@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f9232fba637d5a22
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/position_adopting_ai_in_practice_does_not_guarantee_the_productivity_boost/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/position_adopting_ai_in_practice_does_not_guarantee_the_productivity_boost/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position: Adopting AI in Practice Does Not Guarantee the Productivity Boost
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.24688](https://arxiv.org/abs/2605.24688)  
 **Code**: None  
 **Area**: AI Governance / Position Paper / Economics of AI Productivity  
-**Keywords**: AI Adoption, Productivity Paradox, Gries-Naudé Model, Organizational Factors, Learning Curve
+**Keywords**: AI Adoption, Productivity Paradox, Gries-Naudé Model, Organizational Factors, Learning Curve  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/position_adopting_ai_in_practice_does_not_guarantee_the_productivity_boost/](https://en.papernotes.org/ICML2026/image_generation/position_adopting_ai_in_practice_does_not_guarantee_the_productivity_boost/)  
 
 ## TL;DR
 This position paper argues that "introducing AI into an organization does not automatically equate to productivity gains." It identifies five human and environmental moderators ignored by traditional economic models (personnel composition, individual baseline capability, learning curves, equitable use incentives, and goal flexibility). By incorporating organizational effectiveness $\Omega$, capability adjustment $\phi(z,\kappa_i)$, learning curves $\lambda_i(\tau)$, and effective automation thresholds $\tilde N_{IT}$ into the Gries-Naudé (2022) partial equilibrium model, the authors derive a revised production function that explains the massive output gap between organizations with identical AI investments.

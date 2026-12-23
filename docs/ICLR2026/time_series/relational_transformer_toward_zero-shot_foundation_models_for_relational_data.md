@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 86084a7ad8b9cf8c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/relational_transformer_toward_zero-shot_foundation_models_for_relational_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/relational_transformer_toward_zero-shot_foundation_models_for_relational_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Relational Transformer: Toward Zero-Shot Foundation Models for Relational Data
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.06377](https://arxiv.org/abs/2510.06377)  
 **Code**: [snap-stanford/relational-transformer](https://github.com/snap-stanford/relational-transformer)  
 **Area**: Relational Data Modeling / Foundation Models  
-**Keywords**: Relational Databases, Zero-Shot Learning, Transformer, Foundation Models, Relational Attention
+**Keywords**: Relational Databases, Zero-Shot Learning, Transformer, Foundation Models, Relational Attention  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/relational_transformer_toward_zero-shot_foundation_models_for_relational_data/](https://en.papernotes.org/ICLR2026/time_series/relational_transformer_toward_zero-shot_foundation_models_for_relational_data/)  
 
 ## TL;DR
 The paper proposes the Relational Transformer (RT) architecture. Through task table prompting, cell tokenization, and Relational Attention mechanisms, the model can be pre-trained on multiple relational databases and transferred zero-shot to unseen datasets and tasks. A 22M parameter model achieves a zero-shot AUROC of 93% compared to fully supervised methods, significantly outperforming a 27B LLM (84%).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1a2be9681441faa7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/verbdiff_text-only_diffusion_models_with_enhanced_interaction_awareness/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/verbdiff_text-only_diffusion_models_with_enhanced_interaction_awareness/) for clean math rendering, diagrams, and cross-venue search.
+
 # VerbDiff: Text-Only Diffusion Models with Enhanced Interaction Awareness
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.16406](https://arxiv.org/abs/2503.16406)  
 **Code**: None  
 **Area**: Object Detection / Image Generation  
-**Keywords**: Human-Object Interaction Generation, Verb Semantic Understanding, Relation Decoupled Guidance, Interaction Region Localization, Text-to-Image Diffusion
+**Keywords**: Human-Object Interaction Generation, Verb Semantic Understanding, Relation Decoupled Guidance, Interaction Region Localization, Text-to-Image Diffusion  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/verbdiff_text-only_diffusion_models_with_enhanced_interaction_awareness/](https://en.papernotes.org/CVPR2025/image_generation/verbdiff_text-only_diffusion_models_with_enhanced_interaction_awareness/)  
 
 ## TL;DR
 

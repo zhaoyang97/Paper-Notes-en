@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ac5acd7ef3c8211f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/watermark-based_attribution_of_ai-generated_content/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/watermark-based_attribution_of_ai-generated_content/) for clean math rendering, diagrams, and cross-venue search.
+
 # Watermark-based Detection and Attribution of AI-Generated Content
 
 **Conference**: ICLR 2026  
 **arXiv**: [2404.04254](https://arxiv.org/abs/2404.04254)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: watermark, attribution, AI-generated content, detection, digital forensics
+**Keywords**: watermark, attribution, AI-generated content, detection, digital forensics  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/watermark-based_attribution_of_ai-generated_content/](https://en.papernotes.org/ICLR2026/llm_safety/watermark-based_attribution_of_ai-generated_content/)  
 
 ## TL;DR
 

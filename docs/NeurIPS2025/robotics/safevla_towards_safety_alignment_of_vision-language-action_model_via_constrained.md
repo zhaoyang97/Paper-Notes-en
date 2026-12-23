@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7f3a63a07bf18117
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/robotics/safevla_towards_safety_alignment_of_vision-language-action_model_via_constrained/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/robotics/safevla_towards_safety_alignment_of_vision-language-action_model_via_constrained/) for clean math rendering, diagrams, and cross-venue search.
+
 # SafeVLA: Towards Safety Alignment of Vision-Language-Action Model via Constrained Learning
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2503.03480](https://arxiv.org/abs/2503.03480)  
 **Code**: [Project Page](https://pku-safevla.github.io)  
 **Area**: LLM Alignment
-**Keywords**: VLA safety, constrained MDP, safe reinforcement learning, embodied AI, robot safety
+**Keywords**: VLA safety, constrained MDP, safe reinforcement learning, embodied AI, robot safety  
+**Web**: [https://en.papernotes.org/NeurIPS2025/robotics/safevla_towards_safety_alignment_of_vision-language-action_model_via_constrained/](https://en.papernotes.org/NeurIPS2025/robotics/safevla_towards_safety_alignment_of_vision-language-action_model_via_constrained/)  
 
 ## TL;DR
 This work is the first to systematically apply the Constrained Markov Decision Process (CMDP) framework from Safe Reinforcement Learning (SafeRL) to safety alignment of Vision-Language-Action (VLA) models. Through a four-stage Integrated Safety Approach (ISA)—Model, Elicit, Constrain, and Assure—the method achieves an 83.58% reduction in safety violation costs on mobile manipulation tasks while maintaining task performance (+3.85%).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4748991511e9bbe4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/oddgridbench_exposing_the_lack_of_fine-grained_visual_discrepancy_sensitivity_in/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/oddgridbench_exposing_the_lack_of_fine-grained_visual_discrepancy_sensitivity_in/) for clean math rendering, diagrams, and cross-venue search.
+
 # OddGridBench: Exposing the Lack of Fine-Grained Visual Discrepancy Sensitivity in Multimodal Large Language Models
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.09326](https://arxiv.org/abs/2603.09326)  
 **Code**: [https://wwwtttjjj.github.io/OddGridBench/](https://wwwtttjjj.github.io/OddGridBench/)  
 **Area**: Multimodal VLM  
-**Keywords**: Visual discrepancy perception, benchmark, GRPO, curriculum learning, fine-grained perception
+**Keywords**: Visual discrepancy perception, benchmark, GRPO, curriculum learning, fine-grained perception  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/oddgridbench_exposing_the_lack_of_fine-grained_visual_discrepancy_sensitivity_in/](https://en.papernotes.org/CVPR2026/multimodal_vlm/oddgridbench_exposing_the_lack_of_fine-grained_visual_discrepancy_sensitivity_in/)  
 
 ## TL;DR
 This paper proposes OddGridBench to evaluate the fine-grained visual discrepancy perception of MLLMs (identifying elements in a grid that differ in color, size, rotation, or position). It finds that all MLLMs perform significantly below human levels. Consequently, it introduces OddGrid-GRPO (curriculum learning + distance-aware reward) to markedly enhance the visual discrimination of models.

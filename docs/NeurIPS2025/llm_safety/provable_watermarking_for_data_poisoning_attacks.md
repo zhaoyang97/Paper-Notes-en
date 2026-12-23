@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 05193251f8e591a5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/provable_watermarking_for_data_poisoning_attacks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/provable_watermarking_for_data_poisoning_attacks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Provable Watermarking for Data Poisoning Attacks
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.09210](https://arxiv.org/abs/2510.09210)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: watermarking, data poisoning, backdoor attack, availability attack, provable guarantee
+**Keywords**: watermarking, data poisoning, backdoor attack, availability attack, provable guarantee  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/provable_watermarking_for_data_poisoning_attacks/](https://en.papernotes.org/NeurIPS2025/llm_safety/provable_watermarking_for_data_poisoning_attacks/)  
 
 ## TL;DR
 

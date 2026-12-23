@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 53e00d6df531d390
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/robust_estimation_under_heterogeneous_corruption_rates/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/robust_estimation_under_heterogeneous_corruption_rates/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust Estimation Under Heterogeneous Corruption Rates
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2508.15051](https://arxiv.org/abs/2508.15051)  
 **Code**: Unavailable  
 **Area**: Optimization
-**Keywords**: robust estimation, heterogeneous corruption, minimax rates, mean estimation, linear regression
+**Keywords**: robust estimation, heterogeneous corruption, minimax rates, mean estimation, linear regression  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/robust_estimation_under_heterogeneous_corruption_rates/](https://en.papernotes.org/NeurIPS2025/optimization/robust_estimation_under_heterogeneous_corruption_rates/)  
 
 ## TL;DR
 

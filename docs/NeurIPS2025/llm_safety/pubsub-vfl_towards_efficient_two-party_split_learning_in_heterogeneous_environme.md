@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2393263abb2e5ab9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/pubsub-vfl_towards_efficient_two-party_split_learning_in_heterogeneous_environme/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/pubsub-vfl_towards_efficient_two-party_split_learning_in_heterogeneous_environme/) for clean math rendering, diagrams, and cross-venue search.
+
 # PubSub-VFL: Towards Efficient Two-Party Split Learning in Heterogeneous Environments via Publisher/Subscriber Architecture
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.12494](https://arxiv.org/abs/2510.12494)  
 **Code**: Not available  
 **Area**: Safety  
-**Keywords**: Vertical Federated Learning, Split Learning, Pub/Sub Architecture, Asynchronous Training, Resource Heterogeneity
+**Keywords**: Vertical Federated Learning, Split Learning, Pub/Sub Architecture, Asynchronous Training, Resource Heterogeneity  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/pubsub-vfl_towards_efficient_two-party_split_learning_in_heterogeneous_environme/](https://en.papernotes.org/NeurIPS2025/llm_safety/pubsub-vfl_towards_efficient_two-party_split_learning_in_heterogeneous_environme/)  
 
 ## TL;DR
 

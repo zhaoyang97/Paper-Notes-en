@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: b4af94e6757efe75
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/medical_nlp/redactor_an_llm-powered_framework_for_automatic_clinical_data_de-identification/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/medical_nlp/redactor_an_llm-powered_framework_for_automatic_clinical_data_de-identification/) for clean math rendering, diagrams, and cross-venue search.
+
 # RedactX: An LLM-Powered Framework for Automatic Clinical Data De-Identification
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: b4af94e6757efe75
 **Code**: None (Oracle Internal System)  
 **Area**: Medical NLP  
 **Keywords**: De-identification, PHI/PII, LLM, Clinical Data, Audio Masking  
+**Web**: [https://en.papernotes.org/ACL2025/medical_nlp/redactor_an_llm-powered_framework_for_automatic_clinical_data_de-identification/](https://en.papernotes.org/ACL2025/medical_nlp/redactor_an_llm-powered_framework_for_automatic_clinical_data_de-identification/)  
 
 ## TL;DR
 

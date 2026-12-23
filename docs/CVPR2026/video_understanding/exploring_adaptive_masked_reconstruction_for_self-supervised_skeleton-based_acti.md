@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6fc883436fc6f5b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/video_understanding/exploring_adaptive_masked_reconstruction_for_self-supervised_skeleton-based_acti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/video_understanding/exploring_adaptive_masked_reconstruction_for_self-supervised_skeleton-based_acti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring Adaptive Masked Reconstruction for Self-Supervised Skeleton-Based Action Recognition
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Exploring_Adaptive_Masked_Reconstruction_for_Self-Supervised_Skeleton_Based_Action_Recognition_CVPR_2026_paper.html)  
 **Code**: https://github.com/AshenOne1005/AMR  
 **Area**: Video Understanding / Self-Supervised Learning  
-**Keywords**: Skeleton-based action recognition, Masked reconstruction, Self-supervised pre-training, Cross-attention decoder, Motion energy guidance
+**Keywords**: Skeleton-based action recognition, Masked reconstruction, Self-supervised pre-training, Cross-attention decoder, Motion energy guidance  
+**Web**: [https://en.papernotes.org/CVPR2026/video_understanding/exploring_adaptive_masked_reconstruction_for_self-supervised_skeleton-based_acti/](https://en.papernotes.org/CVPR2026/video_understanding/exploring_adaptive_masked_reconstruction_for_self-supervised_skeleton-based_acti/)  
 
 ## TL;DR
 To address the issues of slow training and uniform treatment of all spatio-temporal regions in skeleton Masked Autoencoders (MAE), AMR utilizes a "decoupled cross-attention decoder" to achieve significant acceleration by "predicting fewer and larger patches." It then employs "motion energy-guided focal reconstruction" to concentrate the reconstruction focus of large patches on high-motion regions, achieving an 8x speedup and performance improvements on NTU-60/120 and PKU-II, surpassing existing SOTA.

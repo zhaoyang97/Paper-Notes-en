@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 15e1b2cb2f83a391
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/opening_the_sim-to-real_door_for_humanoid_pixel-to-action_policy_transfer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/opening_the_sim-to-real_door_for_humanoid_pixel-to-action_policy_transfer/) for clean math rendering, diagrams, and cross-venue search.
+
 # Opening the Sim-to-Real Door for Humanoid Pixel-to-Action Policy Transfer
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Xue_Opening_the_Sim-to-Real_Door_for_Humanoid_Pixel-to-Action_Policy_Transfer_CVPR_2026_paper.html)  
 **Code**: https://doorman-humanoid.github.io/ (Project Page)  
 **Area**: Robotics / Embodied AI  
-**Keywords**: Humanoid robots, whole-body manipulation, sim-to-real, visual reinforcement learning, teacher-student distillation
+**Keywords**: Humanoid robots, whole-body manipulation, sim-to-real, visual reinforcement learning, teacher-student distillation  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/opening_the_sim-to-real_door_for_humanoid_pixel-to-action_policy_transfer/](https://en.papernotes.org/CVPR2026/robotics/opening_the_sim-to-real_door_for_humanoid_pixel-to-action_policy_transfer/)  
 
 ## TL;DR
 DoorMan employs a three-stage "teacher-student-bootstrap" pipeline to train a **pure RGB-input** humanoid whole-body door-opening policy in IsaacLab via large-scale physical and visual randomization. This policy transfers zero-shot to various real-world doors, achieving completion times up to 31.7% faster than human teleoperation.

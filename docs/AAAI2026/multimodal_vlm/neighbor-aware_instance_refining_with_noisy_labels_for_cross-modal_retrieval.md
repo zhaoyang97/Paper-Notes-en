@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 77d8c36cd7b16044
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/neighbor-aware_instance_refining_with_noisy_labels_for_cross-modal_retrieval/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/neighbor-aware_instance_refining_with_noisy_labels_for_cross-modal_retrieval/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neighbor-aware Instance Refining with Noisy Labels for Cross-Modal Retrieval
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.24064](https://arxiv.org/abs/2512.24064)  
 **Code**: [GitHub](https://github.com/perquisite/NIRNL)  
 **Area**: Information Retrieval
-**Keywords**: Cross-modal retrieval, noisy labels, neighbor-aware, instance refining, robust learning
+**Keywords**: Cross-modal retrieval, noisy labels, neighbor-aware, instance refining, robust learning  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/neighbor-aware_instance_refining_with_noisy_labels_for_cross-modal_retrieval/](https://en.papernotes.org/AAAI2026/multimodal_vlm/neighbor-aware_instance_refining_with_noisy_labels_for_cross-modal_retrieval/)  
 
 ## TL;DR
 

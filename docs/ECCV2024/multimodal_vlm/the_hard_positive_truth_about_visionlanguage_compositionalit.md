@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: debf3d64f8975d77
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/multimodal_vlm/the_hard_positive_truth_about_visionlanguage_compositionalit/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/multimodal_vlm/the_hard_positive_truth_about_visionlanguage_compositionalit/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Hard Positive Truth About Vision-Language Compositionality
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.17958](https://arxiv.org/abs/2409.17958)  
 **Code**: [https://github.com/amitakamath/hard_positives](https://github.com/amitakamath/hard_positives)  
 **Area**: Multimodal VLMs  
-**Keywords**: compositional understanding, CLIP, hard positives, hard negatives, vision-language alignment
+**Keywords**: compositional understanding, CLIP, hard positives, hard negatives, vision-language alignment  
+**Web**: [https://en.papernotes.org/ECCV2024/multimodal_vlm/the_hard_positive_truth_about_visionlanguage_compositionalit/](https://en.papernotes.org/ECCV2024/multimodal_vlm/the_hard_positive_truth_about_visionlanguage_compositionalit/)  
 
 ## TL;DR
 This paper reveals an evaluation blind spot in existing CLIP compositionality benchmarks—the lack of hard positives testing. It discovers that hard negative fine-tuning causes the model to become "oversensitive" (falsely reducing matching scores for paraphrases that preserve semantics). This issue is mitigated by jointly training with both hard positives and hard negatives.

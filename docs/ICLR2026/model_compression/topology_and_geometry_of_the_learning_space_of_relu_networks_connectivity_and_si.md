@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 81d6a9497c3ccd47
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/topology_and_geometry_of_the_learning_space_of_relu_networks_connectivity_and_si/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/topology_and_geometry_of_the_learning_space_of_relu_networks_connectivity_and_si/) for clean math rendering, diagrams, and cross-venue search.
+
 # Topology and Geometry of the Learning Space of ReLU Networks: Connectivity and Size
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.00693](https://arxiv.org/abs/2602.00693)  
 **Code**: None  
 **Area**: Model Theory / Neural Network Theory  
-**Keywords**: ReLU networks, parameter space topology, connectivity, singularity, DAG architecture, differentiable pruning
+**Keywords**: ReLU networks, parameter space topology, connectivity, singularity, DAG architecture, differentiable pruning  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/topology_and_geometry_of_the_learning_space_of_relu_networks_connectivity_and_si/](https://en.papernotes.org/ICLR2026/model_compression/topology_and_geometry_of_the_learning_space_of_relu_networks_connectivity_and_si/)  
 
 ## TL;DR
 

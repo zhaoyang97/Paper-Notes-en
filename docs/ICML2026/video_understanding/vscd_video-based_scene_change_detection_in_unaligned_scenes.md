@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b21711f6e04056ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/video_understanding/vscd_video-based_scene_change_detection_in_unaligned_scenes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/video_understanding/vscd_video-based_scene_change_detection_in_unaligned_scenes/) for clean math rendering, diagrams, and cross-venue search.
+
 # VSCD: Video Scene Change Detection in Unaligned Scenarios
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.20821](https://arxiv.org/abs/2605.20821)  
 **Code**: https://github.com/AutoCompSysLab/VSCD  
 **Area**: Video Understanding / Video Comparison  
-**Keywords**: Scene Change Detection, Video Alignment, Multi-reference Matching, Multi-view Geometry, Long-term Autonomy
+**Keywords**: Scene Change Detection, Video Alignment, Multi-reference Matching, Multi-view Geometry, Long-term Autonomy  
+**Web**: [https://en.papernotes.org/ICML2026/video_understanding/vscd_video-based_scene_change_detection_in_unaligned_scenes/](https://en.papernotes.org/ICML2026/video_understanding/vscd_video-based_scene_change_detection_in_unaligned_scenes/)  
 
 ## TL;DR
 This paper introduces the VSCD task—detecting object-level changes pixel-by-pixel between two video sequences of the same environment recorded at different times through a query-centric multi-reference model. It utilizes temporal consistency, patch-level correspondence, and confidence-weighted fusion to handle unconstrained camera motion and severe viewpoint mismatch.

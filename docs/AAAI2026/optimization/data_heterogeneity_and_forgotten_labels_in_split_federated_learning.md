@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fb586c769dbf0f27
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/optimization/data_heterogeneity_and_forgotten_labels_in_split_federated_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/optimization/data_heterogeneity_and_forgotten_labels_in_split_federated_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Data Heterogeneity and Forgotten Labels in Split Federated Learning
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.09736](https://arxiv.org/abs/2511.09736)  
 **Code**: [GitHub](https://github.com/jtirana98/Hydra-CF-in-SFL)  
 **Area**: Optimization
-**Keywords**: Split Federated Learning, Catastrophic Forgetting, Data Heterogeneity, Multi-head, Processing Order
+**Keywords**: Split Federated Learning, Catastrophic Forgetting, Data Heterogeneity, Multi-head, Processing Order  
+**Web**: [https://en.papernotes.org/AAAI2026/optimization/data_heterogeneity_and_forgotten_labels_in_split_federated_learning/](https://en.papernotes.org/AAAI2026/optimization/data_heterogeneity_and_forgotten_labels_in_split_federated_learning/)  
 
 ## TL;DR
 This paper systematically investigates catastrophic forgetting (CF) caused by data heterogeneity in Split Federated Learning — with particular focus on intra-round forgetting induced by the server-side processing order — and proposes Hydra, a multi-head method that partitions and trains the final layers of part-2 in groups before aggregation, significantly reducing the performance gap (PG) across labels by up to 75.4%.

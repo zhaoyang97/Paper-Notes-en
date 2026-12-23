@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f714c75205315808
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/object_detection/plain-det_a_plain_multi-dataset_object_detector/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/object_detection/plain-det_a_plain_multi-dataset_object_detector/) for clean math rendering, diagrams, and cross-venue search.
+
 # Plain-Det: A Plain Multi-Dataset Object Detector
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.10083](https://arxiv.org/abs/2407.10083)  
 **Code**: [https://github.com/ChengShiest/Plain-Det](https://github.com/ChengShiest/Plain-Det)  
 **Area**: Object Detection / Segmentation  
-**Keywords**: Multi-dataset training, Object detection, Semantic space calibration, Sparse query, Dynamic sampling
+**Keywords**: Multi-dataset training, Object detection, Semantic space calibration, Sparse query, Dynamic sampling  
+**Web**: [https://en.papernotes.org/ECCV2024/object_detection/plain-det_a_plain_multi-dataset_object_detector/](https://en.papernotes.org/ECCV2024/object_detection/plain-det_a_plain_multi-dataset_object_detector/)  
 
 ## TL;DR
 

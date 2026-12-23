@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 1ef3573cab4e5f9c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/complexity_as_advantage_a_regret-based_perspective_on_emergent_structure/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/complexity_as_advantage_a_regret-based_perspective_on_emergent_structure/) for clean math rendering, diagrams, and cross-venue search.
+
 # Complexity as Advantage: A Regret-Based Perspective on Emergent Structure
 
 **Conference**: ICML 2026  
 **arXiv**: [2511.04590](https://arxiv.org/abs/2511.04590)  
 **Code**: None  
 **Area**: Theory/ML Foundations  
-**Keywords**: Complexity measures, regret dispersion, information theory, logical depth, MDL
+**Keywords**: Complexity measures, regret dispersion, information theory, logical depth, MDL  
+**Web**: [https://en.papernotes.org/ICML2026/others/complexity_as_advantage_a_regret-based_perspective_on_emergent_structure/](https://en.papernotes.org/ICML2026/others/complexity_as_advantage_a_regret-based_perspective_on_emergent_structure/)  
 
 ## TL;DR
 This paper proposes Complexity-as-Advantage (CAA): redefining "complexity" as the **regret dispersion** of a family of **resource-constrained observers** on the same process. It proves that under the log-loss + Markov framework, it is equivalent to the sum of conditional mutual information atoms (recovering excess entropy); from a coding perspective, it is equivalent to the variance of excess description length (MDL). This unifies Kolmogorov complexity, Bennett's logical depth, and excess entropy into a **computable and empirically estimable** scalar spectrum.

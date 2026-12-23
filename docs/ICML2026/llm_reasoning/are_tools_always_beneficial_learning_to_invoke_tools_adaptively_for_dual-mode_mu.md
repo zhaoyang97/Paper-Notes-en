@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8df534c4cc98f66f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/are_tools_always_beneficial_learning_to_invoke_tools_adaptively_for_dual-mode_mu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/are_tools_always_beneficial_learning_to_invoke_tools_adaptively_for_dual-mode_mu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Are Tools Always Beneficial? Learning to Invoke Tools Adaptively for Dual-Mode Multimodal LLM Reasoning
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: 8df534c4cc98f66f
 **Code**: https://github.com/MQinghe/AutoTool  
 **Area**: Multimodal VLM  
 **Keywords**: Adaptive Tool Invocation, Multimodal Reasoning, Reinforcement Learning, Visual Grounding, Mode Balancing  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/are_tools_always_beneficial_learning_to_invoke_tools_adaptively_for_dual-mode_mu/](https://en.papernotes.org/ICML2026/llm_reasoning/are_tools_always_beneficial_learning_to_invoke_tools_adaptively_for_dual-mode_mu/)  
 
 ## TL;DR
 AutoTool utilizes reinforcement learning to enable Multimodal Large Language Models (MLLMs) to first determine whether a "zoom-in tool" is truly necessary for a given task. By adaptively switching between tool-assisted reasoning and pure text reasoning, the model achieves simultaneous improvements in accuracy and efficiency across high-resolution perception, grounding, hallucination detection, and reasoning tasks.

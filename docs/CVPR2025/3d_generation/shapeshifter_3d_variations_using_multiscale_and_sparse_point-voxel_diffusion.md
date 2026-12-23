@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f4b464dfb891b0e7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_generation/shapeshifter_3d_variations_using_multiscale_and_sparse_point-voxel_diffusion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_generation/shapeshifter_3d_variations_using_multiscale_and_sparse_point-voxel_diffusion/) for clean math rendering, diagrams, and cross-venue search.
+
 # ShapeShifter: 3D Variations Using Multiscale and Sparse Point-Voxel Diffusion
 
 **Conference**: CVPR 2025  
 **arXiv**: [2502.02187](https://arxiv.org/abs/2502.02187)  
 **Code**: [Project Page](https://nissimmaruani.github.io/ShapeShifter/)  
 **Area**: 3D Generation & Editing  
-**Keywords**: 3D Generation, Single-Exemplar Learning, Sparse Voxel, Point Cloud Diffusion, Shape Variations
+**Keywords**: 3D Generation, Single-Exemplar Learning, Sparse Voxel, Point Cloud Diffusion, Shape Variations  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_generation/shapeshifter_3d_variations_using_multiscale_and_sparse_point-voxel_diffusion/](https://en.papernotes.org/CVPR2025/3d_generation/shapeshifter_3d_variations_using_multiscale_and_sparse_point-voxel_diffusion/)  
 
 ## TL;DR
 

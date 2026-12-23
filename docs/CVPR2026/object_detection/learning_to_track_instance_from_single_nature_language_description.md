@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b344ad660b515559
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/learning_to_track_instance_from_single_nature_language_description/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/learning_to_track_instance_from_single_nature_language_description/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Track Instance from Single Nature Language Description
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.07064](https://arxiv.org/abs/2605.07064)  
 **Code**: None  
 **Area**: Vision-Language Tracking / Self-Supervised Learning / Multimodal Fusion  
-**Keywords**: Self-supervised VL tracking, dynamic token aggregation, pseudo-labels, weak-to-strong consistency, language guidance
+**Keywords**: Self-supervised VL tracking, dynamic token aggregation, pseudo-labels, weak-to-strong consistency, language guidance  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/learning_to_track_instance_from_single_nature_language_description/](https://en.papernotes.org/CVPR2026/object_detection/learning_to_track_instance_from_single_nature_language_description/)  
 
 ## TL;DR
 SVLTrack proposes a **completely box-annotation-free** self-supervised vision-language tracking framework. It utilizes a Large Vision-Language Model (LVLM) to generate a pseudo-box for the first frame of a video, performs forward/backward tracking self-supervision under weak-to-strong consistency, and designs a Dynamic Token Aggregation (DTA) module to tightly align language tokens with a few key visual tokens. Ultimately, it tracks arbitrary targets based solely on a single natural language description, surpassing existing self-supervised methods across four VL tracking benchmarks.

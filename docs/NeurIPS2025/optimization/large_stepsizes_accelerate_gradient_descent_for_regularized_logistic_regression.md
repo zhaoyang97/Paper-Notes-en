@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 5d0aec9b8382f511
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/large_stepsizes_accelerate_gradient_descent_for_regularized_logistic_regression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/large_stepsizes_accelerate_gradient_descent_for_regularized_logistic_regression/) for clean math rendering, diagrams, and cross-venue search.
+
 # Large Stepsizes Accelerate Gradient Descent for Regularized Logistic Regression
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.02336](https://arxiv.org/abs/2506.02336)  
 **Code**: None  
 **Area**: Optimization
-**Keywords**: gradient descent, large stepsizes, edge of stability, logistic regression, acceleration, condition number
+**Keywords**: gradient descent, large stepsizes, edge of stability, logistic regression, acceleration, condition number  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/large_stepsizes_accelerate_gradient_descent_for_regularized_logistic_regression/](https://en.papernotes.org/NeurIPS2025/optimization/large_stepsizes_accelerate_gradient_descent_for_regularized_logistic_regression/)  
 
 ## TL;DR
 This paper proves that applying GD with large stepsizes (entering the Edge of Stability regime) to $\ell_2$-regularized logistic regression on linearly separable data accelerates the step complexity from the classical $\widetilde{O}(\kappa)$ to $\widetilde{O}(\sqrt{\kappa})$, matching the acceleration rate of Nesterov momentum in the small-regularization regime.

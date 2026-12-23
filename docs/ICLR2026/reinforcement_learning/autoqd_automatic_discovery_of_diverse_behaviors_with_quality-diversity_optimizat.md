@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0ef635c4324e0963
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/autoqd_automatic_discovery_of_diverse_behaviors_with_quality-diversity_optimizat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/autoqd_automatic_discovery_of_diverse_behaviors_with_quality-diversity_optimizat/) for clean math rendering, diagrams, and cross-venue search.
+
 # AutoQD: Automatic Discovery of Diverse Behaviors with Quality-Diversity Optimization
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.05634](https://arxiv.org/abs/2506.05634)  
 **Code**: [conflictednerd/autoqd-code](https://github.com/conflictednerd/autoqd-code)  
 **Area**: Reinforcement Learning / Quality-Diversity Optimization  
-**Keywords**: quality-diversity, occupancy measure, random Fourier features, behavior descriptor, CMA-MAE
+**Keywords**: quality-diversity, occupancy measure, random Fourier features, behavior descriptor, CMA-MAE  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/autoqd_automatic_discovery_of_diverse_behaviors_with_quality-diversity_optimizat/](https://en.papernotes.org/ICLR2026/reinforcement_learning/autoqd_automatic_discovery_of_diverse_behaviors_with_quality-diversity_optimizat/)  
 
 ## TL;DR
 

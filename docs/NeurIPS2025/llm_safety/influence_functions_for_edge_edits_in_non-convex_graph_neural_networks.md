@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 945a0be195dc799e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/influence_functions_for_edge_edits_in_non-convex_graph_neural_networks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/influence_functions_for_edge_edits_in_non-convex_graph_neural_networks/) for clean math rendering, diagrams, and cross-venue search.
+
 # Influence Functions for Edge Edits in Non-Convex Graph Neural Networks
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.04694](https://arxiv.org/abs/2506.04694)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Influence Functions, Graph Neural Networks, Edge Edits, Non-Convex Optimization, Graph Rewiring
+**Keywords**: Influence Functions, Graph Neural Networks, Edge Edits, Non-Convex Optimization, Graph Rewiring  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/influence_functions_for_edge_edits_in_non-convex_graph_neural_networks/](https://en.papernotes.org/NeurIPS2025/llm_safety/influence_functions_for_edge_edits_in_non-convex_graph_neural_networks/)  
 
 ## TL;DR
 

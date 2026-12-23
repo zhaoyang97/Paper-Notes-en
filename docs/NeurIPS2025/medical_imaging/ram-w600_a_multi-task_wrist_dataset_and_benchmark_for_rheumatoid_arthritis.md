@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c3994cf71e6edbf7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/ram-w600_a_multi-task_wrist_dataset_and_benchmark_for_rheumatoid_arthritis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/ram-w600_a_multi-task_wrist_dataset_and_benchmark_for_rheumatoid_arthritis/) for clean math rendering, diagrams, and cross-venue search.
+
 # RAM-W600: A Multi-Task Wrist Dataset and Benchmark for Rheumatoid Arthritis
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2507.05193](https://arxiv.org/abs/2507.05193)  
 **Code**: [GitHub](https://github.com/YSongxiao/RAM-W600)  
 **Area**: Medical Imaging
-**Keywords**: Rheumatoid Arthritis, Carpal Bone Segmentation, Bone Erosion Scoring, Dataset, Instance Segmentation
+**Keywords**: Rheumatoid Arthritis, Carpal Bone Segmentation, Bone Erosion Scoring, Dataset, Instance Segmentation  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/ram-w600_a_multi-task_wrist_dataset_and_benchmark_for_rheumatoid_arthritis/](https://en.papernotes.org/NeurIPS2025/medical_imaging/ram-w600_a_multi-task_wrist_dataset_and_benchmark_for_rheumatoid_arthritis/)  
 
 ## TL;DR
 

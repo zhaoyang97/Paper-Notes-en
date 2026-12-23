@@ -13,12 +13,16 @@ tags:
 content_hash: f9d07329843b7d1c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/llm_agent/morphflow_dynamic_test-time_topology_optimization_for_agentic_workflow_orchestra/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/llm_agent/morphflow_dynamic_test-time_topology_optimization_for_agentic_workflow_orchestra/) for clean math rendering, diagrams, and cross-venue search.
+
 # MorphFlow: Dynamic Test-Time Topology Optimization for Agentic Workflow Orchestration
 
 **Conference**: AAAI2027 (acceptance author-reported, not independently verified)  
 **arXiv**: [2612.09006](https://arxiv.org/abs/2612.09006)  
 **Area**: LLM Agent  
 **Keywords**: agent orchestration, test-time topology optimization, typed DAGs, Dueling-DQN  
+**Web**: [https://en.papernotes.org/AAAI2027/llm_agent/morphflow_dynamic_test-time_topology_optimization_for_agentic_workflow_orchestra/](https://en.papernotes.org/AAAI2027/llm_agent/morphflow_dynamic_test-time_topology_optimization_for_agentic_workflow_orchestra/)  
 
 ## TL;DR
 

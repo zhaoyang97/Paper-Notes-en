@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5000276d686f62a2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/generative_floor_plan_design_with_llms_via_reinforcement_learning_with_verifiabl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/generative_floor_plan_design_with_llms_via_reinforcement_learning_with_verifiabl/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generative Floor Plan Design with LLMs via Reinforcement Learning with Verifiable Rewards
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2605.14117](https://arxiv.org/abs/2605.14117)  
 **Code**: <https://github.com/ludolara/floor-plan-rlvr>  
 **Area**: LLM Generation / RLVR / Architectural Design  
-**Keywords**: floor plan generation, JSON structured output, GRPO, verifiable rewards, bubble diagram
+**Keywords**: floor plan generation, JSON structured output, GRPO, verifiable rewards, bubble diagram  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/generative_floor_plan_design_with_llms_via_reinforcement_learning_with_verifiabl/](https://en.papernotes.org/ACL2026/llm_nlp/generative_floor_plan_design_with_llms_via_reinforcement_learning_with_verifiabl/)  
 
 ## TL;DR
 The authors converted 80,000 real apartment floor plans from RPLAN into JSON polygon formats and conducted two-stage training (SFT + GRPO with verifiable rewards: connectivity + total-area rewards, with overlap/parsing failures hard-zeroed) using Llama-3.3-70B-Instruct. This enables the LLM to output CAD-ready floor plans that satisfy both bubble diagram topological constraints and numerical area constraints. On the 8-room task, Compatibility decreased by 94% compared to HouseDiffusion (2.5 → 0.15).

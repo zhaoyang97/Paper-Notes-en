@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 896df44e92074038
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/learning_theory/on_the_learnability_of_test-time_adaptation_a_recovery_complexity_perspective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/learning_theory/on_the_learnability_of_test-time_adaptation_a_recovery_complexity_perspective/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Learnability of Test-Time Adaptation: A Recovery Complexity Perspective
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.28057](https://arxiv.org/abs/2605.28057)  
 **Code**: None  
 **Area**: Learning Theory / Test-Time Adaptation / Non-stationary Online Learning  
-**Keywords**: TTA Learnability, Recovery Complexity, Wasserstein Quantization, ϕ-mixing, Minimax Lower Bounds
+**Keywords**: TTA Learnability, Recovery Complexity, Wasserstein Quantization, ϕ-mixing, Minimax Lower Bounds  
+**Web**: [https://en.papernotes.org/ICML2026/learning_theory/on_the_learnability_of_test-time_adaptation_a_recovery_complexity_perspective/](https://en.papernotes.org/ICML2026/learning_theory/on_the_learnability_of_test-time_adaptation_a_recovery_complexity_perspective/)  
 
 ## TL;DR
 This paper establishes the first theoretical framework for Test-Time Adaptation (TTA) learnability by introducing $(\epsilon, \delta)$-Recovery Complexity to measure the time required to reduce excess risk to $\epsilon$ after a distribution shift. By extending local recovery to non-stationary test streams via $(\epsilon, \rho)$-TTA Learnability and deriving matching minimax upper/lower bounds, the work reveals the intrinsic "adaptation speed vs. information constraint" tradeoff in TTA.

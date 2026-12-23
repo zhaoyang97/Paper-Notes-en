@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 3b00d1eebf9a1711
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/flow-based_conformal_prediction_for_multi-dimensional_time_series/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/flow-based_conformal_prediction_for_multi-dimensional_time_series/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flow-based Conformal Prediction for Multi-dimensional Time Series
 
 **Conference**: ICLR 2026  
@@ -22,7 +25,8 @@ content_hash: 3b00d1eebf9a1711
 **Paper**: [OpenReview](https://openreview.net/forum?id=Uv3efQiPBZ)  
 **Code**: https://github.com/Jayaos/flow_cp  
 **Area**: Time Series  
-**Keywords**: Multi-dimensional time series, conformal prediction, uncertainty quantification, guided flow, classifier-free guidance
+**Keywords**: Multi-dimensional time series, conformal prediction, uncertainty quantification, guided flow, classifier-free guidance  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/flow-based_conformal_prediction_for_multi-dimensional_time_series/](https://en.papernotes.org/ICLR2026/time_series/flow-based_conformal_prediction_for_multi-dimensional_time_series/)  
 
 ## TL;DR
 This paper proposes FCP, which utilizes flows with classifier-free guidance to learn multi-dimensional predictive residual distributions conditioned on historical context. It maps probability balls in a Gaussian source space into flexible prediction sets, maintaining target coverage while significantly reducing set volume on wind power, traffic, and solar radiation data.

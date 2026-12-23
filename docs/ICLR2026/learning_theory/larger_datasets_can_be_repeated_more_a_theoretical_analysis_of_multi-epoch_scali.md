@@ -18,6 +18,9 @@ date: 2026-05-08
 content_hash: c44c376ad4d4ccb5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/larger_datasets_can_be_repeated_more_a_theoretical_analysis_of_multi-epoch_scali/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/larger_datasets_can_be_repeated_more_a_theoretical_analysis_of_multi-epoch_scali/) for clean math rendering, diagrams, and cross-venue search.
+
 # Larger Datasets Can Be Repeated More: A Theoretical Analysis of Multi-Epoch Scaling in Linear Regression
 
 **Conference**: ICLR 2026  
@@ -25,6 +28,7 @@ content_hash: c44c376ad4d4ccb5
 **Code**: To be confirmed  
 **Area**: Learning Theory / Data Scaling Laws  
 **Keywords**: Scaling laws, Multi-epoch training, Data reuse, SGD, Linear regression, Strongly convex, Zipf distribution  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/larger_datasets_can_be_repeated_more_a_theoretical_analysis_of_multi-epoch_scali/](https://en.papernotes.org/ICLR2026/learning_theory/larger_datasets_can_be_repeated_more_a_theoretical_analysis_of_multi-epoch_scali/)  
 
 ## TL;DR
 Under the analytically tractable setting of linear regression with multi-epoch SGD, this paper defines and characterizes the "effective reuse rate" $E(K,N)$—the ratio of equivalent one-pass data size to the actual $N$ samples trained over $K$ epochs. It proves that $E(K,N)$ depends not only on the number of epochs $K$ but also increases with the dataset size $N$ (saturation point at $\Theta(\log N)$ for strongly convex data and powers of $N$ for Zipf data). This refines the implicit assumption in Muennighoff et al. (2023) that $E(K,N)\approx K$ is independent of $N$, revealing that "**larger datasets can be repeated more.**"

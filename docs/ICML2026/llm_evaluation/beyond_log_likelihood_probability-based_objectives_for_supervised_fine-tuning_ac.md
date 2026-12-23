@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ad547bf7468718b9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_evaluation/beyond_log_likelihood_probability-based_objectives_for_supervised_fine-tuning_ac/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_evaluation/beyond_log_likelihood_probability-based_objectives_for_supervised_fine-tuning_ac/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Log Likelihood: Probability-Based Objectives for Supervised Fine-Tuning across the Model Capability Continuum
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: ad547bf7468718b9
 **Code**: https://github.com/GaotangLi/Beyond-Log-Likelihood  
 **Area**: LLM Training  
 **Keywords**: Supervised Fine-Tuning, Loss Functions, Model Capability Continuum, Probability Objectives, Prior Leaning  
+**Web**: [https://en.papernotes.org/ICML2026/llm_evaluation/beyond_log_likelihood_probability-based_objectives_for_supervised_fine-tuning_ac/](https://en.papernotes.org/ICML2026/llm_evaluation/beyond_log_likelihood_probability-based_objectives_for_supervised_fine-tuning_ac/)  
 
 ## TL;DR
 This paper systematically investigates the behavior of probability-based objective functions in SFT, discovering that the standard NLL is not universally optimal: on tasks where the model has a strong prior, prior-leaning objectives like $-p$ significantly outperform NLL (with gains up to 16%). Conversely, NLL remains superior on tasks with weak priors, revealing an objective selection principle governed by the model-capability continuum.

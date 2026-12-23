@@ -13,13 +13,18 @@ date: 2026-12-19
 content_hash: 2cf5cc6afc0868a1
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/learning_theory/benign_overfitting_does_not_occur_in_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/learning_theory/benign_overfitting_does_not_occur_in_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Benign Overfitting Does Not Occur in Diffusion Models
 
 **Conference**: ICLR 2027  
 **arXiv**: [2607.02671](https://arxiv.org/abs/2607.02671)  
 **OpenReview**: [https://openreview.net/forum?id=CogAa0mqHD](https://openreview.net/forum?id=CogAa0mqHD)  
 **Area**: Learning Theory  
-**Keywords**: Diffusion Models, Benign Overfitting, Double Descent, Score Matching, Implicit Regularization
+**Keywords**: Diffusion Models, Benign Overfitting, Double Descent, Score Matching, Implicit Regularization  
+**Web**: [https://en.papernotes.org/ICLR2027/learning_theory/benign_overfitting_does_not_occur_in_diffusion_models/](https://en.papernotes.org/ICLR2027/learning_theory/benign_overfitting_does_not_occur_in_diffusion_models/)  
 
 ## TL;DR
 This paper proves via architecture-free statistical lower bounds, exact asymptotics for linear random feature networks, and high-dimensional CIFAR-10 DDPM experiments that benign overfitting and double descent do not occur in diffusion models; instead, population error follows a classical U-shaped curve in model complexity, and practical generalization relies on implicit regularization from score time-smoothness and early stopping.

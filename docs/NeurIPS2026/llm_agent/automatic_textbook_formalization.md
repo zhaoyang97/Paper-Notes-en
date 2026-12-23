@@ -13,6 +13,9 @@ tags:
   - "software engineering"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/automatic_textbook_formalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/automatic_textbook_formalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Automatic Textbook Formalization
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=dIjnouVokl](https://openreview.net/forum?id=dIjnouVokl)  
 **Code**: [https://github.com/facebookresearch/repoprover](https://github.com/facebookresearch/repoprover)  
 **Area**: LLM Agent  
-**Keywords**: autoformalization, interactive theorem proving, multi-agent collaboration, Lean 4, software engineering
+**Keywords**: autoformalization, interactive theorem proving, multi-agent collaboration, Lean 4, software engineering  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/automatic_textbook_formalization/](https://en.papernotes.org/NeurIPS2026/llm_agent/automatic_textbook_formalization/)  
 
 ## TL;DR
 This paper introduces a multi-agent autoformalization framework grounded in battle-tested software engineering practices, deploying approximately 30,000 Claude 4.5 Opus agents to fully formalize a 500+ page graduate algebraic combinatorics textbook into a 130K-line Lean 4 codebase in one week, successfully verifying all 340 target theorems and definitions.

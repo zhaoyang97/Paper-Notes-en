@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 30c8bb2b4ad7881c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_reasoning/stabilizing_efficient_reasoning_with_step-level_advantage_selection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_reasoning/stabilizing_efficient_reasoning_with_step-level_advantage_selection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stabilizing Efficient Reasoning with Step-Level Advantage Selection
 
 **Conference**: ACL2026 Findings  
 **arXiv**: [2604.24003](https://arxiv.org/abs/2604.24003)  
 **Code**: https://github.com/HanNight/SAS  
 **Area**: Model Compression / LLM Efficient Inference  
-**Keywords**: Reasoning Compression, GRPO, Credit Assignment, Short-context Training, step-level advantage
+**Keywords**: Reasoning Compression, GRPO, Credit Assignment, Short-context Training, step-level advantage  
+**Web**: [https://en.papernotes.org/ACL2026/llm_reasoning/stabilizing_efficient_reasoning_with_step-level_advantage_selection/](https://en.papernotes.org/ACL2026/llm_reasoning/stabilizing_efficient_reasoning_with_step-level_advantage_selection/)  
 
 ## TL;DR
 This paper discovers that short-context GRPO inherently compresses reasoning length but suffers from training instability due to incorrect credit assignment of truncated samples. The authors propose Step-level Advantage Selection (SAS), which selectively zeroes out advantages at the granularity of reasoning steps to significantly reduce inference tokens while maintaining or even improving Pass@1.

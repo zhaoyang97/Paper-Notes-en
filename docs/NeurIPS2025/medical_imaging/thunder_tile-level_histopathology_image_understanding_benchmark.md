@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: dce612b88a6b43eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_imaging/thunder_tile-level_histopathology_image_understanding_benchmark/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_imaging/thunder_tile-level_histopathology_image_understanding_benchmark/) for clean math rendering, diagrams, and cross-venue search.
+
 # THUNDER: Tile-level Histopathology image UNDERstanding benchmark
 
 **Conference**: NeurIPS 2025 Datasets and Benchmarks Track (Spotlight)
 **arXiv**: [2507.07860](https://arxiv.org/abs/2507.07860)  
 **Code**: Available ([https://github.com/MICS-Lab/thunder](https://github.com/MICS-Lab/thunder))  
 **Area**: Medical Imaging / Digital Pathology
-**Keywords**: digital pathology, benchmark, foundation models, robustness, uncertainty, tile-level analysis
+**Keywords**: digital pathology, benchmark, foundation models, robustness, uncertainty, tile-level analysis  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_imaging/thunder_tile-level_histopathology_image_understanding_benchmark/](https://en.papernotes.org/NeurIPS2025/medical_imaging/thunder_tile-level_histopathology_image_understanding_benchmark/)  
 
 ## TL;DR
 

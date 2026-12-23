@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 453fd130af51ad39
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/turning_internal_gap_into_self-improvement_promoting_the_generation-understandin/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/turning_internal_gap_into_self-improvement_promoting_the_generation-understandin/) for clean math rendering, diagrams, and cross-venue search.
+
 # Turning Internal Gap into Self-Improvement: Promoting the Generation-Understanding Unification in MLLMs
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=tVnml9Q4XW](https://openreview.net/forum?id=tVnml9Q4XW)  
 **Code**: Not yet public  
 **Area**: Multimodal VLM  
-**Keywords**: Unified Multimodal Models, Text-to-Image Generation, Generation-Understanding Unification, Self-Improvement, Curriculum Learning
+**Keywords**: Unified Multimodal Models, Text-to-Image Generation, Generation-Understanding Unification, Self-Improvement, Curriculum Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/turning_internal_gap_into_self-improvement_promoting_the_generation-understandin/](https://en.papernotes.org/ICLR2026/multimodal_vlm/turning_internal_gap_into_self-improvement_promoting_the_generation-understandin/)  
 
 ## TL;DR
 This paper first validates that the generation branch of unified MLLMs is often weaker than the understanding branch using a "non-unification score" system. It then transforms this internal gap into a self-improvement signal without external reward models: the understanding branch filters generation candidates to construct SFT/DPO data, and curriculum replay is used to further exploit hard samples, simultaneously improving generation quality, understanding discriminative ability, and generation-understanding consistency.

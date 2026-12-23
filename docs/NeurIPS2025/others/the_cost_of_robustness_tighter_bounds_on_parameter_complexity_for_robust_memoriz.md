@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 3e1d49f07a86945d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/the_cost_of_robustness_tighter_bounds_on_parameter_complexity_for_robust_memoriz/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/the_cost_of_robustness_tighter_bounds_on_parameter_complexity_for_robust_memoriz/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Cost of Robustness: Tighter Bounds on Parameter Complexity for Robust Memorization in ReLU Nets
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.24643](https://arxiv.org/abs/2510.24643)  
 **Code**: None  
 **Area**: Learning Theory / Robustness
-**Keywords**: robust memorization, ReLU networks, parameter complexity, upper and lower bounds, adversarial robustness
+**Keywords**: robust memorization, ReLU networks, parameter complexity, upper and lower bounds, adversarial robustness  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/the_cost_of_robustness_tighter_bounds_on_parameter_complexity_for_robust_memoriz/](https://en.papernotes.org/NeurIPS2025/others/the_cost_of_robustness_tighter_bounds_on_parameter_complexity_for_robust_memoriz/)  
 
 ## TL;DR
 

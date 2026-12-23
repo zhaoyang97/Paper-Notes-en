@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: f5e2fe244395fb66
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/siglip-hd_by_fine-to-coarse_supervision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/siglip-hd_by_fine-to-coarse_supervision/) for clean math rendering, diagrams, and cross-venue search.
+
 # SigLIP-HD by Fine-to-Coarse Supervision
 
 **Conference**: ICLR2026  
@@ -23,6 +26,7 @@ content_hash: f5e2fe244395fb66
 **Code**: https://github.com/LiheYoung/SigLIP-HD  
 **Area**: Multimodal VLM  
 **Keywords**: High-resolution visual representation, SigLIP 2, Multimodal Large Language Models, OCR perception, Feature distillation  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/siglip-hd_by_fine-to-coarse_supervision/](https://en.papernotes.org/ICLR2026/multimodal_vlm/siglip-hd_by_fine-to-coarse_supervision/)  
 
 ## TL;DR
 SigLIP-HD utilizes a frozen SigLIP 2 to generate fine-grained teacher features from multi-scale images, supervising an architecturally identical student model to learn clearer visual tokens from $512^2$ images alone. This enhances the OCR, chart, and detail perception of MLLMs without increasing inference costs.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: aa0e3c3dc13ce63d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/physir-splat_physically_consistent_thermal_infrared_radiative_transfer_in_3d_gau/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/physir-splat_physically_consistent_thermal_infrared_radiative_transfer_in_3d_gau/) for clean math rendering, diagrams, and cross-venue search.
+
 # PhysIR-Splat: Physically Consistent Thermal Infrared Radiative Transfer in 3D Gaussian Splatting
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Gao_PhysIR-Splat_Physically_Consistent_Thermal_Infrared_Radiative_Transfer_in_3D_Gaussian_CVPR_2026_paper.html)  
 **Code**: https://github.com/JingyuanGao0919/physir-splat  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Thermal Infrared Reconstruction, 3D Gaussian Splatting, Radiative Transfer, Novel View Synthesis, Feed-forward Pose Initialization
+**Keywords**: Thermal Infrared Reconstruction, 3D Gaussian Splatting, Radiative Transfer, Novel View Synthesis, Feed-forward Pose Initialization  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/physir-splat_physically_consistent_thermal_infrared_radiative_transfer_in_3d_gau/](https://en.papernotes.org/CVPR2026/3d_reconstruction/physir-splat_physically_consistent_thermal_infrared_radiative_transfer_in_3d_gau/)  
 
 ## TL;DR
 PhysIR-Splat moves beyond simply treating 3DGS color as thermal radiation. Instead, it explicitly assigns three physical quantities—temperature, emissivity, and ambient irradiance—to each Gaussian primitive and embeds the thermal infrared imaging chain ("self-emission + ambient reflection $\rightarrow$ atmospheric transmittance $\rightarrow$ radiometric response") directly into the renderer. Combined with VGGT-IR, a feed-forward initializer that consumes thermal infrared (and optional RGB) to directly regress camera poses and initial geometry, it addresses the long-standing challenge of SfM degradation in weakly textured thermal infrared scenes.

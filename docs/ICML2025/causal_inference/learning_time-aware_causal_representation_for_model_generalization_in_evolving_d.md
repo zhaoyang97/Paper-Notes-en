@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: b0f097a452f1cb92
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/causal_inference/learning_time-aware_causal_representation_for_model_generalization_in_evolving_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/causal_inference/learning_time-aware_causal_representation_for_model_generalization_in_evolving_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Time-Aware Causal Representation for Model Generalization in Evolving Domains
 
 **Conference**: ICML2025  
 **arXiv**: [2506.17718](https://arxiv.org/abs/2506.17718)  
 **Code**: GitHub (labeled with GitHub link in the paper, exact URL to be confirmed)  
 **Area**: Causal Inference  
-**Keywords**: Evolving Domain Generalization, Causal Representation Learning, Time-Aware Structural Causal Model, Variational Autoencoder, Mutual Information, Spurious Correlation
+**Keywords**: Evolving Domain Generalization, Causal Representation Learning, Time-Aware Structural Causal Model, Variational Autoencoder, Mutual Information, Spurious Correlation  
+**Web**: [https://en.papernotes.org/ICML2025/causal_inference/learning_time-aware_causal_representation_for_model_generalization_in_evolving_d/](https://en.papernotes.org/ICML2025/causal_inference/learning_time-aware_causal_representation_for_model_generalization_in_evolving_d/)  
 
 ## TL;DR
 

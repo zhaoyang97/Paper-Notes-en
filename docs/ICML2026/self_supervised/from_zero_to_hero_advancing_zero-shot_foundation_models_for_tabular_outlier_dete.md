@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: be39b5e3584df5ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/self_supervised/from_zero_to_hero_advancing_zero-shot_foundation_models_for_tabular_outlier_dete/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/self_supervised/from_zero_to_hero_advancing_zero-shot_foundation_models_for_tabular_outlier_dete/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Zero to Hero: Advancing Zero-Shot Foundation Models for Tabular Outlier Detection
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.03018](https://arxiv.org/abs/2602.03018)  
 **Code**: https://github.com/psorus/Outformer  
 **Area**: Tabular Foundation Models / Outlier Detection / In-Context Learning  
-**Keywords**: Zero-Shot Outlier Detection, Prior-Fitted Networks, Synthetic Prior Mixture, Self-Evolving Curriculum, Multi-Armed Bandit
+**Keywords**: Zero-Shot Outlier Detection, Prior-Fitted Networks, Synthetic Prior Mixture, Self-Evolving Curriculum, Multi-Armed Bandit  
+**Web**: [https://en.papernotes.org/ICML2026/self_supervised/from_zero_to_hero_advancing_zero-shot_foundation_models_for_tabular_outlier_dete/](https://en.papernotes.org/ICML2026/self_supervised/from_zero_to_hero_advancing_zero-shot_foundation_models_for_tabular_outlier_dete/)  
 
 ## TL;DR
 This paper proposes OutFormer, a tabular Prior-Fitted Network (PFN) pretrained on a mixture of three synthetic priors (GMM, SCM, and Copula) and stabilized through a Multi-Armed Bandit-based Self-Evolving Curriculum. It achieves zero-shot tabular outlier detection by processing training data in-context and generating labels in a single forward pass. OutFormer achieves SOTA rankings across ADBench and two new benchmarks containing 1500+ datasets, while maintaining inference latency comparable to shallow models.

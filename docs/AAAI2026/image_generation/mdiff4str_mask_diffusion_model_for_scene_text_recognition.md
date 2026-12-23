@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5c600017bd8603ad
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/mdiff4str_mask_diffusion_model_for_scene_text_recognition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/mdiff4str_mask_diffusion_model_for_scene_text_recognition/) for clean math rendering, diagrams, and cross-venue search.
+
 # MDiff4STR: Mask Diffusion Model for Scene Text Recognition
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2512.01422](https://arxiv.org/abs/2512.01422)  
 **Code**: [https://github.com/Topdu/OpenOCR](https://github.com/Topdu/OpenOCR)  
 **Area**: Image Generation
-**Keywords**: Scene Text Recognition, Mask Diffusion Model, Denoising Strategy, Token Replacement Noise, Omnidirectional Language Modeling
+**Keywords**: Scene Text Recognition, Mask Diffusion Model, Denoising Strategy, Token Replacement Noise, Omnidirectional Language Modeling  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/mdiff4str_mask_diffusion_model_for_scene_text_recognition/](https://en.papernotes.org/AAAI2026/image_generation/mdiff4str_mask_diffusion_model_for_scene_text_recognition/)  
 
 ## TL;DR
 

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 7749e34566b13721
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/uncovering_bias_paths_with_llm-guided_causal_discovery_an_active_learning_and_dy/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/uncovering_bias_paths_with_llm-guided_causal_discovery_an_active_learning_and_dy/) for clean math rendering, diagrams, and cross-venue search.
+
 # Uncovering Bias Paths with LLM-guided Causal Discovery: An Active Learning and Dynamic Scoring Approach
 
 **Conference**: AAAI2026
@@ -23,7 +26,8 @@ content_hash: 7749e34566b13721
 **Authors**: Khadija Zanna, Akane Sano (Rice University)
 **Code**: Not released  
 **Area**: AI Safety
-**Keywords**: Causal Discovery, LLM-guided, Fairness Auditing, Active Learning, Dynamic Scoring, Bias Paths
+**Keywords**: Causal Discovery, LLM-guided, Fairness Auditing, Active Learning, Dynamic Scoring, Bias Paths  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/uncovering_bias_paths_with_llm-guided_causal_discovery_an_active_learning_and_dy/](https://en.papernotes.org/AAAI2026/llm_safety/uncovering_bias_paths_with_llm-guided_causal_discovery_an_active_learning_and_dy/)  
 
 ## TL;DR
 

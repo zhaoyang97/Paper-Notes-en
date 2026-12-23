@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 09822c49a380b778
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/compositional_caching_for_training-free_open-vocabulary_attribute_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/compositional_caching_for_training-free_open-vocabulary_attribute_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # Compositional Caching for Training-free Open-vocabulary Attribute Detection
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.19145](https://arxiv.org/abs/2503.19145)  
 **Code**: Yes (project page)  
 **Area**: Multimodal VLMs  
-**Keywords**: Attribute Detection, Open-vocabulary, Training-free method, Vision-Language Model, Caching mechanism
+**Keywords**: Attribute Detection, Open-vocabulary, Training-free method, Vision-Language Model, Caching mechanism  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/compositional_caching_for_training-free_open-vocabulary_attribute_detection/](https://en.papernotes.org/CVPR2025/multimodal_vlm/compositional_caching_for_training-free_open-vocabulary_attribute_detection/)  
 
 ## TL;DR
 

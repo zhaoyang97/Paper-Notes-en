@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 38ef2b028f03f1bd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/codev_code_with_images_for_faithful_visual_reasoning_via_tool-aware_policy_optim/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/codev_code_with_images_for_faithful_visual_reasoning_via_tool-aware_policy_optim/) for clean math rendering, diagrams, and cross-venue search.
+
 # CodeV: Code with Images for Faithful Visual Reasoning via Tool-Aware Policy Optimization
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 38ef2b028f03f1bd
 **Code**: https://github.com/RenlyH/CodeV  
 **Area**: Multimodal VLM / Agent / Reinforcement Learning  
 **Keywords**: Visual Agent, Faithful Reasoning, Tool-use Reward, Process-level RL, GRPO  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/codev_code_with_images_for_faithful_visual_reasoning_via_tool-aware_policy_optim/](https://en.papernotes.org/CVPR2026/vlm_reasoning/codev_code_with_images_for_faithful_visual_reasoning_via_tool-aware_policy_optim/)  
 
 ## TL;DR
 This paper discovers that visual agents capable of "thinking with images" often **answer correctly but use tools unfaithfully** (e.g., cropping the wrong area but guessing the right answer). It proposes CodeV, which represents visual tools as executable Python code and utilizes Tool-Aware Policy Optimization (TAPO) on top of GRPO. TAPO introduces a **process-level dense reward that only evaluates tool outputs without inspecting the chain-of-thought**. Consequently, CodeV maintains or improves accuracy across 10 benchmarks while increasing the faithful tool-use rate to 1.3–2× that of baselines.

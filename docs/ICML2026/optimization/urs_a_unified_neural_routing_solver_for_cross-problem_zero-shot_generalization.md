@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: e8f9ca39996dc986
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/urs_a_unified_neural_routing_solver_for_cross-problem_zero-shot_generalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/urs_a_unified_neural_routing_solver_for_cross-problem_zero-shot_generalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # URS: Unified Neural Routing Solver
 
 **Conference**: ICML 2026  
 **arXiv**: [2509.23413](https://arxiv.org/abs/2509.23413)  
 **Code**: https://github.com/CIAM-Group/URS  
 **Area**: Combinatorial Optimization / Neural Solvers / Vehicle Routing Problems  
-**Keywords**: Routing Problems, Zero-shot Generalization, Unified Representation, Multi-task Learning
+**Keywords**: Routing Problems, Zero-shot Generalization, Unified Representation, Multi-task Learning  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/urs_a_unified_neural_routing_solver_for_cross-problem_zero-shot_generalization/](https://en.papernotes.org/ICML2026/optimization/urs_a_unified_neural_routing_solver_for_cross-problem_zero-shot_generalization/)  
 
 ## TL;DR
 The authors propose a Unified Data Representation (UDR) and a Mixed Bias Module (MBM) to replace problem enumeration—enabling a single neural model to generalize zero-shot to 110 VRP variants (99 unseen) without fine-tuning.

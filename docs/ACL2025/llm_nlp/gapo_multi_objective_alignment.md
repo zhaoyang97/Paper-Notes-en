@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 09b91249729d6371
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/gapo_multi_objective_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/gapo_multi_objective_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # Gradient-Adaptive Policy Optimization: Towards Multi-Objective Alignment of Large Language Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2507.01915](https://arxiv.org/abs/2507.01915)  
 **Code**: None  
 **Area**: LLM/NLP  
-**Keywords**: Multi-objective alignment, RLHF, Gradient descent, Pareto optimality, Preference optimization
+**Keywords**: Multi-objective alignment, RLHF, Gradient descent, Pareto optimality, Preference optimization  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/gapo_multi_objective_alignment/](https://en.papernotes.org/ACL2025/llm_nlp/gapo_multi_objective_alignment/)  
 
 ## TL;DR
 

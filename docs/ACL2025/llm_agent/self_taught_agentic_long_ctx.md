@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a4e7df9e429edf0b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_agent/self_taught_agentic_long_ctx/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_agent/self_taught_agentic_long_ctx/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Taught Agentic Long-Context Understanding
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.15920](https://arxiv.org/abs/2502.15920)  
 **Code**: [https://github.com/EvanZhuang/AgenticLU](https://github.com/EvanZhuang/AgenticLU)  
 **Area**: LLM Agent  
-**Keywords**: long-context understanding, agentic workflow, chain-of-clarifications, inference-time scaling, self-taught reasoning
+**Keywords**: long-context understanding, agentic workflow, chain-of-clarifications, inference-time scaling, self-taught reasoning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_agent/self_taught_agentic_long_ctx/](https://en.papernotes.org/ACL2025/llm_agent/self_taught_agentic_long_ctx/)  
 
 ## TL;DR
 The AgenticLU framework is proposed, which enables LLMs to autonomously generate clarification questions and retrieve relevant context via a Chain-of-Clarifications (CoC) workflow. By distilling search paths from tree search into the model using a two-stage SFT+DPO fine-tuning, an 8B model significantly outperforms baselines on 128K long-context QA tasks.

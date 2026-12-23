@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c0178bb26c2f4c8c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_understanding/segpoint_segment_any_point_cloud_via_large_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_understanding/segpoint_segment_any_point_cloud_via_large_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # SegPoint: Segment Any Point Cloud via Large Language Model
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.13761](https://arxiv.org/abs/2407.13761)  
 **Code**: [https://heshuting555.github.io/SegPoint](https://heshuting555.github.io/SegPoint)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D point cloud segmentation, LLM, unified framework, instruction segmentation, geometric feature
+**Keywords**: 3D point cloud segmentation, LLM, unified framework, instruction segmentation, geometric feature  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_understanding/segpoint_segment_any_point_cloud_via_large_language_model/](https://en.papernotes.org/ECCV2024/3d_understanding/segpoint_segment_any_point_cloud_via_large_language_model/)  
 
 ## TL;DR
 SegPoint is proposed, the first model to utilize multimodal LLM reasoning capabilities in a unified framework to complete four tasks: 3D instruction segmentation, referring segmentation, semantic segmentation, and open-vocabulary segmentation. Additionally, the Instruct3D benchmark (2,565 pairs) is constructed, achieving an mIoU of 27.5%.

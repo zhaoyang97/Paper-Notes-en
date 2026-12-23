@@ -14,13 +14,17 @@ content_hash: d9937f90e5c2ad21
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/computational_biology/sigma_semantic_identifier_grouping_for_molecular_autoregression/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/computational_biology/sigma_semantic_identifier_grouping_for_molecular_autoregression/) for clean math rendering, diagrams, and cross-venue search.
+
 # SIGMA: Semantic Identifier Grouping for Molecular Autoregression
 
 **Conference**: ICLR 2027  
 **arXiv**: [2603.25062](https://arxiv.org/abs/2603.25062)  
 **OpenReview**: [https://openreview.net/forum?id=LItgrMuRr8](https://openreview.net/forum?id=LItgrMuRr8)  
 **Area**: Computational Biology  
-**Keywords**: Molecular Autoregression, Serialization Equivalence, Dense Suffix Alignment, Contrastive Learning, SMILES/SELFIES
+**Keywords**: Molecular Autoregression, Serialization Equivalence, Dense Suffix Alignment, Contrastive Learning, SMILES/SELFIES  
+**Web**: [https://en.papernotes.org/ICLR2027/computational_biology/sigma_semantic_identifier_grouping_for_molecular_autoregression/](https://en.papernotes.org/ICLR2027/computational_biology/sigma_semantic_identifier_grouping_for_molecular_autoregression/)  
 
 ## TL;DR
 SIGMA constructs chemically certified same-suffix triplets and applies dense pre-token hidden-state alignment with margin-gated non-equivalent negatives along shared continuations without altering the model architecture or inference cost, consistently improving SMILES/SELFIES generation fidelity and molecular property prediction.

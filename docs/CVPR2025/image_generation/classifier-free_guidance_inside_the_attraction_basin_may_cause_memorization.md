@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0d54c57d123b7724
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/classifier-free_guidance_inside_the_attraction_basin_may_cause_memorization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/classifier-free_guidance_inside_the_attraction_basin_may_cause_memorization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Classifier-Free Guidance inside the Attraction Basin May Cause Memorization
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.16738](https://arxiv.org/abs/2411.16738)  
 **Code**: [https://github.com/SonyResearch/mitigating_memorization](https://github.com/SonyResearch/mitigating_memorization)  
 **Area**: Diffusion Models / AI Safety  
-**Keywords**: Diffusion Model Memorization, Attraction Basin, Classifier-Free Guidance, Privacy Leakage, Mitigation Strategies
+**Keywords**: Diffusion Model Memorization, Attraction Basin, Classifier-Free Guidance, Privacy Leakage, Mitigation Strategies  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/classifier-free_guidance_inside_the_attraction_basin_may_cause_memorization/](https://en.papernotes.org/CVPR2025/image_generation/classifier-free_guidance_inside_the_attraction_basin_may_cause_memorization/)  
 
 ## TL;DR
 From a dynamical systems perspective, the concept of "Attraction Basin" is proposed to explain the memorization phenomenon in diffusion models. Applying CFG inside the attraction basin causes trajectories to converge to memorized training images. Detecting transition points to delay CFG activation (combined with Opposite Guidance, OG) mitigates memorization with zero extra computational overhead.

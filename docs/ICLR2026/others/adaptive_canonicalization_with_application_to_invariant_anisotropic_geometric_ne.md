@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 5cfebbc9651e7598
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/others/adaptive_canonicalization_with_application_to_invariant_anisotropic_geometric_ne/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/others/adaptive_canonicalization_with_application_to_invariant_anisotropic_geometric_ne/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adaptive Canonicalization with Application to Invariant Anisotropic Geometric Networks
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=j2DHdrsRXI](https://openreview.net/forum?id=j2DHdrsRXI)  
 **Code**: https://github.com/ywelld/_ac  
 **Area**: Geometric Deep Learning / Equivariant Learning  
-**Keywords**: Adaptive Canonicalization, Geometric Deep Learning, Symmetry, Spectral Graph Neural Networks, Point Cloud Classification
+**Keywords**: Adaptive Canonicalization, Geometric Deep Learning, Symmetry, Spectral Graph Neural Networks, Point Cloud Classification  
+**Web**: [https://en.papernotes.org/ICLR2026/others/adaptive_canonicalization_with_application_to_invariant_anisotropic_geometric_ne/](https://en.papernotes.org/ICLR2026/others/adaptive_canonicalization_with_application_to_invariant_anisotropic_geometric_ne/)  
 
 ## TL;DR
 

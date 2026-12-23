@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 2f001a4a1aa1430f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/co-me_confidence_guided_token_merging_for_visual_geometric_transformers/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/co-me_confidence_guided_token_merging_for_visual_geometric_transformers/) for clean math rendering, diagrams, and cross-venue search.
+
 # Co-Me: Confidence Guided Token Merging for Visual Geometric Transformers
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 2f001a4a1aa1430f
 **Code**: https://co-me-tokens.github.io  
 **Area**: Model Compression  
 **Keywords**: token merging, visual geometric Transformer, inference acceleration, confidence distillation, 3D reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/co-me_confidence_guided_token_merging_for_visual_geometric_transformers/](https://en.papernotes.org/CVPR2026/vlm_efficiency/co-me_confidence_guided_token_merging_for_visual_geometric_transformers/)  
 
 ## TL;DR
 Co-Me equips visual geometric Transformers like VGGT and π3 with a lightweight "confidence predictor." It merges patch tokens that the network deems unimportant (low confidence) into a single token before passing them into the latter half of the network. This accelerates both attention and MLP without retraining or altering the backbone structure, achieving up to 21.5× speedup on VGGT with negligible accuracy loss.

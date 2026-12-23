@@ -15,13 +15,17 @@ tags:
 content_hash: 534bcd2e2294d65b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/flow-dppo_divergence_proximal_policy_optimization_for_flow_matching_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/flow-dppo_divergence_proximal_policy_optimization_for_flow_matching_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Flow-DPPO: Divergence Proximal Policy Optimization for Flow Matching Models
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2606.11025](https://arxiv.org/abs/2606.11025)  
 **OpenReview**: [https://openreview.net/forum?id=drpFiVnG8v](https://openreview.net/forum?id=drpFiVnG8v)  
 **Area**: Image Generation  
-**Keywords**: Flow Matching Models, Reinforcement Learning Fine-Tuning, Trust Region Policy Optimization, KL Divergence Mask, Catastrophic Forgetting
+**Keywords**: Flow Matching Models, Reinforcement Learning Fine-Tuning, Trust Region Policy Optimization, KL Divergence Mask, Catastrophic Forgetting  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/flow-dppo_divergence_proximal_policy_optimization_for_flow_matching_models/](https://en.papernotes.org/NeurIPS2026/image_generation/flow-dppo_divergence_proximal_policy_optimization_for_flow_matching_models/)  
 
 ## TL;DR
 Flow-DPPO measures per-step policy drift using closed-form Gaussian KL divergence without additional model forward passes and improves rollout reuse in image-generation experiments with an asymmetric mask.

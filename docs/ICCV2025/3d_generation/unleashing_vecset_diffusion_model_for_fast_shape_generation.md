@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 96e1c6ca33807d66
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_generation/unleashing_vecset_diffusion_model_for_fast_shape_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_generation/unleashing_vecset_diffusion_model_for_fast_shape_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unleashing Vecset Diffusion Model for Fast Shape Generation (FlashVDM)
 
 ## Paper Information
@@ -17,6 +20,7 @@ content_hash: 96e1c6ca33807d66
 - **Code**: [GitHub](https://github.com/Tencent/FlashVDM)
 - **Area**: 3D Vision
 - **Keywords**: 3D shape generation, VDM acceleration, consistency distillation, VAE decoder acceleration, hierarchical volume decoding, Hunyuan3D
+- **Web**: [https://en.papernotes.org/ICCV2025/3d_generation/unleashing_vecset_diffusion_model_for_fast_shape_generation/](https://en.papernotes.org/ICCV2025/3d_generation/unleashing_vecset_diffusion_model_for_fast_shape_generation/)
 
 ## TL;DR
 FlashVDM proposes a systematic framework to accelerate both DiT sampling and VAE decoding in Vecset Diffusion Models (VDM): progressive flow distillation reduces diffusion steps to 5, while adaptive KV selection, hierarchical volume decoding, and an efficient decoder yield a 45× VAE decoding speedup, achieving an overall 32× acceleration that enables high-quality 3D shape generation in under one second.

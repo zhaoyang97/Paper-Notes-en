@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a7c3b3f9ef436254
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/socialnav_training_human-inspired_foundation_model_for_socially-aware_embodied_n/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/socialnav_training_human-inspired_foundation_model_for_socially-aware_embodied_n/) for clean math rendering, diagrams, and cross-venue search.
+
 # SocialNav: Training Human-Inspired Foundation Model for Socially-Aware Embodied Navigation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Chen_SocialNav_Training_Human-Inspired_Foundation_Model_for_Socially-Aware_Embodied_Navigation_CVPR_2026_paper.html)  
 **Code**: https://amap-eai.github.io/SocialNav/ (Project Page)  
 **Area**: Robotics / Embodied Navigation  
-**Keywords**: Social Navigation, Embodied AI, Flow Matching, Reinforcement Learning, Vision-Language Model
+**Keywords**: Social Navigation, Embodied AI, Flow Matching, Reinforcement Learning, Vision-Language Model  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/socialnav_training_human-inspired_foundation_model_for_socially-aware_embodied_n/](https://en.papernotes.org/CVPR2026/robotics/socialnav_training_human-inspired_foundation_model_for_socially-aware_embodied_n/)  
 
 ## TL;DR
 SocialNav employs a hierarchical foundation model consisting of a "brain (VLM reasoning) + action expert (flow matching trajectory generation)." Combined with a 7-million-sample cognitive-trajectory dataset and the first flow-based reinforcement learning method for navigation, SAFE-GRPO, it enables robots to navigate not just along the shortest path, but in a "socially compliant" manner—resulting in a +38% success rate and +46% social compliance rate compared to the SOTA.

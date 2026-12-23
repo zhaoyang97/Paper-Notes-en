@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 7d2ab339a4b43606
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/multiverse_mechanica_a_testbed_for_learning_game_mechanics_via_counterfactual_wo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/multiverse_mechanica_a_testbed_for_learning_game_mechanics_via_counterfactual_wo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multiverse Mechanica: A Testbed for Learning Game Mechanics via Counterfactual Worlds
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=5Q8r8ZubAH](https://openreview.net/forum?id=5Q8r8ZubAH)  
 **Code**: [https://github.com/ricardocannizzaro/multiverse-mechanica](https://github.com/ricardocannizzaro/multiverse-mechanica)  
 **Area**: Causal Inference / Generative World Models / Counterfactual Reasoning  
-**Keywords**: Game Mechanics Learning, Counterfactual Reasoning, Causal Consistency, World Models, Parallel World Comparison, Pearl's Causal Ladder
+**Keywords**: Game Mechanics Learning, Counterfactual Reasoning, Causal Consistency, World Models, Parallel World Comparison, Pearl's Causal Ladder  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/multiverse_mechanica_a_testbed_for_learning_game_mechanics_via_counterfactual_wo/](https://en.papernotes.org/ICLR2026/causal_inference/multiverse_mechanica_a_testbed_for_learning_game_mechanics_via_counterfactual_wo/)  
 
 ## TL;DR
 The study reformulates the ambiguous question of whether a "game world model has truly learned game rules (mechanics)"—previously judged only via *a posteriori* visual inspection—into a formal **causal counterfactual inference task**. It introduces Multiverse Mechanica, a playable game testbed capable of natively outputting "parallel world contrastive data + causal graphs for each mechanic," making "learning mechanics" (as opposed to "learning pixels") definable, supervised, and reproducible for evaluation for the first time.

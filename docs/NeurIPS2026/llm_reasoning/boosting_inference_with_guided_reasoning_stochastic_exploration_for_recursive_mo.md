@@ -13,13 +13,17 @@ tags:
   - "Test-Time Compute"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_reasoning/boosting_inference_with_guided_reasoning_stochastic_exploration_for_recursive_mo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_reasoning/boosting_inference_with_guided_reasoning_stochastic_exploration_for_recursive_mo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Boosting Inference with Guided Reasoning: Stochastic Exploration for Recursive Models
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.25230](https://arxiv.org/abs/2605.25230)  
 **OpenReview**: [https://openreview.net/forum?id=nZD0FHMUmR](https://openreview.net/forum?id=nZD0FHMUmR)  
 **Area**: Reasoning  
-**Keywords**: Recursive Models, Latent Reasoning, Sequential Monte Carlo, Feynman-Kac Tilt, Test-Time Compute
+**Keywords**: Recursive Models, Latent Reasoning, Sequential Monte Carlo, Feynman-Kac Tilt, Test-Time Compute  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_reasoning/boosting_inference_with_guided_reasoning_stochastic_exploration_for_recursive_mo/](https://en.papernotes.org/NeurIPS2026/llm_reasoning/boosting_inference_with_guided_reasoning_stochastic_exploration_for_recursive_mo/)  
 
 ## TL;DR
 To overcome the failure of tiny recursive models where deterministic latent trajectories become trapped in local attractor states, this paper formulates recursive inference as approximate Bayesian inference over latent trajectories, injecting stochastic perturbations to explore candidate paths and repurposing the pre-trained Q-head for online Feynman–Kac reweighting (SMC framework)—achieving zero-retraining accuracy gains on Sudoku-Extreme while introducing three label-free diagnostics for stability, alignment, and uncertainty.

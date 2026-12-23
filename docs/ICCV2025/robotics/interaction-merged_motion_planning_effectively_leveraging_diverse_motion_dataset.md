@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b12b316cdb21f66c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/robotics/interaction-merged_motion_planning_effectively_leveraging_diverse_motion_dataset/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/robotics/interaction-merged_motion_planning_effectively_leveraging_diverse_motion_dataset/) for clean math rendering, diagrams, and cross-venue search.
+
 # Interaction-Merged Motion Planning: Effectively Leveraging Diverse Motion Datasets for Robust Planning
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.04790](https://arxiv.org/abs/2507.04790)  
 **Code**: [GitHub](https://github.com/wooseong97/IMMP)  
 **Area**: Robotics
-**Keywords**: Motion Planning, Model Merging, Domain Adaptation, Autonomous Driving, Task Vectors
+**Keywords**: Motion Planning, Model Merging, Domain Adaptation, Autonomous Driving, Task Vectors  
+**Web**: [https://en.papernotes.org/ICCV2025/robotics/interaction-merged_motion_planning_effectively_leveraging_diverse_motion_dataset/](https://en.papernotes.org/ICCV2025/robotics/interaction-merged_motion_planning_effectively_leveraging_diverse_motion_dataset/)  
 
 ## TL;DR
 

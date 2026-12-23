@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 17acaa5e3734a403
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/alias-free_vit_fractional_shift_invariance_via_linear_attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/alias-free_vit_fractional_shift_invariance_via_linear_attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # Alias-Free ViT: Fractional Shift Invariance via Linear Attention
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.22673](https://arxiv.org/abs/2510.22673)  
 **Code**: [https://github.com/hmichaeli/alias_free_vit](https://github.com/hmichaeli/alias_free_vit)  
 **Area**: Vision Transformer / Robustness
-**Keywords**: shift invariance, anti-aliasing, linear attention, sub-pixel shift, shift equivariance
+**Keywords**: shift invariance, anti-aliasing, linear attention, sub-pixel shift, shift equivariance  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/alias-free_vit_fractional_shift_invariance_via_linear_attention/](https://en.papernotes.org/NeurIPS2025/others/alias-free_vit_fractional_shift_invariance_via_linear_attention/)  
 
 ## TL;DR
 

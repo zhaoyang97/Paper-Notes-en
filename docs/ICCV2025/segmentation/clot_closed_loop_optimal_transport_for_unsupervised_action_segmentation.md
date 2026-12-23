@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6a51f1a7a96a359f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/segmentation/clot_closed_loop_optimal_transport_for_unsupervised_action_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/segmentation/clot_closed_loop_optimal_transport_for_unsupervised_action_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # CLOT: Closed Loop Optimal Transport for Unsupervised Action Segmentation
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.03539](https://arxiv.org/abs/2507.03539)  
 **Code**: [https://github.com/elenabbbuenob/CLOT](https://github.com/elenabbbuenob/CLOT)  
 **Area**: Video Understanding / Action Segmentation
-**Keywords**: Unsupervised Action Segmentation, Optimal Transport, Closed-Loop Learning, Encoder-Decoder, Sliced Wasserstein Distance
+**Keywords**: Unsupervised Action Segmentation, Optimal Transport, Closed-Loop Learning, Encoder-Decoder, Sliced Wasserstein Distance  
+**Web**: [https://en.papernotes.org/ICCV2025/segmentation/clot_closed_loop_optimal_transport_for_unsupervised_action_segmentation/](https://en.papernotes.org/ICCV2025/segmentation/clot_closed_loop_optimal_transport_for_unsupervised_action_segmentation/)  
 
 ## TL;DR
 

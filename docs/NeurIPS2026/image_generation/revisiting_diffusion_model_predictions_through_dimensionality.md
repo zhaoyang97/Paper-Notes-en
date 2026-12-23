@@ -16,6 +16,9 @@ tags:
 - Adaptive Target Learning
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/image_generation/revisiting_diffusion_model_predictions_through_dimensionality/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/image_generation/revisiting_diffusion_model_predictions_through_dimensionality/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting Diffusion Model Predictions Through Dimensionality
 
 **Conference**: NeurIPS 2026  
@@ -23,7 +26,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=NAHtkZBZqR](https://openreview.net/forum?id=NAHtkZBZqR)  
 **Paper**: [https://arxiv.org/abs/2601.21419](https://arxiv.org/abs/2601.21419)  
 **Area**: Image Generation  
-**Keywords**: Diffusion Models, Prediction Target, Flow Matching, Data Dimensionality, Adaptive Target Learning
+**Keywords**: Diffusion Models, Prediction Target, Flow Matching, Data Dimensionality, Adaptive Target Learning  
+**Web**: [https://en.papernotes.org/NeurIPS2026/image_generation/revisiting_diffusion_model_predictions_through_dimensionality/](https://en.papernotes.org/NeurIPS2026/image_generation/revisiting_diffusion_model_predictions_through_dimensionality/)  
 
 ## TL;DR
 By analyzing the decoupled training dynamics of a minimal linear diffusion model across tangent and normal subspaces, this paper derives the analytical optimal prediction target $k^* = D / (D + d)$ for flow matching, and proposes $k$-Diff—an end-to-end framework that learns the optimal prediction target via a single trainable scalar.

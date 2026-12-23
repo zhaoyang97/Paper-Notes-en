@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 469d0f66f9e73763
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/hallucination/instruction_lens_score_your_instruction_contributes_a_powerful_object_hallucinat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/hallucination/instruction_lens_score_your_instruction_contributes_a_powerful_object_hallucinat/) for clean math rendering, diagrams, and cross-venue search.
+
 # Instruction Lens Score: Your Instruction Contributes a Powerful Object Hallucination Detector for Multimodal Large Language Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.12258](https://arxiv.org/abs/2605.12258)  
 **Code**: https://github.com/Fraserlairh/Instruction-Lens-Score (Available)  
 **Area**: Hallucination Detection  
-**Keywords**: Object Hallucination, Instruction Embedding, Logit Lens, Training-free Detection, MLLM
+**Keywords**: Object Hallucination, Instruction Embedding, Logit Lens, Training-free Detection, MLLM  
+**Web**: [https://en.papernotes.org/ICML2026/hallucination/instruction_lens_score_your_instruction_contributes_a_powerful_object_hallucinat/](https://en.papernotes.org/ICML2026/hallucination/instruction_lens_score_your_instruction_contributes_a_powerful_object_hallucinat/)  
 
 ## TL;DR
 The study identifies that middle-layer embeddings of instruction tokens in MLLMs naturally filter out misleading information from the visual side. Based on this, a training-free InsLen score (Calibrated Local Score + Context Consistency Score) is proposed, which improves the AUROC of object hallucination detection by up to 13.81% across 5 MLLMs and 4 benchmarks.

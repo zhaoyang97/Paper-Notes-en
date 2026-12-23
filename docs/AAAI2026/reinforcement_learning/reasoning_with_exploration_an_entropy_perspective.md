@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9c677cd9f0b1fc4c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/reinforcement_learning/reasoning_with_exploration_an_entropy_perspective/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/reinforcement_learning/reasoning_with_exploration_an_entropy_perspective/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reasoning with Exploration: An Entropy Perspective
 
 **Conference**: AAAI 2026
 **arXiv**: [2506.14758](https://arxiv.org/abs/2506.14758)  
 **Code**: None  
 **Area**: Reinforcement Learning
-**Keywords**: Entropy, Exploratory Reasoning, Advantage Shaping, RLVR, LLM Reasoning
+**Keywords**: Entropy, Exploratory Reasoning, Advantage Shaping, RLVR, LLM Reasoning  
+**Web**: [https://en.papernotes.org/AAAI2026/reinforcement_learning/reasoning_with_exploration_an_entropy_perspective/](https://en.papernotes.org/AAAI2026/reinforcement_learning/reasoning_with_exploration_an_entropy_perspective/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 93fc8976ac00ff75
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/audio_speech/probing_cross-modal_information_hubs_in_audio-visual_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/audio_speech/probing_cross-modal_information_hubs_in_audio-visual_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Probing Cross-modal Information Hubs in Audio-Visual LLMs
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.10815](https://arxiv.org/abs/2605.10815)  
 **Code**: https://github.com/kaistmm/crossmodal-hub  
 **Area**: Multimodal VLM / Mechanistic Interpretability / Audio-Visual LLM  
-**Keywords**: AVLLM, attention sink, cross-modal information, causal tracing, hallucination mitigation
+**Keywords**: AVLLM, attention sink, cross-modal information, causal tracing, hallucination mitigation  
+**Web**: [https://en.papernotes.org/ICML2026/audio_speech/probing_cross-modal_information_hubs_in_audio-visual_llms/](https://en.papernotes.org/ICML2026/audio_speech/probing_cross-modal_information_hubs_in_audio-visual_llms/)  
 
 ## TL;DR
 The authors employ a causal tracing and unimodal-dominance framework to reveal hidden hubs in Audio-Visual LLMs called "cross-modal sink tokens," where the majority of cross-modal information is condensed. Based on this, a training-free attention amplification strategy is proposed to significantly mitigate object hallucinations.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b3d1e38a849fe086
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_understanding/weight_space_representation_learning_on_diverse_nerf_architectures/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_understanding/weight_space_representation_learning_on_diverse_nerf_architectures/) for clean math rendering, diagrams, and cross-venue search.
+
 # Weight Space Representation Learning on Diverse NeRF Architectures
 
 **Conference**: ICLR 2026  
 **arXiv**: [2502.09623](https://arxiv.org/abs/2502.09623)  
 **Code**: Yes (links provided in paper)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: NeRF, weight space, graph meta-network, contrastive learning, architecture-agnostic
+**Keywords**: NeRF, weight space, graph meta-network, contrastive learning, architecture-agnostic  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_understanding/weight_space_representation_learning_on_diverse_nerf_architectures/](https://en.papernotes.org/ICLR2026/3d_understanding/weight_space_representation_learning_on_diverse_nerf_architectures/)  
 
 ## TL;DR
 The authors propose the first representation learning framework capable of processing weights from diverse NeRF architectures (MLP/tri-plane/hash table). By utilizing a Graph Meta-Network encoder combined with SigLIP contrastive loss to construct an architecture-agnostic latent space, the method achieves classification, retrieval, and language tasks across 13 NeRF architectures and generalizes to architectures unseen during training.

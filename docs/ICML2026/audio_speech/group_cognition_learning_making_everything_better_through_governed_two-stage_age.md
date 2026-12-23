@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6831717d58fc43ae
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/audio_speech/group_cognition_learning_making_everything_better_through_governed_two-stage_age/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/audio_speech/group_cognition_learning_making_everything_better_through_governed_two-stage_age/) for clean math rendering, diagrams, and cross-venue search.
+
 # Group Cognition Learning: Making Everything Better Through Governed Two-Stage Agents Collaboration
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.00370](https://arxiv.org/abs/2605.00370)  
 **Code**: None  
 **Area**: Multimodal Sentiment Analysis / Intent Recognition  
-**Keywords**: Multimodal Fusion, Modality Dominance, Spurious Coupling, Marginal Gain Gating, Routing Auditing
+**Keywords**: Multimodal Fusion, Modality Dominance, Spurious Coupling, Marginal Gain Gating, Routing Auditing  
+**Web**: [https://en.papernotes.org/ICML2026/audio_speech/group_cognition_learning_making_everything_better_through_governed_two-stage_age/](https://en.papernotes.org/ICML2026/audio_speech/group_cognition_learning_making_everything_better_through_governed_two-stage_age/)  
 
 ## TL;DR
 To address the chronic issues of "modality dominance" and "spurious modality coupling" in centralized multimodal fusion, GCL reformulates multimodal learning as a **governed two-stage four-agent collaborative protocol**. The first stage uses Routing/Auditing agents to decide which cross-modal communications are permitted per sample based on marginal prediction gain. The second stage uses Public-Factor/Aggregation agents to decouple shared semantics from private specializations before aggregation. This approach achieves SOTA on MOSI, MOSEI, and MIntRec.

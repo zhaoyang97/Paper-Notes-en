@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c7e196aed44f6b33
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/controllable_first-frame-guided_video_editing_via_mask-aware_lora_fine-tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/controllable_first-frame-guided_video_editing_via_mask-aware_lora_fine-tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Controllable First-Frame-Guided Video Editing via Mask-Aware LoRA Fine-Tuning
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=xkRMJ1Y7Um](https://openreview.net/forum?id=xkRMJ1Y7Um)  
 **Code**: https://cjeen.github.io/LoRAEdit (Project page, including code and videos)  
 **Area**: Video Editing / Diffusion Models / Image-to-Video (I2V)  
-**Keywords**: Video Editing, First-Frame Guidance, Space-Time Mask, LoRA Fine-Tuning, I2V Diffusion Models
+**Keywords**: Video Editing, First-Frame Guidance, Space-Time Mask, LoRA Fine-Tuning, I2V Diffusion Models  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/controllable_first-frame-guided_video_editing_via_mask-aware_lora_fine-tuning/](https://en.papernotes.org/ICLR2026/video_generation/controllable_first-frame-guided_video_editing_via_mask-aware_lora_fine-tuning/)  
 
 ## TL;DR
 This paper reinterprets the space-time mask in pre-trained Image-to-Video (I2V) models—originally used only for "preserving the first frame and generating subsequent frames"—as a spatially-varying "keep/regenerate" instruction. By combining this with LoRA fine-tuning on a single input video, the model learns the motion of the source video while capturing the target appearance from reference frames. This enables controllable propagation of "edit the first frame only" changes to the entire video, significantly outperforming AnyV2V, I2VEdit, and Go-with-the-Flow in first-frame-guided editing.

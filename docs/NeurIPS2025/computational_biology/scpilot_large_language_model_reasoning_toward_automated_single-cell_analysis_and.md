@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ef7bfaa2835d9cf3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/scpilot_large_language_model_reasoning_toward_automated_single-cell_analysis_and/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/scpilot_large_language_model_reasoning_toward_automated_single-cell_analysis_and/) for clean math rendering, diagrams, and cross-venue search.
+
 # scPilot: Large Language Model Reasoning Toward Automated Single-Cell Analysis and Discovery
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2602.11609](https://arxiv.org/abs/2602.11609)  
 **Code**: [https://github.com/maitrix-org/scPilot](https://github.com/maitrix-org/scPilot)  
 **Area**: Interpretability
-**Keywords**: single-cell RNA-seq, LLM reasoning, omics-native reasoning, cell-type annotation, trajectory inference
+**Keywords**: single-cell RNA-seq, LLM reasoning, omics-native reasoning, cell-type annotation, trajectory inference  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/scpilot_large_language_model_reasoning_toward_automated_single-cell_analysis_and/](https://en.papernotes.org/NeurIPS2025/computational_biology/scpilot_large_language_model_reasoning_toward_automated_single-cell_analysis_and/)  
 
 ## TL;DR
 This work proposes the scPilot framework and scBench benchmark, enabling LLMs to perform "omics-native reasoning" (ONR) directly on single-cell RNA-seq data—reading marker genes, forming hypotheses, invoking tools for verification, and iteratively refining conclusions—achieving an 11% improvement in cell-type annotation accuracy and a 30% reduction in trajectory inference graph-edit distance.

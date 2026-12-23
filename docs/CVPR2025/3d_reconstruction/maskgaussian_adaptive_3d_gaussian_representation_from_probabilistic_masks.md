@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c1b0b9b60af69679
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/maskgaussian_adaptive_3d_gaussian_representation_from_probabilistic_masks/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/maskgaussian_adaptive_3d_gaussian_representation_from_probabilistic_masks/) for clean math rendering, diagrams, and cross-venue search.
+
 # MaskGaussian: Adaptive 3D Gaussian Representation from Probabilistic Masks
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.20522](https://arxiv.org/abs/2412.20522)  
 **Code**: [https://github.com/kaikai23/MaskGaussian](https://github.com/kaikai23/MaskGaussian)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3D Gaussian Splatting, Gaussian pruning, probabilistic mask, rendering efficiency, masked rasterization
+**Keywords**: 3D Gaussian Splatting, Gaussian pruning, probabilistic mask, rendering efficiency, masked rasterization  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/maskgaussian_adaptive_3d_gaussian_representation_from_probabilistic_masks/](https://en.papernotes.org/CVPR2025/3d_reconstruction/maskgaussian_adaptive_3d_gaussian_representation_from_probabilistic_masks/)  
 
 ## TL;DR
 

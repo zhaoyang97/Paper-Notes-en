@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7671a759084c5f49
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_pretraining/adversarial_tokenization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_pretraining/adversarial_tokenization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Adversarial Tokenization
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.02174](https://arxiv.org/abs/2503.02174)  
 **Code**: None  
 **Area**: LLM Pre-training  
-**Keywords**: adversarial tokenization, BPE, jailbreak, LLM safety, subword models
+**Keywords**: adversarial tokenization, BPE, jailbreak, LLM safety, subword models  
+**Web**: [https://en.papernotes.org/ACL2025/llm_pretraining/adversarial_tokenization/](https://en.papernotes.org/ACL2025/llm_pretraining/adversarial_tokenization/)  
 
 ## TL;DR
 This paper finds that while the BPE tokenizer in the LLM pipeline uses only a single unique word segmentation method, there are exponentially many valid segmentations for the same string. By adversarially selecting non-standard tokenization schemes, safety alignment can be bypassed without changing the original text, yielding an attack success rate comparable to existing SOTA text-level attack methods.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fe6135272a2db6b4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/glimprouter_efficient_collaborative_inference_by_glimpsing_one_token_of_thoughts/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/glimprouter_efficient_collaborative_inference_by_glimpsing_one_token_of_thoughts/) for clean math rendering, diagrams, and cross-venue search.
+
 # GlimpRouter: Efficient Collaborative Inference by Glimpsing One Token of Thoughts
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2601.05110](https://arxiv.org/abs/2601.05110)  
 **Code**: https://github.com/Zengwh02/GlimpRouter  
 **Area**: Model Collaborative Inference / LLM Acceleration / Inference Efficiency  
-**Keywords**: Collaborative Inference, Speculative Decoding, step-wise routing, initial token entropy, Aha Moment
+**Keywords**: Collaborative Inference, Speculative Decoding, step-wise routing, initial token entropy, Aha Moment  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/glimprouter_efficient_collaborative_inference_by_glimpsing_one_token_of_thoughts/](https://en.papernotes.org/ACL2026/model_compression/glimprouter_efficient_collaborative_inference_by_glimpsing_one_token_of_thoughts/)  
 
 ## TL;DR
 This paper proposes **GlimpRouter**: in step-level LRM collaborative inference, the small model first decodes only the "first token" of each reasoning step. Its entropy $\mathbf{H}_{\text{init}}$ is used to estimate step difficulty; if low, the small model continues; if high, it switches to the large model. It is training-free, requires no large model verifier, achieves +10.7% accuracy with −25.9% latency improvement on AIME25 compared to a standalone large model, and is orthogonally compatible with token-level Speculative Decoding.

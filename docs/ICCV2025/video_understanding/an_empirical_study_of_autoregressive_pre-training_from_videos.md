@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d873863054363d6d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_understanding/an_empirical_study_of_autoregressive_pre-training_from_videos/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_understanding/an_empirical_study_of_autoregressive_pre-training_from_videos/) for clean math rendering, diagrams, and cross-venue search.
+
 # An Empirical Study of Autoregressive Pre-training from Videos
 
 **Conference**: ICCV 2025
 **arXiv**: [2501.05453](https://arxiv.org/abs/2501.05453)  
 **Code**: None  
 **Area**: Visual Representation Learning / Video Understanding
-**Keywords**: Autoregressive Pre-training, Video Models, Visual Tokens, Scaling Laws, Representation Learning
+**Keywords**: Autoregressive Pre-training, Video Models, Visual Tokens, Scaling Laws, Representation Learning  
+**Web**: [https://en.papernotes.org/ICCV2025/video_understanding/an_empirical_study_of_autoregressive_pre-training_from_videos/](https://en.papernotes.org/ICCV2025/video_understanding/an_empirical_study_of_autoregressive_pre-training_from_videos/)  
 
 ## TL;DR
 This paper systematically investigates autoregressive pre-training from videos (termed Toto), training a causal Transformer on over one trillion visual tokens. Despite minimal inductive biases, the approach achieves competitive performance across image recognition, video classification, object tracking, and robot manipulation, while exhibiting scaling laws analogous to those of language models, albeit at a slower rate.

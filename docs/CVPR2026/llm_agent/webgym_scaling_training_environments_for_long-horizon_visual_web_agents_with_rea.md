@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 11fb00d55aad70cf
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_agent/webgym_scaling_training_environments_for_long-horizon_visual_web_agents_with_rea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_agent/webgym_scaling_training_environments_for_long-horizon_visual_web_agents_with_rea/) for clean math rendering, diagrams, and cross-venue search.
+
 # WebGym: Scaling Training Environments for Long-Horizon Visual Web Agents with Realistic Tasks
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Bai_WebGym_Scaling_Training_Environments_for_Long-Horizon_Visual_Web_Agents_with_CVPR_2026_paper.html)  
 **Area**: Agent  
-**Keywords**: Visual web agent, reinforcement learning training environment, asynchronous rollout, task decomposition, rubric evaluation
+**Keywords**: Visual web agent, reinforcement learning training environment, asynchronous rollout, task decomposition, rubric evaluation  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_agent/webgym_scaling_training_environments_for_long-horizon_visual_web_agents_with_rea/](https://en.papernotes.org/CVPR2026/llm_agent/webgym_scaling_training_environments_for_long-horizon_visual_web_agents_with_rea/)  
 
 ## TL;DR
 WebGym aggregates 10 existing web benchmarks and programmatically expands them into nearly 300,000 realistic web tasks with rubric evaluations. Combined with an asynchronous rollout system that provides 4-5× acceleration, it uses vanilla REINFORCE to improve the open-source Qwen3-VL-8B from 26.2% to 42.9% on an OOD test set consisting entirely of unseen websites, outperforming GPT-4o (27.1%) and GPT-5-Thinking (29.8%).

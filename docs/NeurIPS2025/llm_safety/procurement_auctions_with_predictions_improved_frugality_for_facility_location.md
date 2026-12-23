@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 26f07abb48cce186
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/procurement_auctions_with_predictions_improved_frugality_for_facility_location/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/procurement_auctions_with_predictions_improved_frugality_for_facility_location/) for clean math rendering, diagrams, and cross-venue search.
+
 # Procurement Auctions with Predictions: Improved Frugality for Facility Location
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.09367](https://arxiv.org/abs/2512.09367)  
 **Code**: None  
 **Area**: LLM Safety
-**Keywords**: procurement auctions, facility location, frugality, learning-augmented mechanisms, VCG auctions
+**Keywords**: procurement auctions, facility location, frugality, learning-augmented mechanisms, VCG auctions  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/procurement_auctions_with_predictions_improved_frugality_for_facility_location/](https://en.papernotes.org/NeurIPS2025/llm_safety/procurement_auctions_with_predictions_improved_frugality_for_facility_location/)  
 
 ## TL;DR
 

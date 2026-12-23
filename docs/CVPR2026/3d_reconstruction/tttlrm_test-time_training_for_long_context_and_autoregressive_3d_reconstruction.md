@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 19519e37013a8092
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/tttlrm_test-time_training_for_long_context_and_autoregressive_3d_reconstruction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/tttlrm_test-time_training_for_long_context_and_autoregressive_3d_reconstruction/) for clean math rendering, diagrams, and cross-venue search.
+
 # tttLRM: Test-Time Training for Long Context and Autoregressive 3D Reconstruction
 
 **Conference**: CVPR 2026  
 **arXiv**: [2602.20160](https://arxiv.org/abs/2602.20160)  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: 3D Reconstruction, Test-Time Training, Large Reconstruction Model, Gaussian Splatting, Autoregressive Reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/tttlrm_test-time_training_for_long_context_and_autoregressive_3d_reconstruction/](https://en.papernotes.org/CVPR2026/3d_reconstruction/tttlrm_test-time_training_for_long_context_and_autoregressive_3d_reconstruction/)  
 
 ## TL;DR
 

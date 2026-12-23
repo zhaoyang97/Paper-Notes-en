@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 40ca6ac7031e0caa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/are_your_llms_capable_of_stable_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/are_your_llms_capable_of_stable_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Are Your LLMs Capable of Stable Reasoning?
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.13147](https://arxiv.org/abs/2412.13147)  
 **Code**: [https://github.com/open-compass/GPassK](https://github.com/open-compass/GPassK)  
 **Area**: LLM Evaluation / Mathematical Reasoning  
-**Keywords**: G-Pass@k, Reasoning Stability, LiveMathBench, Evaluation Metrics, Mathematical Reasoning
+**Keywords**: G-Pass@k, Reasoning Stability, LiveMathBench, Evaluation Metrics, Mathematical Reasoning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/are_your_llms_capable_of_stable_reasoning/](https://en.papernotes.org/ACL2025/llm_nlp/are_your_llms_capable_of_stable_reasoning/)  
 
 ## TL;DR
 

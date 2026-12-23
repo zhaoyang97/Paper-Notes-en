@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: eee8d68be3b8a0e7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/adversarial_compositionality_clip/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/adversarial_compositionality_clip/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can LLMs Deceive CLIP? Benchmarking Adversarial Compositionality of Pre-trained Multimodal Representation via Text Updates
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: eee8d68be3b8a0e7
 **Code**: [https://vision.snu.ac.kr/projects/mac](https://vision.snu.ac.kr/projects/mac)  
 **Area**: Multimodal VLM  
 **Keywords**: Compositional Vulnerabilities, Adversarial Attacks, CLIP, Self-Training, Multimodal Representations  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/adversarial_compositionality_clip/](https://en.papernotes.org/ACL2025/multimodal_vlm/adversarial_compositionality_clip/)  
 
 ## TL;DR
 This paper proposes the MAC benchmark and a diversity-promoting self-training method. By leveraging LLMs to generate deceptive texts, it systematically exposes the compositional vulnerabilities of pre-trained multimodal representations like CLIP, significantly outperforming existing methods across image, video, and audio modalities.

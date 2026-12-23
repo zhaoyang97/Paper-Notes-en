@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 2fcaf00dee3f1883
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/graph_learning/t-ginee_a_tensor-based_multilayer_graph_representation_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/graph_learning/t-ginee_a_tensor-based_multilayer_graph_representation_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # T-GINEE: A Tensor-Based Multilayer Graph Representation Learning
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.28300](https://arxiv.org/abs/2605.28300)  
 **Code**: To be confirmed  
 **Area**: Graph Learning / Representation Learning  
-**Keywords**: Multilayer graphs, Tensor decomposition, Generalized estimating equations, Cross-layer dependencies
+**Keywords**: Multilayer graphs, Tensor decomposition, Generalized estimating equations, Cross-layer dependencies  
+**Web**: [https://en.papernotes.org/ICML2026/graph_learning/t-ginee_a_tensor-based_multilayer_graph_representation_learning/](https://en.papernotes.org/ICML2026/graph_learning/t-ginee_a_tensor-based_multilayer_graph_representation_learning/)  
 
 ## TL;DR
 T-GINEE combines **CP tensor decomposition** with **Generalized Estimating Equations (GEE)** to explicitly model **cross-layer dependencies** in multilayer networks—offering theoretical guarantees and superior scalability, overcoming OOM limitations of other tensor methods on million-node graphs (DBLP, Stack Overflow).

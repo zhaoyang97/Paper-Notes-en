@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 1f8e2ea032611eef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/graph_learning/principled_data_augmentation_for_learning_to_solve_quadratic_programming_problem/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/graph_learning/principled_data_augmentation_for_learning_to_solve_quadratic_programming_problem/) for clean math rendering, diagrams, and cross-venue search.
+
 # Principled Data Augmentation for Learning to Solve Quadratic Programming Problems
 
 **Conference**: NeurIPS 2025 Spotlight  
@@ -23,7 +26,8 @@ content_hash: 1f8e2ea032611eef
 **Authors**: Chendi Qian, Christopher Morris (RWTH Aachen University)
 **Code**: [GitHub](https://github.com/chendiqian/Data-Augmentation-for-Learning-to-Optimize)  
 **Area**: Graph Learning
-**Keywords**: Data Augmentation, Quadratic Programming, Graph Neural Networks, Contrastive Learning, Learning to Optimize, KKT Conditions
+**Keywords**: Data Augmentation, Quadratic Programming, Graph Neural Networks, Contrastive Learning, Learning to Optimize, KKT Conditions  
+**Web**: [https://en.papernotes.org/NeurIPS2025/graph_learning/principled_data_augmentation_for_learning_to_solve_quadratic_programming_problem/](https://en.papernotes.org/NeurIPS2025/graph_learning/principled_data_augmentation_for_learning_to_solve_quadratic_programming_problem/)  
 
 ## TL;DR
 

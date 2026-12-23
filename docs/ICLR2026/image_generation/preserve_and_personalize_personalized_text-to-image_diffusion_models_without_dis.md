@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: f18f241c70fe7a1c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/preserve_and_personalize_personalized_text-to-image_diffusion_models_without_dis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/preserve_and_personalize_personalized_text-to-image_diffusion_models_without_dis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Preserve and Personalize: Personalized Text-to-Image Diffusion Models without Distributional Drift
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=2ge1Y6DWPw](https://openreview.net/forum?id=2ge1Y6DWPw)  
 **Area**: Diffusion Models / Personalized Generation  
-**Keywords**: Personalized Generation, Text-to-Image Diffusion, Distribution Preservation, Lipschitz Regularization, Overfitting
+**Keywords**: Personalized Generation, Text-to-Image Diffusion, Distribution Preservation, Lipschitz Regularization, Overfitting  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/preserve_and_personalize_personalized_text-to-image_diffusion_models_without_dis/](https://en.papernotes.org/ICLR2026/image_generation/preserve_and_personalize_personalized_text-to-image_diffusion_models_without_dis/)  
 
 ## TL;DR
 To address the overfitting problem in personalized text-to-image fine-tuning—where the model replicates reference images and ignores prompts—this paper proves that existing objective functions inherently fail to preserve the pre-trained distribution. It proposes a regularization term based on Lipschitz continuity, essentially an L2 constraint on parameter offsets, which preserves the original generative capacity while reducing training time by more than half.

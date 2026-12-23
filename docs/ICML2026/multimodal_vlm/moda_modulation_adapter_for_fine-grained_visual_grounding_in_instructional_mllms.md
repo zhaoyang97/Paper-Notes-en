@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 40366f5be04f668e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/multimodal_vlm/moda_modulation_adapter_for_fine-grained_visual_grounding_in_instructional_mllms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/multimodal_vlm/moda_modulation_adapter_for_fine-grained_visual_grounding_in_instructional_mllms/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoDA: Modulation Adapter for Fine-Grained Visual Grounding in Instructional MLLMs
 
 **Conference**: ICML2026  
 **arXiv**: [2506.01850](https://arxiv.org/abs/2506.01850)  
 **Code**: https://github.com/waybarrios/MoDA  
 **Area**: Multimodal VLM / Visual Grounding / Instruction Tuning  
-**Keywords**: Multimodal Large Models, Channel-level Modulation, Cross-Attention, Visual Grounding, Adapter
+**Keywords**: Multimodal Large Models, Channel-level Modulation, Cross-Attention, Visual Grounding, Adapter  
+**Web**: [https://en.papernotes.org/ICML2026/multimodal_vlm/moda_modulation_adapter_for_fine-grained_visual_grounding_in_instructional_mllms/](https://en.papernotes.org/ICML2026/multimodal_vlm/moda_modulation_adapter_for_fine-grained_visual_grounding_in_instructional_mllms/)  
 
 ## TL;DR
 Addressing the issue that MLLMs struggle with fine-grained visual grounding because "multiple visual semantics are entangled" within ViT patch representations, this paper proposes MoDA—a lightweight module. On top of aligned visual features, it uses language instructions to generate a $[0,1]$ **channel-level soft mask** via cross-attention, using Hadamard multiplication to amplify instruction-relevant feature dimensions and suppress irrelevant ones. It is plug-and-play, requires no changes to MLLM architecture, needs no extra supervision, and achieves consistent gains across 12 benchmarks and 3 MLLM architectures (e.g., +12.0 on MMVP for LLaVA-1.5) with less than 1% additional FLOPs.

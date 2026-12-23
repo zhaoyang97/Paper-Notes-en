@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 317819a30d626b5d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/code_intelligence/aethercode_evaluating_llms_ability_to_win_in_premier_programming_competitions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/code_intelligence/aethercode_evaluating_llms_ability_to_win_in_premier_programming_competitions/) for clean math rendering, diagrams, and cross-venue search.
+
 # AetherCode: Evaluating LLMs' Ability to Win In Premier Programming Competitions
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=lSM6MtjQcM](https://openreview.net/forum?id=lSM6MtjQcM)  
 **Code**: To be confirmed (the paper mentions an online leaderboard)  
 **Area**: Code Intelligence / LLM Evaluation / Competitive Programming Benchmark  
-**Keywords**: Competitive Programming, Code Reasoning, Test Case Quality, IOI/ICPC, LLM Benchmark
+**Keywords**: Competitive Programming, Code Reasoning, Test Case Quality, IOI/ICPC, LLM Benchmark  
+**Web**: [https://en.papernotes.org/ICLR2026/code_intelligence/aethercode_evaluating_llms_ability_to_win_in_premier_programming_competitions/](https://en.papernotes.org/ICLR2026/code_intelligence/aethercode_evaluating_llms_ability_to_win_in_premier_programming_competitions/)  
 
 ## TL;DR
 AetherCode is the first code reasoning benchmark to systematically collect 456 high-difficulty problems from premier programming competitions such as IOI and ICPC. It utilizes a hybrid approach of "automated generation + manual annotation by 67 experts" to achieve 100% TPR / 100% TNR for test cases. Results indicate that even the strongest model, o4-mini-high, achieves only a 35.5% Pass@1, debunking the illusion that "LLMs have conquered competitive programming."

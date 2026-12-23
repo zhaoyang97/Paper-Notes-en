@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b7ec32759d7e9113
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/robotics/phoenix_a_motion-based_self-reflection_framework_for_fine-grained_robotic_action/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/robotics/phoenix_a_motion-based_self-reflection_framework_for_fine-grained_robotic_action/) for clean math rendering, diagrams, and cross-venue search.
+
 # Phoenix: A Motion-based Self-Reflection Framework for Fine-grained Robotic Action Correction
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.14588](https://arxiv.org/abs/2504.14588)  
 **Code**: [https://github.com/GeWu-Lab/Motion-based-Self-Reflection-Framework](https://github.com/GeWu-Lab/Motion-based-Self-Reflection-Framework)  
 **Area**: Robotic Manipulation  
-**Keywords**: Self-Correction, Motion Instructions, Diffusion Policy, Lifelong Learning, MLLM
+**Keywords**: Self-Correction, Motion Instructions, Diffusion Policy, Lifelong Learning, MLLM  
+**Web**: [https://en.papernotes.org/CVPR2025/robotics/phoenix_a_motion-based_self-reflection_framework_for_fine-grained_robotic_action/](https://en.papernotes.org/CVPR2025/robotics/phoenix_a_motion-based_self-reflection_framework_for_fine-grained_robotic_action/)  
 
 ## TL;DR
 

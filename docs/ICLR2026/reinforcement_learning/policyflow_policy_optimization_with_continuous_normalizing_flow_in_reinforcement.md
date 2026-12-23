@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1ff1d0bafc1952f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/policyflow_policy_optimization_with_continuous_normalizing_flow_in_reinforcement/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/policyflow_policy_optimization_with_continuous_normalizing_flow_in_reinforcement/) for clean math rendering, diagrams, and cross-venue search.
+
 # PolicyFlow: Policy Optimization with Continuous Normalizing Flow in Reinforcement Learning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2602.01156](https://arxiv.org/abs/2602.01156)  
 **Code**: [Project Page](https://policyflow2026.github.io/)  
 **Area**: Reinforcement Learning/Policy Optimization  
-**Keywords**: Continuous Normalizing Flows, PPO, Multimodal Policy, Importance Ratio Approximation, Brownian Motion Entropy Regularization
+**Keywords**: Continuous Normalizing Flows, PPO, Multimodal Policy, Importance Ratio Approximation, Brownian Motion Entropy Regularization  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/policyflow_policy_optimization_with_continuous_normalizing_flow_in_reinforcement/](https://en.papernotes.org/ICLR2026/reinforcement_learning/policyflow_policy_optimization_with_continuous_normalizing_flow_in_reinforcement/)  
 
 ## TL;DR
 

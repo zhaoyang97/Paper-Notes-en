@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cd340194e46486a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/self-evolving_visual_concept_library_using_vision-language_critics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/self-evolving_visual_concept_library_using_vision-language_critics/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Evolving Visual Concept Library using Vision-Language Critics
 
 **Conference**: CVPR 2025  
 **arXiv**: [2504.00185](https://arxiv.org/abs/2504.00185)  
 **Code**: [https://trishullab.github.io/escher-web](https://trishullab.github.io/escher-web)  
 **Area**: Multimodal VLM  
-**Keywords**: Concept Bottleneck Models, Library Learning, Visual Concept Evolution, VLM Critic, Fine-grained Classification
+**Keywords**: Concept Bottleneck Models, Library Learning, Visual Concept Evolution, VLM Critic, Fine-grained Classification  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/self-evolving_visual_concept_library_using_vision-language_critics/](https://en.papernotes.org/CVPR2025/multimodal_vlm/self-evolving_visual_concept_library_using_vision-language_critics/)  
 
 ## TL;DR
 

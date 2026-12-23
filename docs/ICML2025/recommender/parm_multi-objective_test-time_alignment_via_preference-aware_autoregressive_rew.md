@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6bd721c86fcbd3a9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/recommender/parm_multi-objective_test-time_alignment_via_preference-aware_autoregressive_rew/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/recommender/parm_multi-objective_test-time_alignment_via_preference-aware_autoregressive_rew/) for clean math rendering, diagrams, and cross-venue search.
+
 # PARM: Multi-Objective Test-Time Alignment via Preference-Aware Autoregressive Reward Model
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.06274](https://arxiv.org/abs/2505.06274)  
 **Code**: None  
 **Area**: Recommender Systems / LLM Alignment  
-**Keywords**: multi-objective alignment, test-time alignment, autoregressive reward model, preference-aware, PBLoRA
+**Keywords**: multi-objective alignment, test-time alignment, autoregressive reward model, preference-aware, PBLoRA  
+**Web**: [https://en.papernotes.org/ICML2025/recommender/parm_multi-objective_test-time_alignment_via_preference-aware_autoregressive_rew/](https://en.papernotes.org/ICML2025/recommender/parm_multi-objective_test-time_alignment_via_preference-aware_autoregressive_rew/)  
 
 ## TL;DR
 This work proposes PARM, a single unified preference-aware autoregressive reward model, which conditions preference vectors into the ARM via PBLoRA (Preference-Aware Bilinear Low-Rank Adaptation) for efficient multi-objective test-time alignment—replacing $k$ independent ARMs with a single reward model to reduce inference costs and support weak-to-strong guidance (e.g., a 7B model guiding a 65B model).

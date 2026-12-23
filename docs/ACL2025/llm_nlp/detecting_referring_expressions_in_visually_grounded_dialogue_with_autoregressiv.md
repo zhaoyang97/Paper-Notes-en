@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 62914c58a7d33af7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/detecting_referring_expressions_in_visually_grounded_dialogue_with_autoregressiv/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/detecting_referring_expressions_in_visually_grounded_dialogue_with_autoregressiv/) for clean math rendering, diagrams, and cross-venue search.
+
 # Detecting Referring Expressions in Visually Grounded Dialogue with Autoregressive Language Models
 
 **Conference**: ACL 2025  
@@ -22,6 +25,7 @@ content_hash: 62914c58a7d33af7
 **Code**: [GitHub](https://github.com/willemsenbram/mention-detection-vgd)  
 **Area**: LLM/NLP  
 **Keywords**: mention detection, referring expressions, visually grounded dialogue, autoregressive language models, parameter-efficient fine-tuning  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/detecting_referring_expressions_in_visually_grounded_dialogue_with_autoregressiv/](https://en.papernotes.org/ACL2025/llm_nlp/detecting_referring_expressions_in_visually_grounded_dialogue_with_autoregressiv/)  
 
 ## TL;DR
 

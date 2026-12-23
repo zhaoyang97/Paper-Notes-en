@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 08cf9c0e0876ca54
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/confrover_simultaneous_modeling_of_protein_conformation_and_dynamics_via_autoreg/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/confrover_simultaneous_modeling_of_protein_conformation_and_dynamics_via_autoreg/) for clean math rendering, diagrams, and cross-venue search.
+
 # ConfRover: Simultaneous Modeling of Protein Conformation and Dynamics via Autoregression
 
 **Conference**: NeurIPS 2025
@@ -22,7 +25,8 @@ content_hash: 08cf9c0e0876ca54
 **Project**: https://bytedance-seed.github.io/ConfRover
 **Institution**: ByteDance Seed, Tongji University, Tsinghua University
 **Area**: Protein Conformation Modeling / Molecular Dynamics
-**Keywords**: protein dynamics, autoregressive generation, SE(3) diffusion, conformational sampling, molecular dynamics
+**Keywords**: protein dynamics, autoregressive generation, SE(3) diffusion, conformational sampling, molecular dynamics  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/confrover_simultaneous_modeling_of_protein_conformation_and_dynamics_via_autoreg/](https://en.papernotes.org/NeurIPS2025/computational_biology/confrover_simultaneous_modeling_of_protein_conformation_and_dynamics_via_autoreg/)  
 
 ## TL;DR
 

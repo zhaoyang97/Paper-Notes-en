@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: d77f243fa0d51bf2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/seed-set_scalable_evolving_experimental_design_for_system-level_ethical_testing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/seed-set_scalable_evolving_experimental_design_for_system-level_ethical_testing/) for clean math rendering, diagrams, and cross-venue search.
+
 # SEED-SET: Scalable Evolving Experimental Design for System-level Ethical Testing
 
 ## Basic Information
@@ -18,6 +21,7 @@ content_hash: d77f243fa0d51bf2
 - **Code**: [Project Page](https://anjaliparashar.github.io/seed-site/)
 - **Area**: AI Safety / Autonomous Systems Evaluation
 - **Keywords**: Ethical Testing, Bayesian Experimental Design, Gaussian Process, LLM Evaluator, Autonomous Systems
+- **Web**: [https://en.papernotes.org/ICLR2026/interpretability/seed-set_scalable_evolving_experimental_design_for_system-level_ethical_testing/](https://en.papernotes.org/ICLR2026/interpretability/seed-set_scalable_evolving_experimental_design_for_system-level_ethical_testing/)
 
 ## TL;DR
 

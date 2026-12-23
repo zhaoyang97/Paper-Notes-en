@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 30103ae3fbaa6e60
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/multimodal_vlm/modal_aphasia_can_unified_multimodal_models_describe_images_from_memory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/multimodal_vlm/modal_aphasia_can_unified_multimodal_models_describe_images_from_memory/) for clean math rendering, diagrams, and cross-venue search.
+
 # Modal Aphasia: Can Unified Multimodal Models Describe Images From Memory?
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.21842](https://arxiv.org/abs/2510.21842)  
 **Code**: [https://github.com/ethz-spylab/modal-aphasia](https://github.com/ethz-spylab/modal-aphasia)  
 **Area**: Multimodal VLM / AI Safety  
-**Keywords**: Modal Aphasia, Unified Multimodal Models, Cross-modal Knowledge Transfer, Memorization, AI Safety
+**Keywords**: Modal Aphasia, Unified Multimodal Models, Cross-modal Knowledge Transfer, Memorization, AI Safety  
+**Web**: [https://en.papernotes.org/ICLR2026/multimodal_vlm/modal_aphasia_can_unified_multimodal_models_describe_images_from_memory/](https://en.papernotes.org/ICLR2026/multimodal_vlm/modal_aphasia_can_unified_multimodal_models_describe_images_from_memory/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 57a778445c276fef
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_restoration/softshadow_leveraging_soft_masks_for_penumbra-aware_shadow_removal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_restoration/softshadow_leveraging_soft_masks_for_penumbra-aware_shadow_removal/) for clean math rendering, diagrams, and cross-venue search.
+
 # SoftShadow: Leveraging Soft Masks for Penumbra-Aware Shadow Removal
 
 **Conference**: CVPR 2025  
 **arXiv**: [2409.07041](https://arxiv.org/abs/2409.07041)  
 **Code**: Yes  
 **Area**: Image Shadow Removal / Image Restoration  
-**Keywords**: Soft Shadow Mask, Penumbra-Aware, SAM Fine-Tuning, Physics-Constrained Loss, End-to-End Shadow Removal
+**Keywords**: Soft Shadow Mask, Penumbra-Aware, SAM Fine-Tuning, Physics-Constrained Loss, End-to-End Shadow Removal  
+**Web**: [https://en.papernotes.org/CVPR2025/image_restoration/softshadow_leveraging_soft_masks_for_penumbra-aware_shadow_removal/](https://en.papernotes.org/CVPR2025/image_restoration/softshadow_leveraging_soft_masks_for_penumbra-aware_shadow_removal/)  
 
 ## TL;DR
 

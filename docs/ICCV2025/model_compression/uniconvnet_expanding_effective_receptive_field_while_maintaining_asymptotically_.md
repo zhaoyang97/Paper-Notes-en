@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9ee20be574902c52
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/model_compression/uniconvnet_expanding_effective_receptive_field_while_maintaining_asymptotically_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/model_compression/uniconvnet_expanding_effective_receptive_field_while_maintaining_asymptotically_/) for clean math rendering, diagrams, and cross-venue search.
+
 # UniConvNet: Expanding Effective Receptive Field while Maintaining Asymptotically Gaussian Distribution for ConvNets of Any Scale
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.09000](https://arxiv.org/abs/2508.09000)  
 **Code**: [https://github.com/ai-paperwithcode/UniConvNet](https://github.com/ai-paperwithcode/UniConvNet)  
 **Area**: Model Compression / Efficient Network Design
-**Keywords**: Convolutional Neural Networks, Effective Receptive Field, Asymptotically Gaussian Distribution, Lightweight Networks, Large-Kernel Convolution
+**Keywords**: Convolutional Neural Networks, Effective Receptive Field, Asymptotically Gaussian Distribution, Lightweight Networks, Large-Kernel Convolution  
+**Web**: [https://en.papernotes.org/ICCV2025/model_compression/uniconvnet_expanding_effective_receptive_field_while_maintaining_asymptotically_/](https://en.papernotes.org/ICCV2025/model_compression/uniconvnet_expanding_effective_receptive_field_while_maintaining_asymptotically_/)  
 
 ## TL;DR
 

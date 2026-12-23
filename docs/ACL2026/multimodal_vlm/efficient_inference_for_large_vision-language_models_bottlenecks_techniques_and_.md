@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 097d41b33523f9e7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/efficient_inference_for_large_vision-language_models_bottlenecks_techniques_and_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/efficient_inference_for_large_vision-language_models_bottlenecks_techniques_and_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Inference for Large Vision-Language Models: Bottlenecks, Techniques, and Prospects
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.05546](https://arxiv.org/abs/2604.05546)  
 **Code**: [https://github.com/SuDIS-ZJU/Efficient-LVLMs-Inference](https://github.com/SuDIS-ZJU/Efficient-LVLMs-Inference)  
 **Area**: Multimodal VLM / LLM Efficiency  
-**Keywords**: Large Vision-Language Models, Inference Efficiency, Vision Token Dominance, KV Cache, Token Compression
+**Keywords**: Large Vision-Language Models, Inference Efficiency, Vision Token Dominance, KV Cache, Token Compression  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/efficient_inference_for_large_vision-language_models_bottlenecks_techniques_and_/](https://en.papernotes.org/ACL2026/multimodal_vlm/efficient_inference_for_large_vision-language_models_bottlenecks_techniques_and_/)  
 
 ## TL;DR
 This paper proposes a systematic taxonomy for LVLM inference efficiency, analyzing bottlenecks along the encoding-prefilling-decoding pipeline. It reveals the systemic efficiency barrier caused by "vision token dominance" and summarizes a comprehensive technical map ranging from information density shaping and long-context attention management to memory bandwidth breakthroughs.

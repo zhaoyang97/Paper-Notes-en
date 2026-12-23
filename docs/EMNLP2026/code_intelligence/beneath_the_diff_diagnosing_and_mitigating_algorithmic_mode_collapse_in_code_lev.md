@@ -13,12 +13,16 @@ tags:
 content_hash: 4315b4901c9ca7ea
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/EMNLP2026/code_intelligence/beneath_the_diff_diagnosing_and_mitigating_algorithmic_mode_collapse_in_code_lev/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/EMNLP2026/code_intelligence/beneath_the_diff_diagnosing_and_mitigating_algorithmic_mode_collapse_in_code_lev/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beneath the Diff: Diagnosing and Mitigating Algorithmic Mode Collapse in Code-Level Autonomous Research Loops
 
 **Conference**: EMNLP 2026  
 **Paper**: [ACL Anthology](https://aclanthology.org/2026.emnlp-main.1029/)  
 **Area**: Code Intelligence  
-**Keywords**: Autonomous Research Loops, Code Intelligence, Algorithmic Mode Collapse, Diversity Auditing, Faithfulness Evaluation
+**Keywords**: Autonomous Research Loops, Code Intelligence, Algorithmic Mode Collapse, Diversity Auditing, Faithfulness Evaluation  
+**Web**: [https://en.papernotes.org/EMNLP2026/code_intelligence/beneath_the_diff_diagnosing_and_mitigating_algorithmic_mode_collapse_in_code_lev/](https://en.papernotes.org/EMNLP2026/code_intelligence/beneath_the_diff_diagnosing_and_mitigating_algorithmic_mode_collapse_in_code_lev/)  
 
 ## TL;DR
 Addressing the hidden failure mode in code-level autonomous research loops (ARLs) where surface edit syntax remains diverse while underlying algorithmic mechanisms collapse and overfit in-loop signals, this paper establishes a four-axis diagnostic instrument and develops Diversity-Aware Proposal Sampling (DAPS) with category reweighting, persistent memory, and validation gating.

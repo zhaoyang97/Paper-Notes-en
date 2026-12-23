@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6705e0e7df7896c0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/multimodal_vlm/empowering_semantic-sensitive_underwater_image_enhancement_with_vlm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/multimodal_vlm/empowering_semantic-sensitive_underwater_image_enhancement_with_vlm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Empowering Semantic-Sensitive Underwater Image Enhancement with VLM
 
 **Conference**: AAAI2026 Oral  
 **arXiv**: [2603.12773](https://arxiv.org/abs/2603.12773)  
 **Code**: To be confirmed  
 **Area**: Multimodal VLM
-**Keywords**: Underwater Image Enhancement, Vision-Language Model, Semantic Guidance, Cross-Attention, Downstream Tasks
+**Keywords**: Underwater Image Enhancement, Vision-Language Model, Semantic Guidance, Cross-Attention, Downstream Tasks  
+**Web**: [https://en.papernotes.org/AAAI2026/multimodal_vlm/empowering_semantic-sensitive_underwater_image_enhancement_with_vlm/](https://en.papernotes.org/AAAI2026/multimodal_vlm/empowering_semantic-sensitive_underwater_image_enhancement_with_vlm/)  
 
 ## TL;DR
 This work leverages a VLM to generate spatially-aware semantic guidance maps, and introduces a dual-guidance mechanism comprising cross-attention injection and a semantic alignment loss to endow underwater image enhancement networks with semantic awareness, yielding enhanced results that benefit both human perception and downstream detection/segmentation tasks.

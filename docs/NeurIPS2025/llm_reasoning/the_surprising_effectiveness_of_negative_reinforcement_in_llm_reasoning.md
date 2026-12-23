@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e2f4d9920d460177
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/the_surprising_effectiveness_of_negative_reinforcement_in_llm_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/the_surprising_effectiveness_of_negative_reinforcement_in_llm_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Surprising Effectiveness of Negative Reinforcement in LLM Reasoning
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.01347](https://arxiv.org/abs/2506.01347)  
 **Code**: [GitHub](https://github.com/TianHongZXY/RLVR-Decomposed)  
 **Area**: Signal Communication
-**Keywords**: RLVR decomposition, negative sample reinforcement, positive sample reinforcement, Pass@k, Weighted-REINFORCE
+**Keywords**: RLVR decomposition, negative sample reinforcement, positive sample reinforcement, Pass@k, Weighted-REINFORCE  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/the_surprising_effectiveness_of_negative_reinforcement_in_llm_reasoning/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/the_surprising_effectiveness_of_negative_reinforcement_in_llm_reasoning/)  
 
 ## TL;DR
 

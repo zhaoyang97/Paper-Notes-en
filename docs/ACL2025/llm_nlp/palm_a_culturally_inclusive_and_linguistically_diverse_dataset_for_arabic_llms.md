@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: cddd6db7ac31e392
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/palm_a_culturally_inclusive_and_linguistically_diverse_dataset_for_arabic_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/palm_a_culturally_inclusive_and_linguistically_diverse_dataset_for_arabic_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Palm: A Culturally Inclusive and Linguistically Diverse Dataset for Arabic LLMs
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.00151](https://arxiv.org/abs/2503.00151)  
 **Code**: [github.com/UBC-NLP/palm](https://github.com/UBC-NLP/palm)  
 **Area**: LLM NLP / Multilingual & Cultural Alignment  
-**Keywords**: Arabic NLP, Cultural Awareness, Dialectal Arabic, Instruction Dataset, LLM Evaluation, Community-Driven
+**Keywords**: Arabic NLP, Cultural Awareness, Dialectal Arabic, Instruction Dataset, LLM Evaluation, Community-Driven  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/palm_a_culturally_inclusive_and_linguistically_diverse_dataset_for_arabic_llms/](https://en.papernotes.org/ACL2025/llm_nlp/palm_a_culturally_inclusive_and_linguistically_diverse_dataset_for_arabic_llms/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4ea5104fea8f5ade
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/optimization/unveiling_the_power_of_multiple_gossip_steps_a_stability-based_generalization_an/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/optimization/unveiling_the_power_of_multiple_gossip_steps_a_stability-based_generalization_an/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unveiling the Power of Multiple Gossip Steps: A Stability-Based Generalization Analysis in Decentralized Training
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.07980](https://arxiv.org/abs/2510.07980)  
 **Code**: None  
 **Area**: Distributed Optimization / Generalization Theory
-**Keywords**: Decentralized SGD, Gossip Communication, Generalization Bounds, Algorithmic Stability, Data Heterogeneity
+**Keywords**: Decentralized SGD, Gossip Communication, Generalization Bounds, Algorithmic Stability, Data Heterogeneity  
+**Web**: [https://en.papernotes.org/NeurIPS2025/optimization/unveiling_the_power_of_multiple_gossip_steps_a_stability-based_generalization_an/](https://en.papernotes.org/NeurIPS2025/optimization/unveiling_the_power_of_multiple_gossip_steps_a_stability-based_generalization_an/)  
 
 ## TL;DR
 This paper presents the first stability-based generalization analysis of Multiple Gossip Steps (MGS) in Decentralized SGD (DSGD), proving that MGS reduces optimization error at an exponential rate to tighten generalization bounds, while also establishing that even as the number of Gossip steps approaches infinity, DSGD cannot fully close the generalization gap with centralized training.

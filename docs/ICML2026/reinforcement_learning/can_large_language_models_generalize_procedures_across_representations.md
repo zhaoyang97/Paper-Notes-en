@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: cefb8f3ed865f99a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/can_large_language_models_generalize_procedures_across_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/can_large_language_models_generalize_procedures_across_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can Large Language Models Generalize Procedures Across Representations?
 
 **Conference**: ICML2026  
@@ -22,6 +25,7 @@ content_hash: cefb8f3ed865f99a
 **Code**: Available (Dataset and code provided with the paper)  
 **Area**: LLM Reasoning  
 **Keywords**: Cross-representation generalization, RL curriculum, generative analogy, procedural knowledge transfer, GRPO  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/can_large_language_models_generalize_procedures_across_representations/](https://en.papernotes.org/ICML2026/reinforcement_learning/can_large_language_models_generalize_procedures_across_representations/)  
 
 ## TL;DR
 

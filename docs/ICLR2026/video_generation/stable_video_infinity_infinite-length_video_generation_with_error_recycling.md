@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f437d47499a104ce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/video_generation/stable_video_infinity_infinite-length_video_generation_with_error_recycling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/video_generation/stable_video_infinity_infinite-length_video_generation_with_error_recycling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Stable Video Infinity: Achieving Infinite-Length Video Generation via "Error Recycling"
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=X96Ei9n34a](https://openreview.net/forum?id=X96Ei9n34a)  
 **Project Page**: [https://stable-video-infinity.github.io/homepage/](https://stable-video-infinity.github.io/homepage/)  
 **Area**: Video Generation / Diffusion Models  
-**Keywords**: Long Video Generation, Error Accumulation, Flow Matching, Autoregressive Generation, LoRA Fine-Tuning
+**Keywords**: Long Video Generation, Error Accumulation, Flow Matching, Autoregressive Generation, LoRA Fine-Tuning  
+**Web**: [https://en.papernotes.org/ICLR2026/video_generation/stable_video_infinity_infinite-length_video_generation_with_error_recycling/](https://en.papernotes.org/ICLR2026/video_generation/stable_video_infinity_infinite-length_video_generation_with_error_recycling/)  
 
 ## TL;DR
 Addressing the fundamental gap in autoregressive long video generation—where training assumes clean inputs but testing is conditioned on error-prone self-generated frames—this paper proposes Error-Recycling Fine-Tuning. By collecting errors made by the DiT itself into a memory bank and re-injecting them into clean inputs to simulate degradation trajectories, the model is forced to actively correct errors. This enables extending video length from seconds to "infinite" with zero additional inference overhead, achieving SOTA results across consistency, creativity, and conditional benchmarks.

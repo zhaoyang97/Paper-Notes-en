@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eb63f9797f97ad95
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/rsonet_region-guided_selective_optimization_network_for_rgb-t_salient_object_det/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/rsonet_region-guided_selective_optimization_network_for_rgb-t_salient_object_det/) for clean math rendering, diagrams, and cross-venue search.
+
 # RSONet: Region-guided Selective Optimization Network for RGB-T Salient Object Detection
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.12685](https://arxiv.org/abs/2603.12685)  
 **Code**: To be confirmed  
 **Area**: Image Segmentation  
-**Keywords**: RGB-T Salient Object Detection, Region Guidance, Selective Optimization, Multimodal Fusion, SwinTransformer
+**Keywords**: RGB-T Salient Object Detection, Region Guidance, Selective Optimization, Multimodal Fusion, SwinTransformer  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/rsonet_region-guided_selective_optimization_network_for_rgb-t_salient_object_det/](https://en.papernotes.org/CVPR2025/segmentation/rsonet_region-guided_selective_optimization_network_for_rgb-t_salient_object_det/)  
 
 ## TL;DR
 The region-guided selective optimization network (RSONet) is proposed to address the inconsistency of salient regions between RGB and thermal images through a two-stage process (region guidance and saliency generation). It dynamically selects the modality with more accurate information to dominate subsequent fusion based on similarity scores.

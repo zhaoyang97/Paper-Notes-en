@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e5bfab5528c5aad2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_understanding/describe_adapt_and_combine_empowering_clip_encoders_for_open-set_3d_object_retri/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_understanding/describe_adapt_and_combine_empowering_clip_encoders_for_open-set_3d_object_retri/) for clean math rendering, diagrams, and cross-venue search.
+
 # Describe, Adapt and Combine: Empowering CLIP Encoders for Open-set 3D Object Retrieval
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.21489](https://arxiv.org/abs/2507.21489)  
 **Code**: [GitHub](https://github.com/wangzhichuan123/DAC)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Open-set 3D retrieval, CLIP, MLLM, LoRA, multi-view
+**Keywords**: Open-set 3D retrieval, CLIP, MLLM, LoRA, multi-view  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_understanding/describe_adapt_and_combine_empowering_clip_encoders_for_open-set_3d_object_retri/](https://en.papernotes.org/ICCV2025/3d_understanding/describe_adapt_and_combine_empowering_clip_encoders_for_open-set_3d_object_retri/)  
 
 ## TL;DR
 

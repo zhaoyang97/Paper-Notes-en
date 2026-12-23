@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f06df25a9570c391
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/information_retrieval/hierarchical_abstract_tree_for_cross-document_retrieval-augmented_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/information_retrieval/hierarchical_abstract_tree_for_cross-document_retrieval-augmented_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hierarchical Abstract Tree for Cross-Document Retrieval-Augmented Generation
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.00529](https://arxiv.org/abs/2605.00529)  
 **Code**: https://github.com/Newiz430/Psi-RAG (Available)  
 **Area**: Information Retrieval / Retrieval-Augmented Generation / Multi-hop QA  
-**Keywords**: Tree-RAG, Cross-document Multi-hop, Hierarchical Abstraction, Agentic Retrieval, Hybrid Sparse Retrieval
+**Keywords**: Tree-RAG, Cross-document Multi-hop, Hierarchical Abstraction, Agentic Retrieval, Hybrid Sparse Retrieval  
+**Web**: [https://en.papernotes.org/ICML2026/information_retrieval/hierarchical_abstract_tree_for_cross-document_retrieval-augmented_generation/](https://en.papernotes.org/ICML2026/information_retrieval/hierarchical_abstract_tree_for_cross-document_retrieval-augmented_generation/)  
 
 ## TL;DR
 Ψ-RAG replaces RAPTOR's k-means with a "merge-collapse" hierarchical clustering to construct cross-document abstraction trees. It incorporates a retrieval-response Agent with multi-turn rewriting capabilities and a hybrid BM25 index, enabling Tree-RAG to match or exceed Graph-RAG in corpus-level, multi-hop QA for the first time. The average F1 score is 25.9% higher than RAPTOR and 7.4% higher than HippoRAG 2.

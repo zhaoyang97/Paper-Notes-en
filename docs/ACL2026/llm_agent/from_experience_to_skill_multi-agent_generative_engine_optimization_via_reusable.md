@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 00afa5aedcdbefce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/from_experience_to_skill_multi-agent_generative_engine_optimization_via_reusable/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/from_experience_to_skill_multi-agent_generative_engine_optimization_via_reusable/) for clean math rendering, diagrams, and cross-venue search.
+
 # MAGEO: From Experience to Skill — Multi-Agent Generative Engine Optimization via Reusable Strategy Learning
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.19516](https://arxiv.org/abs/2604.19516)  
 **Code**: [https://github.com/Wu-beining/MAGEO](https://github.com/Wu-beining/MAGEO)  
 **Area**: LLM Agent  
-**Keywords**: Generative Engine Optimization, Multi-agent framework, Strategy reuse, Citation faithfulness, Visibility optimization
+**Keywords**: Generative Engine Optimization, Multi-agent framework, Strategy reuse, Citation faithfulness, Visibility optimization  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/from_experience_to_skill_multi-agent_generative_engine_optimization_via_reusable/](https://en.papernotes.org/ACL2026/llm_agent/from_experience_to_skill_multi-agent_generative_engine_optimization_via_reusable/)  
 
 ## TL;DR
 

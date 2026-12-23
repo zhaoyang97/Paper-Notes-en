@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 412b7cdb19e6726d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/others/position_ai_evaluation_should_learn_from_how_we_test_humans/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/others/position_ai_evaluation_should_learn_from_how_we_test_humans/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position: AI Evaluation Should Learn from How We Test Humans
 
 **Conference**: ICML 2025  
 **arXiv**: [2306.10512](https://arxiv.org/abs/2306.10512)  
 **Code**: None  
 **Area**: AI Evaluation / Psychometrics  
-**Keywords**: Adaptive Testing, IRT, Psychometrics, AI Evaluation, Benchmark Efficiency
+**Keywords**: Adaptive Testing, IRT, Psychometrics, AI Evaluation, Benchmark Efficiency  
+**Web**: [https://en.papernotes.org/ICML2025/others/position_ai_evaluation_should_learn_from_how_we_test_humans/](https://en.papernotes.org/ICML2025/others/position_ai_evaluation_should_learn_from_how_we_test_humans/)  
 
 ## TL;DR
 Proposes systematically introducing the adaptive testing paradigm from human psychometrics into AI evaluation, achieving efficient and reliable model capability assessment by estimating item characteristics (difficulty, discrimination, and guessing factor), reconstructing full benchmark scores with only 3% of the questions.

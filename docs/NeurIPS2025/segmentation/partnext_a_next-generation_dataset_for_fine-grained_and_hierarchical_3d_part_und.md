@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 16fa5bf82c1ce041
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/segmentation/partnext_a_next-generation_dataset_for_fine-grained_and_hierarchical_3d_part_und/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/segmentation/partnext_a_next-generation_dataset_for_fine-grained_and_hierarchical_3d_part_und/) for clean math rendering, diagrams, and cross-venue search.
+
 # PartNeXt: A Next-Generation Dataset for Fine-Grained and Hierarchical 3D Part Understanding
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.20155](https://arxiv.org/abs/2510.20155)  
 **Code**: [GitHub](https://authoritywang.github.io/partnext)  
 **Area**: Image Segmentation
-**Keywords**: 3D part segmentation, dataset, hierarchical annotation, crowdsourced annotation, 3D vision-language models
+**Keywords**: 3D part segmentation, dataset, hierarchical annotation, crowdsourced annotation, 3D vision-language models  
+**Web**: [https://en.papernotes.org/NeurIPS2025/segmentation/partnext_a_next-generation_dataset_for_fine-grained_and_hierarchical_3d_part_und/](https://en.papernotes.org/NeurIPS2025/segmentation/partnext_a_next-generation_dataset_for_fine-grained_and_hierarchical_3d_part_und/)  
 
 ## TL;DR
 

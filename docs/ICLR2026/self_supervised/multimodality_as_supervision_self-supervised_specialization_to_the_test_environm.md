@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1f23da1b6de56b0f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/multimodality_as_supervision_self-supervised_specialization_to_the_test_environm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/multimodality_as_supervision_self-supervised_specialization_to_the_test_environm/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multimodality as Supervision: Self-Supervised Specialization to the Test Environment via Multimodality
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 1f23da1b6de56b0f
 **Code**: [https://tst-vision.epfl.ch](https://tst-vision.epfl.ch)  
 **Area**: Self-Supervised Representation Learning / Multimodal Learning  
 **Keywords**: cross-modal learning, self-supervised pre-training, test-space specialization, multimodal masked modeling, knowledge distillation  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/multimodality_as_supervision_self-supervised_specialization_to_the_test_environm/](https://en.papernotes.org/ICLR2026/self_supervised/multimodality_as_supervision_self-supervised_specialization_to_the_test_environm/)  
 
 ## TL;DR
 By treating "pre-training data originating entirely from the deployment environment itself" as a sandbox, this paper proposes Test-Space Training (TST): performing cross-modal self-supervised pre-training using multimodal data collected within a single test space. The resulting model outperforms universal models trained on internet-scale data (e.g., DINOv2, CLIP, 4M-21) on segmentation, detection, and captioning tasks within that specific environment.

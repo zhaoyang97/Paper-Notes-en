@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b97a540862a3de1a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/3d_understanding/pyspatial_generating_3d_visual_programs_for_zero-shot_spatial_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/3d_understanding/pyspatial_generating_3d_visual_programs_for_zero-shot_spatial_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # pySpatial: Generating 3D Visual Programs for Zero-Shot Spatial Reasoning
 
 **Conference**: ICLR 2026  
 **arXiv**: [2603.00905](https://arxiv.org/abs/2603.00905)  
 **Code**: [Project Page](https://pySpatial.github.io)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: Visual Programming, 3D Reconstruction, Spatial Reasoning, Zero-Shot, Robotic Navigation
+**Keywords**: Visual Programming, 3D Reconstruction, Spatial Reasoning, Zero-Shot, Robotic Navigation  
+**Web**: [https://en.papernotes.org/ICLR2026/3d_understanding/pyspatial_generating_3d_visual_programs_for_zero-shot_spatial_reasoning/](https://en.papernotes.org/ICLR2026/3d_understanding/pyspatial_generating_3d_visual_programs_for_zero-shot_spatial_reasoning/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8adb59d862154983
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/on_entropy_control_in_llm-rl_algorithms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/on_entropy_control_in_llm-rl_algorithms/) for clean math rendering, diagrams, and cross-venue search.
+
 # On Entropy Control in LLM-RL Algorithms
 
 **Conference**: ICLR 2026  
 **arXiv**: [2509.03493](https://arxiv.org/abs/2509.03493)  
 **Code**: [antgroup/AEnt](https://github.com/antgroup/AEnt)  
 **Area**: Robotics  
-**Keywords**: Entropy Control, RLVR, LLM-RL, Policy Optimization, Exploration-Exploitation
+**Keywords**: Entropy Control, RLVR, LLM-RL, Policy Optimization, Exploration-Exploitation  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/on_entropy_control_in_llm-rl_algorithms/](https://en.papernotes.org/ICLR2026/robotics/on_entropy_control_in_llm-rl_algorithms/)  
 
 ## TL;DR
 The authors theoretically explain why traditional entropy regularization is nearly ineffective in LLM-RL (due to immense action spaces and sparse optima causing entropy bias to overwhelm optimization gains). They propose the AEnt method, which uses clamped entropy (calculated on a reduced token space) and adaptive coefficients to effectively balance bias and benefits, consistently outperforming baselines in mathematical reasoning tasks.

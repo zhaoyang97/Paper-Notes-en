@@ -10,6 +10,10 @@ tags:
   - Shapley Value
 content_hash: 01a5b45271b636b9
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2027/llm_efficiency/jouleshare_request-level_energy_attribution_for_batched_llm_serving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2027/llm_efficiency/jouleshare_request-level_energy_attribution_for_batched_llm_serving/) for clean math rendering, diagrams, and cross-venue search.
+
 # JouleShare: Request-Level Energy Attribution for Batched LLM Serving
 
 **Conference**: AAAI 2027 (acceptance self-reported by the authors)  
@@ -17,6 +21,7 @@ content_hash: 01a5b45271b636b9
 **Code**: [https://github.com/rocky-lq/LLM-Energy-Attribution](https://github.com/rocky-lq/LLM-Energy-Attribution)  
 **Area**: LLM Efficiency  
 **Keywords**: Request-Level Energy Attribution, Batched Inference, Shapley Value, GPU Power Telemetry, Ridge Regression  
+**Web**: [https://en.papernotes.org/AAAI2027/llm_efficiency/jouleshare_request-level_energy_attribution_for_batched_llm_serving/](https://en.papernotes.org/AAAI2027/llm_efficiency/jouleshare_request-level_energy_attribution_for_batched_llm_serving/)  
 
 ## TL;DR
 

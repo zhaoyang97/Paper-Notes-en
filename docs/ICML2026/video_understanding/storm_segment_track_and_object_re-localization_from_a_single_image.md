@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1ebd535b90a78a6d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/video_understanding/storm_segment_track_and_object_re-localization_from_a_single_image/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/video_understanding/storm_segment_track_and_object_re-localization_from_a_single_image/) for clean math rendering, diagrams, and cross-venue search.
+
 # STORM: Segment, Track, and Object Re-Localization from a Single Image
 
 **Conference**: ICML 2026  
 **arXiv**: [2511.09771](https://arxiv.org/abs/2511.09771)  
 **Code**: https://github.com/YuDeng321/STORM  
 **Area**: Video Understanding / 6D Pose Tracking / Referring Segmentation / Embodied Perception  
-**Keywords**: Reference-conditioned 6D tracking, HSFA, Tracking verifier, Energy-like score, Zero-shot registration
+**Keywords**: Reference-conditioned 6D tracking, HSFA, Tracking verifier, Energy-like score, Zero-shot registration  
+**Web**: [https://en.papernotes.org/ICML2026/video_understanding/storm_segment_track_and_object_re-localization_from_a_single_image/](https://en.papernotes.org/ICML2026/video_understanding/storm_segment_track_and_object_re-localization_from_a_single_image/)  
 
 ## TL;DR
 STORM proposes a 6D pose tracking framework that "runs with only a single reference image": it utilizes Hierarchical Spatial Fusion Attention (HSFA) for reference-query feature alignment (producing segmentation masks + SAM3D meshes) and trains a Tracking Verifier using BCE binary classification. The negative logit is defined as the energy score $E=-g_\theta$, and re-localization is automatically triggered when the score exceeds a threshold for $L=3$ consecutive frames, pushing zero-shot 6D tracking accuracy on LM-O/YCB-V close to the ground-truth mask upper bound.

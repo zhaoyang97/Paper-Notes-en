@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: b49c4ded734713dc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/misaligned_roles_misplaced_images_structural_input_perturbations_expose_multimod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/misaligned_roles_misplaced_images_structural_input_perturbations_expose_multimod/) for clean math rendering, diagrams, and cross-venue search.
+
 # Misaligned Roles, Misplaced Images: Structural Input Perturbations Expose Multimodal Alignment Blind Spots
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: b49c4ded734713dc
 **Code**: [https://github.com/erfanshayegani/Multimodal-Alignment-BlindSpots](https://github.com/erfanshayegani/Multimodal-Alignment-BlindSpots)  
 **Area**: Multimodal Alignment / AI Safety / Red Teaming  
 **Keywords**: VLM Safety, Alignment Blind Spots, Role Confusion, Modality Location, Refusal Direction, Adversarial Training  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/misaligned_roles_misplaced_images_structural_input_perturbations_expose_multimod/](https://en.papernotes.org/ICLR2026/llm_safety/misaligned_roles_misplaced_images_structural_input_perturbations_expose_multimod/)  
 
 ## TL;DR
 This paper demonstrates that the safety alignment of multimodal large language models (MLLMs) over-relies on fixed chat template structures—specifically, aligning only the assistant role and fixing image tokens in default positions. By merely applying structural perturbations such as **swapping role tags** or **shifting image token positions** without altering the query content, models can be pushed away from the refusal direction in the representation space to bypass safety guards. A mitigation strategy involving adversarial training with structural perturbations is proposed to address this vulnerability.

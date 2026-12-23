@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: f8803a659269f218
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_efficiency/mesanet_sequence_modeling_by_locally_optimal_test-time_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_efficiency/mesanet_sequence_modeling_by_locally_optimal_test-time_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # MesaNet: Sequence Modeling by Locally Optimal Test-Time Training
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: f8803a659269f218
 **Code**: To be confirmed  
 **Area**: Efficient Sequence Modeling / Linear Attention / Test-Time Training  
 **Keywords**: Mesa layer, linear RNN, Test-Time Training, Conjugate Gradient, block-parallelism, Dynamic Test-Time Computation  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_efficiency/mesanet_sequence_modeling_by_locally_optimal_test-time_training/](https://en.papernotes.org/ICLR2026/llm_efficiency/mesanet_sequence_modeling_by_locally_optimal_test-time_training/)  
 
 ## TL;DR
 MesaNet pushes "Test-Time Training" to its optimum: unlike DeltaNet which takes a single gradient step per token, it **optimally solves** the cumulative regularized squared error of "fitting a linear model using context" at every time step. Through a Conjugate Gradient (CG) solver and block-parallelism, the Mesa layer—previously restricted to serial execution and numerically unstable—can be scaled to billion-parameter training on GPU/TPU for the first time.

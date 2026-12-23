@@ -9,12 +9,16 @@ date: 2026-05-08
 content_hash: 78b1b51f86b55eca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/video_understanding/seeing_beyond_the_scene_analyzing_and_mitigating_background_bias_in_action_recog/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/video_understanding/seeing_beyond_the_scene_analyzing_and_mitigating_background_bias_in_action_recog/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seeing Beyond the Scene: Analyzing and Mitigating Background Bias in Action Recognition
 
 **Conference/Journal**: NeurIPS 2025 Workshop
 **Authors**: Ellie Zhou, Jihoon Chung, Olga Russakovsky (Princeton University)
 **arXiv**: [2512.17953](https://arxiv.org/abs/2512.17953)  
-**Area**: Video Understanding / Action Recognition / Bias Analysis
+**Area**: Video Understanding / Action Recognition / Bias Analysis  
+**Web**: [https://en.papernotes.org/NeurIPS2025/video_understanding/seeing_beyond_the_scene_analyzing_and_mitigating_background_bias_in_action_recog/](https://en.papernotes.org/NeurIPS2025/video_understanding/seeing_beyond_the_scene_analyzing_and_mitigating_background_bias_in_action_recog/)  
 
 ## TL;DR
 

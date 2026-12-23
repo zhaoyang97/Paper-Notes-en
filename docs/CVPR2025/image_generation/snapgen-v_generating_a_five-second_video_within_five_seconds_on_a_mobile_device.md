@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e43e2016298563d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/snapgen-v_generating_a_five-second_video_within_five_seconds_on_a_mobile_device/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/snapgen-v_generating_a_five-second_video_within_five_seconds_on_a_mobile_device/) for clean math rendering, diagrams, and cross-venue search.
+
 # SnapGen-V: Generating a Five-Second Video within Five Seconds on a Mobile Device
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.10494](https://arxiv.org/abs/2412.10494)  
 **Code**: [https://snap-research.github.io/snapgen-v/](https://snap-research.github.io/snapgen-v/)  
 **Area**: Image Generation / Video Generation  
-**Keywords**: Mobile Deployment, Video Diffusion Models, Architecture Search, Adversarial Distillation, Model Acceleration
+**Keywords**: Mobile Deployment, Video Diffusion Models, Architecture Search, Adversarial Distillation, Model Acceleration  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/snapgen-v_generating_a_five-second_video_within_five_seconds_on_a_mobile_device/](https://en.papernotes.org/CVPR2025/image_generation/snapgen-v_generating_a_five-second_video_within_five_seconds_on_a_mobile_device/)  
 
 ## TL;DR
 

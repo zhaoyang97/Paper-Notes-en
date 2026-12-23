@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: da273acdb1b9a4eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_pretraining/second_language_arabic_acquisition_of_llms_via_progressive_vocabulary_expansion/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_pretraining/second_language_arabic_acquisition_of_llms_via_progressive_vocabulary_expansion/) for clean math rendering, diagrams, and cross-venue search.
+
 # Second Language (Arabic) Acquisition of LLMs via Progressive Vocabulary Expansion
 
 **Conference**: ACL 2025  
 **arXiv**: [2412.12310](https://arxiv.org/abs/2412.12310)  
 **Code**: [FreedomIntelligence/AraLLaMa](https://github.com/FreedomIntelligence/AraLLaMa)  
 **Area**: LLM Pre-training  
-**Keywords**: Arabic LLM, vocabulary expansion, language adaptation, BPE, tokenization, continual pre-training
+**Keywords**: Arabic LLM, vocabulary expansion, language adaptation, BPE, tokenization, continual pre-training  
+**Web**: [https://en.papernotes.org/ACL2025/llm_pretraining/second_language_arabic_acquisition_of_llms_via_progressive_vocabulary_expansion/](https://en.papernotes.org/ACL2025/llm_pretraining/second_language_arabic_acquisition_of_llms_via_progressive_vocabulary_expansion/)  
 
 ## TL;DR
 Inspired by human second language acquisition, this paper proposes Progressive Vocabulary Expansion (PVE), a method that incrementally, exponentially introduces Arabic subwords into the LLaMA2 vocabulary across stages. This approach achieves efficient Arabic language adaptation while preserving the original English knowledge of the model, culminating in the AraLLaMA 7B/13B models.

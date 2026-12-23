@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 8279705924d7ffcd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/a_faster_parameter-free_regret_matching_algorithm/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/a_faster_parameter-free_regret_matching_algorithm/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Faster Parameter-Free Regret Matching Algorithm
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=JLllvi7dsg](https://openreview.net/forum?id=JLllvi7dsg)  
 **Code**: To be confirmed  
 **Area**: Learning Theory / Game Solving / Online Learning  
-**Keywords**: Regret Matching, Nash Equilibrium, Convergence Rate, Parameter-Free Algorithm, Adaptive Stepsize
+**Keywords**: Regret Matching, Nash Equilibrium, Convergence Rate, Parameter-Free Algorithm, Adaptive Stepsize  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/a_faster_parameter-free_regret_matching_algorithm/](https://en.papernotes.org/ICLR2026/learning_theory/a_faster_parameter-free_regret_matching_algorithm/)  
 
 ## TL;DR
 This paper proposes a parameter-free regret matching variant **MI-SPRM+**. By using a technique called "Adaptive Regret Domain (ARD)" to monotonically raise the lower bound of the cumulative regret's 1-norm, it **preserves the parameter-free property while achieving an $O(1/T)$ theoretical convergence rate** in two-player zero-sum games—making it the first RM-type algorithm known to achieve both simultaneously.

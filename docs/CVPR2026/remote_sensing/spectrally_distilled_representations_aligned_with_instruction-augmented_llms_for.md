@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9bf1791acd62ad04
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/remote_sensing/spectrally_distilled_representations_aligned_with_instruction-augmented_llms_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/remote_sensing/spectrally_distilled_representations_aligned_with_instruction-augmented_llms_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spectrally Distilled Representations Aligned with Instruction-Augmented LLMs for Satellite Imagery
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Kha_Spectrally_Distilled_Representations_Aligned_with_Instruction_Augmented_LLMs_for_Satellite_Imagery_CVPR_2026_paper.html)  
 **Code**: https://ikhado.github.io/sattxt/ (Project Page)  
 **Area**: Remote Sensing / Vision-Language Foundation Models  
-**Keywords**: Satellite Imagery, Spectral Distillation, Vision-Language Alignment, Instruction-Augmented LLM, RGB Inference
+**Keywords**: Satellite Imagery, Spectral Distillation, Vision-Language Alignment, Instruction-Augmented LLM, RGB Inference  
+**Web**: [https://en.papernotes.org/CVPR2026/remote_sensing/spectrally_distilled_representations_aligned_with_instruction-augmented_llms_for/](https://en.papernotes.org/CVPR2026/remote_sensing/spectrally_distilled_representations_aligned_with_instruction-augmented_llms_for/)  
 
 ## TL;DR
 SATtxt employs a two-stage training process—"Spectral Representation Distillation + Instruction-Augmented LLM Alignment"—to inject multi-spectral (MS) priors into an **RGB-only** vision encoder and align it with frozen LLM text embeddings. By training only lightweight projectors, it outperforms multi-spectral SOTA models across zero-shot classification, retrieval, open-vocabulary segmentation, and linear probing tasks.

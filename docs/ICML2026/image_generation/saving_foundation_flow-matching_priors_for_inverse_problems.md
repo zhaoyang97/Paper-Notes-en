@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a05705d6ba9a9024
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/saving_foundation_flow-matching_priors_for_inverse_problems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/saving_foundation_flow-matching_priors_for_inverse_problems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Saving Foundation Flow-Matching Priors for Inverse Problems
 
 **Conference**: ICML 2026  
 **arXiv**: [2511.16520](https://arxiv.org/abs/2511.16520)  
 **Code**: https://sun-umn.github.io/xm-plug/ (Project Page)  
 **Area**: Diffusion Models / Inverse Problems / Flow Matching  
-**Keywords**: Foundation Flow-Matching Priors, Inverse Problems, warm-start, Gaussian Regularization, Plug-and-play
+**Keywords**: Foundation Flow-Matching Priors, Inverse Problems, warm-start, Gaussian Regularization, Plug-and-play  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/saving_foundation_flow-matching_priors_for_inverse_problems/](https://en.papernotes.org/ICML2026/image_generation/saving_foundation_flow-matching_priors_for_inverse_problems/)  
 
 ## TL;DR
 Addressing the observation that foundation flow-matching (FM) models like Stable Diffusion / Flux significantly underperform compared to domain-specific or even untrained priors in solving inverse problems, the authors propose FMPlug. By using a time-learnable warm-start guided by approximate samples and a sharp Gaussian shell constraint, FMPlug forces the latent variables of the foundation FM back onto the thin shell it truly "understands," significantly restoring its capability as an inverse problem prior.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 931ca75601c89ca6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/evidential_transformation_network_post_hoc_uncertainty_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/evidential_transformation_network_post_hoc_uncertainty_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Evidential Transformation Network: Turning Pretrained Models into Evidential Models for Post-hoc Uncertainty Estimation
 
 **Conference**: CVPR 2026 Highlight  
 **arXiv**: [2604.08627](https://arxiv.org/abs/2604.08627)  
 **Code**: [GitHub](https://github.com/cyc9805/Evidential-Transformation-Network)  
 **Area**: LLM Pretraining  
-**Keywords**: Uncertainty Estimation, Evidential Deep Learning, Post-hoc Method, Dirichlet Distribution, LLMs
+**Keywords**: Uncertainty Estimation, Evidential Deep Learning, Post-hoc Method, Dirichlet Distribution, LLMs  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/evidential_transformation_network_post_hoc_uncertainty_estimation/](https://en.papernotes.org/CVPR2026/model_compression/evidential_transformation_network_post_hoc_uncertainty_estimation/)  
 
 ## TL;DR
 The paper proposes the Evidential Transformation Network (ETN), a lightweight post-hoc module that transforms pretrained classifiers or LLMs into evidential models by learning sample-dependent affine transformations in the logit space, achieving reliable uncertainty estimation with minimal computational overhead.

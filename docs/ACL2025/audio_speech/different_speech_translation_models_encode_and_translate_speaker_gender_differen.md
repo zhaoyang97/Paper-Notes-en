@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b277dbf5c4870135
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/audio_speech/different_speech_translation_models_encode_and_translate_speaker_gender_differen/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/audio_speech/different_speech_translation_models_encode_and_translate_speaker_gender_differen/) for clean math rendering, diagrams, and cross-venue search.
+
 # Different Speech Translation Models Encode and Translate Speaker Gender Differently
 
 **Conference**: ACL 2025  
 **arXiv**: [2506.02172](https://arxiv.org/abs/2506.02172)  
 **Code**: [https://github.com/hlt-mt/speech-translation-gender](https://github.com/hlt-mt/speech-translation-gender)  
 **Area**: Speech  
-**Keywords**: Speech Translation, Gender Encoding, Interpretability, Probing Analysis, Translation Bias
+**Keywords**: Speech Translation, Gender Encoding, Interpretability, Probing Analysis, Translation Bias  
+**Web**: [https://en.papernotes.org/ACL2025/audio_speech/different_speech_translation_models_encode_and_translate_speaker_gender_differen/](https://en.papernotes.org/ACL2025/audio_speech/different_speech_translation_models_encode_and_translate_speaker_gender_differen/)  
 
 ## TL;DR
 

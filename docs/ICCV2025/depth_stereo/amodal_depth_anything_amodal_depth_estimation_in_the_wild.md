@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2a1b0690d4a5abe5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/depth_stereo/amodal_depth_anything_amodal_depth_estimation_in_the_wild/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/depth_stereo/amodal_depth_anything_amodal_depth_estimation_in_the_wild/) for clean math rendering, diagrams, and cross-venue search.
+
 # Amodal Depth Anything: Amodal Depth Estimation in the Wild
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.02336](https://arxiv.org/abs/2412.02336)  
 **Code**: [https://github.com/zhyever/Amodal-Depth-Anything](https://github.com/zhyever/Amodal-Depth-Anything)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: amodal depth estimation, relative depth, occlusion-aware perception, Depth Anything V2, conditional flow matching
+**Keywords**: amodal depth estimation, relative depth, occlusion-aware perception, Depth Anything V2, conditional flow matching  
+**Web**: [https://en.papernotes.org/ICCV2025/depth_stereo/amodal_depth_anything_amodal_depth_estimation_in_the_wild/](https://en.papernotes.org/ICCV2025/depth_stereo/amodal_depth_anything_amodal_depth_estimation_in_the_wild/)  
 
 ## TL;DR
 This paper proposes a new paradigm for amodal relative depth estimation, constructs a large-scale real-world dataset ADIW (564K samples), and designs two complementary frameworks (Amodal-DAV2 and Amodal-DepthFM) built upon Depth Anything V2 and DepthFM. By minimally modifying pretrained models, the method achieves depth prediction in occluded regions, improving RMSE by 27.4% over the previous SOTA on ADIW.

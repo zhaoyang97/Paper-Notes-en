@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 61b8cd9b56950066
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/negotiated_reasoning_on_provably_addressing_relative_over-generalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/negotiated_reasoning_on_provably_addressing_relative_over-generalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Negotiated Reasoning: On Provably Addressing Relative Over-Generalization
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 61b8cd9b56950066
 **Code**: To be confirmed  
 **Area**: Multi-Agent Reinforcement Learning / Cooperative Games  
 **Keywords**: relative over-generalization, MARL, negotiated reasoning, Stein variational gradient descent, maximum entropy RL, CTDE  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/negotiated_reasoning_on_provably_addressing_relative_over-generalization/](https://en.papernotes.org/ICLR2026/reinforcement_learning/negotiated_reasoning_on_provably_addressing_relative_over-generalization/)  
 
 ## TL;DR
 This paper formally defines the "Relative Over-generalization (RO)" problem in MARL for the first time and proves that RO can be avoided if the "consistent reasoning" condition is satisfied. It further proposes SVNR, a negotiated reasoning algorithm based on Stein Variational Gradient Descent, which is the first MARL method capable of provably eliminating RO.

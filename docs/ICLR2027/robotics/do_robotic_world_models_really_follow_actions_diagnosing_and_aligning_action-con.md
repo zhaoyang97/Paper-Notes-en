@@ -13,13 +13,17 @@ date: 2026-12-19
 content_hash: ee7752f41b0df26f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/robotics/do_robotic_world_models_really_follow_actions_diagnosing_and_aligning_action-con/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/robotics/do_robotic_world_models_really_follow_actions_diagnosing_and_aligning_action-con/) for clean math rendering, diagrams, and cross-venue search.
+
 # Do Robotic World Models Really Follow Actions? Diagnosing and Aligning Action-Conditioned Generation for Policy Learning
 
 **Conference**: ICLR 2027  
 **arXiv**: [2608.24885](https://arxiv.org/abs/2608.24885)  
 **OpenReview**: [https://openreview.net/forum?id=7J91hd103b](https://openreview.net/forum?id=7J91hd103b)  
 **Area**: Robotics & Embodied AI  
-**Keywords**: robotic world models, action-conditioned video generation, action-following evaluation, policy post-training, embodied AI
+**Keywords**: robotic world models, action-conditioned video generation, action-following evaluation, policy post-training, embodied AI  
+**Web**: [https://en.papernotes.org/ICLR2027/robotics/do_robotic_world_models_really_follow_actions_diagnosing_and_aligning_action-con/](https://en.papernotes.org/ICLR2027/robotics/do_robotic_world_models_really_follow_actions_diagnosing_and_aligning_action-con/)  
 
 ## TL;DR
 This paper introduces WorldEcho, a benchmark that evaluates visual integrity and $\mathrm{SE}(3)$ end-effector trajectory alignment across demonstrated and off-expert actions, and proposes WorldSync, an alignment framework that reduces integrity-gated error on RoboTwin and improves downstream policy success in simulation and across four real-robot tasks.

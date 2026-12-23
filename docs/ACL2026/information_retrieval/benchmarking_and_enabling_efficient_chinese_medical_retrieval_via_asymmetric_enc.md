@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f282f5c50fb2f1d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/benchmarking_and_enabling_efficient_chinese_medical_retrieval_via_asymmetric_enc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/benchmarking_and_enabling_efficient_chinese_medical_retrieval_via_asymmetric_enc/) for clean math rendering, diagrams, and cross-venue search.
+
 # Benchmarking and Enabling Efficient Chinese Medical Retrieval via Asymmetric Encoders
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.10937](https://arxiv.org/abs/2604.10937)  
 **Code**: [GitHub](https://github.com/PhilipGAQ/CARE)  
 **Area**: Medical Imaging  
-**Keywords**: Medical Text Retrieval, Asymmetric Encoders, Chinese Medical Benchmark, Embedding Model, RAG
+**Keywords**: Medical Text Retrieval, Asymmetric Encoders, Chinese Medical Benchmark, Embedding Model, RAG  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/benchmarking_and_enabling_efficient_chinese_medical_retrieval_via_asymmetric_enc/](https://en.papernotes.org/ACL2026/information_retrieval/benchmarking_and_enabling_efficient_chinese_medical_retrieval_via_asymmetric_enc/)  
 
 ## TL;DR
 This paper proposes CMedTEB (Chinese Medical Text Embedding Benchmark) and CARE (Asymmetric Retrieval Framework). The former establishes a high-quality Chinese medical retrieval/reranking/STS benchmark through multi-LLM voting and expert validation. The latter utilizes an asymmetric architecture with a lightweight BERT for query encoding and a large LLM for document encoding, achieving LLM-level retrieval precision with BERT-level online latency through a two-stage progressive alignment strategy.

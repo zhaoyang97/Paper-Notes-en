@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 42f0d65cffde8aa4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/advancing_sequential_numerical_prediction_in_autoregressive_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/advancing_sequential_numerical_prediction_in_autoregressive_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Advancing Sequential Numerical Prediction in Autoregressive Models
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.13077](https://arxiv.org/abs/2505.13077)  
 **Code**: [GitHub](https://github.com/xfey/NTIL)  
 **Area**: Other  
-**Keywords**: Numerical Prediction, Earth Mover's Distance, Autoregressive Models, Loss Functions, Multimodal Large Language Models
+**Keywords**: Numerical Prediction, Earth Mover's Distance, Autoregressive Models, Loss Functions, Multimodal Large Language Models  
+**Web**: [https://en.papernotes.org/ACL2025/others/advancing_sequential_numerical_prediction_in_autoregressive_models/](https://en.papernotes.org/ACL2025/others/advancing_sequential_numerical_prediction_in_autoregressive_models/)  
 
 ## TL;DR
 

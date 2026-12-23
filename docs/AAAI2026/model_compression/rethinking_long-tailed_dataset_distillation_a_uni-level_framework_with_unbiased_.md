@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 73eec200a32be6ce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/model_compression/rethinking_long-tailed_dataset_distillation_a_uni-level_framework_with_unbiased_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/model_compression/rethinking_long-tailed_dataset_distillation_a_uni-level_framework_with_unbiased_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Long-tailed Dataset Distillation: A Uni-Level Framework with Unbiased Recovery and Relabeling
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.18858](https://arxiv.org/abs/2511.18858)  
 **Code**: None  
 **Area**: Model Compression
-**Keywords**: Dataset Distillation, Long-tailed Distribution, Uni-level Optimization, BN Statistics Calibration, Unbiased Recovery
+**Keywords**: Dataset Distillation, Long-tailed Distribution, Uni-level Optimization, BN Statistics Calibration, Unbiased Recovery  
+**Web**: [https://en.papernotes.org/AAAI2026/model_compression/rethinking_long-tailed_dataset_distillation_a_uni-level_framework_with_unbiased_/](https://en.papernotes.org/AAAI2026/model_compression/rethinking_long-tailed_dataset_distillation_a_uni-level_framework_with_unbiased_/)  
 
 ## TL;DR
 This paper proposes the first uni-level dataset distillation framework for long-tailed distributions. Through three core strategies — expert model debiasing, fair BN statistics calibration, and confidence-guided initialization — the method achieves +15.6% on CIFAR-100-LT and +11.8% on Tiny-ImageNet-LT, comprehensively outperforming DAMED.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b00ab0f05bfaca8c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/depth_stereo/da2_depth_anything_in_any_direction/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/depth_stereo/da2_depth_anything_in_any_direction/) for clean math rendering, diagrams, and cross-venue search.
+
 # DA$^{2}$: Depth Anything in Any Direction
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=323ximYcsk](https://openreview.net/forum?id=323ximYcsk)  
 **Code**: https://depth-any-in-any-dir.github.io/ (Available, project page contains code and data)  
 **Area**: Depth, Normals & Stereo  
-**Keywords**: Panoramic Depth Estimation, Zero-shot Generalization, Spherical Distortion, Data Engine, Cross-Attention
+**Keywords**: Panoramic Depth Estimation, Zero-shot Generalization, Spherical Distortion, Data Engine, Cross-Attention  
+**Web**: [https://en.papernotes.org/ICLR2026/depth_stereo/da2_depth_anything_in_any_direction/](https://en.papernotes.org/ICLR2026/depth_stereo/da2_depth_anything_in_any_direction/)  
 
 ## TL;DR
 DA2 utilizes a "Perspective-to-Panorama" data engine to transform approximately 540,000 perspective RGB-D pairs into panoramic training data (increasing the total to approximately 607,000). Combined with the SphereViT backbone that explicitly injects spherical coordinates, it achieves end-to-end, single 360° panorama scale-invariant distance prediction. In zero-shot settings, it improves AbsRel by approximately 38% over the strongest baselines, even surpassing previous in-domain methods.

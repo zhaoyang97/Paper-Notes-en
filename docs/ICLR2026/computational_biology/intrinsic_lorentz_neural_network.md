@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 64f8914fe80d0cab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/intrinsic_lorentz_neural_network/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/intrinsic_lorentz_neural_network/) for clean math rendering, diagrams, and cross-venue search.
+
 # Intrinsic Lorentz Neural Network
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 64f8914fe80d0cab
 **Code**: To be confirmed  
 **Area**: Computational Biology  
 **Keywords**: hyperbolic neural network, Lorentz model, intrinsic operations, batch normalization, geometric deep learning  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/intrinsic_lorentz_neural_network/](https://en.papernotes.org/ICLR2026/computational_biology/intrinsic_lorentz_neural_network/)  
 
 ## TL;DR
 The paper proposes ILNN, a fully intrinsic hyperbolic neural network where all operations are conducted within the Lorentz model. This eliminates the geometric inconsistency found in existing methods that mix Euclidean operations, achieving SOTA results in image classification, genomics, and graph classification.

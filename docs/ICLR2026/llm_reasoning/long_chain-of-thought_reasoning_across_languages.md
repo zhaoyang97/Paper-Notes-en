@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: a71045ddaaa27549
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/long_chain-of-thought_reasoning_across_languages/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/long_chain-of-thought_reasoning_across_languages/) for clean math rendering, diagrams, and cross-venue search.
+
 # Long Chain-of-Thought Reasoning Across Languages
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: a71045ddaaa27549
 **Code**: [https://github.com/Berkeley-NLP/Multilingual-Long-CoT](https://github.com/Berkeley-NLP/Multilingual-Long-CoT)  
 **Area**: LLM Reasoning / Multilingual Reasoning  
 **Keywords**: Long CoT, Multilingual, Cross-lingual Transfer, Synthetic Data, Post-training  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/long_chain-of-thought_reasoning_across_languages/](https://en.papernotes.org/ICLR2026/llm_reasoning/long_chain-of-thought_reasoning_across_languages/)  
 
 ## TL;DR
 This paper systematically decomposes the cross-lingual transfer of long Chain-of-Thought (long CoT) reasoning capabilities into four development stages: scaling, pre-training, post-training, and inference. It finds that scaling only bridges the gap in "understanding" but not in "reasoning in the target language," and offers a counter-intuitive practical conclusion: translating English reasoning trajectories into the target language for fine-tuning is more effective than direct distillation of target language trajectories.

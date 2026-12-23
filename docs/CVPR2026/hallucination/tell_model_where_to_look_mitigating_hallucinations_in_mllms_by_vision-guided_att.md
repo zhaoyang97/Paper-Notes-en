@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a3a33de0773535e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/hallucination/tell_model_where_to_look_mitigating_hallucinations_in_mllms_by_vision-guided_att/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/hallucination/tell_model_where_to_look_mitigating_hallucinations_in_mllms_by_vision-guided_att/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tell Model Where to Look: Mitigating Hallucinations in MLLMs by Vision-Guided Attention
 
 **Conference**: CVPR2026  
 **arXiv**: [2511.20032](https://arxiv.org/abs/2511.20032)  
 **Code**: [github.com/beta-nlp/VGA](https://github.com/beta-nlp/VGA)  
 **Area**: Hallucination Detection  
-**Keywords**: Multimodal Hallucination, Visual Attention, Visual Semantic Confidence, Training-free, FlashAttention Compatible
+**Keywords**: Multimodal Hallucination, Visual Attention, Visual Semantic Confidence, Training-free, FlashAttention Compatible  
+**Web**: [https://en.papernotes.org/CVPR2026/hallucination/tell_model_where_to_look_mitigating_hallucinations_in_mllms_by_vision-guided_att/](https://en.papernotes.org/CVPR2026/hallucination/tell_model_where_to_look_mitigating_hallucinations_in_mllms_by_vision-guided_att/)  
 
 ## TL;DR
 The authors propose Vision-Guided Attention (VGA), a training-free method that leverages the semantic features of visual tokens to construct precise visual localization. It guides the model's attention to relevant visual regions, effectively mitigating hallucinations in MLLMs while maintaining compatibility with FlashAttention.

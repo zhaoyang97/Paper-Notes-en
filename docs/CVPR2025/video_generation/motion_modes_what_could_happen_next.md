@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 113d53b7e0cff738
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/motion_modes_what_could_happen_next/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/motion_modes_what_could_happen_next/) for clean math rendering, diagrams, and cross-venue search.
+
 # Motion Modes: What Could Happen Next?
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.00148](https://arxiv.org/abs/2412.00148)  
 **Code**: [https://motionmodes.github.io](https://motionmodes.github.io)  
 **Area**: Video Generation  
-**Keywords**: Motion Prediction, Training-free Method, Diffusion Guidance, Object Motion Diversity, Image-to-Video
+**Keywords**: Motion Prediction, Training-free Method, Diffusion Guidance, Object Motion Diversity, Image-to-Video  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/motion_modes_what_could_happen_next/](https://en.papernotes.org/CVPR2025/video_generation/motion_modes_what_could_happen_next/)  
 
 ## TL;DR
 

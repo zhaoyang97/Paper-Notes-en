@@ -13,6 +13,9 @@ tags:
   - "Test-Time Scaling"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_alignment/visual-erm_reward_modeling_for_visual_equivalence/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_alignment/visual-erm_reward_modeling_for_visual_equivalence/) for clean math rendering, diagrams, and cross-venue search.
+
 # Visual-ERM: Reward Modeling for Visual Equivalence
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **OpenReview**: [https://openreview.net/forum?id=eAUzimU47c](https://openreview.net/forum?id=eAUzimU47c)  
 **Code**: [https://github.com/InternLM/Visual-ERM](https://github.com/InternLM/Visual-ERM)  
 **Area**: Alignment & RLHF  
-**Keywords**: Visual Equivalence, Multimodal Reward Model, Reinforcement Learning, Vision-to-Code, Test-Time Scaling
+**Keywords**: Visual Equivalence, Multimodal Reward Model, Reinforcement Learning, Vision-to-Code, Test-Time Scaling  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_alignment/visual-erm_reward_modeling_for_visual_equivalence/](https://en.papernotes.org/NeurIPS2026/llm_alignment/visual-erm_reward_modeling_for_visual_equivalence/)  
 
 ## TL;DR
 Proposes Visual-ERM, a multimodal generative reward model that evaluates vision-to-code quality directly in the rendered image space with fine-grained and task-agnostic feedback, improving Qwen3-VL-8B by +8.4 on chart-to-code and substantially boosting test-time reflection.

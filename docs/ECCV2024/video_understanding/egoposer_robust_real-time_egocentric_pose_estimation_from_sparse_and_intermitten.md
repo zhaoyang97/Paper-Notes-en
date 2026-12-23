@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b6e5cb7d56d17827
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_understanding/egoposer_robust_real-time_egocentric_pose_estimation_from_sparse_and_intermitten/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_understanding/egoposer_robust_real-time_egocentric_pose_estimation_from_sparse_and_intermitten/) for clean math rendering, diagrams, and cross-venue search.
+
 # EgoPoser: Robust Real-Time Egocentric Pose Estimation from Sparse and Intermittent Observations Everywhere
 
 **Conference**: ECCV 2024  
 **arXiv**: [2308.06493](https://arxiv.org/abs/2308.06493)  
 **Code**: [https://github.com/siplab-gt/EgoPoser](https://github.com/siplab-gt/EgoPoser)  
 **Area**: Video Understanding / Human Pose Estimation  
-**Keywords**: Egocentric Pose Estimation, Mixed Reality, Sparse Tracking, Global Motion Decomposition, SlowFast
+**Keywords**: Egocentric Pose Estimation, Mixed Reality, Sparse Tracking, Global Motion Decomposition, SlowFast  
+**Web**: [https://en.papernotes.org/ECCV2024/video_understanding/egoposer_robust_real-time_egocentric_pose_estimation_from_sparse_and_intermitten/](https://en.papernotes.org/ECCV2024/video_understanding/egoposer_robust_real-time_egocentric_pose_estimation_from_sparse_and_intermitten/)  
 
 ## TL;DR
 

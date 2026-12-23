@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a516c06c02abf61a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/information_retrieval/retrieval-augmented_tutoring_for_algorithm_tracing_and_problem-solving_in_ai_edu/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/information_retrieval/retrieval-augmented_tutoring_for_algorithm_tracing_and_problem-solving_in_ai_edu/) for clean math rendering, diagrams, and cross-venue search.
+
 # Retrieval-Augmented Tutoring for Algorithm Tracing and Problem-Solving in AI Education
 
 **Conference**: ACL2026  
 **arXiv**: [2605.12988](https://arxiv.org/abs/2605.12988)  
 **Code**: No public code  
 **Area**: Information Retrieval / AI Education / Intelligent Tutoring Systems  
-**Keywords**: RAG tutoring, algorithm learning, Socratic scaffolding, intent classification, simulated student evaluation
+**Keywords**: RAG tutoring, algorithm learning, Socratic scaffolding, intent classification, simulated student evaluation  
+**Web**: [https://en.papernotes.org/ACL2026/information_retrieval/retrieval-augmented_tutoring_for_algorithm_tracing_and_problem-solving_in_ai_edu/](https://en.papernotes.org/ACL2026/information_retrieval/retrieval-augmented_tutoring_for_algorithm_tracing_and_problem-solving_in_ai_edu/)  
 
 ## TL;DR
 Ours proposes KITE, a RAG tutoring system for course materials oriented towards algorithm tracing and problem-solving. Through intent-aware Socratic feedback and multi-stage retrieval, it demonstrates superior grounding and pedagogical scaffolding effects across automated metrics, simulated students, and expert reviews.

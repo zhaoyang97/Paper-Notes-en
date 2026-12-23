@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 900dfabcf07743d2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/calibrating_mllm-as-a-judge_via_multimodal_bayesian_prompt_ensembles/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/calibrating_mllm-as-a-judge_via_multimodal_bayesian_prompt_ensembles/) for clean math rendering, diagrams, and cross-venue search.
+
 # Calibrating MLLM-as-a-Judge via Multimodal Bayesian Prompt Ensembles
 
 **Conference**: ICCV 2025
 **arXiv**: [2509.08777](https://arxiv.org/abs/2509.08777)  
 **Code**: None  
 **Area**: Multimodal Evaluation / Image Generation
-**Keywords**: MLLM-as-a-Judge, prompt ensembles, Bayesian inference, calibration, text-to-image generation
+**Keywords**: MLLM-as-a-Judge, prompt ensembles, Bayesian inference, calibration, text-to-image generation  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/calibrating_mllm-as-a-judge_via_multimodal_bayesian_prompt_ensembles/](https://en.papernotes.org/ICCV2025/multimodal_vlm/calibrating_mllm-as-a-judge_via_multimodal_bayesian_prompt_ensembles/)  
 
 ## TL;DR
 

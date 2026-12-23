@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f655a13cef60ad32
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/hallucination/when_hallucination_costs_millions_benchmarking_ai_agents_in_high-stakes_adversar/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/hallucination/when_hallucination_costs_millions_benchmarking_ai_agents_in_high-stakes_adversar/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Hallucination Costs Millions: Benchmarking AI Agents in High-Stakes Adversarial Financial Markets
 
 **Conference**: AAAI 2026
 **arXiv**: [2510.00332](https://arxiv.org/abs/2510.00332)  
 **Code**: [GitHub](https://github.com/SurfAI-CybertinoLab/CAIA)  
 **Area**: Hallucination Detection
-**Keywords**: AI Agent Evaluation, Adversarial Benchmark, Cryptocurrency, Tool Selection, Hallucination
+**Keywords**: AI Agent Evaluation, Adversarial Benchmark, Cryptocurrency, Tool Selection, Hallucination  
+**Web**: [https://en.papernotes.org/AAAI2026/hallucination/when_hallucination_costs_millions_benchmarking_ai_agents_in_high-stakes_adversar/](https://en.papernotes.org/AAAI2026/hallucination/when_hallucination_costs_millions_benchmarking_ai_agents_in_high-stakes_adversar/)  
 
 ## TL;DR
 

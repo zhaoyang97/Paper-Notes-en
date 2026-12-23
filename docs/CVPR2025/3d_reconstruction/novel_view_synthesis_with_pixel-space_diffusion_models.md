@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d28686bc2080df99
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/novel_view_synthesis_with_pixel-space_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/novel_view_synthesis_with_pixel-space_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Novel View Synthesis with Pixel-Space Diffusion Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.07765](https://arxiv.org/abs/2411.07765)  
 **Code**: Project Page  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Novel View Synthesis, Pixel-space Diffusion, Dual U-Net, Single-view Augmentation, Homographic Transformation
+**Keywords**: Novel View Synthesis, Pixel-space Diffusion, Dual U-Net, Single-view Augmentation, Homographic Transformation  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/novel_view_synthesis_with_pixel-space_diffusion_models/](https://en.papernotes.org/CVPR2025/3d_reconstruction/novel_view_synthesis_with_pixel-space_diffusion_models/)  
 
 ## TL;DR
 

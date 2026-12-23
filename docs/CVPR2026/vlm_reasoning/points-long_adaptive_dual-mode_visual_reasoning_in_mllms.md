@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: adf8a2901ede6122
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/points-long_adaptive_dual-mode_visual_reasoning_in_mllms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/points-long_adaptive_dual-mode_visual_reasoning_in_mllms/) for clean math rendering, diagrams, and cross-venue search.
+
 # POINTS-Long: Adaptive Dual-Mode Visual Reasoning in MLLMs
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: adf8a2901ede6122
 **Code**: The paper states that the model and code will be open-sourced (original text "available at Link"; ⚠️ please refer to the original for the specific address)  
 **Area**: Multimodal VLM  
 **Keywords**: Visual token compression, long video understanding, dual-mode reasoning, detachable KV Cache, streaming video  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/points-long_adaptive_dual-mode_visual_reasoning_in_mllms/](https://en.papernotes.org/CVPR2026/vlm_reasoning/points-long_adaptive_dual-mode_visual_reasoning_in_mllms/)  
 
 ## TL;DR
 POINTS-Long equips a pre-trained Multimodal Large Language Model (MLLM) with a "Standby Mode": using a small set of learnable tokens, the entire visual sequence is distilled to 1/40–1/10 of its length. This maintains 97.7%–99.7% of the original accuracy for long video understanding while preserving the high-fidelity "Focus Mode" of the original model. By leveraging a detachable KV Cache, it supports ultra-long streaming videos, achieving up to a 6.2× increase in end-to-end decoding throughput.

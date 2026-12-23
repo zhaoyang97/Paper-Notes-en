@@ -14,6 +14,9 @@ content_hash: ad3a4d969f64a8a8
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/image_generation/featok_feature-loss_tokenization_for_image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/image_generation/featok_feature-loss_tokenization_for_image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # FeaTok: Feature-Loss Tokenization for Image Generation
 
 **Conference**: ICLR 2027  
@@ -22,6 +25,7 @@ lang: en
 **Paper**: [Project Page](https://featok.github.io/)  
 **Area**: Image Generation  
 **Keywords**: image generation, discrete tokenization, feature reconstruction loss, global-augmented autoregressive generation, pretrained visual features  
+**Web**: [https://en.papernotes.org/ICLR2027/image_generation/featok_feature-loss_tokenization_for_image_generation/](https://en.papernotes.org/ICLR2027/image_generation/featok_feature-loss_tokenization_for_image_generation/)  
 
 ## TL;DR
 FeaTok trains discrete image tokens exclusively by reconstructing multi-layer pretrained visual features while detaching the pixel decoder and prepending a quantized global token, reducing unguided ImageNet 256×256 gFDr6 by up to 29% over prior discrete baselines and outperforming the strongest unguided continuous baseline (RAEv2) with 38× less sampling compute.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 67ef66f7a5d63c75
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/solving_continuous_mean_field_games_deep_reinforcement_learning_for_non-stationa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/solving_continuous_mean_field_games_deep_reinforcement_learning_for_non-stationa/) for clean math rendering, diagrams, and cross-venue search.
+
 # Solving Continuous Mean Field Games: Deep Reinforcement Learning for Non-Stationary Dynamics
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.22158](https://arxiv.org/abs/2510.22158)  
 **Code**: Unavailable  
 **Area**: Reinforcement Learning
-**Keywords**: Mean Field Games, Deep Reinforcement Learning, Fictitious Play, Normalizing Flow, Nash Equilibrium
+**Keywords**: Mean Field Games, Deep Reinforcement Learning, Fictitious Play, Normalizing Flow, Nash Equilibrium  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/solving_continuous_mean_field_games_deep_reinforcement_learning_for_non-stationa/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/solving_continuous_mean_field_games_deep_reinforcement_learning_for_non-stationa/)  
 
 ## TL;DR
 

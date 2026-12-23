@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 688d7887c4815326
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/autonomous_driving/nucraft_crafting_high_resolution_3d_semantic_occupancy_for_unified_3d_scene_unde/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/autonomous_driving/nucraft_crafting_high_resolution_3d_semantic_occupancy_for_unified_3d_scene_unde/) for clean math rendering, diagrams, and cross-venue search.
+
 # nuCraft: Crafting High Resolution 3D Semantic Occupancy for Unified 3D Scene Understanding
 
 **Conference**: ECCV 2024  
 **Code**: None  
 **Area**: Autonomous Driving  
-**Keywords**: 3D Semantic Occupancy Prediction, High-Resolution Voxel, VQ-VAE, Autonomous Driving Scene Understanding, nuScenes
+**Keywords**: 3D Semantic Occupancy Prediction, High-Resolution Voxel, VQ-VAE, Autonomous Driving Scene Understanding, nuScenes  
+**Web**: [https://en.papernotes.org/ECCV2024/autonomous_driving/nucraft_crafting_high_resolution_3d_semantic_occupancy_for_unified_3d_scene_unde/](https://en.papernotes.org/ECCV2024/autonomous_driving/nucraft_crafting_high_resolution_3d_semantic_occupancy_for_unified_3d_scene_unde/)  
 
 ## TL;DR
 This paper constructs nuCraft, a high-precision 3D semantic occupancy dataset based on nuScenes (with a resolution up to 0.1m voxels, $8\times$ denser than existing benchmarks), and proposes VQ-Occ, which uses VQ-VAE to encode occupancy data into a compact latent space for prediction, achieving direct generation of high-resolution semantic occupancy without post-processing upsampling for the first time.

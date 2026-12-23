@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f4a3b3b93275f00c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_reasoning/bpp-search_enhancing_tree_of_thought_reasoning_for_mathematical_modeling_problem/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_reasoning/bpp-search_enhancing_tree_of_thought_reasoning_for_mathematical_modeling_problem/) for clean math rendering, diagrams, and cross-venue search.
+
 # BPP-Search: Enhancing Tree of Thought Reasoning for Mathematical Modeling Problem Solving
 
 **Conference**: ACL 2025  
 **arXiv**: [2411.17404](https://arxiv.org/abs/2411.17404)  
 **Code**: [https://github.com/LLM4OR/StructuredOR](https://github.com/LLM4OR/StructuredOR)  
 **Area**: LLM Reasoning  
-**Keywords**: Tree-of-Thought, Mathematical Modeling, Process Reward Model, Beam Search, Operations Research
+**Keywords**: Tree-of-Thought, Mathematical Modeling, Process Reward Model, Beam Search, Operations Research  
+**Web**: [https://en.papernotes.org/ACL2025/llm_reasoning/bpp-search_enhancing_tree_of_thought_reasoning_for_mathematical_modeling_problem/](https://en.papernotes.org/ACL2025/llm_reasoning/bpp-search_enhancing_tree_of_thought_reasoning_for_mathematical_modeling_problem/)  
 
 ## TL;DR
 The BPP-Search algorithm is proposed, which integrates Beam Search, Process Reward Models (PRMs), and a Pairwise Preference mechanism into the Tree-of-Thought framework for automatic mathematical modeling in operations research, significantly outperforming CoT/SC/ToT baselines on datasets like StructuredOR with fewer reasoning steps.

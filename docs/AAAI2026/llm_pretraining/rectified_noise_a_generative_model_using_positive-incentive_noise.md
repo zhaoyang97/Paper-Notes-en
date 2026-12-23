@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c33acfdb82bd15f9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_pretraining/rectified_noise_a_generative_model_using_positive-incentive_noise/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_pretraining/rectified_noise_a_generative_model_using_positive-incentive_noise/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rectified Noise: A Generative Model Using Positive-incentive Noise
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.07911](https://arxiv.org/abs/2511.07911)  
 **Code**: [https://github.com/simulateuser538/Rectified-Noise](https://github.com/simulateuser538/Rectified-Noise)  
 **Area**: Image Generation
-**Keywords**: Rectified Flow, Positive-incentive Noise, Flow Matching, SiT, Generative Models
+**Keywords**: Rectified Flow, Positive-incentive Noise, Flow Matching, SiT, Generative Models  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_pretraining/rectified_noise_a_generative_model_using_positive-incentive_noise/](https://en.papernotes.org/AAAI2026/llm_pretraining/rectified_noise_a_generative_model_using_positive-incentive_noise/)  
 
 ## TL;DR
 

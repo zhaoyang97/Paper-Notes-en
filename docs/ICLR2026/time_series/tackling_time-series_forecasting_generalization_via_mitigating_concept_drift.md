@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b944c9fd88d759ff
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/time_series/tackling_time-series_forecasting_generalization_via_mitigating_concept_drift/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/time_series/tackling_time-series_forecasting_generalization_via_mitigating_concept_drift/) for clean math rendering, diagrams, and cross-venue search.
+
 # Tackling Time-Series Forecasting Generalization via Mitigating Concept Drift
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=emkvZ7NanK](https://openreview.net/forum?id=emkvZ7NanK)  
 **Code**: https://github.com/AdityaLab/ShifTS  
 **Area**: Time-Series Forecasting  
-**Keywords**: Concept Drift, Temporal Shift, Distribution Shift Generalization, Invariant Patterns, Soft Attention
+**Keywords**: Concept Drift, Temporal Shift, Distribution Shift Generalization, Invariant Patterns, Soft Attention  
+**Web**: [https://en.papernotes.org/ICLR2026/time_series/tackling_time-series_forecasting_generalization_via_mitigating_concept_drift/](https://en.papernotes.org/ICLR2026/time_series/tackling_time-series_forecasting_generalization_via_mitigating_concept_drift/)  
 
 ## TL;DR
 This paper categorizes distribution shifts in time-series forecasting into "temporal shift" and "concept drift." It proposes a Soft Attention Mask (SAM) to extract stable invariant patterns from exogenous features in both the look-back and prediction windows to mitigate concept drift. Using a model-agnostic framework, ShifTS, which "treats temporal shift first, then concept drift," it consistently improves forecasting accuracy across multiple datasets and models.

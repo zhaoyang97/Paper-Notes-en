@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4304b7df0b4b67a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_efficiency/duet-vlm_dual_stage_unified_efficient_token_reduction_for_vlm_training_and_infer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_efficiency/duet-vlm_dual_stage_unified_efficient_token_reduction_for_vlm_training_and_infer/) for clean math rendering, diagrams, and cross-venue search.
+
 # DUET-VLM: Dual Stage Unified Efficient Token Reduction for VLM Training and Inference
 
 **Conference**: CVPR2026  
 **arXiv**: [2602.18846](https://arxiv.org/abs/2602.18846)  
 **Code**: [https://github.com/AMD-AGI/DUET-VLM](https://github.com/AMD-AGI/DUET-VLM)  
 **Area**: Multimodal VLM  
-**Keywords**: VLM token compression, visual token redundancy, dual-stage token pruning, attention-guided aggregation, hierarchical pruning
+**Keywords**: VLM token compression, visual token redundancy, dual-stage token pruning, attention-guided aggregation, hierarchical pruning  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_efficiency/duet-vlm_dual_stage_unified_efficient_token_reduction_for_vlm_training_and_infer/](https://en.papernotes.org/CVPR2026/vlm_efficiency/duet-vlm_dual_stage_unified_efficient_token_reduction_for_vlm_training_and_infer/)  
 
 ## TL;DR
 The DUET-VLM framework introduces a dual-stage visual token compression approach: the first stage selects dominant tokens within the vision encoder via V2V self-attention and aggregates the remaining tokens into contextual tokens using attention-guided local clustering; the second stage performs hierarchical pruning of visual tokens within the LLM using T2V cross-attention. On LLaVA-1.5-7B, it achieves 67% token reduction while maintaining 99%+ accuracy, 89% reduction with 97%+ accuracy, and reduces training time by 31%.

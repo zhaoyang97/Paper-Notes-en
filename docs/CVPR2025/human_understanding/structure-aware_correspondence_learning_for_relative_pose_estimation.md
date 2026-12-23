@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 59825e0a4a098a60
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/human_understanding/structure-aware_correspondence_learning_for_relative_pose_estimation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/human_understanding/structure-aware_correspondence_learning_for_relative_pose_estimation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Structure-Aware Correspondence Learning for Relative Pose Estimation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.18671](https://arxiv.org/abs/2503.18671)  
 **Code**: [https://github.com/Cyhhzo02/SAC-Pose-code](https://github.com/Cyhhzo02/SAC-Pose-code)  
 **Area**: Human Pose/3D Vision  
-**Keywords**: Relative Pose Estimation, Structure-Aware Keypoints, 3D Correspondence, Feature-Matching-Free, SVD Solver
+**Keywords**: Relative Pose Estimation, Structure-Aware Keypoints, 3D Correspondence, Feature-Matching-Free, SVD Solver  
+**Web**: [https://en.papernotes.org/CVPR2025/human_understanding/structure-aware_correspondence_learning_for_relative_pose_estimation/](https://en.papernotes.org/CVPR2025/human_understanding/structure-aware_correspondence_learning_for_relative_pose_estimation/)  
 
 ## TL;DR
 

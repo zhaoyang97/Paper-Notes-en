@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b2fe2ef3ef0cc585
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/code_intelligence/coco-bench_a_comprehensive_code_benchmark_for_multi-task_large_language_model_ev/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/code_intelligence/coco-bench_a_comprehensive_code_benchmark_for_multi-task_large_language_model_ev/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoCo-Bench: A Comprehensive Code Benchmark for Multi-task Large Language Model Evaluation
 
 **Conference**: ACL 2025  
 **arXiv**: [2504.20673](https://arxiv.org/abs/2504.20673)  
 **Code**: None  
 **Area**: Code Intelligence / LLM Evaluation  
-**Keywords**: Code Benchmarks, Multi-task Evaluation, Code Understanding and Generation, Code Modification and Review, LLM Coding Capability
+**Keywords**: Code Benchmarks, Multi-task Evaluation, Code Understanding and Generation, Code Modification and Review, LLM Coding Capability  
+**Web**: [https://en.papernotes.org/ACL2025/code_intelligence/coco-bench_a_comprehensive_code_benchmark_for_multi-task_large_language_model_ev/](https://en.papernotes.org/ACL2025/code_intelligence/coco-bench_a_comprehensive_code_benchmark_for_multi-task_large_language_model_ev/)  
 
 ## TL;DR
 

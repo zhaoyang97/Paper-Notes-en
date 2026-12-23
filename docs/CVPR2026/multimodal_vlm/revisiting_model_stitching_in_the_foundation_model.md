@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0927c7ba0d8d0067
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/revisiting_model_stitching_in_the_foundation_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/revisiting_model_stitching_in_the_foundation_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Revisiting Model Stitching in the Foundation Model Era
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.12433](https://arxiv.org/abs/2603.12433)  
 **Code**: None  
 **Area**: Multimodal VLM / Model Fusion  
-**Keywords**: Model Stitching, Visual Foundation Models, Representation Compatibility, VFM Stitch Tree, Multimodal LLM
+**Keywords**: Model Stitching, Visual Foundation Models, Representation Compatibility, VFM Stitch Tree, Multimodal LLM  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/revisiting_model_stitching_in_the_foundation_model/](https://en.papernotes.org/CVPR2026/multimodal_vlm/revisiting_model_stitching_in_the_foundation_model/)  
 
 ## TL;DR
 This paper systematically investigates the feasibility of stitching Visual Foundation Models (VFMs). It discovers that traditional stitching methods fail for VFMs and proposes a two-stage training strategy—"Final Feature Matching + Task Loss"—to enable reliable stitching of heterogeneous VFMs. The resulting stitched models can even outperform individual VFMs. Furthermore, the VFM Stitch Tree (VST) architecture is introduced to provide a controllable accuracy-efficiency tradeoff for multi-VFM systems.

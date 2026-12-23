@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 58964efb1ff388aa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/robust_adversarial_reinforcement_learning_in_stochastic_games_via_sequence_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/robust_adversarial_reinforcement_learning_in_stochastic_games_via_sequence_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust Adversarial Reinforcement Learning in Stochastic Games via Sequence Modeling
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.11877](https://arxiv.org/abs/2510.11877)  
 **Code**: Unavailable  
 **Area**: Reinforcement Learning
-**Keywords**: Adversarial Robustness, Decision Transformer, Stochastic Games, NashQ, Expectile Regression
+**Keywords**: Adversarial Robustness, Decision Transformer, Stochastic Games, NashQ, Expectile Regression  
+**Web**: [https://en.papernotes.org/NeurIPS2025/reinforcement_learning/robust_adversarial_reinforcement_learning_in_stochastic_games_via_sequence_model/](https://en.papernotes.org/NeurIPS2025/reinforcement_learning/robust_adversarial_reinforcement_learning_in_stochastic_games_via_sequence_model/)  
 
 ## TL;DR
 

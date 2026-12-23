@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d7e9c5d7dd4571f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/interpretability/preference_heads_in_large_language_models_a_mechanistic_framework_for_interpreta/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/interpretability/preference_heads_in_large_language_models_a_mechanistic_framework_for_interpreta/) for clean math rendering, diagrams, and cross-venue search.
+
 # Preference Heads in Large Language Models: A Mechanistic Framework for Interpretable Personalization
 
 **Conference**: ACL2026  
 **arXiv**: [2604.22345](https://arxiv.org/abs/2604.22345)  
 **Code**: https://github.com/weixuzhang/DPS  
 **Area**: Interpretability / Personalized Generation / LLM  
-**Keywords**: Mechanistic Interpretability, Attention Heads, Personalized Generation, Contrastive Decoding, User Preference
+**Keywords**: Mechanistic Interpretability, Attention Heads, Personalized Generation, Contrastive Decoding, User Preference  
+**Web**: [https://en.papernotes.org/ACL2026/interpretability/preference_heads_in_large_language_models_a_mechanistic_framework_for_interpreta/](https://en.papernotes.org/ACL2026/interpretability/preference_heads_in_large_language_models_a_mechanistic_framework_for_interpreta/)  
 
 ## TL;DR
 This paper proposes Preference Heads and Differential Preference Steering (DPS), using causal ablation to identify a small set of attention heads that carry user preferences. It then amplifies preference signals from these heads during decoding to improve personalized generation and prediction without modifying model parameters.

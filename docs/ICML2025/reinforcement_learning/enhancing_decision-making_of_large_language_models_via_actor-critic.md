@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eb8c3a713b467778
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/enhancing_decision-making_of_large_language_models_via_actor-critic/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/enhancing_decision-making_of_large_language_models_via_actor-critic/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Decision-Making of Large Language Models via Actor-Critic
 
 **Conference**: ICML2025  
 **arXiv**: [2506.06376](https://arxiv.org/abs/2506.06376)  
 **Code**: [GitHub](https://github.com/drdh/LAC)  
 **Area**: LLM Decision Making / Reinforcement Learning / Agent  
-**Keywords**: Actor-Critic, LLM Agent, Gradient-Free Policy Optimization, Q-Value Estimation, Sequential Decision Making
+**Keywords**: Actor-Critic, LLM Agent, Gradient-Free Policy Optimization, Q-Value Estimation, Sequential Decision Making  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/enhancing_decision-making_of_large_language_models_via_actor-critic/](https://en.papernotes.org/ICML2025/reinforcement_learning/enhancing_decision-making_of_large_language_models_via_actor-critic/)  
 
 ## TL;DR
 

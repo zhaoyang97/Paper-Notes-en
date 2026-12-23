@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b5b7326d43c47fdc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/model_compression/from_language_models_over_tokens_to_language_models_over_characters/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/model_compression/from_language_models_over_tokens_to_language_models_over_characters/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Language Models over Tokens to Language Models over Characters
 
 **Conference**: ICML 2025  
 **arXiv**: [2412.03719](https://arxiv.org/abs/2412.03719)  
 **Code**: [Yes](https://github.com/genlm/genlm-bytes)  
 **Area**: Model Compression  
-**Keywords**: tokenization, character-level language models, probability flows, covering, beam search
+**Keywords**: tokenization, character-level language models, probability flows, covering, beam search  
+**Web**: [https://en.papernotes.org/ICML2025/model_compression/from_language_models_over_tokens_to_language_models_over_characters/](https://en.papernotes.org/ICML2025/model_compression/from_language_models_over_tokens_to_language_models_over_characters/)  
 
 ## TL;DR
 

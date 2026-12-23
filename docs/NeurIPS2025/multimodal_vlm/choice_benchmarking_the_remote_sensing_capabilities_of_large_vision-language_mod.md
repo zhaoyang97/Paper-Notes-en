@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4173590b79f83759
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/choice_benchmarking_the_remote_sensing_capabilities_of_large_vision-language_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/choice_benchmarking_the_remote_sensing_capabilities_of_large_vision-language_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # CHOICE: Benchmarking the Remote Sensing Capabilities of Large Vision-Language Models
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2411.18145](https://arxiv.org/abs/2411.18145)  
 **Code**: [GitHub](https://github.com/xiaoan-whu/CHOICE)  
 **Area**: Multimodal VLM
-**Keywords**: Remote Sensing, VLM Benchmark, Multi-level Evaluation, Multiple Choice Questions, Visual Reasoning
+**Keywords**: Remote Sensing, VLM Benchmark, Multi-level Evaluation, Multiple Choice Questions, Visual Reasoning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/multimodal_vlm/choice_benchmarking_the_remote_sensing_capabilities_of_large_vision-language_mod/](https://en.papernotes.org/NeurIPS2025/multimodal_vlm/choice_benchmarking_the_remote_sensing_capabilities_of_large_vision-language_mod/)  
 
 ## TL;DR
 

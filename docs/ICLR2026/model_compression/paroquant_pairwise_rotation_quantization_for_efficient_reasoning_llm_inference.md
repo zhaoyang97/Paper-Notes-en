@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e0e2bf0156586aa0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/paroquant_pairwise_rotation_quantization_for_efficient_reasoning_llm_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/paroquant_pairwise_rotation_quantization_for_efficient_reasoning_llm_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # ParoQuant: Pairwise Rotation Quantization for Efficient Reasoning LLM Inference
 
 **Conference**: ICLR 2026  
 **arXiv**: [2511.10645](https://arxiv.org/abs/2511.10645)  
 **Code**: [Project Page](https://paroquant.z-lab.ai)  
 **Area**: Model Compression  
-**Keywords**: Post-training quantization, Givens rotation, Reasoning LLM, Quantization efficiency, Algorithm-system co-design
+**Keywords**: Post-training quantization, Givens rotation, Reasoning LLM, Quantization efficiency, Algorithm-system co-design  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/paroquant_pairwise_rotation_quantization_for_efficient_reasoning_llm_inference/](https://en.papernotes.org/ICLR2026/model_compression/paroquant_pairwise_rotation_quantization_for_efficient_reasoning_llm_inference/)  
 
 ## TL;DR
 

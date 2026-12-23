@@ -13,6 +13,10 @@ date: 2026-12-19
 content_hash: b5ff26a95082d592
 lang: en
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/robotics/p-bfm_perceptive_behavioral_foundation_models_for_humanoid_control_via_unsupervi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/robotics/p-bfm_perceptive_behavioral_foundation_models_for_humanoid_control_via_unsupervi/) for clean math rendering, diagrams, and cross-venue search.
+
 # P-BFM: Perceptive Behavioral Foundation Models for Humanoid Control via Unsupervised Reinforcement Learning
 
 **Conference**: ICLR 2027  
@@ -20,7 +24,8 @@ lang: en
 **OpenReview**: [https://openreview.net/forum?id=mWownvQcph](https://openreview.net/forum?id=mWownvQcph)  
 **Paper**: [Project Page](https://roboparty.github.io/P-BFM/)  
 **Area**: Robotics  
-**Keywords**: Humanoid Control, Behavioral Foundation Models, Unsupervised Reinforcement Learning, Terrain Adaptation, Forward-Backward Representations
+**Keywords**: Humanoid Control, Behavioral Foundation Models, Unsupervised Reinforcement Learning, Terrain Adaptation, Forward-Backward Representations  
+**Web**: [https://en.papernotes.org/ICLR2027/robotics/p-bfm_perceptive_behavioral_foundation_models_for_humanoid_control_via_unsupervi/](https://en.papernotes.org/ICLR2027/robotics/p-bfm_perceptive_behavioral_foundation_models_for_humanoid_control_via_unsupervi/)  
 
 ## TL;DR
 P-BFM decouples humanoid control into a terrain-agnostic behavioral intent space and a depth-conditioned perceptive policy using Forward-Backward (FB) unsupervised reinforcement learning and Explicit Root Instructions (ERI), enabling a single frozen policy to perform zero-shot motion tracking, goal reaching, reward inference, teleoperation, and perturbation recovery across complex terrains and on a real Unitree G1 without terrain-matched demonstrations.

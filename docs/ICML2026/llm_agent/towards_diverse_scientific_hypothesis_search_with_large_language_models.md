@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ed060c4f7848c4c6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_agent/towards_diverse_scientific_hypothesis_search_with_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_agent/towards_diverse_scientific_hypothesis_search_with_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Towards Diverse Scientific Hypothesis Search with Large Language Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.10587](https://arxiv.org/abs/2606.10587)  
 **Code**: https://github.com/zoom-wang112358/EvoDiverse  
 **Area**: LLM Agent / Scientific Discovery / Evolutionary Search  
-**Keywords**: Scientific Hypothesis Search, Parallel Tempering, Evolutionary Algorithms, Diversity Collapse, Sampling
+**Keywords**: Scientific Hypothesis Search, Parallel Tempering, Evolutionary Algorithms, Diversity Collapse, Sampling  
+**Web**: [https://en.papernotes.org/ICML2026/llm_agent/towards_diverse_scientific_hypothesis_search_with_large_language_models/](https://en.papernotes.org/ICML2026/llm_agent/towards_diverse_scientific_hypothesis_search_with_large_language_models/)  
 
 ## TL;DR
 The study reframes "scientific hypothesis search with LLMs" as a **sampling problem aimed at efficiently producing a diverse and high-quality set of hypotheses under a fixed verification budget**. By borrowing Parallel Tempering (PT) from physics, the authors developed EvoDiverse, a dual-temperature population framework where a high-temperature pool explores and a low-temperature pool refines. Samples are exchanged via Metropolis-Hastings rules, simultaneously improving quality and diversity across molecular, equation, and algorithm discovery tasks.

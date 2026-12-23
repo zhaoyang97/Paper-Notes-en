@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 5e8b693c38b63cb4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/others/lacoot_layer_collapse_through_optimal_transport/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/others/lacoot_layer_collapse_through_optimal_transport/) for clean math rendering, diagrams, and cross-venue search.
+
 # LaCoOT: Layer Collapse through Optimal Transport
 
 **Conference**: ICCV2025
 **arXiv**: [2406.08933](https://arxiv.org/abs/2406.08933)  
 **Code**: [VGCQ/LaCoOT](https://github.com/VGCQ/LaCoOT)  
 **Area**: Other
-**Keywords**: optimal transport, layer removal, depth reduction, Max-Sliced Wasserstein distance, model compression
+**Keywords**: optimal transport, layer removal, depth reduction, Max-Sliced Wasserstein distance, model compression  
+**Web**: [https://en.papernotes.org/ICCV2025/others/lacoot_layer_collapse_through_optimal_transport/](https://en.papernotes.org/ICCV2025/others/lacoot_layer_collapse_through_optimal_transport/)  
 
 ## TL;DR
 

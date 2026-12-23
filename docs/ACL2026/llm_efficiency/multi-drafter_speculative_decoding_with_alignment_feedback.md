@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fb268840ddf4b37f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_efficiency/multi-drafter_speculative_decoding_with_alignment_feedback/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_efficiency/multi-drafter_speculative_decoding_with_alignment_feedback/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multi-Drafter Speculative Decoding with Alignment Feedback
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.05417](https://arxiv.org/abs/2604.05417)  
 **Code**: Yes  
 **Area**: LLM Efficiency  
-**Keywords**: Speculative Decoding, Multi-Armed Bandit, Multi-Drafters, Alignment Feedback, Inference Acceleration
+**Keywords**: Speculative Decoding, Multi-Armed Bandit, Multi-Drafters, Alignment Feedback, Inference Acceleration  
+**Web**: [https://en.papernotes.org/ACL2026/llm_efficiency/multi-drafter_speculative_decoding_with_alignment_feedback/](https://en.papernotes.org/ACL2026/llm_efficiency/multi-drafter_speculative_decoding_with_alignment_feedback/)  
 
 ## TL;DR
 

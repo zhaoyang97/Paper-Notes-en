@@ -9,6 +9,10 @@ tags:
 date: 2026-05-08
 content_hash: a491b652ffdcda30
 ---
+
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/) for clean math rendering, diagrams, and cross-venue search.
+
 # Why Low-Precision Transformer Training Fails: An Analysis on Flash Attention
 
 **Conference**: ICLR2026  
@@ -16,7 +20,8 @@ content_hash: a491b652ffdcda30
 **Full Text Cache**: paper_cache/ICLR2026/or-why_low-precision_transformer_training_fails_an_analysis_on_flash_attention.txt
 **Code**: TBD  
 **Area**: optimization  
-**Keywords**: TBD
+**Keywords**: TBD  
+**Web**: [https://en.papernotes.org/ICLR2026/](https://en.papernotes.org/ICLR2026/)  
 
 ## TL;DR
 To be added after further reading.

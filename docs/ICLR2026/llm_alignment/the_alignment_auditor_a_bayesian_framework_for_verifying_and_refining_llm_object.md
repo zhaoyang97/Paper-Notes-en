@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a84d2eeddbe8a345
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/the_alignment_auditor_a_bayesian_framework_for_verifying_and_refining_llm_object/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/the_alignment_auditor_a_bayesian_framework_for_verifying_and_refining_llm_object/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Alignment Auditor: A Bayesian Framework for Verifying and Refining LLM Objectives
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=CH7TfRLqSF](https://openreview.net/forum?id=CH7TfRLqSF)  
 **Code**: https://github.com/ai4ai-lab/IRL-Alignment-Auditor  
 **Area**: RLHF Alignment / LLM Safety Auditing  
-**Keywords**: Bayesian Inverse Reinforcement Learning, Reward Inference, Non-identifiability, Uncertainty Quantification, Alignment Auditing
+**Keywords**: Bayesian Inverse Reinforcement Learning, Reward Inference, Non-identifiability, Uncertainty Quantification, Alignment Auditing  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/the_alignment_auditor_a_bayesian_framework_for_verifying_and_refining_llm_object/](https://en.papernotes.org/ICLR2026/llm_alignment/the_alignment_auditor_a_bayesian_framework_for_verifying_and_refining_llm_object/)  
 
 ## TL;DR
 The study reformulates "recovering implicit LLM rewards via Inverse Reinforcement Learning (IRL)" from a one-off point estimation into a Bayesian auditing workflow. It first recovers the **posterior distribution** of rewards rather than a single point using variational inference, then shrinks the posterior round-by-round via sequential Bayesian updates. Epistemic uncertainty is employed to diagnose shortcuts and out-of-distribution inputs. Finally, the study demonstrates that the shrunken, low-uncertainty reward can be fed back into RLHF to replicate the alignment effects of an oracle reward (showing nearly identical toxicity reduction curves).

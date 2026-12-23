@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b42e0318a603b39e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/fade_frequency-aware_diffusion_model_factorization_for_video_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/fade_frequency-aware_diffusion_model_factorization_for_video_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # FADE: Frequency-Aware Diffusion Model Factorization for Video Editing
 
 **Conference**: CVPR 2025  
 **arXiv**: [2506.05934](https://arxiv.org/abs/2506.05934)  
 **Code**: [https://github.com/EternalEvan/FADE](https://github.com/EternalEvan/FADE)  
 **Area**: Video Generation  
-**Keywords**: video editing, diffusion model, frequency-aware factorization, spectrum-guided modulation, training-free
+**Keywords**: video editing, diffusion model, frequency-aware factorization, spectrum-guided modulation, training-free  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/fade_frequency-aware_diffusion_model_factorization_for_video_editing/](https://en.papernotes.org/CVPR2025/video_generation/fade_frequency-aware_diffusion_model_factorization_for_video_editing/)  
 
 ## TL;DR
 

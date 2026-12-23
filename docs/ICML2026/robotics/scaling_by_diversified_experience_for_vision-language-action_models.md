@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8c269a668df68b37
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/scaling_by_diversified_experience_for_vision-language-action_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/scaling_by_diversified_experience_for_vision-language-action_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scaling by Diversified Experience for Vision-Language-Action Models
 
 **Conference**: ICML 2026  
 **arXiv**: [2606.09009](https://arxiv.org/abs/2606.09009)  
 **Code**: Open source (dataset + full-process code released on project page)  
 **Area**: Robotics / Embodied AI (VLA)  
-**Keywords**: Vision-Language-Action Models, Intention Decoupling, Real-world RL, Catastrophic Forgetting, Flow Matching
+**Keywords**: Vision-Language-Action Models, Intention Decoupling, Real-world RL, Catastrophic Forgetting, Flow Matching  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/scaling_by_diversified_experience_for_vision-language-action_models/](https://en.papernotes.org/ICML2026/robotics/scaling_by_diversified_experience_for_vision-language-action_models/)  
 
 ## TL;DR
 SyVLA utilizes a dual-system architecture comprising a "VLM + Flow Matching Action Expert + Feature Query Token" for "think-before-act" robotic control. It incorporates two core designs: an **intention decoupling** algorithm based on gradient norm masking (stripping high-level reasoning from control intent) and **similar-sample guided RL** (fixing expert sample advantage at 1.0 to stabilize real-world online RL). Using less than 5% of the $\pi_0$ pre-training data, it achieves higher real-world success rates and stronger OOD generalization while preserving the original VLM's vision-language capabilities.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 39c89c114d44eeec
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/hbridge_h-shape_bridging_of_heterogeneous_experts_for_unified_multimodal_underst/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/hbridge_h-shape_bridging_of_heterogeneous_experts_for_unified_multimodal_underst/) for clean math rendering, diagrams, and cross-venue search.
+
 # HBridge: H-Shape Bridging of Heterogeneous Experts for Unified Multimodal Understanding and Generation
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 39c89c114d44eeec
 **Code**: To be confirmed  
 **Area**: Multimodal VLM / Unified Understanding and Generation  
 **Keywords**: Unified Multimodalities, MoT, Heterogeneous Experts, Mid-layer Bridging, Diffusion Prior  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/hbridge_h-shape_bridging_of_heterogeneous_experts_for_unified_multimodal_underst/](https://en.papernotes.org/CVPR2026/multimodal_vlm/hbridge_h-shape_bridging_of_heterogeneous_experts_for_unified_multimodal_underst/)  
 
 ## TL;DR
 HBridge replaces the two symmetric, layer-wise shared attention MoT experts in "unified understanding + generation" models with a pair of **heterogeneous experts** (a frozen large VLM + a pre-trained diffusion DiT). By bridging attention only across **mid-layers** and introducing a set of **semantic reconstruction tokens**, it outperforms BAGEL on DPG-Bench / GenEval / ImgEdit using only approximately 1/12 of BAGEL's T2I training tokens.

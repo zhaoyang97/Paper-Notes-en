@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 7d8844913956fcf6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/graph_representational_learning_when_does_more_expressivity_hurt_generalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/graph_representational_learning_when_does_more_expressivity_hurt_generalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Graph Representational Learning: When Does More Expressivity Hurt Generalization?
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 7d8844913956fcf6
 **Code**: Open source (GitHub, see original paper for link)  
 **Area**: Graph Representational Learning / GNN Generalization Theory  
 **Keywords**: GNN Expressivity, Generalization Bounds, Tree Mover's Distance, Pseudometric, PAC-Bayes, Structure-Label Correlation  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/graph_representational_learning_when_does_more_expressivity_hurt_generalization/](https://en.papernotes.org/ICLR2026/graph_learning/graph_representational_learning_when_does_more_expressivity_hurt_generalization/)  
 
 ## TL;DR
 This paper proposes a family of pseudometrics $\zeta$-TMD parameterized by graph invariants and derives a data-dependent generalization bound based on "train-test graph structural similarity + model complexity + training set size." It theoretically explains "when higher expressivity GNNs generalize worse"—only when the added expressivity aligns with the structure-label correlation of the task is it beneficial; otherwise, it merely increases complexity and degrades generalization.

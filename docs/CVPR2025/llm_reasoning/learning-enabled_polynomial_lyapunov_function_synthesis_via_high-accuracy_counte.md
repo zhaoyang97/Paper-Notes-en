@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 643fa8ec70215a25
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_reasoning/learning-enabled_polynomial_lyapunov_function_synthesis_via_high-accuracy_counte/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_reasoning/learning-enabled_polynomial_lyapunov_function_synthesis_via_high-accuracy_counte/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning-enabled Polynomial Lyapunov Function Synthesis via High-Accuracy Counterexample-Guided Framework
 
 **Conference**: CVPR 2025  
 **Code**: None  
 **Area**: Audio & Speech  
-**Keywords**: Lyapunov function, polynomial network, formal verification, counterexample-guided, stability analysis
+**Keywords**: Lyapunov function, polynomial network, formal verification, counterexample-guided, stability analysis  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_reasoning/learning-enabled_polynomial_lyapunov_function_synthesis_via_high-accuracy_counte/](https://en.papernotes.org/CVPR2025/llm_reasoning/learning-enabled_polynomial_lyapunov_function_synthesis_via_high-accuracy_counte/)  
 
 ## TL;DR
 This paper proposes a learning-enabled polynomial Lyapunov function synthesis method which combines learning and verification. It uses data-driven machine learning to guide the selection of polynomial forms and iteratively optimizes them through a high-accuracy counterexample-guided framework, striking a balance between flexibility and mathematical rigor.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c06cf6ac2607d27b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/more_natural_more_real_object-aware_gaussian_splatting_for_3d_visual_decoding_fr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/more_natural_more_real_object-aware_gaussian_splatting_for_3d_visual_decoding_fr/) for clean math rendering, diagrams, and cross-venue search.
+
 # More Natural, More Real: Object-aware Gaussian Splatting for 3D Visual Decoding from Human Brain
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Jing_More_Natural_More_Real_Object-aware_Gaussian_Splatting_for_3D_Visual_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Medical Imaging  
-**Keywords**: Brain signal decoding, 3D Gaussian Splatting (3DGS), fMRI/EEG, Multi-view consistency, Neural decoding
+**Keywords**: Brain signal decoding, 3D Gaussian Splatting (3DGS), fMRI/EEG, Multi-view consistency, Neural decoding  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/more_natural_more_real_object-aware_gaussian_splatting_for_3d_visual_decoding_fr/](https://en.papernotes.org/CVPR2026/medical_imaging/more_natural_more_real_object-aware_gaussian_splatting_for_3d_visual_decoding_fr/)  
 
 ## TL;DR
 BrainGS is the first brain signal-to-3D object reconstruction framework based on 3D Gaussian Splatting (3DGS). It encodes fMRI/EEG signals using a spatial-temporal fusion network, decouples and aligns brain signals with vision-semantic-color anchor points via a multi-attribute controller, and tracks/corrects object viewpoint changes through a multi-view stabilizer. It achieves SOTA reconstruction fidelity on fMRI/EEG-3D datasets (fMRI 2.936 FPD / 0.202 LPIPS).

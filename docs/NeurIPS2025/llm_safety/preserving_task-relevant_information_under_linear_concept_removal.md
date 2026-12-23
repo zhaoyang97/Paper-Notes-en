@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 28894a8a491d796d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/preserving_task-relevant_information_under_linear_concept_removal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/preserving_task-relevant_information_under_linear_concept_removal/) for clean math rendering, diagrams, and cross-venue search.
+
 # Preserving Task-Relevant Information Under Linear Concept Removal
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.10703](https://arxiv.org/abs/2506.10703)  
 **Code**: [https://github.com/](https://github.com/) (available, link provided in paper footnote)  
 **Area**: Safety  
-**Keywords**: concept erasure, fair representation learning, oblique projection, linear guardedness, bias removal
+**Keywords**: concept erasure, fair representation learning, oblique projection, linear guardedness, bias removal  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/preserving_task-relevant_information_under_linear_concept_removal/](https://en.papernotes.org/NeurIPS2025/llm_safety/preserving_task-relevant_information_under_linear_concept_removal/)  
 
 ## TL;DR
 SPLINCE constructs an oblique projection that simultaneously guarantees linear guardedness (i.e., sensitive attributes cannot be predicted by any linear classifier) and exactly preserves the covariance between representations and task labels, thereby resolving the problem of existing concept erasure methods inadvertently removing task-relevant information alongside sensitive concepts.

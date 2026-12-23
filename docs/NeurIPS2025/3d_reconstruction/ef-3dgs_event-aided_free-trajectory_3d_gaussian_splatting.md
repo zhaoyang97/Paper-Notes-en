@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 121facb8b1213f35
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/ef-3dgs_event-aided_free-trajectory_3d_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/ef-3dgs_event-aided_free-trajectory_3d_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # EF-3DGS: Event-Aided Free-Trajectory 3D Gaussian Splatting
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2410.15392](https://arxiv.org/abs/2410.15392)  
 **Code**: To be confirmed  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Event camera, 3D Gaussian Splatting, free-trajectory, pose estimation, novel view synthesis
+**Keywords**: Event camera, 3D Gaussian Splatting, free-trajectory, pose estimation, novel view synthesis  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_reconstruction/ef-3dgs_event-aided_free-trajectory_3d_gaussian_splatting/](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/ef-3dgs_event-aided_free-trajectory_3d_gaussian_splatting/)  
 
 ## TL;DR
 

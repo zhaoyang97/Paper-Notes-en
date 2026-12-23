@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 96168cc0477c3d2d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/data-aware_and_scalable_sensitivity_analysis_for_decision_tree_ensembles/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/data-aware_and_scalable_sensitivity_analysis_for_decision_tree_ensembles/) for clean math rendering, diagrams, and cross-venue search.
+
 # Data-Aware and Scalable Sensitivity Analysis for Decision Tree Ensembles
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=q8KqAvdfZK](https://openreview.net/forum?id=q8KqAvdfZK)  
 **Code**: https://github.com/formal-trust-AI/ensense  
 **Area**: Formal Verification / Learning Theory / Trustworthy Machine Learning  
-**Keywords**: Decision Tree Ensembles, Sensitivity Verification, MILP Encoding, SMT Solving, Data-Awareness
+**Keywords**: Decision Tree Ensembles, Sensitivity Verification, MILP Encoding, SMT Solving, Data-Awareness  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/data-aware_and_scalable_sensitivity_analysis_for_decision_tree_ensembles/](https://en.papernotes.org/ICLR2026/learning_theory/data-aware_and_scalable_sensitivity_analysis_for_decision_tree_ensembles/)  
 
 ## TL;DR
 This paper researches the formal verification problem of "whether a decision tree ensemble is sensitive to certain (e.g., protected) features," proving the problem is NP-hard even for tree ensembles of depth $1$, and proposes a set of MILP/SMT encoding ENSENSE with new optimizations, which not only improves verification speed by approximately $5\times$ (binary classification) / $15\times$ (multi-class) over the previous SOTA, but also for the first time lets counterexample pairs fall near the training data distribution, thereby giving more meaningful evidence of sensitivity.

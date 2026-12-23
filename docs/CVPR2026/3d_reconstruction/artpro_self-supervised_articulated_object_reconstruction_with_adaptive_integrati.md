@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 84afc39f8220289e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/artpro_self-supervised_articulated_object_reconstruction_with_adaptive_integrati/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/artpro_self-supervised_articulated_object_reconstruction_with_adaptive_integrati/) for clean math rendering, diagrams, and cross-venue search.
+
 # ArtPro: Self-Supervised Articulated Object Reconstruction with Adaptive Integration of Mobility Proposals
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Li_ArtPro_Self-Supervised_Articulated_Object_Reconstruction_with_Adaptive_Integration_of_Mobility_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Articulated Object Reconstruction, 3D Gaussian Splatting, Digital Twins, Motion Estimation, Self-Supervised Optimization
+**Keywords**: Articulated Object Reconstruction, 3D Gaussian Splatting, Digital Twins, Motion Estimation, Self-Supervised Optimization  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/artpro_self-supervised_articulated_object_reconstruction_with_adaptive_integrati/](https://en.papernotes.org/CVPR2026/3d_reconstruction/artpro_self-supervised_articulated_object_reconstruction_with_adaptive_integrati/)  
 
 ## TL;DR
 ArtPro replaces the fragile "one-time part segmentation guessing" with an "over-segmentation $\rightarrow$ adaptive merging during optimization" propose-verify-merge pipeline. Within a self-supervised 3DGS reconstruction framework, it merges adjacent parts based on motion consistency and corrects motion parameters via collision-aware pruning, stably reconstructing digital twins with integrated geometry, appearance, and kinematic structures for complex multi-part articulated objects.

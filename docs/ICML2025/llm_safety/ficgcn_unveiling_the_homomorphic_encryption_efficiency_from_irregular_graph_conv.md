@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 84d383849fb0dbc1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/llm_safety/ficgcn_unveiling_the_homomorphic_encryption_efficiency_from_irregular_graph_conv/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/llm_safety/ficgcn_unveiling_the_homomorphic_encryption_efficiency_from_irregular_graph_conv/) for clean math rendering, diagrams, and cross-venue search.
+
 # FicGCN: Unveiling the Homomorphic Encryption Efficiency from Irregular Graph Convolutional Networks
 
 **Conference**: ICML 2025  
 **arXiv**: [2506.10399](https://arxiv.org/abs/2506.10399)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Homomorphic Encryption, Graph Convolutional Networks, CKKS, Sparse Aggregation, Privacy-Preserving Inference
+**Keywords**: Homomorphic Encryption, Graph Convolutional Networks, CKKS, Sparse Aggregation, Privacy-Preserving Inference  
+**Web**: [https://en.papernotes.org/ICML2025/llm_safety/ficgcn_unveiling_the_homomorphic_encryption_efficiency_from_irregular_graph_conv/](https://en.papernotes.org/ICML2025/llm_safety/ficgcn_unveiling_the_homomorphic_encryption_efficiency_from_irregular_graph_conv/)  
 
 ## TL;DR
 

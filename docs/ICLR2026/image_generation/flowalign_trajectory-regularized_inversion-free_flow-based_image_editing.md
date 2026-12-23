@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 7f59d4e7e8f28787
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/flowalign_trajectory-regularized_inversion-free_flow-based_image_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/flowalign_trajectory-regularized_inversion-free_flow-based_image_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # FlowAlign: Trajectory-Regularized, Inversion-Free Flow-based Image Editing
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 7f59d4e7e8f28787
 **Code**: TBD  
 **Area**: Image Generation / Image Editing  
 **Keywords**: Image Editing, Flow Matching, Rectified Flow, Inversion-free, Optimal Control, Trajectory Regularization, Stable Diffusion 3  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/flowalign_trajectory-regularized_inversion-free_flow-based_image_editing/](https://en.papernotes.org/ICLR2026/image_generation/flowalign_trajectory-regularized_inversion-free_flow-based_image_editing/)  
 
 ## TL;DR
 To address the issues of unsmooth trajectories and poor source consistency in inversion-free flow editing (FlowEdit), FlowAlign employs an optimal control framework with a source similarity regularization at the terminal point. This decouples the editing velocity field into "semantic guidance" and "source consistency" terms, significantly improving source structure preservation with only 1 additional NFE and naturally supporting reverse ODE reconstruction.

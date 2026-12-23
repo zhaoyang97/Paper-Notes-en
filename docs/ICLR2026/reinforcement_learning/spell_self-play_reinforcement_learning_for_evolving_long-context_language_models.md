@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 25a9fc0c8ea16336
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/spell_self-play_reinforcement_learning_for_evolving_long-context_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/spell_self-play_reinforcement_learning_for_evolving_long-context_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # SPELL: Self-Play Reinforcement Learning for Evolving Long-Context Language Models
 
 ## Meta Information
@@ -17,6 +20,7 @@ content_hash: 25a9fc0c8ea16336
 - **Code**: [https://github.com/Tongyi-Zhiwen/Qwen-Doc](https://github.com/Tongyi-Zhiwen/Qwen-Doc)
 - **Area**: Reinforcement Learning
 - **Keywords**: self-play RL, long-context reasoning, GRPO, LLM, verifiable rewards, curriculum learning
+- **Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/spell_self-play_reinforcement_learning_for_evolving_long-context_language_models/](https://en.papernotes.org/ICLR2026/reinforcement_learning/spell_self-play_reinforcement_learning_for_evolving_long-context_language_models/)
 
 ## TL;DR
 The SPELL framework is proposed, where an LLM simultaneously plays three roles—Questioner, Answerer, and Verifier—to perform self-play reinforcement learning. This approach continuously enhances long-context reasoning capabilities without human annotations, achieving consistent performance gains across 6 long-context benchmarks.

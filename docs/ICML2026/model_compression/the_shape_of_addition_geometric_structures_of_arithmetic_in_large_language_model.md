@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: e60101b4247a34c5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/model_compression/the_shape_of_addition_geometric_structures_of_arithmetic_in_large_language_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/model_compression/the_shape_of_addition_geometric_structures_of_arithmetic_in_large_language_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Shape of Addition: Geometric Structures of Arithmetic in Large Language Models
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: e60101b4247a34c5
 **Code**: https://github.com/RL-MIND/Shape-of-Addition  
 **Area**: Interpretability / Mechanistic Analysis / LLM Arithmetic  
 **Keywords**: Residual stream geometry, isoremainder-sum trajectories, noise quantization model, carry potential, inference-time self-correction  
+**Web**: [https://en.papernotes.org/ICML2026/model_compression/the_shape_of_addition_geometric_structures_of_arithmetic_in_large_language_model/](https://en.papernotes.org/ICML2026/model_compression/the_shape_of_addition_geometric_structures_of_arithmetic_in_large_language_model/)  
 
 ## TL;DR
 The authors discover that activations in the final layer residual stream of Qwen3-4B are organized into a hierarchical manifold of "digit basins × carry fibers" during multi-operand addition. "Off-by-one" errors are reinterpreted as geometric slippage across quantization thresholds of a continuous carry potential along Isoremainder-sum Trajectories (IRST). Based on this, a dual-stream consistency check is proposed to correct off-by-one errors—where the model "internally knows" the truth but outputs the wrong token—during inference.

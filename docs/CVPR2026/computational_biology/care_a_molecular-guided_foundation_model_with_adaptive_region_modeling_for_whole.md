@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: fe6d49fc34719036
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/computational_biology/care_a_molecular-guided_foundation_model_with_adaptive_region_modeling_for_whole/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/computational_biology/care_a_molecular-guided_foundation_model_with_adaptive_region_modeling_for_whole/) for clean math rendering, diagrams, and cross-venue search.
+
 # CARE: A Molecular-Guided Foundation Model with Adaptive Region Modeling for Whole Slide Image Analysis
 
 **Conference**: CVPR2026  
 **arXiv**: [2602.21637](https://arxiv.org/abs/2602.21637)  
 **Code**: [zdipath/CARE](https://github.com/zdipath/CARE)  
 **Area**: Computational Biology  
-**Keywords**: Computational Pathology, Whole Slide Image Analysis, Foundation Model, Adaptive Region Modeling, Cross-modal Alignment, RNA/Protein Guidance
+**Keywords**: Computational Pathology, Whole Slide Image Analysis, Foundation Model, Adaptive Region Modeling, Cross-modal Alignment, RNA/Protein Guidance  
+**Web**: [https://en.papernotes.org/CVPR2026/computational_biology/care_a_molecular-guided_foundation_model_with_adaptive_region_modeling_for_whole/](https://en.papernotes.org/CVPR2026/computational_biology/care_a_molecular-guided_foundation_model_with_adaptive_region_modeling_for_whole/)  
 
 ## TL;DR
 

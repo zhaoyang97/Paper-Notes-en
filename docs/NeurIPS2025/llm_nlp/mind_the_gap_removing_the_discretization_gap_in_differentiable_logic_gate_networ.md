@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8527570455a02fc5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_nlp/mind_the_gap_removing_the_discretization_gap_in_differentiable_logic_gate_networ/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_nlp/mind_the_gap_removing_the_discretization_gap_in_differentiable_logic_gate_networ/) for clean math rendering, diagrams, and cross-venue search.
+
 # Mind the Gap: Removing the Discretization Gap in Differentiable Logic Gate Networks
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.07500](https://arxiv.org/abs/2506.07500)  
 **Code**: To be confirmed  
 **Area**: LLM Evaluation
-**Keywords**: Logic Gate Networks, Gumbel-Softmax, Discretization Gap, Efficient Inference, Loss Landscape Smoothing
+**Keywords**: Logic Gate Networks, Gumbel-Softmax, Discretization Gap, Efficient Inference, Loss Landscape Smoothing  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_nlp/mind_the_gap_removing_the_discretization_gap_in_differentiable_logic_gate_networ/](https://en.papernotes.org/NeurIPS2025/llm_nlp/mind_the_gap_removing_the_discretization_gap_in_differentiable_logic_gate_networ/)  
 
 ## TL;DR
 

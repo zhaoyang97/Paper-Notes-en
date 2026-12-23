@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: fdf7158b2d10035e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/multifidelity_simulation-based_inference_for_computationally_expensive_simulator/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/multifidelity_simulation-based_inference_for_computationally_expensive_simulator/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multifidelity Simulation-based Inference for Computationally Expensive Simulators
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: fdf7158b2d10035e
 **Code**: To be confirmed  
 **Area**: Probabilistic Methods / Simulation-based Inference  
 **Keywords**: Multi-fidelity, Neural Posterior Estimation, Transfer Learning, Active Learning, Computational Neuroscience  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/multifidelity_simulation-based_inference_for_computationally_expensive_simulator/](https://en.papernotes.org/ICLR2026/computational_biology/multifidelity_simulation-based_inference_for_computationally_expensive_simulator/)  
 
 ## TL;DR
 The authors propose MF-(TS)NPE: pre-training a neural density estimator using cheap low-fidelity simulations followed by fine-tuning with a small number of expensive high-fidelity simulations, reducing the required high-fidelity simulation budget for Bayesian inference by up to two orders of magnitude.

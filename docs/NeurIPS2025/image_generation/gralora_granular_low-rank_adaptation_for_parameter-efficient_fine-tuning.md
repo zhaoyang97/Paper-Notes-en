@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 828577ac24ee6c60
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/image_generation/gralora_granular_low-rank_adaptation_for_parameter-efficient_fine-tuning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/image_generation/gralora_granular_low-rank_adaptation_for_parameter-efficient_fine-tuning/) for clean math rendering, diagrams, and cross-venue search.
+
 # GraLoRA: Granular Low-Rank Adaptation for Parameter-Efficient Fine-Tuning
 
 **Conference**: NEURIPS2025
@@ -23,7 +26,8 @@ content_hash: 828577ac24ee6c60
 **Authors**: Yeonjoon Jung, Daehyun Ahn, Hyungjun Kim, Taesu Kim, Eunhyeok Park (SqueezeBits, POSTECH)
 **Code**: Not released  
 **Area**: Parameter-Efficient Fine-Tuning (PEFT) / LoRA Improvements
-**Keywords**: LoRA, low-rank adaptation, parameter-efficient fine-tuning, gradient entanglement, block decomposition, high-rank expressiveness
+**Keywords**: LoRA, low-rank adaptation, parameter-efficient fine-tuning, gradient entanglement, block decomposition, high-rank expressiveness  
+**Web**: [https://en.papernotes.org/NeurIPS2025/image_generation/gralora_granular_low-rank_adaptation_for_parameter-efficient_fine-tuning/](https://en.papernotes.org/NeurIPS2025/image_generation/gralora_granular_low-rank_adaptation_for_parameter-efficient_fine-tuning/)  
 
 ## TL;DR
 

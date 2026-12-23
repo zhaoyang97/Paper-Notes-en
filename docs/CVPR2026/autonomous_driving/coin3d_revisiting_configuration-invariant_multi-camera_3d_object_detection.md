@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 19561d28a414d7ed
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/coin3d_revisiting_configuration-invariant_multi-camera_3d_object_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/coin3d_revisiting_configuration-invariant_multi-camera_3d_object_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # CoIn3D: Revisiting Configuration-Invariant Multi-Camera 3D Object Detection
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.05042](https://arxiv.org/abs/2603.05042)  
 **Code**: [GitHub](https://github.com/) (Author claimed open-sourced, link to be confirmed)  
 **Area**: Autonomous Driving  
-**Keywords**: Multi-camera 3D object detection, cross-configuration generalization, spatial prior modulation, 3D Gaussian data augmentation, BEV perception
+**Keywords**: Multi-camera 3D object detection, cross-configuration generalization, spatial prior modulation, 3D Gaussian data augmentation, BEV perception  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/coin3d_revisiting_configuration-invariant_multi-camera_3d_object_detection/](https://en.papernotes.org/CVPR2026/autonomous_driving/coin3d_revisiting_configuration-invariant_multi-camera_3d_object_detection/)  
 
 ## TL;DR
 

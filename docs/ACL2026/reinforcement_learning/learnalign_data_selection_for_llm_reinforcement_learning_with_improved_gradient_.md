@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: a31fe7991173ee0e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/reinforcement_learning/learnalign_data_selection_for_llm_reinforcement_learning_with_improved_gradient_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/reinforcement_learning/learnalign_data_selection_for_llm_reinforcement_learning_with_improved_gradient_/) for clean math rendering, diagrams, and cross-venue search.
+
 # LearnAlign: Data Selection for LLM Reinforcement Learning with Improved Gradient Alignment
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2506.11480](https://arxiv.org/abs/2506.11480)  
 **Code**: TBD  
 **Area**: Reinforcement Learning / Data Selection / LLM Reasoning  
-**Keywords**: RLVR, GRPO, Data Selection, Gradient Alignment, Data Learnability, Zone of Proximal Development
+**Keywords**: RLVR, GRPO, Data Selection, Gradient Alignment, Data Learnability, Zone of Proximal Development  
+**Web**: [https://en.papernotes.org/ACL2026/reinforcement_learning/learnalign_data_selection_for_llm_reinforcement_learning_with_improved_gradient_/](https://en.papernotes.org/ACL2026/reinforcement_learning/learnalign_data_selection_for_llm_reinforcement_learning_with_improved_gradient_/)  
 
 ## TL;DR
 To address data selection for RLVR post-training, LearnAlign is proposed—utilizing "gradient alignment" as a representativeness metric and "success rate $V(\xi)=p(1-p)$" as a learnability weight to eliminate response length bias. With only 1,000 samples (~6%), it achieves performance close to full-set training across 5 reasoning benchmarks (42.4% vs 44.9%), and on GSM8K, using 13.4% of the data (77.5%) exceeds full-set performance (77.0%).

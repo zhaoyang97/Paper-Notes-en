@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 63580b0bcf51bc4c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/autonomous_driving/model-based_policy_adaptation_for_closed-loop_end-to-end_autonomous_driving/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/autonomous_driving/model-based_policy_adaptation_for_closed-loop_end-to-end_autonomous_driving/) for clean math rendering, diagrams, and cross-venue search.
+
 # Model-Based Policy Adaptation for Closed-Loop End-to-End Autonomous Driving
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.21584](https://arxiv.org/abs/2511.21584)  
 **Code**: [Project Page](https://mpa-drive.github.io/)  
 **Area**: Autonomous Driving
-**Keywords**: end-to-end autonomous driving, closed-loop evaluation, counterfactual data, diffusion policy, Q-value guidance
+**Keywords**: end-to-end autonomous driving, closed-loop evaluation, counterfactual data, diffusion policy, Q-value guidance  
+**Web**: [https://en.papernotes.org/NeurIPS2025/autonomous_driving/model-based_policy_adaptation_for_closed-loop_end-to-end_autonomous_driving/](https://en.papernotes.org/NeurIPS2025/autonomous_driving/model-based_policy_adaptation_for_closed-loop_end-to-end_autonomous_driving/)  
 
 ## TL;DR
 

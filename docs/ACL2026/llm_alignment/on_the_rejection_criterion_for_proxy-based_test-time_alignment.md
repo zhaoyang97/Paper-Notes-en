@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d6e088c5ed709f81
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_alignment/on_the_rejection_criterion_for_proxy-based_test-time_alignment/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_alignment/on_the_rejection_criterion_for_proxy-based_test-time_alignment/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Rejection Criterion for Proxy-Based Test-Time Alignment
 
 **Conference**: ACL2026  
 **arXiv**: [2604.16146](https://arxiv.org/abs/2604.16146)  
 **Code**: https://github.com/ayoubhammal/knapsack-approximation-deferral  
 **Area**: LLM Alignment / Test-time Alignment  
-**Keywords**: test-time alignment, proxy models, rejection criterion, guided decoding, LLM inference
+**Keywords**: test-time alignment, proxy models, rejection criterion, guided decoding, LLM inference  
+**Web**: [https://en.papernotes.org/ACL2026/llm_alignment/on_the_rejection_criterion_for_proxy-based_test-time_alignment/](https://en.papernotes.org/ACL2026/llm_alignment/on_the_rejection_criterion_for_proxy-based_test-time_alignment/)  
 
 ## TL;DR
 This paper unifies proxy-based test-time alignment methods, such as implicit rewards, Nudging, and KAD, into a "sample-then-decide" probabilistic graphical model. It proposes a **conservative confidence bet** that uses the best confidence of a small alignment model as a reference, improving hybrid decoding accuracy across multiple mathematical and commonsense reasoning datasets.

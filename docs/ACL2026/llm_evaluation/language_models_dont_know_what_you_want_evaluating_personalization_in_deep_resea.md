@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c826056eff33b07b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/language_models_dont_know_what_you_want_evaluating_personalization_in_deep_resea/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/language_models_dont_know_what_you_want_evaluating_personalization_in_deep_resea/) for clean math rendering, diagrams, and cross-venue search.
+
 # Language Models Don't Know What You Want: Evaluating Personalization in Deep Research Needs Real Users
 
 **Conference**: ACL 2026  
 **arXiv**: [2603.16120](https://arxiv.org/abs/2603.16120)  
 **Code**: https://github.com/allenai/personalized-scholarqa-eval  
 **Area**: LLM Evaluation / Personalization / Deep Research / Human-Computer Interaction  
-**Keywords**: Personalized Deep Research, LLM-as-Judge, User Study, Interpretable Agents, User-centered Eval
+**Keywords**: Personalized Deep Research, LLM-as-Judge, User Study, Interpretable Agents, User-centered Eval  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/language_models_dont_know_what_you_want_evaluating_personalization_in_deep_resea/](https://en.papernotes.org/ACL2026/llm_evaluation/language_models_dont_know_what_you_want_evaluating_personalization_in_deep_resea/)  
 
 ## TL;DR
 The authors develop MyScholarQA, the first open-source personalized Deep Research (DR) system using a profile-action-report tripartite architecture, which outperforms other DR baselines across 16 offline metrics. However, 90-minute interviews with 21 researchers reveal nine types of personalization failure modes completely undetected by offline evaluations. Furthermore, four major LLM judges fail to accurately predict user satisfaction, serving as a warning against replacing real users with LLM judges.

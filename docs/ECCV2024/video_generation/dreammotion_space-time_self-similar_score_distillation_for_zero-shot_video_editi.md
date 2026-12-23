@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c68acc4982268613
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/video_generation/dreammotion_space-time_self-similar_score_distillation_for_zero-shot_video_editi/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/video_generation/dreammotion_space-time_self-similar_score_distillation_for_zero-shot_video_editi/) for clean math rendering, diagrams, and cross-venue search.
+
 # DreamMotion: Space-Time Self-Similar Score Distillation for Zero-Shot Video Editing
 
 **Conference**: ECCV 2024  
 **arXiv**: [2403.12002](https://arxiv.org/abs/2403.12002)  
 **Code**: Yes (Project Page: [https://hyeonho99.github.io/dreammotion](https://hyeonho99.github.io/dreammotion))  
 **Area**: Diffusion Models / Video Editing  
-**Keywords**: Score Distillation, Video Editing, Self-Similarity, Diffusion Models, Zero-Shot
+**Keywords**: Score Distillation, Video Editing, Self-Similarity, Diffusion Models, Zero-Shot  
+**Web**: [https://en.papernotes.org/ECCV2024/video_generation/dreammotion_space-time_self-similar_score_distillation_for_zero-shot_video_editi/](https://en.papernotes.org/ECCV2024/video_generation/dreammotion_space-time_self-similar_score_distillation_for_zero-shot_video_editi/)  
 
 ## TL;DR
 

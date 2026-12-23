@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c8b9a1e78b58332b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/vlm_reasoning/spatial_captcha_generatively_benchmarking_spatial_reasoning_for_human-machine_di/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/vlm_reasoning/spatial_captcha_generatively_benchmarking_spatial_reasoning_for_human-machine_di/) for clean math rendering, diagrams, and cross-venue search.
+
 # Spatial CAPTCHA: Generatively Benchmarking Spatial Reasoning for Human-Machine Differentiation
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.03863](https://arxiv.org/abs/2510.03863)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: CAPTCHA, spatial reasoning, multimodal large models, human-machine differentiation, procedural generation
+**Keywords**: CAPTCHA, spatial reasoning, multimodal large models, human-machine differentiation, procedural generation  
+**Web**: [https://en.papernotes.org/ICLR2026/vlm_reasoning/spatial_captcha_generatively_benchmarking_spatial_reasoning_for_human-machine_di/](https://en.papernotes.org/ICLR2026/vlm_reasoning/spatial_captcha_generatively_benchmarking_spatial_reasoning_for_human-machine_di/)  
 
 ## TL;DR
 

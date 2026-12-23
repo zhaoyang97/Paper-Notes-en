@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5cb359882dfc9401
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/autonomous_driving/streamforest_efficient_online_video_understanding_with_persistent_event_memory/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/autonomous_driving/streamforest_efficient_online_video_understanding_with_persistent_event_memory/) for clean math rendering, diagrams, and cross-venue search.
+
 # StreamForest: Efficient Online Video Understanding with Persistent Event Memory
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2509.24871](https://arxiv.org/abs/2509.24871)  
 **Code**: [GitHub](https://github.com/MCG-NJU/StreamForest)  
 **Area**: Autonomous Driving / Online Video Understanding
-**Keywords**: streaming video understanding, persistent event memory, memory tree structure, visual token compression, multimodal large language models
+**Keywords**: streaming video understanding, persistent event memory, memory tree structure, visual token compression, multimodal large language models  
+**Web**: [https://en.papernotes.org/NeurIPS2025/autonomous_driving/streamforest_efficient_online_video_understanding_with_persistent_event_memory/](https://en.papernotes.org/NeurIPS2025/autonomous_driving/streamforest_efficient_online_video_understanding_with_persistent_event_memory/)  
 
 ## TL;DR
 

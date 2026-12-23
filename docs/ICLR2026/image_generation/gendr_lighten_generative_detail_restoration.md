@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 13ff672c8932479f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/gendr_lighten_generative_detail_restoration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/gendr_lighten_generative_detail_restoration/) for clean math rendering, diagrams, and cross-venue search.
+
 # GenDR: Lighten Generative Detail Restoration
 
 **Conference**: ICLR 2026  
 **arXiv**: [2503.06790](https://arxiv.org/abs/2503.06790)  
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: One-step super-resolution, latent space expansion, score distillation, VAE 16-channel, consistency distillation
+**Keywords**: One-step super-resolution, latent space expansion, score distillation, VAE 16-channel, consistency distillation  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/gendr_lighten_generative_detail_restoration/](https://en.papernotes.org/ICLR2026/image_generation/gendr_lighten_generative_detail_restoration/)  
 
 ## TL;DR
 GenDR is proposed as a lightweight one-step diffusion super-resolution (SR) model for generative detail restoration. It identifies a fundamental divergence between T2I and SR objectives (T2I requires multi-step + 4-channel latents, whereas SR needs fewer steps + 16-channel latents). The authors build a custom SD2.1-VAE16 base model (0.9B, using REPA for representation alignment to expand latent space without increasing model size) and propose CiD/CiDA consistency score identity distillation (integrating SR-specific priors into score distillation + adversarial learning + representation alignment). The minimalist pipeline, consisting only of UNet and VAE, achieves 77ms inference, outperforming existing SOTAs in both quality and efficiency.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a032e61bf6141426
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/code_intelligence/qimeng-salv_signal-aware_learning_for_verilog_code_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/code_intelligence/qimeng-salv_signal-aware_learning_for_verilog_code_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # QiMeng-SALV: Signal-Aware Learning for Verilog Code Generation
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.19296](https://arxiv.org/abs/2510.19296)  
 **Code**: [GitHub](https://github.com/QiMeng-IPRC/QiMeng-SALV)  
 **Area**: Code Generation / Hardware Design Automation
-**Keywords**: Verilog code generation, signal-level optimization, DPO, AST, reinforcement learning
+**Keywords**: Verilog code generation, signal-level optimization, DPO, AST, reinforcement learning  
+**Web**: [https://en.papernotes.org/NeurIPS2025/code_intelligence/qimeng-salv_signal-aware_learning_for_verilog_code_generation/](https://en.papernotes.org/NeurIPS2025/code_intelligence/qimeng-salv_signal-aware_learning_for_verilog_code_generation/)  
 
 ## TL;DR
 

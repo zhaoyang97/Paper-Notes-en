@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 903f3df72d39f020
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/human_understanding/divide_and_fuse_body_part_mesh_recovery_from_partially_visible_human_images/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/human_understanding/divide_and_fuse_body_part_mesh_recovery_from_partially_visible_human_images/) for clean math rendering, diagrams, and cross-venue search.
+
 # Divide and Fuse: Body Part Mesh Recovery from Partially Visible Human Images
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.09694](https://arxiv.org/abs/2407.09694)  
 **Code**: None  
 **Area**: Human Understanding  
-**Keywords**: Human Mesh Recovery, Partially Visible, Occlusion, Parametric Model, Bottom-Up
+**Keywords**: Human Mesh Recovery, Partially Visible, Occlusion, Parametric Model, Bottom-Up  
+**Web**: [https://en.papernotes.org/ECCV2024/human_understanding/divide_and_fuse_body_part_mesh_recovery_from_partially_visible_human_images/](https://en.papernotes.org/ECCV2024/human_understanding/divide_and_fuse_body_part_mesh_recovery_from_partially_visible_human_images/)  
 
 ## TL;DR
 

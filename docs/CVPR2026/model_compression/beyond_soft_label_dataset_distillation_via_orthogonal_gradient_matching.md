@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: ba1bd94830525b22
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/model_compression/beyond_soft_label_dataset_distillation_via_orthogonal_gradient_matching/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/model_compression/beyond_soft_label_dataset_distillation_via_orthogonal_gradient_matching/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Soft Label: Dataset Distillation via Orthogonal Gradient Matching
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: ba1bd94830525b22
 **Code**: None (Not publicly available)  
 **Area**: Model Compression / Dataset Distillation  
 **Keywords**: Dataset Distillation, Gradient Direction Matching, Singular Vectors, Hard Label, ImageNet-1K  
+**Web**: [https://en.papernotes.org/CVPR2026/model_compression/beyond_soft_label_dataset_distillation_via_orthogonal_gradient_matching/](https://en.papernotes.org/CVPR2026/model_compression/beyond_soft_label_dataset_distillation_via_orthogonal_gradient_matching/)  
 
 ## TL;DR
 Addressing the issue where existing ImageNet-1K dataset distillation methods rely excessively on BN statistics matching and suffer performance collapse without soft labels, this paper argues from a gradient perspective that BN matching only aligns gradient "scales" while ignoring the "directions" that determine training. The authors propose Orthogonal Gradient Matching (OGM), which performs SVD on real/synthetic gradients, forces all singular values to 1 to align only the singular vectors, and utilizes the closed-form gradient of the Least Squares Error (LSE) loss to complete matching during the forward pass. At IPC=10, OGM achieves 47.0% with soft labels and 16.7% with hard labels, significantly surpassing baselines like RDED.

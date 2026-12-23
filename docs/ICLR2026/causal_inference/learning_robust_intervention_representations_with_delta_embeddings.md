@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6c9f8391176781f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/causal_inference/learning_robust_intervention_representations_with_delta_embeddings/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/causal_inference/learning_robust_intervention_representations_with_delta_embeddings/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Robust Intervention Representations with Delta Embeddings
 
 **Conference**: ICLR 2026  
 **arXiv**: [2508.04492](https://arxiv.org/abs/2508.04492)  
 **Code**: [Project Page](https://palimisis.github.io/Learning-Robust-Intervention-Representations-with-Delta-Embeddings/)  
 **Area**: Causal Representation Learning / OOD Generalization  
-**Keywords**: Causal Representation Learning, Delta Embeddings, out-of-distribution, Intervention, Contrastive Learning
+**Keywords**: Causal Representation Learning, Delta Embeddings, out-of-distribution, Intervention, Contrastive Learning  
+**Web**: [https://en.papernotes.org/ICLR2026/causal_inference/learning_robust_intervention_representations_with_delta_embeddings/](https://en.papernotes.org/ICLR2026/causal_inference/learning_robust_intervention_representations_with_delta_embeddings/)  
 
 ## TL;DR
 

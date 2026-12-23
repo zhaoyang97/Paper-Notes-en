@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 654dc128abf19aee
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_nlp/beyond_magic_words_sharpness-aware_prompt_evolving_for_robust_large_language_mod/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_nlp/beyond_magic_words_sharpness-aware_prompt_evolving_for_robust_large_language_mod/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Magic Words: Sharpness-Aware Prompt Evolving for Robust Large Language Models with TARE
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=YEBDvqsniH](https://openreview.net/forum?id=YEBDvqsniH)  
 **Code**: https://github.com/GuanchengWan/TARE  
 **Area**: LLM / NLP (Prompt Optimization)  
-**Keywords**: Prompt Optimization, Textual Sharpness, Sharpness-Aware Minimization, Evolutionary Search, Robustness
+**Keywords**: Prompt Optimization, Textual Sharpness, Sharpness-Aware Minimization, Evolutionary Search, Robustness  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_nlp/beyond_magic_words_sharpness-aware_prompt_evolving_for_robust_large_language_mod/](https://en.papernotes.org/ICLR2026/llm_nlp/beyond_magic_words_sharpness-aware_prompt_evolving_for_robust_large_language_mod/)  
 
 ## TL;DR
 The authors port "Sharpness-Aware Minimization (SAM)" from image/weight space to the discrete textual prompt space, proposing TARE/ATARE: a gradient-free evolutionary framework that "finds the worst paraphrase in the inner layer and selects the most stable neighborhood in the outer layer." This ensures optimized prompts maintain performance under synonymous rewrites, consistently outperforming TextGrad / Revolve across 4 reasoning benchmarks and 5 evaluated models.

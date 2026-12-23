@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1eaaad92510c5c28
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/time_series/v2xpnp_vehicle-to-everything_spatio-temporal_fusion_for_multi-agent_perception_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/time_series/v2xpnp_vehicle-to-everything_spatio-temporal_fusion_for_multi-agent_perception_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # V2XPnP: Vehicle-to-Everything Spatio-Temporal Fusion for Multi-Agent Perception and Prediction
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.01812](https://arxiv.org/abs/2412.01812)  
 **Code**: [mobility-lab.seas.ucla.edu/v2xpnp](https://mobility-lab.seas.ucla.edu/v2xpnp)  
 **Area**: Temporal Prediction / Autonomous Driving
-**Keywords**: Vehicle-to-Everything Collaboration, Spatio-Temporal Fusion, End-to-End Perception and Prediction, V2X Dataset, Transformer
+**Keywords**: Vehicle-to-Everything Collaboration, Spatio-Temporal Fusion, End-to-End Perception and Prediction, V2X Dataset, Transformer  
+**Web**: [https://en.papernotes.org/ICCV2025/time_series/v2xpnp_vehicle-to-everything_spatio-temporal_fusion_for_multi-agent_perception_a/](https://en.papernotes.org/ICCV2025/time_series/v2xpnp_vehicle-to-everything_spatio-temporal_fusion_for_multi-agent_perception_a/)  
 
 ## TL;DR
 

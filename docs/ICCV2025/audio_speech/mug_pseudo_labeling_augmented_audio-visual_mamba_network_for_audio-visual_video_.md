@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8899fe3a995daf86
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/audio_speech/mug_pseudo_labeling_augmented_audio-visual_mamba_network_for_audio-visual_video_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/audio_speech/mug_pseudo_labeling_augmented_audio-visual_mamba_network_for_audio-visual_video_/) for clean math rendering, diagrams, and cross-venue search.
+
 # MUG: Pseudo Labeling Augmented Audio-Visual Mamba Network for Audio-Visual Video Parsing
 
 **Conference**: ICCV 2025
 **arXiv**: [2507.01384](https://arxiv.org/abs/2507.01384)  
 **Code**: [https://github.com/WangLY136/MUG](https://github.com/WangLY136/MUG)  
 **Area**: Audio-Visual Understanding
-**Keywords**: Audio-visual video parsing, Mamba, pseudo labels, data augmentation, weakly supervised learning
+**Keywords**: Audio-visual video parsing, Mamba, pseudo labels, data augmentation, weakly supervised learning  
+**Web**: [https://en.papernotes.org/ICCV2025/audio_speech/mug_pseudo_labeling_augmented_audio-visual_mamba_network_for_audio-visual_video_/](https://en.papernotes.org/ICCV2025/audio_speech/mug_pseudo_labeling_augmented_audio-visual_mamba_network_for_audio-visual_video_/)  
 
 ## TL;DR
 

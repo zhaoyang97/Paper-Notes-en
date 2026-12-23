@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cecd4299a9abb9cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_pretraining/different_layers_different_manifolds_module-wise_weight-space_geometry_in_transf/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_pretraining/different_layers_different_manifolds_module-wise_weight-space_geometry_in_transf/) for clean math rendering, diagrams, and cross-venue search.
+
 # Different Layers, Different Manifolds: Module-Wise Weight-Space Geometry in Transformer Optimization
 
 **Conference**: ICML2026 (Workshop on Weight-Space Symmetries)  
 **arXiv**: [2606.13276](https://arxiv.org/abs/2606.13276)  
 **Code**: https://github.com/kiratoyoshihara/module-wise-manifold-muon  
 **Area**: LLM Pre-training / Optimizer Geometry  
-**Keywords**: Manifold Muon, Stiefel Manifold, DGram Constraint, Singular Value Swelling, Softmax Saturation
+**Keywords**: Manifold Muon, Stiefel Manifold, DGram Constraint, Singular Value Swelling, Softmax Saturation  
+**Web**: [https://en.papernotes.org/ICML2026/llm_pretraining/different_layers_different_manifolds_module-wise_weight-space_geometry_in_transf/](https://en.papernotes.org/ICML2026/llm_pretraining/different_layers_different_manifolds_module-wise_weight-space_geometry_in_transf/)  
 
 ## TL;DR
 This workshop paper systematically compares "module-wise manifold constraint" schemes during GPT-2 small pre-training. It discovers that applying strong spectral constraints (Stiefel) to Attention layers while applying weak constraints (DGram) to MLP layers achieves the best performance. Conversely, training Attention layers with DGram leads to divergence, for which the authors provide a mechanistic explanation: "Singular value swelling $\rightarrow$ Logit inflation $\rightarrow$ Softmax saturation $\rightarrow$ Gradient degradation."

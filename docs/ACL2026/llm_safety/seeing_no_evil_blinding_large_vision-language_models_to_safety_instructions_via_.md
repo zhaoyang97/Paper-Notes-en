@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8747eec19a82a78a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/seeing_no_evil_blinding_large_vision-language_models_to_safety_instructions_via_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/seeing_no_evil_blinding_large_vision-language_models_to_safety_instructions_via_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Seeing No Evil: Blinding Large Vision-Language Models to Safety Instructions via Adversarial Attention Hijacking
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.10299](https://arxiv.org/abs/2604.10299)  
 **Code**: [github.com/Landsayy/AttentionJailbreak](https://github.com/Landsayy/AttentionJailbreak)  
 **Area**: Multimodal VLM  
-**Keywords**: Visual Jailbreaking Attack, Attention Manipulation, Safety Alignment, Gradient Conflict, Large Vision-Language Models
+**Keywords**: Visual Jailbreaking Attack, Attention Manipulation, Safety Alignment, Gradient Conflict, Large Vision-Language Models  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/seeing_no_evil_blinding_large_vision-language_models_to_safety_instructions_via_/](https://en.papernotes.org/ACL2026/llm_safety/seeing_no_evil_blinding_large_vision-language_models_to_safety_instructions_via_/)  
 
 ## TL;DR
 

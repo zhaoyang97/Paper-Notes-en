@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 019e20b16d52b39a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/audio_speech/deformtrace_a_deformable_state_space_model_with_relay_tokens_for_temporal_forger/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/audio_speech/deformtrace_a_deformable_state_space_model_with_relay_tokens_for_temporal_forger/) for clean math rendering, diagrams, and cross-venue search.
+
 # DeformTrace: A Deformable State Space Model with Relay Tokens for Temporal Forgery Localization
 
 **Conference**: AAAI2026  
 **arXiv**: [2603.04882](https://arxiv.org/abs/2603.04882)  
 **Code**: To be confirmed  
 **Area**: Audio & Speech  
-**Keywords**: Temporal Forgery Localization, State Space Model, Deformable Mechanism, Relay Token, Deepfake Detection
+**Keywords**: Temporal Forgery Localization, State Space Model, Deformable Mechanism, Relay Token, Deepfake Detection  
+**Web**: [https://en.papernotes.org/AAAI2026/audio_speech/deformtrace_a_deformable_state_space_model_with_relay_tokens_for_temporal_forger/](https://en.papernotes.org/AAAI2026/audio_speech/deformtrace_a_deformable_state_space_model_with_relay_tokens_for_temporal_forger/)  
 
 ## TL;DR
 DeformTrace is proposed, introducing deformable dynamic receptive fields and a relay token mechanism into the State Space Model (SSM). By combining the global modeling capabilities of Transformers with the efficient inference of SSMs, it achieves SOTA accuracy and significant efficiency improvements in temporal forgery localization.

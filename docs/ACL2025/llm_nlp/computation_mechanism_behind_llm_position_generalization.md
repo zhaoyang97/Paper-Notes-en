@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 66f37239b9015d22
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/computation_mechanism_behind_llm_position_generalization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/computation_mechanism_behind_llm_position_generalization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Computation Mechanism Behind LLM Position Generalization
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.13305](https://arxiv.org/abs/2503.13305)  
 **Code**: None  
 **Area**: LLM Theory  
-**Keywords**: position generalization, attention mechanism, RoPE, disentanglement, length generalization
+**Keywords**: position generalization, attention mechanism, RoPE, disentanglement, length generalization  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/computation_mechanism_behind_llm_position_generalization/](https://en.papernotes.org/ACL2025/llm_nlp/computation_mechanism_behind_llm_position_generalization/)  
 
 ## TL;DR
 Reveals that LLM attention logits learn an approximate arithmetic additive disentanglement of positional correlation and semantic importance ($W_{i,j} \approx f(\mathbf{q}, i-j) + g(\mathbf{q}, \mathbf{k})$ with a linear correlation of 0.959). It discovers the intermediate representation patterns that enable this disentanglement and uses them to explain LLMs' tolerance to positional permutation and their length generalization capabilities.

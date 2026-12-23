@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 096b98f058566922
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/beyond_itinerary_planning-a_real-world_benchmark_for_multi-turn_and_tool-using_t/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/beyond_itinerary_planning-a_real-world_benchmark_for_multi-turn_and_tool-using_t/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Itinerary Planning: A Real-World Benchmark for Multi-Turn and Tool-Using Travel Tasks
 
 **Conference**: ACL 2026  
 **arXiv**: [2512.22673](https://arxiv.org/abs/2512.22673)  
 **Code**: [GitHub](https://github.com/small-xiangcheng/TravelBench)  
 **Area**: Recommendation Systems  
-**Keywords**: Travel planning benchmark, tool usage, multi-turn dialogue, implicit preferences, unsolvable tasks
+**Keywords**: Travel planning benchmark, tool usage, multi-turn dialogue, implicit preferences, unsolvable tasks  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/beyond_itinerary_planning-a_real-world_benchmark_for_multi-turn_and_tool-using_t/](https://en.papernotes.org/ACL2026/llm_evaluation/beyond_itinerary_planning-a_real-world_benchmark_for_multi-turn_and_tool-using_t/)  
 
 ## TL;DR
 

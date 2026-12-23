@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d4c85c0acab534fb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_reasoning/geogrambench_benchmarking_the_geometric_program_reasoning_in_modern_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_reasoning/geogrambench_benchmarking_the_geometric_program_reasoning_in_modern_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeoGramBench: Benchmarking the Geometric Program Reasoning in Modern LLMs
 
 **Conference**: ICLR 2026  
 **arXiv**: [2505.17653](https://arxiv.org/abs/2505.17653)  
 **Code**: [GitHub](https://github.com/LiAuto-DSR/GeoGramBench)  
 **Area**: LLM Reasoning  
-**Keywords**: Geometric Reasoning, Program-to-Geometry, Benchmark, Spatial Reasoning, Asymptote Code
+**Keywords**: Geometric Reasoning, Program-to-Geometry, Benchmark, Spatial Reasoning, Asymptote Code  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_reasoning/geogrambench_benchmarking_the_geometric_program_reasoning_in_modern_llms/](https://en.papernotes.org/ICLR2026/llm_reasoning/geogrambench_benchmarking_the_geometric_program_reasoning_in_modern_llms/)  
 
 ## TL;DR
 

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 566f714a3db01990
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/who_matters_matters_agent-specific_conservative_offline_marl/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/who_matters_matters_agent-specific_conservative_offline_marl/) for clean math rendering, diagrams, and cross-venue search.
+
 # Who Matters Matters: Agent-Specific Conservative Offline MARL
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=oWzLIDYime](https://openreview.net/forum?id=oWzLIDYime)  
 **Area**: Reinforcement Learning / Offline Multi-Agent  
-**Keywords**: Offline MARL, Conservatism Allocation, Value Decomposition, Heterogeneous Agents, Credit Assignment
+**Keywords**: Offline MARL, Conservatism Allocation, Value Decomposition, Heterogeneous Agents, Credit Assignment  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/who_matters_matters_agent-specific_conservative_offline_marl/](https://en.papernotes.org/ICLR2026/reinforcement_learning/who_matters_matters_agent-specific_conservative_offline_marl/)  
 
 ## TL;DR
 Addressing the "one-size-fits-all" conservatism applied to all agents in offline MARL, this paper proposes OMCDA: it decouples the Q-function into "reward" and "policy divergence" components, then dynamically allocates conservatism to each agent based on its influence on system returns. This allows high-influence agents to deviate more from the behavior policy while keeping low-influence agents cautious, consistently outperforming existing offline MARL methods on MuJoCo and SMAC.

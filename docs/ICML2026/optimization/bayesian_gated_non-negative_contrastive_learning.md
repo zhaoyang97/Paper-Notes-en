@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: c8950398823e3425
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/optimization/bayesian_gated_non-negative_contrastive_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/optimization/bayesian_gated_non-negative_contrastive_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bayesian Gated Non-Negative Contrastive Learning
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: c8950398823e3425
 **Code**: https://github.com/Cui-Peng-624/BayesNCL  
 **Area**: Self-Supervised/Representation Learning  
 **Keywords**: Contrastive Learning, Non-Negative Representation, Bayesian Gating, Semantic Decoupling, Interpretability  
+**Web**: [https://en.papernotes.org/ICML2026/optimization/bayesian_gated_non-negative_contrastive_learning/](https://en.papernotes.org/ICML2026/optimization/bayesian_gated_non-negative_contrastive_learning/)  
 
 ## TL;DR
 Addressing the optimization conflict (gradient oscillation) caused by shared background features in Non-Negative Contrastive Learning (NCL), BayesNCL is proposed. By learning a Bernoulli distribution for each feature dimension via a Bayesian gating head to dynamically filter high-frequency public features, it achieves a 142.1% improvement in semantic consistency on ImageNet-100 without sacrificing downstream accuracy.

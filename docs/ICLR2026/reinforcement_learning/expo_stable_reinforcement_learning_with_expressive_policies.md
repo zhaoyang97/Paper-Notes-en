@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 88c56f62e9af1bf0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/expo_stable_reinforcement_learning_with_expressive_policies/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/expo_stable_reinforcement_learning_with_expressive_policies/) for clean math rendering, diagrams, and cross-venue search.
+
 # EXPO: Stable Reinforcement Learning with Expressive Policies
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 88c56f62e9af1bf0
 **Code**: [github.com/pd-perry/EXPO](https://github.com/pd-perry/EXPO)  
 **Area**: reinforcement learning  
 **Keywords**: expressive policies, diffusion policy, online RL fine-tuning, Offline-to-Online, value maximization, action editing  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/expo_stable_reinforcement_learning_with_expressive_policies/](https://en.papernotes.org/ICLR2026/reinforcement_learning/expo_stable_reinforcement_learning_with_expressive_policies/)  
 
 ## TL;DR
 Starting from offline data and optionally a pretrained expressive policy, EXPO trains the base policy by imitation, uses a lightweight Gaussian policy to edit actions for higher Q-values, and selects the highest-value candidate at runtime. This avoids backpropagating value gradients through the diffusion or flow-matching denoising chain and improves sample efficiency in online RL fine-tuning by 2–3×.

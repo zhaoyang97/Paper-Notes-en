@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 963292f380a1d04f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/multimodal_vlm/lamra_large_multimodal_model_as_your_advanced_retrieval_assistant/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/multimodal_vlm/lamra_large_multimodal_model_as_your_advanced_retrieval_assistant/) for clean math rendering, diagrams, and cross-venue search.
+
 # LamRA: Large Multimodal Model as Your Advanced Retrieval Assistant
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.01720](https://arxiv.org/abs/2412.01720)  
 **Code**: [https://github.com/Code-kunkun/LamRA](https://github.com/Code-kunkun/LamRA)  
 **Area**: Information Retrieval  
-**Keywords**: Multimodal Retrieval, Large Multimodal Models, General Retrieval, Reranking, LoRA Fine-Tuning
+**Keywords**: Multimodal Retrieval, Large Multimodal Models, General Retrieval, Reranking, LoRA Fine-Tuning  
+**Web**: [https://en.papernotes.org/CVPR2025/multimodal_vlm/lamra_large_multimodal_model_as_your_advanced_retrieval_assistant/](https://en.papernotes.org/CVPR2025/multimodal_vlm/lamra_large_multimodal_model_as_your_advanced_retrieval_assistant/)  
 
 ## TL;DR
 Transforms a generative Large Multimodal Model (LMM) into a general multimodal retriever and reranker. By utilizing a two-stage training process (language pre-training and multimodal instruction tuning) along with joint pointwise/listwise reranking training, introducing lightweight LoRA modules allows it to significantly outperform dual-encoder approaches across 16 retrieval tasks and show strong generalization capability on 10 unseen datasets.

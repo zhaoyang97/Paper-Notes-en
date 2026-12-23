@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5123c6529fd09fd9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_efficiency/structkv_preserving_the_structural_skeleton_for_scalable_long-context_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_efficiency/structkv_preserving_the_structural_skeleton_for_scalable_long-context_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # StructKV: Preserving the Structural Skeleton for Scalable Long-Context Inference
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.06746](https://arxiv.org/abs/2604.06746)  
 **Code**: None  
 **Area**: Model Efficiency / KV Cache Compression  
-**Keywords**: KV Cache Compression, Long-Context Inference, Global In-Degree Centrality, Dynamic Pivot Detection, Structural Propagation
+**Keywords**: KV Cache Compression, Long-Context Inference, Global In-Degree Centrality, Dynamic Pivot Detection, Structural Propagation  
+**Web**: [https://en.papernotes.org/ACL2026/llm_efficiency/structkv_preserving_the_structural_skeleton_for_scalable_long-context_inference/](https://en.papernotes.org/ACL2026/llm_efficiency/structkv_preserving_the_structural_skeleton_for_scalable_long-context_inference/)  
 
 ## TL;DR
 

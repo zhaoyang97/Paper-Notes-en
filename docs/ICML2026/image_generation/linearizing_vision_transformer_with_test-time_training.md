@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 43730dfe592bb635
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/linearizing_vision_transformer_with_test-time_training/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/linearizing_vision_transformer_with_test-time_training/) for clean math rendering, diagrams, and cross-venue search.
+
 # Linearizing Vision Transformer with Test-Time Training
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.02772](https://arxiv.org/abs/2605.02772)  
 **Code**: Not yet released  
 **Area**: Image Generation / Vision Transformer / Linear Attention / Stable Diffusion Acceleration  
-**Keywords**: Test-Time Training, Linear Attention, Weight Inheritance, Instance Normalization, DiT Acceleration
+**Keywords**: Test-Time Training, Linear Attention, Weight Inheritance, Instance Normalization, DiT Acceleration  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/linearizing_vision_transformer_with_test-time_training/](https://en.papernotes.org/ICML2026/image_generation/linearizing_vision_transformer_with_test-time_training/)  
 
 ## TL;DR
 The authors discover that a two-layer TTT inner model is structurally equivalent to Softmax attention (where Softmax can be viewed as a two-layer dynamic MLP). This facilitates direct weight inheritance of Q/K/V/MLP. By incorporating key Instance Normalization for shift-invariance and depthwise convolutions on Q/K for locality, they linearized and accelerated Stable Diffusion 3.5 by 1.32×–1.47× with only 1 hour of fine-tuning.

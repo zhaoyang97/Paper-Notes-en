@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 2658f52576cbb1fa
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_agent/opponent_shaping_in_llm_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_agent/opponent_shaping_in_llm_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Opponent Shaping in LLM Agents
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=yJoHTqUNry](https://openreview.net/forum?id=yJoHTqUNry)  
 **Code**: https://github.com/martaemili/shape-llm  
 **Area**: LLM Agent / Multi-Agent / Game Theory  
-**Keywords**: Opponent Shaping, Multi-Agent Reinforcement Learning (MARL), LLM Agent, Iterated Matrix Games, PPO
+**Keywords**: Opponent Shaping, Multi-Agent Reinforcement Learning (MARL), LLM Agent, Iterated Matrix Games, PPO  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_agent/opponent_shaping_in_llm_agents/](https://en.papernotes.org/ICLR2026/llm_agent/opponent_shaping_in_llm_agents/)  
 
 ## TL;DR
 This paper presents the first investigation of "opponent shaping" between LLM Agents, introducing ShapeLLM—a model-free shaping algorithm trained via PPO. By compressing "history" and "context" into structured natural language prompts, ShapeLLM demonstrates that LLM Agents can actively manipulate an opponent's learning dynamics to lead them toward exploitable equilibria (maximizing individual gain in competitive games) or foster cooperation to enhance collective welfare.

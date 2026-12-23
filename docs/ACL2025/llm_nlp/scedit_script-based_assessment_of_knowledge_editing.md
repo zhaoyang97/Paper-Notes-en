@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: f0bc93b720ab28a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/scedit_script-based_assessment_of_knowledge_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/scedit_script-based_assessment_of_knowledge_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # ScEdit: Script-based Assessment of Knowledge Editing
 
 **Conference**: ACL 2025  
 **arXiv**: [2505.23291](https://arxiv.org/abs/2505.23291)  
 **Code**: Yes ([https://github.com/asdfo123/ScEdit](https://github.com/asdfo123/ScEdit))  
 **Area**: LLM (Other)  
-**Keywords**: Knowledge Editing, Script Generation, Evaluation Benchmark, Procedural Reasoning, Text-level Evaluation
+**Keywords**: Knowledge Editing, Script Generation, Evaluation Benchmark, Procedural Reasoning, Text-level Evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/scedit_script-based_assessment_of_knowledge_editing/](https://en.papernotes.org/ACL2025/llm_nlp/scedit_script-based_assessment_of_knowledge_editing/)  
 
 ## TL;DR
 

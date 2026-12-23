@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d9b2d81e797995b1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/multimodal_vlm/cartbench_evaluating_vision-language_models_on_chinese_art_understanding_interpr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/multimodal_vlm/cartbench_evaluating_vision-language_models_on_chinese_art_understanding_interpr/) for clean math rendering, diagrams, and cross-venue search.
+
 # CArtBench: Evaluating Vision-Language Models on Chinese Art Understanding, Interpretation, and Authenticity
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.11632](https://arxiv.org/abs/2604.11632)  
 **Code**: [https://github.com/Big-Sid/CARTBENCH-Chinese-Artwork-Benchmark](https://github.com/Big-Sid/CARTBENCH-Chinese-Artwork-Benchmark)  
 **Area**: Multimodal VLM/Cultural Understanding  
-**Keywords**: Chinese Art, Museum Benchmark, Vision-Language Models, Appreciation Ability, Authenticity Discrimination
+**Keywords**: Chinese Art, Museum Benchmark, Vision-Language Models, Appreciation Ability, Authenticity Discrimination  
+**Web**: [https://en.papernotes.org/ACL2026/multimodal_vlm/cartbench_evaluating_vision-language_models_on_chinese_art_understanding_interpr/](https://en.papernotes.org/ACL2026/multimodal_vlm/cartbench_evaluating_vision-language_models_on_chinese_art_understanding_interpr/)  
 
 ## TL;DR
 

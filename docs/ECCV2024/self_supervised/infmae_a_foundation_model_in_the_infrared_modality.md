@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e7062da5ae7f0a5e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/self_supervised/infmae_a_foundation_model_in_the_infrared_modality/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/self_supervised/infmae_a_foundation_model_in_the_infrared_modality/) for clean math rendering, diagrams, and cross-venue search.
+
 # InfMAE: A Foundation Model in the Infrared Modality
 
 **Conference**: ECCV 2024  
 **arXiv**: [2402.00407](https://arxiv.org/abs/2402.00407)  
 **Code**: None  
 **Area**: Self-Supervised Learning / Infrared Vision  
-**Keywords**: Infrared Foundation Model, Masked Autoencoder, Information-Aware Masking, Multi-Scale Encoder, Self-Supervised Pre-training
+**Keywords**: Infrared Foundation Model, Masked Autoencoder, Information-Aware Masking, Multi-Scale Encoder, Self-Supervised Pre-training  
+**Web**: [https://en.papernotes.org/ECCV2024/self_supervised/infmae_a_foundation_model_in_the_infrared_modality/](https://en.papernotes.org/ECCV2024/self_supervised/infmae_a_foundation_model_in_the_infrared_modality/)  
 
 ## TL;DR
 

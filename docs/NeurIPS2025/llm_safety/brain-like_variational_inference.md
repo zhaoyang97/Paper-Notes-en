@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 033f39a452fad992
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_safety/brain-like_variational_inference/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_safety/brain-like_variational_inference/) for clean math rendering, diagrams, and cross-venue search.
+
 # Brain-like Variational Inference
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2410.19315](https://arxiv.org/abs/2410.19315)  
 **Code**: [hadivafaii/IterativeVAE](https://github.com/hadivafaii/IterativeVAE)  
 **Area**: Safety  
-**Keywords**: variational inference, spiking neural network, predictive coding, free energy, Poisson VAE
+**Keywords**: variational inference, spiking neural network, predictive coding, free energy, Poisson VAE  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_safety/brain-like_variational_inference/](https://en.papernotes.org/NeurIPS2025/llm_safety/brain-like_variational_inference/)  
 
 ## TL;DR
 This paper proposes the FOND framework (Free energy Online Natural-gradient Dynamics), which derives spiking neural network inference dynamics from first principles via free energy minimization, and implements iPVAE (iterative Poisson VAE). iPVAE outperforms standard VAEs and predictive coding models in reconstruction–sparsity trade-off, biological plausibility, and OOD generalization.

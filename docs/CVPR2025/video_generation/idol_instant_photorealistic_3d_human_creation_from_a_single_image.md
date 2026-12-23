@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4314ae733130b6d5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/video_generation/idol_instant_photorealistic_3d_human_creation_from_a_single_image/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/video_generation/idol_instant_photorealistic_3d_human_creation_from_a_single_image/) for clean math rendering, diagrams, and cross-venue search.
+
 # IDOL: Instant Photorealistic 3D Human Creation from a Single Image
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.14963](https://arxiv.org/abs/2412.14963)  
 **Code**: [https://yiyuzhuang.github.io/IDOL/](https://yiyuzhuang.github.io/IDOL/)  
 **Area**: Video Generation  
-**Keywords**: Single-image human reconstruction, 3D Gaussian Splatting, SMPL-X, Large-scale dataset, Feed-forward reconstruction
+**Keywords**: Single-image human reconstruction, 3D Gaussian Splatting, SMPL-X, Large-scale dataset, Feed-forward reconstruction  
+**Web**: [https://en.papernotes.org/CVPR2025/video_generation/idol_instant_photorealistic_3d_human_creation_from_a_single_image/](https://en.papernotes.org/CVPR2025/video_generation/idol_instant_photorealistic_3d_human_creation_from_a_single_image/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 0f751e4fbc2d87c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/localization_slam/aergs-slam_auto-exposure-robust_stereo_3d_gaussian_splatting_slam/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/localization_slam/aergs-slam_auto-exposure-robust_stereo_3d_gaussian_splatting_slam/) for clean math rendering, diagrams, and cross-venue search.
+
 # AERGS-SLAM: Auto-Exposure-Robust Stereo 3D Gaussian Splatting SLAM
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 0f751e4fbc2d87c1
 **Code**: https://github.com/zzy-2021/AERGS-SLAM  
 **Area**: Geometric Matching & Localization  
 **Keywords**: 3D Gaussian Splatting, SLAM, Auto-Exposure, Camera Response Function, Decoupled Localization  
+**Web**: [https://en.papernotes.org/CVPR2026/localization_slam/aergs-slam_auto-exposure-robust_stereo_3d_gaussian_splatting_slam/](https://en.papernotes.org/CVPR2026/localization_slam/aergs-slam_auto-exposure-robust_stereo_3d_gaussian_splatting_slam/)  
 
 ## TL;DR
 Addressing the issue where image appearance drift caused by camera Auto-Exposure (AE) in real-world scenes destroys the photometric consistency of 3DGS, AERGS-SLAM introduces a Camera Exposure Network (CEN) that decouples the "rendered radiance map" from the "exposure process." Combined with learned illumination-robust feature localization and temporal-aware coarse-to-fine optimization, it produces the first decoupled 3DGS SLAM robust to exposure variations. It outperforms existing baselines in both localization accuracy and high-fidelity reconstruction, while rendering nearly 10x faster than HDR-GS.

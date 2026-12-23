@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 88c1988aed4a3548
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/others/modeling_the_visual_ambiguity_of_human_sketches/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/others/modeling_the_visual_ambiguity_of_human_sketches/) for clean math rendering, diagrams, and cross-venue search.
+
 # Modeling the Visual Ambiguity of Human Sketches
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_Modeling_the_Visual_Ambiguity_of_Human_Sketches_CVPR_2026_paper.html)  
 **Code**: TBD  
 **Area**: Sketch Understanding / Cross-modal Retrieval  
-**Keywords**: Sketch Visual Ambiguity, Zero-shot Sketch-based Image Retrieval (ZS-SBIR), Noisy Supervision, Elastic Matching, Shape-Texture Decoupling
+**Keywords**: Sketch Visual Ambiguity, Zero-shot Sketch-based Image Retrieval (ZS-SBIR), Noisy Supervision, Elastic Matching, Shape-Texture Decoupling  
+**Web**: [https://en.papernotes.org/CVPR2026/others/modeling_the_visual_ambiguity_of_human_sketches/](https://en.papernotes.org/CVPR2026/others/modeling_the_visual_ambiguity_of_human_sketches/)  
 
 ## TL;DR
 This paper points out that **visual ambiguity**, where "one sketch corresponds to multiple plausible images," can degrade sketch-image matching training. It proposes **AmbiScore**, calculated using CLIP, to quantify the ambiguity of each sketch-image pair. The **DisAmb** framework is introduced to explicitly model and eliminate ambiguity through Elastic Matching (dynamically adjusting supervision strength based on ambiguity) and Purified Matching (using Grounded SAM masks for shape jigsaw and texture swapping). The method significantly advances SOTA on ZS-SBIR / FG-ZS-SBIR without increasing inference overhead.

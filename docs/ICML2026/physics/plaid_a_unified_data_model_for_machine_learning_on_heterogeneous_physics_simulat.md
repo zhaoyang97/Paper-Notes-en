@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4a2081a202f571f6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/physics/plaid_a_unified_data_model_for_machine_learning_on_heterogeneous_physics_simulat/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/physics/plaid_a_unified_data_model_for_machine_learning_on_heterogeneous_physics_simulat/) for clean math rendering, diagrams, and cross-venue search.
+
 # PLAID: A Unified Data Model for Machine Learning on Heterogeneous Physics Simulations
 
 **Conference**: ICML 2026  
 **arXiv**: [2505.02974](https://arxiv.org/abs/2505.02974)  
 **Code**: https://github.com/PLAID-lib/plaid (Available)  
 **Area**: Physics & Scientific Computing  
-**Keywords**: Physics-ML, Heterogeneous Meshes, Surrogate Models, Data Standards, Benchmarking
+**Keywords**: Physics-ML, Heterogeneous Meshes, Surrogate Models, Data Standards, Benchmarking  
+**Web**: [https://en.papernotes.org/ICML2026/physics/plaid_a_unified_data_model_for_machine_learning_on_heterogeneous_physics_simulat/](https://en.papernotes.org/ICML2026/physics/plaid_a_unified_data_model_for_machine_learning_on_heterogeneous_physics_simulat/)  
 
 ## TL;DR
 PLAID proposes a unified data model and open-source library for heterogeneous physical simulation data, releasing six industrial-grade datasets covering structural mechanics and CFD alongside reproducible benchmarks. It transforms real-world "variable mesh, variable topology, and variable dimension" simulation data into standardized benchmarks accessible to the machine learning community.

@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: ce0ab97fd55b34d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/self_supervised/trust-calibrated_collaborative_learning_for_long-tailed_visual_recognition/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/self_supervised/trust-calibrated_collaborative_learning_for_long-tailed_visual_recognition/) for clean math rendering, diagrams, and cross-venue search.
+
 # Trust-calibrated Collaborative Learning for Long-Tailed Visual Recognition
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Zhou_Trust-calibrated_Collaborative_Learning_for_Long-Tailed_Visual_Recognition_CVPR_2026_paper.html)  
 **Area**: Long-Tailed Visual Recognition / Multi-Expert Collaborative Learning  
-**Keywords**: Long-Tailed Recognition, Multi-Expert Models, Mutual Distillation, Trust Calibration, Consensus Error Correction
+**Keywords**: Long-Tailed Recognition, Multi-Expert Models, Mutual Distillation, Trust Calibration, Consensus Error Correction  
+**Web**: [https://en.papernotes.org/CVPR2026/self_supervised/trust-calibrated_collaborative_learning_for_long-tailed_visual_recognition/](https://en.papernotes.org/CVPR2026/self_supervised/trust-calibrated_collaborative_learning_for_long-tailed_visual_recognition/)  
 
 ## TL;DR
 Addressing the issues in multi-expert "mutual distillation" for long-tailed recognition—where errors from a single expert propagate to the entire group (bias propagation) or the entire group collectively confirms errors with high confidence (error consolidation)—this paper proposes TCL. It employs a "Knowledge Quality Gate + Tail-Class Knowledge Compensation" to ensure only correct experts propagate knowledge while amplifying rare correct insights. Furthermore, a "Consensus Error Calibration" module detects and suppresses high-confidence negative classes agreed upon by all experts, improving CIFAR100-LT Top-1 accuracy from 57.2% to 58.7%.

@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 9194384249f2e1ca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/mutualvpr_a_mutual_learning_framework_for_resolving_supervision_inconsistencies_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/mutualvpr_a_mutual_learning_framework_for_resolving_supervision_inconsistencies_/) for clean math rendering, diagrams, and cross-venue search.
+
 # MutualVPR: A Mutual Learning Framework for Resolving Supervision Inconsistencies via Adaptive Clustering
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2412.09199](https://arxiv.org/abs/2412.09199)  
 **Code**: [Available](https://github.com/Gucci233/MutualVPR)  
 **Area**: Visual Localization / Image Retrieval
-**Keywords**: Visual Place Recognition, Adaptive Clustering, Mutual Learning, Supervision Consistency, DINOv2
+**Keywords**: Visual Place Recognition, Adaptive Clustering, Mutual Learning, Supervision Consistency, DINOv2  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/mutualvpr_a_mutual_learning_framework_for_resolving_supervision_inconsistencies_/](https://en.papernotes.org/NeurIPS2025/others/mutualvpr_a_mutual_learning_framework_for_resolving_supervision_inconsistencies_/)  
 
 ## TL;DR
 

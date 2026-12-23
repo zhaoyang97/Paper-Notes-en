@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e6c3cda5c696fd0f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/vlm_efficiency/mminference_accelerating_pre-filling_for_long-context_vlms_via_modality-aware_pe/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/vlm_efficiency/mminference_accelerating_pre-filling_for_long-context_vlms_via_modality-aware_pe/) for clean math rendering, diagrams, and cross-venue search.
+
 # MMInference: Accelerating Pre-filling for Long-Context VLMs via Modality-Aware Permutation Sparse Attention
 
 **Conference**: ICML 2025  
 **arXiv**: [2504.16083](https://arxiv.org/abs/2504.16083)  
 **Code**: [https://aka.ms/MMInference](https://aka.ms/MMInference)  
 **Area**: multimodal_vlm (long-context VLM inference acceleration)  
-**Keywords**: long-context VLM, prefill acceleration, dynamic sparse attention, modality boundary, Grid Pattern
+**Keywords**: long-context VLM, prefill acceleration, dynamic sparse attention, modality boundary, Grid Pattern  
+**Web**: [https://en.papernotes.org/ICML2025/vlm_efficiency/mminference_accelerating_pre-filling_for_long-context_vlms_via_modality-aware_pe/](https://en.papernotes.org/ICML2025/vlm_efficiency/mminference_accelerating_pre-filling_for_long-context_vlms_via_modality-aware_pe/)  
 
 ## TL;DR
 This paper proposes MMInference, which accelerates the prefill stage of long-context VLMs by up to $8.3\times$ in a $1\text{M}$ token scenario without modifying model weights or fine-tuning, while maintaining task accuracy. This is achieved via "modality-aware permutation sparse attention + head-level offline pattern search + online dynamic indexing + customized GPU kernels."

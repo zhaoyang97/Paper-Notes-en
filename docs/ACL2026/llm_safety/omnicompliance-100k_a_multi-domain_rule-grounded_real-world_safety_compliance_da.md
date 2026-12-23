@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8d60d263f4038663
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/omnicompliance-100k_a_multi-domain_rule-grounded_real-world_safety_compliance_da/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/omnicompliance-100k_a_multi-domain_rule-grounded_real-world_safety_compliance_da/) for clean math rendering, diagrams, and cross-venue search.
+
 # OmniCompliance-100K: A Multi-Domain Rule-Grounded Real-World Safety Compliance Dataset
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2603.13933](https://arxiv.org/abs/2603.13933)  
 **Code**: [GitHub](https://github.com/HKUST-KnowComp/OmniCompliance-100K)  
 **Area**: Safety  
-**Keywords**: safety compliance, real-world case dataset, multi-domain regulations, Web search agent, LLM benchmark
+**Keywords**: safety compliance, real-world case dataset, multi-domain regulations, Web search agent, LLM benchmark  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/omnicompliance-100k_a_multi-domain_rule-grounded_real-world_safety_compliance_da/](https://en.papernotes.org/ACL2026/llm_safety/omnicompliance-100k_a_multi-domain_rule-grounded_real-world_safety_compliance_da/)  
 
 ## TL;DR
 

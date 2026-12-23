@@ -13,6 +13,9 @@ tags:
   - "KV Cache Reuse"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_agent/self-compacting_language_model_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_agent/self-compacting_language_model_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Self-Compacting Language Model Agents
 
 **Conference**: NeurIPS 2026  
@@ -20,7 +23,8 @@ tags:
 **Paper**: [https://arxiv.org/abs/2606.23525](https://arxiv.org/abs/2606.23525)  
 **Code**: [https://github.com/tianjianl/selfcompact](https://github.com/tianjianl/selfcompact)  
 **Area**: LLM Agent  
-**Keywords**: Context Compaction, Agent Scaffold, Context Rot, Adaptive Summarization, KV Cache Reuse
+**Keywords**: Context Compaction, Agent Scaffold, Context Rot, Adaptive Summarization, KV Cache Reuse  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_agent/self-compacting_language_model_agents/](https://en.papernotes.org/NeurIPS2026/llm_agent/self-compacting_language_model_agents/)  
 
 ## TL;DR
 Introduces SelfCompact, a training-free adaptive context compaction scaffold that pairs an inline summarization tool with a lightweight rubric probe, enabling models to autonomously identify closed reasoning units and compact trajectories, cutting token costs by 30–70% while improving reasoning accuracy.

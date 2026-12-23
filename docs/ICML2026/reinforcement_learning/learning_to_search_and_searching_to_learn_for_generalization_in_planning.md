@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: fe86c2388a3b8db3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/learning_to_search_and_searching_to_learn_for_generalization_in_planning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/learning_to_search_and_searching_to_learn_for_generalization_in_planning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Search and Searching to Learn for Generalization in Planning
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: fe86c2388a3b8db3
 **Code**: https://github.com/maichmueller/generalized-search-for-planning  
 **Area**: Reinforcement Learning / Classical Planning / Relational GNN  
 **Keywords**: Generalized Planning, WA* Search, Q-learning, R-GNN, Zero-shot Scale Generalization  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/learning_to_search_and_searching_to_learn_for_generalization_in_planning/](https://en.papernotes.org/ICML2026/reinforcement_learning/learning_to_search_and_searching_to_learn_for_generalization_in_planning/)  
 
 ## TL;DR
 This paper proposes GSP: a "self-improving generalized planner" that integrates Weighted A* best-first search and Q-learning within a unified loop, using Relational Graph Neural Networks (R-GNN) to represent $Q_\theta(s,a)$. By training only on small-scale instances, it achieves zero-shot generalization to instances over ten times larger (e.g., from $\le$ 30 blocks to 488 blocks in Blocksworld). It sets new coverage records across multiple IPC benchmarks, Sokoban, PushWorld, and The Witness, significantly outperforming DRL baselines based on real-time search.

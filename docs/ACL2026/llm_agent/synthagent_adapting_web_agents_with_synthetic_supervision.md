@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fa0655acbf2edb16
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/synthagent_adapting_web_agents_with_synthetic_supervision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/synthagent_adapting_web_agents_with_synthetic_supervision/) for clean math rendering, diagrams, and cross-venue search.
+
 # SynthAgent: Adapting Web Agents with Synthetic Supervision
 
 **Conference**: ACL 2026  
 **arXiv**: [2511.06101](https://arxiv.org/abs/2511.06101)  
 **Code**: [GitHub](https://github.com/aiming-lab/SynthAgent)  
 **Area**: LLM Agent / Web Agent Adaptation  
-**Keywords**: Synthetic Data, Web Agent, Dual Refinement, Categorical Exploration, Trajectory Quality
+**Keywords**: Synthetic Data, Web Agent, Dual Refinement, Categorical Exploration, Trajectory Quality  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/synthagent_adapting_web_agents_with_synthetic_supervision/](https://en.papernotes.org/ACL2026/llm_agent/synthagent_adapting_web_agents_with_synthetic_supervision/)  
 
 ## TL;DR
 

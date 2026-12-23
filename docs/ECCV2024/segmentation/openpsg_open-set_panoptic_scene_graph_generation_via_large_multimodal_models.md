@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7d78ba5141d51e0b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/segmentation/openpsg_open-set_panoptic_scene_graph_generation_via_large_multimodal_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/segmentation/openpsg_open-set_panoptic_scene_graph_generation_via_large_multimodal_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # OpenPSG: Open-set Panoptic Scene Graph Generation via Large Multimodal Models
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.11213](https://arxiv.org/abs/2407.11213)  
 **Code**: [https://github.com/franciszzj/OpenPSG](https://github.com/franciszzj/OpenPSG)  
 **Area**: Scene Graph Generation / Vision-Language  
-**Keywords**: panoptic scene graph, open-set, relation prediction, large multimodal model, BLIP-2
+**Keywords**: panoptic scene graph, open-set, relation prediction, large multimodal model, BLIP-2  
+**Web**: [https://en.papernotes.org/ECCV2024/segmentation/openpsg_open-set_panoptic_scene_graph_generation_via_large_multimodal_models/](https://en.papernotes.org/ECCV2024/segmentation/openpsg_open-set_panoptic_scene_graph_generation_via_large_multimodal_models/)  
 
 ## TL;DR
 This work defines the open-set panoptic scene graph generation (OpenPSG) task for the first time, leveraging BLIP-2 as a multimodal relation decoder in conjunction with a Relation Query Transformer (RelQ-Former) to achieve open-set relation prediction. The proposed model achieves 79.3% in PredCls R@100 on the PSG dataset, outperforming previous SOTA models by 26.6% in closed-set scenarios.

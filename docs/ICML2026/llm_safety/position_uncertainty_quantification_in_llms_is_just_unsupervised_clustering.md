@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fab7415c4250ead9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_safety/position_uncertainty_quantification_in_llms_is_just_unsupervised_clustering/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_safety/position_uncertainty_quantification_in_llms_is_just_unsupervised_clustering/) for clean math rendering, diagrams, and cross-venue search.
+
 # Position: Uncertainty Quantification in LLMs is Just Unsupervised Clustering
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.19220](https://arxiv.org/abs/2605.19220)  
 **Code**: None (position paper)  
 **Area**: Safety  
-**Keywords**: Position Paper, Uncertainty Quantification, Confident Hallucination, Clustering Paradigm, External Ground Truth
+**Keywords**: Position Paper, Uncertainty Quantification, Confident Hallucination, Clustering Paradigm, External Ground Truth  
+**Web**: [https://en.papernotes.org/ICML2026/llm_safety/position_uncertainty_quantification_in_llms_is_just_unsupervised_clustering/](https://en.papernotes.org/ICML2026/llm_safety/position_uncertainty_quantification_in_llms_is_just_unsupervised_clustering/)  
 
 ## TL;DR
 This is a position paper making a core assertion: current mainstream methods for LLM Uncertainty Quantification (UQ)—such as Semantic Entropy, graph-based methods, and P(true)—are mechanistically isomorphic to unsupervised clustering. They measure "internal consistency of model generations" rather than "external correctness," making them inherently fail against "confident hallucinations." The authors diagnose three major pathologies: parameter sensitivity, internal evaluation loops, and lack of ground truth. They propose a roadmap shifting from unsupervised heuristics toward "supervised assurance" based on three pillars: evaluation, mechanisms, and grounding.

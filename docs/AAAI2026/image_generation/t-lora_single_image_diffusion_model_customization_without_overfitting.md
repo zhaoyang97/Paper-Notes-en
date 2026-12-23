@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 605a435d654082cc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/t-lora_single_image_diffusion_model_customization_without_overfitting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/t-lora_single_image_diffusion_model_customization_without_overfitting/) for clean math rendering, diagrams, and cross-venue search.
+
 # T-LoRA: Single Image Diffusion Model Customization Without Overfitting
 
 **Conference**: AAAI 2026
 **arXiv**: [2507.05964](https://arxiv.org/abs/2507.05964)  
 **Code**: [https://controlgenai.github.io/T-LoRA/](https://controlgenai.github.io/T-LoRA/)  
 **Area**: Image Generation
-**Keywords**: Diffusion model customization, LoRA, overfitting, timestep dependency, orthogonal initialization
+**Keywords**: Diffusion model customization, LoRA, overfitting, timestep dependency, orthogonal initialization  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/t-lora_single_image_diffusion_model_customization_without_overfitting/](https://en.papernotes.org/AAAI2026/image_generation/t-lora_single_image_diffusion_model_customization_without_overfitting/)  
 
 ## TL;DR
 

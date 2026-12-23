@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 5d1c3c08bf91680d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_nlp/wait_theres_a_way_out_a_decision_mechanism_for_forecasting_conversational_derail/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_nlp/wait_theres_a_way_out_a_decision_mechanism_for_forecasting_conversational_derail/) for clean math rendering, diagrams, and cross-venue search.
+
 # Wait, There’s a Way Out: A Decision Mechanism for Dialogue Derailment Prediction
 
 **Conference**: ACL 2026  
 **arXiv**: [2605.29243](https://arxiv.org/abs/2605.29243)  
 **Code**: https://github.com/CornellNLP/ConvoKit  
 **Area**: LLM / NLP  
-**Keywords**: Dialogue derailment prediction, decision mechanism, forward simulation, false alarm rate
+**Keywords**: Dialogue derailment prediction, decision mechanism, forward simulation, false alarm rate  
+**Web**: [https://en.papernotes.org/ACL2026/llm_nlp/wait_theres_a_way_out_a_decision_mechanism_for_forecasting_conversational_derail/](https://en.papernotes.org/ACL2026/llm_nlp/wait_theres_a_way_out_a_decision_mechanism_for_forecasting_conversational_derail/)  
 
 ## TL;DR
 

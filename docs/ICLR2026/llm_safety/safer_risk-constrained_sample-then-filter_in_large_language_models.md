@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 878591d92a3cf6ab
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/safer_risk-constrained_sample-then-filter_in_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/safer_risk-constrained_sample-then-filter_in_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # SAFER: Risk-Constrained Sample-then-Filter in Large Language Models
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 878591d92a3cf6ab
 **Code**: To be released  
 **Area**: LLM Safety / Reliable Risk Control  
 **Keywords**: Risk-constrained generation, conformal prediction, uncertainty quantification, abstention mechanism, open-domain QA  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/safer_risk-constrained_sample-then-filter_in_large_language_models/](https://en.papernotes.org/ICLR2026/llm_safety/safer_risk-constrained_sample-then-filter_in_large_language_models/)  
 
 ## TL;DR
 Addressing the issues in open-domain QA where LLMs may fail to sample the correct answer and candidate sets are often mixed with hallucinations, SAFER first employs abstention-aware sampling budget calibration to control the risk of "no acceptable answer in the candidate set." It then applies conformalized filtering to remove high-uncertainty answers. Experiments across multiple datasets and models verify that the two-stage miscoverage risk remains bounded by user-specified thresholds.

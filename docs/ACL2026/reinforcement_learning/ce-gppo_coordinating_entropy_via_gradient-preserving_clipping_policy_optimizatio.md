@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 83f513712fdf2a63
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/reinforcement_learning/ce-gppo_coordinating_entropy_via_gradient-preserving_clipping_policy_optimizatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/reinforcement_learning/ce-gppo_coordinating_entropy_via_gradient-preserving_clipping_policy_optimizatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # CE-GPPO: Coordinating Entropy via Gradient-Preserving Clipping Policy Optimization in Reinforcement Learning
 
 **Conference**: ACL 2026  
 **arXiv**: [2509.20712](https://arxiv.org/abs/2509.20712)  
 **Code**: None  
 **Area**: Reinforcement Learning  
-**Keywords**: Policy Optimization, Entropy Dynamic Control, Gradient Preservation, PPO Improvement, Mathematical Reasoning
+**Keywords**: Policy Optimization, Entropy Dynamic Control, Gradient Preservation, PPO Improvement, Mathematical Reasoning  
+**Web**: [https://en.papernotes.org/ACL2026/reinforcement_learning/ce-gppo_coordinating_entropy_via_gradient-preserving_clipping_policy_optimizatio/](https://en.papernotes.org/ACL2026/reinforcement_learning/ce-gppo_coordinating_entropy_via_gradient-preserving_clipping_policy_optimizatio/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ab7bd0836cf36f47
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/computational_biology/scmrdr_a_scalable_and_flexible_framework_for_unpaired_single-cell_multi-omics_da/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/computational_biology/scmrdr_a_scalable_and_flexible_framework_for_unpaired_single-cell_multi-omics_da/) for clean math rendering, diagrams, and cross-venue search.
+
 # scMRDR: A Scalable and Flexible Framework for Unpaired Single-Cell Multi-Omics Data Integration
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2510.24987](https://arxiv.org/abs/2510.24987)  
 **Code**: [Available](https://github.com/sjl-sjtu/scMRDR)  
 **Area**: Bioinformatics / Multi-Omics Integration
-**Keywords**: Single-cell multi-omics, unpaired data integration, β-VAE, disentangled representation, adversarial training
+**Keywords**: Single-cell multi-omics, unpaired data integration, β-VAE, disentangled representation, adversarial training  
+**Web**: [https://en.papernotes.org/NeurIPS2025/computational_biology/scmrdr_a_scalable_and_flexible_framework_for_unpaired_single-cell_multi-omics_da/](https://en.papernotes.org/NeurIPS2025/computational_biology/scmrdr_a_scalable_and_flexible_framework_for_unpaired_single-cell_multi-omics_da/)  
 
 ## TL;DR
 This paper proposes scMRDR, a framework based on β-VAE that disentangles latent representations of single-cell multi-omics data into modality-shared and modality-specific components, achieving scalable integration of unpaired multi-omics data through isometric regularization, adversarial training, and masked reconstruction loss.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: bffe7d19ba29af6a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/3d_reconstruction/arbitrary-scale_3d_gaussian_super-resolution/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/3d_reconstruction/arbitrary-scale_3d_gaussian_super-resolution/) for clean math rendering, diagrams, and cross-venue search.
+
 # Arbitrary-Scale 3D Gaussian Super-Resolution
 
 **Conference**: AAAI 2026  
 **arXiv**: [2508.16467](https://arxiv.org/abs/2508.16467)  
 **Code**: [https://github.com/huimin-zeng/Arbi-3DGSR](https://github.com/huimin-zeng/Arbi-3DGSR)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: 3DGS, arbitrary-scale super-resolution, scale-aware rendering, generative prior, progressive training
+**Keywords**: 3DGS, arbitrary-scale super-resolution, scale-aware rendering, generative prior, progressive training  
+**Web**: [https://en.papernotes.org/AAAI2026/3d_reconstruction/arbitrary-scale_3d_gaussian_super-resolution/](https://en.papernotes.org/AAAI2026/3d_reconstruction/arbitrary-scale_3d_gaussian_super-resolution/)  
 
 ## TL;DR
 This paper proposes the Arbi-3DGSR integrated framework. Comprising three core components—scale-aware rendering, generative-prior-guided optimization, and progressive super-resolution—it achieves, for the first time, high-resolution rendering at arbitrary (including non-integer) scales using a single 3DGS model. It improves the PSNR by 6.59 dB compared to vanilla 3DGS at a $\times 5.7$ scale while maintaining a real-time rendering speed of 85 FPS.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b9dec321d6cedd04
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/object_detection/odd-one-out_anomaly_detection_by_comparing_with_neighbors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/object_detection/odd-one-out_anomaly_detection_by_comparing_with_neighbors/) for clean math rendering, diagrams, and cross-venue search.
+
 # Odd-One-Out: Anomaly Detection by Comparing with Neighbors
 
 **Conference**: CVPR 2025  
 **arXiv**: [2406.20099](https://arxiv.org/abs/2406.20099)  
 **Code**: [https://github.com/VICO-UoE/OddOneOutAD](https://github.com/VICO-UoE/OddOneOutAD)  
 **Area**: 3D Vision  
-**Keywords**: Scene-level anomaly detection, cross-instance matching, DINOv2 distillation, differentiable rendering, slot voxel attention
+**Keywords**: Scene-level anomaly detection, cross-instance matching, DINOv2 distillation, differentiable rendering, slot voxel attention  
+**Web**: [https://en.papernotes.org/CVPR2025/object_detection/odd-one-out_anomaly_detection_by_comparing_with_neighbors/](https://en.papernotes.org/CVPR2025/object_detection/odd-one-out_anomaly_detection_by_comparing_with_neighbors/)  
 
 ## TL;DR
 OddOneOutAD formalizes the task of "finding anomalies among a group of similar products" in industrial quality inspection as scene-level anomaly detection. It constructs object representations in 3D voxel space using sparse 5-view images, obtains part-aware features through DINOv2 knowledge distillation and differentiable rendering, and compares similarities among instances using cross-instance sparse voxel attention to identify whether each instance is anomalous. Additionally, it contributes two new benchmarks: ToysAD-8K and PartsAD-15K.

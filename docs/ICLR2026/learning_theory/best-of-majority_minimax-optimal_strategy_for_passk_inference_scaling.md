@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 803417284e299f52
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/best-of-majority_minimax-optimal_strategy_for_passk_inference_scaling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/best-of-majority_minimax-optimal_strategy_for_passk_inference_scaling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Best-of-Majority: Minimax-Optimal Strategy for Pass@k Inference Scaling
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=a6CVQpjbXq](https://openreview.net/forum?id=a6CVQpjbXq)  
 **Code**: TBD  
 **Area**: Learning Theory / Test-time Compute  
-**Keywords**: Pass@k Inference, Inference Scaling, Minimax Optimality, Best-of-N, Majority Voting
+**Keywords**: Pass@k Inference, Inference Scaling, Minimax Optimality, Best-of-N, Majority Voting  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/best-of-majority_minimax-optimal_strategy_for_passk_inference_scaling/](https://en.papernotes.org/ICLR2026/learning_theory/best-of-majority_minimax-optimal_strategy_for_passk_inference_scaling/)  
 
 ## TL;DR
 This paper formalizes LLM Pass@k inference (sampling $N$ candidates, submitting at most $k$, and evaluating the best one) as a regret minimization problem. It proves that both majority voting and Best-of-N are sub-optimal in this setting. The authors propose the Best-of-Majority (BoM) strategy—which "pre-screens by frequency and then selects top-$k$ by reward"—and provide a regret upper bound of $\tilde O(\epsilon_{\mathrm{opt}}+\sqrt{C^*\epsilon_{\mathrm{RM}}^2/k})$ with a matching lower bound, establishing the first minimax-optimal algorithm for Pass@k inference.

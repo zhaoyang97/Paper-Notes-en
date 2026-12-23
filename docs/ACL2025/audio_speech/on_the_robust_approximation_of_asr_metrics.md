@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d58dc64eae520f0f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/audio_speech/on_the_robust_approximation_of_asr_metrics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/audio_speech/on_the_robust_approximation_of_asr_metrics/) for clean math rendering, diagrams, and cross-venue search.
+
 # On the Robust Approximation of ASR Metrics
 
 **Conference**: ACL 2025  
 **arXiv**: [2502.12408](https://arxiv.org/abs/2502.12408)  
 **Code**: None  
 **Area**: Speech  
-**Keywords**: ASR evaluation, label-free metrics, WER approximation, multimodal embeddings, proxy reference
+**Keywords**: ASR evaluation, label-free metrics, WER approximation, multimodal embeddings, proxy reference  
+**Web**: [https://en.papernotes.org/ACL2025/audio_speech/on_the_robust_approximation_of_asr_metrics/](https://en.papernotes.org/ACL2025/audio_speech/on_the_robust_approximation_of_asr_metrics/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fd27144d98e80339
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/loraclr_contrastive_adaptation_for_customization_of_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/loraclr_contrastive_adaptation_for_customization_of_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # LoRACLR: Contrastive Adaptation for Customization of Diffusion Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.09622](https://arxiv.org/abs/2412.09622)  
 **Code**: [https://loraclr.github.io](https://loraclr.github.io)  
 **Area**: Diffusion Models / Personalized Image Generation  
-**Keywords**: LoRA Merging, Contrastive Learning, Multi-Concept Generation, Model Fusion, Diffusion Model Customization
+**Keywords**: LoRA Merging, Contrastive Learning, Multi-Concept Generation, Model Fusion, Diffusion Model Customization  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/loraclr_contrastive_adaptation_for_customization_of_diffusion_models/](https://en.papernotes.org/CVPR2025/image_generation/loraclr_contrastive_adaptation_for_customization_of_diffusion_models/)  
 
 ## TL;DR
 

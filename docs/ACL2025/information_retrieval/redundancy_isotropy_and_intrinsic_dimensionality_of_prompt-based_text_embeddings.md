@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 58d93962941e29d7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/information_retrieval/redundancy_isotropy_and_intrinsic_dimensionality_of_prompt-based_text_embeddings/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/information_retrieval/redundancy_isotropy_and_intrinsic_dimensionality_of_prompt-based_text_embeddings/) for clean math rendering, diagrams, and cross-venue search.
+
 # Redundancy, Isotropy and Intrinsic Dimensionality of Prompt-Based Text Embeddings
 
 **Conference**: ACL 2025  
@@ -24,6 +27,7 @@ content_hash: 58d93962941e29d7
 **Code**: Unreleased  
 **Area**: Information Retrieval  
 **Keywords**: Text Embeddings, Dimensionality Reduction, Intrinsic Dimension, Isotropy, Prompt-Based Embedding, MTEB  
+**Web**: [https://en.papernotes.org/ACL2025/information_retrieval/redundancy_isotropy_and_intrinsic_dimensionality_of_prompt-based_text_embeddings/](https://en.papernotes.org/ACL2025/information_retrieval/redundancy_isotropy_and_intrinsic_dimensionality_of_prompt-based_text_embeddings/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-10-30
 content_hash: cb3cc13067c1b7b2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/autonomous_driving/from_representational_complementarity_to_dual_systems_synergizing_vlm_and_vision/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/autonomous_driving/from_representational_complementarity_to_dual_systems_synergizing_vlm_and_vision/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Representational Complementarity to Dual Systems: Synergizing VLM and Vision-Only Backbones for End-to-End Driving
 
 **Conference**: NeurIPS 2026  
@@ -22,6 +25,7 @@ content_hash: cb3cc13067c1b7b2
 **Code**: [https://github.com/WilliamXuanYu/HybridDriveVLA](https://github.com/WilliamXuanYu/HybridDriveVLA)  
 **Area**: Autonomous Driving  
 **Keywords**: End-to-end autonomous driving, vision-language models, vision-only backbones, representational complementarity, fast-slow dual systems  
+**Web**: [https://en.papernotes.org/NeurIPS2026/autonomous_driving/from_representational_complementarity_to_dual_systems_synergizing_vlm_and_vision/](https://en.papernotes.org/NeurIPS2026/autonomous_driving/from_representational_complementarity_to_dual_systems_synergizing_vlm_and_vision/)  
 
 ## TL;DR
 

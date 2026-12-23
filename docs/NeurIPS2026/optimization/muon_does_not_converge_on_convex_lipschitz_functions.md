@@ -14,6 +14,9 @@ tags:
 content_hash: 61f60177e93e895e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/optimization/muon_does_not_converge_on_convex_lipschitz_functions/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/optimization/muon_does_not_converge_on_convex_lipschitz_functions/) for clean math rendering, diagrams, and cross-venue search.
+
 # Muon Does Not Converge on Convex Lipschitz Functions
 
 **Conference**: NeurIPS 2026  
@@ -21,6 +24,7 @@ content_hash: 61f60177e93e895e
 **OpenReview**: [https://openreview.net/forum?id=78YklG22EU](https://openreview.net/forum?id=78YklG22EU)  
 **Area**: Optimization  
 **Keywords**: optimization theory, Muon optimizer, convex Lipschitz functions, error feedback, non-Euclidean subgradient methods  
+**Web**: [https://en.papernotes.org/NeurIPS2026/optimization/muon_does_not_converge_on_convex_lipschitz_functions/](https://en.papernotes.org/NeurIPS2026/optimization/muon_does_not_converge_on_convex_lipschitz_functions/)  
 
 ## TL;DR
 

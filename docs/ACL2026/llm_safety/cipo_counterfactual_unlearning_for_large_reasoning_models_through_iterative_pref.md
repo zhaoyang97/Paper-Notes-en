@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: df428900d8a9594a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/cipo_counterfactual_unlearning_for_large_reasoning_models_through_iterative_pref/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/cipo_counterfactual_unlearning_for_large_reasoning_models_through_iterative_pref/) for clean math rendering, diagrams, and cross-venue search.
+
 # CiPO: Counterfactual Unlearning for Large Reasoning Models through Iterative Preference Optimization
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.15847](https://arxiv.org/abs/2604.15847)  
 **Code**: [https://github.com/TerryLee77/CiPO](https://github.com/TerryLee77/CiPO)  
 **Area**: LLM Security / Reasoning Model Unlearning  
-**Keywords**: Reasoning Model Unlearning, Counterfactual Reasoning, Preference Optimization, Chain of Thought, Privacy Protection
+**Keywords**: Reasoning Model Unlearning, Counterfactual Reasoning, Preference Optimization, Chain of Thought, Privacy Protection  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/cipo_counterfactual_unlearning_for_large_reasoning_models_through_iterative_pref/](https://en.papernotes.org/ACL2026/llm_safety/cipo_counterfactual_unlearning_for_large_reasoning_models_through_iterative_pref/)  
 
 ## TL;DR
 

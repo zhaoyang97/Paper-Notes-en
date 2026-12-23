@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 28f85746c119cc06
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/others/learning_permutation-invariant_macroscopic_dynamics/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/others/learning_permutation-invariant_macroscopic_dynamics/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning Permutation-Invariant Macroscopic Dynamics
 
 **Conference**: ICML2026  
 **arXiv**: [2605.30812](https://arxiv.org/abs/2605.30812)  
 **Code**: Not yet public  
 **Area**: Scientific Computing / Closure Modeling / Set Representation Learning  
-**Keywords**: Permutation-invariant closure variables, distribution reconstruction, DeepSet encoder, conditional normalizing flow, macroscopic dynamics
+**Keywords**: Permutation-invariant closure variables, distribution reconstruction, DeepSet encoder, conditional normalizing flow, macroscopic dynamics  
+**Web**: [https://en.papernotes.org/ICML2026/others/learning_permutation-invariant_macroscopic_dynamics/](https://en.papernotes.org/ICML2026/others/learning_permutation-invariant_macroscopic_dynamics/)  
 
 ## TL;DR
 Aiming at the naturally unordered microscopic states of particle systems, this paper proposes an autoencoder framework that "reconstructs density instead of particles." It utilizes a DeepSet encoder to obtain permutation-invariant closure variables $\hat{\bm{z}}$ and employs conditional normalizing flows with a Gaussian mixture density, centered at observation points, as the reconstruction target. This approach bypasses point cloud matching and enables learning macroscopic dynamics via an SDE/ODE alongside macroscopic observables.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0ef928ed82f01246
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/human_understanding/gazeshift_unsupervised_gaze_estimation_and_dataset_for_vr/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/human_understanding/gazeshift_unsupervised_gaze_estimation_and_dataset_for_vr/) for clean math rendering, diagrams, and cross-venue search.
+
 # GazeShift: Unsupervised Gaze Estimation and Dataset for VR
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Shapira_GazeShift_Unsupervised_Gaze_Estimation_and_Dataset_for_VR_CVPR_2026_paper.html)  
 **Code**: https://github.com/gazeshift3/gazeshift (Available)  
 **Area**: Human Understanding / Gaze Estimation  
-**Keywords**: Unsupervised Gaze Estimation, VR Near-eye Imaging, Gaze Redirection, Cross-attention, Off-axis Dataset
+**Keywords**: Unsupervised Gaze Estimation, VR Near-eye Imaging, Gaze Redirection, Cross-attention, Off-axis Dataset  
+**Web**: [https://en.papernotes.org/CVPR2026/human_understanding/gazeshift_unsupervised_gaze_estimation_and_dataset_for_vr/](https://en.papernotes.org/CVPR2026/human_understanding/gazeshift_unsupervised_gaze_estimation_and_dataset_for_vr/)  
 
 ## TL;DR
 Addressing the dilemma of "off-axis near-eye IR cameras + no reliable labels" in VR headsets, this work releases VRGaze (68 subjects, 2.1M frames), the first large-scale off-axis gaze dataset. It proposes GazeShift, which uses "gaze redirection between two frames of the same eye" as an unsupervised proxy task. By decoupling gaze and appearance via standard cross-attention and using the model's own attention maps as soft masks to focus on the eye region, the model achieves a 1.84° error on VRGaze with only 342K parameters and 55 MFLOPs (5ms inference on headset GPUs), approaching supervised performance.

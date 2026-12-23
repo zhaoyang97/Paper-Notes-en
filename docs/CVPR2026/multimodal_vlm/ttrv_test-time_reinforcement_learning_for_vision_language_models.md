@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: 6fd32ced5c558fbd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/ttrv_test-time_reinforcement_learning_for_vision_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/ttrv_test-time_reinforcement_learning_for_vision_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # TTRV: Test-Time Reinforcement Learning for Vision Language Models
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Singh_TTRV_Test-Time_Reinforcement_Learning_for_Vision_Language_Models_CVPR_2026_paper.html)  
 **Area**: Multimodal VLM  
-**Keywords**: Test-Time Reinforcement Learning, GRPO, Unsupervised Rewards, VLM Adaptation, Entropy Regularization
+**Keywords**: Test-Time Reinforcement Learning, GRPO, Unsupervised Rewards, VLM Adaptation, Entropy Regularization  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/ttrv_test-time_reinforcement_learning_for_vision_language_models/](https://en.papernotes.org/CVPR2026/multimodal_vlm/ttrv_test-time_reinforcement_learning_for_vision_language_models/)  
 
 ## TL;DR
 TTRV enables off-the-shelf decoder-based VLMs to perform reinforcement learning directly on **unlabeled** test data during the inference stage. Driven by two self-supervised rewards—"frequency of the model's own output" and "entropy of the output distribution"—through GRPO, it achieves an average 24.6% improvement in object recognition and 10.0% in VQA across 16 datasets. It even pushes the ImageNet recognition of InternVL3-8B beyond GPT-4o.

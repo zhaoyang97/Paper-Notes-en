@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 24e462c4b8f0adc5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/wildcat3d_appearance-aware_multi-view_diffusion_in_the_wild/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/wildcat3d_appearance-aware_multi-view_diffusion_in_the_wild/) for clean math rendering, diagrams, and cross-venue search.
+
 # WildCAT3D: Appearance-Aware Multi-View Diffusion in the Wild
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2506.13030](https://arxiv.org/abs/2506.13030)  
 **Code**: [Project Page](https://wildcat3d.github.io)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Novel View Synthesis, Multi-View Diffusion, Appearance Modeling, Scene-Level NVS, In-the-Wild Data
+**Keywords**: Novel View Synthesis, Multi-View Diffusion, Appearance Modeling, Scene-Level NVS, In-the-Wild Data  
+**Web**: [https://en.papernotes.org/NeurIPS2025/3d_reconstruction/wildcat3d_appearance-aware_multi-view_diffusion_in_the_wild/](https://en.papernotes.org/NeurIPS2025/3d_reconstruction/wildcat3d_appearance-aware_multi-view_diffusion_in_the_wild/)  
 
 ## TL;DR
 

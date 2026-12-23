@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 055dee36e3850a4a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/diffusion_differentiable_resampling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/diffusion_differentiable_resampling/) for clean math rendering, diagrams, and cross-venue search.
+
 # Diffusion Differentiable Resampling
 
 **Conference**: ICML 2026  
 **arXiv**: [2512.10401](https://arxiv.org/abs/2512.10401)  
 **Code**: https://github.com/zgbkdlm/diffres (Available)  
 **Area**: Scientific Computing / Sequential Monte Carlo / Particle Filtering / Differentiable Sampling  
-**Keywords**: Diffusion Models, Particle Filtering, SMC, Differentiable Resampling, State-Space Models
+**Keywords**: Diffusion Models, Particle Filtering, SMC, Differentiable Resampling, State-Space Models  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/diffusion_differentiable_resampling/](https://en.papernotes.org/ICML2026/image_generation/diffusion_differentiable_resampling/)  
 
 ## TL;DR
 This paper proposes **diffusion resampling**: a **training-free** diffusion process that serves as a naturally differentiable reparameterization replacement for the resampling step in Sequential Monte Carlo (SMC). It proves consistent convergence relative to the number of samples $N$ under the Wasserstein distance and outperforms existing differentiable resampling methods such as OT, Gumbel-Softmax, and Soft/Resampling-on-weights across multiple particle filtering and parameter estimation benchmarks.

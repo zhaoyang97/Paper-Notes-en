@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a18a2a51d19aa434
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/segmentation/synthetic_object_compositions_for_scalable_and_accurate_learning_in_detection_se/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/segmentation/synthetic_object_compositions_for_scalable_and_accurate_learning_in_detection_se/) for clean math rendering, diagrams, and cross-venue search.
+
 # Synthetic Object Compositions for Scalable and Accurate Learning in Detection, Segmentation, and Grounding
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_Synthetic_Object_Compositions_for_Scalable_and_Accurate_Learning_in_Detection_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Synthetic Data / Object Detection / Instance Segmentation / Visual Grounding  
-**Keywords**: Synthetic data, object compositions, 3D layout augmentation, generative harmonization, open-vocabulary detection
+**Keywords**: Synthetic data, object compositions, 3D layout augmentation, generative harmonization, open-vocabulary detection  
+**Web**: [https://en.papernotes.org/CVPR2026/segmentation/synthetic_object_compositions_for_scalable_and_accurate_learning_in_detection_se/](https://en.papernotes.org/CVPR2026/segmentation/synthetic_object_compositions_for_scalable_and_accurate_learning_in_detection_se/)  
 
 ## TL;DR
 SOC is an "object-centric" synthetic data pipeline: it first generates 20 million high-quality single-object segmented snippets using generative models, then assembles them into 2 million images using 3D geometric layout and camera configuration augmentations, accompanied by pixel-precise masks, boxes, and referring expressions. Training with only 100,000 synthetic images allows open-vocabulary detection, segmentation, and grounding to outperform real datasets like GRIT 20M and V3Det 200K (+10.9 AP on LVIS, +8.4 NAcc on gRefCOCO).

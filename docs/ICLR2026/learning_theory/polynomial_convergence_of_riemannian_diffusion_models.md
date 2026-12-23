@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 16b22c3e7696d51c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/polynomial_convergence_of_riemannian_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/polynomial_convergence_of_riemannian_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Polynomial Convergence of Riemannian Diffusion Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=lL0FR3UPhZ](https://openreview.net/forum?id=lL0FR3UPhZ)  
 **Code**: None (Pure theoretical analysis)  
 **Area**: Learning Theory / Diffusion Model Convergence  
-**Keywords**: Riemannian Diffusion Models, Convergence Analysis, Total Variation Distance, Heat Kernel, Discretization Error
+**Keywords**: Riemannian Diffusion Models, Convergence Analysis, Total Variation Distance, Heat Kernel, Discretization Error  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/polynomial_convergence_of_riemannian_diffusion_models/](https://en.papernotes.org/ICLR2026/learning_theory/polynomial_convergence_of_riemannian_diffusion_models/)  
 
 ## TL;DR
 This work proves that Riemannian Score-based Generative Models (RSGMs) on manifolds require only **polynomial-scale** step counts to achieve accurate sampling under **Total Variation (TV) distance**. It relaxes the restrictive guarantees of De Bortoli et al. (2022)—which previously required "exponentially small steps + $L_\infty$ score precision + smooth strictly positive data distribution"—to "polynomial steps + $L_2$ score precision + arbitrary data distribution."

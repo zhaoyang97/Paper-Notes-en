@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5b14211e4c5338ce
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/recommender/search_arena_analyzing_search-augmented_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/recommender/search_arena_analyzing_search-augmented_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # Search Arena: Analyzing Search-Augmented LLMs
 
 **Conference**: ICLR 2026  
 **arXiv**: [2506.05334](https://arxiv.org/abs/2506.05334)  
 **Code**: [Project Page](https://github.com/) (Open-source dataset)  
 **Area**: Recommender Systems  
-**Keywords**: search-augmented LLM, benchmark, human preference, citation analysis, Chatbot Arena
+**Keywords**: search-augmented LLM, benchmark, human preference, citation analysis, Chatbot Arena  
+**Web**: [https://en.papernotes.org/ICLR2026/recommender/search_arena_analyzing_search-augmented_llms/](https://en.papernotes.org/ICLR2026/recommender/search_arena_analyzing_search-augmented_llms/)  
 
 ## TL;DR
 The authors construct Search Arena—the first large-scale search-augmented LLM human preference dataset (24,069 conversations + 12,652 preference votes across 71 languages). The study discovers that user preferences are heavily influenced by citation count (even when citations do not support statements), community-driven platforms are preferred over Wikipedia, and search augmentation does not degrade general chat performance, whereas general LLMs significantly deteriorate in search scenarios.

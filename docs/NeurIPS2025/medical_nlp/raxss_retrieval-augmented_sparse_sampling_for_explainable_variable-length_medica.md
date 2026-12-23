@@ -9,6 +9,9 @@ date: 2026-05-08
 content_hash: 7a9f67628e83f89d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_nlp/raxss_retrieval-augmented_sparse_sampling_for_explainable_variable-length_medica/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_nlp/raxss_retrieval-augmented_sparse_sampling_for_explainable_variable-length_medica/) for clean math rendering, diagrams, and cross-venue search.
+
 # RAxSS: Retrieval-Augmented Sparse Sampling for Explainable Variable-Length Medical Time Series Classification
 
 ## Metadata
@@ -17,6 +20,7 @@ content_hash: 7a9f67628e83f89d
 - **Code**: Unavailable
 - **Area**: Medical Imaging
 - **Keywords**: Time series classification, retrieval augmentation, sparse sampling, explainability, epileptic EEG
+- **Web**: [https://en.papernotes.org/NeurIPS2025/medical_nlp/raxss_retrieval-augmented_sparse_sampling_for_explainable_variable-length_medica/](https://en.papernotes.org/NeurIPS2025/medical_nlp/raxss_retrieval-augmented_sparse_sampling_for_explainable_variable-length_medica/)
 
 ## TL;DR
 This paper proposes RAxSS, a framework that integrates retrieval augmentation into the random sparse sampling (SSS) pipeline. By replacing uniform averaging with intra-window similarity-weighted aggregation, RAxSS maintains competitive performance on variable-length medical time series classification while providing an interpretable evidence chain spanning from "where" to "why."

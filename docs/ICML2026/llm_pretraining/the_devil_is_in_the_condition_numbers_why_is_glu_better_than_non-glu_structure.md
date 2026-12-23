@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 7bb1fee6eeb6d547
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_pretraining/the_devil_is_in_the_condition_numbers_why_is_glu_better_than_non-glu_structure/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_pretraining/the_devil_is_in_the_condition_numbers_why_is_glu_better_than_non-glu_structure/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Devil is in the Condition Numbers: Why is GLU Better than non-GLU Structure?
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 7bb1fee6eeb6d547
 **Code**: https://github.com/Zemdalk/GLU-NTK (Available)  
 **Area**: Optimization Theory / Neural Tangent Kernel / LLM Architecture  
 **Keywords**: GLU, SwiGLU, Neural Tangent Kernel, Condition Number, Training Dynamics  
+**Web**: [https://en.papernotes.org/ICML2026/llm_pretraining/the_devil_is_in_the_condition_numbers_why_is_glu_better_than_non-glu_structure/](https://en.papernotes.org/ICML2026/llm_pretraining/the_devil_is_in_the_condition_numbers_why_is_glu_better_than_non-glu_structure/)  
 
 ## TL;DR
 From an NTK perspective, this work proves that GLU rewrites the kernel matrix of a two-layer network as the "Hadamard product of the original NTK and the data Gram matrix," which significantly compresses the condition number and accelerates convergence. Empirical results demonstrate that GLU does not improve the generalization gap; its benefits derive entirely from superior optimization.

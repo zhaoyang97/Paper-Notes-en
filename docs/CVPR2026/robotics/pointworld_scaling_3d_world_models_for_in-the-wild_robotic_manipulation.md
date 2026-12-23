@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f764ffc290353f0a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/pointworld_scaling_3d_world_models_for_in-the-wild_robotic_manipulation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/pointworld_scaling_3d_world_models_for_in-the-wild_robotic_manipulation/) for clean math rendering, diagrams, and cross-venue search.
+
 # PointWorld: Scaling 3D World Models for In-The-Wild Robotic Manipulation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Huang_PointWorld_Scaling_3D_World_Models_for_In-The-Wild_Robotic_Manipulation_CVPR_2026_paper.html)  
 **Code**: None (Authors promise to open source code/dataset/checkpoint at point-world.github.io)  
 **Area**: Robotics  
-**Keywords**: 3D World Models, Point Flow, Robotic Manipulation, MPC, Cross-Embodiment Transfer
+**Keywords**: 3D World Models, Point Flow, Robotic Manipulation, MPC, Cross-Embodiment Transfer  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/pointworld_scaling_3d_world_models_for_in-the-wild_robotic_manipulation/](https://en.papernotes.org/CVPR2026/robotics/pointworld_scaling_3d_world_models_for_in-the-wild_robotic_manipulation/)  
 
 ## TL;DR
 PointWorld represents scene states and robot actions as a unified set of 3D point flows. By using a large pre-trained point cloud backbone to learn "how scene points move given an action" across approximately 2 million trajectories, a single checkpoint can drive real robotic arms to complete tasks involving rigid body pushing, deformable objects, articulated objects, and tool use from a single RGB-D input in a zero-shot manner.

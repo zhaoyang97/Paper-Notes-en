@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 31c0ab39e2fe1b10
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/medical_imaging/prism_a_3d_probabilistic_neural_representation_for_interpretable_shape_modeling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/medical_imaging/prism_a_3d_probabilistic_neural_representation_for_interpretable_shape_modeling/) for clean math rendering, diagrams, and cross-venue search.
+
 # PRISM: A 3D Probabilistic Neural Representation for Interpretable Shape Modeling
 
 **Conference**: ICML 2026  
 **arXiv**: [2602.11467](https://arxiv.org/abs/2602.11467)  
 **Code**: https://github.com/uncbiag/PRISM  
 **Area**: Medical Imaging / Statistical Shape Modeling / Uncertainty Quantification  
-**Keywords**: Implicit Neural Representations, Statistical Shape Analysis, Fisher Information, Heteroscedastic Gaussian Fields, Anomaly Detection
+**Keywords**: Implicit Neural Representations, Statistical Shape Analysis, Fisher Information, Heteroscedastic Gaussian Fields, Anomaly Detection  
+**Web**: [https://en.papernotes.org/ICML2026/medical_imaging/prism_a_3d_probabilistic_neural_representation_for_interpretable_shape_modeling/](https://en.papernotes.org/ICML2026/medical_imaging/prism_a_3d_probabilistic_neural_representation_for_interpretable_shape_modeling/)  
 
 ## TL;DR
 PRISM bridges implicit neural representations (INRs) with uncertainty-aware statistical shape analysis. It models the mean trajectory and spatially heterogeneous variation of anatomical structures evolving with covariates (e.g., age) using a conditional heteroscedastic Gaussian field. By deriving a closed-form Fisher information metric, it analytically quantifies the local uncertainty of "intrinsic developmental time," supporting shape evolution, personalized prediction, and anomaly detection on both synthetic and clinical pediatric airway data.

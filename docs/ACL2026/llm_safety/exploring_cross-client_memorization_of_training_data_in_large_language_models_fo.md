@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4e4e9ffa9ba60003
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_safety/exploring_cross-client_memorization_of_training_data_in_large_language_models_fo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_safety/exploring_cross-client_memorization_of_training_data_in_large_language_models_fo/) for clean math rendering, diagrams, and cross-venue search.
+
 # Exploring Cross-Client Memorization of Training Data in Large Language Models for Federated Learning
 
 **Conference**: ACL 2026  
 **arXiv**: [2510.08750](https://arxiv.org/abs/2510.08750)  
 **Code**: https://github.com/tinnakitudsa/FL_memorization_framework.git  
 **Area**: LLM Security / Federated Learning / Privacy  
-**Keywords**: Federated Learning, Training Data Memorization, Privacy Leakage, Cross-Client Leakage, PAN2014
+**Keywords**: Federated Learning, Training Data Memorization, Privacy Leakage, Cross-Client Leakage, PAN2014  
+**Web**: [https://en.papernotes.org/ACL2026/llm_safety/exploring_cross-client_memorization_of_training_data_in_large_language_models_fo/](https://en.papernotes.org/ACL2026/llm_safety/exploring_cross-client_memorization_of_training_data_in_large_language_models_fo/)  
 
 ## TL;DR
 The authors extend fine-grained cross-sample memorization metrics for centralized LLMs (Zeng 2024 + PAN2014 plagiarism detector) to Federated Learning (FL). They propose a client-pair metric $\text{MR}_{j \to k}$ and derive intra-client and inter-client memorization ratios. The study finds that FL **does not** effectively prevent training data memorization—while intra-client memorization is higher than inter-client, the total memorization in FL vs. Centralized Learning (CL) shows no significant decrease. Memorization is significantly influenced by prefix length, decoding strategies, and FL algorithms (FedProx > FedAvg).

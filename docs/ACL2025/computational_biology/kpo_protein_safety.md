@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0067259bec9d647f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/computational_biology/kpo_protein_safety/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/computational_biology/kpo_protein_safety/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Safe and Controllable Protein Generation via Knowledge Preference Optimization
 
 **Conference**: ACL 2025  
 **arXiv**: [2507.10923](https://arxiv.org/abs/2507.10923)  
 **Code**: [GitHub](https://github.com/HICAI-ZJU/KPO)  
 **Area**: Computational Biology  
-**Keywords**: Protein Language Models, Knowledge Graphs, DPO, Biosafety, Preference Optimization
+**Keywords**: Protein Language Models, Knowledge Graphs, DPO, Biosafety, Preference Optimization  
+**Web**: [https://en.papernotes.org/ACL2025/computational_biology/kpo_protein_safety/](https://en.papernotes.org/ACL2025/computational_biology/kpo_protein_safety/)  
 
 ## TL;DR
 

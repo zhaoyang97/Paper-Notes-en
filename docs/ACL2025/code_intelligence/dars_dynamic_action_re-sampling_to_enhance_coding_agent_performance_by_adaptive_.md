@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1e1ea083d8094b98
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/code_intelligence/dars_dynamic_action_re-sampling_to_enhance_coding_agent_performance_by_adaptive_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/code_intelligence/dars_dynamic_action_re-sampling_to_enhance_coding_agent_performance_by_adaptive_/) for clean math rendering, diagrams, and cross-venue search.
+
 # DARS: Dynamic Action Re-Sampling to Enhance Coding Agent Performance by Adaptive Tree Traversal
 
 **Conference**: ACL 2025  
 **arXiv**: [2503.14269](https://arxiv.org/abs/2503.14269)  
 **Code**: None  
 **Area**: Code Intelligence  
-**Keywords**: Coding agents, inference-time compute scaling, tree search, dynamic re-sampling, SWE-Bench
+**Keywords**: Coding agents, inference-time compute scaling, tree search, dynamic re-sampling, SWE-Bench  
+**Web**: [https://en.papernotes.org/ACL2025/code_intelligence/dars_dynamic_action_re-sampling_to_enhance_coding_agent_performance_by_adaptive_/](https://en.papernotes.org/ACL2025/code_intelligence/dars_dynamic_action_re-sampling_to_enhance_coding_agent_performance_by_adaptive_/)  
 
 ## TL;DR
 

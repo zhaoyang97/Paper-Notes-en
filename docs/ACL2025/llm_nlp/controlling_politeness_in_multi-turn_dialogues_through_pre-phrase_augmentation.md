@@ -15,11 +15,15 @@ date: 2026-05-08
 content_hash: 7b3274ffe3532210
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/controlling_politeness_in_multi-turn_dialogues_through_pre-phrase_augmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/controlling_politeness_in_multi-turn_dialogues_through_pre-phrase_augmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Controlling Politeness in Multi-Turn Dialogues Through Pre-Phrase Augmentation
 
 **Conference**: ACL 2025  
 **Area**: Text Generation  
-**Keywords**: Politeness Control, Multi-Turn Dialogue, Pre-Phrase Augmentation, Style Control, Dialogue Generation
+**Keywords**: Politeness Control, Multi-Turn Dialogue, Pre-Phrase Augmentation, Style Control, Dialogue Generation  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/controlling_politeness_in_multi-turn_dialogues_through_pre-phrase_augmentation/](https://en.papernotes.org/ACL2025/llm_nlp/controlling_politeness_in_multi-turn_dialogues_through_pre-phrase_augmentation/)  
 
 ## TL;DR
 This paper proposes a method based on Pre-Phrase Augmentation, which automatically adds politeness-regulating prefixes during the dialogue generation process to achieve fine-grained politeness control in multi-turn dialogues while maintaining the coherence and informational integrity of the dialogue content.

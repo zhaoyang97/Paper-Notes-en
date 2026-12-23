@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2a2f9ecb9dde3a48
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/pcm_picard_consistency_model_for_fast_parallel_sampling_of_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/pcm_picard_consistency_model_for_fast_parallel_sampling_of_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # PCM: Picard Consistency Model for Fast Parallel Sampling of Diffusion Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.19731](https://arxiv.org/abs/2503.19731)  
 **Code**: None  
 **Area**: Diffusion Models  
-**Keywords**: Parallel Sampling, Picard Iteration, Consistency Models, Diffusion Acceleration, Exact Convergence
+**Keywords**: Parallel Sampling, Picard Iteration, Consistency Models, Diffusion Acceleration, Exact Convergence  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/pcm_picard_consistency_model_for_fast_parallel_sampling_of_diffusion_models/](https://en.papernotes.org/CVPR2025/image_generation/pcm_picard_consistency_model_for_fast_parallel_sampling_of_diffusion_models/)  
 
 ## TL;DR
 

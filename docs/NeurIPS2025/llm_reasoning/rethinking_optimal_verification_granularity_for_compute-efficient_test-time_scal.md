@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 8cbf183e18f83d85
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_reasoning/rethinking_optimal_verification_granularity_for_compute-efficient_test-time_scal/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_reasoning/rethinking_optimal_verification_granularity_for_compute-efficient_test-time_scal/) for clean math rendering, diagrams, and cross-venue search.
+
 # Rethinking Optimal Verification Granularity for Compute-Efficient Test-Time Scaling
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2505.11730](https://arxiv.org/abs/2505.11730)  
 **Code**: [https://github.com/hmarkc/VG-Search](https://github.com/hmarkc/VG-Search)  
 **Area**: LLM Reasoning / Test-Time Compute
-**Keywords**: test-time scaling, verification granularity, beam search, process reward model, compute efficiency
+**Keywords**: test-time scaling, verification granularity, beam search, process reward model, compute efficiency  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_reasoning/rethinking_optimal_verification_granularity_for_compute-efficient_test-time_scal/](https://en.papernotes.org/NeurIPS2025/llm_reasoning/rethinking_optimal_verification_granularity_for_compute-efficient_test-time_scal/)  
 
 ## TL;DR
 This paper proposes Variable Granularity Search (VG-Search), which unifies Beam Search and Best-of-N under a tunable verification granularity parameter $g$. It demonstrates that conventional per-step verification is suboptimal, and that adaptively adjusting $g$ can improve accuracy by 3%+ while reducing computation by 52%+.

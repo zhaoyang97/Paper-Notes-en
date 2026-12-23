@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 985acd61e3135966
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/author-in-the-loop_response_generation_and_evaluation_integrating_author_experti/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/author-in-the-loop_response_generation_and_evaluation_integrating_author_experti/) for clean math rendering, diagrams, and cross-venue search.
+
 # Author-in-the-Loop Response Generation and Evaluation: Integrating Author Expertise and Intent in Responses to Peer Review
 
 **Conference**: ACL 2026  
 **arXiv**: [2602.11173](https://arxiv.org/abs/2602.11173)  
 **Code**: [https://github.com/UKPLab/acl2026-respgen-respeval](https://github.com/UKPLab/acl2026-respgen-respeval)  
 **Area**: LLM Evaluation  
-**Keywords**: Author Response Generation, Peer Review, Human-in-the-loop, Controllable Text Generation, Evaluation Framework
+**Keywords**: Author Response Generation, Peer Review, Human-in-the-loop, Controllable Text Generation, Evaluation Framework  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/author-in-the-loop_response_generation_and_evaluation_integrating_author_experti/](https://en.papernotes.org/ACL2026/llm_evaluation/author-in-the-loop_response_generation_and_evaluation_integrating_author_experti/)  
 
 ## TL;DR
 

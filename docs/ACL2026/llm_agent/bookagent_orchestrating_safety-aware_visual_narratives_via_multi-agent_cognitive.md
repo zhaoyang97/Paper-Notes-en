@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 1d59457bf2cc8af3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_agent/bookagent_orchestrating_safety-aware_visual_narratives_via_multi-agent_cognitive/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_agent/bookagent_orchestrating_safety-aware_visual_narratives_via_multi-agent_cognitive/) for clean math rendering, diagrams, and cross-venue search.
+
 # BookAgent: Orchestrating Safety-Aware Visual Narratives via Multi-Agent Cognitive Calibration
 
 **Conference**: ACL 2026  
 **arXiv**: [2604.16541](https://arxiv.org/abs/2604.16541)  
 **Code**: [https://github.com/bogao-code/BookAgent](https://github.com/bogao-code/BookAgent)  
 **Area**: LLM Agent  
-**Keywords**: Picture book generation, multi-agent collaboration, safety alignment, cross-frame consistency, visual storytelling
+**Keywords**: Picture book generation, multi-agent collaboration, safety alignment, cross-frame consistency, visual storytelling  
+**Web**: [https://en.papernotes.org/ACL2026/llm_agent/bookagent_orchestrating_safety-aware_visual_narratives_via_multi-agent_cognitive/](https://en.papernotes.org/ACL2026/llm_agent/bookagent_orchestrating_safety-aware_visual_narratives_via_multi-agent_cognitive/)  
 
 ## TL;DR
 BookAgent is a safety-aware multi-agent framework that utilizes a three-stage closed-loop architecture consisting of a **Value-Aligned Storyboard (VAS) + Iterative Cross-modal Refinement (ICR) + Temporal Cognitive Calibration (TCC)** to generate high-quality, character-consistent, and safety-compliant picture book stories end-to-end from user drafts.

@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 0c3fd6140365478b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/beyond_softmax_and_entropy_convergence_rates_of_policy_gradients_with_boldsymbol/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/beyond_softmax_and_entropy_convergence_rates_of_policy_gradients_with_boldsymbol/) for clean math rendering, diagrams, and cross-venue search.
+
 # Beyond Softmax and Entropy: Convergence Rates of Policy Gradients with $f$-SoftArgmax Parameterization & Coupled Regularization
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 0c3fd6140365478b
 **Code**: [https://github.com/Labbi-Safwan/f-regularised-policy-gradient](https://github.com/Labbi-Safwan/f-regularised-policy-gradient)  
 **Area**: reinforcement learning / policy gradient theory  
 **Keywords**: policy gradient, softmax parameterization, f-divergence, Tsallis divergence, last-iterate convergence, sample complexity  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/beyond_softmax_and_entropy_convergence_rates_of_policy_gradients_with_boldsymbol/](https://en.papernotes.org/ICLR2026/reinforcement_learning/beyond_softmax_and_entropy_convergence_rates_of_policy_gradients_with_boldsymbol/)  
 
 ## TL;DR
 By replacing the default "softmax parameterization + entropy regularization" in RL with the **coupled duo** of "$f$-softargmax parameterization + homologous $f$-divergence regularization", the authors prove that the coupled objective satisfies the Polyak-Łojasiewicz (PL) inequality. This allows for the first **explicit last-iterate convergence guarantee** for stochastic policy gradients without preconditioning. Specifically, Tsallis divergence improves the exponential sample complexity of softmax to polynomial complexity.

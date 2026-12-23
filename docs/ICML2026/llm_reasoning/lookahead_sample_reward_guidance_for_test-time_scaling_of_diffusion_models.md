@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 989d895683025902
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_reasoning/lookahead_sample_reward_guidance_for_test-time_scaling_of_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_reasoning/lookahead_sample_reward_guidance_for_test-time_scaling_of_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Lookahead Sample Reward Guidance for Test-Time Scaling of Diffusion Models
 
 **Conference**: ICML 2026 Spotlight  
 **arXiv**: [2602.03211](https://arxiv.org/abs/2602.03211)  
 **Code**: https://github.com/aailab-kaist/Diffusion-LiDAR-Sampling  
 **Area**: Diffusion Models / Test-Time Scaling / Reward Guidance  
-**Keywords**: Diffusion Models, test-time scaling, reward guidance, lookahead sampling, closed-form Stein score
+**Keywords**: Diffusion Models, test-time scaling, reward guidance, lookahead sampling, closed-form Stein score  
+**Web**: [https://en.papernotes.org/ICML2026/llm_reasoning/lookahead_sample_reward_guidance_for_test-time_scaling_of_diffusion_models/](https://en.papernotes.org/ICML2026/llm_reasoning/lookahead_sample_reward_guidance_for_test-time_scaling_of_diffusion_models/)  
 
 ## TL;DR
 LiDAR rewrites the Expected Future Reward (EFR) using a few pre-generated lookahead samples and forward perturbation kernels, transforming reward guidance into closed-form softmax weights without neural backpropagation. It matches DATE's performance on SDXL/GenEval while being 9.5× faster.

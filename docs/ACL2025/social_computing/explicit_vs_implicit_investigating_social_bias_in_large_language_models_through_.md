@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3d6b72374de7cb3e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/social_computing/explicit_vs_implicit_investigating_social_bias_in_large_language_models_through_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/social_computing/explicit_vs_implicit_investigating_social_bias_in_large_language_models_through_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Explicit vs. Implicit: Investigating Social Bias in Large Language Models through Self-Reflection
 
 **Conference**: ACL 2025  
 **arXiv**: [2501.02295](https://arxiv.org/abs/2501.02295)  
 **Code**: None  
 **Area**: Social Computing  
-**Keywords**: implicit bias, explicit bias, IAT, self-reflection, social psychology
+**Keywords**: implicit bias, explicit bias, IAT, self-reflection, social psychology  
+**Web**: [https://en.papernotes.org/ACL2025/social_computing/explicit_vs_implicit_investigating_social_bias_in_large_language_models_through_/](https://en.papernotes.org/ACL2025/social_computing/explicit_vs_implicit_investigating_social_bias_in_large_language_models_through_/)  
 
 ## TL;DR
 Drawing on the Implicit Association Test (IAT) and Self-Report Assessment (SRA) from social psychology, this paper proposes a self-reflection evaluation framework to systematically study the explicit and implicit biases of LLMs. It finds that LLMs, similar to humans, exhibit an inconsistency between explicit and implicit biases—mild explicit bias but strong implicit bias—and this inconsistency becomes more severe with larger model sizes and more alignment training.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 81c38fccacfd0845
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/image_generation/everything_in_its_place_benchmarking_spatial_intelligence_of_text-to-image_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/image_generation/everything_in_its_place_benchmarking_spatial_intelligence_of_text-to-image_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # Everything in Its Place: Benchmarking Spatial Intelligence of Text-to-Image Models
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.20354](https://arxiv.org/abs/2601.20354)  
 **Code**: Available ([GitHub](https://github.com/AMAP-ML/SpatialGenEval))  
 **Area**: Image Generation  
-**Keywords**: Spatial Intelligence, Text-to-Image Generation, Benchmark Evaluation, Information-Dense Prompts, Data-Centric Paradigm
+**Keywords**: Spatial Intelligence, Text-to-Image Generation, Benchmark Evaluation, Information-Dense Prompts, Data-Centric Paradigm  
+**Web**: [https://en.papernotes.org/ICLR2026/image_generation/everything_in_its_place_benchmarking_spatial_intelligence_of_text-to-image_model/](https://en.papernotes.org/ICLR2026/image_generation/everything_in_its_place_benchmarking_spatial_intelligence_of_text-to-image_model/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4e5ed83c677382eb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_evaluation/batclip_bimodal_online_test-time_adaptation_for_clip/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_evaluation/batclip_bimodal_online_test-time_adaptation_for_clip/) for clean math rendering, diagrams, and cross-venue search.
+
 # BATCLIP: Bimodal Online Test-Time Adaptation for CLIP
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.02837](https://arxiv.org/abs/2412.02837)  
 **Code**: [https://github.com/sarthaxxxxx/BATCLIP](https://github.com/sarthaxxxxx/BATCLIP)  
 **Area**: LLM Evaluation
-**Keywords**: CLIP, test-time adaptation, bimodal adaptation, robustness to image corruption, vision-language models
+**Keywords**: CLIP, test-time adaptation, bimodal adaptation, robustness to image corruption, vision-language models  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_evaluation/batclip_bimodal_online_test-time_adaptation_for_clip/](https://en.papernotes.org/ICCV2025/llm_evaluation/batclip_bimodal_online_test-time_adaptation_for_clip/)  
 
 ## TL;DR
 This paper proposes BATCLIP, a bimodal online test-time adaptation (TTA) method for CLIP that simultaneously adapts the LayerNorm parameters of both the visual and text encoders. By introducing a projection matching loss and an inter-class separability loss to enhance vision-text feature alignment and class discriminability, BATCLIP achieves state-of-the-art performance on CIFAR-10C, CIFAR-100C, and ImageNet-C.

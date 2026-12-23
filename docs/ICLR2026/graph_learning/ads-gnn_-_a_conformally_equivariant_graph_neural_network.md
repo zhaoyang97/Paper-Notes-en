@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c164160b48c6e56d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/ads-gnn_-_a_conformally_equivariant_graph_neural_network/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/ads-gnn_-_a_conformally_equivariant_graph_neural_network/) for clean math rendering, diagrams, and cross-venue search.
+
 # AdS-GNN - a Conformally Equivariant Graph Neural Network
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=EIyvsL5Cue](https://openreview.net/forum?id=EIyvsL5Cue)  
 **Code**: To be confirmed  
 **Area**: Graph Learning / Equivariant Neural Networks / Geometric Deep Learning  
-**Keywords**: Conformal Symmetry, Equivariant GNN, Anti-de Sitter Space, AdS/CFT, Message Passing
+**Keywords**: Conformal Symmetry, Equivariant GNN, Anti-de Sitter Space, AdS/CFT, Message Passing  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/ads-gnn_-_a_conformally_equivariant_graph_neural_network/](https://en.papernotes.org/ICLR2026/graph_learning/ads-gnn_-_a_conformally_equivariant_graph_neural_network/)  
 
 ## TL;DR
 This paper "lifts" point clouds from flat Euclidean space to a higher-dimensional Anti-de Sitter (AdS) space. Leveraging the correspondence in physics between AdS isometry transformations and boundary conformal transformations, the authors construct AdS-GNN, the first Graph Neural Network equivariant to the **full conformal group** (including translations, rotations, scaling, and non-affine special conformal transformations). The model demonstrates stronger scale generalization on tasks such as SuperPixel MNIST, shape segmentation, and Ising model correlation functions, and can directly read out physically meaningful universal quantities like conformal dimensions from the trained network.

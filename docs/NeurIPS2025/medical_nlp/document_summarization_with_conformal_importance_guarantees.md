@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: f1d604e11e35e98c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/medical_nlp/document_summarization_with_conformal_importance_guarantees/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/medical_nlp/document_summarization_with_conformal_importance_guarantees/) for clean math rendering, diagrams, and cross-venue search.
+
 # Document Summarization with Conformal Importance Guarantees
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2509.20461](https://arxiv.org/abs/2509.20461)  
 **Code**: [https://github.com/layer6ai-labs/conformal-importance-summarization](https://github.com/layer6ai-labs/conformal-importance-summarization)  
 **Area**: LLM Evaluation
-**Keywords**: Document Summarization, Conformal Prediction, Importance Coverage Guarantee, Extractive Summarization, Distribution-Free
+**Keywords**: Document Summarization, Conformal Prediction, Importance Coverage Guarantee, Extractive Summarization, Distribution-Free  
+**Web**: [https://en.papernotes.org/NeurIPS2025/medical_nlp/document_summarization_with_conformal_importance_guarantees/](https://en.papernotes.org/NeurIPS2025/medical_nlp/document_summarization_with_conformal_importance_guarantees/)  
 
 ## TL;DR
 This work presents the first application of Conformal Prediction to document summarization. By calibrating a threshold on sentence importance scores, it provides rigorous statistical guarantees on user-controllable coverage ($1-\alpha$) and recall ($\beta$) for extractive summaries. The method is model-agnostic and requires only a small calibration set.

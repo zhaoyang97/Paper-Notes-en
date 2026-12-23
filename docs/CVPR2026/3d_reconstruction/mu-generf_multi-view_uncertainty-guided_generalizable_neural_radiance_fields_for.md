@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8c65e2935b85816f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_reconstruction/mu-generf_multi-view_uncertainty-guided_generalizable_neural_radiance_fields_for/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_reconstruction/mu-generf_multi-view_uncertainty-guided_generalizable_neural_radiance_fields_for/) for clean math rendering, diagrams, and cross-venue search.
+
 # MU-GeNeRF: Multi-view Uncertainty-guided Generalizable Neural Radiance Fields for Distractor-aware Scene
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 8c65e2935b85816f
 **Code**: https://github.com/Yanyilucas/MU-GeNeRF (Available)  
 **Area**: 3D Reconstruction & Rendering  
 **Keywords**: Generalizable NeRF, Distractor Suppression, Uncertainty Modeling, Heteroscedastic Loss, Novel View Synthesis  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_reconstruction/mu-generf_multi-view_uncertainty-guided_generalizable_neural_radiance_fields_for/](https://en.papernotes.org/CVPR2026/3d_reconstruction/mu-generf_multi-view_uncertainty-guided_generalizable_neural_radiance_fields_for/)  
 
 ## TL;DR
 To address the issue where generalizable NeRF (GeNeRF) supervision signals are contaminated by transient distractors (pedestrians, shadows, dynamic objects) in dynamic real-world scenes, this paper decouples "distractor-awareness" into two complementary components: **source-view uncertainty** (structural inconsistency across source views) and **target-view uncertainty** (observation anomalies in the target image). These are fused via a heteroscedastic reconstruction loss. Within a feed-forward generalization framework, this approach locates distractors without damaging static structures, outperforming existing GeNeRFs and approaching the performance of per-scene optimized distractor-free NeRFs.

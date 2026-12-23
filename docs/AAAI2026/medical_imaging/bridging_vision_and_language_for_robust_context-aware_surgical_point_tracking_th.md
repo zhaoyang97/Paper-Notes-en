@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 494336b1d1a78358
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/medical_imaging/bridging_vision_and_language_for_robust_context-aware_surgical_point_tracking_th/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/medical_imaging/bridging_vision_and_language_for_robust_context-aware_surgical_point_tracking_th/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bridging Vision and Language for Robust Context-Aware Surgical Point Tracking: The VL-SurgPT Dataset and Benchmark
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.12026](https://arxiv.org/abs/2511.12026)  
 **Code**: [Available](https://szupc.github.io/VL-SurgPT/)  
 **Area**: Medical Imaging
-**Keywords**: Surgical point tracking, vision-language multimodal, dataset, text-guided, surgical video analysis
+**Keywords**: Surgical point tracking, vision-language multimodal, dataset, text-guided, surgical video analysis  
+**Web**: [https://en.papernotes.org/AAAI2026/medical_imaging/bridging_vision_and_language_for_robust_context-aware_surgical_point_tracking_th/](https://en.papernotes.org/AAAI2026/medical_imaging/bridging_vision_and_language_for_robust_context-aware_surgical_point_tracking_th/)  
 
 ## TL;DR
 

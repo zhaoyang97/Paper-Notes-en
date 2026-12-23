@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 6cda14620467dcf4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/interpretability/improving_sparse_autoencoder_with_dynamic_attention/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/interpretability/improving_sparse_autoencoder_with_dynamic_attention/) for clean math rendering, diagrams, and cross-venue search.
+
 # Improving Sparse Autoencoder with Dynamic Attention
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Improving_Sparse_Autoencoder_with_Dynamic_Attention_CVPR_2026_paper.html)  
 **Code**: https://github.com/qyj-bkjx/Sparsemax-SAE  
 **Area**: Interpretability / Mechanistic Interpretability / Sparse Autoencoders  
-**Keywords**: Sparse Autoencoder, sparsemax, cross-attention, dynamic sparsity, concept disentanglement
+**Keywords**: Sparse Autoencoder, sparsemax, cross-attention, dynamic sparsity, concept disentanglement  
+**Web**: [https://en.papernotes.org/CVPR2026/interpretability/improving_sparse_autoencoder_with_dynamic_attention/](https://en.papernotes.org/CVPR2026/interpretability/improving_sparse_autoencoder_with_dynamic_attention/)  
 
 ## TL;DR
 This paper reformulates the Sparse Autoencoder (SAE) into a cross-attention architecture with shared concept vectors and replaces softmax with sparsemax. This allows each sample to **automatically determine the number of activated concepts based on its own complexity**, overcoming the inherent "setting K" problem in TopK SAEs to achieve lower reconstruction error and clearer concepts in both image and text domains.

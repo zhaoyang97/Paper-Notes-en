@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1899e766f47dcec6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/robotics/geco-srt_geometry-aware_continual_adaptation_for_cross-task_sim-to-real_transfer/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/robotics/geco-srt_geometry-aware_continual_adaptation_for_cross-task_sim-to-real_transfer/) for clean math rendering, diagrams, and cross-venue search.
+
 # GeCo-SRT: Geometry-aware Continual Adaptation for Cross-Task Sim-to-Real Transfer
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 1899e766f47dcec6
 **Code**: Yes (The paper states it is open-sourced; links are available on the CVF paper page)  
 **Area**: Robotics / Embodied AI  
 **Keywords**: sim-to-real, continual learning, geometric features, Mixture-of-Experts, experience replay  
+**Web**: [https://en.papernotes.org/CVPR2026/robotics/geco-srt_geometry-aware_continual_adaptation_for_cross-task_sim-to-real_transfer/](https://en.papernotes.org/CVPR2026/robotics/geco-srt_geometry-aware_continual_adaptation_for_cross-task_sim-to-real_transfer/)  
 
 ## TL;DR
 GeCo-SRT transforms "sim-to-real" transfer from a one-off parameter tuning process into a **cross-task continuous accumulation** process. It quantifies the sim-to-real gap using human-in-the-loop correction trajectories and utilizes the "Geometry-aware Mixture-of-Experts (Geo-MoE)" to treat local geometric features of point clouds (planarity, linearity, saliency) as reusable knowledge carriers involving both cross-task and cross-domain invariance. Furthermore, "Geometry-expert guided Priority Experience Replay (Geo-PER)" is employed to prevent idle experts from being forgotten. Ultimately, the average success rate on four real robotic arm tasks is 52% higher than the baseline, and performance parity is achieved using only 1/6 of the data.

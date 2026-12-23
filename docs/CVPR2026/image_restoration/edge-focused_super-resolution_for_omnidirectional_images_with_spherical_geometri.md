@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: dcd232b2af956fca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/edge-focused_super-resolution_for_omnidirectional_images_with_spherical_geometri/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/edge-focused_super-resolution_for_omnidirectional_images_with_spherical_geometri/) for clean math rendering, diagrams, and cross-venue search.
+
 # Edge-Focused Super-Resolution for Omnidirectional Images with Spherical Geometric Augmentation
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Edge-Focused_Super-Resolution_for_Omnidirectional_Images_with_Spherical_Geometric_Augmentation_CVPR_2026_paper.html)  
 **Code**: To be confirmed  
 **Area**: Image Restoration / Omnidirectional Image Super-Resolution  
-**Keywords**: Omnidirectional Image Super-Resolution, Edge Preservation, Spherical Geometric Augmentation, Multi-Scale Attention, ERP
+**Keywords**: Omnidirectional Image Super-Resolution, Edge Preservation, Spherical Geometric Augmentation, Multi-Scale Attention, ERP  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/edge-focused_super-resolution_for_omnidirectional_images_with_spherical_geometri/](https://en.papernotes.org/CVPR2026/image_restoration/edge-focused_super-resolution_for_omnidirectional_images_with_spherical_geometri/)  
 
 ## TL;DR
 To address the two major pain points of "scarce public data + edge collapse" in omnidirectional images under extreme 8×/16× magnification, this paper proposes an end-to-end lightweight network, EAM. EAM enhances edge capture and global consistency using an Edge-Focused Block (EFB = Edge Enhancement Block (EEB) + Edge Refinement Block (ERB)) and a Global Integration Block (GIB), coupled with a rotation-translation data augmentation framework based on spherical projection. On ODI-SR / SUN360, EAM achieves WS-PSNR performance that surpasses existing SOTA methods (outperforming FATO by 1.15dB/1.13dB on ODI-SR) with only approximately 2.0M parameters and 38G FLOPs.

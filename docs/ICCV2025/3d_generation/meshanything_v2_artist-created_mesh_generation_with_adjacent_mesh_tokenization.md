@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ef5822e260b22d1a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_generation/meshanything_v2_artist-created_mesh_generation_with_adjacent_mesh_tokenization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_generation/meshanything_v2_artist-created_mesh_generation_with_adjacent_mesh_tokenization/) for clean math rendering, diagrams, and cross-venue search.
+
 # MeshAnything V2: Artist-Created Mesh Generation with Adjacent Mesh Tokenization
 
 **Conference**: ICCV 2025
 **arXiv**: [2408.02555](https://arxiv.org/abs/2408.02555)  
 **Code**: [https://buaacyw.github.io/meshanything-v2/](https://buaacyw.github.io/meshanything-v2/)  
 **Area**: 3D Generation & Editing  
-**Keywords**: Mesh Generation, Serialization, Tokenization, Autoregressive, Artist-Created Mesh
+**Keywords**: Mesh Generation, Serialization, Tokenization, Autoregressive, Artist-Created Mesh  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_generation/meshanything_v2_artist-created_mesh_generation_with_adjacent_mesh_tokenization/](https://en.papernotes.org/ICCV2025/3d_generation/meshanything_v2_artist-created_mesh_generation_with_adjacent_mesh_tokenization/)  
 
 ## TL;DR
 MeshAnything V2 proposes Adjacent Mesh Tokenization (AMT), which represents adjacent faces using a single vertex rather than the conventional three, reducing the average token sequence length by approximately half. This allows the maximum number of generated faces to scale from 800 to 1600 without additional computational cost, significantly improving the efficiency and quality of autoregressive mesh generation.

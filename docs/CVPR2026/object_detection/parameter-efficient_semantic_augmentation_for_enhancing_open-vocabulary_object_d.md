@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 289b8a0bf8b99570
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/parameter-efficient_semantic_augmentation_for_enhancing_open-vocabulary_object_d/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/parameter-efficient_semantic_augmentation_for_enhancing_open-vocabulary_object_d/) for clean math rendering, diagrams, and cross-venue search.
+
 # Parameter-Efficient Semantic Augmentation for Enhancing Open-Vocabulary Object Detection
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.04444](https://arxiv.org/abs/2604.04444)  
 **Code**: None  
 **Area**: Object Detection / Open Vocabulary  
-**Keywords**: Open-Vocabulary Object Detection, Parameter-Efficient Fine-Tuning, Semantic Augmentation, prompt bank, Domain Adaptation
+**Keywords**: Open-Vocabulary Object Detection, Parameter-Efficient Fine-Tuning, Semantic Augmentation, prompt bank, Domain Adaptation  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/parameter-efficient_semantic_augmentation_for_enhancing_open-vocabulary_object_d/](https://en.papernotes.org/CVPR2026/object_detection/parameter-efficient_semantic_augmentation_for_enhancing_open-vocabulary_object_d/)  
 
 ## TL;DR
 

@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 61ca312cdfd9da91
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/alternating_diffusion_for_proximal_sampling_with_zeroth_order_queries/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/alternating_diffusion_for_proximal_sampling_with_zeroth_order_queries/) for clean math rendering, diagrams, and cross-venue search.
+
 # Alternating Diffusion for Proximal Sampling with Zeroth Order Queries
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=NjjRuJuMTd](https://openreview.net/forum?id=NjjRuJuMTd)  
 **Code**: TBD  
 **Area**: Sampling Theory / Probabilistic Methods / MCMC  
-**Keywords**: Proximal Sampling, Zeroth-Order Queries, Alternating Diffusion, Gaussian Mixture, Langevin Sampling
+**Keywords**: Proximal Sampling, Zeroth-Order Queries, Alternating Diffusion, Gaussian Mixture, Langevin Sampling  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/alternating_diffusion_for_proximal_sampling_with_zeroth_order_queries/](https://en.papernotes.org/ICLR2026/learning_theory/alternating_diffusion_for_proximal_sampling_with_zeroth_order_queries/)  
 
 ## TL;DR
 This paper replaces the "reverse denoising" step in proximal sampling—traditionally implemented via rejection sampling—with direct SDE simulation. By using a Gaussian mixture model (GMM) formed by the current particles as a surrogate distribution, it performs Monte Carlo score estimation using only function values (zeroth-order) of $f$. The result is a sampler that requires no gradients, no rejection sampling, and no model training with a fixed runtime. Theoretically, it inherits the exponential convergence of proximal sampling under isoperimetric conditions, and experimentally, it is nearly an order of magnitude faster than RGO-based proximal sampling.

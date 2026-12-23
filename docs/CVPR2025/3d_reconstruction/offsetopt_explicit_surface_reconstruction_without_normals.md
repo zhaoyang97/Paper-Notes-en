@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 90135c0065825ddb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/3d_reconstruction/offsetopt_explicit_surface_reconstruction_without_normals/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/3d_reconstruction/offsetopt_explicit_surface_reconstruction_without_normals/) for clean math rendering, diagrams, and cross-venue search.
+
 # OffsetOPT: Explicit Surface Reconstruction without Normals
 
 **Conference**: CVPR 2025  
 **arXiv**: [2503.15763](https://arxiv.org/abs/2503.15763)  
 **Code**: [GitHub](https://github.com/EnyaHermite/OffsetOPT)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Surface reconstruction, point cloud processing, explicit surfaces, triangle mesh, offset optimization
+**Keywords**: Surface reconstruction, point cloud processing, explicit surfaces, triangle mesh, offset optimization  
+**Web**: [https://en.papernotes.org/CVPR2025/3d_reconstruction/offsetopt_explicit_surface_reconstruction_without_normals/](https://en.papernotes.org/CVPR2025/3d_reconstruction/offsetopt_explicit_surface_reconstruction_without_normals/)  
 
 ## TL;DR
 

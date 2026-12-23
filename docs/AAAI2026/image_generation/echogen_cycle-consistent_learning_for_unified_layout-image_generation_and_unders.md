@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 05db11493c3136e9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/image_generation/echogen_cycle-consistent_learning_for_unified_layout-image_generation_and_unders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/image_generation/echogen_cycle-consistent_learning_for_unified_layout-image_generation_and_unders/) for clean math rendering, diagrams, and cross-venue search.
+
 # EchoGen: Cycle-Consistent Learning for Unified Layout-Image Generation and Understanding
 
 **Conference**: AAAI 2026
 **arXiv**: [2603.18001](https://arxiv.org/abs/2603.18001)  
 **Code**: None  
 **Area**: Image Generation
-**Keywords**: Layout-controlled generation, image grounding, unified framework, cycle consistency, reinforcement learning
+**Keywords**: Layout-controlled generation, image grounding, unified framework, cycle consistency, reinforcement learning  
+**Web**: [https://en.papernotes.org/AAAI2026/image_generation/echogen_cycle-consistent_learning_for_unified_layout-image_generation_and_unders/](https://en.papernotes.org/AAAI2026/image_generation/echogen_cycle-consistent_learning_for_unified_layout-image_generation_and_unders/)  
 
 ## TL;DR
 This paper proposes EchoGen, a unified framework for layout-to-image generation (L2I) and image-to-layout grounding (I2L), trained through a progressive three-stage pipeline — parallel pre-training → dual-task joint optimization → cycle reinforcement learning (CycleRL) — which leverages the layout→image→layout cycle consistency as a self-supervised reward, achieving state-of-the-art results on MS-COCO and LayoutSAM.

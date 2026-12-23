@@ -14,13 +14,17 @@ date: 2026-10-26
 content_hash: 6d27b64d36fd5b6b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_safety/synbench_a_benchmark_for_differentially_private_text_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_safety/synbench_a_benchmark_for_differentially_private_text_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SynBench: A Benchmark for Differentially Private Text Generation
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2509.14594](https://arxiv.org/abs/2509.14594)  
 **Paper**: [arXiv](https://arxiv.org/abs/2509.14594)  
 **Area**: Safety  
-**Keywords**: Differential Privacy, Synthetic Text Generation, Membership Inference Attack, Pre-training Contamination, Privacy Audits
+**Keywords**: Differential Privacy, Synthetic Text Generation, Membership Inference Attack, Pre-training Contamination, Privacy Audits  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_safety/synbench_a_benchmark_for_differentially_private_text_generation/](https://en.papernotes.org/NeurIPS2026/llm_safety/synbench_a_benchmark_for_differentially_private_text_generation/)  
 
 ## TL;DR
 SynBench establishes a unified evaluation benchmark for differentially private text generation across 9 domain-specific datasets in healthcare, finance, and law, revealing through a realistic black-box outlier MIA that pre-training contamination artificially inflates synthetic utility and empirically invalidates theoretical $(\epsilon,\delta)$-DP privacy guarantees.

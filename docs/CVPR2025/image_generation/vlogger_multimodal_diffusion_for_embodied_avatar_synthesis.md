@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c61a6a89e7c193d0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/vlogger_multimodal_diffusion_for_embodied_avatar_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/vlogger_multimodal_diffusion_for_embodied_avatar_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # VLOGGER: Multimodal Diffusion for Embodied Avatar Synthesis
 
 **Conference**: CVPR 2025  
 **arXiv**: [2403.08764](https://arxiv.org/abs/2403.08764)  
 **Code**: None (Project page [https://enriccorona.github.io/vlogger/](https://enriccorona.github.io/vlogger/))  
 **Area**: Diffusion Models / Human Video Generation  
-**Keywords**: Audio-driven video generation, Diffusion models, Virtual human, 3D human body models, Temporal consistency
+**Keywords**: Audio-driven video generation, Diffusion models, Virtual human, 3D human body models, Temporal consistency  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/vlogger_multimodal_diffusion_for_embodied_avatar_synthesis/](https://en.papernotes.org/CVPR2025/image_generation/vlogger_multimodal_diffusion_for_embodied_avatar_synthesis/)  
 
 ## TL;DR
 

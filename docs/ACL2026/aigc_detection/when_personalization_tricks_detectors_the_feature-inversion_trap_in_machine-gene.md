@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ba0e9bc081809df4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/aigc_detection/when_personalization_tricks_detectors_the_feature-inversion_trap_in_machine-gene/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/aigc_detection/when_personalization_tricks_detectors_the_feature-inversion_trap_in_machine-gene/) for clean math rendering, diagrams, and cross-venue search.
+
 # When Personalization Tricks Detectors: The Feature-Inversion Trap in Machine-Generated Text Detection
 
 **Conference**: ACL 2026 Oral  
 **arXiv**: [2510.12476](https://arxiv.org/abs/2510.12476)  
 **Code**: GitHub  
 **Area**: AIGC Detection  
-**Keywords**: Machine-Generated Text Detection, Personalized Text, Feature Inversion, Style Transfer, Robustness
+**Keywords**: Machine-Generated Text Detection, Personalized Text, Feature Inversion, Style Transfer, Robustness  
+**Web**: [https://en.papernotes.org/ACL2026/aigc_detection/when_personalization_tricks_detectors_the_feature-inversion_trap_in_machine-gene/](https://en.papernotes.org/ACL2026/aigc_detection/when_personalization_tricks_detectors_the_feature-inversion_trap_in_machine-gene/)  
 
 ## TL;DR
 

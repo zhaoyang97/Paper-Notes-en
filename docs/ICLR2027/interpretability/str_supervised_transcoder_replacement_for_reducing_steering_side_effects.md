@@ -14,13 +14,17 @@ content_hash: 7db66bd6b73d328b
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/interpretability/str_supervised_transcoder_replacement_for_reducing_steering_side_effects/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/interpretability/str_supervised_transcoder_replacement_for_reducing_steering_side_effects/) for clean math rendering, diagrams, and cross-venue search.
+
 # STR: Supervised Transcoder Replacement for Reducing Steering Side Effects
 
 **Conference**: ICLR 2027  
 **arXiv**: [2609.32519](https://arxiv.org/abs/2609.32519)  
 **OpenReview**: [https://openreview.net/forum?id=HNZY0zgzZX](https://openreview.net/forum?id=HNZY0zgzZX)  
 **Area**: Interpretability  
-**Keywords**: activation steering, sparse transcoder, steering side effects, LLM safety, representation disentanglement
+**Keywords**: activation steering, sparse transcoder, steering side effects, LLM safety, representation disentanglement  
+**Web**: [https://en.papernotes.org/ICLR2027/interpretability/str_supervised_transcoder_replacement_for_reducing_steering_side_effects/](https://en.papernotes.org/ICLR2027/interpretability/str_supervised_transcoder_replacement_for_reducing_steering_side_effects/)  
 
 ## TL;DR
 This paper introduces Supervised Transcoder Replacement (STR), which replaces the MLP at the steering layer with a sparse transcoder jointly trained with an auxiliary steering vector, enabling downstream steering methods without protection objectives (e.g., CAA, SSV) to cut out-of-distribution jailbreak ASR from 42.46%/34.97% down to 14.42%/12.91% while preserving or improving target control utility.

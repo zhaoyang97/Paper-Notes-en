@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fb16fbc1953218df
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/red-teaming_retrieval-augmented_diffusion_models_via_poisoning_knowledge_bases/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/red-teaming_retrieval-augmented_diffusion_models_via_poisoning_knowledge_bases/) for clean math rendering, diagrams, and cross-venue search.
+
 # Red-teaming Retrieval-Augmented Diffusion Models via Poisoning Knowledge Bases
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Lyu_Red-teaming_Retrieval-Augmented_Diffusion_Models_via_Poisoning_Knowledge_Bases_CVPR_2026_paper.html)  
 **Code**: None  
 **Area**: Safety  
-**Keywords**: Backdoor Attack, Retrieval-Augmented Diffusion Models, Knowledge Base Poisoning, Black-box Attack, RL-based Trigger
+**Keywords**: Backdoor Attack, Retrieval-Augmented Diffusion Models, Knowledge Base Poisoning, Black-box Attack, RL-based Trigger  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/red-teaming_retrieval-augmented_diffusion_models_via_poisoning_knowledge_bases/](https://en.papernotes.org/CVPR2026/llm_safety/red-teaming_retrieval-augmented_diffusion_models_via_poisoning_knowledge_bases/)  
 
 ## TL;DR
 Addressing Retrieval-Augmented Diffusion Models (RAG-DMs), this paper proposes JOB (Jointly Optimized Backdoor), the first backdoor attack for **black-box** scenarios. By injecting a minimal number of target-class poisoned images into the knowledge base and jointly optimizing a trigger word via reinforcement learning, JOB ensures that queries with the trigger retrieve poisoned images and drive the diffusion model to generate target-class images, while maintaining normal performance for benign queries.

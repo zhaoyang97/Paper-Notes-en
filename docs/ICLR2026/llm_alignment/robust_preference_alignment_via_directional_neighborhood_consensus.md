@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 86e94e2dbe3a0d61
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_alignment/robust_preference_alignment_via_directional_neighborhood_consensus/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_alignment/robust_preference_alignment_via_directional_neighborhood_consensus/) for clean math rendering, diagrams, and cross-venue search.
+
 # Robust Preference Alignment via Directional Neighborhood Consensus
 
 **Conference**: ICLR 2026  
 **arXiv**: [2510.20498](https://arxiv.org/abs/2510.20498)  
 **Code**: [rcmao/robust-preference-alignment](https://github.com/rcmao/robust-preference-alignment)  
 **Area**: Signal and Communication  
-**Keywords**: Preference Alignment, Robustness, Inference-time Adjustment, Directional Neighborhood Consensus, Out-of-Distribution Preferences
+**Keywords**: Preference Alignment, Robustness, Inference-time Adjustment, Directional Neighborhood Consensus, Out-of-Distribution Preferences  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_alignment/robust_preference_alignment_via_directional_neighborhood_consensus/](https://en.papernotes.org/ICLR2026/llm_alignment/robust_preference_alignment_via_directional_neighborhood_consensus/)  
 
 ## TL;DR
 The authors propose Robust Preference Selection (RPS), a training-free inference-time method for enhancing preference alignment. By sampling multiple candidate directions from the local neighborhood of the target preference to generate responses and selecting the optimal one according to the original preference, RPS achieves up to a 69% win rate over baselines on OOD preferences.

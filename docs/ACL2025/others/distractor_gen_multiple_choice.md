@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 181f4a755b30f10a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/others/distractor_gen_multiple_choice/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/others/distractor_gen_multiple_choice/) for clean math rendering, diagrams, and cross-venue search.
+
 # Generating Plausible Distractors for Multiple-Choice Questions via Student Choice Prediction
 
 **Conference**: ACL 2025  
 **arXiv**: [2501.13125](https://arxiv.org/abs/2501.13125)  
 **Code**: [GitHub](https://github.com/holi-lab/distractor-generator)  
 **Area**: Others  
-**Keywords**: Distractor Generation, Multiple-Choice Questions, DPO, Student Choice Prediction, Educational Assessment
+**Keywords**: Distractor Generation, Multiple-Choice Questions, DPO, Student Choice Prediction, Educational Assessment  
+**Web**: [https://en.papernotes.org/ACL2025/others/distractor_gen_multiple_choice/](https://en.papernotes.org/ACL2025/others/distractor_gen_multiple_choice/)  
 
 ## TL;DR
 

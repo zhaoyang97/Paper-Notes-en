@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 4639a45ebfc7e679
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/segmentation/separating_knowledge_and_perception_with_procedural_data/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/segmentation/separating_knowledge_and_perception_with_procedural_data/) for clean math rendering, diagrams, and cross-venue search.
+
 # Separating Knowledge and Perception with Procedural Data
 
 **Conference**: ICML2025  
@@ -24,7 +27,8 @@ content_hash: 4639a45ebfc7e679
 **Code**: TBD  
 **Area**: Image Segmentation  
 **Keywords**: procedural data, visual memory, KNN classification, semantic segmentation, data privacy, differential privacy, self-supervised learning  
-**Authors**: Adrián Rodríguez-Muñoz, Manel Baradad, Phillip Isola, Antonio Torralba (MIT)
+**Authors**: Adrián Rodríguez-Muñoz, Manel Baradad, Phillip Isola, Antonio Torralba (MIT)  
+**Web**: [https://en.papernotes.org/ICML2025/segmentation/separating_knowledge_and_perception_with_procedural_data/](https://en.papernotes.org/ICML2025/segmentation/separating_knowledge_and_perception_with_procedural_data/)  
 
 ## TL;DR
 

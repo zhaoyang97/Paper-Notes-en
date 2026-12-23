@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b155d592019da539
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/vlm_reasoning/concept-rulenet_grounded_multi-agent_neurosymbolic_reasoning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/vlm_reasoning/concept-rulenet_grounded_multi-agent_neurosymbolic_reasoning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Concept-RuleNet: Grounded Multi-Agent Neurosymbolic Reasoning in Vision Language Models
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.11751](https://arxiv.org/abs/2511.11751)  
 **Code**: [https://github.com/sanchit97/Concept-RuleNet](https://github.com/sanchit97/Concept-RuleNet)  
 **Area**: Multimodal VLM / Agent / Neurosymbolic Reasoning
-**Keywords**: Neurosymbolic Reasoning, Multi-Agent Systems, Visual Concept Grounding, Explainable AI, Counterfactual Reasoning
+**Keywords**: Neurosymbolic Reasoning, Multi-Agent Systems, Visual Concept Grounding, Explainable AI, Counterfactual Reasoning  
+**Web**: [https://en.papernotes.org/AAAI2026/vlm_reasoning/concept-rulenet_grounded_multi-agent_neurosymbolic_reasoning/](https://en.papernotes.org/AAAI2026/vlm_reasoning/concept-rulenet_grounded_multi-agent_neurosymbolic_reasoning/)  
 
 ## TL;DR
 

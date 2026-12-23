@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1987b83a535c365c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/master_skill_learning_with_policy-grounded_synergy_of_llm-based_reward_shaping_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/master_skill_learning_with_policy-grounded_synergy_of_llm-based_reward_shaping_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Master Skill Learning with Policy-Grounded Synergy of LLM-based Reward Shaping and Exploring
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 1987b83a535c365c
 **Code**: To be confirmed  
 **Area**: Reinforcement Learning / Robot Skill Learning  
 **Keywords**: LLM Reward Design, Curiosity Exploration, Affordance State Space, Reward-Policy Co-evolution, PPO  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/master_skill_learning_with_policy-grounded_synergy_of_llm-based_reward_shaping_a/](https://en.papernotes.org/ICLR2026/reinforcement_learning/master_skill_learning_with_policy-grounded_synergy_of_llm-based_reward_shaping_a/)  
 
 ## TL;DR
 PoRSE enables the LLM to not only generate target-oriented rewards but also design an "affordance state space" to drive task-related exploration. Through an online policy improvement process that dynamically weights both components, it establishes a new Prev. SOTA on 24 robotic manipulation/locomotion tasks and successfully solves two previously intractable complex tasks.

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: de8718f02b0e2cd1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/robotics/house_of_dextra_cross-embodied_co-design_for_dexterous_hands/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/robotics/house_of_dextra_cross-embodied_co-design_for_dexterous_hands/) for clean math rendering, diagrams, and cross-venue search.
+
 # House Of Dextra : Cross-Embodied Co-Design for Dexterous Hands
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: de8718f02b0e2cd1
 **Code**: Yes, the authors claim the full framework and hardware designs are open-sourced; see the project page for the specific entry.  
 **Area**: Robotics / Dexterous Hands / Embodied AI  
 **Keywords**: Dexterous Hand Design, Morphology-Control Co-optimization, Cross-embodiment Control, Sim-to-real, In-hand Rotation  
+**Web**: [https://en.papernotes.org/ICLR2026/robotics/house_of_dextra_cross-embodied_co-design_for_dexterous_hands/](https://en.papernotes.org/ICLR2026/robotics/house_of_dextra_cross-embodied_co-design_for_dexterous_hands/)  
 
 ## TL;DR
 House of Dextra proposes a cross-embodiment co-design framework for dexterous hands that connects a manufacturable modular hand grammar, morphology-conditioned control policies, and graph-heuristic search. It filters and fine-tunes hand morphologies in simulation, eventually deploying multiple designs (3-fingered, 4-fingered, 5-fingered, etc.) zero-shot to real hardware for blind in-hand rotation.

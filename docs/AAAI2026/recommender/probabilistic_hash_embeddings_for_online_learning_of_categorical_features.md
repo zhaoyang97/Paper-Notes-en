@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a328f0cfa0d01b3a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/recommender/probabilistic_hash_embeddings_for_online_learning_of_categorical_features/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/recommender/probabilistic_hash_embeddings_for_online_learning_of_categorical_features/) for clean math rendering, diagrams, and cross-venue search.
+
 # Probabilistic Hash Embeddings for Online Learning of Categorical Features
 
 **Conference**: AAAI 2026 Oral  
 **arXiv**: [2511.20893](https://arxiv.org/abs/2511.20893)  
 **Code**: [github](https://github.com/aodongli/probabilistic-hash-embeddings)  
 **Area**: Recommender System / Online Learning
-**Keywords**: hash embedding, Bayesian online learning, categorical features, continual learning, variational inference
+**Keywords**: hash embedding, Bayesian online learning, categorical features, continual learning, variational inference  
+**Web**: [https://en.papernotes.org/AAAI2026/recommender/probabilistic_hash_embeddings_for_online_learning_of_categorical_features/](https://en.papernotes.org/AAAI2026/recommender/probabilistic_hash_embeddings_for_online_learning_of_categorical_features/)  
 
 ## TL;DR
 

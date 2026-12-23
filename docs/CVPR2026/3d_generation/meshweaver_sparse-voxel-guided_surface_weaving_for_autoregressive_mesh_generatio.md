@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d21edef68405965c
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/3d_generation/meshweaver_sparse-voxel-guided_surface_weaving_for_autoregressive_mesh_generatio/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/3d_generation/meshweaver_sparse-voxel-guided_surface_weaving_for_autoregressive_mesh_generatio/) for clean math rendering, diagrams, and cross-venue search.
+
 # MeshWeaver: Sparse-Voxel-Guided Surface Weaving for Autoregressive Mesh Generation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2606.04688](https://arxiv.org/abs/2606.04688)  
 **Code**: To be confirmed  
 **Area**: 3D Generation & Editing  
-**Keywords**: Autoregressive Mesh Generation, Vertex-level tokenization, Sparse Voxels, Surface Weaving, Geometric Guidance
+**Keywords**: Autoregressive Mesh Generation, Vertex-level tokenization, Sparse Voxels, Surface Weaving, Geometric Guidance  
+**Web**: [https://en.papernotes.org/CVPR2026/3d_generation/meshweaver_sparse-voxel-guided_surface_weaving_for_autoregressive_mesh_generatio/](https://en.papernotes.org/CVPR2026/3d_generation/meshweaver_sparse-voxel-guided_surface_weaving_for_autoregressive_mesh_generatio/)  
 
 ## TL;DR
 The authors transform autoregressive mesh generation from "coordinate-by-coordinate prediction" to "vertex-by-vertex weaving." By utilizing a multi-level sparse-voxel encoder to inject local geometry into the generation process across three levels—representation, prediction, and constraint—the method achieves an 18% tokenization compression rate, enables the generation of meshes with up to 16K faces, and significantly enhances geometric fidelity.

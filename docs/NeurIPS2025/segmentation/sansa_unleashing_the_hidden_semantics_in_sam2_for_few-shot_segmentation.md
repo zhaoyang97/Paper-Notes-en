@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 54b703eed255e113
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/segmentation/sansa_unleashing_the_hidden_semantics_in_sam2_for_few-shot_segmentation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/segmentation/sansa_unleashing_the_hidden_semantics_in_sam2_for_few-shot_segmentation/) for clean math rendering, diagrams, and cross-venue search.
+
 # SANSA: Unleashing the Hidden Semantics in SAM2 for Few-Shot Segmentation
 
 **Conference**: NeurIPS 2025 Spotlight  
 **arXiv**: [2505.21795](https://arxiv.org/abs/2505.21795)  
 **Code**: [GitHub](https://github.com/ClaudiaCuttano/SANSA)  
 **Area**: Image Segmentation
-**Keywords**: Few-Shot Segmentation, SAM2, semantic alignment, feature adaptation, Memory Attention
+**Keywords**: Few-Shot Segmentation, SAM2, semantic alignment, feature adaptation, Memory Attention  
+**Web**: [https://en.papernotes.org/NeurIPS2025/segmentation/sansa_unleashing_the_hidden_semantics_in_sam2_for_few-shot_segmentation/](https://en.papernotes.org/NeurIPS2025/segmentation/sansa_unleashing_the_hidden_semantics_in_sam2_for_few-shot_segmentation/)  
 
 ## TL;DR
 

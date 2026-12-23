@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5cf1a5317eb12cf8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/audio_speech/listening_between_the_frames_bridging_temporal_gaps_in_large_audio-language_mode/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/audio_speech/listening_between_the_frames_bridging_temporal_gaps_in_large_audio-language_mode/) for clean math rendering, diagrams, and cross-venue search.
+
 # Listening Between the Frames: Bridging Temporal Gaps in Large Audio-Language Models
 
 **Conference**: AAAI 2026  
 **arXiv**: [2511.11039](https://arxiv.org/abs/2511.11039)  
 **Code**: [github](https://github.com/lysanderism/TimeAudio)  
 **Area**: Video Understanding / Audio Understanding  
-**Keywords**: Audio-Language Models, Temporal Localization, Fine-grained Audio Understanding, Long Audio, Token Merging
+**Keywords**: Audio-Language Models, Temporal Localization, Fine-grained Audio Understanding, Long Audio, Token Merging  
+**Web**: [https://en.papernotes.org/AAAI2026/audio_speech/listening_between_the_frames_bridging_temporal_gaps_in_large_audio-language_mode/](https://en.papernotes.org/AAAI2026/audio_speech/listening_between_the_frames_bridging_temporal_gaps_in_large_audio-language_mode/)  
 
 ## TL;DR
 

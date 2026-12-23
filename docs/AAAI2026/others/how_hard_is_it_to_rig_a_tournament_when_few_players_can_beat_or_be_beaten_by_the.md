@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: eed09f84fbdc7618
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/how_hard_is_it_to_rig_a_tournament_when_few_players_can_beat_or_be_beaten_by_the/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/how_hard_is_it_to_rig_a_tournament_when_few_players_can_beat_or_be_beaten_by_the/) for clean math rendering, diagrams, and cross-venue search.
+
 # How Hard Is It to Rig a Tournament When Few Players Can Beat or Be Beaten by the Favorite?
 
 **Conference**: AAAI 2026
 **arXiv**: [2601.08530](https://arxiv.org/abs/2601.08530)  
 **Code**: None  
 **Area**: Other
-**Keywords**: tournament fixing, knockout tournament, parameterized complexity, FPT, color coding
+**Keywords**: tournament fixing, knockout tournament, parameterized complexity, FPT, color coding  
+**Web**: [https://en.papernotes.org/AAAI2026/others/how_hard_is_it_to_rig_a_tournament_when_few_players_can_beat_or_be_beaten_by_the/](https://en.papernotes.org/AAAI2026/others/how_hard_is_it_to_rig_a_tournament_when_few_players_can_beat_or_be_beaten_by_the/)  
 
 ## TL;DR
 

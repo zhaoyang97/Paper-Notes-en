@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fe4f642ce3ccc1fb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/segmentation/actionpiece_contextually_tokenizing_action_sequences_generative_recommendation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/segmentation/actionpiece_contextually_tokenizing_action_sequences_generative_recommendation/) for clean math rendering, diagrams, and cross-venue search.
+
 # ActionPiece: Contextually Tokenizing Action Sequences for Generative Recommendation
 
 **Conference**: ICML 2025 Spotlight  
 **arXiv**: [2502.13581](https://arxiv.org/abs/2502.13581)  
 **Code**: [https://github.com/google-deepmind/action_piece](https://github.com/google-deepmind/action_piece)  
 **Area**: Image Segmentation  
-**Keywords**: Generative Recommendation, Action Tokenization, Context-Aware, BPE, Set Permutation Regularization
+**Keywords**: Generative Recommendation, Action Tokenization, Context-Aware, BPE, Set Permutation Regularization  
+**Web**: [https://en.papernotes.org/ICML2025/segmentation/actionpiece_contextually_tokenizing_action_sequences_generative_recommendation/](https://en.papernotes.org/ICML2025/segmentation/actionpiece_contextually_tokenizing_action_sequences_generative_recommendation/)  
 
 ## TL;DR
 This paper proposes ActionPiece, the first context-aware action sequence tokenization method. It represents each action as an unordered set of features, learning merge rules within and across adjacent sets using weighted co-occurrence statistics to build a vocabulary. This allows the same action to be tokenized into different tokens depending on the context, significantly improving the accuracy of generative recommendation in recommendation tasks.

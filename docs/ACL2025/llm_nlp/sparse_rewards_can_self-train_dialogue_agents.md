@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 67138af9ce6042bc
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/llm_nlp/sparse_rewards_can_self-train_dialogue_agents/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/llm_nlp/sparse_rewards_can_self-train_dialogue_agents/) for clean math rendering, diagrams, and cross-venue search.
+
 # Sparse Rewards Can Self-Train Dialogue Agents
 
 **Conference**: ACL 2025 (Findings)  
@@ -22,6 +25,7 @@ content_hash: 67138af9ce6042bc
 **Code**: [GitHub](https://github.com/asappresearch/josh-llm-simulation-training)  
 **Area**: LLM (Other)  
 **Keywords**: Self-training, Sparse rewards, Dialogue agent, Tool use, Simulated environment  
+**Web**: [https://en.papernotes.org/ACL2025/llm_nlp/sparse_rewards_can_self-train_dialogue_agents/](https://en.papernotes.org/ACL2025/llm_nlp/sparse_rewards_can_self-train_dialogue_agents/)  
 
 ## TL;DR
 

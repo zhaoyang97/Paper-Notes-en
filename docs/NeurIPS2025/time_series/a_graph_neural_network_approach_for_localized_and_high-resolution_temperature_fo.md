@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 3529e17cc29d709e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/time_series/a_graph_neural_network_approach_for_localized_and_high-resolution_temperature_fo/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/time_series/a_graph_neural_network_approach_for_localized_and_high-resolution_temperature_fo/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Graph Neural Network Approach for Localized and High-Resolution Temperature Forecasting
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2512.00546](https://arxiv.org/abs/2512.00546)  
 **Code**: None  
 **Area**: Time Series
-**Keywords**: GNN, temperature forecasting, high resolution, heat wave warning, climate equity
+**Keywords**: GNN, temperature forecasting, high resolution, heat wave warning, climate equity  
+**Web**: [https://en.papernotes.org/NeurIPS2025/time_series/a_graph_neural_network_approach_for_localized_and_high-resolution_temperature_fo/](https://en.papernotes.org/NeurIPS2025/time_series/a_graph_neural_network_approach_for_localized_and_high-resolution_temperature_fo/)  
 
 ## TL;DR
 This paper proposes a GCN-GRU hybrid framework for community-scale (2.5 km) high-resolution temperature forecasting (1–48 hours), validated across three regions in southwestern Ontario, Canada. The largest region achieves an average MAE of 1.93°C and a 48-hour MAE of 2.93°C. The work explores ClimateBERT language model embeddings as a standardized input scheme, and provides a transferable lightweight forecasting framework targeting data-scarce regions in the Global South.

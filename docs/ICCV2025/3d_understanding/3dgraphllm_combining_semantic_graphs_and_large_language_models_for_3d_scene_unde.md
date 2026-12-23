@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5ce06b0fd4150b06
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/3d_understanding/3dgraphllm_combining_semantic_graphs_and_large_language_models_for_3d_scene_unde/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/3d_understanding/3dgraphllm_combining_semantic_graphs_and_large_language_models_for_3d_scene_unde/) for clean math rendering, diagrams, and cross-venue search.
+
 # 3DGraphLLM: Combining Semantic Graphs and Large Language Models for 3D Scene Understanding
 
 **Conference**: ICCV 2025
 **arXiv**: [2412.18450](https://arxiv.org/abs/2412.18450)  
 **Code**: [https://github.com/CognitiveAISystems/3DGraphLLM](https://github.com/CognitiveAISystems/3DGraphLLM)  
 **Area**: 3D Representation & Scene Understanding  
-**Keywords**: 3D scene understanding, scene graph, large language models, vision-language tasks, semantic relations
+**Keywords**: 3D scene understanding, scene graph, large language models, vision-language tasks, semantic relations  
+**Web**: [https://en.papernotes.org/ICCV2025/3d_understanding/3dgraphllm_combining_semantic_graphs_and_large_language_models_for_3d_scene_unde/](https://en.papernotes.org/ICCV2025/3d_understanding/3dgraphllm_combining_semantic_graphs_and_large_language_models_for_3d_scene_unde/)  
 
 ## TL;DR
 This paper proposes 3DGraphLLM, which encodes semantic inter-object relationships in 3D scenes as learnable graph representations and feeds them into an LLM. The method significantly outperforms baselines that ignore semantic relations across multiple 3D vision-language tasks — including object grounding, scene captioning, and visual question answering — while achieving 5× faster inference than LVLM-based approaches.

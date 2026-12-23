@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: c5363a5723a7b5c1
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/segmentation/edgetam_on-device_track_anything_model/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/segmentation/edgetam_on-device_track_anything_model/) for clean math rendering, diagrams, and cross-venue search.
+
 # EdgeTAM: On-Device Track Anything Model
 
 **Conference**: CVPR 2025  
 **arXiv**: [2501.07256](https://arxiv.org/abs/2501.07256)  
 **Code**: Yes (Meta Reality Labs)  
 **Area**: Segmentation / Video Understanding  
-**Keywords**: SAM 2, On-Device Deployment, Memory Compression, 2D Spatial Perceiver, Knowledge Distillation
+**Keywords**: SAM 2, On-Device Deployment, Memory Compression, 2D Spatial Perceiver, Knowledge Distillation  
+**Web**: [https://en.papernotes.org/CVPR2025/segmentation/edgetam_on-device_track_anything_model/](https://en.papernotes.org/CVPR2025/segmentation/edgetam_on-device_track_anything_model/)  
 
 ## TL;DR
 

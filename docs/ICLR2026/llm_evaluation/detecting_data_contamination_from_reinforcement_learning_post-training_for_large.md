@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 41fbfeecc84682b7
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_evaluation/detecting_data_contamination_from_reinforcement_learning_post-training_for_large/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_evaluation/detecting_data_contamination_from_reinforcement_learning_post-training_for_large/) for clean math rendering, diagrams, and cross-venue search.
+
 # Detecting Data Contamination from Reinforcement Learning Post-training for Large Language Models
 
 **Conference**: ICLR2026  
@@ -22,6 +25,7 @@ content_hash: 41fbfeecc84682b7
 **Code**: https://github.com/yongding-tao/RL-Data-Contamination  
 **Area**: LLM Evaluation / Data Contamination Detection / RL Post-training  
 **Keywords**: Data contamination detection, Membership Inference Attack (MIA), RL post-training, entropy collapse, LLM evaluation trustworthiness  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_evaluation/detecting_data_contamination_from_reinforcement_learning_post-training_for_large/](https://en.papernotes.org/ICLR2026/llm_evaluation/detecting_data_contamination_from_reinforcement_learning_post-training_for_large/)  
 
 ## TL;DR
 This paper presents the first systematic study on benchmark data contamination during the RL post-training stage of LLMs. It proposes Self-Critique, which utilizes the similarity of token-level entropy trajectories between two generations to capture policy path dependency on contaminated samples. Furthermore, it constructs the RL-MIA benchmark, demonstrating that traditional likelihood-based detectors perform near random guessing at this stage, while the proposed method significantly and consistently improves AUC.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: ae1595e39a5e9ffb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/information_retrieval/mitra_an_ai_assistant_for_knowledge_retrieval_in_physics_collaborations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/information_retrieval/mitra_an_ai_assistant_for_knowledge_retrieval_in_physics_collaborations/) for clean math rendering, diagrams, and cross-venue search.
+
 # MITRA: An AI Assistant for Knowledge Retrieval in Physics Collaborations
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2603.09800](https://arxiv.org/abs/2603.09800)  
 **Code**: To be confirmed  
 **Area**: Information Retrieval
-**Keywords**: RAG, Scientific Collaboration, Local Deployment, Knowledge Retrieval, Physics Experiments
+**Keywords**: RAG, Scientific Collaboration, Local Deployment, Knowledge Retrieval, Physics Experiments  
+**Web**: [https://en.papernotes.org/NeurIPS2025/information_retrieval/mitra_an_ai_assistant_for_knowledge_retrieval_in_physics_collaborations/](https://en.papernotes.org/NeurIPS2025/information_retrieval/mitra_an_ai_assistant_for_knowledge_retrieval_in_physics_collaborations/)  
 
 ## TL;DR
 

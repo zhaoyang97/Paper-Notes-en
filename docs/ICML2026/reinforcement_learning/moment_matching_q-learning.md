@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 542159cc9e6b0c8e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/reinforcement_learning/moment_matching_q-learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/reinforcement_learning/moment_matching_q-learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoMa QL: Accelerating Diffusion/Flow Matching Policies for Offline and Offline-to-Online RL via Moment Matching
 
 **Conference**: ICML 2026  
 **arXiv**: [2605.29033](https://arxiv.org/abs/2605.29033)  
 **Code**: Not yet released  
 **Area**: Reinforcement Learning / Offline RL / Diffusion Policy  
-**Keywords**: Offline RL, Diffusion Policy, Flow Matching, Maximum Mean Discrepancy, Stochastic Interpolants, Consistency Models
+**Keywords**: Offline RL, Diffusion Policy, Flow Matching, Maximum Mean Discrepancy, Stochastic Interpolants, Consistency Models  
+**Web**: [https://en.papernotes.org/ICML2026/reinforcement_learning/moment_matching_q-learning/](https://en.papernotes.org/ICML2026/reinforcement_learning/moment_matching_q-learning/)  
 
 ## TL;DR
 MoMa QL replaces the standard BC loss with Maximum Mean Discrepancy (MMD), compressing the multi-step sampling of diffusion/flow matching policies into a single-step or few-step "marginal-preserving interpolation" sampler. It achieves a Gym normalized score of 95.5 on D4RL, significantly leading Diffusion-QL (87.9). Due to much faster sampling, it shows greater gains in offline-to-online fine-tuning compared to Consistency AC and Diffusion-QL.

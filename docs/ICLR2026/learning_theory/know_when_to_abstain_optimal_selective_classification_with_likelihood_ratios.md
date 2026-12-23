@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: 536b1362d3ad978d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/learning_theory/know_when_to_abstain_optimal_selective_classification_with_likelihood_ratios/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/learning_theory/know_when_to_abstain_optimal_selective_classification_with_likelihood_ratios/) for clean math rendering, diagrams, and cross-venue search.
+
 # Know When to Abstain: Optimal Selective Classification with Likelihood Ratios
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: 536b1362d3ad978d
 **Code**: [https://github.com/clear-nus/sc-likelihood-ratios](https://github.com/clear-nus/sc-likelihood-ratios)  
 **Area**: Selective Classification / Uncertainty Estimation / Learning Theory  
 **Keywords**: Selective Classification, Neyman–Pearson Lemma, Likelihood Ratio, Covariate Shift, OOD Detection, VLM  
+**Web**: [https://en.papernotes.org/ICLR2026/learning_theory/know_when_to_abstain_optimal_selective_classification_with_likelihood_ratios/](https://en.papernotes.org/ICLR2026/learning_theory/know_when_to_abstain_optimal_selective_classification_with_likelihood_ratios/)  
 
 ## TL;DR
 This paper reframes the decision of "whether a model should abstain" as a likelihood ratio test using the classical Neyman–Pearson lemma. It proves that existing scorers such as MSP and RLog are essentially approximations of this likelihood ratio. Based on this, the authors design two distance-based scorers, $\Delta$-MDS and $\Delta$-KNN, which model "correct" and "incorrect" predictions separately, significantly reducing selective risk under covariate shift.

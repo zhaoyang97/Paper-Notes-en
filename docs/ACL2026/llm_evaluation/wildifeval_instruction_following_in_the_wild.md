@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 34b80b98257cec76
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/llm_evaluation/wildifeval_instruction_following_in_the_wild/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/llm_evaluation/wildifeval_instruction_following_in_the_wild/) for clean math rendering, diagrams, and cross-venue search.
+
 # WildIFEval: Instruction Following in the Wild
 
 **Conference**: ACL2026  
 **arXiv**: [2503.06573](https://arxiv.org/abs/2503.06573)  
 **Code**: https://github.com/gililior/wild-if-eval-code  
 **Area**: LLM Evaluation / Instruction Following  
-**Keywords**: Instruction Following, Constraint Generation, Real-world User Data, Constraint Decomposition, LLM-as-judge
+**Keywords**: Instruction Following, Constraint Generation, Real-world User Data, Constraint Decomposition, LLM-as-judge  
+**Web**: [https://en.papernotes.org/ACL2026/llm_evaluation/wildifeval_instruction_following_in_the_wild/](https://en.papernotes.org/ACL2026/llm_evaluation/wildifeval_instruction_following_in_the_wild/)  
 
 ## TL;DR
 WildIFEval is a single-turn constraint generation benchmark extracted from real-world user conversations, comprising 7,523 tasks and 24,731 constraints. It automatically decomposes each user instruction into fine-grained constraints categorized into 8 major classes and employs an LLM-as-judge for "strict/soft" dual scoring. This work characterizes the distribution and co-occurrence of constraints in real-world instructions for the first time and reveals a capacity bottleneck where the overall success rate drops sharply as the number of constraints increases, while the success rate per individual constraint remains nearly unchanged.

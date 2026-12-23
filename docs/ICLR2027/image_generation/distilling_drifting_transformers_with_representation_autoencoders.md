@@ -14,13 +14,17 @@ content_hash: d358662488e931db
 lang: en
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/image_generation/distilling_drifting_transformers_with_representation_autoencoders/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/image_generation/distilling_drifting_transformers_with_representation_autoencoders/) for clean math rendering, diagrams, and cross-venue search.
+
 # Distilling Drifting Transformers with Representation Autoencoders
 
 **Conference**: ICLR 2027  
 **arXiv**: [2606.15553](https://arxiv.org/abs/2606.15553)  
 **OpenReview**: [https://openreview.net/forum?id=OVMrRLGiPf](https://openreview.net/forum?id=OVMrRLGiPf)  
 **Area**: Image Generation  
-**Keywords**: representation autoencoders, drifting models, one-step distillation, flow matching, internal drifting guidance
+**Keywords**: representation autoencoders, drifting models, one-step distillation, flow matching, internal drifting guidance  
+**Web**: [https://en.papernotes.org/ICLR2027/image_generation/distilling_drifting_transformers_with_representation_autoencoders/](https://en.papernotes.org/ICLR2027/image_generation/distilling_drifting_transformers_with_representation_autoencoders/)  
 
 ## TL;DR
 Drift-RAE distills pretrained Representation Autoencoder (RAE) flow transformers into one-step image generators using trajectory-free token-wise drifting fields, Diffusion-GAN-aligned refinements, and zero-overhead Internal Drifting Guidance (IDG), reaching 1.48 FID on ImageNet 256×256 in just 16 epochs.

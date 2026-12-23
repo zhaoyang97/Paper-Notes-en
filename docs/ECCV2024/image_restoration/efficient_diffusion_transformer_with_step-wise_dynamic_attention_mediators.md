@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 23b2e1fe1fccdd03
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_restoration/efficient_diffusion_transformer_with_step-wise_dynamic_attention_mediators/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_restoration/efficient_diffusion_transformer_with_step-wise_dynamic_attention_mediators/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Diffusion Transformer with Step-wise Dynamic Attention Mediators
 
 **Conference**: ECCV 2024  
 **arXiv**: [2408.05710](https://arxiv.org/abs/2408.05710)  
 **Code**: Yes ([https://github.com/LeapLabTHU/Attention-Mediators](https://github.com/LeapLabTHU/Attention-Mediators))  
 **Area**: Image Restoration  
-**Keywords**: Diffusion Transformer, Attention Mediators, Dynamic Networks, Linear Attention, Denoising Redundancy
+**Keywords**: Diffusion Transformer, Attention Mediators, Dynamic Networks, Linear Attention, Denoising Redundancy  
+**Web**: [https://en.papernotes.org/ECCV2024/image_restoration/efficient_diffusion_transformer_with_step-wise_dynamic_attention_mediators/](https://en.papernotes.org/ECCV2024/image_restoration/efficient_diffusion_transformer_with_step-wise_dynamic_attention_mediators/)  
 
 ## TL;DR
 

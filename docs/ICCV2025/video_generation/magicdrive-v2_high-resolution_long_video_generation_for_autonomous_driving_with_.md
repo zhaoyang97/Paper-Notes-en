@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: ceb8cbaef7590a96
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/video_generation/magicdrive-v2_high-resolution_long_video_generation_for_autonomous_driving_with_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/video_generation/magicdrive-v2_high-resolution_long_video_generation_for_autonomous_driving_with_/) for clean math rendering, diagrams, and cross-venue search.
+
 # MagicDrive-V2: High-Resolution Long Video Generation for Autonomous Driving with Adaptive Control
 
 **Conference**: ICCV 2025  
 **arXiv**: [2411.13807](https://arxiv.org/abs/2411.13807)  
 **Code**: [https://flymin.github.io/magicdrive-v2/](https://flymin.github.io/magicdrive-v2/) (Project Page)  
 **Area**: Video Generation  
-**Keywords**: Video Generation, DiT, 3D VAE, Multi-view, Controllable Generation
+**Keywords**: Video Generation, DiT, 3D VAE, Multi-view, Controllable Generation  
+**Web**: [https://en.papernotes.org/ICCV2025/video_generation/magicdrive-v2_high-resolution_long_video_generation_for_autonomous_driving_with_/](https://en.papernotes.org/ICCV2025/video_generation/magicdrive-v2_high-resolution_long_video_generation_for_autonomous_driving_with_/)  
 
 ## TL;DR
 

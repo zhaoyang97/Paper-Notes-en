@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 21d40ca0fce64ddd
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/object_detection/streamlined_open-vocabulary_human-object_interaction_detection/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/object_detection/streamlined_open-vocabulary_human-object_interaction_detection/) for clean math rendering, diagrams, and cross-venue search.
+
 # SL-HOI: Streamlined Open-Vocabulary Human-Object Interaction Detection
 
 **Conference**: CVPR 2026  
 **Paper**: [CVF Open Access](https://openaccess.thecvf.com/content/CVPR2026/html/Sun_Streamlined_Open-Vocabulary_Human-Object_Interaction_Detection_CVPR_2026_paper.html)  
 **Code**: https://github.com/MPI-Lab/SL-HOI  
 **Area**: Object Detection / Human-Object Interaction Detection  
-**Keywords**: Open-vocabulary HOI, DINOv3, Single-VLM detection, Semantic bootstrapping, Representation gap
+**Keywords**: Open-vocabulary HOI, DINOv3, Single-VLM detection, Semantic bootstrapping, Representation gap  
+**Web**: [https://en.papernotes.org/CVPR2026/object_detection/streamlined_open-vocabulary_human-object_interaction_detection/](https://en.papernotes.org/CVPR2026/object_detection/streamlined_open-vocabulary_human-object_interaction_detection/)  
 
 ## TL;DR
 SL-HOI utilizes a single frozen DINOv3 (dino.txt variant) for open-vocabulary HOI detection—using the backbone for precise localization and a text-aligned vision head for open-vocabulary interaction classification. By "inserting interaction queries and image tokens together into the frozen vision head," the representation gap is bridged. With only a small number of trainable parameters, it achieves SOTA performance on SWiG-HOI and HICO-DET.

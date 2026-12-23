@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 79f22110cc84e3cb
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/others/clinician-in-the-loop_smart_home_system_to_detect_urinary_tract_infection_flare-/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/others/clinician-in-the-loop_smart_home_system_to_detect_urinary_tract_infection_flare-/) for clean math rendering, diagrams, and cross-venue search.
+
 # Clinician-in-the-Loop Smart Home System to Detect Urinary Tract Infection Flare-Ups via Uncertainty-Aware Decision Support
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.18334](https://arxiv.org/abs/2511.18334)  
 **Code**: None  
 **Area**: Other (Smart Healthcare / Uncertainty Quantification)
-**Keywords**: Smart home, urinary tract infection detection, uncertainty quantification, conformal prediction, clinical decision support
+**Keywords**: Smart home, urinary tract infection detection, uncertainty quantification, conformal prediction, clinical decision support  
+**Web**: [https://en.papernotes.org/AAAI2026/others/clinician-in-the-loop_smart_home_system_to_detect_urinary_tract_infection_flare-/](https://en.papernotes.org/AAAI2026/others/clinician-in-the-loop_smart_home_system_to_detect_urinary_tract_infection_flare-/)  
 
 ## TL;DR
 

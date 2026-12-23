@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0079750d0db6141a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/wina_weight_informed_neuron_activation_for_accelerating_large_language_model_inf/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/wina_weight_informed_neuron_activation_for_accelerating_large_language_model_inf/) for clean math rendering, diagrams, and cross-venue search.
+
 # WINA: Weight Informed Neuron Activation for Accelerating Large Language Model Inference
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=l7Vb3yxmuz](https://openreview.net/forum?id=l7Vb3yxmuz)  
 **Code**: https://github.com/microsoft/wina  
 **Area**: Model Compression / LLM Efficiency  
-**Keywords**: Sparse Activation, Training-free Acceleration, Weight-aware Gating, Approximate Error Bound, Inference Acceleration
+**Keywords**: Sparse Activation, Training-free Acceleration, Weight-aware Gating, Approximate Error Bound, Inference Acceleration  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/wina_weight_informed_neuron_activation_for_accelerating_large_language_model_inf/](https://en.papernotes.org/ICLR2026/model_compression/wina_weight_informed_neuron_activation_for_accelerating_large_language_model_inf/)  
 
 ## TL;DR
 WINA incorporates "weight column norm" and "hidden state magnitude" into the gating criterion for training-free sparse activation. By selecting top-K neurons using $|x_i \cdot c_i|$ instead of merely $|x_i|$, it provides a theoretically tighter approximate error upper bound. It achieves higher accuracy than TEAL/CATS/R-Sparse at identical sparsity levels on Llama/Mistral/Phi-4, with significant advantages at extreme sparsity levels such as 65%.

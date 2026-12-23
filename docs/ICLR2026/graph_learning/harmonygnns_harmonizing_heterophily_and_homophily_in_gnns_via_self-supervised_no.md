@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: b52fa2f7dc3407fe
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/graph_learning/harmonygnns_harmonizing_heterophily_and_homophily_in_gnns_via_self-supervised_no/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/graph_learning/harmonygnns_harmonizing_heterophily_and_homophily_in_gnns_via_self-supervised_no/) for clean math rendering, diagrams, and cross-venue search.
+
 # HarmonyGNNs: Harmonizing Heterophily and Homophily in GNNs via Self-Supervised Node Encoding
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: b52fa2f7dc3407fe
 **Code**: Open-sourced (GitHub link provided in the paper)  
 **Area**: Graph Self-Supervised Learning / Graph Representation Learning  
 **Keywords**: Graph Neural Networks, Self-Supervised Learning, Heterophilic Graphs, Homophilic Graphs, Teacher-Student Prediction Architecture, JEPA, Dynamic Masking  
+**Web**: [https://en.papernotes.org/ICLR2026/graph_learning/harmonygnns_harmonizing_heterophily_and_homophily_in_gnns_via_self-supervised_no/](https://en.papernotes.org/ICLR2026/graph_learning/harmonygnns_harmonizing_heterophily_and_homophily_in_gnns_via_self-supervised_no/)  
 
 ## TL;DR
 HarmonyGNNs achieves goal harmony via "Teacher-Student Prediction SSL (JEPA-style) + Node Difficulty-Driven Dynamic Masking" and representation harmony via "Linear/MLP Projection + Weighted GCN + Feature-level Self-Attention + Hierarchical Fusion," allowing a single unlabeled framework to achieve SOTA on both homophilic and heterophilic graphs simultaneously.

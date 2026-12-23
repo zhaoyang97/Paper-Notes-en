@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b3b4ba28f0f0abd6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/graph_learning/sstag_structure-aware_self-supervised_learning_method_for_text-attributed_graphs/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/graph_learning/sstag_structure-aware_self-supervised_learning_method_for_text-attributed_graphs/) for clean math rendering, diagrams, and cross-venue search.
+
 # SSTAG: Structure-Aware Self-Supervised Learning Method for Text-Attributed Graphs
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.01248](https://arxiv.org/abs/2510.01248)  
 **Code**: N/A  
 **Area**: Graph Learning / Self-Supervised Learning
-**Keywords**: Text-attributed graphs, self-supervised learning, knowledge distillation, cross-domain transfer, graph foundation models
+**Keywords**: Text-attributed graphs, self-supervised learning, knowledge distillation, cross-domain transfer, graph foundation models  
+**Web**: [https://en.papernotes.org/NeurIPS2025/graph_learning/sstag_structure-aware_self-supervised_learning_method_for_text-attributed_graphs/](https://en.papernotes.org/NeurIPS2025/graph_learning/sstag_structure-aware_self-supervised_learning_method_for_text-attributed_graphs/)  
 
 ## TL;DR
 

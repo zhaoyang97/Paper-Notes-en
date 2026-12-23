@@ -13,12 +13,16 @@ tags:
   - "log-depth tree sampling"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_nlp/constrained_decoding_for_diffusion_language_models_via_efficient_inference_over/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_nlp/constrained_decoding_for_diffusion_language_models_via_efficient_inference_over/) for clean math rendering, diagrams, and cross-venue search.
+
 # Constrained Decoding for Diffusion Language Models via Efficient Inference over Finite Automata
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2607.07026](https://arxiv.org/abs/2607.07026)  
 **Area**: LLM (Other)  
-**Keywords**: discrete diffusion language models, constrained decoding, finite automata, probabilistic graphical models, log-depth tree sampling
+**Keywords**: discrete diffusion language models, constrained decoding, finite automata, probabilistic graphical models, log-depth tree sampling  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_nlp/constrained_decoding_for_diffusion_language_models_via_efficient_inference_over/](https://en.papernotes.org/NeurIPS2026/llm_nlp/constrained_decoding_for_diffusion_language_models_via_efficient_inference_over/)  
 
 ## TL;DR
 Addressing the failure of autoregressive constrained decoding in discrete diffusion language models caused by simultaneous multi-position denoising, this paper formulates finite automata as chain-structured graphical models and introduces an exact, tractable log-depth tree sampling algorithm that guarantees 100% constraint satisfaction with minimal inference overhead.

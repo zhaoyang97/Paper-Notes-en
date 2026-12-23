@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: d668f788d66aaead
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/medical_imaging/reclaiming_lost_text_layers_for_source-free_cross-domain_few-shot_learning/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/medical_imaging/reclaiming_lost_text_layers_for_source-free_cross-domain_few-shot_learning/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reclaiming Lost Text Layers for Source-Free Cross-Domain Few-Shot Learning
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.05235](https://arxiv.org/abs/2603.05235)  
 **Code**: [zhenyuZ-HUST/CVPR26-VtT](https://github.com/zhenyuZ-HUST/CVPR26-VtT)  
 **Area**: Medical Imaging / Cross-Domain Few-Shot Learning  
-**Keywords**: CLIP, Cross-Domain Few-Shot Learning, text encoder layer redundancy, vision-text fusion, state space model, gradient optimization
+**Keywords**: CLIP, Cross-Domain Few-Shot Learning, text encoder layer redundancy, vision-text fusion, state space model, gradient optimization  
+**Web**: [https://en.papernotes.org/CVPR2026/medical_imaging/reclaiming_lost_text_layers_for_source-free_cross-domain_few-shot_learning/](https://en.papernotes.org/CVPR2026/medical_imaging/reclaiming_lost_text_layers_for_source-free_cross-domain_few-shot_learning/)  
 
 ## TL;DR
 

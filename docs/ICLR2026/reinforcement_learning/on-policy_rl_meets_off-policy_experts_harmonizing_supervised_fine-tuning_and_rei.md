@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9bbe438deeb0a97f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/on-policy_rl_meets_off-policy_experts_harmonizing_supervised_fine-tuning_and_rei/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/on-policy_rl_meets_off-policy_experts_harmonizing_supervised_fine-tuning_and_rei/) for clean math rendering, diagrams, and cross-venue search.
+
 # On-Policy RL Meets Off-Policy Experts: Harmonizing Supervised Fine-Tuning and Reinforcement Learning via Dynamic Weighting
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=dCm9bBrk5d](https://openreview.net/forum?id=dCm9bBrk5d)  
 **Code**: Available (The paper claims open-source implementation)  
 **Area**: Alignment RLHF / LLM Reasoning  
-**Keywords**: SFT and RL fusion, on-policy/off-policy, dynamic weighting, GRPO, token-level weighting
+**Keywords**: SFT and RL fusion, on-policy/off-policy, dynamic weighting, GRPO, token-level weighting  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/on-policy_rl_meets_off-policy_experts_harmonizing_supervised_fine-tuning_and_rei/](https://en.papernotes.org/ICLR2026/reinforcement_learning/on-policy_rl_meets_off-policy_experts_harmonizing_supervised_fine-tuning_and_rei/)  
 
 ## TL;DR
 This paper proposes CHORD, which reformulates SFT from an independent training stage into a **dynamically weighted auxiliary objective** within the on-policy RL process. Using a dual-control mechanism—a "global coefficient $\mu$ + token-level weighting function $\phi(\cdot)$"—it smoothly integrates expert data, consistently outperforming baselines like SFT-then-RL on mathematical reasoning and tool-calling tasks.

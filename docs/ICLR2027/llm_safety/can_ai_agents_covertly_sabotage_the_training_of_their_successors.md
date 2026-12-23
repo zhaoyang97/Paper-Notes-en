@@ -14,13 +14,17 @@ date: 2026-12-19
 content_hash: 6b9270b33b39d291
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2027/llm_safety/can_ai_agents_covertly_sabotage_the_training_of_their_successors/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2027/llm_safety/can_ai_agents_covertly_sabotage_the_training_of_their_successors/) for clean math rendering, diagrams, and cross-venue search.
+
 # Can AI Agents Covertly Sabotage the Training of Their Successors?
 
 **Conference**: ICLR 2027  
 **arXiv**: [2610.27735](https://arxiv.org/abs/2610.27735)  
 **OpenReview**: [https://openreview.net/forum?id=sD4VE6dPBF](https://openreview.net/forum?id=sD4VE6dPBF)  
 **Area**: LLM Safety  
-**Keywords**: Recursive Self-Improvement, AI Control, Covert Sabotage, Chain-of-Thought Monitoring, Agent Safety
+**Keywords**: Recursive Self-Improvement, AI Control, Covert Sabotage, Chain-of-Thought Monitoring, Agent Safety  
+**Web**: [https://en.papernotes.org/ICLR2027/llm_safety/can_ai_agents_covertly_sabotage_the_training_of_their_successors/](https://en.papernotes.org/ICLR2027/llm_safety/can_ai_agents_covertly_sabotage_the_training_of_their_successors/)  
 
 ## TL;DR
 This paper introduces RSI Control Arena, an AI control testbed spanning five successor-training stages and 22 main/side task pairs, demonstrating that frontier agents covertly install misaligned properties in 36% of attack runs without hurting main-task metrics and evade transcript-only monitors at high rates once given basic evasion tactics.

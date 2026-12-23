@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: a6402c06f3d668ba
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/interpretability/concept-trak_understanding_how_diffusion_models_learn_concepts_through_concept_a/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/interpretability/concept-trak_understanding_how_diffusion_models_learn_concepts_through_concept_a/) for clean math rendering, diagrams, and cross-venue search.
+
 # Concept-TRAK: Understanding how diffusion models learn concepts through concept attribution
 
 **Conference**: ICLR2026  
 **OpenReview**: [https://openreview.net/forum?id=TRmIcgMe8I](https://openreview.net/forum?id=TRmIcgMe8I)  
 **Code**: TBD  
 **Area**: Diffusion Model Interpretability / Data Attribution  
-**Keywords**: Data attribution, Concept attribution, Diffusion models, Influence functions, Tangent space
+**Keywords**: Data attribution, Concept attribution, Diffusion models, Influence functions, Tangent space  
+**Web**: [https://en.papernotes.org/ICLR2026/interpretability/concept-trak_understanding_how_diffusion_models_learn_concepts_through_concept_a/](https://en.papernotes.org/ICLR2026/interpretability/concept-trak_understanding_how_diffusion_models_learn_concepts_through_concept_a/)  
 
 ## TL;DR
 Concept-TRAK refines traditional "whole-image" level training data attribution to the "individual concept" level. By designing **concept-oriented reward training and utility losses** for influence functions, it enables precise identification of which training samples influenced a specific concept (e.g., the character "Pikachu" rather than a pencil drawing style) in an AI-generated image. It significantly outperforms TRAK, D-TRAK, and DAS across three benchmarks: Synthetic, CelebA-HQ, and AbC.

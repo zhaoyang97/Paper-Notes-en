@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4cb0e88208b92b69
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/image_generation/multimodal_large_language_models_for_multi-subject_in-context_image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/image_generation/multimodal_large_language_models_for_multi-subject_in-context_image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # Multimodal Large Language Models for Multi-Subject In-Context Image Generation
 
 **Conference**: ACL2026  
 **arXiv**: [2604.07422](https://arxiv.org/abs/2604.07422)  
 **Code**: Not disclosed  
 **Area**: Multimodal VLM / Personalized Image Generation  
-**Keywords**: Multi-subject generation, Visual Chain-of-Thought, Spatial layout planning, Subject consistency, Test-time scaling
+**Keywords**: Multi-subject generation, Visual Chain-of-Thought, Spatial layout planning, Subject consistency, Test-time scaling  
+**Web**: [https://en.papernotes.org/ACL2026/image_generation/multimodal_large_language_models_for_multi-subject_in-context_image_generation/](https://en.papernotes.org/ACL2026/image_generation/multimodal_large_language_models_for_multi-subject_in-context_image_generation/)  
 
 ## TL;DR
 This paper proposes MUSIC, which introduces the visual reasoning capabilities of Multimodal Large Language Models (MLLMs) into multi-subject in-context image generation. Through automated training data synthesis, visual CoT, and semantic-driven spatial layout planning, it significantly mitigates issues of subject omission, identity confusion, and semantic drift when generating multiple reference subjects simultaneously.

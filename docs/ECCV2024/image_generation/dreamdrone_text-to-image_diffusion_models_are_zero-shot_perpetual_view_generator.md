@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 368f978d4abd9000
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/image_generation/dreamdrone_text-to-image_diffusion_models_are_zero-shot_perpetual_view_generator/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/image_generation/dreamdrone_text-to-image_diffusion_models_are_zero-shot_perpetual_view_generator/) for clean math rendering, diagrams, and cross-venue search.
+
 # DreamDrone: Text-to-Image Diffusion Models are Zero-shot Perpetual View Generators
 
 **Conference**: ECCV 2024  
 **arXiv**: [2312.08746](https://arxiv.org/abs/2312.08746)  
 **Code**: None  
 **Area**: Image Generation  
-**Keywords**: Perpetual View Generation, Diffusion Models, Zero-shot, Latent Warping, Scene Generation
+**Keywords**: Perpetual View Generation, Diffusion Models, Zero-shot, Latent Warping, Scene Generation  
+**Web**: [https://en.papernotes.org/ECCV2024/image_generation/dreamdrone_text-to-image_diffusion_models_are_zero-shot_perpetual_view_generator/](https://en.papernotes.org/ECCV2024/image_generation/dreamdrone_text-to-image_diffusion_models_are_zero-shot_perpetual_view_generator/)  
 
 ## TL;DR
 

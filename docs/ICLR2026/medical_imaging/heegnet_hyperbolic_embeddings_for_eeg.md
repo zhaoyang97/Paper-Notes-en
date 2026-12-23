@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b5b8993da8cb4b96
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/medical_imaging/heegnet_hyperbolic_embeddings_for_eeg/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/medical_imaging/heegnet_hyperbolic_embeddings_for_eeg/) for clean math rendering, diagrams, and cross-venue search.
+
 # HEEGNet: Hyperbolic Embeddings for EEG
 
 **Conference**: ICLR 2026  
 **arXiv**: [2601.03322](https://arxiv.org/abs/2601.03322)  
 **Code**: [GitHub](https://github.com/fightlesliefigt/HEEGNet)  
 **Area**: Brain-Computer Interface/Geometric Deep Learning  
-**Keywords**: EEG, Hyperbolic Space, Domain Adaptation, Hierarchical Structure, BCI
+**Keywords**: EEG, Hyperbolic Space, Domain Adaptation, Hierarchical Structure, BCI  
+**Web**: [https://en.papernotes.org/ICLR2026/medical_imaging/heegnet_hyperbolic_embeddings_for_eeg/](https://en.papernotes.org/ICLR2026/medical_imaging/heegnet_hyperbolic_embeddings_for_eeg/)  
 
 ## TL;DR
 This paper provides the first systematic validation of the hyperbolic nature (hierarchical structure) of EEG data. It proposes HEEGNet, a hybrid Euclidean-hyperbolic network architecture that combines a Euclidean encoder for spatio-temporal-spectral feature extraction with a hyperbolic encoder to capture hierarchical relationships. Coupled with a novel coarse-to-fine domain adaptation strategy (DSMDBN), it achieves SOTA results across cross-domain tasks in visual evoked potentials, emotion recognition, and intracranial EEG.

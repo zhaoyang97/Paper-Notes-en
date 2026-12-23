@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 1bda35844f587934
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_nlp/mokus_leveraging_cross-modal_knowledge_transfer_for_knowledge-aware_concept_cust/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_nlp/mokus_leveraging_cross-modal_knowledge_transfer_for_knowledge-aware_concept_cust/) for clean math rendering, diagrams, and cross-venue search.
+
 # MoKus: Leveraging Cross-Modal Knowledge Transfer for Knowledge-Aware Concept Customization
 
 **Conference**: CVPR2025  
 **arXiv**: [2603.12743](https://arxiv.org/abs/2603.12743)  
 **Code**: [GitHub](https://chenyangzhu1.github.io/MoKus)  
 **Area**: LLM (Other)  
-**Keywords**: Concept Customization, Knowledge Editing, Cross-Modal Knowledge Transfer, LLM Text Encoder, DiT
+**Keywords**: Concept Customization, Knowledge Editing, Cross-Modal Knowledge Transfer, LLM Text Encoder, DiT  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_nlp/mokus_leveraging_cross-modal_knowledge_transfer_for_knowledge-aware_concept_cust/](https://en.papernotes.org/CVPR2025/llm_nlp/mokus_leveraging_cross-modal_knowledge_transfer_for_knowledge-aware_concept_cust/)  
 
 ## TL;DR
 Proposes the MoKus framework, discovering and utilizing the "cross-modal knowledge transfer" phenomenon—where updating knowledge in an LLM text encoder propagates automatically to the visual generation end—to achieve knowledge-aware concept customization. It features a two-stage design: first learning a visual anchor representation, and then binding textual knowledge in seconds.

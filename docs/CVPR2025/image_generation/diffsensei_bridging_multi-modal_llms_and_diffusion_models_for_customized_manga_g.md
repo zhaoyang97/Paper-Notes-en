@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 533c0f73a10c006e
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/diffsensei_bridging_multi-modal_llms_and_diffusion_models_for_customized_manga_g/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/diffsensei_bridging_multi-modal_llms_and_diffusion_models_for_customized_manga_g/) for clean math rendering, diagrams, and cross-venue search.
+
 # DiffSensei: Bridging Multi-Modal LLMs and Diffusion Models for Customized Manga Generation
 
 **Conference**: CVPR 2025  
 **arXiv**: [2412.07589](https://arxiv.org/abs/2412.07589)  
 **Code**: [https://jianzongwu.github.io/projects/diffsensei/](https://jianzongwu.github.io/projects/diffsensei/) (project page)  
 **Area**: Image Generation  
-**Keywords**: Manga Generation, Diffusion Models, MLLM, Character Customization, MangaZero
+**Keywords**: Manga Generation, Diffusion Models, MLLM, Character Customization, MangaZero  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/diffsensei_bridging_multi-modal_llms_and_diffusion_models_for_customized_manga_g/](https://en.papernotes.org/CVPR2025/image_generation/diffsensei_bridging_multi-modal_llms_and_diffusion_models_for_customized_manga_g/)  
 
 ## TL;DR
 This paper introduces a new task, "Customized Manga Generation," and proposes the DiffSensei framework, which uses an MLLM as a text-compatible identity adapter to bridge diffusion models. By utilizing masked cross-attention for precise layout control, DiffSensei significantly outperforms existing methods on the self-constructed large-scale MangaZero dataset (43K pages / 427K annotated panels).

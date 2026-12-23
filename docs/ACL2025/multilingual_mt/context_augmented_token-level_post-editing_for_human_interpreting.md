@@ -15,12 +15,16 @@ date: 2026-05-08
 content_hash: eda08f1217772a59
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multilingual_mt/context_augmented_token-level_post-editing_for_human_interpreting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multilingual_mt/context_augmented_token-level_post-editing_for_human_interpreting/) for clean math rendering, diagrams, and cross-venue search.
+
 # Context Augmented Token-Level Post-Editing for Human Interpreting
 
 **Conference**: ACL 2025  
 **Area**: Multilingual Translation  
 **Keywords**: Interpreting Post-Editing, Context Augmentation, Token-Level Editing, Simultaneous Interpreting, Automatic Error Correction  
-**Code**: None
+**Code**: None  
+**Web**: [https://en.papernotes.org/ACL2025/multilingual_mt/context_augmented_token-level_post-editing_for_human_interpreting/](https://en.papernotes.org/ACL2025/multilingual_mt/context_augmented_token-level_post-editing_for_human_interpreting/)  
 
 ## TL;DR
 This paper proposes a context-augmented token-level post-editing method that leverages dialogue context information for fine-grained error correction of automatic speech recognition (ASR) transcripts in human interpreting. It significantly improves transcription quality while maintaining the fluency of the interpreting.

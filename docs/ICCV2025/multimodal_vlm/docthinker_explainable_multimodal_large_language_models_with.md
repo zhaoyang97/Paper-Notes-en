@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: b675650cd39a3a45
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/multimodal_vlm/docthinker_explainable_multimodal_large_language_models_with/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/multimodal_vlm/docthinker_explainable_multimodal_large_language_models_with/) for clean math rendering, diagrams, and cross-venue search.
+
 # DocThinker: Explainable Multimodal Large Language Models with Rule-based Reinforcement Learning for Document Understanding
 
 **Conference**: ICCV 2025
 **arXiv**: [2508.08589](https://arxiv.org/abs/2508.08589)  
 **Code**: [https://github.com/wenwenyu/DocThinker](https://github.com/wenwenyu/DocThinker)  
 **Area**: Multimodal VLM / Document Understanding / Reinforcement Learning Reasoning
-**Keywords**: rule-based RL, GRPO, document understanding, interpretability, chain-of-thought
+**Keywords**: rule-based RL, GRPO, document understanding, interpretability, chain-of-thought  
+**Web**: [https://en.papernotes.org/ICCV2025/multimodal_vlm/docthinker_explainable_multimodal_large_language_models_with/](https://en.papernotes.org/ICCV2025/multimodal_vlm/docthinker_explainable_multimodal_large_language_models_with/)  
 
 ## TL;DR
 This paper proposes DocThinker, the first framework to apply GRPO (Group Relative Policy Optimization) reinforcement learning to document understanding. By training MLLMs with a four-objective rule-based reward (format, answer accuracy, RoI IoU, and question rephrasing quality), DocThinker enables models to autonomously generate interpretable reasoning processes. Using only 4K training samples, it improves Qwen2.5-VL-7B on DocVQA from 0.355 to 0.579 (RL vs. SFT: 0.579 vs. 0.355) and achieves 82.4% precision on visual grounding tasks.

@@ -17,6 +17,9 @@ date: 2026-05-08
 content_hash: e885a985fed64551
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/computational_biology/cp-agent_contextaware_multimodal_reasoning_for_cellular_morphological_profiling_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/computational_biology/cp-agent_contextaware_multimodal_reasoning_for_cellular_morphological_profiling_/) for clean math rendering, diagrams, and cross-venue search.
+
 # CP-Agent: Context-Aware Multimodal Reasoning for Cellular Morphological Profiling under Chemical Perturbations
 
 **Conference**: ICLR 2026  
@@ -24,6 +27,7 @@ content_hash: e885a985fed64551
 **Code**: [https://github.com/letitia-zhang/CP-Agent](https://github.com/letitia-zhang/CP-Agent)  
 **Area**: Computational Biology / Phenotypic Drug Screening / Multimodal Agents  
 **Keywords**: Cell Painting, High-Content Imaging, MoA Inference, CLIP Alignment, Experimental Context, Agentic MLLM, Drug Discovery  
+**Web**: [https://en.papernotes.org/ICLR2026/computational_biology/cp-agent_contextaware_multimodal_reasoning_for_cellular_morphological_profiling_/](https://en.papernotes.org/ICLR2026/computational_biology/cp-agent_contextaware_multimodal_reasoning_for_cellular_morphological_profiling_/)  
 
 ## TL;DR
 CP-Agent integrates an experimental context-aware image-text alignment module (CP-CLIP) with a multi-agent MLLM reasoning pipeline. Starting from a pair of Cell Painting microscopy images, it automatically retrieves experimental background, segments and extracts single-cell morphological features, statistically compares perturbed vs. control groups, and generates traceable, interpretable Mechanism of Action (MoA) reports.

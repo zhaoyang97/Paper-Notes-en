@@ -17,13 +17,17 @@ date: 2026-05-08
 content_hash: 8ce628dae0fd6b30
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2026/model_compression/from_signal_degradation_to_computation_collapse_uncovering_the_two_failure_modes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2026/model_compression/from_signal_degradation_to_computation_collapse_uncovering_the_two_failure_modes/) for clean math rendering, diagrams, and cross-venue search.
+
 # From Signal Degradation to Computation Collapse: Uncovering the Two Failure Modes of LLM Quantization
 
 **Conference**: ACL 2026 Findings  
 **arXiv**: [2604.19884](https://arxiv.org/abs/2604.19884)  
 **Code**: None  
 **Area**: Model Quantization / Interpretability  
-**Keywords**: Post-training Quantization, Signal Degradation, Computation Collapse, Mechanistic Interpretability, Causal Tracing, Knowledge Recall, PTQ
+**Keywords**: Post-training Quantization, Signal Degradation, Computation Collapse, Mechanistic Interpretability, Causal Tracing, Knowledge Recall, PTQ  
+**Web**: [https://en.papernotes.org/ACL2026/model_compression/from_signal_degradation_to_computation_collapse_uncovering_the_two_failure_modes/](https://en.papernotes.org/ACL2026/model_compression/from_signal_degradation_to_computation_collapse_uncovering_the_two_failure_modes/)  
 
 ## TL;DR
 

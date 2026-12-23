@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 1603285a93c94bca
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/model_compression/a_fano-style_accuracy_upper_bound_for_llm_single-pass_reasoning_in_multi-hop_qa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/model_compression/a_fano-style_accuracy_upper_bound_for_llm_single-pass_reasoning_in_multi-hop_qa/) for clean math rendering, diagrams, and cross-venue search.
+
 # A Fano-Style Accuracy Upper Bound for LLM Single-Pass Reasoning in Multi-Hop QA
 
 **Conference**: ICLR 2026  
@@ -22,6 +25,7 @@ content_hash: 1603285a93c94bca
 **Code**: Yes (InfoQA)  
 **Area**: Model Compression  
 **Keywords**: Multi-hop QA, Information Theory, Fano's Inequality, Accuracy Upper Bound, Multi-turn Reasoning  
+**Web**: [https://en.papernotes.org/ICLR2026/model_compression/a_fano-style_accuracy_upper_bound_for_llm_single-pass_reasoning_in_multi-hop_qa/](https://en.papernotes.org/ICLR2026/model_compression/a_fano-style_accuracy_upper_bound_for_llm_single-pass_reasoning_in_multi-hop_qa/)  
 
 ## TL;DR
 This paper derives a Fano-style accuracy upper bound for single-pass LLM reasoning in Multi-Hop QA (MHQA) using information theory. It reveals a "cliff-like" precipitous drop in accuracy when task information requirements exceed model output capacity. Based on these insights, the authors design InfoQA, a multi-turn reasoning framework that breaks the single-pass bottleneck through capacity-aware decomposition, dependency-explicit workflows, and iterative query compression.

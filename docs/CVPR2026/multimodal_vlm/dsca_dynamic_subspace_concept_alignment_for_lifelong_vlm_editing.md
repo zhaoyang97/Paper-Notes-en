@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: d692f32a5f57f168
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/dsca_dynamic_subspace_concept_alignment_for_lifelong_vlm_editing/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/dsca_dynamic_subspace_concept_alignment_for_lifelong_vlm_editing/) for clean math rendering, diagrams, and cross-venue search.
+
 # DSCA: Dynamic Subspace Concept Alignment for Lifelong VLM Editing
 
 **Conference**: CVPR 2026  
 **arXiv**: [2604.07965](https://arxiv.org/abs/2604.07965)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Knowledge Editing, Vision-Language Models, Subspace Decomposition, Continual Learning, Catastrophic Forgetting
+**Keywords**: Knowledge Editing, Vision-Language Models, Subspace Decomposition, Continual Learning, Catastrophic Forgetting  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/dsca_dynamic_subspace_concept_alignment_for_lifelong_vlm_editing/](https://en.papernotes.org/CVPR2026/multimodal_vlm/dsca_dynamic_subspace_concept_alignment_for_lifelong_vlm_editing/)  
 
 ## TL;DR
 

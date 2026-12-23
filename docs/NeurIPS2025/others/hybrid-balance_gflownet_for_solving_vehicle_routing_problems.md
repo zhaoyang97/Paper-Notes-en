@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: 4fd684a279c81c14
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/others/hybrid-balance_gflownet_for_solving_vehicle_routing_problems/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/others/hybrid-balance_gflownet_for_solving_vehicle_routing_problems/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hybrid-Balance GFlowNet for Solving Vehicle Routing Problems
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2510.04792](https://arxiv.org/abs/2510.04792)  
 **Code**: [GitHub](https://github.com/ZHANG-NI/HBG)  
 **Area**: Others
-**Keywords**: GFlowNet, Vehicle Routing Problem, Trajectory Balance, Detailed Balance, Hybrid Optimization
+**Keywords**: GFlowNet, Vehicle Routing Problem, Trajectory Balance, Detailed Balance, Hybrid Optimization  
+**Web**: [https://en.papernotes.org/NeurIPS2025/others/hybrid-balance_gflownet_for_solving_vehicle_routing_problems/](https://en.papernotes.org/NeurIPS2025/others/hybrid-balance_gflownet_for_solving_vehicle_routing_problems/)  
 
 ## TL;DR
 

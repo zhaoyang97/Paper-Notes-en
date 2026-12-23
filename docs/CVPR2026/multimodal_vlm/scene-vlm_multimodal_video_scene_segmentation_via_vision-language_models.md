@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 53e168639251f986
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/multimodal_vlm/scene-vlm_multimodal_video_scene_segmentation_via_vision-language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/multimodal_vlm/scene-vlm_multimodal_video_scene_segmentation_via_vision-language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Scene-VLM: Multimodal Video Scene Segmentation via Vision-Language Models
 
 **Conference**: CVPR2026  
 **arXiv**: [2512.21778](https://arxiv.org/abs/2512.21778)  
 **Code**: None  
 **Area**: Multimodal VLM  
-**Keywords**: Video scene segmentation, Vision-Language Models, Multimodal reasoning, Sequence prediction, Confidence estimation
+**Keywords**: Video scene segmentation, Vision-Language Models, Multimodal reasoning, Sequence prediction, Confidence estimation  
+**Web**: [https://en.papernotes.org/CVPR2026/multimodal_vlm/scene-vlm_multimodal_video_scene_segmentation_via_vision-language_models/](https://en.papernotes.org/CVPR2026/multimodal_vlm/scene-vlm_multimodal_video_scene_segmentation_via_vision-language_models/)  
 
 ## TL;DR
 Proposes Scene-VLM—the first video scene segmentation framework based on fine-tuned VLMs. By utilizing structured multimodal shot representations (visual frames + dialogue + metadata), causal sequence prediction, a context-focus window mechanism, and token logit confidence extraction, it achieves significant gains of +6 AP and +13.7 F1 on MovieNet and demonstrates natural language explanation capabilities.

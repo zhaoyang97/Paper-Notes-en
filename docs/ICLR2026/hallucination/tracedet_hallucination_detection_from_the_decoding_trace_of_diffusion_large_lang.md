@@ -14,13 +14,17 @@ date: 2026-05-08
 content_hash: a2c430a3a911a7f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/hallucination/tracedet_hallucination_detection_from_the_decoding_trace_of_diffusion_large_lang/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/hallucination/tracedet_hallucination_detection_from_the_decoding_trace_of_diffusion_large_lang/) for clean math rendering, diagrams, and cross-venue search.
+
 # TraceDet: Hallucination Detection from the Decoding Trace of Diffusion Large Language Models
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=4puxTouUSV](https://openreview.net/forum?id=4puxTouUSV)  
 **Code**: https://github.com/chang-sx/TraceDet  
 **Area**: Hallucination Detection / Diffusion LLMs / LLM Safety  
-**Keywords**: Diffusion LLM, Hallucination Detection, Denoising Trace, Information Bottleneck, AUROC
+**Keywords**: Diffusion LLM, Hallucination Detection, Denoising Trace, Information Bottleneck, AUROC  
+**Web**: [https://en.papernotes.org/ICLR2026/hallucination/tracedet_hallucination_detection_from_the_decoding_trace_of_diffusion_large_lang/](https://en.papernotes.org/ICLR2026/hallucination/tracedet_hallucination_detection_from_the_decoding_trace_of_diffusion_large_lang/)  
 
 ## TL;DR
 Focusing on hallucination signals exposed during the multi-step denoising process of Diffusion Large Language Models (D-LLMs), this paper models the denoising trace as an "action trajectory." It utilizes the Information Bottleneck principle to automatically select sub-trajectories that are most informative regarding hallucinations to train a classifier, improving the hallucination detection AUROC by an average of 15.2% across two open-source D-LLMs and three QA datasets.

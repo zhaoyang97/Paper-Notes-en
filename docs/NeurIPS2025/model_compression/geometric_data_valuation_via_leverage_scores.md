@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: fb50157912ae0352
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/model_compression/geometric_data_valuation_via_leverage_scores/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/model_compression/geometric_data_valuation_via_leverage_scores/) for clean math rendering, diagrams, and cross-venue search.
+
 # Geometric Data Valuation via Leverage Scores
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2511.02100](https://arxiv.org/abs/2511.02100)  
 **Code**: [GitHub](https://github.com/rodrgo/geosh)  
 **Area**: Model Compression / LLM Efficiency
-**Keywords**: Data Valuation, Shapley Values, Leverage Scores, Active Learning, Experimental Design
+**Keywords**: Data Valuation, Shapley Values, Leverage Scores, Active Learning, Experimental Design  
+**Web**: [https://en.papernotes.org/NeurIPS2025/model_compression/geometric_data_valuation_via_leverage_scores/](https://en.papernotes.org/NeurIPS2025/model_compression/geometric_data_valuation_via_leverage_scores/)  
 
 ## TL;DR
 

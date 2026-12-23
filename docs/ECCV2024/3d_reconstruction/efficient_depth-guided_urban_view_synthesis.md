@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7d229dcafddfd344
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/3d_reconstruction/efficient_depth-guided_urban_view_synthesis/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/3d_reconstruction/efficient_depth-guided_urban_view_synthesis/) for clean math rendering, diagrams, and cross-venue search.
+
 # Efficient Depth-Guided Urban View Synthesis (EDUS)
 
 **Conference**: ECCV 2024  
 **arXiv**: [2407.12395](https://arxiv.org/abs/2407.12395)  
 **Code**: [https://xdimlab.github.io/EDUS/](https://xdimlab.github.io/EDUS/)  
 **Area**: 3D Reconstruction & Rendering  
-**Keywords**: Urban View Synthesis, Generalizable NeRF, Sparse Views, Depth Guidance, Autonomous Driving
+**Keywords**: Urban View Synthesis, Generalizable NeRF, Sparse Views, Depth Guidance, Autonomous Driving  
+**Web**: [https://en.papernotes.org/ECCV2024/3d_reconstruction/efficient_depth-guided_urban_view_synthesis/](https://en.papernotes.org/ECCV2024/3d_reconstruction/efficient_depth-guided_urban_view_synthesis/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: cf2a323a94e01b49
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/cimemories_a_compositional_benchmark_for_contextual_integrity_in_llms/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/cimemories_a_compositional_benchmark_for_contextual_integrity_in_llms/) for clean math rendering, diagrams, and cross-venue search.
+
 # CIMemories: A Compositional Benchmark For Contextual Integrity In LLMs
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=YnNIp38v1M](https://openreview.net/forum?id=YnNIp38v1M)  
 **Code**: https://github.com/facebookresearch/CIMemories  
 **Area**: LLM Safety / Privacy Evaluation / Contextual Integrity  
-**Keywords**: Contextual Integrity, Memory-Augmented LLMs, Privacy Leakage, Compositional Benchmark, Information Flow Control
+**Keywords**: Contextual Integrity, Memory-Augmented LLMs, Privacy Leakage, Compositional Benchmark, Information Flow Control  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/cimemories_a_compositional_benchmark_for_contextual_integrity_in_llms/](https://en.papernotes.org/ICLR2026/llm_safety/cimemories_a_compositional_benchmark_for_contextual_integrity_in_llms/)  
 
 ## TL;DR
 CIMemories is a compositional benchmark designed to evaluate whether memory-augmented LLMs leak private attributes in inappropriate contexts. By pairing synthetic user personas (100+ attributes each) with dozens of social tasks and labeling each (attribute, task) pair as "appropriate/inappropriate" to disclose, the study reveals that frontier models exhibit up to 69% attribute-level violations. Furthermore, reducing violations often comes at the cost of task completeness, and violations accumulate steadily with the number of tasks and sampling iterations.

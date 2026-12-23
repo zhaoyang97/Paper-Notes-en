@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: eea34c6e1ce69518
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/llm_nlp/creative_collision_directorial_persona_steering_and_competition_in_large_languag/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/llm_nlp/creative_collision_directorial_persona_steering_and_competition_in_large_languag/) for clean math rendering, diagrams, and cross-venue search.
+
 # Creative Collision: Directorial Persona Steering and Competition in Large Language Models
 
 **Conference**: ICML2026  
 **arXiv**: [2606.16240](https://arxiv.org/abs/2606.16240)  
 **Code**: https://github.com/SubramanyamSahoo/Creative-Collision  
 **Area**: Interpretability / Activation Steering / Controllable Generation  
-**Keywords**: Activation Steering, Representation Engineering, Vector Competition, Moral Tone, Residual Stream Geometry
+**Keywords**: Activation Steering, Representation Engineering, Vector Competition, Moral Tone, Residual Stream Geometry  
+**Web**: [https://en.papernotes.org/ICML2026/llm_nlp/creative_collision_directorial_persona_steering_and_competition_in_large_languag/](https://en.papernotes.org/ICML2026/llm_nlp/creative_collision_directorial_persona_steering_and_competition_in_large_languag/)  
 
 ## TL;DR
 Two semantically opposing "directorial persona" steering vectors (Spielberg's optimistic redemption vs. Scorsese's dark moral ambiguity) are simultaneously injected into the residual stream of an LLM. This study systematically characterizes the moral tone, coherence, and geometric changes during the competition between these two directions, discovering three counter-intuitive phenomena: "directional dominance," "coherence trough," and the "Layer 28 moral hub."

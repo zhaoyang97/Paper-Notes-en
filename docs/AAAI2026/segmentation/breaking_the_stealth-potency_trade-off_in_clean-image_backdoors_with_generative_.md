@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 83bf52858e5de931
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/segmentation/breaking_the_stealth-potency_trade-off_in_clean-image_backdoors_with_generative_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/segmentation/breaking_the_stealth-potency_trade-off_in_clean-image_backdoors_with_generative_/) for clean math rendering, diagrams, and cross-venue search.
+
 # Breaking the Stealth-Potency Trade-off in Clean-Image Backdoors with Generative Trigger Optimization
 
 **Conference**: AAAI2026 Oral  
 **arXiv**: [2511.07210](https://arxiv.org/abs/2511.07210)  
 **Code**: [binyxu/GCB](https://github.com/binyxu/GCB)  
 **Area**: Image Segmentation  
-**Keywords**: backdoor attack, clean-image backdoor, GAN, InfoGAN, trigger optimization
+**Keywords**: backdoor attack, clean-image backdoor, GAN, InfoGAN, trigger optimization  
+**Web**: [https://en.papernotes.org/AAAI2026/segmentation/breaking_the_stealth-potency_trade-off_in_clean-image_backdoors_with_generative_/](https://en.papernotes.org/AAAI2026/segmentation/breaking_the_stealth-potency_trade-off_in_clean-image_backdoors_with_generative_/)  
 
 ## TL;DR
 

@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 415f4a85847a730a
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/llm_safety/guardsplat_efficient_and_robust_watermarking_for_3d_gaussian_splatting/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/llm_safety/guardsplat_efficient_and_robust_watermarking_for_3d_gaussian_splatting/) for clean math rendering, diagrams, and cross-venue search.
+
 # GuardSplat: Efficient and Robust Watermarking for 3D Gaussian Splatting
 
 **Conference**: CVPR 2025  
 **arXiv**: [2411.19895](https://arxiv.org/abs/2411.19895)  
 **Code**: [GitHub](https://github.com/NarcissusEx/GuardSplat)  
 **Area**: Safety  
-**Keywords**: 3DGS, watermarking, CLIP, spherical harmonics, copyright protection, anti-distortion
+**Keywords**: 3DGS, watermarking, CLIP, spherical harmonics, copyright protection, anti-distortion  
+**Web**: [https://en.papernotes.org/CVPR2025/llm_safety/guardsplat_efficient_and_robust_watermarking_for_3d_gaussian_splatting/](https://en.papernotes.org/CVPR2025/llm_safety/guardsplat_efficient_and_robust_watermarking_for_3d_gaussian_splatting/)  
 
 ## TL;DR
 

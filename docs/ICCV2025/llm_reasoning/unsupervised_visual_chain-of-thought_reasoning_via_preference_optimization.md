@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 5ea76cb3484746c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/llm_reasoning/unsupervised_visual_chain-of-thought_reasoning_via_preference_optimization/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/llm_reasoning/unsupervised_visual_chain-of-thought_reasoning_via_preference_optimization/) for clean math rendering, diagrams, and cross-venue search.
+
 # Unsupervised Visual Chain-of-Thought Reasoning via Preference Optimization
 
 **Conference**: ICCV 2025
 **arXiv**: [2504.18397](https://arxiv.org/abs/2504.18397)  
 **Code**: [https://github.com/kesenzhao/UV-CoT](https://github.com/kesenzhao/UV-CoT)  
 **Area**: LLM Reasoning / Multimodal
-**Keywords**: Visual CoT, Preference Optimization, Unsupervised Learning, Multimodal Reasoning, Bounding Box
+**Keywords**: Visual CoT, Preference Optimization, Unsupervised Learning, Multimodal Reasoning, Bounding Box  
+**Web**: [https://en.papernotes.org/ICCV2025/llm_reasoning/unsupervised_visual_chain-of-thought_reasoning_via_preference_optimization/](https://en.papernotes.org/ICCV2025/llm_reasoning/unsupervised_visual_chain-of-thought_reasoning_via_preference_optimization/)  
 
 ## TL;DR
 

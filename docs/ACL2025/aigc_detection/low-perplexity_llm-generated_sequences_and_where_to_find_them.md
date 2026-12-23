@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: a4c9d6aaf96b84f2
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/aigc_detection/low-perplexity_llm-generated_sequences_and_where_to_find_them/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/aigc_detection/low-perplexity_llm-generated_sequences_and_where_to_find_them/) for clean math rendering, diagrams, and cross-venue search.
+
 # Low-Perplexity LLM-Generated Sequences and Where To Find Them
 
 **Conference**: ACL 2025  
 **arXiv**: [2507.01844](https://arxiv.org/abs/2507.01844)  
 **Code**: [GitHub](https://github.com/Reliable-Information-Lab-HEVS/HAIDI-Graphs)  
 **Area**: AIGC Detection  
-**Keywords**: Low-perplexity sequences, training data attribution, memorization, verbatim reproduction, Infinigram, Pythia
+**Keywords**: Low-perplexity sequences, training data attribution, memorization, verbatim reproduction, Infinigram, Pythia  
+**Web**: [https://en.papernotes.org/ACL2025/aigc_detection/low-perplexity_llm-generated_sequences_and_where_to_find_them/](https://en.papernotes.org/ACL2025/aigc_detection/low-perplexity_llm-generated_sequences_and_where_to_find_them/)  
 
 ## TL;DR
 

@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 41d4379f8e338d8f
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/llm_safety/bias_at_the_end_of_the_score/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/llm_safety/bias_at_the_end_of_the_score/) for clean math rendering, diagrams, and cross-venue search.
+
 # Bias at the End of the Score
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 41d4379f8e338d8f
 **Code**: None  
 **Area**: Safety  
 **Keywords**: Reward models, demographic bias, T2I, counterfactual evaluation, hypersexualization  
+**Web**: [https://en.papernotes.org/CVPR2026/llm_safety/bias_at_the_end_of_the_score/](https://en.papernotes.org/CVPR2026/llm_safety/bias_at_the_end_of_the_score/)  
 
 ## TL;DR
 This paper conducts a large-scale bias audit of five widely used reward models (PickScore, ImageReward, HPS, VQAScore, CLIP) in text-to-image (T2I) systems. It demonstrates that these scoring functions, acting as proxies for "image quality," encode systematic demographic biases. When used as noise optimizers, they disproportionately hypersexualize female subjects and "whiten" non-White subjects. Furthermore, the scores themselves correlate highly with real-world demographic distributions (such as gender ratios in occupations) rather than truly measuring quality.

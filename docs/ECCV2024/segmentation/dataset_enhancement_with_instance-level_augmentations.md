@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 9dafd820df983b4d
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/segmentation/dataset_enhancement_with_instance-level_augmentations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/segmentation/dataset_enhancement_with_instance-level_augmentations/) for clean math rendering, diagrams, and cross-venue search.
+
 # Dataset Enhancement with Instance-Level Augmentations
 
 **Conference**: ECCV 2024  
 **arXiv**: [2406.08249](https://arxiv.org/abs/2406.08249)  
 **Code**: [https://github.com/kupynorest/instance-augmentation](https://github.com/kupynorest/instance-augmentation)  
 **Area**: Image Segmentation  
-**Keywords**: Data Augmentation, Instance-Level Augmentation, Diffusion Model, Image Inpainting, Data Privacy
+**Keywords**: Data Augmentation, Instance-Level Augmentation, Diffusion Model, Image Inpainting, Data Privacy  
+**Web**: [https://en.papernotes.org/ECCV2024/segmentation/dataset_enhancement_with_instance-level_augmentations/](https://en.papernotes.org/ECCV2024/segmentation/dataset_enhancement_with_instance-level_augmentations/)  
 
 ## TL;DR
 An instance-level data augmentation method based on pretrained diffusion models is proposed. By repainting object instances individually in the image while maintaining the original labels, the method significantly enhances the performance of salient object detection, semantic segmentation, and object detection, while also supporting data anonymization.

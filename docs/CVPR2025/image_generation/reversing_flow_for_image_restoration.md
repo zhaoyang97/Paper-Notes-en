@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: db2dab803bb9a8c3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/reversing_flow_for_image_restoration/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/reversing_flow_for_image_restoration/) for clean math rendering, diagrams, and cross-venue search.
+
 # Reversing Flow for Image Restoration
 
 **Conference**: CVPR 2025  
 **arXiv**: [2506.16961](https://arxiv.org/abs/2506.16961)  
 **Code**: None (Project Page available)  
 **Area**: Image Restoration / Generative Models  
-**Keywords**: Continuous Normalizing Flows, Image Restoration, Deterministic Degradation Path, Auxiliary Process, Entropy Conservation
+**Keywords**: Continuous Normalizing Flows, Image Restoration, Deterministic Degradation Path, Auxiliary Process, Entropy Conservation  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/reversing_flow_for_image_restoration/](https://en.papernotes.org/CVPR2025/image_generation/reversing_flow_for_image_restoration/)  
 
 ## TL;DR
 

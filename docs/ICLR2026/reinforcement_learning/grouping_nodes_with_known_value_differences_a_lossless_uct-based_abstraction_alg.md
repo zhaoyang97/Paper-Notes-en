@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 217f97b9e79a2554
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/reinforcement_learning/grouping_nodes_with_known_value_differences_a_lossless_uct-based_abstraction_alg/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/reinforcement_learning/grouping_nodes_with_known_value_differences_a_lossless_uct-based_abstraction_alg/) for clean math rendering, diagrams, and cross-venue search.
+
 # Grouping Nodes with Known Value Differences: A Lossless UCT-based Abstraction Algorithm
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 217f97b9e79a2554
 **Code**: Open sourced (Schmöcker, 2025, implemented in C++)  
 **Area**: Reinforcement Learning / MCTS Planning  
 **Keywords**: Monte Carlo Tree Search, UCT, State Abstraction, OGA-UCT, Deterministic MDP, Sample Efficiency  
+**Web**: [https://en.papernotes.org/ICLR2026/reinforcement_learning/grouping_nodes_with_known_value_differences_a_lossless_uct-based_abstraction_alg/](https://en.papernotes.org/ICLR2026/reinforcement_learning/grouping_nodes_with_known_value_differences_a_lossless_uct-based_abstraction_alg/)  
 
 ## TL;DR
 This paper proposes KVDA-UCT, which relaxes MCTS abstraction from "merging nodes with equal values" to "merging nodes whenever their value difference can be inferred." Without introducing new parameters or sacrificing precision, it discovers significantly more abstractions than the current state-of-the-art OGA-UCT, thereby improving sample efficiency in deterministic environments.

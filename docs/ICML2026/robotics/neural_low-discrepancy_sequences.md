@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 950fdbc54005b2d9
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/robotics/neural_low-discrepancy_sequences/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/robotics/neural_low-discrepancy_sequences/) for clean math rendering, diagrams, and cross-venue search.
+
 # Neural Low-Discrepancy Sequences
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 950fdbc54005b2d9
 **Code**: https://github.com/camail-official/neuro-lds  
 **Area**: Scientific Computing / Quasi-Monte Carlo / Neural Network Sampling  
 **Keywords**: Low-discrepancy sequences, Quasi-Monte Carlo, MLP, Sobol, Path Planning  
+**Web**: [https://en.papernotes.org/ICML2026/robotics/neural_low-discrepancy_sequences/](https://en.papernotes.org/ICML2026/robotics/neural_low-discrepancy_sequences/)  
 
 ## TL;DR
 NeuroLDS utilizes a small MLP that maps integer indices via sinusoidal position encoding to points. By first regressing against Sobol' sequences and then fine-tuning using a closed-form $L_2$ discrepancy loss over all prefixes, it generates the first extensible neural low-discrepancy sequence. It consistently outperforms Sobol'/Halton across 4D discrepancy metrics, Borehole integration, RRT motion planning, and Black–Scholes PDE solving.

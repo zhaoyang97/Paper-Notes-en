@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 7ef29948b83be9a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/medical_imaging/ophnet_a_large-scale_video_benchmark_for_ophthalmic_surgical_workflow_understand/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/medical_imaging/ophnet_a_large-scale_video_benchmark_for_ophthalmic_surgical_workflow_understand/) for clean math rendering, diagrams, and cross-venue search.
+
 # OphNet: A Large-Scale Video Benchmark for Ophthalmic Surgical Workflow Understanding
 
 **Conference**: ECCV 2024  
 **arXiv**: [2406.07471](https://arxiv.org/abs/2406.07471)  
 **Code**: [https://minghu0830.github.io/OphNet-benchmark/](https://minghu0830.github.io/OphNet-benchmark/)  
 **Area**: Medical Images  
-**Keywords**: Surgical Workflow Understanding, Ophthalmic Surgery, Video Benchmark, Action Recognition, Temporal Localization
+**Keywords**: Surgical Workflow Understanding, Ophthalmic Surgery, Video Benchmark, Action Recognition, Temporal Localization  
+**Web**: [https://en.papernotes.org/ECCV2024/medical_imaging/ophnet_a_large-scale_video_benchmark_for_ophthalmic_surgical_workflow_understand/](https://en.papernotes.org/ECCV2024/medical_imaging/ophnet_a_large-scale_video_benchmark_for_ophthalmic_surgical_workflow_understand/)  
 
 ## TL;DR
 Constructs OphNet, currently the largest video benchmark dataset for ophthalmic surgery (2,278 videos, 285 hours, 66 surgery types, 102 surgical phases, and 150 fine-grained steps). It supports four main tasks: surgery type recognition, phase recognition, temporal localization, and phase prediction, with a scale approximately 20 times larger than the largest prior benchmark for surgical workflow analysis.

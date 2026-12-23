@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4d48cabc780d45a4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2025/reinforcement_learning/enhancing_cooperative_multi-agent_reinforcement_learning_with_state_modelling_an/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2025/reinforcement_learning/enhancing_cooperative_multi-agent_reinforcement_learning_with_state_modelling_an/) for clean math rendering, diagrams, and cross-venue search.
+
 # Enhancing Cooperative Multi-Agent Reinforcement Learning with State Modelling and Adversarial Exploration
 
 **Conference**: ICML 2025  
 **arXiv**: [2505.05262](https://arxiv.org/abs/2505.05262)  
 **Code**: [github.com/ddaedalus/smpe](https://github.com/ddaedalus/smpe)  
 **Area**: Reinforcement Learning  
-**Keywords**: Multi-Agent Reinforcement Learning, Partial Observability, State Modelling, Adversarial Exploration, Intrinsic Reward
+**Keywords**: Multi-Agent Reinforcement Learning, Partial Observability, State Modelling, Adversarial Exploration, Intrinsic Reward  
+**Web**: [https://en.papernotes.org/ICML2025/reinforcement_learning/enhancing_cooperative_multi-agent_reinforcement_learning_with_state_modelling_an/](https://en.papernotes.org/ICML2025/reinforcement_learning/enhancing_cooperative_multi-agent_reinforcement_learning_with_state_modelling_an/)  
 
 ## TL;DR
 

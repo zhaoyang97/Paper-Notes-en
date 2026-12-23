@@ -13,12 +13,16 @@ tags:
   - "E-Processes"
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2026/llm_reasoning/cite_anytime_valid_statistical_inference_in_llm_self_consistency/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2026/llm_reasoning/cite_anytime_valid_statistical_inference_in_llm_self_consistency/) for clean math rendering, diagrams, and cross-venue search.
+
 # CITE: Anytime-Valid Statistical Inference in LLM Self-Consistency
 
 **Conference**: NeurIPS 2026  
 **arXiv**: [2605.05873](https://arxiv.org/abs/2605.05873)  
 **Area**: Reasoning  
-**Keywords**: Large Language Models, Self-Consistency, Test-Time Compute, Anytime-Valid Statistical Inference, E-Processes
+**Keywords**: Large Language Models, Self-Consistency, Test-Time Compute, Anytime-Valid Statistical Inference, E-Processes  
+**Web**: [https://en.papernotes.org/NeurIPS2026/llm_reasoning/cite_anytime_valid_statistical_inference_in_llm_self_consistency/](https://en.papernotes.org/NeurIPS2026/llm_reasoning/cite_anytime_valid_statistical_inference_in_llm_self_consistency/)  
 
 ## TL;DR
 Addressing the challenge of unknown and growing answer category spaces in adaptive LLM self-consistency, this paper proposes CITE, an anytime-valid mode certification algorithm based on intersection-union testing with e-processes, which provably controls false certification error under arbitrary data-driven stopping rules with a category-set-size-free stopping time matching minimax lower bounds.

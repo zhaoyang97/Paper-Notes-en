@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 178725deca62bf50
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/self_supervised/orthorf_exploring_orthogonality_in_object-centric_representations/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/self_supervised/orthorf_exploring_orthogonality_in_object-centric_representations/) for clean math rendering, diagrams, and cross-venue search.
+
 # OrthoRF: Exploring Orthogonality in Object-Centric Representations
 
 **Conference**: ICLR 2026  
 **OpenReview**: [https://openreview.net/forum?id=GjQ5JXpRQF](https://openreview.net/forum?id=GjQ5JXpRQF)  
 **Code**: TBD  
 **Area**: Self-Supervised / Representation Learning / Object-Centric Learning / Unsupervised Object Discovery  
-**Keywords**: Object-Centric Learning, Synchronous Binding, Rotating Features, Orthogonality Constraint, Occlusion Completion
+**Keywords**: Object-Centric Learning, Synchronous Binding, Rotating Features, Orthogonality Constraint, Occlusion Completion  
+**Web**: [https://en.papernotes.org/ICLR2026/self_supervised/orthorf_exploring_orthogonality_in_object-centric_representations/](https://en.papernotes.org/ICLR2026/self_supervised/orthorf_exploring_orthogonality_in_object-centric_representations/)  
 
 ## TL;DR
 Building on unsupervised object discovery frameworks like Rotating Features (RF) that "bind objects via phase synchrony," OrthoRF enforces orthogonality in an $n$-dimensional orientation space through softmax competitive binding and an inner-product orthogonal loss. This allows objects to occupy distinct dimensions, eliminating the need for post-hoc k-means clustering. The method matches or exceeds existing techniques in overlapping, noisy, or out-of-distribution scenarios and can recover occluded object parts within the intermediate representations.

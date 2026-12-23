@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 396932da18063cd6
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICML2026/image_generation/wise_a_world_knowledge-informed_semantic_evaluation_for_text-to-image_generation/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICML2026/image_generation/wise_a_world_knowledge-informed_semantic_evaluation_for_text-to-image_generation/) for clean math rendering, diagrams, and cross-venue search.
+
 # WISE: A World Knowledge-Informed Semantic Evaluation for Text-to-Image Generation
 
 **Conference**: ICML 2026  
@@ -22,6 +25,7 @@ content_hash: 396932da18063cd6
 **Code**: https://github.com/PKU-YuanGroup/WISE  
 **Area**: Image Generation / Evaluation Benchmarks  
 **Keywords**: Text-to-image evaluation, World Knowledge, Semantic Consistency, WiScore, Multimodal Generation  
+**Web**: [https://en.papernotes.org/ICML2026/image_generation/wise_a_world_knowledge-informed_semantic_evaluation_for_text-to-image_generation/](https://en.papernotes.org/ICML2026/image_generation/wise_a_world_knowledge-informed_semantic_evaluation_for_text-to-image_generation/)  
 
 ## TL;DR
 WISE constructs a text-to-image evaluation benchmark containing 1000 knowledge-dense prompts. It examines whether models can transform implicit semantics—such as cultural common sense, spatio-temporal reasoning, and natural science knowledge—into correct visual content. The study reveals significant shortcomings in world knowledge generation for existing T2I and unified multimodal models.

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 124bcf50309c23e3
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/medical_imaging/hybrid_etfce-grf_exact_cluster-size_retrieval_with_analytical_p-values_for_voxel/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/medical_imaging/hybrid_etfce-grf_exact_cluster-size_retrieval_with_analytical_p-values_for_voxel/) for clean math rendering, diagrams, and cross-venue search.
+
 # Hybrid eTFCE-GRF: Exact Cluster-Size Retrieval with Analytical p-Values for Voxel-Based Morphometry
 
 **Conference**: CVPR 2025  
 **arXiv**: [2603.11344](https://arxiv.org/abs/2603.11344)  
 **Code**: pip install pytfce (PyPI)  
 **Area**: Medical Imaging  
-**Keywords**: TFCE, voxel-based morphometry, Gaussian Random Field, Union-Find, statistical inference
+**Keywords**: TFCE, voxel-based morphometry, Gaussian Random Field, Union-Find, statistical inference  
+**Web**: [https://en.papernotes.org/CVPR2025/medical_imaging/hybrid_etfce-grf_exact_cluster-size_retrieval_with_analytical_p-values_for_voxel/](https://en.papernotes.org/CVPR2025/medical_imaging/hybrid_etfce-grf_exact_cluster-size_retrieval_with_analytical_p-values_for_voxel/)  
 
 ## TL;DR
 By combining the exact cluster-size retrieval of eTFCE's Union-Find structure with the analytical GRF p-value inference of pTFCE, this work realizes exact cluster retrieval and permutation-free statistical inference in a single framework for the first time. It achieves a 1300x speedup compared to permutation-based TFCE while maintaining strict FWER control in whole-brain voxel-based morphometry.

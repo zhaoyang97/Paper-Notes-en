@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 679fcd9b2afc15a0
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ECCV2024/llm_pretraining/learning_to_obstruct_few-shot_image_classification_over_restricted_classes/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ECCV2024/llm_pretraining/learning_to_obstruct_few-shot_image_classification_over_restricted_classes/) for clean math rendering, diagrams, and cross-venue search.
+
 # Learning to Obstruct Few-Shot Image Classification over Restricted Classes
 
 **Conference**: ECCV 2024  
 **arXiv**: [2409.19210](https://arxiv.org/abs/2409.19210)  
 **Code**: Unreleased  
 **Area**: LLM Pre-training  
-**Keywords**: Few-Shot Learning, Model Security, Meta-Learning, Pre-trained Model Protection, Class Restriction
+**Keywords**: Few-Shot Learning, Model Security, Meta-Learning, Pre-trained Model Protection, Class Restriction  
+**Web**: [https://en.papernotes.org/ECCV2024/llm_pretraining/learning_to_obstruct_few-shot_image_classification_over_restricted_classes/](https://en.papernotes.org/ECCV2024/llm_pretraining/learning_to_obstruct_few-shot_image_classification_over_restricted_classes/)  
 
 ## TL;DR
 

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 4080d07696a9656b
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/NeurIPS2025/llm_efficiency/skyladder_better_and_faster_pretraining_via_context_window_scheduling/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/NeurIPS2025/llm_efficiency/skyladder_better_and_faster_pretraining_via_context_window_scheduling/) for clean math rendering, diagrams, and cross-venue search.
+
 # SkyLadder: Better and Faster Pretraining via Context Window Scheduling
 
 **Conference**: NeurIPS 2025
 **arXiv**: [2503.15450](https://arxiv.org/abs/2503.15450)  
 **Code**: [https://github.com/sail-sg/SkyLadder](https://github.com/sail-sg/SkyLadder)  
 **Area**: LLM Efficiency
-**Keywords**: Context window scheduling, pretraining efficiency, long context, attention mechanism, training stability
+**Keywords**: Context window scheduling, pretraining efficiency, long context, attention mechanism, training stability  
+**Web**: [https://en.papernotes.org/NeurIPS2025/llm_efficiency/skyladder_better_and_faster_pretraining_via_context_window_scheduling/](https://en.papernotes.org/NeurIPS2025/llm_efficiency/skyladder_better_and_faster_pretraining_via_context_window_scheduling/)  
 
 ## TL;DR
 SkyLadder, a progressive short-to-long context window scheduling strategy, achieves superior pretraining efficiency (22% training time saved) and improved model performance (+3.7%) under a fixed compute budget, challenging the prevailing belief that "longer context = better performance."

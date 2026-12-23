@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: e27923010a7ac798
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/image_restoration/the_surprising_effectiveness_of_noise_pretraining_for_implicit_neural_representa/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/image_restoration/the_surprising_effectiveness_of_noise_pretraining_for_implicit_neural_representa/) for clean math rendering, diagrams, and cross-venue search.
+
 # The Surprising Effectiveness of Noise Pretraining for Implicit Neural Representations
 
 **Conference**: CVPR 2026  
 **arXiv**: [2603.29034](https://arxiv.org/abs/2603.29034)  
 **Code**: Yes (Project page public)  
 **Area**: Image Restoration / Implicit Neural Representations  
-**Keywords**: Implicit Neural Representations, Noise Pretraining, Parameter Initialization, Signal Fitting, Denoising
+**Keywords**: Implicit Neural Representations, Noise Pretraining, Parameter Initialization, Signal Fitting, Denoising  
+**Web**: [https://en.papernotes.org/CVPR2026/image_restoration/the_surprising_effectiveness_of_noise_pretraining_for_implicit_neural_representa/](https://en.papernotes.org/CVPR2026/image_restoration/the_surprising_effectiveness_of_noise_pretraining_for_implicit_neural_representa/)  
 
 ## TL;DR
 

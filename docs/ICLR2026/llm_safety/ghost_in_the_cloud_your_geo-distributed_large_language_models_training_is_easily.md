@@ -16,6 +16,9 @@ date: 2026-05-08
 content_hash: 31d405c254ecf231
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICLR2026/llm_safety/ghost_in_the_cloud_your_geo-distributed_large_language_models_training_is_easily/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICLR2026/llm_safety/ghost_in_the_cloud_your_geo-distributed_large_language_models_training_is_easily/) for clean math rendering, diagrams, and cross-venue search.
+
 # Ghost in the Cloud: Your Geo-Distributed Large Language Models Training is Easily Manipulated
 
 **Conference**: ICLR 2026  
@@ -23,6 +26,7 @@ content_hash: 31d405c254ecf231
 **Code**: TBD  
 **Area**: LLM Security / Jailbreak Attacks / Federated Learning & Geo-Distributed Training  
 **Keywords**: Jailbreak Attack, Backdoor Trigger, Geo-Distributed Training, Federated Learning, Safety Alignment, Fisher Information Matrix  
+**Web**: [https://en.papernotes.org/ICLR2026/llm_safety/ghost_in_the_cloud_your_geo-distributed_large_language_models_training_is_easily/](https://en.papernotes.org/ICLR2026/llm_safety/ghost_in_the_cloud_your_geo-distributed_large_language_models_training_is_easily/)  
 
 ## TL;DR
 This paper reveals that in geo-distributed or federated large model training scenarios, a single malicious client can stealthily inject a jailbreak backdoor into the global model using an attack called CloudGhost—combining "hidden triggers + pseudo-contrastive safety alignment + downstream performance protection." It achieves a 74–93% attack success rate (ASR) while rendering two types of server-side defenses nearly useless (detection true positive rate <5%).

@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 73ba09b918b8f8f8
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/autonomous_driving/timebill_time-budgeted_inference_for_large_language_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/autonomous_driving/timebill_time-budgeted_inference_for_large_language_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # TimeBill: Time-Budgeted Inference for Large Language Models
 
 **Conference**: AAAI 2026
 **arXiv**: [2512.21859](https://arxiv.org/abs/2512.21859)  
 **Code**: None  
 **Area**: Autonomous Driving / LLM Inference Optimization
-**Keywords**: Time-budgeted inference, KV cache eviction, response length prediction, execution time estimation, real-time systems
+**Keywords**: Time-budgeted inference, KV cache eviction, response length prediction, execution time estimation, real-time systems  
+**Web**: [https://en.papernotes.org/AAAI2026/autonomous_driving/timebill_time-budgeted_inference_for_large_language_models/](https://en.papernotes.org/AAAI2026/autonomous_driving/timebill_time-budgeted_inference_for_large_language_models/)  
 
 ## TL;DR
 

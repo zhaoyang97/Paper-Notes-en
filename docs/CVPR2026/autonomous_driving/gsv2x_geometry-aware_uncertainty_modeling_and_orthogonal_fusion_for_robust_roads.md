@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: 8a101def0b260a80
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/gsv2x_geometry-aware_uncertainty_modeling_and_orthogonal_fusion_for_robust_roads/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/gsv2x_geometry-aware_uncertainty_modeling_and_orthogonal_fusion_for_robust_roads/) for clean math rendering, diagrams, and cross-venue search.
+
 # GSV2X: Geometry-Aware Uncertainty Modeling and Orthogonal Fusion for Robust Roadside Perception
 
 **Conference**: CVPR 2026  
@@ -22,6 +25,7 @@ content_hash: 8a101def0b260a80
 **Code**: Not disclosed  
 **Area**: Autonomous Driving  
 **Keywords**: Roadside Perception, Camera-LiDAR Fusion, 3D Gaussian, Uncertainty Modeling, Orthogonal Fusion  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/gsv2x_geometry-aware_uncertainty_modeling_and_orthogonal_fusion_for_robust_roads/](https://en.papernotes.org/CVPR2026/autonomous_driving/gsv2x_geometry-aware_uncertainty_modeling_and_orthogonal_fusion_for_robust_roads/)  
 
 ## TL;DR
 To address two persistent issues in roadside multi-view camera-LiDAR fusion—"feature misalignment caused by calibration errors" and "dominant camera features suppressing LiDAR"—GSV2X replaces deterministic projections with 3D Gaussian distributions to "softly" lift pixel features to BEV and employs orthogonal constraints to force the two modalities to learn complementary features. On RCooper, it improves AP@0.5 from 43.7% (BEVFusion) to 63.4% and shows almost no performance drop under calibration perturbation.

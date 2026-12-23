@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 0fd2e308d7df8a92
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2025/image_generation/consistent_and_controllable_image_animation_with_motion_diffusion_models/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2025/image_generation/consistent_and_controllable_image_animation_with_motion_diffusion_models/) for clean math rendering, diagrams, and cross-venue search.
+
 # Consistent and Controllable Image Animation with Motion Diffusion Models
 
 **Conference**: CVPR 2025  
 **arXiv**: [2407.15642](https://arxiv.org/abs/2407.15642)  
 **Code**: [https://maxin-cn.github.io/cinemo_project](https://maxin-cn.github.io/cinemo_project)  
 **Area**: Diffusion Models / Video Generation  
-**Keywords**: Image Animation, Motion Residual Diffusion, Motion Intensity Control, DCT Initialization, Temporal Consistency
+**Keywords**: Image Animation, Motion Residual Diffusion, Motion Intensity Control, DCT Initialization, Temporal Consistency  
+**Web**: [https://en.papernotes.org/CVPR2025/image_generation/consistent_and_controllable_image_animation_with_motion_diffusion_models/](https://en.papernotes.org/CVPR2025/image_generation/consistent_and_controllable_image_animation_with_motion_diffusion_models/)  
 
 ## TL;DR
 This paper proposes Cinemo, an image animation method based on diffusion models. By learning the distribution of motion residuals (rather than directly predicting frames), it significantly improves temporal consistency with the input image. Combined with SSIM motion intensity control and DCT noise initialization, it achieves finely controllable I2V generation, comprehensively outperforming existing methods on UCF-101 and MSR-VTT.

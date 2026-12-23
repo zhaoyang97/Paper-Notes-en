@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 2980a8c9e915cc31
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/AAAI2026/llm_safety/safenlidb_a_privacy-preserving_safety_alignment_framework_for_llm-based_natural_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/AAAI2026/llm_safety/safenlidb_a_privacy-preserving_safety_alignment_framework_for_llm-based_natural_/) for clean math rendering, diagrams, and cross-venue search.
+
 # SafeNlidb: A Privacy-Preserving Safety Alignment Framework for LLM-based Natural Language Database Interfaces
 
 **Conference**: AAAI 2026
 **arXiv**: [2511.06778](https://arxiv.org/abs/2511.06778)  
 **Code**: [GitHub](https://github.com/tom68-ll/SAFENLIDB)  
 **Area**: LLM Alignment / Data Privacy
-**Keywords**: Database Security, Privacy Leakage, Inference Attack, Preference Optimization, Safety Alignment
+**Keywords**: Database Security, Privacy Leakage, Inference Attack, Preference Optimization, Safety Alignment  
+**Web**: [https://en.papernotes.org/AAAI2026/llm_safety/safenlidb_a_privacy-preserving_safety_alignment_framework_for_llm-based_natural_/](https://en.papernotes.org/AAAI2026/llm_safety/safenlidb_a_privacy-preserving_safety_alignment_framework_for_llm-based_natural_/)  
 
 ## TL;DR
 

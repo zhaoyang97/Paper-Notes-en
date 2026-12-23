@@ -18,13 +18,17 @@ date: 2026-05-08
 content_hash: aa2ee20cd3d53d99
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ICCV2025/human_understanding/guava_generalizable_upper_body_3d_gaussian_avatar/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ICCV2025/human_understanding/guava_generalizable_upper_body_3d_gaussian_avatar/) for clean math rendering, diagrams, and cross-venue search.
+
 # GUAVA: Generalizable Upper Body 3D Gaussian Avatar
 
 **Conference**: ICCV 2025
 **arXiv**: [2505.03351](https://arxiv.org/abs/2505.03351)  
 **Code**: N/A (see project page)  
 **Area**: Human Understanding  
-**Keywords**: 3D Gaussian, upper-body avatar, generalizable reconstruction, single-image reconstruction, expression driving, real-time rendering, SMPLX, FLAME
+**Keywords**: 3D Gaussian, upper-body avatar, generalizable reconstruction, single-image reconstruction, expression driving, real-time rendering, SMPLX, FLAME  
+**Web**: [https://en.papernotes.org/ICCV2025/human_understanding/guava_generalizable_upper_body_3d_gaussian_avatar/](https://en.papernotes.org/ICCV2025/human_understanding/guava_generalizable_upper_body_3d_gaussian_avatar/)  
 
 ## TL;DR
 

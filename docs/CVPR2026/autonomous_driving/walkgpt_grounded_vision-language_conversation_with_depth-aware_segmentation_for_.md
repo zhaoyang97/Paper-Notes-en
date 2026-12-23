@@ -16,13 +16,17 @@ date: 2026-05-08
 content_hash: 8bfd315a451114e4
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/autonomous_driving/walkgpt_grounded_vision-language_conversation_with_depth-aware_segmentation_for_/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/autonomous_driving/walkgpt_grounded_vision-language_conversation_with_depth-aware_segmentation_for_/) for clean math rendering, diagrams, and cross-venue search.
+
 # WalkGPT: Grounded Vision-Language Conversation with Depth-Aware Segmentation for Pedestrian Navigation
 
 **Conference**: CVPR2026  
 **arXiv**: [2603.10703](https://arxiv.org/abs/2603.10703)  
 **Code**: [Project Page](https://arxiv.org/abs/2603.10703) (Code and dataset are open-sourced)  
 **Area**: Autonomous Driving / Pedestrian Navigation / Accessibility Support  
-**Keywords**: Vision-Language Models, Pixel-level Grounding, Depth-Aware Segmentation, Pedestrian Navigation, Accessibility Reasoning, VQA
+**Keywords**: Vision-Language Models, Pixel-level Grounding, Depth-Aware Segmentation, Pedestrian Navigation, Accessibility Reasoning, VQA  
+**Web**: [https://en.papernotes.org/CVPR2026/autonomous_driving/walkgpt_grounded_vision-language_conversation_with_depth-aware_segmentation_for_/](https://en.papernotes.org/CVPR2026/autonomous_driving/walkgpt_grounded_vision-language_conversation_with_depth-aware_segmentation_for_/)  
 
 ## TL;DR
 

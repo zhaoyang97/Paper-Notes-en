@@ -15,6 +15,9 @@ date: 2026-05-08
 content_hash: eda1ec9ca34b6594
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/ACL2025/multimodal_vlm/coreference_as_an_indicator_of_context_scope_in_multimodal_narrative/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/ACL2025/multimodal_vlm/coreference_as_an_indicator_of_context_scope_in_multimodal_narrative/) for clean math rendering, diagrams, and cross-venue search.
+
 # Coreference as an Indicator of Context Scope in Multimodal Narrative
 
 **Conference**: ACL 2025 (GEM2 Workshop)  
@@ -22,6 +25,7 @@ content_hash: eda1ec9ca34b6594
 **Code**: [https://github.com/GU-CLASP/coreference-context-scope](https://github.com/GU-CLASP/coreference-context-scope)  
 **Area**: Multimodal VLM / Discourse Analysis  
 **Keywords**: Coreference Resolution, Multimodal Storytelling, Visual Storytelling, Context Scope, Language Generation Evaluation  
+**Web**: [https://en.papernotes.org/ACL2025/multimodal_vlm/coreference_as_an_indicator_of_context_scope_in_multimodal_narrative/](https://en.papernotes.org/ACL2025/multimodal_vlm/coreference_as_an_indicator_of_context_scope_in_multimodal_narrative/)  
 
 ## TL;DR
 

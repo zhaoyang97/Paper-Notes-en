@@ -15,13 +15,17 @@ date: 2026-05-08
 content_hash: 485a888779949fa5
 ---
 
+[![Read Online](https://img.shields.io/badge/Read%20Online-en.papernotes.org-1f6feb?style=flat-square&logo=readthedocs&logoColor=white)](https://en.papernotes.org/CVPR2026/vlm_reasoning/segcompass_exploring_interpretable_alignment_with_sparse_autoencoders_for_enhanc/)  
+📖 Read on [en.papernotes.org](https://en.papernotes.org/CVPR2026/vlm_reasoning/segcompass_exploring_interpretable_alignment_with_sparse_autoencoders_for_enhanc/) for clean math rendering, diagrams, and cross-venue search.
+
 # SegCompass: Exploring Interpretable Alignment with Sparse Autoencoders for Enhanced Reasoning Segmentation
 
 **Conference**: CVPR 2026  
 **arXiv**: [2605.22658](https://arxiv.org/abs/2605.22658)  
 **Code**: https://github.com/ZhenyuLU-Heliodore/SegCompass (Available)  
 **Area**: Reasoning Segmentation / Multimodal VLM / Interpretability  
-**Keywords**: Reasoning segmentation, Sparse Autoencoder, CoT, Interpretable Alignment, GRPO
+**Keywords**: Reasoning segmentation, Sparse Autoencoder, CoT, Interpretable Alignment, GRPO  
+**Web**: [https://en.papernotes.org/CVPR2026/vlm_reasoning/segcompass_exploring_interpretable_alignment_with_sparse_autoencoders_for_enhanc/](https://en.papernotes.org/CVPR2026/vlm_reasoning/segcompass_exploring_interpretable_alignment_with_sparse_autoencoders_for_enhanc/)  
 
 ## TL;DR
 SegCompass uses Sparse Autoencoders (SAEs) to project MLLM Chain-of-Thought (CoT) and visual tokens into a shared high-dimensional sparse concept space. Through codebook aggregation and slot mapping, it generates observable multi-slot heatmaps to guide segmentation. This transforms the "reasoning $\rightarrow$ segmentation" path from a black box or post-hoc assembly into a verifiable "white-box" alignment, achieving or exceeding SOTA on 5 benchmarks.
